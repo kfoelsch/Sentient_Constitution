@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1652:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1652_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1652_ARCHIVED_2026-12-14.md) (base commit `b2b3145`). Entries retain their original wording.
-
-**One thousand six hundred and fifty-third move (CJS-0.110 consistency check; cleanup only; 2026-12-14; committed).** [CJS-0.110](corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-scope-purpose-and-boundary-interface) (*Scope, Purpose, and Boundary Interface*) was compared with Chapters Two, Three, and Twenty-Four and the other corpora. No change of meaning and nothing to migrate: its shared-contract table points to Chapter Two §14.4 rather than setting rules of its own. Cleanup, 11 items: 7 long lists grouped (the definition widget is left as flat rows) and spacing fixed in four code references.
+**Historical moves 1527–1653:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1653_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1653_ARCHIVED_2026-12-14.md) (base commit `a912638`). Entries retain their original wording.
 
 **One thousand six hundred and fifty-fourth move (CJS-3.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.105](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) (*Operational Cluster Library (oDef)*) was compared with Chapters Two, Eleven, Twelve, and Twenty, Subcores 3-B, 8-A, and 8-B, and the other corpora. No change of meaning and nothing to migrate: its role preface points to the clearance and lock rules in Chapters Eleven and Twelve rather than setting them. Cleanup, 6 items: a plain-terms line that named Chapters Seventeen and Eighteen for clearances and standing locks now names Chapters Eleven and Twelve; two bare section links (one of which read as Chapter Twelve but pointed into Chapter Eleven) now name their chapters; the Chapter Two principles in the §1 Trace are nested under it; and spacing fixed in a code reference.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.220 checked: 2 cleanup items, both self-references (one dropped from Read with, one now "this file"). No migration candidates. No rule changes.
 
 **One thousand seven hundred and second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.225 checked: 4 cleanup items. Three citations of **CI-4.205 §4**, which moved to Subcore 20-A §3 on 2026-11-20, now point to [Subcore 20-A §3 Governance Disclosure Report](subcore_20.010_governance_disclosure.md#3-governance-disclosure-report); the unpaid-care line says its fields are added to that report, whose list is a minimum. The CI-0.215 compliance map row for CI-4.205 §4 notes the move. No migration candidates. No rule changes.
+
+**One thousand seven hundred and third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.230 checked: 1 cleanup item, applied across the CI folder. File-level Read with lines no longer list the file itself, in CI-4.230, CI-4.235, CI-4.260, CI-4.270 and CI-16.205. No migration candidates. No rule changes.
 
 **Next file:** [README.md](README.md)
