@@ -725,6 +725,22 @@
         "CI-4.265"
       ],
       "why": "Subcore files have no Core home of their own; institutions' duties for innovation reward, disclosure, and open-licensing fees are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-19.210"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' remedy systems and redress capacity are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "heading": "6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination",
+      "owners": [
+        "CF-16.445"
+      ],
+      "why": "Subcore files have no Core home of their own; the reporting schedule and backlog publication that parity tripwires follow are set in the forum performance file."
     }
   ]
 }
