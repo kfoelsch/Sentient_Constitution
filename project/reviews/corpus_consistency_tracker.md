@@ -52,17 +52,17 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 32 | [cs_08.320_system_alignment_certification_illustrations.md](../../corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) | Done |  |
 | 33 | [cs_20.305_critical_system_stewardship.md](../../corpus_systems/cs_20.305_critical_system_stewardship.md) | Done |  |
 | 34 | [corpus_institutions.md](../../corpus_institutions.md) | Done |  |
-| 35 | [ci_00.205_registry_and_reading_rules.md](../../corpus_institutions/ci_00.205_registry_and_reading_rules.md) | Not checked |  |
-| 36 | [ci_00.210_scope_purpose_legitimacy_interface.md](../../corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md) | Not checked |  |
-| 37 | [ci_00.215_compliance_mapping_stable_registry.md](../../corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md) | Not checked |  |
-| 38 | [ci_04.205_transparency_participation_accessible_pathways.md](../../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md) | Not checked |  |
-| 39 | [ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md](../../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md) | Not checked |  |
-| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Not checked |  |
-| 41 | [ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md](../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) | Not checked |  |
-| 42 | [ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md](../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) | Not checked |  |
-| 43 | [ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md](../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) | Not checked |  |
-| 44 | [ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md](../../corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md) | Not checked |  |
-| 45 | [ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md](../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md) | Not checked |  |
+| 35 | [ci_00.205_registry_and_reading_rules.md](../../corpus_institutions/ci_00.205_registry_and_reading_rules.md) | Done |  |
+| 36 | [ci_00.210_scope_purpose_legitimacy_interface.md](../../corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md) | Done |  |
+| 37 | [ci_00.215_compliance_mapping_stable_registry.md](../../corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md) | Done |  |
+| 38 | [ci_04.205_transparency_participation_accessible_pathways.md](../../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md) | Done |  |
+| 39 | [ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md](../../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md) | Done |  |
+| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Checked | Decision pending: malus and clawback vs Subcore 7-N |
+| 41 | [ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md](../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) | Done |  |
+| 42 | [ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md](../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) | Done |  |
+| 43 | [ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md](../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) | Done |  |
+| 44 | [ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md](../../corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md) | Done |  |
+| 45 | [ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md](../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md) | Done |  |
 | 46 | [ci_04.245_relational_coercive_control_intimate_power_anti_domination.md](../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) | Not checked |  |
 | 47 | [ci_04.250_community_life_voluntary_association_non_instrumental_time.md](../../corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md) | Not checked |  |
 | 48 | [ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Not checked |  |
