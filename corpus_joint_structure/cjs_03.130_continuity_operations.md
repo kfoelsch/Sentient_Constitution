@@ -100,7 +100,7 @@ dependency integrity and disclosure terms
     **Primary assessment:** Reviewers must look at the full dependency picture, not isolated pieces that make the system look safer than it is.
 <a id="dependency-integrity-and-disclosure-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it claims its dependencies are under control while leaving out, contradicting, or ignoring an important dependency.
+  - **Primary failure:** A system fails if it claims its dependencies are under control while leaving out, contradicting, or ignoring an important dependency.
 
 <a id="care-respite-and-support-dependency-adequacy"></a>
 Care, respite, and support-dependency adequacy
@@ -117,7 +117,7 @@ Care, respite, and support-dependency adequacy
     **Primary assessment:** Evaluation must compare funding, staffing, scheduling, accessibility, household or platform dependence, market intermediaries, care-recipient safety, carer exploitation risk, and continuity of support together. Reviewers must verify that dependency concentration, reproductive or embodiment-related labor, and maintenance burdens are visible enough for governance, fiscal, labor, and service-routing decisions, while institutional program design remains with the applicable **CI** owner section.
 <a id="care-respite-and-support-dependency-adequacy-c"></a>
 - **What must hold**
-  - **Primary failure:** A service pathway if it claims continuity or access while hiding material care labor, making crisis support practically unavailable, treating reproductive or maintenance labor as an invisible default obligation, or using eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
+  - **Primary failure:** A service pathway fails if it claims continuity or access while hiding material care labor, making crisis support practically unavailable, treating reproductive or maintenance labor as an invisible default obligation, or using eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
 
 <a id="criticality-and-impact-classification"></a>
 Criticality and impact classification
@@ -185,7 +185,7 @@ Hidden, indirect, and externalized risk controls
     **Primary assessment:** Reviewers must follow indirect dependencies when they can materially affect sentients, communities, institutions, the environment, or other systems.
 <a id="hidden-indirect-and-externalized-risk-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it pushes dependency risk onto others without clear disclosure, justification, mitigation, and where appropriate compensation or remedy pathways.
+  - **Primary failure:** A system fails if it pushes dependency risk onto others without clear disclosure, justification, mitigation, and where appropriate compensation or remedy pathways.
 
 <a id="monitoring-cadence-map-adequacy-and-anti-evasion-structure"></a>
 Monitoring cadence, map adequacy, and anti-evasion structure
@@ -219,7 +219,7 @@ Proportional application
     **Primary assessment:** Reviewers must make sure simplified controls for lower-risk systems do not hide a real material exposure.
 <a id="proportional-application-c"></a>
 - **What must hold**
-  - **Primary failure:** A simplified dependency process if important risks still exist but are not disclosed, monitored, or addressed.
+  - **Primary failure:** A simplified dependency process fails if important risks still exist but are not disclosed, monitored, or addressed.
 
 <a id="resource-and-continuity-dependency-adequacy"></a>
 Resource and continuity dependency adequacy
@@ -385,7 +385,7 @@ Commitment, renewal, and charge-exit integrity
     **Primary assessment:** Evaluation must compare commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 <a id="commitment-renewal-and-charge-exit-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A charge pathway if it relies on obscured defaults, preselected paid options, trial conversion without informed commitment, renewal notice that hides amount or timing, continued charges after valid exit except for a previously disclosed lawful notice period, bundled structures whose primary effect is to block proportionate exit, or post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
+  - **Primary failure:** A charge pathway fails if it relies on obscured defaults, preselected paid options, trial conversion without informed commitment, renewal notice that hides amount or timing, continued charges after valid exit except for a previously disclosed lawful notice period, bundled structures whose primary effect is to block proportionate exit, or post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
 
 <a id="continuity-preserving-handoff-safeguards"></a>
 Continuity-preserving handoff safeguards
@@ -436,7 +436,7 @@ Digital self-service pathway integrity
     **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A self-service pathway if it substitutes choice architecture for informed consent; makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception; requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis; hides exit behind unrelated tasks; mislabels continued obligations or charges; uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or denies substantive accessibility parity for exit and obligation management. Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
+  - **Primary failure:** A self-service pathway fails if it substitutes choice architecture for informed consent; makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception; requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis; hides exit behind unrelated tasks; mislabels continued obligations or charges; uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or denies substantive accessibility parity for exit and obligation management. Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
 
 <a id="exit-feasibility-disclosure-and-dependency-transparency"></a>
 Exit-feasibility disclosure and dependency transparency
@@ -470,7 +470,7 @@ High-vulnerability personal-service pathway integrity
     **Primary assessment:** Evaluation must compare labor, safety, contract, consumer, platform, payment, licensing, housing, data, reputation, reporting, dispute, and Adoption Transition pathways together. Reviewers must verify that heightened controls rest on documented risk rather than stigma, moral disapproval, stereotype, blanket exclusion, or functional prohibition through fines, zoning, licensing, platform visibility, payment denial, housing exclusion, or data practices; that fraud, coercion, consent defects, exploitation, harassment, privacy injury, and unfair terms remain enforceable through accessible routes; and that intermediaries or financial plumbing do not use generic risk categories to suppress lawful activity without proportionate justification.
 <a id="high-vulnerability-personal-service-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A personal-service pathway if it makes lawful participation functionally unavailable through fines, fees, zoning, licensing, platform visibility, payment denial, housing exclusion, data practices, or reporting design whose primary practical effect is prohibition or harassment without a lawful risk predicate; if decriminalization or non-penal treatment is used to deprioritize exploitation response; or if Adoption Transition rules preserve obsolete penalties, records, or training norms after the governing rule has changed.
+  - **Primary failure:** A personal-service pathway fails if it makes lawful participation functionally unavailable through fines, fees, zoning, licensing, platform visibility, payment denial, housing exclusion, data practices, or reporting design whose primary practical effect is prohibition or harassment without a lawful risk predicate; if decriminalization or non-penal treatment is used to deprioritize exploitation response; or if Adoption Transition rules preserve obsolete penalties, records, or training norms after the governing rule has changed.
 
 <a id="innovation-reward-boundary-and-anti-enclosure-controls"></a>
 Innovation reward boundary and anti-enclosure controls
@@ -665,7 +665,7 @@ data-retention and lifecycle-integrity terms
     **Primary assessment:** Reviewers must assess purpose, S1 data type or types, duration, detail, access, deletion or de-identification, reclassification, disclosure, and audit needs together.
 <a id="data-retention-and-lifecycle-integrity-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A retention-integrity claim if those lifecycle elements cannot be reviewed together, if an important element has not been fully evaluated or is unusable, or if one element defeats another.
+  - **Primary failure:** A retention-integrity claim fails if those lifecycle elements cannot be reviewed together, if an important element has not been fully evaluated or is unusable, or if one element defeats another.
 
 <a id="accountability-preserving-record-minimum"></a>
 Accountability-preserving record minimum
@@ -733,7 +733,7 @@ Handoff continuity and authority-transfer lifecycle integrity
     **Primary assessment:** Reviewers must verify authority custody, review authority, evidence custody, interim scope, sunset and reauthorization records, unresolved-risk explanations, rollback or recovery options, and whether the handoff prevents governance vacuum, unmanaged authority transfer, or anti-constitutional lock-in.
 <a id="handoff-continuity-and-authority-transfer-lifecycle-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A handoff lifecycle if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
+  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
 
 <a id="justification-and-bounded-retention-minimum"></a>
 Justification and bounded-retention minimum
@@ -1120,7 +1120,7 @@ reversibility and containment terms
     **Primary assessment:** Reviewers must assess rollback, containment, restoration, records, dependencies, and verification as one working chain.
 <a id="reversibility-and-containment-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A reversibility or containment claim if an important part of that chain is missing, unusable, or inconsistent with another part.
+  - **Primary failure:** A reversibility or containment claim fails if an important part of that chain is missing, unusable, or inconsistent with another part.
 
 <a id="compensatory-restoration-and-limitation-disclosure"></a>
 Compensatory restoration and limitation disclosure
@@ -1247,7 +1247,7 @@ adversarial robustness and abuse-resistance terms
     **Primary assessment:** Reviewers must assess threat modeling, controls, monitoring, response, testing, auditability, remediation, and governance updates as one working chain.
 <a id="adversarial-robustness-and-abuse-resistance-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A robustness or abuse-resistance claim if an important part of that chain is missing, stale, ineffective, or inconsistent with another part.
+  - **Primary failure:** A robustness or abuse-resistance claim fails if an important part of that chain is missing, stale, ineffective, or inconsistent with another part.
 
 <a id="adversarial-robustness-minimum"></a>
 Adversarial robustness minimum

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:03:11+00:00",
+  "generated_at": "2026-12-14T12:06:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2906,14 +2906,14 @@
       ]
     },
     "corpus_joint_structure/cjs_03.120_participation_operations.md": {
-      "total_lines": 887,
+      "total_lines": 898,
       "sections": [
-        {"header":"CJS-3.120: Participation Leg Operations (oDef.7–oDef.10)","level":1,"line_start":1,"line_end":887,"anchor":null},
+        {"header":"CJS-3.120: Participation Leg Operations (oDef.7–oDef.10)","level":1,"line_start":1,"line_end":898,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":47,"anchor":null},
-        {"header":"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms","level":2,"line_start":48,"line_end":301,"anchor":null},
-        {"header":"CJS-3.120 §8 Participation: Comprehensibility and Cognitive Accessibility Terms","level":2,"line_start":302,"line_end":519,"anchor":"#weighted-participation-c"},
-        {"header":"CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms","level":2,"line_start":520,"line_end":725,"anchor":"#summary-integrity-c"},
-        {"header":"CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms","level":2,"line_start":726,"line_end":887,"anchor":"#user-agency-and-control-c"}
+        {"header":"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms","level":2,"line_start":48,"line_end":303,"anchor":null},
+        {"header":"CJS-3.120 §8 Participation: Comprehensibility and Cognitive Accessibility Terms","level":2,"line_start":304,"line_end":521,"anchor":"#weighted-participation-c"},
+        {"header":"CJS-3.120 §9 Participation: Salience Integrity and Attention-Allocation Terms","level":2,"line_start":522,"line_end":731,"anchor":"#summary-integrity-c"},
+        {"header":"CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms","level":2,"line_start":732,"line_end":898,"anchor":"#user-agency-and-control-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.125_accountability_operations.md": {

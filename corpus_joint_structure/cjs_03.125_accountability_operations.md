@@ -492,7 +492,7 @@ Class-aligned revenue and access-burden minimum
     **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 <a id="class-aligned-revenue-and-access-burden-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** A revenue or charge structure if it uses survival-relevant, normal-operation-critical, baseline rights-pathway, or infrastructure-like coordination access as the primary extraction point; makes essential-like access prohibitively costly or administratively exclusionary; hides or mislabels the burden; lacks a usable contest route; discriminates outside lawful and disclosed use categories; or fails to re-evaluate classification and charge treatment when dependence or essentiality materially changes.
+  - **Primary failure:** A revenue or charge structure fails if it uses survival-relevant, normal-operation-critical, baseline rights-pathway, or infrastructure-like coordination access as the primary extraction point; makes essential-like access prohibitively costly or administratively exclusionary; hides or mislabels the burden; lacks a usable contest route; discriminates outside lawful and disclosed use categories; or fails to re-evaluate classification and charge treatment when dependence or essentiality materially changes.
 
 <a id="collective-health-and-emergency-support-bundle-minimum"></a>
 Collective-health and emergency support-bundle minimum
@@ -509,7 +509,7 @@ Collective-health and emergency support-bundle minimum
     **Primary assessment:** Reviewers must evaluate the restriction, support bundle, stigma risk, care-first alternative, externality evidence, emergency duration, secrecy predicate, and sunset rule together. Owner-file public-health programs, addiction-informed routing, and local institutional controls remain with **CI-4.235** (*Collective public health, epidemic response, and addiction-informed care*) and other applicable **CI** sections.
 <a id="collective-health-and-emergency-support-bundle-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** A collective-health restriction if it uses emergency or public-health framing to impose unsupported quarantine, stigma-driven enforcement, indefinite opaque continuity, or coercive treatment where a less restrictive care or stabilization pathway can satisfy the stated protective need.
+  - **Primary failure:** A collective-health restriction fails if it uses emergency or public-health framing to impose unsupported quarantine, stigma-driven enforcement, indefinite opaque continuity, or coercive treatment where a less restrictive care or stabilization pathway can satisfy the stated protective need.
 
 <a id="disclosure-audit-and-challenge-sufficiency"></a>
 Disclosure, audit, and challenge sufficiency
@@ -611,7 +611,7 @@ Rights-collision and alternative-selection record
     **Primary assessment:** Evaluation must verify enough detail to test principle-based decision-making, least-restrictive selection, and the availability of ordinary or emergency forum review.
 <a id="rights-collision-and-alternative-selection-record-c"></a>
 - **What must hold**
-  - **Primary failure:** A restriction justified by rights conflict if it lacks the [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) record, omits required forum review, or treats emergency circumstances as a reason to bypass review rather than sequence it.
+  - **Primary failure:** A restriction justified by rights conflict fails if it lacks the [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) record, omits required forum review, or treats emergency circumstances as a reason to bypass review rather than sequence it.
 
 <a id="substantive-showing-and-least-restrictive-proof"></a>
 Substantive showing and least-restrictive proof
@@ -645,7 +645,7 @@ Survival-critical access and voluntary-market interface
     **Primary assessment:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-20.305 — Critical system stewardship**.
 <a id="survival-critical-access-and-voluntary-market-interface-c"></a>
 - **What must hold**
-  - **Primary failure:** An arrangement if survival-level access effectively requires work or market participation; if published floor amounts ignore real place-based necessity without justification; if market infrastructure evades classification-scaled stewardship; or if revenue design shifts the primary cost onto indispensable access in violation of the class-aligned revenue minimum.
+  - **Primary failure:** An arrangement fails if survival-level access effectively requires work or market participation; if published floor amounts ignore real place-based necessity without justification; if market infrastructure evades classification-scaled stewardship; or if revenue design shifts the primary cost onto indispensable access in violation of the class-aligned revenue minimum.
 
 <a id="temporal-discipline-and-revalidation"></a>
 Temporal discipline and revalidation

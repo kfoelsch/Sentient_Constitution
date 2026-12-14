@@ -701,7 +701,7 @@ Class-scaled template minimum mapping
     **Primary assessment:** Evaluation must verify that simplification changes only volume, format, or cadence, not the required verification capability.
 <a id="class-scaled-template-minimum-mapping-c"></a>
 - **What must hold**
-  - **Primary failure:** A simplified template if it removes a required verification minimum.
+  - **Primary failure:** A simplified template fails if it removes a required verification minimum.
 
 <a id="material-claim-verification-scope"></a>
 Material-claim verification scope
@@ -769,7 +769,7 @@ Structured review and incentive-integrity minimum
     **Primary assessment:** Evaluation must verify that review records distinguish verified criticism, unresolved concern, requested clarification, value judgment, and reliance consequence; that signed, pseudonymous, confidential, or specialist review modes remain auditable where used; that bundled prestige, revenue, ranking, curation, or funding structures do not control access, correction, or reliance without independent audit; and that incentives for hiring, promotion, grantmaking, procurement, ranking, adoption, or standing do not primarily reward opaque prestige proxies, selective-publication bias, hype inflation, citation cartels, suppression of competing results, or concealment of correction history.
 <a id="structured-review-and-incentive-integrity-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** A claim-review pathway if it treats a single opaque accept/reject decision as sufficient for material reliance, lets prestige or closed ranking substitute for evidence quality, suppresses good-faith replication or critique, hides reviewer conflicts or editorial overrides from qualified audit, or punishes correction while rewarding concealment.
+  - **Primary failure:** A claim-review pathway fails if it treats a single opaque accept/reject decision as sufficient for material reliance, lets prestige or closed ranking substitute for evidence quality, suppresses good-faith replication or critique, hides reviewer conflicts or editorial overrides from qualified audit, or punishes correction while rewarding concealment.
 
 ---
 
@@ -832,7 +832,7 @@ integrity assurance and resilience operations
     **Primary assessment:** Evaluation must test the chain end to end, including normal, degraded, and adversarial conditions.
 <a id="integrity-assurance-and-resilience-operations-c"></a>
 - **What must hold**
-  - **Primary failure:** A chain if required conditions are missing, blocked, contradictory, or practically unusable. A strong control in one part of the chain cannot make up for a material failure in another.
+  - **Primary failure:** A chain fails if required conditions are missing, blocked, contradictory, or practically unusable. A strong control in one part of the chain cannot make up for a material failure in another.
 
 <a id="adversarial-response-and-revalidation-non-entrenchment"></a>
 Adversarial response and revalidation non-entrenchment
@@ -883,7 +883,7 @@ Class-scaled contest-monitor independence and mandate
     **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
 <a id="class-scaled-contest-monitor-independence-and-mandate-c"></a>
 - **What must hold**
-  - **Primary failure:** A monitoring arrangement if the contested operational owner controls the monitoring path without an independence safeguard, if the mandate is unpublished or ambiguous, if monitoring silently becomes case-specific merits adjudication, or if Class A scope lacks independent or functionally independent participation where feasible.
+  - **Primary failure:** A monitoring arrangement fails if the contested operational owner controls the monitoring path without an independence safeguard, if the mandate is unpublished or ambiguous, if monitoring silently becomes case-specific merits adjudication, or if Class A scope lacks independent or functionally independent participation where feasible.
 
 <a id="containment-reversibility-and-retention-lifecycle-coherence"></a>
 Containment, reversibility, and retention lifecycle coherence
@@ -1053,7 +1053,7 @@ Property-custody and incentive-separation control chain
     **Primary assessment:** Evaluation must verify the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, custody and payout owners, conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable.
 <a id="property-custody-and-incentive-separation-control-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** A custody or incentive pathway if payout adjudication controls seizure execution without safeguards, if incentives reward accusation without verified predicate, if asset custody or fund disbursement cannot be reconstructed, if time limits or contest paths are absent, or if the implementation pathway is used as a pretext for retaliation, harassment, essential-access denial, or selective enforcement.
+  - **Primary failure:** A custody or incentive pathway fails if payout adjudication controls seizure execution without safeguards, if incentives reward accusation without verified predicate, if asset custody or fund disbursement cannot be reconstructed, if time limits or contest paths are absent, or if the implementation pathway is used as a pretext for retaliation, harassment, essential-access denial, or selective enforcement.
 
 <a id="selection-funding-integrity-controls"></a>
 Selection-funding integrity controls
@@ -1104,7 +1104,7 @@ Sortition and civic-lottery integrity controls
     **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A sortition or civic-lottery pathway if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the body exercises or materially shapes governing authority.
+  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the body exercises or materially shapes governing authority.
 
 <a id="three-lines-assurance-model"></a>
 Three-lines assurance model

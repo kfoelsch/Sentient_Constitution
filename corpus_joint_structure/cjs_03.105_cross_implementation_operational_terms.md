@@ -89,7 +89,7 @@ Competency bar, clearance, and standing interface
     **Primary assessment:** Reviewers must verify demonstrated competence, relevant experience, contribution records, training or qualification criteria, standing locks, disqualification grounds, contestability, and restoration limits. The depth of review scales with role impact, dependency, risk, and reversibility.
 <a id="competency-bar-clearance-and-standing-interface-c"></a>
 - **What must hold**
-  - **Primary failure:** A competency clearance if it becomes insider sponsorship, prestige screening, inaccessible specialization, reputation substitution, or a way to ignore unresolved violation findings, standing locks, Rights Floors, remediation, safeguards, or lawful review.
+  - **Primary failure:** A competency clearance fails if it becomes insider sponsorship, prestige screening, inaccessible specialization, reputation substitution, or a way to ignore unresolved violation findings, standing locks, Rights Floors, remediation, safeguards, or lawful review.
 
 <a id="role-definition-reading-rule"></a>
 Role-definition reading rule
@@ -106,7 +106,7 @@ Role-definition reading rule
     **Primary assessment:** Before applying a CJS term that assumes authority, independence, quorum, support, review, intervention, secrecy, or adjudicative capacity, reviewers must verify the role's real scope.
 <a id="role-definition-reading-rule-c"></a>
 - **What must hold**
-  - **Primary failure:** A role label if it is only a title, hides credentialing, enables arbitrary gatekeeping, bypasses standing rules, or is used instead of the appointment, competency, removal, recusal, or due-process rules in the owner file.
+  - **Primary failure:** A role label fails if it is only a title, hides credentialing, enables arbitrary gatekeeping, bypasses standing rules, or is used instead of the appointment, competency, removal, recusal, or due-process rules in the owner file.
 
 The role terms below define shared CJS role labels. They assume the preface requirements above are satisfied and are ordered alphabetically by title for lookup and maintenance.
 
@@ -176,7 +176,7 @@ Constitutional lane
     **Primary assessment:** Reviewers must verify the lane's owner-file source, host institution or forum relationship, accountable roles, independence safeguards, competency redundancy, succession coverage, and relationship to system class or stewardship burden.
 <a id="constitutional-lane-c"></a>
 - **What must hold**
-  - **Primary failure:** A lane if it is undefined, merged, understaffed, over-concentrated, or staffed in a way that defeats separation, auditability, challenge, succession, or binding accountability.
+  - **Primary failure:** A lane fails if it is undefined, merged, understaffed, over-concentrated, or staffed in a way that defeats separation, auditability, challenge, succession, or binding accountability.
 
 <a id="critical-system-steward"></a>
 Critical system steward
@@ -210,7 +210,7 @@ Delegated body and forum-role pointer
     **Primary assessment:** Reviewers must verify formation authority, role composition, competence, quorum, independence, records, and contest routes under both this preface and the applicable procedural term.
 <a id="delegated-body-and-forum-role-pointer-c"></a>
 - **What must hold**
-  - **Primary failure:** A procedural role term if the underlying role authority, competency clearance, standing status, or owner-file formation rule is missing or bypassed.
+  - **Primary failure:** A procedural role term fails if the underlying role authority, competency clearance, standing status, or owner-file formation rule is missing or bypassed.
 
 <a id="deposition-facilitator-or-record-preserving-testimony-role"></a>
 Deposition facilitator or record-preserving testimony role
@@ -227,7 +227,7 @@ Deposition facilitator or record-preserving testimony role
     **Primary assessment:** Reviewers must verify the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, limits on legal or merits advice, chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
 <a id="deposition-facilitator-or-record-preserving-testimony-role-c"></a>
 - **What must hold**
-  - **Primary failure:** A testimony-support role if it is used to disguise adjudicative authority, coerce participation, hide sponsorship or conflicts, exclude required participants, alter testimony, suppress objections, or present voluntary community testimony as compelled or forum-tested evidence.
+  - **Primary failure:** A testimony-support role fails if it is used to disguise adjudicative authority, coerce participation, hide sponsorship or conflicts, exclude required participants, alter testimony, suppress objections, or present voluntary community testimony as compelled or forum-tested evidence.
 
 <a id="local-enforcement-role"></a>
 Local enforcement role
