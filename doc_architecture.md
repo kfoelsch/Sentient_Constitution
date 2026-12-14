@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1649:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1649_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1649_ARCHIVED_2026-12-14.md) (base commit `1d80df1`). Entries retain their original wording.
-
-**One thousand six hundred and fiftieth move (Subcore 3-L3 dependency grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing dependency-relation features as structure and balance, and visibility and exit. The focused long-list count fell from 75 to 74; 25 inline-list flags remain. The scope and measurement dimensions are unchanged.
+**Historical moves 1527–1650:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1650_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1650_ARCHIVED_2026-12-14.md) (base commit `7201c77`). Entries retain their original wording.
 
 **One thousand six hundred and fifty-second move ("Promptly" moves from CJS-0.105 to the subcore; custodian decision; 2026-12-14; committed).** The custodian chose to move the reading rule for "promptly" out of [CJS-0.105 §4](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) (*Time-Window Names*) and into the subcore, so that it binds every adopter. It is now the Chapter Three definition [Promptly](subcore_03.075_band_continuity.md#promptly) in Subcore 3-L, beside Tier Window: where owner text says "promptly" and names no window, it states a duty of diligence, implies no tier, setting, or window, and never excuses delay. CJS-0.105 keeps a one-line pointer. The Chapter Three directory gains the row, and the time-reference registry exempts the definition's name. While there, the Tier Window entry's three stale references to Chapter Twenty-Two (the old timeliness chapter) and its code now name Chapter Seventeen.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand six hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.205 checked: 4 cleanup items. Three self-references are dropped from the file-level Read with list, since Downstream already lists them; two body lines that cited this file by number now say "this file"; the §4 orientation line now reads as a pointer to Subcore 20-A §3. No migration candidates: the file keeps only local publication, office, record and escalation duties. No rule changes.
 
 **One thousand seven hundredth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.210 checked: 4 cleanup items. The file-level Read with list drops two self-references and a repeat of the Upstream CJS-0.110 §3 entry, and now names **CI-8.210 §4** (survival floors and markets), which the orientation cites, in place of **CI-8.210 §3** (delegated subunits). No migration candidates. No rule changes.
+
+**One thousand seven hundred and first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.220 checked: 2 cleanup items, both self-references (one dropped from Read with, one now "this file"). No migration candidates. No rule changes.
 
 **Next file:** [README.md](README.md)

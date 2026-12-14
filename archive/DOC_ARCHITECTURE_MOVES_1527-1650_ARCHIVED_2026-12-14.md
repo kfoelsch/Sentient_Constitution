@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1649
+# Archived doc_architecture move history: moves 1527–1650
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -310,3 +310,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and forty-eighth move (CJS-0.105 consistency check; cleanup; 2026-12-14; committed).** [CJS-0.105](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-registry-and-reading-rules) (*Registry and Reading Rules*) was compared with Chapters Five, Seventeen, Twenty-Two, and Twenty-Four, Subcore 8-F, and the other corpora. No change of meaning. Cleanup, 11 items: 4 long lists grouped, two references to the old Chapter Ten certification sections now name Subcore 8-F §4.3 and §4.3.4, two Chapter Five references now give §8 (*When a Holder Fails the Formation Check*) instead of §7, and spacing fixed in five code references. One migration candidate (the reading rule for "promptly" in §4) is held for the custodian.
 
 **One thousand six hundred and forty-ninth move (Subcore 3-L3 pre-deliberation definition cleanup; 2026-12-14; cleanup only; uncommitted).** Grouped the Trace links by authorization and emergency safeguards, moved the Chapter Twenty §6.3 owner floor into Trace, and laid out the existing scope as Covers, Rule, and Not a defense. The focused count remains 75 long lists and 25 inline-list flags; no duty, authority, threshold, clock, or scope changed.
+
+**One thousand six hundred and fiftieth move (Subcore 3-L3 dependency grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing dependency-relation features as structure and balance, and visibility and exit. The focused long-list count fell from 75 to 74; 25 inline-list flags remain. The scope and measurement dimensions are unchanged.
