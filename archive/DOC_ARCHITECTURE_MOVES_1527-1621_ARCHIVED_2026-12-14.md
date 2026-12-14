@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1620
+# Archived doc_architecture move history: moves 1527–1621
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -252,3 +252,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and nineteenth move (Subcore 20-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-A](../subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure*) was compared with Chapters Two and Twenty, Article XV-A, and the Institutions Corpus. No change of meaning. Cleanup, 5 items: 1 long list grouped, Trace blocks added to all three sections, and the section 1 plain-terms line moved to the top.
 
 **One thousand six hundred and twentieth move (Subcore 20-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-B](../subcore_20.020_selection_funding.md#subcore-20-b-selection-funding) (*Selection Funding*) was compared with Chapter Twenty, Articles XI-B, XV-A, and XXXII-A, Subcore 7-A, and the Institutions and Joint Structure Corpora. No change of meaning. Cleanup, 12 items: Trace blocks added to all eight sections, the section 1 plain-terms line moved to the top, the protected-identity sub-items re-indented, and the two downstream pointers linked.
+
+**One thousand six hundred and twenty-first move (Subcore 20-C consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-C](../subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) was compared with Chapters Twelve, Fourteen, Sixteen, and Twenty, Articles X-B and XXVIII, and Chapter Three. No change of meaning. Cleanup, 17 items: 4 long lists grouped, Trace blocks added to all eight sections, a stale reference to Chapter Twenty-One (the old forum chapter) in section 8 now names Chapter Sixteen, two broken bold cross-references repaired, the Chapter Sixteen link given its anchor, and a lower-case sentence start fixed.
