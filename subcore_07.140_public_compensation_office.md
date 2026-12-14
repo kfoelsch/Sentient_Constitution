@@ -105,7 +105,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 
 The Public Compensation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) sets the inputs for the office's own roles and verifies them. The office does not set or score its own pay.
+- **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting. The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **Not paid by those it pays:** no part of the office's funding comes from fees or charges on the bodies whose pay it sets.
 
@@ -122,11 +122,11 @@ The Public Compensation Office is an Independent Body and meets [Chapter Seven �
 
 <br>
 
-*In plain terms: every public role is paid by a published formula, by the kind of work, the skill it needs, and the responsibility it carries. Comparable work gets comparable pay, and pay changes only at the start of a funding cycle.*
+*In plain terms: public roles are paid in a few published pay categories, and each role is placed in one by the kind of work, the skill it needs, and the responsibility it carries. Comparable work gets comparable pay, and pay changes only at the start of a funding cycle.*
 
 The office publishes one **public pay schedule** for its adopter, by formula:
 
-- **By kind of work:** base pay is set by the kind of work, the competency gate it requires, and the responsibility it carries, so that comparable work in different bodies gets comparable pay.
+- **Pay categories:** the schedule has a small number of published pay categories. Each public role is placed in one category by the kind of work, the competency gate it requires, and the responsibility it carries, so that comparable work in different bodies gets comparable pay.
 - **Never below the floor:** base pay alone meets the Fair Compensation standard, before any outcome reward.
 - **Open method:** the formula, its inputs, and its reasons are published, and any sentient may comment on a draft before it takes effect.
 
