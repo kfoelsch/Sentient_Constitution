@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T14:42:27+00:00",
+  "generated_at": "2026-12-14T14:47:53+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3393,13 +3393,13 @@
       ]
     },
     "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md": {
-      "total_lines": 114,
+      "total_lines": 116,
       "sections": [
-        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":114,"anchor":null},
+        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":116,"anchor":null},
         {"header":"CI-4.215 §1: Continuity Planning and Consequence Interface","level":2,"line_start":71,"line_end":82,"anchor":null},
         {"header":"CI-4.215 §2: High-Impact Governance Continuity and Exercises","level":2,"line_start":83,"line_end":93,"anchor":null},
         {"header":"CI-4.215 §3: Class-Aligned Fiscal Orientation","level":2,"line_start":94,"line_end":99,"anchor":null},
-        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":100,"line_end":114,"anchor":null}
+        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":100,"line_end":116,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md": {

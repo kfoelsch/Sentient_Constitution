@@ -57,7 +57,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 37 | [ci_00.215_compliance_mapping_stable_registry.md](../../corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md) | Done |  |
 | 38 | [ci_04.205_transparency_participation_accessible_pathways.md](../../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md) | Done |  |
 | 39 | [ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md](../../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md) | Done |  |
-| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Checked | Decision pending: malus and clawback vs Subcore 7-N |
+| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Done | Malus and clawback aligned with Subcore 7-N (custodian, 2026-12-14) |
 | 41 | [ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md](../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) | Done |  |
 | 42 | [ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md](../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) | Done |  |
 | 43 | [ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md](../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) | Done |  |
