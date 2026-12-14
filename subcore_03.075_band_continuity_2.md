@@ -431,7 +431,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*); the System Data Types Record is **material audited information** — data that auditing processes require.
+    - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*).
+    - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
       - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
