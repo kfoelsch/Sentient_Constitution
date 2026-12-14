@@ -65,7 +65,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 45 | [ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md](../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md) | Done |  |
 | 46 | [ci_04.245_relational_coercive_control_intimate_power_anti_domination.md](../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) | Done |  |
 | 47 | [ci_04.250_community_life_voluntary_association_non_instrumental_time.md](../../corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md) | Done |  |
-| 48 | [ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Not checked |  |
+| 48 | [ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Done |  |
 | 49 | [ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md](../../corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md) | Not checked |  |
 | 50 | [ci_04.265_innovation_reward_disclosure_anti_enclosure.md](../../corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md) | Not checked |  |
 | 51 | [ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md](../../corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md) | Not checked |  |

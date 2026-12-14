@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1656
+# Archived doc_architecture move history: moves 1527–1657
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -322,3 +322,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and fifty-fifth move (Subcore 3-L3 Ecological Integrity measurement grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references by ecological conditions and continuity, and standing and impact controls; grouped the primary assessment dimensions by reach, time, and recovery. The focused long-list count fell from 75 to 72; 25 inline-list flags remain. No duty or scope changed.
 
 **One thousand six hundred and fifty-sixth move (Subcore 3-L3 Ecological Integrity co-measure grouping; 2026-12-14; layout only; uncommitted).** Grouped the secondary measures as condition and continuity, and harm and governance scale; grouped the assessment outcomes as system condition, and renewal and future continuity. The focused long-list count fell from 72 to 70; 25 inline-list flags remain. No measurement duty or scope changed.
+
+**One thousand six hundred and fifty-seventh move (CJS-3.110 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.110](../corpus_joint_structure/cjs_03.110_oversight_operations.md) (*Oversight Leg Operations (oDef.2–oDef.6)*) was compared with Chapters Two, Four, Sixteen, and Seventeen, Subcores 4-A, 4-B, 8-B, and 10-D, and the other corpora. No change of meaning and nothing to migrate: the notification urgency bands it uses are already anchored in Chapter Four and Subcore 8-B. Cleanup, 8 items: the long Trace lists in five sections regrouped (separate "Read with" lines gathered under one heading and sorted into Constitution, Joint Structure, other corpora, and topic router; frame and Chapter Two basis lines gathered under Constitutional basis), the §6 mandatory read-with list grouped by corpus, and spacing fixed in two code references. The definition widgets are left as flat rows.
