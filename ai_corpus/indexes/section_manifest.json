@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:22:30+00:00",
+  "generated_at": "2026-12-14T13:25:53+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -581,13 +581,13 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 342,
+      "total_lines": 349,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":342,"anchor":"#chapter-seven-independent-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":60,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":61,"line_end":88,"anchor":"#2-why-independent-bodies-exist"},
-        {"header":"3. What Makes a Body Independent","level":3,"line_start":89,"line_end":227,"anchor":"#3-what-makes-a-body-independent"},
-        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":228,"line_end":342,"anchor":"#4-the-bodies-this-constitution-creates"}
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":349,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":47,"line_end":61,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Independent Bodies Exist","level":3,"line_start":62,"line_end":89,"anchor":"#2-why-independent-bodies-exist"},
+        {"header":"3. What Makes a Body Independent","level":3,"line_start":90,"line_end":228,"anchor":"#3-what-makes-a-body-independent"},
+        {"header":"4. The Bodies This Constitution Creates","level":3,"line_start":229,"line_end":349,"anchor":"#4-the-bodies-this-constitution-creates"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
@@ -811,23 +811,27 @@
       ]
     },
     "core_18.000_assemblies.md": {
-      "total_lines": 274,
+      "total_lines": 327,
       "sections": [
-        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":274,"anchor":"#chapter-twenty-three-assemblies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":38,"line_end":57,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Assemblies Exist","level":3,"line_start":58,"line_end":81,"anchor":"#2-why-assemblies-exist"},
-        {"header":"3. What Assemblies Decide","level":3,"line_start":82,"line_end":101,"anchor":"#3-what-assemblies-decide"},
-        {"header":"4. Dividing Work Between Tiers","level":3,"line_start":102,"line_end":114,"anchor":"#4-dividing-work-between-tiers"},
-        {"header":"5. How Assemblies Decide","level":3,"line_start":115,"line_end":133,"anchor":"#5-how-assemblies-decide"},
-        {"header":"6. Executives","level":3,"line_start":134,"line_end":146,"anchor":"#6-executives"},
-        {"header":"7. Community Referendums","level":3,"line_start":147,"line_end":160,"anchor":"#7-community-referendums"},
-        {"header":"8. Emergencies","level":3,"line_start":161,"line_end":208,"anchor":"#8-emergencies"},
-        {"header":"9. Limits on Every Assembly","level":3,"line_start":209,"line_end":220,"anchor":"#9-limits-on-every-assembly"},
-        {"header":"10. Members' Pay","level":3,"line_start":221,"line_end":274,"anchor":"#10-members-pay"},
-        {"header":"10.1 The Three Parts","level":4,"line_start":232,"line_end":242,"anchor":"#101-the-three-parts"},
-        {"header":"10.2 The Bond Part","level":4,"line_start":243,"line_end":253,"anchor":"#102-the-bond-part"},
-        {"header":"10.3 The Outcome Part","level":4,"line_start":254,"line_end":261,"anchor":"#103-the-outcome-part"},
-        {"header":"10.4 Balancing the Stake","level":4,"line_start":262,"line_end":274,"anchor":"#104-balancing-the-stake"}
+        {"header":"CHAPTER EIGHTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":327,"anchor":"#chapter-twenty-three-assemblies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":60,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Assemblies Exist","level":3,"line_start":61,"line_end":84,"anchor":"#2-why-assemblies-exist"},
+        {"header":"3. What Assemblies Decide","level":3,"line_start":85,"line_end":104,"anchor":"#3-what-assemblies-decide"},
+        {"header":"4. Dividing Work Between Tiers","level":3,"line_start":105,"line_end":117,"anchor":"#4-dividing-work-between-tiers"},
+        {"header":"5. How Assemblies Decide","level":3,"line_start":118,"line_end":137,"anchor":"#5-how-assemblies-decide"},
+        {"header":"6. Executives","level":3,"line_start":138,"line_end":150,"anchor":"#6-executives"},
+        {"header":"7. Community Referendums","level":3,"line_start":151,"line_end":164,"anchor":"#7-community-referendums"},
+        {"header":"8. Emergencies","level":3,"line_start":165,"line_end":212,"anchor":"#8-emergencies"},
+        {"header":"9. Limits on Every Assembly","level":3,"line_start":213,"line_end":224,"anchor":"#9-limits-on-every-assembly"},
+        {"header":"10. Members' Pay","level":3,"line_start":225,"line_end":274,"anchor":"#10-members-pay"},
+        {"header":"10.1 The Three Parts","level":4,"line_start":236,"line_end":246,"anchor":"#101-the-three-parts"},
+        {"header":"10.2 The Bond Part","level":4,"line_start":247,"line_end":257,"anchor":"#102-the-bond-part"},
+        {"header":"10.3 The Outcome Part","level":4,"line_start":258,"line_end":265,"anchor":"#103-the-outcome-part"},
+        {"header":"10.4 Balancing the Stake","level":4,"line_start":266,"line_end":274,"anchor":"#104-balancing-the-stake"},
+        {"header":"11. Foreign Affairs, Treaties, and Diplomatic Service","level":3,"line_start":275,"line_end":327,"anchor":"#11-foreign-affairs-treaties-and-diplomatic-service"},
+        {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":293,"line_end":304,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
+        {"header":"11.2 Treaties and International Agreements","level":4,"line_start":305,"line_end":315,"anchor":"#112-treaties-and-international-agreements"},
+        {"header":"11.3 Consular Protection Abroad","level":4,"line_start":316,"line_end":327,"anchor":"#113-consular-protection-abroad"}
       ]
     },
     "core_19.000_enforcement.md": {
@@ -1952,6 +1956,21 @@
         {"header":"7. Limits on Its Power","level":3,"line_start":207,"line_end":228,"anchor":"#7-limits-on-its-power"},
         {"header":"8. Working with Other Bodies","level":3,"line_start":229,"line_end":250,"anchor":"#8-working-with-other-bodies"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":251,"line_end":275,"anchor":"#9-records-audit-and-challenge"}
+      ]
+    },
+    "subcore_07.150_public_consular_and_treaty_office.md": {
+      "total_lines": 246,
+      "sections": [
+        {"header":"SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE","level":1,"line_start":2,"line_end":246,"anchor":"#subcore-7-o-public-consular-and-treaty-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":64,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Consular and Treaty Office Exists","level":3,"line_start":65,"line_end":94,"anchor":"#2-why-the-public-consular-and-treaty-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":95,"line_end":115,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Consular Protection and Travel Credentials","level":3,"line_start":116,"line_end":137,"anchor":"#4-consular-protection-and-travel-credentials"},
+        {"header":"5. Public Treaty and External-Obligations Register","level":3,"line_start":138,"line_end":159,"anchor":"#5-public-treaty-and-external-obligations-register"},
+        {"header":"6. Compliance Reporting and Cross-Adopter Liaison","level":3,"line_start":160,"line_end":179,"anchor":"#6-compliance-reporting-and-cross-adopter-liaison"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":180,"line_end":199,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with Other Bodies","level":3,"line_start":200,"line_end":221,"anchor":"#8-working-with-other-bodies"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":222,"line_end":246,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {
