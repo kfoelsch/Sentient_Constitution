@@ -56,13 +56,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="continuity-semi-independent-terms-part-two"></a>
 ### Continuity: Semi-Independent Terms — Part 2
 
+<a id="ecological-footprint-semi-independent"></a>
+<a id="ecological-integrity-footprint-and-sustainability-semi-independent"></a>
 #### Ecological Integrity, Footprint, and Sustainability
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where ecological integrity, recovery capacity, footprint, sustainability, or intergenerational responsibility is material.
 - **Scope:** where joint invocation is met, environmental stewardship and intergenerational duty.
-- **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*), [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*), and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*), [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*), [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*), and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 
 **Topic group members.** This group comprises:
 - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) — the condition and resilience of natural systems required for sentient survival;
@@ -84,7 +86,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Downstream: Principles: [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) and [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), where ecological bounds, cumulative effects, and long-horizon materiality shape evaluation.
 - Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
-- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
@@ -170,7 +172,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Owner floor: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
-- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
@@ -265,7 +267,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-B §6.1](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) (S8-B §6.1) (*system alignment certification footprint evaluation*).
 - Owner floors: [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) and [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*).
 - Read with: the
-  - [Ecological Integrity, Footprint, and Sustainability cluster](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent),
+  - [Ecological Integrity, Footprint, and Sustainability cluster](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent),
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
@@ -334,7 +336,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) / I-B ecological disciplines.
-- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
@@ -410,7 +412,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) ecological-preconditions discipline where decisions allocate foreseeable burdens across time.
-- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),

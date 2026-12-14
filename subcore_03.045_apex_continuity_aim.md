@@ -122,7 +122,7 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 - **Sustainability:**
   - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
   - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
-  - [*Ecological Integrity, Footprint, and Sustainability*](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent)
+  - [*Ecological Integrity, Footprint, and Sustainability*](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent)
 - **Ecological wellbeing:**
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)

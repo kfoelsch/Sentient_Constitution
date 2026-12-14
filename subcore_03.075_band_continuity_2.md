@@ -768,7 +768,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Principles: [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (ecological bounds and **Environmental Preconditions** / **Ecological Integrity** in the productive-capacity discipline); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (cumulative / long-horizon ecological effects).
 - Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
-- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_2.md#ecological-footprint-semi-independent).
+- Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity_3.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster), where survival-floor routing materially applies.
 
 </details>
@@ -1501,10 +1501,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - retrospective-review obligations.
 
 ---
-
-<a id="ecological-footprint-semi-independent"></a>
-<a id="ecological-integrity-footprint-and-sustainability-semi-independent"></a>
-
 
 **Previous file:** [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md)
 
