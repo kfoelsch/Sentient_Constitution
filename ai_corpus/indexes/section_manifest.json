@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T04:57:28+00:00",
+  "generated_at": "2026-12-14T05:00:49+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2137,20 +2137,20 @@
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
-      "total_lines": 398,
+      "total_lines": 429,
       "sections": [
-        {"header":"SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION","level":1,"line_start":1,"line_end":398,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":64,"line_end":112,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Institutional Alignment Certification Exists","level":3,"line_start":113,"line_end":231,"anchor":"#2-why-institutional-alignment-certification-exists"},
-        {"header":"2.1 Who Is Certified","level":4,"line_start":170,"line_end":191,"anchor":"#21-who-is-certified"},
-        {"header":"2.2 No Permission and No Gate on Forming or Running","level":4,"line_start":192,"line_end":213,"anchor":"#22-no-permission-and-no-gate-on-forming-or-running"},
-        {"header":"2.3 Window for the First Certification","level":4,"line_start":214,"line_end":231,"anchor":"#23-window-for-the-first-certification"},
-        {"header":"3. Institution Class Evaluation","level":3,"line_start":232,"line_end":281,"anchor":"#3-institution-class-evaluation"},
-        {"header":"3.1 Institution Class","level":4,"line_start":257,"line_end":269,"anchor":"#31-institution-class"},
-        {"header":"3.2 Scaling by Class","level":4,"line_start":270,"line_end":281,"anchor":"#32-scaling-by-class"},
-        {"header":"4. Whole-Institution Certification Evaluation","level":3,"line_start":282,"line_end":326,"anchor":"#4-whole-institution-certification-evaluation"},
-        {"header":"5. Evaluations Where Implicated","level":3,"line_start":327,"line_end":368,"anchor":"#5-evaluations-where-implicated"},
-        {"header":"6. Rights-Floor and Domain Evaluations","level":3,"line_start":369,"line_end":398,"anchor":"#6-rights-floor-and-domain-evaluations"}
+        {"header":"SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION","level":1,"line_start":1,"line_end":429,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":67,"line_end":124,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Institutional Alignment Certification Exists","level":3,"line_start":125,"line_end":260,"anchor":"#2-why-institutional-alignment-certification-exists"},
+        {"header":"2.1 Who Is Certified","level":4,"line_start":192,"line_end":217,"anchor":"#21-who-is-certified"},
+        {"header":"2.2 No Permission and No Gate on Forming or Running","level":4,"line_start":218,"line_end":242,"anchor":"#22-no-permission-and-no-gate-on-forming-or-running"},
+        {"header":"2.3 Window for the First Certification","level":4,"line_start":243,"line_end":260,"anchor":"#23-window-for-the-first-certification"},
+        {"header":"3. Institution Class Evaluation","level":3,"line_start":261,"line_end":310,"anchor":"#3-institution-class-evaluation"},
+        {"header":"3.1 Institution Class","level":4,"line_start":286,"line_end":298,"anchor":"#31-institution-class"},
+        {"header":"3.2 Scaling by Class","level":4,"line_start":299,"line_end":310,"anchor":"#32-scaling-by-class"},
+        {"header":"4. Whole-Institution Certification Evaluation","level":3,"line_start":311,"line_end":357,"anchor":"#4-whole-institution-certification-evaluation"},
+        {"header":"5. Evaluations Where Implicated","level":3,"line_start":358,"line_end":399,"anchor":"#5-evaluations-where-implicated"},
+        {"header":"6. Rights-Floor and Domain Evaluations","level":3,"line_start":400,"line_end":429,"anchor":"#6-rights-floor-and-domain-evaluations"}
       ]
     },
     "subcore_09.030_institutional_certification_seats_sequence_readiness.md": {

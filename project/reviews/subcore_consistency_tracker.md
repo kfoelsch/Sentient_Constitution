@@ -74,7 +74,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 36 | 8-E | [subcore_08.050_system_certification_record_contents.md](../../subcore_08.050_system_certification_record_contents.md) | Done |  |
 | 37 | 8-F | [subcore_08.060_system_alignment_certification_records_recertification.md](../../subcore_08.060_system_alignment_certification_records_recertification.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
 | 38 | 9-A | [subcore_09.010_institution_class_evaluation_items.md](../../subcore_09.010_institution_class_evaluation_items.md) | Done |  |
-| 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Not checked | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
+| 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Done | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
 | 40 | 9-C | [subcore_09.030_institutional_certification_seats_sequence_readiness.md](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | Not checked |  |
 | 41 | 9-D | [subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | Not checked | Compare with twin 8-D; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Not checked |  |
