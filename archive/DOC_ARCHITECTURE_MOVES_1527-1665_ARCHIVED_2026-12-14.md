@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1664
+# Archived doc_architecture move history: moves 1527–1665
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -338,3 +338,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and sixty-third move (Subcore 3-L3 Ecological Footprint Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as cluster and ecological conditions, environmental and intergenerational context, and evidence and evaluation. The focused long-list count fell from 66 to 65; 25 inline-list flags remain. No owner floor or scope changed.
 
 **One thousand six hundred and sixty-fourth move (Subcore 3-L3 Sustainability Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as ecological foundations and continuity, and capacity and stewardship. The focused long-list count fell from 65 to 64; 25 inline-list flags remain. No owner floor or scope changed.
+
+**One thousand six hundred and sixty-fifth move (Correction and Notification Urgency moved to the subcore; custodian decision; 2026-12-14; committed).** The custodian chose to move the CU and NU urgency clocks out of the joint-structure corpus. Two Chapter Three definitions are added in [subcore_03.075_band_continuity.md](../subcore_03.075_band_continuity.md): [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency) (CU-1 to CU-4, their tier columns, the containment and correction windows, and the Emergency setting for CU-1) and [Notification Urgency](../subcore_03.075_band_continuity.md#notification-urgency) (NU-1 to NU-4, their tier columns, the notice window, the NU-1 declaration window, and the Type N floor). Both are listed in the [Chapter Three directory](../core_03.000_definitions_home.md). [CJS-3.125](../corpus_joint_structure/cjs_03.125_accountability_operations.md) and [CJS-3.110](../corpus_joint_structure/cjs_03.110_oversight_operations.md) keep their working terms and point to the definitions, and Article III-F and Subcore 8-B now link to them. No clock changed. Cleanup alongside: 21 labels that cited Chapter Seventeen as "(22.000" now read "(17.000".

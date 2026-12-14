@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:14:50+00:00",
+  "generated_at": "2026-12-14T15:17:54+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3543,13 +3543,13 @@
       ]
     },
     "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md": {
-      "total_lines": 140,
+      "total_lines": 137,
       "sections": [
-        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":140,"anchor":null},
-        {"header":"CI-6.210 §1: Shared Anti-Capture Floors","level":2,"line_start":79,"line_end":91,"anchor":null},
-        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":92,"line_end":122,"anchor":null},
-        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":123,"line_end":129,"anchor":null},
-        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":130,"line_end":140,"anchor":null}
+        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":137,"anchor":null},
+        {"header":"CI-6.210 §1: Shared Anti-Capture Floors","level":2,"line_start":77,"line_end":89,"anchor":null},
+        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":90,"line_end":120,"anchor":null},
+        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":121,"line_end":126,"anchor":null},
+        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":127,"line_end":137,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md": {
