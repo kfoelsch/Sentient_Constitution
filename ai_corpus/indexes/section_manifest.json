@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T10:46:58+00:00",
+  "generated_at": "2026-12-14T11:23:17+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2790,64 +2790,64 @@
       ]
     },
     "corpus_systems.md": {
-      "total_lines": 102,
+      "total_lines": 104,
       "sections": [
-        {"header":"Systems and Data","level":1,"line_start":1,"line_end":102,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":56,"anchor":null},
-        {"header":"Systems Index","level":2,"line_start":57,"line_end":102,"anchor":null},
-        {"header":"Registry","level":3,"line_start":59,"line_end":64,"anchor":null},
-        {"header":"Boundary","level":3,"line_start":65,"line_end":70,"anchor":null},
-        {"header":"Taxonomy","level":3,"line_start":71,"line_end":80,"anchor":null},
-        {"header":"Engineering Protocols","level":3,"line_start":81,"line_end":102,"anchor":null}
+        {"header":"Systems and Data","level":1,"line_start":1,"line_end":104,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":58,"anchor":null},
+        {"header":"Systems Index","level":2,"line_start":59,"line_end":104,"anchor":null},
+        {"header":"Registry","level":3,"line_start":61,"line_end":66,"anchor":null},
+        {"header":"Boundary","level":3,"line_start":67,"line_end":72,"anchor":null},
+        {"header":"Taxonomy","level":3,"line_start":73,"line_end":82,"anchor":null},
+        {"header":"Engineering Protocols","level":3,"line_start":83,"line_end":104,"anchor":null}
       ]
     },
     "corpus_institutions.md": {
-      "total_lines": 151,
+      "total_lines": 156,
       "sections": [
-        {"header":"Institutions","level":1,"line_start":1,"line_end":151,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":57,"anchor":null},
-        {"header":"Institutions Index","level":2,"line_start":58,"line_end":151,"anchor":null},
-        {"header":"Registry","level":3,"line_start":60,"line_end":65,"anchor":null},
-        {"header":"Boundary","level":3,"line_start":66,"line_end":72,"anchor":null},
-        {"header":"Formation and Custody","level":3,"line_start":73,"line_end":79,"anchor":null},
-        {"header":"Integrity and Procedure","level":3,"line_start":80,"line_end":86,"anchor":null},
-        {"header":"Oversight and Participation","level":3,"line_start":87,"line_end":94,"anchor":null},
-        {"header":"Resources and Coordination","level":3,"line_start":95,"line_end":102,"anchor":null},
-        {"header":"Failure and Adoption Transition","level":3,"line_start":103,"line_end":110,"anchor":null},
-        {"header":"Domain Interfaces — Care and Sentients","level":3,"line_start":111,"line_end":119,"anchor":null},
-        {"header":"Domain Interfaces — Markets, Commons, and Place","level":3,"line_start":120,"line_end":129,"anchor":null},
-        {"header":"Domain Interfaces — Knowledge","level":3,"line_start":130,"line_end":136,"anchor":null},
-        {"header":"Registry and Remedy","level":3,"line_start":137,"line_end":151,"anchor":null}
+        {"header":"Institutions","level":1,"line_start":1,"line_end":156,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":62,"anchor":null},
+        {"header":"Institutions Index","level":2,"line_start":63,"line_end":156,"anchor":null},
+        {"header":"Registry","level":3,"line_start":65,"line_end":70,"anchor":null},
+        {"header":"Boundary","level":3,"line_start":71,"line_end":77,"anchor":null},
+        {"header":"Formation and Custody","level":3,"line_start":78,"line_end":84,"anchor":null},
+        {"header":"Integrity and Procedure","level":3,"line_start":85,"line_end":91,"anchor":null},
+        {"header":"Oversight and Participation","level":3,"line_start":92,"line_end":99,"anchor":null},
+        {"header":"Resources and Coordination","level":3,"line_start":100,"line_end":107,"anchor":null},
+        {"header":"Failure and Adoption Transition","level":3,"line_start":108,"line_end":115,"anchor":null},
+        {"header":"Domain Interfaces — Care and Sentients","level":3,"line_start":116,"line_end":124,"anchor":null},
+        {"header":"Domain Interfaces — Markets, Commons, and Place","level":3,"line_start":125,"line_end":134,"anchor":null},
+        {"header":"Domain Interfaces — Knowledge","level":3,"line_start":135,"line_end":141,"anchor":null},
+        {"header":"Registry and Remedy","level":3,"line_start":142,"line_end":156,"anchor":null}
       ]
     },
     "corpus_forum.md": {
-      "total_lines": 114,
+      "total_lines": 116,
       "sections": [
-        {"header":"Forums","level":1,"line_start":1,"line_end":114,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":56,"anchor":null},
-        {"header":"Forums Index","level":2,"line_start":57,"line_end":114,"anchor":null},
-        {"header":"Registry","level":3,"line_start":59,"line_end":64,"anchor":null},
-        {"header":"Boundary","level":3,"line_start":65,"line_end":71,"anchor":null},
-        {"header":"Constitution and Panels","level":3,"line_start":72,"line_end":78,"anchor":null},
-        {"header":"Process","level":3,"line_start":79,"line_end":86,"anchor":null},
-        {"header":"Specialist Support","level":3,"line_start":87,"line_end":94,"anchor":null},
-        {"header":"Continuity under Stress","level":3,"line_start":95,"line_end":114,"anchor":null}
+        {"header":"Forums","level":1,"line_start":1,"line_end":116,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":58,"anchor":null},
+        {"header":"Forums Index","level":2,"line_start":59,"line_end":116,"anchor":null},
+        {"header":"Registry","level":3,"line_start":61,"line_end":66,"anchor":null},
+        {"header":"Boundary","level":3,"line_start":67,"line_end":73,"anchor":null},
+        {"header":"Constitution and Panels","level":3,"line_start":74,"line_end":80,"anchor":null},
+        {"header":"Process","level":3,"line_start":81,"line_end":88,"anchor":null},
+        {"header":"Specialist Support","level":3,"line_start":89,"line_end":96,"anchor":null},
+        {"header":"Continuity under Stress","level":3,"line_start":97,"line_end":116,"anchor":null}
       ]
     },
     "corpus_joint_structure.md": {
-      "total_lines": 128,
+      "total_lines": 133,
       "sections": [
-        {"header":"Joint Structure","level":1,"line_start":1,"line_end":128,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":63,"anchor":null},
-        {"header":"Joint Structure Index","level":2,"line_start":64,"line_end":128,"anchor":null},
-        {"header":"Reader Guide (Non-Operative)","level":3,"line_start":66,"line_end":71,"anchor":null},
-        {"header":"Registry","level":3,"line_start":72,"line_end":77,"anchor":null},
-        {"header":"Scope and Contract","level":3,"line_start":78,"line_end":83,"anchor":null},
-        {"header":"Drafting Contracts","level":3,"line_start":84,"line_end":89,"anchor":null},
-        {"header":"oDef Parse Mechanics","level":3,"line_start":90,"line_end":95,"anchor":null},
-        {"header":"Interlocks","level":3,"line_start":96,"line_end":102,"anchor":null},
-        {"header":"Worked Examples","level":3,"line_start":103,"line_end":108,"anchor":null},
-        {"header":"oDef Library (CJS-3.105–CJS-3.135)","level":3,"line_start":109,"line_end":128,"anchor":null}
+        {"header":"Joint Structure","level":1,"line_start":1,"line_end":133,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":68,"anchor":null},
+        {"header":"Joint Structure Index","level":2,"line_start":69,"line_end":133,"anchor":null},
+        {"header":"Reader Guide (Non-Operative)","level":3,"line_start":71,"line_end":76,"anchor":null},
+        {"header":"Registry","level":3,"line_start":77,"line_end":82,"anchor":null},
+        {"header":"Scope and Contract","level":3,"line_start":83,"line_end":88,"anchor":null},
+        {"header":"Drafting Contracts","level":3,"line_start":89,"line_end":94,"anchor":null},
+        {"header":"oDef Parse Mechanics","level":3,"line_start":95,"line_end":100,"anchor":null},
+        {"header":"Interlocks","level":3,"line_start":101,"line_end":107,"anchor":null},
+        {"header":"Worked Examples","level":3,"line_start":108,"line_end":113,"anchor":null},
+        {"header":"oDef Library (CJS-3.105–CJS-3.135)","level":3,"line_start":114,"line_end":133,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md": {
@@ -3053,17 +3053,17 @@
       ]
     },
     "corpus_joint_structure/cjs_reader_guide.md": {
-      "total_lines": 119,
+      "total_lines": 120,
       "sections": [
-        {"header":"Joint-Structure Reader Guide","level":1,"line_start":1,"line_end":119,"anchor":null},
+        {"header":"Joint-Structure Reader Guide","level":1,"line_start":1,"line_end":120,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":15,"line_end":22,"anchor":null},
         {"header":"Where to Start","level":2,"line_start":23,"line_end":32,"anchor":null},
         {"header":"The Four Implementation Layers","level":2,"line_start":33,"line_end":45,"anchor":null},
         {"header":"How Labels Work","level":2,"line_start":46,"line_end":78,"anchor":null},
         {"header":"When More Than One Layer Applies","level":2,"line_start":79,"line_end":83,"anchor":null},
         {"header":"How to Read an oDef Entry","level":2,"line_start":84,"line_end":95,"anchor":null},
-        {"header":"Map of CJS Files","level":2,"line_start":96,"line_end":110,"anchor":null},
-        {"header":"Editors and Auditors","level":2,"line_start":111,"line_end":119,"anchor":null}
+        {"header":"Map of CJS Files","level":2,"line_start":96,"line_end":111,"anchor":null},
+        {"header":"Editors and Auditors","level":2,"line_start":112,"line_end":120,"anchor":null}
       ]
     },
     "corpus_systems/cs_00.305_registry_and_reading_rules.md": {

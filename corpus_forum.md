@@ -8,12 +8,14 @@ This page is the non-operative navigation home for the Forums layer. The substan
 
 **Scope:**
 
-- How lawful forums are structured and how panels are formed, disclosed, and kept independent
-- How matters route, transfer, receive questions for ruling and representative treatment, appeal, and exhaust review pathways
-- How integrity, anti-capture, and anti-self-judging rules protect fair hearing while a matter is live
-- How forensic support, investigation interfaces, and specialist chambers assist without capturing the forum
-- How performance, accessibility, records, staffing, continuity, fallback, and emergency adjudication keep hearings usable under stress
-- Section families **CF-0.410** (*Scope, authority, and boundary rules*) and **CF-16.405** (*Forum formation, forum-structure mapping, and chamber structure*)–**CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*) carry the detail (**CF-2** (*reserved family ID*) is unused — routing lives in the registry annex). Expand **Forums index** below when you need a specific file.
+- **Structure and routing:**
+  - How lawful forums are structured and how panels are formed, disclosed, and kept independent
+  - How matters route, transfer, receive questions for ruling and representative treatment, appeal, and exhaust review pathways
+  - How integrity, anti-capture, and anti-self-judging rules protect fair hearing while a matter is live
+- **Support, stress, and section families:**
+  - How forensic support, investigation interfaces, and specialist chambers assist without capturing the forum
+  - How performance, accessibility, records, staffing, continuity, fallback, and emergency adjudication keep hearings usable under stress
+  - Section families **CF-0.410** (*Scope, authority, and boundary rules*) and **CF-16.405** (*Forum formation, forum-structure mapping, and chamber structure*)–**CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*) carry the detail (**CF-2** (*reserved family ID*) is unused — routing lives in the registry annex). Expand **Forums index** below when you need a specific file.
 
 **Does not:**
 

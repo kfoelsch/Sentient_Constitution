@@ -8,12 +8,14 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 
 **Scope:**
 
-- How systems are classified by impact and stewardship duty, and what stronger classes must do
-- How systems and data are typed and handled when they affect sentients, dependencies, or the info-sphere
-- How design, testing, deployment, and ongoing operation stay auditable, challengeable, and aligned with the Constitution
-- How complexity and funding are stewarded in ordinary operation without rewriting Rights Floors
-- How Adoption Transition, attack/subversion, and partition or continuity failures are governed when ordinary operation is not enough
-- The Systems index below lists the authoritative files for data handling, system classification, stewardship, and engineering protocols
+- **Classes, types, and operation:**
+  - How systems are classified by impact and stewardship duty, and what stronger classes must do
+  - How systems and data are typed and handled when they affect sentients, dependencies, or the info-sphere
+  - How design, testing, deployment, and ongoing operation stay auditable, challengeable, and aligned with the Constitution
+- **Stewardship, transition, and the index:**
+  - How complexity and funding are stewarded in ordinary operation without rewriting Rights Floors
+  - How Adoption Transition, attack/subversion, and partition or continuity failures are governed when ordinary operation is not enough
+  - The Systems index below lists the authoritative files for data handling, system classification, stewardship, and engineering protocols
 
 **Does not:**
 

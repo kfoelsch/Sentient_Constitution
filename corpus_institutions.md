@@ -8,12 +8,14 @@ This page is the non-operative navigation home for the Institutions layer. The s
 
 **Scope:**
 
-- How institutional bodies are formed, authorized, staffed, and kept within constitutional limits
-- How conflict, procedure, oversight, transparency, and participation duties scale with material impact once a body is operating
-- How revenue, resources, and incentives are stewarded without capture or silent exclusion
-- How institutional rules land in domain interfaces (care, health, markets, commons, place, science, and related)
-- How institutions coordinate, fail, correct, dissolve, or go through the Adoption Transition — and how remedy capacity is kept real
-- The Institutions index below lists the authoritative files; **CI-2** (*reserved family ID*) remains retired, and its domain routing lives in the registry annex.
+- **Formation and operation:**
+  - How institutional bodies are formed, authorized, staffed, and kept within constitutional limits
+  - How conflict, procedure, oversight, transparency, and participation duties scale with material impact once a body is operating
+  - How revenue, resources, and incentives are stewarded without capture or silent exclusion
+- **Domains, change, and the index:**
+  - How institutional rules land in domain interfaces (care, health, markets, commons, place, science, and related)
+  - How institutions coordinate, fail, correct, dissolve, or go through the Adoption Transition — and how remedy capacity is kept real
+  - The Institutions index below lists the authoritative files; **CI-2** (*reserved family ID*) remains retired, and its domain routing lives in the registry annex.
 
 **Does not:**
 
@@ -23,11 +25,14 @@ This page is the non-operative navigation home for the Institutions layer. The s
 
 **Implements from the core files:**
 
-- [Chapter Two](core_02.000_values_principles.md) principles ([Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), aims, material stake) scaled into institutional duties
-- [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
-- [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes where institutions must deliver accessible challenge and service pathways, remedy, care, health, and related floors
-- [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) where **CI-19.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
-- [Chapter Twenty](core_20.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
+- **Principles and definitions:**
+  - [Chapter Two](core_02.000_values_principles.md) principles ([Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), aims, material stake) scaled into institutional duties
+  - [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
+- **Rights and remedy:**
+  - [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes where institutions must deliver accessible challenge and service pathways, remedy, care, health, and related floors
+  - [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*Enforcement Realism and Remedy Systems*) where **CI-19.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
+- **Governance:**
+  - [Chapter Twenty](core_20.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
 
 **Siblings:**
 
