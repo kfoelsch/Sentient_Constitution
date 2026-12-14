@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1685
+# Archived doc_architecture move history: moves 1527–1686
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -380,3 +380,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and eighty-fourth move (CS-4.335 consistency check; cleanup only; 2026-12-14; committed).** [CS-4.335](../corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) (*Resource Allocation and Funding Stewardship*) was compared with Articles I-B, V-A, V-B, XIV, XVII, XVIII-A, XXI-A, XXIX-A, and XXXII, Chapter Seventeen §5, Subcores 4-A, 8-A, and 8-B, and the joint-structure clusters. The reauthorization clock matches the class-to-tier rule in Chapter Four. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: two long lists grouped.
 
 **One thousand six hundred and eighty-fifth move (CS-4.340 consistency check; cleanup only; 2026-12-14; committed).** [CS-4.340](../corpus_systems/cs_04.340_system_requirements.md) (*System Requirements*) was compared with Articles XVII-A and XVII-B, Subcores 4-A, 8-A, 8-F, and 10-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: two in-file section links given their file ID; the Subcore 10-B §4.2 link given its title; and the "What this file does not own" list grouped.
+
+**One thousand six hundred and eighty-sixth move (CS-4.345 consistency check; cleanup only; 2026-12-14; committed).** [CS-4.345](../corpus_systems/cs_04.345_design_testing_verification_deployment.md) (*System Lifecycle*) was compared with Articles XVII-F, XIX, XXIII, XXIX, and XXX, Chapters Eight, Sixteen, Seventeen, and Twenty, Subcores 3-C, 4-A, 8-A, 8-B, 8-D, and 8-F, and the other corpora. The step-up clock matches the class-to-tier rule in Chapter Four. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: a stale "Chapters Eight through Ten" for certification mechanics now reads Chapter Eight with Subcores 8-A to 8-F; and a bare file name for Chapter Sixteen replaced with a link.
