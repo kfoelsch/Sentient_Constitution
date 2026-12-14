@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:29:48+00:00",
+  "generated_at": "2026-12-14T13:34:17+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3181,29 +3181,29 @@
       ]
     },
     "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md": {
-      "total_lines": 419,
+      "total_lines": 423,
       "sections": [
-        {"header":"CS-4.335: Resource Allocation and Funding Stewardship","level":1,"line_start":1,"line_end":419,"anchor":null},
-        {"header":"CS-4.335 §2 Principles of Funding","level":2,"line_start":58,"line_end":73,"anchor":"#cs-4335-1-purpose-role-and-scope"},
-        {"header":"CS-4.335 §3 Cross-System Resource Flows and Dependencies","level":2,"line_start":74,"line_end":104,"anchor":null},
-        {"header":"CS-4.335 §4 Dependent Systems Map","level":2,"line_start":105,"line_end":124,"anchor":null},
-        {"header":"CS-4.335 §5 Transparency of Resource Flows","level":2,"line_start":125,"line_end":139,"anchor":null},
-        {"header":"CS-4.335 §6 Prevention of Funding-Based Capture","level":2,"line_start":140,"line_end":156,"anchor":null},
-        {"header":"CS-4.335 §7 Required Allocation Categories","level":2,"line_start":157,"line_end":177,"anchor":null},
-        {"header":"CS-4.335 §8 Bounded Builder Returns","level":2,"line_start":178,"line_end":200,"anchor":null},
-        {"header":"CS-4.335 §9 Stability of Funding Agreements","level":2,"line_start":201,"line_end":221,"anchor":null},
-        {"header":"CS-4.335 §10 Evolution of Funding Models","level":2,"line_start":222,"line_end":254,"anchor":null},
-        {"header":"CS-4.335 §11 Default Funding Allocation Models","level":2,"line_start":255,"line_end":275,"anchor":null},
-        {"header":"CS-4.335 §12 Reference Allocation Guidance","level":2,"line_start":276,"line_end":294,"anchor":null},
-        {"header":"CS-4.335 §13 Substrate System Funding","level":2,"line_start":295,"line_end":311,"anchor":null},
-        {"header":"CS-4.335 §14 Non-Substrate Systems","level":2,"line_start":312,"line_end":324,"anchor":null},
-        {"header":"CS-4.335 §15 Stakeholder System Participation in Funding","level":2,"line_start":325,"line_end":339,"anchor":null},
-        {"header":"CS-4.335 §16 Trigger Definitions","level":2,"line_start":340,"line_end":346,"anchor":null},
-        {"header":"CS-4.335 §17 Triggering Review and Challenge","level":2,"line_start":347,"line_end":370,"anchor":null},
-        {"header":"CS-4.335 §18 Due Process in Funding Changes","level":2,"line_start":371,"line_end":384,"anchor":null},
-        {"header":"CS-4.335 §19 Steward, Operator, and Governance Remuneration (Incentive Governance)","level":2,"line_start":385,"line_end":393,"anchor":null},
-        {"header":"CS-4.335 §20 Conflict-Free Remuneration Processes","level":2,"line_start":394,"line_end":408,"anchor":null},
-        {"header":"CS-4.335 §21 Observability of Alignment","level":2,"line_start":409,"line_end":419,"anchor":null}
+        {"header":"CS-4.335: Resource Allocation and Funding Stewardship","level":1,"line_start":1,"line_end":423,"anchor":null},
+        {"header":"CS-4.335 §2 Principles of Funding","level":2,"line_start":58,"line_end":75,"anchor":"#cs-4335-1-purpose-role-and-scope"},
+        {"header":"CS-4.335 §3 Cross-System Resource Flows and Dependencies","level":2,"line_start":76,"line_end":106,"anchor":null},
+        {"header":"CS-4.335 §4 Dependent Systems Map","level":2,"line_start":107,"line_end":126,"anchor":null},
+        {"header":"CS-4.335 §5 Transparency of Resource Flows","level":2,"line_start":127,"line_end":141,"anchor":null},
+        {"header":"CS-4.335 §6 Prevention of Funding-Based Capture","level":2,"line_start":142,"line_end":158,"anchor":null},
+        {"header":"CS-4.335 §7 Required Allocation Categories","level":2,"line_start":159,"line_end":179,"anchor":null},
+        {"header":"CS-4.335 §8 Bounded Builder Returns","level":2,"line_start":180,"line_end":202,"anchor":null},
+        {"header":"CS-4.335 §9 Stability of Funding Agreements","level":2,"line_start":203,"line_end":223,"anchor":null},
+        {"header":"CS-4.335 §10 Evolution of Funding Models","level":2,"line_start":224,"line_end":256,"anchor":null},
+        {"header":"CS-4.335 §11 Default Funding Allocation Models","level":2,"line_start":257,"line_end":277,"anchor":null},
+        {"header":"CS-4.335 §12 Reference Allocation Guidance","level":2,"line_start":278,"line_end":296,"anchor":null},
+        {"header":"CS-4.335 §13 Substrate System Funding","level":2,"line_start":297,"line_end":313,"anchor":null},
+        {"header":"CS-4.335 §14 Non-Substrate Systems","level":2,"line_start":314,"line_end":326,"anchor":null},
+        {"header":"CS-4.335 §15 Stakeholder System Participation in Funding","level":2,"line_start":327,"line_end":341,"anchor":null},
+        {"header":"CS-4.335 §16 Trigger Definitions","level":2,"line_start":342,"line_end":348,"anchor":null},
+        {"header":"CS-4.335 §17 Triggering Review and Challenge","level":2,"line_start":349,"line_end":372,"anchor":null},
+        {"header":"CS-4.335 §18 Due Process in Funding Changes","level":2,"line_start":373,"line_end":388,"anchor":null},
+        {"header":"CS-4.335 §19 Steward, Operator, and Governance Remuneration (Incentive Governance)","level":2,"line_start":389,"line_end":397,"anchor":null},
+        {"header":"CS-4.335 §20 Conflict-Free Remuneration Processes","level":2,"line_start":398,"line_end":412,"anchor":null},
+        {"header":"CS-4.335 §21 Observability of Alignment","level":2,"line_start":413,"line_end":423,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.340_system_requirements.md": {

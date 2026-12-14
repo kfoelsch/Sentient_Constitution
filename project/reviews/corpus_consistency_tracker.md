@@ -42,7 +42,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 22 | [cs_04.320_justice_safeguards_restitution_rehabilitation.md](../../corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md) | Done |  |
 | 23 | [cs_04.325_adaptive_sustainability_ecosystem_resilience.md](../../corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md) | Done |  |
 | 24 | [cs_04.330_decentralized_continuity_partition_resilience.md](../../corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md) | Done |  |
-| 25 | [cs_04.335_resource_allocation_funding_stewardship.md](../../corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) | Not checked |  |
+| 25 | [cs_04.335_resource_allocation_funding_stewardship.md](../../corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) | Done |  |
 | 26 | [cs_04.340_system_requirements.md](../../corpus_systems/cs_04.340_system_requirements.md) | Not checked |  |
 | 27 | [cs_04.345_design_testing_verification_deployment.md](../../corpus_systems/cs_04.345_design_testing_verification_deployment.md) | Not checked |  |
 | 28 | [cs_04.350_adoption_transition_constitution_migration_governance.md](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md) | Not checked |  |
