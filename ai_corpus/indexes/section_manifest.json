@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T14:47:53+00:00",
+  "generated_at": "2026-12-14T14:53:03+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3465,12 +3465,12 @@
       ]
     },
     "corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md": {
-      "total_lines": 109,
+      "total_lines": 110,
       "sections": [
-        {"header":"CI-4.260: Place-Based Stewardship, Indigenous Continuity, and Consultation Routes","level":1,"line_start":1,"line_end":109,"anchor":null},
+        {"header":"CI-4.260: Place-Based Stewardship, Indigenous Continuity, and Consultation Routes","level":1,"line_start":1,"line_end":110,"anchor":null},
         {"header":"CI-4.260 §1: Purpose, Role, and Scope","level":2,"line_start":45,"line_end":62,"anchor":null},
         {"header":"CI-4.260 §2: Why Place-Based Consultation Matters","level":2,"line_start":63,"line_end":75,"anchor":null},
-        {"header":"CI-4.260 §3: Institutional Interfaces and Local Duties","level":2,"line_start":76,"line_end":109,"anchor":null}
+        {"header":"CI-4.260 §3: Institutional Interfaces and Local Duties","level":2,"line_start":76,"line_end":110,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md": {
