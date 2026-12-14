@@ -2,24 +2,24 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** — certification purpose, the process overview, and the first two phases of the process — **Frame** (system class) and **Evaluate** (whole-system evaluation in three sub-phases: the always-applicable evaluations, including data types and handling, in **§4**; the evaluations that apply where implicated in **§5**; and the Rights-Floor and domain evaluations that apply where triggered in **§6**) — **§1–§6**. The worked **Class A / B / C illustrations** (the system class profiles and the walkthroughs for §4.4, §6.1, §6.2, §6.3, §6.4, §6.5, and §6.6), including each one's **Reading across system classes** paragraph, are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) in the systems family, not in this chapter; each names the Chapter Eight section it illustrates. The binding system-class-scaling and escalation rules those paragraphs illustrate stay in this file: system class scaling, including participation and proportionality, in §3.2; data-handling scaling in §4.4; and the **System class scaling and escalation** paragraph in each of §6.1–§6.6. The three chapters of system alignment certification are listed in the table below.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** — certification purpose, the process overview, and the first two phases of the process — **Frame** (system class) and **Evaluate** (whole-system evaluation in three sub-phases: the always-applicable evaluations, including data types and handling, in **§4**; the evaluations that apply where implicated in **§5**; and the Rights-Floor and domain evaluations that apply where triggered in **§6**) — **§1–§6**. The worked **Class A / B / C illustrations** (the system class profiles and the walkthroughs for §4.4, §6.1, §6.2, §6.3, §6.4, §6.5, and §6.6), including each one's **Reading across system classes** paragraph, are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) in the systems family, not in this chapter; each names the Subcore 8-B section it illustrates. The binding system-class-scaling and escalation rules those paragraphs illustrate stay in this file: system class scaling, including participation and proportionality, in §3.2; data-handling scaling in §4.4; and the **System class scaling and escalation** paragraph in each of §6.1–§6.6. The three chapters of system alignment certification are listed in the table below.
 >
-> **System alignment certification across three chapters.** System alignment certification is stated in Chapter Eight, each with its own §1 Purpose, Role, and Scope. Chapter Eight, this file, opens the sequence; there is no separate index file. The worked illustrations are not part of these chapters; they are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*).
+> **System alignment certification across three chapters.** System alignment certification is stated in Chapter Eight and its attached subcore files, each with its own §1 Purpose, Role, and Scope. Subcore 8-B, this file, opens the sequence; there is no separate index file. The worked illustrations are not part of these chapters; they are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*).
 >
 > | Chapter | File | Owns |
 > |------|------|------|
-> | **Chapter Eight — Evaluation** | [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md) | §1–§6: purpose and process overview (with a chart of the whole certification process in its six phases), **Phase I Frame** (system class, how system class scales every evaluation, and pilot certification) and **Phase II Evaluate** (whole-system evaluation in three sub-phases: **IIa** always, in §4, including chartered scope versus functional boundaries and data types and handling; **IIb** where implicated, in §5; and **IIc** where triggered, the Rights-Floor and domain evaluations, in §6) |
-> | **Chapter Nine — Forum process and outcomes** | [Subcore 8-D — `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`](subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | Chapter Nine §3–§4: **Phase III Review** (forum roles, supervisory sequence, and the contestability chain) and **Phase IV Decide** (certification outcomes, including the go-live gate) |
-> | **Chapter Ten — Record, recertification, and standing** | [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md) | Chapter Ten §3–§6: **Phase V Record** (the System Certification Record and its integrity, including governing [System Charter](subcore_03.075_band_continuity.md#system-charter) fields) and **Phase VI Operate** (recertification and reopening; the challenge path; the standing bridge) |
+> | **Subcore 8-B — Evaluation** | [Subcore 8-B — `subcore_08.020_system_alignment_certification_evaluation.md`](subcore_08.020_system_alignment_certification_evaluation.md) | §1–§6: purpose and process overview (with a chart of the whole certification process in its six phases), **Phase I Frame** (system class, how system class scales every evaluation, and pilot certification) and **Phase II Evaluate** (whole-system evaluation in three sub-phases: **IIa** always, in §4, including chartered scope versus functional boundaries and data types and handling; **IIb** where implicated, in §5; and **IIc** where triggered, the Rights-Floor and domain evaluations, in §6) |
+> | **Subcore 8-D — Forum process and outcomes** | [Subcore 8-D — `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`](subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | §3–§4: **Phase III Review** (forum roles, supervisory sequence, and the contestability chain) and **Phase IV Decide** (certification outcomes, including the go-live gate) |
+> | **Subcore 8-F — Record, recertification, and standing** | [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md) | §3–§6: **Phase V Record** (the System Certification Record and its integrity, including governing [System Charter](subcore_03.075_band_continuity.md#system-charter) fields) and **Phase VI Operate** (recertification and reopening; the challenge path; the standing bridge) |
 >
 > **How the two certifications relate.** System Alignment Certification (this chapter) is the certification of a System. Institutional alignment certification ([Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)) is the certification of an Institution, which may run Systems or none. Chapter Eleven cites each System's System Certification Record by link and does not redo it; [Subcore 9-B §1](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope) states the relation and [Subcore 9-B §2.2](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running) states that it is not a license. Its sections carry the same numbers as this chapter's, under parallel titles.
 >
-> - **Constitutional owner (joint with Chapters Nine and Ten):** forum-supervised **system alignment certification and related System Certification Records** — evaluation domains (Chapter Eight); forum process, supervisory sequence, and certification outcomes with the go-live gate (Chapter Nine); System Certification Record duties, the challenge path, recertification and reopening, and the verified-input bridge to Chapter Fourteen (all in Chapter Ten). Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
-> - **Verification substrate owner:** [Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (within Subcores 3-A to 3-C) owns burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. Chapter Eight **applies** that discipline to System Certification Records; it does **not** restate Subcore 3-C sections **1** through **6**.
-> - **Auditing home (not relocated here):** **Article XVIII** (*Audit, Transparency, and Independent Verification*), **Def.O1** (*Transparency, Auditability, and Verification*), and **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** own auditing floors and operational terms. Chapter Eight runs one especially large SAC audit process that must satisfy those floors; it does not own all auditing.
+> - **Constitutional owner (joint with Chapters Nine and Ten):** forum-supervised **system alignment certification and related System Certification Records** — evaluation domains (Subcore 8-B); forum process, supervisory sequence, and certification outcomes with the go-live gate (Subcore 8-D); System Certification Record duties, the challenge path, recertification and reopening, and the verified-input bridge to Chapter Ten standing (all in Subcore 8-F). Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](subcore_03.085_band_oversight.md#auditability).
+> - **Verification substrate owner:** [Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (within Subcores 3-A to 3-C) owns burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. Subcore 8-B **applies** that discipline to System Certification Records; it does **not** restate Subcore 3-C sections **1** through **6**.
+> - **Auditing home (not relocated here):** **Article XVIII** (*Audit, Transparency, and Independent Verification*), **Def.O1** (*Transparency, Auditability, and Verification*), and **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** own auditing floors and operational terms. Subcore 8-B runs one especially large SAC audit process that must satisfy those floors; it does not own all auditing.
 > - **System classification owner:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification), attached to this chapter, owns the classification dimensions and factors, the dependency types, the impact classes with their scaled duties, and the steward levels that §3 applies.
-> - **Implementation owner:** system-class handling, CS-4.345 (*System lifecycle*), and forum-process detail in designated implementation files must remain consistent with Chapter Eight and may be stricter where the corpus already provides a [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule.
-> - **Anti-relocation rule:** Chapter Eight does not restate Chapter Three canonical definitions, Subcore 3-B anti-evasion discipline (see [Subcore 8-F §4.4](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion)), Subcore 10-D contribution or standing measurement, or Subcore 10-F standing effects. **[Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)** states the standing bridge.
+> - **Implementation owner:** system-class handling, CS-4.345 (*System lifecycle*), and forum-process detail in designated implementation files must remain consistent with Subcore 8-B and may be stricter where the corpus already provides a [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) rule.
+> - **Anti-relocation rule:** Subcore 8-B does not restate Chapter Three canonical definitions, Subcore 3-B anti-evasion discipline (see [Subcore 8-F §4.4](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion)), Subcore 10-D contribution or standing measurement, or Subcore 10-F standing effects. **[Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)** states the standing bridge.
 >
 > **Upstream:** Chapter Three definitions; Subcores 3-A to 3-C record, verification, burden, and traceability of definitions to results; and [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), whose separation-of-duties requirement governs every materially binding certification act.
 > **Downstream:** [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) (*forum process and outcomes*) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*record, recertification, and standing bridge*); Chapter Ten Standing Records and verified inputs; Chapter Sixteen standing effects; Chapter Sixteen forum supervision and system alignment certification pathways.
@@ -28,7 +28,7 @@
 
 <br>
 
-Chapter Eight is the constitutional owner of **system alignment certification evaluation**.
+Subcore 8-B is the constitutional owner of **system alignment certification evaluation**.
 
 <a id="1-purpose-role-and-scope"></a>
 
@@ -38,47 +38,67 @@ Chapter Eight is the constitutional owner of **system alignment certification ev
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [material stake](core_00.000_preamble.md#material-stake);
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality) and
-  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) (Chapter Three); Participation measurement family (*voice, access, and contest paths*);
-  - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
-  - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*canonical definitions*);
-  - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3);
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) (Chapter Three canonical term; non-operative shorthand **SAC**);
-  - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) (Chapter Three meaning).
+  - **Constitutional map and authority:**
+    - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+    - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - **Defined terms:**
+    - [material stake](core_00.000_preamble.md#material-stake);
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality) and
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) (Chapter Three); Participation measurement family (*voice, access, and contest paths*);
+  - **Core chapters:**
+    - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
+    - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*canonical definitions*);
+    - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3);
+  - **Certification terms:**
+    - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) (Chapter Three canonical term; non-operative shorthand **SAC**);
+    - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) (Chapter Three meaning).
 - Downstream:
-  - [§3](#3-system-class-evaluation) (*system class evaluation*);
-  - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (S8-F §5) (*challenging a certification*); and
-  - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*);
-  - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
-  - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
-  - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
-  - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
-  - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
-  - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
-  - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
-  - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
-  - [§4](#4-whole-system-certification-evaluation) (*whole-system certification evaluation factors*);
-  - [§4.4](#44-data-types-and-handling-evaluation) through
-  - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*domain evaluations*);
-  - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*supervisory sequence and contestability chain*);
-  - [Subcore 8-D §3.1](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) (S8-D §3.1) (*forum component roles*);
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record contents*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity requirements*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*);
-  - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6) (*Standing-Record bridge*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*);
-  - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision, certification, alignment certification, and review*).
+  - **In this file:**
+    - **Class evaluation and the System Certification Record:**
+      - [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (S8-F §5) (*challenging a certification*); and
+    - **Illustrations:**
+      - **Sections 2 to 6:**
+        - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*);
+        - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
+        - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
+        - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
+      - **Sections 7 to 9:**
+        - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
+        - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
+        - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
+      - **Sections 10 and 11:**
+        - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
+        - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
+    - **Evaluations in this file:**
+      - [§4](#4-whole-system-certification-evaluation) (*whole-system certification evaluation factors*);
+      - [§4.4](#44-data-types-and-handling-evaluation) through
+      - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*domain evaluations*);
+  - **Elsewhere:**
+    - **Forum and records:**
+      - **Forum:**
+        - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*supervisory sequence and contestability chain*);
+        - [Subcore 8-D §3.1](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) (S8-D §3.1) (*forum component roles*);
+      - **Records:**
+        - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record contents*);
+        - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity requirements*);
+      - **Outcomes and recertification:**
+        - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*);
+        - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6) (*Standing-Record bridge*);
+    - **Standing and forum routing:**
+      - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*);
+      - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*);
+      - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision, certification, alignment certification, and review*).
 - Read with:
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
-  - **CS-4.345** (*System lifecycle*);
-  - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
-  - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
-  - [Auditability](subcore_03.085_band_oversight.md#auditability) (*auditing floors — SAC is one especially large audit process under oversight, not the sole auditing home*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+  - **Systems corpus:**
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
+    - **CS-4.345** (*System lifecycle*);
+  - **Forum corpus:**
+    - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
+    - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
+  - **Auditing and verification:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability) (*auditing floors — SAC is one especially large audit process under oversight, not the sole auditing home*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 
 </details>
 
@@ -86,29 +106,47 @@ Chapter Eight is the constitutional owner of **system alignment certification ev
 
 *In plain terms: When a system really matters to sentients' lives, certification has to be **proportionate** — as demanding as the system's real impact, dependency, and risk require, not a one-size-fits-all checklist or a rubber stamp. It also has to be **participatory** — affected sentients and communities must be able to see what was reviewed, understand what was decided, and challenge it when something is wrong. Forums review evidence, write it down in a System Certification Record, and require recertification on a schedule that matches how risky the system is. Classes A, B, and C get the full process and Class L a lighter one. Class P is encouraged to use it, and must once it is reclassified to Class L or higher (that is, its effects reach beyond a private unit) or its operator claims constitutional compliance.*
 
-**Purpose:** Chapter Eight says how a system's alignment is evaluated for certification. The evaluation has to be proportionate, as demanding as the system's impact, dependency, and risk require, and open to the sentients and communities it affects. The system is first classified honestly, and the evaluations that apply to it are then carried out.
+**Purpose:** Subcore 8-B says how a system's alignment is evaluated for certification. The evaluation has to be proportionate, as demanding as the system's impact, dependency, and risk require, and open to the sentients and communities it affects. The system is first classified honestly, and the evaluations that apply to it are then carried out.
 
-**Role:** Chapter Eight is the evaluation chapter of system alignment certification. Where it sits:
+**Role:** Subcore 8-B is the evaluation file of system alignment certification. Where it sits:
 
-- This chapter covers Phase I (Frame) and Phase II (Evaluate), and every evaluation that applies is carried out again at each certification pass.
-- [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) covers forum supervision and certification outcomes (Phases III and IV).
-- [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) covers the System Certification Record, recertification and reopening, and the standing bridge (Phases V and VI).
-- [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) covers the same process for an Institution, with the same section numbers.
-- [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) carries worked illustrations of the evaluation sections.
+- **This file's phases:**
+  - This chapter covers Phase I (Frame) and Phase II (Evaluate), and every evaluation that applies is carried out again at each certification pass.
+- **Sibling files and illustrations:**
+  - [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) covers forum supervision and certification outcomes (Phases III and IV).
+  - [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) covers the System Certification Record, recertification and reopening, and the standing bridge (Phases V and VI).
+  - [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) covers the same process for an Institution, with the same section numbers.
+  - [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) carries worked illustrations of the evaluation sections.
 
 **Chapter scope:** The chapter covers:
 
-- why system alignment certification exists, the one question it answers, and the process at a glance (**section 2**);
-- classifying the system by class, which sets how deep the evaluation goes and how often it is repeated (**section 3**);
-- the whole-system evaluation that always applies (**section 4**);
-- the evaluations that apply where implicated (**section 5**); and
-- the Rights-Floor and domain evaluations that apply when triggered (**section 6**).
+- **Why and how deep:**
+  - why system alignment certification exists, the one question it answers, and the process at a glance (**section 2**);
+  - classifying the system by class, which sets how deep the evaluation goes and how often it is repeated (**section 3**);
+- **What is evaluated:**
+  - the whole-system evaluation that always applies (**section 4**);
+  - the evaluations that apply where implicated (**section 5**); and
+  - the Rights-Floor and domain evaluations that apply when triggered (**section 6**).
 
-The chapter leaves forum review and outcomes to Chapter Nine, the Certification Record and recertification to Chapter Ten, and Standing Records to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+This Subcore leaves:
+
+- forum review and outcomes to Subcore 8-D;
+- the Certification Record and recertification to Subcore 8-F; and
+- Standing Records to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 <a id="2-why-system-alignment-certification-exists"></a>
 
 ### 2. Why System Alignment Certification Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); **Article XVIII** (*Audit, Transparency, and Independent Verification*).
+- Read with: [Auditability](subcore_03.085_band_oversight.md#auditability); [§3 System Class Evaluation](#3-system-class-evaluation).
+
+</details>
+
+<br>
 
 **System alignment certification** exists to answer one question for a stated scope and review schedule: Has the system shown constitutional alignment well enough for certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions?
 
@@ -118,12 +156,14 @@ The chapter leaves forum review and outcomes to Chapter Nine, the Certification 
 
 Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
 
-- **[Flourishing](core_00.000_preamble.md#flourishing)** — certification verifies that certification or continued reliance would not quietly defeat Rights Floors or block fair participation in constitutionally relevant life;
-- **[Continuity](core_00.000_preamble.md#continuity)** — certification verifies durable, non-regressive supply that sustains rather than depletes healthy natural systems ([Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), including [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity)), and system-class-scaled recertification where shared systems gate or sustain delivery;
-- **Participation** — affected sentients and communities can understand, contest, and take part in review paths that matter to them;
-- **Oversight** — records, evidence, and assumptions are visible and auditable enough for independent checking; certification itself is one especially large audit process under that oversight duty, not the only one;
-- **Accountability** — defects, misclassification, and floor-defeating operation route to remedy, certification conditions, withdrawal, or standing input where the facts support it;
-- **Timeliness** — review and contest windows keep certification from going stale while harm can still be prevented or reversed.
+- **The aims:**
+  - **[Flourishing](core_00.000_preamble.md#flourishing)** — certification verifies that certification or continued reliance would not quietly defeat Rights Floors or block fair participation in constitutionally relevant life;
+  - **[Continuity](core_00.000_preamble.md#continuity)** — certification verifies durable, non-regressive supply that sustains rather than depletes healthy natural systems ([Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), including [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity)), and system-class-scaled recertification where shared systems gate or sustain delivery;
+- **The tetrad:**
+  - **Participation** — affected sentients and communities can understand, contest, and take part in review paths that matter to them;
+  - **Oversight** — records, evidence, and assumptions are visible and auditable enough for independent checking; certification itself is one especially large audit process under that oversight duty, not the only one;
+  - **Accountability** — defects, misclassification, and floor-defeating operation route to remedy, certification conditions, withdrawal, or standing input where the facts support it;
+  - **Timeliness** — review and contest windows keep certification from going stale while harm can still be prevented or reversed.
 
 **Grounded in:**
 
@@ -154,12 +194,15 @@ As an oversight mechanism, certification is one especially large audit process u
 
 - It is forum-supervised, multi-domain, and status-granting.
 - It may integrate the results of sibling audit modes, and it does not absorb or replace them. Each keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home:
-  - System Data Types Record audits under **Subcore 4-A** (*Data Types*)
-  - System Classification Record audits under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*)
-  - steward assurance reviews under **CS-20.305** (*Critical system stewardship*)
-  - continuous audit under **CS-4.345** (*System lifecycle*) ACA
-  - complexity audits under **CS-4.315** (*Comprehensibility and Complexity Stewardship*) and **Article XX-B** (*Complexity Audit and Modularity Requirements*)
-  - claim verification under **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)
+  - **Data and classification audits:**
+    - System Data Types Record audits under **Subcore 4-A** (*Data Types*)
+    - System Classification Record audits under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*)
+  - **Stewardship and lifecycle audits:**
+    - steward assurance reviews under **CS-20.305** (*Critical system stewardship*)
+    - continuous audit under **CS-4.345** (*System lifecycle*) ACA
+  - **Complexity and claim audits:**
+    - complexity audits under **CS-4.315** (*Comprehensibility and Complexity Stewardship*) and **Article XX-B** (*Complexity Audit and Modularity Requirements*)
+    - claim verification under **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)
 - You can still run any of these evaluations on their own, without going through certification. Certification doesn't replace them.
 
 Certification depth, record burden, certification interval, stakeholder review, and contest paths must scale with [material stake](core_00.000_preamble.md#material-stake) under [Proportionality](subcore_03.070_band_accountability.md#proportionality):
@@ -181,7 +224,11 @@ The certification interval, and the financial, resource, or special audit that f
 
 *In plain terms: classify the system honestly, run the evaluations that apply, have forums independently review the evidence and stakeholder concerns, and decide an outcome. Complete the one System Certification Record opened for forum review and publish it with an open challenge path. A certified system goes live only after its notice interval and required protections are satisfied. Monitor actual outcomes, respond to incidents and challenges, and check again on schedule or when the facts change. Correct defects and have the correction independently verified before authorizing the affected scope or releasing its certification conditions. Each review pass uses a new System Certification Record linked to the last.*
 
-The process runs in **six phases**: **I Frame**, **II Evaluate**, **III Review**, **IV Decide**, **V Record**, and **VI Operate**. Phase II runs in three sub-phases, each its own section: **IIa** (always), **IIb** (when implicated), and **IIc** (when triggered). Phase VI runs in two sub-phases, each its own section: **VIa** (operate and recertify, [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening)) and **VIb** (the standing bridge, [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)). The chart shows the whole certification process in that order. Chapter Eight covers the first two phases, framing and evaluation; [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) cover the last four: the forum process and the outcome with the go-live gate (Chapter Nine), then the System Certification Record and operation (the challenge path, recertification and reopening, and the standing bridge) (Chapter Ten).
+The process runs in **six phases**: **I Frame**, **II Evaluate**, **III Review**, **IV Decide**, **V Record**, and **VI Operate**. Phase II runs in three sub-phases, each its own section: **IIa** (always), **IIb** (when implicated), and **IIc** (when triggered). Phase VI runs in two sub-phases, each its own section: **VIa** (operate and recertify, [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening)) and **VIb** (the standing bridge, [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)). The chart shows the whole certification process in that order:
+
+- **Framing and evaluation:** this Subcore covers the first two phases;
+- **Review and decision:** [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) covers the forum process and the outcome with the go-live gate; and
+- **Record and operation:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) covers the System Certification Record and operation: the challenge path, recertification and reopening, and the standing bridge.
 
 Every evaluation that applies is carried out again on each certification pass: at first certification, at each recertification on the schedule set by [§3 System Class Evaluation](#3-system-class-evaluation), and at each reopened or fresh review. Review reopens before the next scheduled recertification when material facts change, such as growing reliance on the system, growing extraction from shared foundations, a significant fall in what the system puts back into them, or a credible challenge. [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists the triggers.
 
@@ -196,23 +243,23 @@ flowchart TB
         Tr["§6 IIc — When triggered<br/><br/>Applicable Rights-Floor checks<br/>and seven domain evaluations"]
         Al ~~~ Im ~~~ Tr
     end
-    F["Chapter Eight §3 Phase III, Review<br/>Independent review of evidence<br/>and stakeholder concerns<br/><br/>Assigned forums issue findings;<br/>challenge paths stay open"]
-    Rec["Chapter Eight §3 Phase V, Record<br/>One System Certification Record<br/><br/>Opened for forum review; completed with the outcome,<br/>supporting findings, certification conditions, and operating plan"]
+    F["Subcore 8-D §3 Phase III, Review<br/>Independent review of evidence<br/>and stakeholder concerns<br/><br/>Assigned forums issue findings;<br/>challenge paths stay open"]
+    Rec["Subcore 8-F §3 Phase V, Record<br/>One System Certification Record<br/><br/>Opened for forum review; completed with the outcome,<br/>supporting findings, certification conditions, and operating plan"]
     S[["Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter"]]
-    O{"Chapter Eight §4 Phase IV, Decide<br/><br/>What outcome and status<br/>does the evidence support?"}
-    Fc["Chapter Eight §4, Chapter Eight §4.3 Full Certification<br/><br/>Required consecutive clean provisional recertifications;<br/>no current or indicated impending misalignment<br/>Full certification interval; certification conditions may apply"]
-    Pc["Chapter Eight §4, Chapter Eight §4.3 Provisional Certification<br/><br/>First grant, recovery after misalignment,<br/>or continued or stepped-down provisional status<br/>Provisional interval, shorter; certification conditions may apply"]
-    Nc["Chapter Eight §4 Not Certified<br/><br/>Deferred, refused, withdrawn, or expired<br/>No go-live; state reasons and required corrective work"]
-    Pub["Chapter Eight §4, Chapter Eight §5 Publish the completed System Certification Record<br/><br/>Open the published record challenge path;<br/>for new or expanded scope, state go-live and notice"]
-    G{"Chapter Eight §4 Go-live gate<br/><br/>Certification and applicable<br/>go-live prerequisites satisfied?"}
-    Hold["Chapter Eight §4 Meet go-live prerequisites<br/><br/>Complete notice and independently verify<br/>certification conditions required before go-live"]
-    Rm["Chapter Eight §4, Chapter Eight §4.3 Protect and correct<br/><br/>No new go-live in the affected scope;<br/>protect affected sentients, correct design or operation,<br/>and submit evidence for independent verification"]
-    Ch["Chapter Eight §4–Chapter Eight §5 Phase VIa, Operate and recertify<br/>Monitor and keep challenges open<br/><br/>Operate within certified scope and certification conditions;<br/>monitor outcomes and respond to incidents and challenges"]
+    O{"Subcore 8-D §4 Phase IV, Decide<br/><br/>What outcome and status<br/>does the evidence support?"}
+    Fc["Subcore 8-D §4, Subcore 8-F §4.3 Full Certification<br/><br/>Required consecutive clean provisional recertifications;<br/>no current or indicated impending misalignment<br/>Full certification interval; certification conditions may apply"]
+    Pc["Subcore 8-D §4, Subcore 8-F §4.3 Provisional Certification<br/><br/>First grant, recovery after misalignment,<br/>or continued or stepped-down provisional status<br/>Provisional interval, shorter; certification conditions may apply"]
+    Nc["Subcore 8-D §4 Not Certified<br/><br/>Deferred, refused, withdrawn, or expired<br/>No go-live; state reasons and required corrective work"]
+    Pub["Subcore 8-D §4, Subcore 8-F §5 Publish the completed System Certification Record<br/><br/>Open the published record challenge path;<br/>for new or expanded scope, state go-live and notice"]
+    G{"Subcore 8-D §4.1 Go-live gate<br/><br/>Certification and applicable<br/>go-live prerequisites satisfied?"}
+    Hold["Subcore 8-D §4.1 Meet go-live prerequisites<br/><br/>Complete notice and independently verify<br/>certification conditions required before go-live"]
+    Rm["Subcore 8-D §4.2 Protect and correct<br/><br/>No new go-live in the affected scope;<br/>protect affected sentients, correct design or operation,<br/>and submit evidence for independent verification"]
+    Ch["Subcore 8-F §4 and Subcore 8-F §5 Phase VIa, Operate and recertify<br/>Monitor and keep challenges open<br/><br/>Operate within certified scope and certification conditions;<br/>monitor outcomes and respond to incidents and challenges"]
     S2[["Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter"]]
     Sp["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SpL["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SpA["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    Re["Chapter Eight §4 Next review pass<br/><br/>Recertification, reopening, or fresh review;<br/>each pass opens a new System Certification Record linked to the last"]
+    Re["Subcore 8-F §4 Next review pass<br/><br/>Recertification, reopening, or fresh review;<br/>each pass opens a new System Certification Record linked to the last"]
     T --> C
     A1((A)) --> C
     C --> W
@@ -224,7 +271,7 @@ flowchart TB
     Fc --> Rec
     Pc --> Rec
     Nc --> Rec
-    Rec -.->|VIb, Chapter Eight §6 —<br/>verified inputs only;<br/>current certification or facts<br/>arising during certification| S
+    Rec -.->|VIb, Subcore 8-F §6 —<br/>verified inputs only;<br/>current certification or facts<br/>arising during certification| S
     Rec --> Pub
     Rec ~~~ Sp
     Pub --> G
@@ -235,7 +282,7 @@ flowchart TB
     Hold --> G
     Ch -->|Material defect:<br/>protect and correct| Rm
     Ch -->|On schedule, or<br/>material change or<br/>credible challenge<br/>requires review| Re
-    Ch -.->|VIb, Chapter Eight §6 —<br/>verified inputs only;<br/>operation may supply facts<br/>for Contribution and<br/>Violation records| S2
+    Ch -.->|VIb, Subcore 8-F §6 —<br/>verified inputs only;<br/>operation may supply facts<br/>for Contribution and<br/>Violation records| S2
     Rm -->|Correction evidence<br/>is checked in the<br/>next review pass| Re
     S2 ~~~~ SpA
     SpA ~~~ Re
@@ -269,7 +316,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guide (non-operative): illustrations, run sheet, and Institutions</span></strong></summary>
 
-> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this chapter — are in [CS-8.320 §2 Illustrative System Class Profiles](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of the same three systems for each evaluation area in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow there, in [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations), which links each profile and walkthrough back to the Chapter Eight section it illustrates.
+> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this chapter — are in [CS-8.320 §2 Illustrative System Class Profiles](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of the same three systems for each evaluation area in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow there, in [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations), which links each profile and walkthrough back to the Subcore 8-B section it illustrates.
 >
 > A step-by-step run sheet for the six phases, with a link from each step to the section that holds the rule, is in [CS-8.315 §2 Run Sheet](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-2-run-sheet) (*System alignment certification run sheet*). Where the run sheet and a section differ, the section controls.
 >
@@ -289,43 +336,59 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [§1](#1-purpose-role-and-scope) (*purpose and role*); Integrative Materiality (
-  - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality*);
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Risk](subcore_03.075_band_continuity.md#risk),
-  - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), and
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter) (Chapter Three);
-  - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
+  - **Purpose and materiality:**
+    - [§1](#1-purpose-role-and-scope) (*purpose and role*); Integrative Materiality (
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)) (*Materiality*);
+  - **Constitutional aims:**
+    - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
+    - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
+  - **Defined terms:**
+    - **Impact and risk:**
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
+      - [Dependency](subcore_03.075_band_continuity.md#dependency),
+      - [Risk](subcore_03.075_band_continuity.md#risk),
+    - **System Boundaries and System Charter:**
+      - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries), and
+      - [System Charter](subcore_03.075_band_continuity.md#system-charter) (Chapter Three);
+  - **Principles:**
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
 - Downstream:
-  - [§3.1](#31-certification-recertification-and-defects) (*certification status, recertification, and defects*);
-  - [§3.2](#32-how-system-class-scales-every-evaluation) (*system-class-scaled participation and proportionality*);
-  - [§3.3](#33-pilot-certification) (*pilot certification*);
-  - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*) and [CS-8.320 §3](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-3-reclassification) (*Reclassification*);
-  - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
-  - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
-  - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
-  - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
-  - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
-  - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
-  - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
-  - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
-  - [§4.4](#44-data-types-and-handling-evaluation) (*joint data-handling evaluation*);
-  - [§6.1](#61-ecological-footprint-evaluation) (*ecological footprint evaluation*);
-  - [§6.3](#63-proportionate-cross-system-support-evaluation) (*cross-system support evaluation*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*classification drift and reclassification triggers*).
+  - **Status, scaling, and pilots:**
+    - [§3.1](#31-certification-recertification-and-defects) (*certification status, recertification, and defects*);
+    - [§3.2](#32-how-system-class-scales-every-evaluation) (*system-class-scaled participation and proportionality*);
+    - [§3.3](#33-pilot-certification) (*pilot certification*);
+  - **Illustrations:**
+    - **Sections 2 to 6:**
+      - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*) and [CS-8.320 §3](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-3-reclassification) (*Reclassification*);
+      - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
+      - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
+      - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
+    - **Sections 7 to 9:**
+      - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
+      - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
+      - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
+    - **Sections 10 and 11:**
+      - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
+      - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
+  - **Joint evaluations:**
+    - [§4.4](#44-data-types-and-handling-evaluation) (*joint data-handling evaluation*);
+    - [§6.1](#61-ecological-footprint-evaluation) (*ecological footprint evaluation*);
+    - [§6.3](#63-proportionate-cross-system-support-evaluation) (*cross-system support evaluation*);
+  - **Records and forum:**
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*classification drift and reclassification triggers*).
 - Read with:
-  - [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record);
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, including **
-  - [Subcore 8-A §3.5 reclassification requirement](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement* — triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
-  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)** (*Classification Governance, Disclosure, and Challenge*) — System Classification Record governance duties and the SAC bridge;
-  - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle);
-  - [CJS-3.130 §21 — Adversarial robustness and abuse-resistance terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-20-continuity-reversibility-and-containment-terms) (*regression and hardening cycle obligations*);
-  - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
+  - **Classification:**
+    - [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record);
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, including **
+    - [Subcore 8-A §3.5 reclassification requirement](subcore_08.010_system_classification.md#35-reclassification-requirement)** (*Reclassification requirement* — triggers, system-class-scaled evaluation depth, and SAC verification bridge) and **
+    - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)** (*Classification Governance, Disclosure, and Challenge*) — System Classification Record governance duties and the SAC bridge;
+  - **Lifecycle and robustness:**
+    - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle);
+    - [CJS-3.130 §21 Continuity: Adversarial Robustness and Abuse-Resistance Terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-21-continuity-adversarial-robustness-and-abuse-resistance-terms) (*regression and hardening cycle obligations*);
+  - **Forum review:**
+    - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 
 </details>
 
@@ -334,6 +397,11 @@ flowchart TB
 
 - [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)
 - [Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)
+- [Continuity: Graceful Degradation and Failure-Mode Integrity Terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-19-continuity-graceful-degradation-and-failure-mode-integrity-terms)
+- [Continuity: Reversibility and Containment Terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-20-continuity-reversibility-and-containment-terms)
+- [Continuity: Adversarial Robustness and Abuse-Resistance Terms](corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3130-21-continuity-adversarial-robustness-and-abuse-resistance-terms)
+- [Integrative: Constrained-Secrecy and Protected-Investigation Terms](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-22-integrative-constrained-secrecy-and-protected-investigation-terms)
+- [Integrative: Intervention and Override Integrity Terms](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-23-integrative-intervention-and-override-integrity-terms)
 
 </details>
 <br>
@@ -344,11 +412,14 @@ Every System Certification Record for a materially impactful system must include
 
 The detailed rules are in the implementation text listed for this section. They cover:
 
-- what the system classes are, how a system class is assigned, and the system class profiles;
-- how classification is governed;
-- how much assurance each system class needs;
-- how robust the infrastructure must be;
-- which checks and records are recertified, on what system-class-scaled schedule, and how provisional and full certification change that schedule.
+- **Classes:**
+  - what the system classes are, how a system class is assigned, and the system class profiles;
+  - how classification is governed;
+- **Assurance and robustness:**
+  - how much assurance each system class needs;
+  - how robust the infrastructure must be;
+- **Recertification:**
+  - which checks and records are recertified, on what system-class-scaled schedule, and how provisional and full certification change that schedule.
 
 This section states what certification must verify:
 
@@ -368,12 +439,7 @@ This section states what certification must verify:
 - **Assurance and regression testing:**
   - that system-class-scaled assurance, infrastructure robustness, and regression coverage match the assigned system class under:
     - CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and
-    - CS-4.345 (*System lifecycle*), read with these shared operational terms where materially applicable:
-      - [**CJS-3.130 §19**](corpus_joint_structure/cjs_03.130_continuity_operations.md#right-to-exit-pathway-integrity-c) (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*);
-      - [**CJS-3.130 §20**](corpus_joint_structure/cjs_03.130_continuity_operations.md#transparency-disclosures-and-stakeholder-legibility-c) (*Continuity: Reversibility and Containment Terms*);
-      - [**CJS-3.130 §21**](corpus_joint_structure/cjs_03.130_continuity_operations.md#signaling-integrity-and-anti-silent-failure-controls-c) (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*);
-      - [**CJS-3.135 §22**](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-22-integrative-constrained-secrecy-and-protected-investigation-terms) (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*), where the system's class or function makes it materially applicable; and
-      - [**CJS-3.135 §23**](corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-23-integrative-intervention-and-override-integrity-terms) (*Integrative: Intervention and Override Integrity Terms*), where the system's class or function makes it materially applicable; and
+    - CS-4.345 (*System lifecycle*), read with the shared continuity and integrative operating terms named in the Implementation note for this section, where the system's class or function makes them materially applicable.
   - that regression testing was run for each recertification, as CS-4.345 (*System lifecycle*) requires, with its results on the System Certification Record under [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents).
 
 <a id="31-certification-recertification-and-defects"></a>
@@ -424,11 +490,13 @@ Participation and proportionality requirements scale the same way:
   - stakeholder review; and
   - findings from the forum family assigned the affected stake under [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles), including Institutional or Sentient Forums as that section requires.
 - **Class B** systems require robust participation where the system gates:
-  - healthcare;
-  - education;
-  - benefits;
-  - work; or
-  - comparable daily life.
+  - **Care and learning:**
+    - healthcare;
+    - education;
+  - **Livelihood and daily life:**
+    - benefits;
+    - work; or
+    - comparable daily life.
 - **Class C** systems still require contestable System Certification Records and proportionate disclosure, especially where coordination effects:
   - place a heavier burden on protected groups;
   - leave many sentients depending on the same system; or
@@ -454,34 +522,44 @@ A **[pilot](subcore_03.075_band_continuity.md#pilot)** is a [go-live](subcore_03
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*); Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
-  - [material stake](core_00.000_preamble.md#material-stake);
-  - [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
+  - **Principles and aims:**
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.010 §18); Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*); Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
+    - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
+    - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
+  - **Stake and scope:**
+    - [material stake](core_00.000_preamble.md#material-stake);
+    - [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope).
 - Downstream:
-  - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
-  - [§4.4](#44-data-types-and-handling-evaluation) through
-  - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*domain evaluations*);
-  - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*);
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*contestability chain*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*).
+  - **Evaluations and illustrations:**
+    - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
+    - [§4.4](#44-data-types-and-handling-evaluation) through
+    - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*domain evaluations*);
+    - [CS-8.320 §2](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles) (*Illustrative System Class Profiles*);
+  - **Records:**
+    - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+  - **Forum:**
+    - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*contestability chain*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*).
 - Read with:
-  - [Chapter Two §15](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15),
-  - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
-  - [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
-  - [Chapter Two §7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights](core_02.000_values_principles.md#74-voluntary-discontinuation-and-exit-rights) (2.000 §7.4);
-  - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2); **Article XVIII** (*Audit, Transparency, and Independent Verification*) where audit, transparency, or independent-verification Rights Floors are materially at stake; Continuity measurement family (
-  - [§4.2](#42-systemic-scope-and-risk-factors) — resilience, reversibility, and systemic risk);
-  - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation);
-  - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure);
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure); Participation measurement family (
-  - [§5.1](#51-privacy-informational-joint-invocation) — privacy and data stewardship); Accountability measurement family (
-  - [§4.1](#41-governance-incentive-and-contestability-discipline) — incentive alignment and market contestability);
-  - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter).
+  - **Principles:**
+    - **Stewardship and governance:**
+      - [Chapter Two §15](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15),
+      - [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
+      - [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
+    - **Exit and assembly:**
+      - [Chapter Two §7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights](core_02.000_values_principles.md#74-voluntary-discontinuation-and-exit-rights) (2.000 §7.4);
+      - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2); **Article XVIII** (*Audit, Transparency, and Independent Verification*) where audit, transparency, or independent-verification Rights Floors are materially at stake; Continuity measurement family (
+  - **Risk and disclosure:**
+    - [§4.2](#42-systemic-scope-and-risk-factors) — resilience, reversibility, and systemic risk);
+    - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation);
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure);
+    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure); Participation measurement family (
+  - **Privacy, incentives, and boundaries:**
+    - [§5.1](#51-privacy-informational-joint-invocation) — privacy and data stewardship); Accountability measurement family (
+    - [§4.1](#41-governance-incentive-and-contestability-discipline) — incentive alignment and market contestability);
+    - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+    - [System Charter](subcore_03.075_band_continuity.md#system-charter).
 - Subsections:
   - [§4.1](#41-governance-incentive-and-contestability-discipline) through
   - [§4.4](#44-data-types-and-handling-evaluation) (*always: governance, systemic factors, time horizon, and data types and handling*). Phase II continues in
@@ -500,12 +578,14 @@ A certification evaluation must confirm that the [Constitutional Tetrad](core_00
 
 System Certification Records must show that the evaluation considered each factor in this section, in [§5 Evaluations Where Implicated](#5-evaluations-where-implicated), and in [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations) wherever it is material to any of the following:
 
-- certification;
-- validation;
-- recertification;
-- continued reliance;
-- deployment; or
-- lifting a certification condition.
+- **Granting status:**
+  - certification;
+  - validation;
+  - recertification;
+- **Reliance, deployment, and conditions:**
+  - continued reliance;
+  - deployment; or
+  - lifting a certification condition.
 
 Evaluating only a system's immediate or local effects isn't enough. Phase II, the whole-system evaluation, fills that gap in three parts, listed in the table below. This section covers part **IIa**. [§5 Evaluations Where Implicated](#5-evaluations-where-implicated) covers **IIb**, and [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations) covers **IIc**. The table is just a guide; it doesn't change what any section requires.
 
@@ -537,12 +617,14 @@ This is scaled to system class and material impact under **[CS-8.305](corpus_sys
 
 To assess governance, incentives, and contestability, certification must apply the following:
 
-- **[Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)** — distributed understanding, transparency, auditability, and contestable observability;
-- **[Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)** — authorized governance and answerability;
-- **[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** — proxy integrity, short-horizon defect correction, and capture response, including:
-  - **[Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways)** — roles that carry real consequence, and safeguards against symbolic participation;
-- **[Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
-- **[Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
+- **Chapter Two principles:**
+  - **[Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)** — distributed understanding, transparency, auditability, and contestable observability;
+  - **[Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)** — authorized governance and answerability;
+  - **[Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)** — proxy integrity, short-horizon defect correction, and capture response, including:
+    - **[Chapter Two §19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways)** — roles that carry real consequence, and safeguards against symbolic participation;
+- **Roles and audit:**
+  - **[Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution)** and **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** — operative role-definition, competency, and traceability requirements where material;
+  - **[Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)** where audit, transparency, or independent-verification Rights Floors are materially at stake.
 
 **Institutional facts.** This section asks about the governance and incentives of the system's operator or steward. Where that operator or steward is an [Institution](subcore_03.075_band_continuity.md#institution), those facts are found once, in its Institutional Certification Record, rather than again for every system it runs. The following facts about the Institution may be taken by link from its current Institutional Certification Record under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation):
 
@@ -637,39 +719,53 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation factors*);
-  - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
-  - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership);
-  - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
-  - [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity).
+  - **Evaluation and record:**
+    - [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation factors*);
+    - [CS-8.320 §4](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
+    - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+    - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
+  - **Rights articles:**
+    - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership);
+    - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
+    - [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity).
 - Downstream:
-  - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
-  - [§6.1](#61-ecological-footprint-evaluation) and
-  - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*reclassification and handling misalignment*).
+  - **Illustrations and related evaluations:**
+    - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*);
+    - [§6.1](#61-ecological-footprint-evaluation) and
+    - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
+  - **Records and forum:**
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*reclassification and handling misalignment*).
 - Read with:
-  - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (including **
-  - [Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **
-  - [CS-4.305 §8](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)** (*System Data Types Record Governance*));
-  - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
-  - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*),
-  - **CJS-3.130 §21** (*adversarial robustness and abuse-resistance terms*), and
-  - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) where materially applicable;
-  - [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) where a privacy locus is implicated.
+  - **Data types:**
+    - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (including **
+    - [Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **
+    - [CS-4.305 §8](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)** (*System Data Types Record Governance*));
+  - **Records and disclosure:**
+    - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
+    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
+  - **Operating terms:**
+    - **CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*),
+    - **CJS-3.130 §21** (*adversarial robustness and abuse-resistance terms*), and
+    - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) where materially applicable;
+  - **Privacy:**
+    - [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) where a privacy locus is implicated.
 - Subsections:
-  - [§4.4.1](#441-type-o-baseline-disclosure) (*Type O baseline disclosure*);
-  - [§4.4.2](#442-privacy-discipline) (*privacy discipline*);
-  - [§4.4.3](#443-protective-storage-and-key-custody) (*protective storage and key custody*);
-  - [§4.4.4](#444-scheduled-data-type-re-evaluation) (*scheduled data-type re-evaluation*);
-  - [§4.4.5](#445-system-class-scaled-infrastructure-assurance) (*system-class-scaled infrastructure assurance*);
-  - [§4.4.6](#446-infrastructure-robustness-for-data) (*infrastructure robustness for data*);
-  - [§4.4.7](#447-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*).
+  - **Subsections:**
+    - **Disclosure and privacy:**
+      - [§4.4.1](#441-type-o-baseline-disclosure) (*Type O baseline disclosure*);
+      - [§4.4.2](#442-privacy-discipline) (*privacy discipline*);
+    - **Storage and re-evaluation:**
+      - [§4.4.3](#443-protective-storage-and-key-custody) (*protective storage and key custody*);
+      - [§4.4.4](#444-scheduled-data-type-re-evaluation) (*scheduled data-type re-evaluation*);
+    - **Infrastructure:**
+      - [§4.4.5](#445-system-class-scaled-infrastructure-assurance) (*system-class-scaled infrastructure assurance*);
+      - [§4.4.6](#446-infrastructure-robustness-for-data) (*infrastructure robustness for data*);
+    - **Defects:**
+      - [§4.4.7](#447-defects-and-misalignment) (*defects and misalignment*);
+  - **Illustration:**
+    - [CS-8.320 §5](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-5-illustrative-data-handling-application-by-system-class) (*Illustrative Data-Handling Application by System Class*).
 
 </details>
 
@@ -713,14 +809,16 @@ Each justified hold-back must be accompanied by the strongest public substitute 
 
 Certification must hold data handling to the following privacy discipline:
 
-- *Types H, I, K, N, S, and Y.* For **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.070_data_types.md#privacy-link) each type names in **Subcore 4-A** (*Data Types*), including [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), minimization, and consent or other adequate authority.
-- *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
-- *Labels are not enough.* A correct type label does not by itself show privacy compliance.
-- *Types W, U, and T.* For **Type W**, **Type U**, and **Type T** works, certification must verify that the creator's control is honored, including:
-  - withdrawal of a public release under [Subcore 4-A §12.11](subcore_04.070_data_types.md#1211-type-w-works-published) (*Type W: Works, Published*);
-  - the limits of each recorded grant under [Subcore 4-A §12.15](subcore_04.070_data_types.md#1215-commercial-grants) (*Commercial Grants*); and
-  - the creator's reserved rights under [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights).
-- *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights)).
+- **Personal data types:**
+  - *Types H, I, K, N, S, and Y.* For **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.070_data_types.md#privacy-link) each type names in **Subcore 4-A** (*Data Types*), including [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), minimization, and consent or other adequate authority.
+  - *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
+  - *Labels are not enough.* A correct type label does not by itself show privacy compliance.
+- **Works and grants:**
+  - *Types W, U, and T.* For **Type W**, **Type U**, and **Type T** works, certification must verify that the creator's control is honored, including:
+    - withdrawal of a public release under [Subcore 4-A §12.11](subcore_04.070_data_types.md#1211-type-w-works-published) (*Type W: Works, Published*);
+    - the limits of each recorded grant under [Subcore 4-A §12.15](subcore_04.070_data_types.md#1215-commercial-grants) (*Commercial Grants*); and
+    - the creator's reserved rights under [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights).
+  - *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator. Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name. For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-A §12.15.3 Reserved Rights](subcore_04.070_data_types.md#12153-reserved-rights)).
 
 <a id="443-protective-storage-and-key-custody"></a>
 ##### 4.4.3 Protective Storage and Key Custody
@@ -763,11 +861,13 @@ Where Subcore 4-A (*Data Types*) public-interest visibility defaults apply, cert
 
 Certification must evaluate whether data-handling infrastructure is appropriate for the data types and system class at issue. That infrastructure includes:
 
-- persistence layers and pipelines;
-- access controls;
-- encryption or isolation boundaries;
-- backup and restore paths; and
-- operator or vendor delegation chains.
+- **Storage and access:**
+  - persistence layers and pipelines;
+  - access controls;
+  - encryption or isolation boundaries;
+- **Recovery and delegation:**
+  - backup and restore paths; and
+  - operator or vendor delegation chains.
 
 Material gaps in lifecycle integrity, adversarial robustness, portability, or recoverability must be stated on the System Certification Record and reflected in certification outcome, certification conditions, or reliance limits.
 
@@ -776,14 +876,17 @@ Material gaps in lifecycle integrity, adversarial robustness, portability, or re
 
 Each of the following must be treated as a certification defect:
 
-- misclassification of data;
-- evasive restructuring;
-- unsafe cross-domain linkage;
-- handling that carries the right type label but still breaks the privacy protections that type requires;
-- no record of who accessed, processed, or changed data, so a significant harm could not be investigated;
-- **overdue or skipped scheduled data-type re-evaluation**;
-- restricted data held as plaintext in storage or beyond its authorized processing boundary, or keys reachable by processes that do not need them; and
-- infrastructure fragility that foreseeably defeats Subcore 4-A (*Data Types*) protections.
+- **Classification and linkage:**
+  - misclassification of data;
+  - evasive restructuring;
+  - unsafe cross-domain linkage;
+- **Handling and records:**
+  - handling that carries the right type label but still breaks the privacy protections that type requires;
+  - no record of who accessed, processed, or changed data, so a significant harm could not be investigated;
+  - **overdue or skipped scheduled data-type re-evaluation**;
+- **Storage and infrastructure:**
+  - restricted data held as plaintext in storage or beyond its authorized processing boundary, or keys reachable by processes that do not need them; and
+  - infrastructure fragility that foreseeably defeats Subcore 4-A (*Data Types*) protections.
 
 Their consequences are set in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
 
@@ -835,14 +938,17 @@ When a certification matter materially implicates more than one Chapter Four pri
 
 **Cluster loci.** Distributed privacy coverage lives across the following, each with the data types it reaches:
 
-- **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
-- **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
-- **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
-  - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
-  - [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
-  - [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#1210-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.070_data_types.md#1211-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.070_data_types.md#1213-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.070_data_types.md#1214-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.070_data_types.md#12153-reserved-rights);
-- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
-- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
+- **Body and mind:**
+  - **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for health, biometric, and substrate-linked records;
+  - **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference;
+- **Likeness and agency:**
+  - **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
+    - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
+    - [Subcore 4-A — **Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
+    - [Subcore 4-A — **Type Y**](subcore_04.070_data_types.md#1210-type-y-yours) (Subcore 4-A) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-A — **Type W**](subcore_04.070_data_types.md#1211-type-w-works-published), [Subcore 4-A — **Type U**](subcore_04.070_data_types.md#1213-type-u-use-licensed), and [Subcore 4-A — **Type T**](subcore_04.070_data_types.md#1214-type-t-transferred) together with the creator's [Subcore 4-A — reserved rights](subcore_04.070_data_types.md#12153-reserved-rights);
+  - **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-A — **Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) (Subcore 4-A) for internal states, including their reconstruction or inference; and
+- **Security:**
+  - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-A — **Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-A) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
 
 **What certification must show:**
 
@@ -890,13 +996,16 @@ A system's own disagreement with its operator, raised through available channels
   - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*);
   - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*).
 - Subsections:
-  - [§6.1](#61-ecological-footprint-evaluation) (*ecological footprint*);
-  - [§6.2](#62-educational-capability-and-learning-system-integrity-evaluation) (*educational capability*);
-  - [§6.3](#63-proportionate-cross-system-support-evaluation) (*cross-system support*);
-  - [§6.4](#64-nondiscrimination-evaluation) (*nondiscrimination*);
-  - [§6.5](#65-accessibility-evaluation) (*accessibility*);
-  - [§6.6](#66-trustworthiness-and-system-reliance-integrity-evaluation) (*trustworthiness*);
-  - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*material stewardship and durable use*).
+  - **Environment, learning, and support:**
+    - [§6.1](#61-ecological-footprint-evaluation) (*ecological footprint*);
+    - [§6.2](#62-educational-capability-and-learning-system-integrity-evaluation) (*educational capability*);
+    - [§6.3](#63-proportionate-cross-system-support-evaluation) (*cross-system support*);
+  - **Fairness and access:**
+    - [§6.4](#64-nondiscrimination-evaluation) (*nondiscrimination*);
+    - [§6.5](#65-accessibility-evaluation) (*accessibility*);
+  - **Trust and durability:**
+    - [§6.6](#66-trustworthiness-and-system-reliance-integrity-evaluation) (*trustworthiness*);
+    - [§6.7](#67-material-stewardship-and-durable-use-evaluation) (*material stewardship and durable use*).
 
 </details>
 
@@ -954,34 +1063,45 @@ Each domain evaluation:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Ecological Footprint as constitutional measurement*); **Article I-B** (*Ecological Footprint and Transparency*);
-  - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint),
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency), and
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (Chapter Three);
-  - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions) and
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) where materially implicated.
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (*partial counts are selective reporting*),
-  - [§9.1.1 Preserve, Expand, and What Does Not Count](core_02.010_values_principles_continuity_aim.md#911-preserve-expand-and-what-does-not-count), and
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*choke points; the step-up in §6.1.3*).
-- Downstream:
-  - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
-  - [§6.3](#63-proportionate-cross-system-support-evaluation) and
-  - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*footprint misrepresentation and misalignment*).
-- Read with: [CS-4.325 — Adaptive sustainability and ecosystem resilience](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) where adaptive allocation or ecosystem interdependence is materially in scope.
-- Subsections:
-  - [§6.1.1](#611-scope-and-governing-rules) (*scope and governing rules*);
-  - [§6.1.2](#612-evaluation-requirement) (*evaluation requirement*);
-  - [§6.1.3](#613-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.1.4](#614-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Ecological Footprint as constitutional measurement*); **Article I-B** (*Ecological Footprint and Transparency*);
+    - **Defined terms:**
+      - **Footprint and impact:**
+        - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint),
+        - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
+        - [Dependency](subcore_03.075_band_continuity.md#dependency),
+      - **Transparency and integrity:**
+        - [Transparency](subcore_03.085_band_oversight.md#transparency), and
+        - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (Chapter Three);
+      - **Environment:**
+        - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions) and
+        - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) where materially implicated.
+  - Upstream: Principles: Chapter Two
+    - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (*partial counts are selective reporting*),
+    - [§9.1.1 Preserve, Expand, and What Does Not Count](core_02.010_values_principles_continuity_aim.md#911-preserve-expand-and-what-does-not-count), and
+    - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*choke points; the step-up in §6.1.3*).
+- **Next and related:**
+  - Downstream:
+    - **Illustrations and related evaluations:**
+      - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*);
+      - [§6.3](#63-proportionate-cross-system-support-evaluation) and
+      - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
+    - **Records and forum:**
+      - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+      - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+      - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*footprint misrepresentation and misalignment*).
+  - Read with: [CS-4.325 — Adaptive sustainability and ecosystem resilience](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) where adaptive allocation or ecosystem interdependence is materially in scope.
+  - Subsections:
+    - **Subsections:**
+      - [§6.1.1](#611-scope-and-governing-rules) (*scope and governing rules*);
+      - [§6.1.2](#612-evaluation-requirement) (*evaluation requirement*);
+      - [§6.1.3](#613-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+      - [§6.1.4](#614-defects-and-misalignment) (*defects and misalignment*);
+    - **Illustration:**
+      - [CS-8.320 §6](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-6-illustrative-ecological-footprint-application-by-system-class) (*Illustrative Ecological-Footprint Application by System Class*).
 
 </details>
 
@@ -1026,34 +1146,41 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Educational Agency as constitutional measurement*); **Article IV** (*Right to Sentient-Centered Education*);
-  - [Educational Agency](subcore_03.090_band_participation.md#educational-agency),
-  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
-  - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality), and
-  - [Dependency](subcore_03.075_band_continuity.md#dependency) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially [§3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity)),
-  - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
-  - [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), and
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*credential gatekeeping; the step-up in §6.2.2*).
-- Downstream:
-  - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*assessment-opacity misalignment, credential gatekeeping, and imposed-obsolescence misalignment*).
-- Read with: **Article IV-A** (*Equal Educational Access*) where equal access or educational accessibility is implicated — equal access and educational accessibility remain owned there; **Article VI-C** (*Nondiscrimination*) and [§6.4](#64-nondiscrimination-evaluation) where ranking or placement patterns implicate protected-characteristic burdening; **Article X-A** (*Agency and Freedom from Manipulation*) where coercive or manipulative learning design is materially implicated; [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (*distributed understanding and capability-building read-with*).
-- Subsections:
-  - [§6.2.1](#621-evaluation-requirement) (*evaluation requirement*);
-  - [§6.2.2](#622-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.2.3](#623-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Educational Agency as constitutional measurement*); **Article IV** (*Right to Sentient-Centered Education*);
+    - **Defined terms:**
+      - **Agency and lock-in:**
+        - [Educational Agency](subcore_03.090_band_participation.md#educational-agency),
+        - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
+        - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in),
+      - **Contest and audit:**
+        - [Contestability](subcore_03.070_band_accountability.md#contestability),
+        - [Transparency](subcore_03.085_band_oversight.md#transparency),
+        - [Auditability](subcore_03.085_band_oversight.md#auditability),
+      - **Pressure, materiality, and dependency:**
+        - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
+        - [Materiality](subcore_03.085_band_oversight.md#materiality), and
+        - [Dependency](subcore_03.075_band_continuity.md#dependency) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially [§3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity)),
+    - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
+    - [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), and
+    - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*credential gatekeeping; the step-up in §6.2.2*).
+- **Next and related:**
+  - Downstream:
+    - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*assessment-opacity misalignment, credential gatekeeping, and imposed-obsolescence misalignment*).
+  - Read with: **Article IV-A** (*Equal Educational Access*) where equal access or educational accessibility is implicated — equal access and educational accessibility remain owned there; **Article VI-C** (*Nondiscrimination*) and [§6.4](#64-nondiscrimination-evaluation) where ranking or placement patterns implicate protected-characteristic burdening; **Article X-A** (*Agency and Freedom from Manipulation*) where coercive or manipulative learning design is materially implicated; [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (*distributed understanding and capability-building read-with*).
+  - Subsections:
+    - [§6.2.1](#621-evaluation-requirement) (*evaluation requirement*);
+    - [§6.2.2](#622-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+    - [§6.2.3](#623-defects-and-misalignment) (*defects and misalignment*);
+    - [CS-8.320 §7](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class) (*Illustrative Educational-Capability Application by System Class*).
 
 </details>
 
@@ -1085,11 +1212,13 @@ Reviewers must also test whether the system's ranking, grading, recommendation, 
 
 Reviewers must watch for:
 
-- scores or rankings built on hidden stand-ins (proxies) that nobody can review;
-- credential gatekeeping that blocks sentients from building real skills;
-- forced obsolescence or lock-in that takes away sentients' real choice over their own learning path — for example, by making their skills obsolete with no workable way to retrain, or by trapping them in a track or provider they cannot leave;
-- coercive or manipulative learning design; and
-- sorting sentients into tracks in ways that take away their ability to challenge decisions or keep adapting, where **Article IV** (*Right to Sentient-Centered Education*) also applies.
+- **Hidden or blocking gates:**
+  - scores or rankings built on hidden stand-ins (proxies) that nobody can review;
+  - credential gatekeeping that blocks sentients from building real skills;
+- **Lock-in, pressure, and tracking:**
+  - forced obsolescence or lock-in that takes away sentients' real choice over their own learning path — for example, by making their skills obsolete with no workable way to retrain, or by trapping them in a track or provider they cannot leave;
+  - coercive or manipulative learning design; and
+  - sorting sentients into tracks in ways that take away their ability to challenge decisions or keep adapting, where **Article IV** (*Right to Sentient-Centered Education*) also applies.
 
 Reviewers judge by what the system actually does, not by its labels, stated intent, or paperwork, as [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) and [Subcore 3-B §4 Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) require.
 
@@ -1120,38 +1249,50 @@ Documented problems that count under [Chapter Two §6 Trust and Trustworthiness]
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Proportionate Cross-System Support as constitutional measurement*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*);
-  - [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction),
-  - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint), and
-  - [Sustainability](subcore_03.075_band_continuity.md#sustainability) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity),
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*adopter-set concentration levels and the step-up in §6.3.5*),
-  - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle), and
-  - [§17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline).
-- Downstream:
-  - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*resource-flow misrepresentation, extraction misalignment, and support inadequacy*).
-- Read with:
-  - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and
-  - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*);
-  - [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration) where concentration, dependency, or incentive routing intersect **Article V-B** (*Cross-System Fairness and Sustainability*).
-- Subsections:
-  - [§6.3.1](#631-meaning-of-extraction) (*meaning of extraction*);
-  - [§6.3.2](#632-governing-rules) (*governing rules*);
-  - [§6.3.3](#633-evaluation-requirement) (*evaluation requirement*);
-  - [§6.3.4](#634-map-and-record-integrity) (*map and record integrity*);
-  - [§6.3.5](#635-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.3.6](#636-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Proportionate Cross-System Support as constitutional measurement*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*);
+    - **Defined terms:**
+      - **Extraction and support:**
+        - [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction),
+        - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support),
+        - [Dependency](subcore_03.075_band_continuity.md#dependency),
+      - **Fairness:**
+        - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
+        - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
+      - **Environment:**
+        - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint), and
+        - [Sustainability](subcore_03.075_band_continuity.md#sustainability) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - [§9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity),
+    - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*adopter-set concentration levels and the step-up in §6.3.5*),
+    - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle), and
+    - [§17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline).
+- **Next and related:**
+  - Downstream:
+    - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*resource-flow misrepresentation, extraction misalignment, and support inadequacy*).
+  - Read with:
+    - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and
+    - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*);
+    - [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration) where concentration, dependency, or incentive routing intersect **Article V-B** (*Cross-System Fairness and Sustainability*).
+  - Subsections:
+    - **Subsections:**
+      - **Meaning and rules:**
+        - [§6.3.1](#631-meaning-of-extraction) (*meaning of extraction*);
+        - [§6.3.2](#632-governing-rules) (*governing rules*);
+      - **Evaluation and records:**
+        - [§6.3.3](#633-evaluation-requirement) (*evaluation requirement*);
+        - [§6.3.4](#634-map-and-record-integrity) (*map and record integrity*);
+      - **Scaling and defects:**
+        - [§6.3.5](#635-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+        - [§6.3.6](#636-defects-and-misalignment) (*defects and misalignment*);
+    - **Illustration:**
+      - [CS-8.320 §8](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class) (*Illustrative Cross-System Support Application by System Class*).
 
 </details>
 
@@ -1229,11 +1370,13 @@ Certification must answer two questions:
 
 Certification must judge both for fairness and proportion, under [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Proportionality](subcore_03.070_band_accountability.md#proportionality), taking into account:
 
-- how critical the shared infrastructure is (its system class under [§3 System Class Evaluation](#3-system-class-evaluation), if one is assigned);
-- how one-sided the dependency is;
-- how easily the system could be replaced, and whether alternatives exist;
-- the system's [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint), where it is significant; and
-- long-term [Sustainability](subcore_03.075_band_continuity.md#sustainability).
+- **Dependency:**
+  - how critical the shared infrastructure is (its system class under [§3 System Class Evaluation](#3-system-class-evaluation), if one is assigned);
+  - how one-sided the dependency is;
+  - how easily the system could be replaced, and whether alternatives exist;
+- **Environment:**
+  - the system's [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint), where it is significant; and
+  - long-term [Sustainability](subcore_03.075_band_continuity.md#sustainability).
 
 Reviewers must go by what actually happens and what is documented — not by labels, one-off transfers, or claims that aren't on the map. They compare the maps and records as they stand at the time of evaluation. Not having an allocation formula or numeric target is not a reason to put the evaluation off.
 
@@ -1294,29 +1437,35 @@ Documented gaps in support count under [Chapter Two §6 Trust and Trustworthines
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Disparate Impact as constitutional measurement*); **Article VI-C** (*Nondiscrimination*);
-  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
-  - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Language, Culture, and Heritage](subcore_03.075_band_continuity.md#language-culture-and-heritage),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity), and
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially [§3.1.2 Benefits and Burdens](core_02.000_values_principles.md#312-benefits-and-burdens)) and
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*gatekeeping; the step-up in §6.4.2*).
-- Downstream:
-  - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*discrimination-pattern misalignment and proxy evasion*).
-- Read with: **Article VI-C** (*Nondiscrimination*) adjudication-and-operations duty where certification gates forum, administrative, or enforcement access; [*Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
-- Subsections:
-  - [§6.4.1](#641-evaluation-requirement) (*evaluation requirement*);
-  - [§6.4.2](#642-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.4.3](#643-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Disparate Impact as constitutional measurement*); **Article VI-C** (*Nondiscrimination*);
+    - **Defined terms:**
+      - **Fairness and protected traits:**
+        - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
+        - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
+        - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+      - **Culture and limits:**
+        - [Language, Culture, and Heritage](subcore_03.075_band_continuity.md#language-culture-and-heritage),
+        - [Necessity](subcore_03.070_band_accountability.md#necessity), and
+        - [Proportionality](subcore_03.070_band_accountability.md#proportionality) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially [§3.1.2 Benefits and Burdens](core_02.000_values_principles.md#312-benefits-and-burdens)) and
+    - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*gatekeeping; the step-up in §6.4.2*).
+- **Next and related:**
+  - Downstream:
+    - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*discrimination-pattern misalignment and proxy evasion*).
+  - Read with: **Article VI-C** (*Nondiscrimination*) adjudication-and-operations duty where certification gates forum, administrative, or enforcement access; [*Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+  - Subsections:
+    - [§6.4.1](#641-evaluation-requirement) (*evaluation requirement*);
+    - [§6.4.2](#642-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+    - [§6.4.3](#643-defects-and-misalignment) (*defects and misalignment*);
+    - [CS-8.320 §9](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-9-illustrative-nondiscrimination-application-by-system-class) (*Illustrative Nondiscrimination Application by System Class*).
 
 </details>
 
@@ -1383,35 +1532,44 @@ Documented proxy discrimination or substantive unfairness counts under [Chapter 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Accessibility as constitutional measurement*); **Article VI-D** (*Accessibility*);
-  - [Accessibility](subcore_03.090_band_participation.md#accessibility),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
-  - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
-  - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity), and
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*changing needs in §6.5.2; the non-response safeguards in §6.5.3*),
-  - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
-  - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty), and
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*gatekeeping; the step-up in §6.5.3*).
-- Downstream:
-  - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*accessibility misalignment and paper-only accommodation*).
-- Read with: **Article IV-A** (*Equal Educational Access*) where educational accessibility is implicated — education-specific accessibility remains owned there; **Article III-A** (*Survival*) where billing, collection, or cutoff steps can end access to survival essentials — the meaningful-notice requirement behind the non-response safeguards in [§6.5.3](#653-system-class-scaling-and-escalation); **Article VI-C** (*Nondiscrimination*) (adjudication and operations) and **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) where certification gates forum, administrative, stakeholder, or enforcement participation; [§6.5](#65-accessibility-evaluation) (*cross-cutting accessibility evaluation-factor hook*).
-- Subsections:
-  - [§6.5.1](#651-evaluation-requirement) (*evaluation requirement*);
-  - [§6.5.2](#652-profiles-in-scope) (*profiles in scope*);
-  - [§6.5.3](#653-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.5.4](#654-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Accessibility as constitutional measurement*); **Article VI-D** (*Accessibility*);
+    - **Defined terms:**
+      - **Access and stakes:**
+        - [Accessibility](subcore_03.090_band_participation.md#accessibility),
+        - [Materiality](subcore_03.085_band_oversight.md#materiality),
+        - [Dependency](subcore_03.075_band_continuity.md#dependency),
+      - **Agency and protected traits:**
+        - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
+        - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
+        - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+      - **Fairness and limits:**
+        - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
+        - [Necessity](subcore_03.070_band_accountability.md#necessity), and
+        - [Proportionality](subcore_03.070_band_accountability.md#proportionality) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*changing needs in §6.5.2; the non-response safeguards in §6.5.3*),
+    - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
+    - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty), and
+    - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*gatekeeping; the step-up in §6.5.3*).
+- **Next and related:**
+  - Downstream:
+    - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*accessibility misalignment and paper-only accommodation*).
+  - Read with: **Article IV-A** (*Equal Educational Access*) where educational accessibility is implicated — education-specific accessibility remains owned there; **Article III-A** (*Survival*) where billing, collection, or cutoff steps can end access to survival essentials — the meaningful-notice requirement behind the non-response safeguards in [§6.5.3](#653-system-class-scaling-and-escalation); **Article VI-C** (*Nondiscrimination*) (adjudication and operations) and **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) where certification gates forum, administrative, stakeholder, or enforcement participation; [§6.5](#65-accessibility-evaluation) (*cross-cutting accessibility evaluation-factor hook*).
+  - Subsections:
+    - **Subsections:**
+      - [§6.5.1](#651-evaluation-requirement) (*evaluation requirement*);
+      - [§6.5.2](#652-profiles-in-scope) (*profiles in scope*);
+      - [§6.5.3](#653-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+      - [§6.5.4](#654-defects-and-misalignment) (*defects and misalignment*);
+    - **Illustration:**
+      - [CS-8.320 §10](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class) (*Illustrative Accessibility Application by System Class*).
 
 </details>
 
@@ -1451,11 +1609,13 @@ Certification must check whether sentients can really take part in the areas the
 
 Reviewers must watch for:
 
-- accommodations that exist only on paper;
-- "general access" claims that rely on default features but give no one real capacity to take part;
-- arguments that the system is only partly material, used to shrink the accommodations it owes;
-- exclusion that conflicts with [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
-- design that shuts sentients out indirectly, through scheduling, venue choice, credentialing, compute access, or similar mechanics (denial by proxy).
+- **False claims of access:**
+  - accommodations that exist only on paper;
+  - "general access" claims that rely on default features but give no one real capacity to take part;
+  - arguments that the system is only partly material, used to shrink the accommodations it owes;
+- **Exclusion:**
+  - exclusion that conflicts with [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
+  - design that shuts sentients out indirectly, through scheduling, venue choice, credentialing, compute access, or similar mechanics (denial by proxy).
 
 Certification must also apply [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) to how accommodations are designed. Any limit on accommodation must be documented and must satisfy [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
@@ -1477,11 +1637,13 @@ System class changes how deep the evaluation goes. It never permits treating pap
 
 - If a system's billing or outage pathways could cut sentients off from survival essentials, the System Certification Record must show the strongest proof that sentients can really take part. A generic accessibility statement is not enough. A barrier that shuts sentients out needs a justification under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and billing and outage notices must be written so sentients can read and act on them under [Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
 - If a system's billing, collection, or cutoff process could cut sentients off from survival essentials when they stop paying or stop answering, the System Certification Record must show how it protects sentients who cannot respond, whatever the reason, including a cognitive or mental health condition such as severe depression. The system must not need to know why a sentient is silent. This applies [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) to billing, collection, and cutoff. Silence is not consent, and it is not a choice to give up the service. A notice that a sentient cannot act on is not the meaningful notice that [**Article III-A** (*Survival*)](core_04.000_rights_part_a.md#article-iii-a-survival) requires before an essential relationship is ended. The System Certification Record must show:
-  - more than one way to reach the sentient, with follow-up that does not depend on a channel that has already gone unanswered;
-  - a way for sentients to choose, in advance, a trusted sentient or advocate to be contacted before any cutoff, with only the information needed to get a response shared;
-  - active outreach before any cutoff, in which the system tries to connect the sentient with help (for example, a support or care service or their chosen contact) rather than waiting for them to come forward;
-  - a review by a sentient reviewer, not only an automated process, before survival essentials are cut off for non-response, based on what the system can observe (the unanswered contacts and what is at stake) and not on a guess about the sentient's health or state of mind; and
-  - a quick, low-barrier way back (restoring service and arranging payment), so that one stretch of silence does not become a permanent loss.
+  - **Before a cutoff:**
+    - more than one way to reach the sentient, with follow-up that does not depend on a channel that has already gone unanswered;
+    - a way for sentients to choose, in advance, a trusted sentient or advocate to be contacted before any cutoff, with only the information needed to get a response shared;
+    - active outreach before any cutoff, in which the system tries to connect the sentient with help (for example, a support or care service or their chosen contact) rather than waiting for them to come forward;
+    - a review by a sentient reviewer, not only an automated process, before survival essentials are cut off for non-response, based on what the system can observe (the unanswered contacts and what is at stake) and not on a guess about the sentient's health or state of mind; and
+  - **After a cutoff:**
+    - a quick, low-barrier way back (restoring service and arranging payment), so that one stretch of silence does not become a permanent loss.
 - If a system's portals control access to healthcare, it must document its findings on accommodations and on denial by proxy. The more critical the operations, the more detail is needed.
 - A system cannot get by with a token paragraph about accessibility while its shift, booking, or vendor interfaces materially shut participants out. When the system's coordination becomes essential to survival, certification must review it more closely and reconsider its system class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation). That includes moving it up toward **Class A** where staffing or emergency routing is gated. Interfaces that sentients cannot realistically avoid are the gatekeeping that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) names.
 
@@ -1504,37 +1666,47 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity; Trustworthiness and Trust Degradation and Misleading Reliance as constitutional measurement*); **Article XVII** (*Right to Reliable and Trustworthy Systems*);
-  - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness),
-  - [Trust](subcore_03.075_band_continuity.md#trust),
-  - [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
-  - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency), and
-  - [Risk](subcore_03.075_band_continuity.md#risk) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*challenge and review paths that work for sentients as they are now; misleading reliance judged against the sentients who rely; survival-critical alerts that reach those who do not respond*),
-  - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
-  - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
-  - [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design), and
-  - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*reliance that cannot be avoided; the step-up in §6.6.2*).
-- Downstream:
-  - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
-  - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*false-trust misalignment, perverse-incentive misalignment, and recovery-integrity misalignment*).
-- Read with: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — challenge and audit rights remain owned there; **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) where high-autonomy systems materially mediate governance or verification pathways; **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access; **Article III-F** (*Safe Products and Health Information*) where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety; **Article VI-D** (*Accessibility*) where health and safety information must be usable by every sentient who relies on it; [Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) (2.000 §6) and [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000 §5).
-- Operating terms: [CJS-3.120 §10](corpus_joint_structure/cjs_03.120_participation_operations.md#product-and-service-health-and-safety-information) (*Participation: Disclosure Sufficiency and Observability Terms*) for product and service health and safety information and for ratings, rankings, and paid promotion; [CJS-3.125 §15](corpus_joint_structure/cjs_03.125_accountability_operations.md#harm-reports-and-corrective-notices) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) for harm reports and corrective notices.
-- Subsections:
-  - [§6.6.1](#661-evaluation-requirement) (*evaluation requirement*);
-  - [§6.6.2](#662-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.6.3](#663-defects-and-misalignment) (*defects and misalignment*);
-  - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*).
+- **Sources:**
+  - Upstream:
+    - **Record and measurement:**
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
+      - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity; Trustworthiness and Trust Degradation and Misleading Reliance as constitutional measurement*); **Article XVII** (*Right to Reliable and Trustworthy Systems*);
+    - **Defined terms:**
+      - **Trust:**
+        - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness),
+        - [Trust](subcore_03.075_band_continuity.md#trust),
+        - [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance),
+      - **Contest and redress:**
+        - [Contestability](subcore_03.070_band_accountability.md#contestability),
+        - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
+      - **Incentives and reversibility:**
+        - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
+        - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+      - **Materiality and risk:**
+        - [Materiality](subcore_03.085_band_oversight.md#materiality),
+        - [Dependency](subcore_03.075_band_continuity.md#dependency), and
+        - [Risk](subcore_03.075_band_continuity.md#risk) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - **Values:**
+      - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*challenge and review paths that work for sentients as they are now; misleading reliance judged against the sentients who rely; survival-critical alerts that reach those who do not respond*),
+      - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
+      - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
+    - **Continuity aim:**
+      - [§10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design), and
+      - [§11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (*reliance that cannot be avoided; the step-up in §6.6.2*).
+- **Next and related:**
+  - Downstream:
+    - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*);
+    - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
+    - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*false-trust misalignment, perverse-incentive misalignment, and recovery-integrity misalignment*).
+  - Read with: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — challenge and audit rights remain owned there; **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) where high-autonomy systems materially mediate governance or verification pathways; **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access; **Article III-F** (*Safe Products and Health Information*) where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety; **Article VI-D** (*Accessibility*) where health and safety information must be usable by every sentient who relies on it; [Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) (2.000 §6) and [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000 §5).
+  - Operating terms: [CJS-3.120 §10](corpus_joint_structure/cjs_03.120_participation_operations.md#product-and-service-health-and-safety-information) (*Participation: Disclosure Sufficiency and Observability Terms*) for product and service health and safety information and for ratings, rankings, and paid promotion; [CJS-3.125 §15](corpus_joint_structure/cjs_03.125_accountability_operations.md#harm-reports-and-corrective-notices) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) for harm reports and corrective notices.
+  - Subsections:
+    - [§6.6.1](#661-evaluation-requirement) (*evaluation requirement*);
+    - [§6.6.2](#662-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+    - [§6.6.3](#663-defects-and-misalignment) (*defects and misalignment*);
+    - [CS-8.320 §11](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-11-illustrative-trustworthiness-application-by-system-class) (*Illustrative Trustworthiness Application by System Class*).
 
 </details>
 
@@ -1544,12 +1716,14 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
 
 This section applies when a major system shapes what sentients count on it for: what it does, where its limits are, what could go wrong, how to challenge it, and how problems get fixed. That can happen through:
 
-- claims about how reliable it is;
-- what it does and doesn't disclose;
-- how it actually operates;
-- the incentives built into it;
-- how it recovers from failures; or
-- any similar way sentients come to depend on it.
+- **What it says:**
+  - claims about how reliable it is;
+  - what it does and doesn't disclose;
+- **How it works:**
+  - how it actually operates;
+  - the incentives built into it;
+  - how it recovers from failures; or
+  - any similar way sentients come to depend on it.
 
 System alignment certification must evaluate **trustworthiness and system-reliance integrity** under the following, where the materiality trigger applies:
 
@@ -1564,23 +1738,28 @@ The certification process must check whether sentients have good reason to [trus
 
 Evaluation must also test whether:
 
-- sentients can actually challenge the system, get a decision reviewed, and get a problem fixed — not just on paper. This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help); **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*));
-- sentients could be misled into trusting or relying on the system more than it deserves, whether through trust it has not earned or through limits it does not disclose. This is judged against the sentients who really use the system, not an average sentient (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*));
-- the information the system gives about products and services that can affect health or safety is accurate, complete enough to act on, and easy for the sentient who needs it to find and understand. That covers safety warnings, health claims, nutrition facts, ingredients, and allergen information. It also covers saying plainly when something is unknown or untested, instead of leaving a gap that reads as "safe" (**Article III-F** (*Safe Products and Health Information*), with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) as the systems-layer hooks);
-- that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and reaches them when they are deciding, not buried in small print or offered in only one format (**Article III-F** (*Safe Products and Health Information*); **Article VI-D** (*Accessibility*); [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help));
-- when that information turns out to be wrong, or a product turns out to be unsafe, everyone who relied on it is told inside the notice window for the urgency of the harm (NU-1 to NU-3) and reached where they are, and the unsafe product or wrong information is contained and corrected everywhere it appears inside the containment and correction windows for that urgency (CU-1 to CU-4) ([Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help); **Article XVII-B** (*Right to Redress and Remedy*));
-- the rewards built into the system favor deception or cutting corners (**Article XVII-D** (*Incentive-Alignment Constraint*)); and
-- the system can recover from failures honestly, without hiding them or quietly taking away anyone's rights, where that matters (**Article XVII-F** (*Resilience and Self-Healing Baseline*)).
+- **Challenge and reliance:**
+  - sentients can actually challenge the system, get a decision reviewed, and get a problem fixed — not just on paper. This must work for sentients as they are now, including those who cannot easily answer or get through a long process ([Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help); **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*));
+  - sentients could be misled into trusting or relying on the system more than it deserves, whether through trust it has not earned or through limits it does not disclose. This is judged against the sentients who really use the system, not an average sentient (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*));
+- **Safety information:**
+  - the information the system gives about products and services that can affect health or safety is accurate, complete enough to act on, and easy for the sentient who needs it to find and understand. That covers safety warnings, health claims, nutrition facts, ingredients, and allergen information. It also covers saying plainly when something is unknown or untested, instead of leaving a gap that reads as "safe" (**Article III-F** (*Safe Products and Health Information*), with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) as the systems-layer hooks);
+  - that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and reaches them when they are deciding, not buried in small print or offered in only one format (**Article III-F** (*Safe Products and Health Information*); **Article VI-D** (*Accessibility*); [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help));
+  - when that information turns out to be wrong, or a product turns out to be unsafe, everyone who relied on it is told inside the notice window for the urgency of the harm (NU-1 to NU-3) and reached where they are, and the unsafe product or wrong information is contained and corrected everywhere it appears inside the containment and correction windows for that urgency (CU-1 to CU-4) ([Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help); **Article XVII-B** (*Right to Redress and Remedy*));
+- **Incentives and recovery:**
+  - the rewards built into the system favor deception or cutting corners (**Article XVII-D** (*Incentive-Alignment Constraint*)); and
+  - the system can recover from failures honestly, without hiding them or quietly taking away anyone's rights, where that matters (**Article XVII-F** (*Resilience and Self-Healing Baseline*)).
 
 Testing is scaled to [Materiality](subcore_03.085_band_oversight.md#materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk).
 
 Evaluation must reflect functional effect across time, scale, and dependency, not:
 
-- reputation, size, or marketing;
-- nominal assurance labels;
-- a token paragraph on trustworthiness, where reliability badges or vendor scores really drive who gets staffed or what gets bought;
-- declared intent; or
-- prior performance alone.
+- **Image and labels:**
+  - reputation, size, or marketing;
+  - nominal assurance labels;
+  - a token paragraph on trustworthiness, where reliability badges or vendor scores really drive who gets staffed or what gets bought;
+- **Intent and history:**
+  - declared intent; or
+  - prior performance alone.
 
 <a id="662-system-class-scaling-and-escalation"></a>
 ##### 6.6.2 System Class Scaling and Escalation
@@ -1615,26 +1794,28 @@ Documented false trust, perverse incentives, inaccessible challenge paths, and r
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [§3](#3-system-class-evaluation) (*system class evaluation*); **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**;
-  - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint),
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility), and
-  - [Dependency](subcore_03.075_band_continuity.md#dependency) (Chapter Three).
-- Upstream: Principles: Chapter Two
-  - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
-  - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
-- Downstream:
-  - [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_system_certification_record_contents.md#3-minimum-contents-of-the-system-certification-record);
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*).
-- Read with:
-  - [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) for the data duties in **Article II-E** (*Data Handling and Network Dependency*);
-  - [§6.1 Ecological Footprint Evaluation](#61-ecological-footprint-evaluation) for lifecycle burdens;
-  - [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) where lifecycle or support claims induce reliance.
-- Subsections:
-  - [§6.7.1](#671-governing-rules) (*governing rules*);
-  - [§6.7.2](#672-evaluation-requirement) (*evaluation requirement*);
-  - [§6.7.3](#673-system-class-scaling-and-escalation) (*system class scaling and escalation*);
-  - [§6.7.4](#674-defects-and-misalignment) (*defects and misalignment*).
+- **Sources:**
+  - Upstream:
+    - [§3](#3-system-class-evaluation) (*system class evaluation*); **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**;
+    - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint),
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility), and
+    - [Dependency](subcore_03.075_band_continuity.md#dependency) (Chapter Three).
+  - Upstream: Principles: Chapter Two
+    - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
+    - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
+- **Next and related:**
+  - Downstream:
+    - [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_system_certification_record_contents.md#3-minimum-contents-of-the-system-certification-record);
+    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*certification outcomes*).
+  - Read with:
+    - [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) for the data duties in **Article II-E** (*Data Handling and Network Dependency*);
+    - [§6.1 Ecological Footprint Evaluation](#61-ecological-footprint-evaluation) for lifecycle burdens;
+    - [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) where lifecycle or support claims induce reliance.
+  - Subsections:
+    - [§6.7.1](#671-governing-rules) (*governing rules*);
+    - [§6.7.2](#672-evaluation-requirement) (*evaluation requirement*);
+    - [§6.7.3](#673-system-class-scaling-and-escalation) (*system class scaling and escalation*);
+    - [§6.7.4](#674-defects-and-misalignment) (*defects and misalignment*).
 
 </details>
 
@@ -1654,12 +1835,15 @@ This section applies when a materially impactful system does any of the followin
 
 The rules are those of **Article II** (*Material Stewardship and Durable-Use Integrity*):
 
-- **Article II-A** (*Material Stewardship and Lifecycle Honesty*): no avoidable early replacement, honest durability and support claims, and auditable records of service-life intent, repair affordances, and support windows;
-- **Article II-B** (*Repair, Maintenance, and Independent Servicing*): practicable access to documentation, tools, parts, and honest diagnostics for owners and qualified independent maintainers;
-- **Article II-C** (*Designed Obsolescence and Incentive Discipline*): no designed early failure, no pressure toward needless replacement, and no incentives that reward discard or withheld repair;
-- **Article II-D** (*Post-Sale Access and Subscription Integrity*): no conversion of capabilities sold outright into subscription-only access, and disclosure at purchase of foreseeable reliance on the operator's services;
-- **Article II-E** (*Data Handling and Network Dependency*): disclosure before commitment of what depends on operator-controlled network services, what fails if they end, where data sits, and what portability and continuity exist;
-- **Article II-F** (*Continuity and Operator Shutdown*): workable continuity plans for high-dependency products, and notice, migration windows, and usable export or handoff when services end, surviving restructuring, sale, or insolvency.
+- **Lifecycle and repair:**
+  - **Article II-A** (*Material Stewardship and Lifecycle Honesty*): no avoidable early replacement, honest durability and support claims, and auditable records of service-life intent, repair affordances, and support windows;
+  - **Article II-B** (*Repair, Maintenance, and Independent Servicing*): practicable access to documentation, tools, parts, and honest diagnostics for owners and qualified independent maintainers;
+- **Design and access:**
+  - **Article II-C** (*Designed Obsolescence and Incentive Discipline*): no designed early failure, no pressure toward needless replacement, and no incentives that reward discard or withheld repair;
+  - **Article II-D** (*Post-Sale Access and Subscription Integrity*): no conversion of capabilities sold outright into subscription-only access, and disclosure at purchase of foreseeable reliance on the operator's services;
+- **Dependency and shutdown:**
+  - **Article II-E** (*Data Handling and Network Dependency*): disclosure before commitment of what depends on operator-controlled network services, what fails if they end, where data sits, and what portability and continuity exist;
+  - **Article II-F** (*Continuity and Operator Shutdown*): workable continuity plans for high-dependency products, and notice, migration windows, and usable export or handoff when services end, surviving restructuring, sale, or insolvency.
 
 The covered product categories, the high-dependency categories, record formats, and numeric support windows are set by incorporated documents where they apply. This evaluation checks that the system meets the Article; it does not set those details.
 
@@ -1668,12 +1852,15 @@ The covered product categories, the high-dependency categories, record formats, 
 
 Certification must answer, for each part of **Article II** (*Material Stewardship and Durable-Use Integrity*) the system's conduct triggers:
 
-- **Honest lifecycle:** Do the system's durability, lifespan, and support claims match the design intent, repair affordances, and support windows on its lifecycle and support records, and are the lifecycle and support records available to stakeholders and auditable?
-- **Repair:** Can owners and qualified independent maintainers actually get the documentation, tools, parts, and diagnostics they need, and is any restriction backed by the safety, security, **Truth**, or legal justification **Article II-B** (*Repair, Maintenance, and Independent Servicing*) requires?
-- **No designed failure:** Do the system's design, updates, pricing, sales targets, staff pay, or service contracts shorten useful life or reward discard or withheld repair, other than where **Necessity** and **Proportionality** are documented?
-- **Post-sale access:** Has any update, account change, or license change turned a capability sold outright into subscription-only access without a new agreement, and was reliance on the operator's services disclosed at purchase?
-- **Network dependency:** Before any binding commitment, does the system disclose what depends on its services, what fails if they end, where data is located, and what portability and continuity exist?
-- **Continuity and shutdown:** For high-dependency products, are the continuity plans workable and in place, and would a shutdown, sale, or insolvency leave sentients with notice, a migration window, and a usable export or handoff?
+- **Lifecycle and repair:**
+  - **Honest lifecycle:** Do the system's durability, lifespan, and support claims match the design intent, repair affordances, and support windows on its lifecycle and support records, and are the lifecycle and support records available to stakeholders and auditable?
+  - **Repair:** Can owners and qualified independent maintainers actually get the documentation, tools, parts, and diagnostics they need, and is any restriction backed by the safety, security, **Truth**, or legal justification **Article II-B** (*Repair, Maintenance, and Independent Servicing*) requires?
+- **Design and access:**
+  - **No designed failure:** Do the system's design, updates, pricing, sales targets, staff pay, or service contracts shorten useful life or reward discard or withheld repair, other than where **Necessity** and **Proportionality** are documented?
+  - **Post-sale access:** Has any update, account change, or license change turned a capability sold outright into subscription-only access without a new agreement, and was reliance on the operator's services disclosed at purchase?
+- **Dependency and shutdown:**
+  - **Network dependency:** Before any binding commitment, does the system disclose what depends on its services, what fails if they end, where data is located, and what portability and continuity exist?
+  - **Continuity and shutdown:** For high-dependency products, are the continuity plans workable and in place, and would a shutdown, sale, or insolvency leave sentients with notice, a migration window, and a usable export or handoff?
 
 Reviewers must go by what the products and services actually do and by documented evidence, including teardown, update history, and support records where material, not by marketing claims or the operator's word. The data-collection, deletion, and handling duties of **Article II-E** (*Data Handling and Network Dependency*) are found once, under [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation), and cited here.
 
@@ -1690,12 +1877,15 @@ A system's class decides how deep the review goes. It never makes a durable-use 
 
 The defects in [§6](#6-rights-floor-and-domain-evaluations) (*Rights-Floor and Domain Evaluations*) apply to this evaluation, including to lifecycle, support, dependency, and continuity information that **Article II** (*Material Stewardship and Durable-Use Integrity*) requires the system to disclose. In addition, each of the following counts as a certification defect:
 
-- durability, lifespan, or support claims that are materially false or misleading where honest claims were feasible;
-- repair restrictions without the justification **Article II-B** (*Repair, Maintenance, and Independent Servicing*) requires;
-- design, updates, or incentives that shorten useful life or reward discard, without documented **Necessity** and **Proportionality**;
-- converting a capability sold outright into subscription-only access without a new agreement, or hiding foreseeable reliance on the operator's services at purchase;
-- a high-dependency product with no workable continuity plan, or a shutdown path without notice, a migration window, or a usable export or handoff; and
-- treating a restructuring, sale, or insolvency as ending these duties.
+- **Lifecycle and repair:**
+  - durability, lifespan, or support claims that are materially false or misleading where honest claims were feasible;
+  - repair restrictions without the justification **Article II-B** (*Repair, Maintenance, and Independent Servicing*) requires;
+- **Design and access:**
+  - design, updates, or incentives that shorten useful life or reward discard, without documented **Necessity** and **Proportionality**;
+  - converting a capability sold outright into subscription-only access without a new agreement, or hiding foreseeable reliance on the operator's services at purchase;
+- **Dependency and ownership changes:**
+  - a high-dependency product with no workable continuity plan, or a shutdown path without notice, a migration window, or a usable export or handoff; and
+  - treating a restructuring, sale, or insolvency as ending these duties.
 
 Documented lifecycle misrepresentation and forced obsolescence count under [Chapter Two §6 Trust and Trustworthiness](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity).
 

@@ -382,7 +382,12 @@
       "heading": "3. System Class Evaluation",
       "owners": [
         "CS-4.345",
-        "CS-8.305 §7"
+        "CS-8.305 §7",
+        "CJS-3.130 §19",
+        "CJS-3.130 §20",
+        "CJS-3.130 §21",
+        "CJS-3.135 §22",
+        "CJS-3.135 §23"
       ],
       "why": "Subcore files have no Core home of their own; class evaluation is carried out in the classification machinery and the system lifecycle files."
     },
@@ -717,6 +722,46 @@
         "CI-4.270"
       ],
       "why": "Subcore files have no Core home of their own; institutions' local duties for publication, peer review, replication, and evidence stewardship are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.110_public_creation_and_invention_office.md",
+      "heading": "6. Open-Licensing Fee Schedules",
+      "owners": [
+        "CI-4.265"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' duties for innovation reward, disclosure, and open-licensing fees are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-19.210"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' remedy systems and redress capacity are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.120_public_remedy_and_restoration_office.md",
+      "heading": "6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination",
+      "owners": [
+        "CF-16.445"
+      ],
+      "why": "Subcore files have no Core home of their own; the reporting schedule and backlog publication that parity tripwires follow are set in the forum performance file."
+    },
+    {
+      "file": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md",
+      "heading": "3. Forum Process",
+      "owners": [
+        "CS-8.315"
+      ],
+      "why": "Subcore files have no Core home of their own; the step-by-step certification run sheet is in the systems corpus."
+    },
+    {
+      "file": "subcore_08.050_system_certification_record_contents.md",
+      "heading": "3.9 Operating Plan",
+      "owners": [
+        "CS-4.345"
+      ],
+      "why": "Subcore files have no Core home of their own; testing and monitoring methods are carried out in the system lifecycle file."
     }
   ]
 }

@@ -16,17 +16,27 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+
+</details>
+
+<br>
+
 *In plain terms: public institutions sometimes fall behind, lose their staff, or cannot act fairly. An independent office keeps trained sentients ready to step in, lends them where they are needed, and runs open training so that sentients can learn the work of many institutions. It decides nothing for the institutions it helps.*
 
 **Purpose:** The Public Backup Office keeps general reserve capacity for public institutions, so that a public function keeps running when the institution that holds it cannot, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) requires, and runs cross-training open to any sentient who meets its entry bar.
 
 **Role:** Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-training program**, and the **public handover register**. Where it sits:
 
-- [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
-- Each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
-- Forums keep their own reserve and succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
+- **Handovers:** [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*) sets when work is handed over and on what terms. This office is a step in every handover line and keeps the register of handovers.
+- **Institutions' own reserves:** each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
+- **Forums:** forums keep their own reserve and succession under [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
 
-**Subcore scope:** The office:
+**Scope:** The office:
 
 - **Its work:**
   - keeps a reserve corps and lends it to public institutions (§4 *General Reserve Capacity*);
@@ -37,10 +47,25 @@
   - works with other bodies as an equal (§8 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not decide whether a handover is needed, decide any case, exercise enforcement or impose or lift a standing lock, or direct any institution it helps.
+**Out of scope:** The office does not:
+
+- **Order handovers:** decide whether a handover is needed;
+- **Judge:** decide any case;
+- **Enforce:** exercise enforcement, or impose or lift a standing lock; or
+- **Direct:** direct any institution it helps.
 
 <a id="2-why-the-public-backup-office-exists"></a>
 ### 2. Why the Public Backup Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster).
+
+</details>
+
+<br>
 
 *In plain terms: spare capacity is cheapest when it is shared and ready before a crisis. And sentients who know the work of several institutions make every one of them harder to break.*
 
@@ -63,6 +88,16 @@ Every institution could keep its own spare staff, but most would keep too few, a
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body, and those it lends out take no orders from it, or from those who pay, about the work they do.*
 
 The Public Backup Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
@@ -73,6 +108,16 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 <a id="4-general-reserve-capacity"></a>
 ### 4. General Reserve Capacity
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Subcore 20-G §8 The Receiving Body](subcore_20.070_public_function_handover.md#8-the-receiving-body).
+
+</details>
+
+<br>
 
 *In plain terms: the office keeps a corps of trained sentients ready, lends them to institutions that need help, and in limited cases does the work itself.*
 
@@ -90,6 +135,16 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 <a id="5-cross-training"></a>
 ### 5. Cross-Training
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+
+</details>
+
+<br>
 
 *In plain terms: any sentient who meets the entry bar can train in the work of public institutions, rotate through them, and join the reserve if they choose. Joining and answering a call are always voluntary.*
 
@@ -113,17 +168,43 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 <a id="6-readiness-support"></a>
 ### 6. Readiness Support
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Subcore 20-G §10.1 Handover Measures and Tolerances](subcore_20.070_public_function_handover.md#101-handover-measures-and-tolerances).
+
+</details>
+
+<br>
+
 *In plain terms: the office helps institutions plan and test where their work would go, and keeps the public list of every handover.*
 
-The office supports readiness in four ways:
+The office supports readiness in these ways:
 
-- **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
-- **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
-- **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §11 Records and Publication](subcore_20.070_public_function_handover.md#11-records-and-publication), publishes measures of each institution's handovers against their tolerances under [Subcore 20-G §10.1 Handover Measures and Tolerances](subcore_20.070_public_function_handover.md#101-handover-measures-and-tolerances), and publishes each year the patterns they show.
-- **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §10.3 When Handovers Are Chronic](subcore_20.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
+- **Before a handover:**
+  - **Handover lines:** the office helps each public institution draw up and test its handover line under [Subcore 20-G §3 The Handover Line](subcore_20.070_public_function_handover.md#3-the-handover-line), and takes part in the tests where it is named.
+  - **Standing agreements:** it keeps model standing handover agreements, including agreements with other adopters, for institutions to adopt.
+- **Watching handovers:**
+  - **Public handover register:** it keeps the public register of handovers under [Subcore 20-G §11 Records and Publication](subcore_20.070_public_function_handover.md#11-records-and-publication), and publishes each year the patterns they show.
+  - **Handover measures:** under [Subcore 20-G §10.1 Handover Measures and Tolerances](subcore_20.070_public_function_handover.md#101-handover-measures-and-tolerances), it:
+    - publishes measures of each institution's handovers against their tolerances;
+    - proposes the tolerances from its register, for each governing authority to set; and
+    - publishes the statistical method it uses, which the Public Audit Office verifies.
+  - **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 20-G §10.3 When Handovers Are Chronic](subcore_20.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
 
 <a id="7-limits-on-its-power"></a>
 ### 7. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 20-G §4 Starting a Handover](subcore_20.070_public_function_handover.md#4-starting-a-handover).
+
+</details>
+
+<br>
 
 *In plain terms: the office supplies help. It decides nothing about the institutions it helps and cannot take over their work on its own say-so.*
 
@@ -137,6 +218,16 @@ The office's power is limited as follows:
 <a id="8-working-with-other-bodies"></a>
 ### 8. Working with Other Bodies
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 20-G §7 Resources Follow the Work](subcore_20.070_public_function_handover.md#7-resources-follow-the-work).
+
+</details>
+
+<br>
+
 *In plain terms: the office works for every public institution and is under none of them.*
 
 The office works with other bodies as follows:
@@ -148,11 +239,21 @@ The office works with other bodies as follows:
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*).
+
+</details>
+
+<br>
+
 *In plain terms: the office shows what it did, what it cost, and how ready it is, and anyone affected can challenge it.*
 
 **Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient. It reports each year.
 
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An institution, a trainee, or any sentient affected by the office's acts may challenge them before a forum that is not the office.
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An institution, a trainee, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 
 **Scaling:** a small adopter may share a Public Backup Office with other adopters, or use another adopter's office, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections or a sentient's route to challenge.
 

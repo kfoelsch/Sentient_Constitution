@@ -63,20 +63,20 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Done 2026-12-13 (move 1575; custodian signed off) |  |
 | 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Done |  |
 | 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Done |  |
-| 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
-| 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
-| 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |
-| 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Not checked | New 2026-12-13 (move 1556) |
-| 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Not checked |  |
-| 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
-| 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Not checked |  |
-| 35 | 8-D | [subcore_08.040_system_alignment_certification_forum_process_outcomes.md](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
-| 36 | 8-E | [subcore_08.050_system_certification_record_contents.md](../../subcore_08.050_system_certification_record_contents.md) | Not checked |  |
-| 37 | 8-F | [subcore_08.060_system_alignment_certification_records_recertification.md](../../subcore_08.060_system_alignment_certification_records_recertification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
-| 38 | 9-A | [subcore_09.010_institution_class_evaluation_items.md](../../subcore_09.010_institution_class_evaluation_items.md) | Not checked |  |
-| 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Not checked | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
-| 40 | 9-C | [subcore_09.030_institutional_certification_seats_sequence_readiness.md](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | Not checked |  |
-| 41 | 9-D | [subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | Not checked | Compare with twin 8-D; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Done |  |
+| 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Done |  |
+| 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Done | New 2026-12-12 (move 1553) |
+| 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Done | New 2026-12-13 (move 1556) |
+| 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Done |  |
+| 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
+| 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Done |  |
+| 35 | 8-D | [subcore_08.040_system_alignment_certification_forum_process_outcomes.md](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
+| 36 | 8-E | [subcore_08.050_system_certification_record_contents.md](../../subcore_08.050_system_certification_record_contents.md) | Done |  |
+| 37 | 8-F | [subcore_08.060_system_alignment_certification_records_recertification.md](../../subcore_08.060_system_alignment_certification_records_recertification.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
+| 38 | 9-A | [subcore_09.010_institution_class_evaluation_items.md](../../subcore_09.010_institution_class_evaluation_items.md) | Done |  |
+| 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Done | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
+| 40 | 9-C | [subcore_09.030_institutional_certification_seats_sequence_readiness.md](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | Done |  |
+| 41 | 9-D | [subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | Done | Compare with twin 8-D; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Not checked |  |
 | 43 | 9-F | [subcore_09.060_institutional_alignment_certification_records_recertification.md](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | Not checked | Compare with twin 8-F; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Not checked |  |

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-E**. Until 2026-11-21 its text was in Chapter Ten as §§3.1.1–3.1.9 (*Minimum Record Contents*); here they are §§3.1–3.9. Chapter Ten keeps the overview of the contents, the record-integrity rules, and §3.1.10 *Completeness*.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-E**. Until 2026-11-21 its text was in Subcore 8-F (then Chapter Ten) as §§3.1.1–3.1.9 (*Minimum Record Contents*); here they are §§3.1–3.9. Subcore 8-F keeps the overview of the contents, the record-integrity rules, and §3.1.10 *Completeness*.
 >
 > **Upstream:** [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record), which states what the System Certification Record is, who keeps it, and when it is incomplete.
 > **Downstream:** [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record), which follows these contents for an Institution; [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*).
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record).
+- Read with: [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
+
+</details>
+
+<br>
+
 Subcore 8-E is the constitutional owner of the **minimum contents of a System Certification Record**: each item the Record Seat must enter, from the system's identity and class through the findings, the four seats, every concern raised, and the outcome, to the operating plan. [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) states what the System Certification Record is, who keeps it, how it is versioned and challenged, and when it is incomplete; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Eight says every certified system has a public, auditable case file. This file is the checklist of what that case file must contain.*
 
 ### 2. Why the Contents Are the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy).
+- Read with: **Article XVII** (*Right to Reliable and Trustworthy Systems*).
+
+</details>
+
+<br>
 
 *In plain terms: a case file that each adopter could trim would leave out exactly the findings, dissents, and limits that matter to those who rely on the system.*
 
@@ -45,6 +65,16 @@ A certification is only as trustworthy as the System Certification Record behind
 <a id="3-minimum-contents-of-the-system-certification-record"></a>
 ### 3. Minimum Contents of the System Certification Record
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents).
+- Read with: [Subcore 8-F §3.1.10 Completeness](subcore_08.060_system_alignment_certification_records_recertification.md#3110-completeness); [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
+
+</details>
+
+<br>
+
 *In plain terms: each item the System Certification Record must contain, at minimum.*
 
 Certifying a system is a materially binding act, so the System Certification Record meets the rules in [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) and adds the items below. Whether it is complete is decided under [Subcore 8-F §3.1.10 Completeness](subcore_08.060_system_alignment_certification_records_recertification.md#3110-completeness).
@@ -56,11 +86,14 @@ Certifying a system is a materially binding act, so the System Certification Rec
 The System Certification Record must identify, at minimum:
 
 - **System identity, scope, and status:**
-  - the system, its System Version, its operator or steward, and its certified scope;
-  - the governing [System Charter](subcore_03.075_band_continuity.md#system-charter) (or the reasoned absence of one, where that is immaterial);
-  - affected communities and dependencies;
-  - review status, including whether the certified scope matches the System Charter's stated scope where a System Charter exists; and
-  - where the operator or steward is an [Institution](subcore_03.075_band_continuity.md#institution) that holds an Institutional Certification Record, a link to it by version, so that the institutional facts relied on are traceable ([Subcore 9-B §1 Purpose, Role, and Scope](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope));
+  - **The system:**
+    - the system, its System Version, its operator or steward, and its certified scope;
+    - the governing [System Charter](subcore_03.075_band_continuity.md#system-charter) (or the reasoned absence of one, where that is immaterial);
+  - **Who it affects and its status:**
+    - affected communities and dependencies;
+    - review status, including whether the certified scope matches the System Charter's stated scope where a System Charter exists; and
+  - **Institution link:**
+    - where the operator or steward is an [Institution](subcore_03.075_band_continuity.md#institution) that holds an Institutional Certification Record, a link to it by version, so that the institutional facts relied on are traceable ([Subcore 9-B §1 Purpose, Role, and Scope](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope));
 - **Prior System Certification Record:** for a later certification pass, a link to the completed System Certification Record it follows, kept under the Act Record rules in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and what has changed since.
 
 <a id="32-classification-and-whole-system-findings"></a>
@@ -70,14 +103,17 @@ The System Certification Record must identify, at minimum:
 The System Certification Record must identify, at minimum:
 
 - **System Classification Record:** the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record), or its required contents under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), reflecting the evaluation under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), stating:
-  - the assigned system class;
-  - the classification rationale;
-  - key assumptions, including material-impact assumptions;
-  - the dependency types present;
-  - the operational-criticality assessment, where material;
-  - uncertainty;
-  - the certification interval scaled to system class, stated for each certification status; and
-  - where classification is uncertain or contested, the precautionary system class relied on and any certification conditions pending resolution;
+  - **Class and reasons:**
+    - the assigned system class;
+    - the classification rationale;
+    - key assumptions, including material-impact assumptions;
+  - **Dependency and criticality:**
+    - the dependency types present;
+    - the operational-criticality assessment, where material;
+  - **Uncertainty and timing:**
+    - uncertainty;
+    - the certification interval scaled to system class, stated for each certification status; and
+    - where classification is uncertain or contested, the precautionary system class relied on and any certification conditions pending resolution;
 - **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) and [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), including findings on systemic scope, privacy joint-invocation, exit, assembly and dissent, time-consistency, governance, incentive, and contestability where implicated. Where systemic risk is in scope under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors), these findings must include:
   - [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation) findings and the assumptions relied on;
   - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) posture: who the disclosure is meant for or how it is routed, its timing relative to material decisions, and any justified hold-backs paired with usable substitutes; and
@@ -90,17 +126,20 @@ The System Certification Record must identify, at minimum:
 #### 3.3 System Data Types Record
 
 The System Certification Record must identify, at minimum, the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record), or its required contents under Subcore 4-A (*Data Types*), produced or verified under [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation), stating:
-- the data types materially in scope, including, for **Type K**, whether each item is **Public K** or **Private K** and the authority for any Public K designation;
-- the classification rationale for ambiguous or multi-type data;
-- the separation and cross-domain-linkage controls relied on;
-- the handling, retention, lifecycle, and infrastructure-assurance posture;
-- enough attribution capability to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-- the most recent scheduled data-type re-evaluation, under **[Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)**:
-  - its date or cycle identifier;
-  - its cadence (scaled to system class and impact); and
-  - any material retypes;
-- any justified restrictions on disclosure or audit access, with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
-- where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers the certified scope: the System Charter fields relied on, boundary findings, and any coverage gaps or certification conditions.
+- **Types and controls:**
+  - the data types materially in scope, including, for **Type K**, whether each item is **Public K** or **Private K** and the authority for any Public K designation;
+  - the classification rationale for ambiguous or multi-type data;
+  - the separation and cross-domain-linkage controls relied on;
+- **Handling and attribution:**
+  - the handling, retention, lifecycle, and infrastructure-assurance posture;
+  - enough attribution capability to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
+- **Review and disclosure:**
+  - the most recent scheduled data-type re-evaluation, under **[Subcore 4-A §8.1](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)**:
+    - its date or cycle identifier;
+    - its cadence (scaled to system class and impact); and
+    - any material retypes;
+  - any justified restrictions on disclosure or audit access, with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
+  - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers the certified scope: the System Charter fields relied on, boundary findings, and any coverage gaps or certification conditions.
 
 <a id="34-rights-floor-and-domain-findings"></a>
 
@@ -108,25 +147,36 @@ The System Certification Record must identify, at minimum, the [System Data Type
 
 For each protection in the [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) table whose trigger applies, the System Certification Record must identify, at minimum:
 
-- the materiality trigger relied on and the evaluation scope;
-- the findings for that protection:
-  - **survival essentials, educational access, and Safe Conditions** — whether certification or continued reliance would shut out or materially weaken those floors;
-  - **ecological footprint** ([Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation)) — the attribution assumptions; the lifecycle and dependency boundaries relied on; the material burdens found; the disclosure posture; and Environment-forum component findings where required;
-  - **cross-system support** ([Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)):
-    - the scope of the dependent-systems map and resource flows;
-    - findings on the integrity of the map and record (completeness, currency, and audit availability);
-    - findings on extraction and return flows;
-    - support-adequacy findings under [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support); and
-    - allocation-fairness findings;
-  - **nondiscrimination** ([Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation)) — burden-and-benefit pattern findings; protected-characteristic and proxy-discrimination findings; and substantive-fairness findings;
-  - **accessibility** ([Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation)) — substantive-participation, accommodation, and anti-denial-by-proxy findings;
-  - **educational capability** ([Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation)) — capability-building and retraining findings; assessment-transparency and contestability findings; and anti-proxy and anti-manipulation findings where material;
-  - **material stewardship and durable use** ([Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)) — lifecycle-honesty, repair-access, designed-obsolescence, post-sale-access, network-dependency, and continuity and shutdown findings;
-  - **trustworthiness** ([Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation)) — trustworthiness and false-trust findings; and perverse-incentive, challenge-path, and recovery-integrity findings where material;
-- uncertainty;
-- Sentient-forum or other assigned component findings where required;
-- any justified limits on disclosure, with their public substitutes where applicable transparency rules require them; and
-- any certification conditions, reliance limits, or reopening triggers tied to persistent harm the evaluation found.
+- **Scope and findings:**
+  - the materiality trigger relied on and the evaluation scope;
+  - the findings for that protection:
+    - **Floors and environment:**
+      - **survival essentials, educational access, and Safe Conditions** — whether certification or continued reliance would shut out or materially weaken those floors;
+      - **ecological footprint** ([Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation)) — the attribution assumptions; the lifecycle and dependency boundaries relied on; the material burdens found; the disclosure posture; and Environment-forum component findings where required;
+    - **Support, fairness, and access:**
+      - **cross-system support** ([Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)):
+        - **Map and record:**
+          - the scope of the dependent-systems map and resource flows;
+          - findings on the integrity of the map and record (completeness, currency, and audit availability);
+        - **Flows and support:**
+          - findings on extraction and return flows;
+          - support-adequacy findings under [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support); and
+        - **Fairness:**
+          - allocation-fairness findings;
+      - **nondiscrimination** ([Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation)) — burden-and-benefit pattern findings; protected-characteristic and proxy-discrimination findings; and substantive-fairness findings;
+      - **accessibility** ([Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation)) — substantive-participation, accommodation, and anti-denial-by-proxy findings;
+    - **Learning and products:**
+      - **educational capability** ([Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation)) — capability-building and retraining findings; assessment-transparency and contestability findings; and anti-proxy and anti-manipulation findings where material;
+      - **material stewardship and durable use** ([Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)) — lifecycle-honesty, repair-access, designed-obsolescence, post-sale-access, network-dependency, and continuity and shutdown findings;
+    - **Trust and safety:**
+      - **trustworthiness** ([Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation)) — trustworthiness and false-trust findings; and perverse-incentive, challenge-path, and recovery-integrity findings where material;
+      - **safe products and health information** (**Article III-F** (*Safe Products and Health Information*)) — the Technical Forums' findings under [Subcore 8-C §4.1 Technical Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#41-technical-forums) on whether warnings, health claims, and product information are accurate, backed by evidence, and current;
+- **Uncertainty and components:**
+  - uncertainty;
+  - Sentient-forum or other assigned component findings where required;
+- **Disclosure and conditions:**
+  - any justified limits on disclosure, with their public substitutes where applicable transparency rules require them; and
+  - any certification conditions, reliance limits, or reopening triggers tied to persistent harm the evaluation found.
 
 <a id="35-technical-evidence-and-review-findings"></a>
 
@@ -137,13 +187,16 @@ The System Certification Record must identify, at minimum:
 - **Technical evidence and assurance:** the technical standards, tests, measurements, uncertainty, safety margins, failure modes, security-test results, and evidence basis materially relied on, together with:
   - the regression-testing results for each recertification, as CS-4.345 (*System lifecycle*) requires: regression scope; standard and custom test suites run; results; known failures; remediations; and accepted residual risk with justification; and
   - the certification-and-review evidence package for the certification cycle, as CS-4.345 (*System lifecycle*) *Forum certification and lifecycle review* requires, covering:
-    - scope;
-    - classification;
-    - testing;
-    - residual risk;
-    - remediation readiness;
-    - monitoring; and
-    - where recertification applies, material changes since the prior System Certification Record;
+    - **Scope and testing:**
+      - scope;
+      - classification;
+      - testing;
+    - **Risk and readiness:**
+      - residual risk;
+      - remediation readiness;
+    - **Monitoring and change:**
+      - monitoring; and
+      - where recertification applies, material changes since the prior System Certification Record;
 - **Stakeholder, environmental, and integrity review:**
   - stakeholder, Rights-Floor, accessibility, dependency, and participation considerations;
   - ecological exposure, [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) attribution, environmental-precondition dependency, lifecycle burden, restoration duty, and environmental-alignment component review where material; and
@@ -188,29 +241,37 @@ The System Certification Record must identify, at minimum:
 
 The System Certification Record must identify, at minimum:
 
-- the certification outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
-- whether the system holds provisional or full certification under [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) or is Not Certified;
-- the certification interval where applicable;
-- reopening triggers; and
-- reliance limits.
+- **Outcome and status:**
+  - the certification outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
+  - whether the system holds provisional or full certification under [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) or is Not Certified;
+- **Interval and triggers:**
+  - the certification interval where applicable;
+  - reopening triggers; and
+- **Reliance:**
+  - reliance limits.
 
 <a id="39-operating-plan"></a>
 
 #### 3.9 Operating Plan
 
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [System Lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+
 The System Certification Record must also contain a concise **operating plan**, scaled to system class and material impact. The plan summarizes requirements on the same System Certification Record, and no separate document is required. It must state:
 
-- the certified scope, population, and duration of any authorized operation;
-- where the system is certified, the certification expiry, the next recertification due date, and the date by which the midpoint audit under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) must be completed;
-- for a first go-live or material expansion, the earliest permitted go-live, the notice interval, and its justification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);
-- each certification condition's timing, responsible owner, evidence of completion or continuing compliance, independent verifying authority, and consequence of violation under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);
-- who monitors actual outcomes and safeguards, what evidence and indicators they use, how often they check, and which material findings or thresholds require action or reopened review;
-- who responds to incidents, challenges, and unmet certification conditions, the applicable tier windows, and the authority for interim protection, containment, rollback, or reliance limits where required; and
-- for defects found, the corrective work, the verification criteria and findings, any remaining uncertainty, and any permitted interim reliance.
+- **Scope and dates:**
+  - the certified scope, population, and duration of any authorized operation;
+  - where the system is certified, the certification expiry, the next recertification due date, and the date by which the midpoint audit under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*) must be completed;
+  - for a first go-live or material expansion, the earliest permitted go-live, the notice interval, and its justification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);
+- **Conditions and monitoring:**
+  - each certification condition's timing, responsible owner, evidence of completion or continuing compliance, independent verifying authority, and consequence of violation under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate);
+  - who monitors actual outcomes and safeguards, what evidence and indicators they use, how often they check, and which material findings or thresholds require action or reopened review;
+- **Response and correction:**
+  - who responds to incidents, challenges, and unmet certification conditions, the applicable tier windows, and the authority for interim protection, containment, rollback, or reliance limits where required; and
+  - for defects found, the corrective work, the verification criteria and findings, any remaining uncertainty, and any permitted interim reliance.
 
 For a system that is Not Certified, the operating plan states the prohibited go-live, any separately authorized interim continued reliance, the corrective requirements, and the prerequisites for fresh review. It must not imply certified operating permission.
 
-Operating evidence and later findings that certification conditions were completed are added as links kept under the Act Record rules in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). They do not edit a completed System Certification Record in place. Detailed testing and monitoring methods remain with their incorporated owners, including [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle).
+Operating evidence and later findings that certification conditions were completed are added as links kept under the Act Record rules in [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). They do not edit a completed System Certification Record in place. Detailed testing and monitoring methods are in the implementation text listed for this section.
 
 ---
 
