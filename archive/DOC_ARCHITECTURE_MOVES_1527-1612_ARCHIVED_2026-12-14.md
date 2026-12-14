@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1611
+# Archived doc_architecture move history: moves 1527–1612
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -234,3 +234,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and tenth move (Subcore 13-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 13-A](../subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) (*Cross-Adopter Checks and Remedy-System Durability*) was compared with Chapters Twelve, Thirteen, Sixteen, Seventeen, and Twenty. No change of meaning was needed. Sixteen cleanup items were applied: five stale "Chapter Nineteen" references renamed to Chapter Thirteen; two unqualified section links to Chapter Twelve named; five long lists grouped; and Trace blocks added to §§1–4.
 
 **One thousand six hundred and eleventh move (Subcore 14-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 14-A](../subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*Anti-Constitutional Misconduct: Pattern Applications and Criteria Routing*) was compared with Chapters Two, Twelve, Fourteen, Sixteen, and Twenty-Two, Subcores 10-B, 10-D, and 10-F, and the implementation corpora. No change of meaning. Cleanup, 151 items: stale chapter names and codes updated to the current layout, "this chapter" changed to "this file", 89 long lists grouped (definition widgets left as flat rows, as in Subcore 4-I), and Trace blocks added to sections 1 and 2.
+
+**One thousand six hundred and twelfth move (Subcore 16-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 16-A](../subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*Forum Intake and Default Venue*) was compared with Chapters Twelve, Sixteen, and Seventeen, Subcore 10-B, and the Forum Corpus. No change of meaning. Cleanup, 10 items: Trace blocks added to all eight sections, the section 1 plain-terms line moved to the top, and a sentence in section 4 that named only Chapter Ten now also names Subcore 10-B.

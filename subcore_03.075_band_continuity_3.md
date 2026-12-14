@@ -249,14 +249,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-B §6.1](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) (S8-B §6.1) (*system alignment certification footprint evaluation*).
 - Owner floors: [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) and [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*).
 - Read with: the
-  - [Ecological Integrity, Footprint, and Sustainability cluster](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent),
-  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
-  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency), and
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+  - **Cluster and ecological conditions:**
+    - [Ecological Integrity, Footprint, and Sustainability cluster](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent);
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity); and
+    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
+  - **Environmental and intergenerational context:**
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility).
+  - **Evidence and evaluation:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+    - [Transparency](subcore_03.085_band_oversight.md#transparency); and
+    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
 
 </details>
 
