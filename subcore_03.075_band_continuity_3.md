@@ -592,14 +592,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (authorization / emergency discipline); [Preamble §3.2](core_00.000_preamble.md#32-governance-layers) (Constitutional Contract Layer vs Stakeholder System Participation, where constitutional continuity is at stake).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Read with:
-  - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
-  - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
-  - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **Authorization and capture:**
+    - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
+    - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
+    - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+    - [Governance](subcore_03.070_band_accountability_2.md#governance), and
+    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture); and
+  - **Oversight and recovery:**
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
+    - [Contestability](subcore_03.070_band_accountability.md#contestability), and
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 - Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
@@ -607,9 +609,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Emergency or contingency affecting the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer), including:
-    - continuity, preservation, restoration, or temporary protection of the lawful conditions under which governing authority is authorized, reauthorized, challenged, or kept from capture; and
-    - preservation of the possibility of lawful [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice).
+  - **In scope:**
+    - **Covers:** Emergency or contingency affecting the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer), including:
+      - continuity, preservation, restoration, or temporary protection of the lawful conditions under which governing authority is authorized, reauthorized, challenged, or kept from capture; and
+      - preservation of the possibility of lawful [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice).
+    - **Rule:** This emergency path preserves lawful authorization and keeps constitutional choice possible. It does not create, substitute for, amend, or durably restructure governing authority.
+    - **Not a defense:** an emergency label does not excuse bypassing Foundational Constitutional Choice, evading Chapter Twenty-Three validity procedures, or normalizing emergency authority after the predicate fails.
   - **Out of scope:**
     - ordinary stakeholder-process expedience; or
     - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) —
@@ -619,21 +624,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Verify that any constitutional-emergency measure:
-    - is limited to preservation, continuity, anti-capture, restoration, or preparation for lawful authorization pathways;
-    - is time-limited;
-    - is documented;
-    - is independently reviewable;
-    - is contestable on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden);
-    - is reversible or restorable where feasible under [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*); and
-    - routes permanent or durable changes through the ordinary constitutional authorization, adoption, amendment, or reauthorization pathway.
+    - **Purpose:** is limited to preserving continuity, preventing capture, restoring lawful conditions, or preparing a lawful authorization pathway;
+    - **Review:** is time-limited, documented, independently reviewable, and contestable on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden);
+    - **Recovery:** is reversible or restorable where feasible under [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency) and **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*); and
+    - **Durable changes:** routes permanent or durable changes through ordinary constitutional authorization, adoption, amendment, or reauthorization.
 <a id="constitutional-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
-    - creating, substituting for, amending, or durably restructuring constitutional authority under an emergency label;
-    - emergency continuity, temporary stewardship, compromised-channel exclusion, crisis delegation, or subversion response used to entrench a new governing authority;
-    - bypassing [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-    - evading Chapter Twenty-Three validity procedures; or
-    - normalizing emergency constitutional power after the emergency predicate fails.
+    - **Creating or entrenching authority:** creating, substituting for, amending, or durably restructuring constitutional authority under an emergency label, or using emergency continuity, temporary stewardship, compromised-channel exclusion, crisis delegation, or subversion response to entrench new governing authority;
+    - **Bypassing authorization:** bypassing [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) or evading Chapter Twenty-Three validity procedures; or
+    - **Normalizing emergency power:** continuing emergency constitutional power after the emergency predicate fails.
 
 ---
 
@@ -647,15 +647,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [Preamble — Stakeholder System Participation](core_00.000_preamble.md#preamble--foundational-requirements) (emergency within SSP layer).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Read with:
-  - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
-  - [Stakeholder](subcore_03.090_band_participation.md#stakeholder),
-  - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
-  - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
-  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice),
-  - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **Emergency pathways:**
+    - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
+    - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice), and
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility);
+  - **Stakeholder participation:**
+    - [Stakeholder](subcore_03.090_band_participation.md#stakeholder),
+    - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
+    - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight), and
+    - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice); and
+  - **Oversight and process:**
+    - [Governance](subcore_03.070_band_accountability_2.md#governance) and
+    - [Contestability](subcore_03.070_band_accountability.md#contestability).
 - Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
@@ -663,10 +666,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Emergency or contingency within the **Stakeholder System Participation** layer, including:
-    - temporary deviation from ordinary participation, representation, deliberation, notice, access, review, service-continuity, or decision-resolution procedure inside an already-authorized system, institution, or bounded decision domain;
-    - expedited or temporarily modified stakeholder-system procedure to prevent imminent material harm; and
-    - preservation of affected-party notice, challenge, restoration, and proportionate participation on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+  - **In scope:**
+    - **Covers:** Emergency or contingency within the **Stakeholder System Participation** layer, including:
+      - temporary deviation from ordinary procedure within an already-authorized system, institution, or bounded decision domain, for:
+        - participation, representation, deliberation, or notice; and
+        - access, review, service continuity, or decision resolution;
+      - expedited or temporarily modified stakeholder-system procedure to prevent imminent material harm; and
+      - preservation of affected-party notice, challenge, restoration, and proportionate participation on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+    - **Rule:** Emergency procedure stays within an already-authorized governance structure.
+      - Record deferred participation and access, then restore or reopen them on the restore-challenge windows in [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+      - A binding decision before ordinary deliberation must also satisfy [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - **Not a defense:** symbolic consultation, suppressed challenge, indefinite deferral, or temporary emergency weighting does not satisfy the participation and restoration requirements.
   - **Out of scope:**
     - ordinary [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) or participation outside an emergency predicate; or
     - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) —
