@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T23:48:49+00:00",
+  "generated_at": "2026-12-14T23:52:37+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1298,12 +1298,12 @@
       ]
     },
     "subcore_03.075_band_continuity_2.md": {
-      "total_lines": 1576,
+      "total_lines": 1583,
       "sections": [
-        {"header":"SUBCORE 3-L2: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 1","level":1,"line_start":2,"line_end":1576,"anchor":"#subcore-3-l2-continuity-definitions"},
+        {"header":"SUBCORE 3-L2: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 1","level":1,"line_start":2,"line_end":1583,"anchor":"#subcore-3-l2-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":36,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":37,"line_end":54,"anchor":null},
-        {"header":"Continuity: Semi-Independent Terms","level":3,"line_start":55,"line_end":1576,"anchor":"#continuity-semi-independent-terms"},
+        {"header":"Continuity: Semi-Independent Terms","level":3,"line_start":55,"line_end":1583,"anchor":"#continuity-semi-independent-terms"},
         {"header":"System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":4,"line_start":59,"line_end":90,"anchor":null},
         {"header":"System Alignment Certification","level":4,"line_start":91,"line_end":222,"anchor":"#system-alignment-certification-constitutional"},
         {"header":"System Certification Record","level":4,"line_start":223,"line_end":334,"anchor":"#system-certification-record-constitutional"},
@@ -1323,8 +1323,8 @@
         {"header":"Shared-System Capacity","level":4,"line_start":1173,"line_end":1242,"anchor":"#shared-system-capacity-constitutional"},
         {"header":"Constitutional Efficiency","level":4,"line_start":1243,"line_end":1334,"anchor":"#constitutional-efficiency"},
         {"header":"Productive Capacity","level":4,"line_start":1335,"line_end":1412,"anchor":"#productive-capacity-constitutional"},
-        {"header":"Avoidable Burden","level":4,"line_start":1413,"line_end":1502,"anchor":"#avoidable-burden"},
-        {"header":"Burden-Reduction Duty","level":4,"line_start":1503,"line_end":1576,"anchor":"#burden-reduction-duty-constitutional"}
+        {"header":"Avoidable Burden","level":4,"line_start":1413,"line_end":1504,"anchor":"#avoidable-burden"},
+        {"header":"Burden-Reduction Duty","level":4,"line_start":1505,"line_end":1583,"anchor":"#burden-reduction-duty-constitutional"}
       ]
     },
     "subcore_03.075_band_continuity_3.md": {

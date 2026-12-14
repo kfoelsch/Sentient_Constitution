@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1704
+# Archived doc_architecture move history: moves 1527–1705
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -418,3 +418,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.230 checked: 1 cleanup item, applied across the CI folder. File-level Read with lines no longer list the file itself, in CI-4.230, CI-4.235, CI-4.260, CI-4.270 and CI-16.205. No migration candidates. No rule changes.
 
 **One thousand seven hundred and fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.240 checked: 1 cleanup item (bold markup on the CS-8.305 and Subcore 8-A pointer). Checked against **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*): the core already holds the record-relief duty and the anti-circumvention rule, so there are no migration candidates. The tracker also records CI-0.205 to CI-4.235 as done (the tracker update had missed CI rows), CI-4.235 with no changes, and CI-4.215 as checked with a decision pending. No rule changes.
+
+**One thousand seven hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.250 checked: 3 cleanup items, and the same fix swept across the CI and CF folders. A section's Trace Read with list no longer cites the section itself, in 31 places across 7 CI and 7 CF files. CI-4.245 was checked with no changes. No migration candidates. No rule changes.

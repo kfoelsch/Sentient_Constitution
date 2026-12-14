@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-14T23:48:49+00:00",
+  "generated_at": "2026-12-14T23:52:37+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 336,
   "definitions": [
@@ -24,11 +24,11 @@
     {"term":"Authority Stack and Internal Hierarchy","source_file":"subcore_03.080_band_integrative.md","anchor":"#authority-stack","line_start":1315,"line_end":1447,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.I1 Corpus and Authority Stack","cluster_file":"subcore_03.080_band_integrative.md","line":1232}},
     {"term":"Autonomous Coercion Tool","source_file":"subcore_03.070_band_accountability_3.md","anchor":"#autonomous-coercion-tool-constitutional","line_start":2648,"line_end":2721,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm","cluster_file":"subcore_03.070_band_accountability_3.md","line":2267}},
     {"term":"Autonomous Lethal System","source_file":"subcore_03.070_band_accountability_3.md","anchor":"#autonomous-lethal-system-constitutional","line_start":2354,"line_end":2416,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm","cluster_file":"subcore_03.070_band_accountability_3.md","line":2263}},
-    {"term":"Avoidable Burden","source_file":"subcore_03.075_band_continuity_2.md","anchor":"#avoidable-burden","line_start":1413,"line_end":1502,"category":"semi_independent","cluster_membership":null},
+    {"term":"Avoidable Burden","source_file":"subcore_03.075_band_continuity_2.md","anchor":"#avoidable-burden","line_start":1413,"line_end":1504,"category":"semi_independent","cluster_membership":null},
     {"term":"Best-Interest Standard","source_file":"subcore_03.090_band_participation_2.md","anchor":"#best-interest-standard-constitutional","line_start":1572,"line_end":1623,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability","cluster_file":"subcore_03.090_band_participation_2.md","line":1512}},
     {"term":"Binding Stakeholder Choice — Decision-Resolution Requirements","source_file":"subcore_03.090_band_participation_2.md","anchor":"#binding-stakeholder-choice-decision-resolution-requirements","line_start":956,"line_end":1011,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.P2 Binding Stakeholder Choice","cluster_file":"subcore_03.090_band_participation_2.md","line":938}},
     {"term":"Bodily-Maintenance Access","source_file":"subcore_03.075_band_continuity_3.md","anchor":"#bodily-maintenance-access-constitutional","line_start":1985,"line_end":2041,"category":"semi_independent","cluster_membership":null},
-    {"term":"Burden-Reduction Duty","source_file":"subcore_03.075_band_continuity_2.md","anchor":"#burden-reduction-duty-constitutional","line_start":1503,"line_end":1576,"category":"semi_independent","cluster_membership":null},
+    {"term":"Burden-Reduction Duty","source_file":"subcore_03.075_band_continuity_2.md","anchor":"#burden-reduction-duty-constitutional","line_start":1505,"line_end":1583,"category":"semi_independent","cluster_membership":null},
     {"term":"Business Creation","source_file":"subcore_03.090_band_participation.md","anchor":"#business-creation-constitutional","line_start":807,"line_end":884,"category":"semi_independent","cluster_membership":null},
     {"term":"Capability Requirement","source_file":"subcore_03.085_band_oversight.md","anchor":"#capability-requirement","line_start":108,"line_end":146,"category":"semi_independent","cluster_membership":null},
     {"term":"Cascading Failure","source_file":"subcore_03.075_band_continuity_2.md","anchor":"#cascading-failure","line_start":1033,"line_end":1084,"category":"semi_independent","cluster_membership":null},

@@ -1463,12 +1463,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Who carries the work:** Compare what the system handles with what each affected sentient must do before and after the change. Include work transferred to other sentients, including unpaid helpers. Account separately for the materials, infrastructure, and energy used. A transfer alone does not establish a reduction in [Avoidable Burden](#avoidable-burden).
   - **Secondary measure:** other measures that distinguish required cost from avoidable cost:
-    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
-    - [Necessity](subcore_03.070_band_accountability.md#necessity);
-    - [Feasibility](subcore_03.070_band_accountability.md#feasibility);
-    - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty);
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+    - Decision constraints:
+      - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+      - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+      - [Feasibility](subcore_03.070_band_accountability.md#feasibility).
+    - Burden and capacity measures:
+      - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty);
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
 
     **Secondary assessment:** When evaluating the primary trace, test whether any of the following would preserve the same constitutional outcomes with less burden:
     - simplification;
@@ -1509,13 +1511,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), and
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+  - Capacity and burden:
+    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Harm and challenge:
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
+    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - Safety and truth:
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); and
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
 
 </details>
 
@@ -1547,11 +1552,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - unclear routing; or
     - obsolete steps.
   - **Secondary measure:** other measures that bound how burden reduction may be pursued:
-    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - Capacity and burden:
+      - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+    - Harm and review:
+      - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
     **Secondary assessment:** When evaluating the primary trace, distinguish burden reduction from:
     - Rights-Floor erosion;
