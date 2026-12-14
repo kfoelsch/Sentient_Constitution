@@ -717,6 +717,14 @@
         "CI-4.270"
       ],
       "why": "Subcore files have no Core home of their own; institutions' local duties for publication, peer review, replication, and evidence stewardship are carried out in the institutions implementation file."
+    },
+    {
+      "file": "subcore_07.110_public_creation_and_invention_office.md",
+      "heading": "6. Open-Licensing Fee Schedules",
+      "owners": [
+        "CI-4.265"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' duties for innovation reward, disclosure, and open-licensing fees are carried out in the institutions implementation file."
     }
   ]
 }
