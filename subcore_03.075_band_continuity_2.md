@@ -671,14 +671,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Safety, harm, and risk as constitutional measurement*); Principles: [4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint); [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) (S8-B §4.2.1) (*SAC risk-evaluation half of the evaluation-and-disclosure bridge*); [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record*).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Read with:
-  - [Risk](subcore_03.075_band_continuity_2.md#risk),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-  - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability),
-  - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure), and
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
+  - Risk pathways:
+    - [Risk](subcore_03.075_band_continuity_2.md#risk);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+  - Safety and material stakes:
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk); and
+    - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - Disclosure and certification:
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure); and
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
 
 </details>
 
@@ -726,12 +729,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Wellbeing as constitutional measurement*); Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim.
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Read with:
-  - [Harm](subcore_03.070_band_accountability_3.md#harm),
-  - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm),
-  - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - Harm and hostile conditions:
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+  - System relations and surroundings:
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - Agency:
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 
 </details>
 
@@ -762,13 +768,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation; and
       - supporting [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships.
   - **Secondary measure:** co-measures for the primary trace:
-    - [Harm](subcore_03.070_band_accountability_3.md#harm);
-    - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm);
-    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying);
-    - [Risk](subcore_03.075_band_continuity_2.md#risk);
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - Harm and hostile conditions:
+      - [Harm](subcore_03.070_band_accountability_3.md#harm);
+      - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+      - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+    - Operating conditions and system relations:
+      - [Risk](subcore_03.075_band_continuity_2.md#risk);
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - Agency:
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 
     **Secondary assessment:** When evaluating the primary trace, include each secondary co-measure where materially implicated, including:
     - emotional, social, or relational effects under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
@@ -789,12 +798,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - reputation scores; or
     - aggregate indicators offered as the wellbeing condition itself.
   - **Secondary failure:** preserving or improving proxy or aggregate indicators while:
-    - materially degrading sentient-experienced conditions under the Ontological component;
-    - materially degrading [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or participation;
-    - materially degrading [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships;
-    - materially degrading [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - incurring material [Harm](subcore_03.070_band_accountability_3.md#harm) or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); or
-    - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions.
+    - degrading lived conditions and agency:
+      - materially degrading sentient-experienced conditions under the Ontological component; or
+      - materially degrading [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or participation;
+    - degrading system relations and surroundings:
+      - materially degrading [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; or
+      - materially degrading [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+    - causing harm or hostile conditions:
+      - incurring material [Harm](subcore_03.070_band_accountability_3.md#harm) or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); or
+      - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions.
   - **Tertiary failure:**
     - treating proxy satisfaction as dispositive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable; or
     - refusing correction after divergence between reported wellbeing and constitutional outcomes.

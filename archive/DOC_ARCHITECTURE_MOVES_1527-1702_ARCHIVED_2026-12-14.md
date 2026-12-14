@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1701
+# Archived doc_architecture move history: moves 1527–1702
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -412,3 +412,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundredth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.210 checked: 4 cleanup items. The file-level Read with list drops two self-references and a repeat of the Upstream CJS-0.110 §3 entry, and now names **CI-8.210 §4** (survival floors and markets), which the orientation cites, in place of **CI-8.210 §3** (delegated subunits). No migration candidates. No rule changes.
 
 **One thousand seven hundred and first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.220 checked: 2 cleanup items, both self-references (one dropped from Read with, one now "this file"). No migration candidates. No rule changes.
+
+**One thousand seven hundred and second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.225 checked: 4 cleanup items. Three citations of **CI-4.205 §4**, which moved to Subcore 20-A §3 on 2026-11-20, now point to [Subcore 20-A §3 Governance Disclosure Report](../subcore_20.010_governance_disclosure.md#3-governance-disclosure-report); the unpaid-care line says its fields are added to that report, whose list is a minimum. The CI-0.215 compliance map row for CI-4.205 §4 notes the move. No migration candidates. No rule changes.
