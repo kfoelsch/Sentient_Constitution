@@ -272,7 +272,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score; or
     - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) alone —
     those sit under their own homes or as components, not as this full record.
-  - Canonical record contents, integrity, supervisory sequence, Standing-Record bridge, and reopening triggers are stated in [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record); this entry is the Chapter Three meaning only.
+  - [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) is canonical for record contents and integrity, supervisory sequence, the Standing-Record bridge, and reopening triggers. This entry provides the Chapter Three meaning only.
 <a id="system-certification-record-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

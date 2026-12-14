@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1683:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1683_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1683_ARCHIVED_2026-12-14.md) (base commit `d28160b69`). Entries retain their original wording.
-
-**One thousand six hundred and eighty-fourth move (CS-4.335 consistency check; cleanup only; 2026-12-14; committed).** [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) (*Resource Allocation and Funding Stewardship*) was compared with Articles I-B, V-A, V-B, XIV, XVII, XVIII-A, XXI-A, XXIX-A, and XXXII, Chapter Seventeen §5, Subcores 4-A, 8-A, and 8-B, and the joint-structure clusters. The reauthorization clock matches the class-to-tier rule in Chapter Four. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: two long lists grouped.
+**Historical moves 1527–1684:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1684_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1684_ARCHIVED_2026-12-14.md) (base commit `08b69b9a0`). Entries retain their original wording.
 
 **One thousand six hundred and eighty-fifth move (CS-4.340 consistency check; cleanup only; 2026-12-14; committed).** [CS-4.340](corpus_systems/cs_04.340_system_requirements.md) (*System Requirements*) was compared with Articles XVII-A and XVII-B, Subcores 4-A, 8-A, 8-F, and 10-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: two in-file section links given their file ID; the Subcore 10-B §4.2 link given its title; and the "What this file does not own" list grouped.
 
@@ -1751,6 +1749,8 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and thirty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-B pointer as two plain sentences, separating its owner statement from the limit on this Chapter Three entry. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 9 inline lists remaining in 3-L2.
 
-**One thousand seven hundred and thirty-third move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** The System Certification Record Trace now separates the canonical record owner from the four supporting read-with references. All links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 8 inline lists remaining in 3-L2.
+**One thousand seven hundred and thirty-third move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** The System Certification Record Trace now separates the canonical record owner from the four supporting read-with references. All links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 8 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-fourth move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Reworded the canonical Subcore 8-F pointer in the System Certification Record entry to name what Subcore 8-F governs and clarify that this entry states only the Chapter Three meaning. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 7 inline lists remaining in 3-L2.
 
 **Next file:** [README.md](README.md)
