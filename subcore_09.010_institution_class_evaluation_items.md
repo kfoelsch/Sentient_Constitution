@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Chapter Eleven: §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Chapter Eleven keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), which keeps who is certified, the rule that certification is no gate on forming or running, the first-certification window, scaling by class, and the evaluations where implicated whole, and one line for each guarantee in this file; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), whose evaluations this file applies to an Institution.
 > **Downstream:** [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) (*the findings the forums review*); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (*Institutional Alignment Certification — Evaluation*).
+- Read with: [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
+
+</details>
+
+<br>
+
 Subcore 9-A is the constitutional owner of the **detailed tests of an Institution's evaluation**: the factors that set its class, the full test for each of the eight whole-institution items and for the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and the trigger and governing evaluation for each Rights-Floor and domain protection. [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Nine says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
 
 ### 2. Why the Tests Are the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: **Article XV-A** (*Non-Capture Structure*).
+
+</details>
+
+<br>
 
 *In plain terms: an Institution that could choose its own class or soften the tests would grade itself. Fixed tests stop that.*
 
@@ -45,6 +65,16 @@ An Institution decides a great deal for those who depend on it, and it has every
 <a id="3-institution-class-factors"></a>
 ### 3. Institution Class Factors
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*).
+- Read with: [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
+
+</details>
+
+<br>
+
 *In plain terms: how an Institution's class is worked out from what it actually decides, holds, and controls.*
 
 Institution class is decided by the greatest material impact the Institution has, under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), on these factors:
@@ -67,6 +97,16 @@ Institution class is decided by the greatest material impact the Institution has
 
 <a id="4-the-eight-evaluation-items"></a>
 ### 4. The Eight Evaluation Items
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
+- Read with: [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation).
+
+</details>
+
+<br>
 
 *In plain terms: the full test for each of the eight things every Institution's certification looks at, and for systemic risk and data handling where they apply.*
 
@@ -98,31 +138,34 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - For each System the Institution runs, the evaluation checks that a System Certification Record is in force or inside its Adoption Transition window, and that the Institution has done what that System Certification Record's certification conditions require of the Institution.
    - An expired, withdrawn, failed, or missing certification with no recorded reason is a finding that [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) then carries to the Institution.
 7. **Office-holder standing and authenticity:**
-   - The formation check statement published under [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) is tested against observed operation and is not taken on attestation.
-   - For each covered office the forums check the standing facts against verified Standing Records, and find authenticity from evidence on control, interests and rewards, conduct, and protected voice. That means:
-     - who actually directs the holder;
-     - what the holder is paid and promoted for;
-     - what the holder has verifiably done in the function; and
-     - whether anyone, the holder included, who made a [protected report](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) or refused an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) was penalized for it.
-   - Staff who hold no covered office are not checked one by one. The staff safeguards check ([Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)) covers them, and the forums test it against observed operation in the same way. It asks whether:
-     - the Institution's appointment, pay, promotion, and removal rules do not reward working against its stated purpose;
-     - a protected reporting route exists, and no staff member who used it, or who refused an unlawful or unconstitutional instruction, has been penalized; and
-     - the rights in [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) are intact.
-   - Each of these is a finding:
-     - a holder who is a nominee for an undisclosed controller;
-     - a covered office that exists only on paper: the Institutional Charter or Charter Role Map names it, but no one actually holds it and does its work;
-     - a reward structure that pays holders for doing what the Institutional Charter's published limits forbid; and
-     - a statement that is false or incomplete.
-   - Findings are about the office and the structure. They attach to a named sentient only through the verified-input gate in [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
-   - The formation check is not a test of belief, although a verified statement that others deserve harm or discriminatory treatment is conduct and counts against the holder, as [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) sets out.
-   - Items 3, 4, and 5 are read with this one, and a fact found under one of them is not found again under another.
+   - **The test:**
+     - The formation check statement published under [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) is tested against observed operation and is not taken on attestation.
+     - For each covered office the forums check the standing facts against verified Standing Records, and find authenticity from evidence on control, interests and rewards, conduct, and protected voice. That means:
+       - who actually directs the holder;
+       - what the holder is paid and promoted for;
+       - what the holder has verifiably done in the function; and
+       - whether anyone, the holder included, who made a [protected report](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) or refused an unlawful or unconstitutional instruction ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) was penalized for it.
+     - Staff who hold no covered office are not checked one by one. The staff safeguards check ([Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)) covers them, and the forums test it against observed operation in the same way. It asks whether:
+       - the Institution's appointment, pay, promotion, and removal rules do not reward working against its stated purpose;
+       - a protected reporting route exists, and no staff member who used it, or who refused an unlawful or unconstitutional instruction, has been penalized; and
+       - the rights in [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) are intact.
+   - **Findings:**
+     - Each of these is a finding:
+       - a holder who is a nominee for an undisclosed controller;
+       - a covered office that exists only on paper: the Institutional Charter or Charter Role Map names it, but no one actually holds it and does its work;
+       - a reward structure that pays holders for doing what the Institutional Charter's published limits forbid; and
+       - a statement that is false or incomplete.
+     - Findings are about the office and the structure. They attach to a named sentient only through the verified-input gate in [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
+   - **Limits:**
+     - The formation check is not a test of belief, although a verified statement that others deserve harm or discriminatory treatment is conduct and counts against the holder, as [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) sets out.
+     - Items 3, 4, and 5 are read with this one, and a fact found under one of them is not found again under another.
 8. **The Institution's own institutional duties:**
    - The Institution's compliance with the institutional duties that adopted institutional text places on it is tested against observed operation, and not taken on attestation. Those duties are **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*), **CI-4.215** (*Resource stewardship and incentive integrity*), and **CI-19.210** (*Remedy systems and institutional redress capacity*).
    - The test asks whether the Institution's oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer inside the times the Institution itself states. Those times may not be longer than the floor timing for the Institution's class ([Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) and the matching tier's targets in [CF-16.445 §5.1 Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds)), and a stated time that is longer is itself a finding.
    - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
    - The duties stay with those texts and are cited, not restated. A fact found under items 3 to 5 is not found again under this one.
 
-**Two more parts of Chapter Eight §4 Whole-System Certification Evaluation.** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) also asks two things of a System that apply to an Institution's own conduct. They are part of the Institution's evaluation, each only where its own trigger is met:
+**Two more parts of Subcore 8-B §4 Whole-System Certification Evaluation.** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) also asks two things of a System that apply to an Institution's own conduct. They are part of the Institution's evaluation, each only where its own trigger is met:
 
 - **Systemic scope and risk factors:**
   - **Applies when:** the Institution's own conduct puts systemic Risk in scope under the factors of [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors): harms at the largest scales, how effects spread and build up (including what fails downstream when the Institution's own service fails), and how the Institution's activity could be misused or mis-scoped.
@@ -137,43 +180,57 @@ The rule in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_instit
 <a id="5-rights-floor-and-domain-triggers"></a>
 ### 5. Rights-Floor and Domain Triggers
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+- Read with: [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+
+</details>
+
+<br>
+
 *In plain terms: for each protection, what the Institution must be doing for the evaluation to run, and which evaluation then applies.*
 
 Each evaluation below runs on the Institution's own conduct only where its trigger is met, under [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations):
 
-- **Article I-B** (*Ecological Footprint and Transparency*):
-  - **Applies when:** the Institution carries material attributable environmental burdens.
-  - **Evaluated under:** [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation).
-- **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**:
-  - **Applies when:** the Institution designs, makes, sells, updates, licenses, services, or runs the services behind durable or network-dependent products that sentients own or rely on, or ends those services.
-  - **Evaluated under:** [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation).
-- **Article III-A** (*Survival*):
-  - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to survival essentials.
-  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
-- **Article III-F** (*Safe Products and Health Information*):
-  - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
-  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
-- **Article IV** (*Right to Sentient-Centered Education*):
-  - **Applies when:** the Institution ranks, assesses, recommends, places, or credential-gates sentients in educational or training contexts, or gates retraining and lifelong-learning pathways.
-  - **Evaluated under:** [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation).
-- **Article IV-A** (*Equal Educational Access*):
-  - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to education.
-  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation) and [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) where their triggers apply.
-- **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), including **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*):
-  - **Applies when:** the Institution allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies on which other systems or sentients rely.
-  - **Evaluated under:** [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation).
-- **Article VI-C** (*Nondiscrimination*):
-  - **Applies when:** the Institution classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients.
-  - **Evaluated under:** [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).
-- **Article VI-D** (*Accessibility*):
-  - **Applies when:** the Institution gates substantive participation in constitutionally relevant domains.
-  - **Evaluated under:** [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation).
-- **Article XVII** (*Right to Reliable and Trustworthy Systems*):
-  - **Applies when:** the Institution shapes sentient reliance on represented behavior, limits, risks, challenge paths, or remediation.
-  - **Evaluated under:** [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation).
-- **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Safe Conditions**:
-  - **Applies when:** the Institution supplies or gates productive activity, or supplies, allocates, prices, hosts, or terminates access to Safe Conditions.
-  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
+- **Environment and durable products:**
+  - **Article I-B** (*Ecological Footprint and Transparency*):
+    - **Applies when:** the Institution carries material attributable environmental burdens.
+    - **Evaluated under:** [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation).
+  - **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**:
+    - **Applies when:** the Institution designs, makes, sells, updates, licenses, services, or runs the services behind durable or network-dependent products that sentients own or rely on, or ends those services.
+    - **Evaluated under:** [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation).
+- **Survival, safety, and education:**
+  - **Article III-A** (*Survival*):
+    - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to survival essentials.
+    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
+  - **Article III-F** (*Safe Products and Health Information*):
+    - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
+    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
+  - **Article IV** (*Right to Sentient-Centered Education*):
+    - **Applies when:** the Institution ranks, assesses, recommends, places, or credential-gates sentients in educational or training contexts, or gates retraining and lifelong-learning pathways.
+    - **Evaluated under:** [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation).
+  - **Article IV-A** (*Equal Educational Access*):
+    - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to education.
+    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation) and [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) where their triggers apply.
+- **Resources, fairness, and access:**
+  - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), including **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*):
+    - **Applies when:** the Institution allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies on which other systems or sentients rely.
+    - **Evaluated under:** [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation).
+  - **Article VI-C** (*Nondiscrimination*):
+    - **Applies when:** the Institution classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients.
+    - **Evaluated under:** [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).
+  - **Article VI-D** (*Accessibility*):
+    - **Applies when:** the Institution gates substantive participation in constitutionally relevant domains.
+    - **Evaluated under:** [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation).
+- **Reliability:**
+  - **Article XVII** (*Right to Reliable and Trustworthy Systems*):
+    - **Applies when:** the Institution shapes sentient reliance on represented behavior, limits, risks, challenge paths, or remediation.
+    - **Evaluated under:** [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation).
+  - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Safe Conditions**:
+    - **Applies when:** the Institution supplies or gates productive activity, or supplies, allocates, prices, hosts, or terminates access to Safe Conditions.
+    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T04:55:08+00:00",
+  "generated_at": "2026-12-14T04:57:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2126,14 +2126,14 @@
       ]
     },
     "subcore_09.010_institution_class_evaluation_items.md": {
-      "total_lines": 182,
+      "total_lines": 239,
       "sections": [
-        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":182,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
-        {"header":"3. Institution Class Factors","level":3,"line_start":46,"line_end":68,"anchor":"#3-institution-class-factors"},
-        {"header":"4. The Eight Evaluation Items","level":3,"line_start":69,"line_end":137,"anchor":"#4-the-eight-evaluation-items"},
-        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":138,"line_end":182,"anchor":"#5-rights-floor-and-domain-triggers"}
+        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":239,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
+        {"header":"3. Institution Class Factors","level":3,"line_start":66,"line_end":98,"anchor":"#3-institution-class-factors"},
+        {"header":"4. The Eight Evaluation Items","level":3,"line_start":99,"line_end":180,"anchor":"#4-the-eight-evaluation-items"},
+        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":181,"line_end":239,"anchor":"#5-rights-floor-and-domain-triggers"}
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
