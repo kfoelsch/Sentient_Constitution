@@ -97,6 +97,7 @@ EXPECTED_TOPIC_GROUPS: dict[str, list[str]] = {
         "Standardization",
         "Market Structure",
         "Market Concentration Threshold",
+        "Consolidation Ceiling",
     ],
     "#### Systemic Effects and Capture": [
         "Systemic",

@@ -311,6 +311,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance)
 - [Consent](subcore_03.090_band_participation.md#consent)
 - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)
+- [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling)
 - [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive)
 - [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter)
 - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision)

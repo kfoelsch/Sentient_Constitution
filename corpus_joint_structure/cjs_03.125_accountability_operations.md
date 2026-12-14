@@ -138,18 +138,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
 
 *In plain terms: adopters may choose their own numbers and triggers, but not so high that concentration never matters, not so narrow that shell companies dodge the rule, and not so weak that review never happens.*
 
-Adopters must define [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold) indicators and activate mitigation when thresholds are crossed or credibly approached. Threshold-setting must follow this discipline:
-
-- **Requirement preservation:** No adopter-set threshold may sit above the point at which material concentration would predictably degrade wellbeing, agency, dignity, or ecological integrity for other sentients. Setting thresholds above that point is non-compliant — whatever the justification, including efficiency, competitiveness, productive-capacity, scale-economies, or emergency framing.
-- **Substance over form:** Thresholds judge substantive concentration, not headcount of legal entities. In scope where they produce concentrated material effect without formal concentration: federated structures, shell entities, interlocking directorates, cross-platform integration, information-sphere control, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship capture, and comparable indirection. Aggregation through federated structures to evade the threshold is non-compliant.
-- **Anti-nullification:** Adopter-tunable does **not** mean adopter-optional. Non-compliant nullifications of the floor under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) include:
-  - thresholds set so high they foreseeably never bind;
-  - thresholds paired with unused or unusable enforcement tools; and
-  - threshold regimes that produce no actual review or intervention.
-- **Heightened scrutiny:** When concentration meaningfully touches any of the following, that article's tougher standards still apply — even when ordinary concentration thresholds have not been crossed:
-  - [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*): existential risk and ecological recovery capacity;
-  - [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*): whether systems can be relied on; and
-  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*): limits on hidden or covert power.
+The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and heightened scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold). This section states how review applies them.
 
 <a id="market-concentration-threshold-activation"></a>
 Market-concentration threshold activation
@@ -157,13 +146,13 @@ Market-concentration threshold activation
 *In plain terms: define real concentration indicators, and act when they are crossed or clearly about to be — not after harm is locked in.*
 
 - **What it is**
-  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny discipline above.
+  - **In scope:** Systems must define concentration indicators and thresholds, and activate mitigation when thresholds are crossed or credibly approached, under the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold).
   - **Out of scope:** ordinary market-share commentary or competitive analysis with no adopter threshold, mitigation trigger, or concentration-floor stake.
 <a id="market-concentration-threshold-activation-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** lasting control, dependency concentration, and interface-gatekeeping metrics, available mitigation options, and the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny discipline above
+  - **Primary measure:** lasting control, dependency concentration, and interface-gatekeeping metrics, available mitigation options, and the rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold)
 
-    **Primary assessment:** Reviewers must verify metrics such as lasting control, dependency concentration, and interface gatekeeping, along with available mitigation options, together with the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny discipline above.
+    **Primary assessment:** Reviewers must verify metrics such as lasting control, dependency concentration, and interface gatekeeping, along with available mitigation options, together with the rules of [Market Concentration Threshold](../subcore_03.070_band_accountability_2.md#market-concentration-threshold).
 <a id="market-concentration-threshold-activation-c"></a>
 - **What must hold**
   - **Primary failure:** Persistent concentration without effective mitigation; threshold regimes that nullify the constitutional requirements.
@@ -258,11 +247,7 @@ Ceiling design must follow evidence about how the domain actually works. Adopter
 
 Read the cross-domain and federated-structure risk patterns in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) when designing either ceiling type. Either ceiling type must account for dependency density, switching costs, lock-in, availability of practical substitutes, and ecological burden concentration or control over environmental preconditions where materially relevant.
 
-Crossing an adopted consolidation ceiling creates a rebuttable presumption of non-compliance and triggers heightened review. The presumption may be rebutted only with clear, reviewable evidence that the consolidation is necessary, proportionate, and consistent with Subcore 3-C evidence duties; that any scale benefit traces to constitutional outcomes; and that the consolidation does not materially degrade contestability, Rights-Floor protections, labor mobility, fair bargaining, ecological integrity, interoperability, exit, or constitutional accountability. Where feasible, rebuttal must include time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
-
-Remedies for crossing a consolidation ceiling must be proportionate under **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*), including where applicable merger limits, acquisition standstill, and structural separation tailored to consolidation-ceiling violation.
-
-Adopter-tunable ceilings may vary by domain and jurisdiction, but they may not be set so high, measured so narrowly, or enforced so weakly that they nullify the [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) requirements, the [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable), or **§11.2** (*Pro-Competition and Anti-Domination*) anti-domination discipline. A ceiling regime that foreseeably never binds, ignores substantive control, or treats consolidation as harmless solely because prices stay low is non-compliant under **Proxy-Divergence Invalidation**.
+The presumption of non-compliance on crossing a ceiling, the standard for rebutting it, proportionate remedies, and the anti-nullification rule are in the Chapter Three definition [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling). Remedies are drawn from **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*).
 
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable"></a>
 consolidation ceiling-setting discipline (adopter-tunable)
@@ -274,9 +259,9 @@ consolidation ceiling-setting discipline (adopter-tunable)
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in consolidation ceiling-setting discipline (adopter-tunable).
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the anti-nullification discipline above
+  - **Primary measure:** horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling)
 
-    **Primary assessment:** Reviewers must verify horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the anti-nullification discipline above.
+    **Primary assessment:** Reviewers must verify horizontal and vertical trigger design, crossing presumption handling, rebuttal evidence, and available remedies together with the rules of [Consolidation Ceiling](../subcore_03.070_band_accountability_2.md#consolidation-ceiling).
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable-c"></a>
 - **What must hold**
   - **Primary failure:** Ceiling regimes that nullify the constitutional requirements, produce no actual review or intervention, or ignore substantive control.

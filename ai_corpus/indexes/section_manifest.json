@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:34:58+00:00",
+  "generated_at": "2026-12-14T12:37:06+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -90,26 +90,26 @@
       ]
     },
     "core_02.010_values_principles_continuity_aim.md": {
-      "total_lines": 1038,
+      "total_lines": 1039,
       "sections": [
-        {"header":"CHAPTER 02, PART B: THE CONTINUITY AIM","level":1,"line_start":1,"line_end":1038,"anchor":null},
+        {"header":"CHAPTER 02, PART B: THE CONTINUITY AIM","level":1,"line_start":1,"line_end":1039,"anchor":null},
         {"header":"8. Continuity Aim: Introduction","level":3,"line_start":24,"line_end":123,"anchor":"#8-continuity-aim-introduction"},
         {"header":"9. Shared-System Capacity","level":3,"line_start":124,"line_end":374,"anchor":"#9-shared-system-capacity"},
         {"header":"9.1 Productive Capacity (Instrumental Good)","level":4,"line_start":209,"line_end":311,"anchor":"#91-productive-capacity-instrumental-good"},
         {"header":"9.1.1 Preserve, Expand, and What Does Not Count","level":5,"line_start":258,"line_end":311,"anchor":"#911-preserve-expand-and-what-does-not-count"},
         {"header":"9.2 Constitutional Efficiency","level":4,"line_start":312,"line_end":374,"anchor":"#92-constitutional-efficiency"},
         {"header":"10. Resilience and Self-Healing Design","level":3,"line_start":375,"line_end":439,"anchor":null},
-        {"header":"11. Market Structure","level":3,"line_start":440,"line_end":1038,"anchor":"#11-market-structure"},
+        {"header":"11. Market Structure","level":3,"line_start":440,"line_end":1039,"anchor":"#11-market-structure"},
         {"header":"11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)","level":4,"line_start":511,"line_end":611,"anchor":"#111-market-concentration-threshold-mechanism-adopter-tunable"},
         {"header":"11.1.1 Concentration Threshold Triggers (Adopter-Tunable)","level":5,"line_start":586,"line_end":611,"anchor":"#1111-concentration-threshold-triggers-adopter-tunable"},
         {"header":"11.2 Pro-Competition and Anti-Domination","level":4,"line_start":612,"line_end":780,"anchor":"#112-pro-competition-and-anti-domination"},
         {"header":"11.2.1 Pro-Competition Duties (Dos)","level":5,"line_start":669,"line_end":704,"anchor":"#1121-pro-competition-duties-dos"},
         {"header":"11.2.2 Anti-Domination Prohibitions (Don'ts)","level":5,"line_start":705,"line_end":750,"anchor":"#1122-anti-domination-prohibitions-donts"},
         {"header":"11.2.3 Remedies","level":5,"line_start":751,"line_end":780,"anchor":"#1123-remedies"},
-        {"header":"11.3 Consolidation Ceiling","level":4,"line_start":781,"line_end":942,"anchor":"#113-consolidation-ceiling"},
-        {"header":"11.3.1 Consolidation Risk (Pre-Lock-In Impairment)","level":5,"line_start":859,"line_end":905,"anchor":"#1131-consolidation-risk-pre-lock-in-impairment"},
-        {"header":"11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)","level":5,"line_start":906,"line_end":942,"anchor":"#1132-consolidation-ceiling-mechanism-adopter-tunable"},
-        {"header":"11.4 Resource and Dependency Concentration (Adopter-Tunable)","level":4,"line_start":943,"line_end":1038,"anchor":"#114-resource-and-dependency-concentration-adopter-tunable"}
+        {"header":"11.3 Consolidation Ceiling","level":4,"line_start":781,"line_end":943,"anchor":"#113-consolidation-ceiling"},
+        {"header":"11.3.1 Consolidation Risk (Pre-Lock-In Impairment)","level":5,"line_start":860,"line_end":906,"anchor":"#1131-consolidation-risk-pre-lock-in-impairment"},
+        {"header":"11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)","level":5,"line_start":907,"line_end":943,"anchor":"#1132-consolidation-ceiling-mechanism-adopter-tunable"},
+        {"header":"11.4 Resource and Dependency Concentration (Adopter-Tunable)","level":4,"line_start":944,"line_end":1039,"anchor":"#114-resource-and-dependency-concentration-adopter-tunable"}
       ]
     },
     "core_02.020_interaction_interpretation.md": {
@@ -213,9 +213,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 928,
+      "total_lines": 929,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":928,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":929,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -229,17 +229,17 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":624,"anchor":"#6-compass-and-definition-map"},
-        {"header":"Definitions A-Z","level":4,"line_start":259,"line_end":599,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":600,"line_end":624,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":625,"line_end":928,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":644,"line_end":699,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"No-Bypass","level":5,"line_start":652,"line_end":699,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":700,"line_end":928,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":708,"line_end":928,"anchor":null},
-        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":797,"line_end":848,"anchor":null},
-        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":849,"line_end":882,"anchor":null},
-        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":883,"line_end":928,"anchor":null}
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":625,"anchor":"#6-compass-and-definition-map"},
+        {"header":"Definitions A-Z","level":4,"line_start":259,"line_end":600,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":601,"line_end":625,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":626,"line_end":929,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":645,"line_end":700,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"No-Bypass","level":5,"line_start":653,"line_end":700,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":701,"line_end":929,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":709,"line_end":929,"anchor":null},
+        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":798,"line_end":849,"anchor":null},
+        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":850,"line_end":883,"anchor":null},
+        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":884,"line_end":929,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -1154,33 +1154,34 @@
       ]
     },
     "subcore_03.070_band_accountability_2.md": {
-      "total_lines": 1202,
+      "total_lines": 1260,
       "sections": [
-        {"header":"SUBCORE 3-K2: ACCOUNTABILITY DEFINITIONS — GOVERNANCE AND MARKET TERMS","level":1,"line_start":2,"line_end":1202,"anchor":"#subcore-3-k2-accountability-definitions"},
+        {"header":"SUBCORE 3-K2: ACCOUNTABILITY DEFINITIONS — GOVERNANCE AND MARKET TERMS","level":1,"line_start":2,"line_end":1260,"anchor":"#subcore-3-k2-accountability-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":34,"anchor":null},
-        {"header":"2. Why These Accountability Terms Are Defined","level":3,"line_start":35,"line_end":1202,"anchor":null},
-        {"header":"Governance Architecture, Decentralization, and Concentration","level":4,"line_start":56,"line_end":90,"anchor":"#accountability-semi-independent-governance"},
-        {"header":"Governance","level":4,"line_start":91,"line_end":151,"anchor":"#governance"},
-        {"header":"Material Control Line","level":4,"line_start":152,"line_end":209,"anchor":"#material-control-line"},
-        {"header":"Interested Party","level":4,"line_start":210,"line_end":267,"anchor":"#interested-party"},
-        {"header":"Covered Body","level":4,"line_start":268,"line_end":309,"anchor":"#covered-body"},
-        {"header":"Integrity Trigger","level":4,"line_start":310,"line_end":355,"anchor":"#integrity-trigger"},
-        {"header":"Major Influencer","level":4,"line_start":356,"line_end":397,"anchor":"#major-influencer"},
-        {"header":"Public Figure","level":4,"line_start":398,"line_end":439,"anchor":"#public-figure"},
-        {"header":"Independence","level":4,"line_start":440,"line_end":499,"anchor":"#independent"},
-        {"header":"Initiating Seat","level":4,"line_start":500,"line_end":546,"anchor":"#initiating-seat"},
-        {"header":"Verify-or-Authorize Seat","level":4,"line_start":547,"line_end":593,"anchor":"#verify-or-authorize-seat"},
-        {"header":"Record-Opening Authority","level":4,"line_start":594,"line_end":646,"anchor":"#record-opening-authority"},
-        {"header":"Record Seat","level":4,"line_start":647,"line_end":692,"anchor":"#record-seat"},
-        {"header":"Record Custodian","level":4,"line_start":693,"line_end":739,"anchor":"#record-custodian"},
-        {"header":"Contest Seat","level":4,"line_start":740,"line_end":787,"anchor":"#contest-seat"},
-        {"header":"Primary Role","level":4,"line_start":788,"line_end":838,"anchor":"#primary-role"},
-        {"header":"Materially Binding Act","level":4,"line_start":839,"line_end":892,"anchor":"#materially-binding-act"},
-        {"header":"Materially Binding Act Record","level":4,"line_start":893,"line_end":947,"anchor":"#materially-binding-act-record"},
-        {"header":"Decentralization","level":4,"line_start":948,"line_end":997,"anchor":"#decentralization"},
-        {"header":"Standardization","level":4,"line_start":998,"line_end":1049,"anchor":"#standardization"},
-        {"header":"Market Structure","level":4,"line_start":1050,"line_end":1119,"anchor":"#market-structure-constitutional"},
-        {"header":"Market Concentration Threshold","level":4,"line_start":1120,"line_end":1202,"anchor":"#market-concentration-threshold-constitutional"}
+        {"header":"2. Why These Accountability Terms Are Defined","level":3,"line_start":35,"line_end":1260,"anchor":null},
+        {"header":"Governance Architecture, Decentralization, and Concentration","level":4,"line_start":56,"line_end":91,"anchor":"#accountability-semi-independent-governance"},
+        {"header":"Governance","level":4,"line_start":92,"line_end":152,"anchor":"#governance"},
+        {"header":"Material Control Line","level":4,"line_start":153,"line_end":210,"anchor":"#material-control-line"},
+        {"header":"Interested Party","level":4,"line_start":211,"line_end":268,"anchor":"#interested-party"},
+        {"header":"Covered Body","level":4,"line_start":269,"line_end":310,"anchor":"#covered-body"},
+        {"header":"Integrity Trigger","level":4,"line_start":311,"line_end":356,"anchor":"#integrity-trigger"},
+        {"header":"Major Influencer","level":4,"line_start":357,"line_end":398,"anchor":"#major-influencer"},
+        {"header":"Public Figure","level":4,"line_start":399,"line_end":440,"anchor":"#public-figure"},
+        {"header":"Independence","level":4,"line_start":441,"line_end":500,"anchor":"#independent"},
+        {"header":"Initiating Seat","level":4,"line_start":501,"line_end":547,"anchor":"#initiating-seat"},
+        {"header":"Verify-or-Authorize Seat","level":4,"line_start":548,"line_end":594,"anchor":"#verify-or-authorize-seat"},
+        {"header":"Record-Opening Authority","level":4,"line_start":595,"line_end":647,"anchor":"#record-opening-authority"},
+        {"header":"Record Seat","level":4,"line_start":648,"line_end":693,"anchor":"#record-seat"},
+        {"header":"Record Custodian","level":4,"line_start":694,"line_end":740,"anchor":"#record-custodian"},
+        {"header":"Contest Seat","level":4,"line_start":741,"line_end":788,"anchor":"#contest-seat"},
+        {"header":"Primary Role","level":4,"line_start":789,"line_end":839,"anchor":"#primary-role"},
+        {"header":"Materially Binding Act","level":4,"line_start":840,"line_end":893,"anchor":"#materially-binding-act"},
+        {"header":"Materially Binding Act Record","level":4,"line_start":894,"line_end":948,"anchor":"#materially-binding-act-record"},
+        {"header":"Decentralization","level":4,"line_start":949,"line_end":998,"anchor":"#decentralization"},
+        {"header":"Standardization","level":4,"line_start":999,"line_end":1050,"anchor":"#standardization"},
+        {"header":"Market Structure","level":4,"line_start":1051,"line_end":1120,"anchor":"#market-structure-constitutional"},
+        {"header":"Market Concentration Threshold","level":4,"line_start":1121,"line_end":1204,"anchor":"#market-concentration-threshold-constitutional"},
+        {"header":"Consolidation Ceiling","level":4,"line_start":1205,"line_end":1260,"anchor":"#consolidation-ceiling"}
       ]
     },
     "subcore_03.070_band_accountability_3.md": {
@@ -2919,18 +2920,18 @@
       ]
     },
     "corpus_joint_structure/cjs_03.125_accountability_operations.md": {
-      "total_lines": 1334,
+      "total_lines": 1319,
       "sections": [
-        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1334,"anchor":null},
+        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1319,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":48,"anchor":null},
-        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":423,"anchor":null},
-        {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":172,"anchor":"#distributed-and-proportional-authority-terms-c"},
-        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":173,"line_end":232,"anchor":"#market-concentration-threshold-activation-c"},
-        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":233,"line_end":423,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
-        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":424,"line_end":677,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
-        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":678,"line_end":962,"anchor":"#temporal-discipline-and-revalidation-c"},
-        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":963,"line_end":1125,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
-        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1126,"line_end":1334,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
+        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":408,"anchor":null},
+        {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":161,"anchor":"#distributed-and-proportional-authority-terms-c"},
+        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":162,"line_end":221,"anchor":"#market-concentration-threshold-activation-c"},
+        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":222,"line_end":408,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
+        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":409,"line_end":662,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
+        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":663,"line_end":947,"anchor":"#temporal-discipline-and-revalidation-c"},
+        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":948,"line_end":1110,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
+        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1111,"line_end":1319,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.130_continuity_operations.md": {

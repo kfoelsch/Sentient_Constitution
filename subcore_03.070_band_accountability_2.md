@@ -81,6 +81,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - [Standardization](subcore_03.070_band_accountability_2.md#standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
 - [Market Structure](subcore_03.070_band_accountability_2.md#market-structure) — principle-layer discipline for contestable productive conditions.
 - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) — operational trigger for heightened review when material concentration reaches problematic levels.
+- [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), [Interested Party](subcore_03.070_band_accountability_2.md#interested-party), the four seat definitions, [Market Structure](subcore_03.070_band_accountability_2.md#market-structure), and [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) below.
 
@@ -1124,11 +1125,12 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 - Downstream: Principles:
   - [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1);
-  - [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (principle-layer direction); **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)** (operative threshold-setting discipline);
+  - [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (principle-layer direction); **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)** (indicators and working terms);
   - [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2);
   - [Chapter Two §11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3).
 - Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
+  - [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
@@ -1149,9 +1151,13 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Adopter tuning:** Adopters may tune the threshold to context.
     - **Principle-layer owner:** [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
     - **Controlling principles:** The threshold remains subject to the [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration rule, the [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) pro-competition and anti-domination discipline, and the [Chapter Two §11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) consolidation-ceiling trigger.
-    - **Operational discipline:** **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
+    - **Duty to set and act:** Adopters must define concentration indicators and thresholds, and must activate mitigation when a threshold is crossed or credibly approached.
+    - **Requirement preservation:** No adopter-set threshold may sit above the point at which material concentration would predictably degrade wellbeing, agency, dignity, or ecological integrity for other sentients. A threshold above that point is non-compliant whatever the justification, including efficiency, competitiveness, productive capacity, scale economies, or emergency.
+    - **Substance over form:** Thresholds judge substantive concentration, not the number of legal entities. Federated structures, shell entities, interlocking directorates, cross-platform integration, information-sphere control, capture of high-autonomy stewardship under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), and comparable indirection count where they produce concentrated material effect. Aggregating through federated structures to evade a threshold is non-compliant.
+    - **Heightened scrutiny:** When concentration materially touches **Article I-D** (*Existential Risk and Ecological Recovery Capacity*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), that Article's tougher standards apply even when the ordinary threshold has not been crossed.
+    - **Working terms:** the indicators and how review applies them are in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
     - **Rights-layer pointer:** [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*).
-    - **Anti-nullification:** Adopter-tunable thresholds and ceilings cannot nullify the Chapter Two §11 (*Market Structure*) requirements against concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity.
+    - **Anti-nullification:** Adopter-tunable does not mean adopter-optional. Adopter-tunable thresholds and ceilings cannot nullify the Chapter Two §11 (*Market Structure*) requirements against concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity. Under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation), the failures listed under *What must hold* are nullifications.
     - **Application:** This definition applies across substrates and jurisdictions.
   - **Out of scope:** ordinary firm size, temporary innovation lead, or lawful scale below the operational trigger for heightened review.
 <a id="market-concentration-threshold-constitutional-a"></a>
@@ -1181,7 +1187,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
       - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 <a id="market-concentration-threshold-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Under the anti-nullification rule in [CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable), it is non-compliant to:
+  - **Primary failure:** Under the anti-nullification rule above, it is non-compliant to:
     - set thresholds so high that they foreseeably never apply;
     - pair threshold rules with enforcement tools that are never used;
     - design a threshold regime that produces no real review or intervention; or
@@ -1190,7 +1196,59 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Evade through structure:** aggregate control through federated structures while still producing real concentration;
     - **Evade across domains:** substitute control in one domain for control in another to avoid a threshold;
     - **Ignore durable power:** design thresholds that disregard lasting domination, coercive dependency, or gatekeeper self-preferencing when those conditions materially degrade Contestability; or
-    - **Delay heightened review:** design ceiling regimes that fail to trigger heightened review before consolidation predictably harms Contestability ([CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)](corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-113-consolidation-ceiling-setting-discipline-adopter-tunable)).
+    - **Delay heightened review:** design ceiling regimes that fail to trigger heightened review before consolidation predictably harms Contestability ([Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling)).
+
+---
+
+<a id="consolidation-ceiling"></a>
+
+#### Consolidation Ceiling
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Principles:
+  - [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) (2.010 §11.3.1);
+  - [Chapter Two §11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (principle-layer direction);
+  - **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (trigger lists and working terms); and
+  - **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (remedies).
+- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold),
+  - [Market Structure](subcore_03.070_band_accountability_2.md#market-structure),
+  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), and
+  - [Contestability](subcore_03.070_band_accountability.md#contestability).
+
+</details>
+
+<br>
+
+*In plain terms: adopters set ceilings that warn before consolidation locks in harm. Crossing a ceiling puts the burden on those who consolidated to show, with evidence, that it is necessary, proportionate, and harmless to contestability.*
+
+- **What it is**
+  - **In scope:** The adopter-set early-warning trigger for heightened review, intervention, or structural remedy before consolidation produces the impairments in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
+    - **Duty to set and act:** Adopters must define domain-specific consolidation ceilings, following evidence about how the domain actually works, with distinct horizontal and vertical triggers where material. They must activate heightened review, intervention, or structural remedy when a ceiling is crossed or credibly approached.
+    - **What a ceiling must account for:** dependency density, switching costs, lock-in, practical substitutes, and, where materially relevant, ecological burden concentration or control over environmental preconditions.
+    - **Presumption on crossing:** Crossing an adopted ceiling creates a rebuttable presumption of non-compliance and triggers heightened review.
+    - **Rebuttal:** The presumption may be rebutted only with clear, reviewable evidence that the consolidation is necessary, proportionate, and consistent with the evidence duties of [Subcore 3-C — Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md); that any scale benefit traces to constitutional outcomes; and that the consolidation does not materially degrade contestability, Rights-Floor protections, labor mobility, fair bargaining, ecological integrity, interoperability, exit, or constitutional accountability. Where feasible, a rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
+    - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
+    - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
+    - **Working terms:** the horizontal and vertical trigger lists are in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+  - **Out of scope:** lawful scale, integration, or a temporary innovation lead below an adopted ceiling, and the market concentration threshold itself, which [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) covers.
+<a id="consolidation-ceiling-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
+
+    **Primary assessment:** Evaluate whether:
+    1. ceilings exist for the covered domains, with horizontal and vertical triggers where material;
+    2. crossing a ceiling actually led to heightened review and, absent a valid rebuttal, to a remedy; and
+    3. any rebuttal met the evidence standard above.
+<a id="consolidation-ceiling-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a ceiling regime that foreseeably never binds, ignores substantive control, or produces no actual review or intervention;
+    - treating consolidation as harmless only because prices stay low; or
+    - accepting a rebuttal without clear, reviewable evidence.
 
 ---
 

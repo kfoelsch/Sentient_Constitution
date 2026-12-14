@@ -606,7 +606,7 @@ Adopters may set different thresholds by:
 
 This provision does not impose one global number. Different constitutional federations may set different thresholds without that alone constituting non-compliance, provided the requirements hold. See [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) for the definitional anchor.
 
-Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and heightened-scrutiny triggers — lives in **CJS-3.125 §11.1 — Concentration threshold-setting discipline (adopter-tunable)**.
+Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and heightened-scrutiny triggers — lives in the Chapter Three definition [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
 
 <a id="112-pro-competition-and-anti-domination"></a>
 #### 11.2 Pro-Competition and Anti-Domination
@@ -853,7 +853,8 @@ It advances the following under the [Two Constitutional Aims](core_00.000_preamb
 
 Operative ceiling-setting rules live in:
 - [§11.3.2 Ceiling Discipline (Adopter Requirements)](#1132-consolidation-ceiling-mechanism-adopter-tunable);
-- **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+- the Chapter Three definition [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling); and
+- **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** for the trigger lists.
 
 <a id="1131-consolidation-risk-pre-lock-in-impairment"></a>
 ##### 11.3.1 Consolidation Risk (Pre-Lock-In Impairment)
@@ -937,7 +938,7 @@ where consolidation can materially affect:
 - ecological integrity;
 - constitutional accountability.
 
-Operative ceiling-setting discipline — horizontal and vertical trigger design, crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in the Chapter Three definition [Consolidation Ceiling](subcore_03.070_band_accountability_2.md#consolidation-ceiling), with the horizontal and vertical trigger lists in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
 
 <a id="114-resource-and-dependency-concentration-adopter-tunable"></a>
 #### 11.4 Resource and Dependency Concentration (Adopter-Tunable)
@@ -1002,7 +1003,7 @@ Operative ceiling-setting discipline — horizontal and vertical trigger design,
 Concentration is easy to miss in shared infrastructure. A few systems can come to control how resources are allocated, how many others rely on them with no real alternative, and who pays to keep the infrastructure going. [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) sets the Rights Floor for sharing resources.
 
 - This subsection applies the [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) concentration thresholds to that Rights Floor.
-- Operative threshold-setting rules live in **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline*).
+- Operative threshold-setting rules live in the Chapter Three definition [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold).
 - The detail on resource maps, flows, allocation, and ecosystem funding is in the implementation text listed for this subsection.
 
 **What adopters must set:**
@@ -1017,7 +1018,7 @@ Adopters must define [Market Concentration Threshold](subcore_03.070_band_accoun
 
 - **From real flows:** base the thresholds on the dependency maps and resource-flow records that [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) requires, not on operator labels or one-off transfers.
 - **By context:** thresholds may differ by domain, population size, and dependency density, as in [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).
-- **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)** apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
+- **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and heightened-scrutiny rules of [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
 - **In the open:** the thresholds, and the reasons for them, must be written down and open to challenge, in line with [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*), which requires resource flows to be visible, checkable, and open to challenge.
 
 **When a threshold is crossed:**
