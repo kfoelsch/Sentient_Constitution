@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:28:24+00:00",
+  "generated_at": "2026-12-14T13:29:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3166,18 +3166,18 @@
       ]
     },
     "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md": {
-      "total_lines": 205,
+      "total_lines": 210,
       "sections": [
-        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":205,"anchor":null},
-        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":60,"line_end":74,"anchor":"#cs-4330-1-purpose-role-and-scope"},
-        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":75,"line_end":90,"anchor":null},
-        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":91,"line_end":105,"anchor":null},
-        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":106,"line_end":120,"anchor":null},
-        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":121,"line_end":153,"anchor":null},
-        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":135,"line_end":153,"anchor":null},
-        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":154,"line_end":162,"anchor":null},
-        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":163,"line_end":177,"anchor":null},
-        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":178,"line_end":205,"anchor":null}
+        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":210,"anchor":null},
+        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":62,"line_end":76,"anchor":"#cs-4330-1-purpose-role-and-scope"},
+        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":77,"line_end":92,"anchor":null},
+        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":93,"line_end":107,"anchor":null},
+        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":108,"line_end":122,"anchor":null},
+        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":123,"line_end":155,"anchor":null},
+        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":137,"line_end":155,"anchor":null},
+        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":156,"line_end":164,"anchor":null},
+        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":165,"line_end":179,"anchor":null},
+        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":180,"line_end":210,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md": {
