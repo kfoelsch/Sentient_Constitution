@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:34:17+00:00",
+  "generated_at": "2026-12-14T13:37:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3207,12 +3207,12 @@
       ]
     },
     "corpus_systems/cs_04.340_system_requirements.md": {
-      "total_lines": 131,
+      "total_lines": 133,
       "sections": [
-        {"header":"CS-4.340: System Requirements","level":1,"line_start":1,"line_end":131,"anchor":null},
-        {"header":"CS-4.340 §2 In-Scope Catalog","level":2,"line_start":77,"line_end":101,"anchor":"#cs-4340-1-purpose-role-and-scope"},
-        {"header":"CS-4.340 §3 Analog, Digital, and Channel Class","level":2,"line_start":102,"line_end":114,"anchor":null},
-        {"header":"CS-4.340 §4 What This File Does Not Own","level":2,"line_start":115,"line_end":131,"anchor":null}
+        {"header":"CS-4.340: System Requirements","level":1,"line_start":1,"line_end":133,"anchor":null},
+        {"header":"CS-4.340 §2 In-Scope Catalog","level":2,"line_start":79,"line_end":103,"anchor":"#cs-4340-1-purpose-role-and-scope"},
+        {"header":"CS-4.340 §3 Analog, Digital, and Channel Class","level":2,"line_start":104,"line_end":116,"anchor":null},
+        {"header":"CS-4.340 §4 What This File Does Not Own","level":2,"line_start":117,"line_end":133,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.345_design_testing_verification_deployment.md": {
