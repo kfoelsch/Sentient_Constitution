@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:02:29+00:00",
+  "generated_at": "2026-12-14T05:05:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2166,23 +2166,23 @@
       ]
     },
     "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md": {
-      "total_lines": 327,
+      "total_lines": 369,
       "sections": [
-        {"header":"SUBCORE 9-D: INSTITUTIONAL ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES","level":1,"line_start":1,"line_end":327,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":51,"anchor":null},
-        {"header":"2. Why Forum Review of Institutional Certification Exists","level":3,"line_start":52,"line_end":80,"anchor":"#2-why-forum-review-of-institutional-certification-exists"},
-        {"header":"3. Forum Process","level":3,"line_start":81,"line_end":154,"anchor":"#3-forum-process"},
-        {"header":"3.1 Four Seats in an Institutional Certification","level":4,"line_start":113,"line_end":125,"anchor":"#31-four-seats-in-an-institutional-certification"},
-        {"header":"3.2 Forum Roles and Sequence","level":4,"line_start":126,"line_end":139,"anchor":"#32-forum-roles-and-sequence"},
-        {"header":"3.3 Forums, Certifiers, and Record Offices as Institutions","level":4,"line_start":140,"line_end":154,"anchor":"#33-forums-certifiers-and-record-offices-as-institutions"},
-        {"header":"4. Certification Outcomes","level":3,"line_start":155,"line_end":327,"anchor":"#4-certification-outcomes"},
-        {"header":"4.1 Go-Live for an Institution","level":4,"line_start":197,"line_end":243,"anchor":"#41-go-live-for-an-institution"},
-        {"header":"4.1.1 Certification Conditions","level":5,"line_start":212,"line_end":228,"anchor":"#411-certification-conditions"},
-        {"header":"4.1.2 Other Effects of an Outcome","level":5,"line_start":229,"line_end":243,"anchor":"#412-other-effects-of-an-outcome"},
-        {"header":"4.2 Certification Defects and Correction","level":4,"line_start":244,"line_end":260,"anchor":"#42-certification-defects-and-correction"},
-        {"header":"4.3 Remediation Readiness for an Institution","level":4,"line_start":261,"line_end":273,"anchor":"#43-remediation-readiness-for-an-institution"},
-        {"header":"4.4 Denial and Revocation for an Institution","level":4,"line_start":274,"line_end":288,"anchor":"#44-denial-and-revocation-for-an-institution"},
-        {"header":"4.5 Effects of Denial and Revocation for an Institution","level":4,"line_start":289,"line_end":327,"anchor":"#45-effects-of-denial-and-revocation-for-an-institution"}
+        {"header":"SUBCORE 9-D: INSTITUTIONAL ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES","level":1,"line_start":1,"line_end":369,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":61,"anchor":null},
+        {"header":"2. Why Forum Review of Institutional Certification Exists","level":3,"line_start":62,"line_end":100,"anchor":"#2-why-forum-review-of-institutional-certification-exists"},
+        {"header":"3. Forum Process","level":3,"line_start":101,"line_end":180,"anchor":"#3-forum-process"},
+        {"header":"3.1 Four Seats in an Institutional Certification","level":4,"line_start":136,"line_end":148,"anchor":"#31-four-seats-in-an-institutional-certification"},
+        {"header":"3.2 Forum Roles and Sequence","level":4,"line_start":149,"line_end":165,"anchor":"#32-forum-roles-and-sequence"},
+        {"header":"3.3 Forums, Certifiers, and Record Offices as Institutions","level":4,"line_start":166,"line_end":180,"anchor":"#33-forums-certifiers-and-record-offices-as-institutions"},
+        {"header":"4. Certification Outcomes","level":3,"line_start":181,"line_end":369,"anchor":"#4-certification-outcomes"},
+        {"header":"4.1 Go-Live for an Institution","level":4,"line_start":229,"line_end":282,"anchor":"#41-go-live-for-an-institution"},
+        {"header":"4.1.1 Certification Conditions","level":5,"line_start":244,"line_end":264,"anchor":"#411-certification-conditions"},
+        {"header":"4.1.2 Other Effects of an Outcome","level":5,"line_start":265,"line_end":282,"anchor":"#412-other-effects-of-an-outcome"},
+        {"header":"4.2 Certification Defects and Correction","level":4,"line_start":283,"line_end":299,"anchor":"#42-certification-defects-and-correction"},
+        {"header":"4.3 Remediation Readiness for an Institution","level":4,"line_start":300,"line_end":312,"anchor":"#43-remediation-readiness-for-an-institution"},
+        {"header":"4.4 Denial and Revocation for an Institution","level":4,"line_start":313,"line_end":330,"anchor":"#44-denial-and-revocation-for-an-institution"},
+        {"header":"4.5 Effects of Denial and Revocation for an Institution","level":4,"line_start":331,"line_end":369,"anchor":"#45-effects-of-denial-and-revocation-for-an-institution"}
       ]
     },
     "subcore_09.050_new_material_authority_system_reopening.md": {
