@@ -181,12 +181,17 @@ Every Standing Record must include, at minimum:
     - materiality reasoning; and
     - any adopted LEQU or comparable calibration used for transparent support;
 - where contribution is shared, how credit was allocated, including consideration of:
-  - **Time, effort, and coordination:**
+  - **Role and time:**
+    - role;
     - time;
+  - **Effort, risk, and skill:**
     - effort;
+    - risk;
+    - skill;
+  - **Coordination and upkeep:**
     - coordination;
-  - **Upkeep, cause, and hidden support:**
     - maintenance;
+  - **Cause and hidden support:**
     - causal contribution; and
     - less-visible support work;
 - the contribution measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.

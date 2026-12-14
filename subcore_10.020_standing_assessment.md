@@ -612,10 +612,12 @@ When several sentients or entities share the same benefit or violation, the syst
       - effort;
       - risk;
       - skill;
-    - **Coordination, upkeep, and cause:**
+    - **Coordination and upkeep:**
       - coordination;
-      - maintenance; and
-      - causal impact.
+      - maintenance;
+    - **Cause and hidden support:**
+      - causal contribution; and
+      - less-visible support work.
   - When many sentients helped and individual shares cannot be cleanly separated, broad distribution is favored.
 - **Shared violations and fault:**
   - For shared violations, blame must not be assigned by group membership alone.
