@@ -240,10 +240,14 @@ The office turns the outlook into guidance, and the governing authority answers 
       - **Its one effect:** it is the only list a tax incentive may support under [Subcore 18-A §4.6 Tax Incentives](subcore_18.010_taxation.md#46-tax-incentives).
       - **Entries:** Subcore 18-A §4.6 (*Tax Incentives*) sets what each entry states and how it is reviewed and withdrawn.
   - **Recession test:** the office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession):
-      - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
-      - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
-      - **Set in advance:** a change to the test takes effect only from the next fiscal year, so it can never be used to start or end a pause already in view; and
-      - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
+      - **What it measures:**
+        - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
+        - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
+      - **When it changes:**
+        - **Changed on a set rhythm:** the office may change the test at the start of each quarter. It publishes each change, with its reasons, before the quarter begins;
+        - **Emergency changes:** where waiting for the next quarter would leave sentients without the protection of a pause, the office may change the test at once. It publishes the emergency and its reasons, and the change lapses at the start of the next quarter unless the office makes it again as a quarterly change; and
+      - **Who applies it:**
+        - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
 - **Answer and follow-up:**
   - **Response:** the governing authority's published strategy under [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) states, for each item of guidance, whether it adopts it, adapts it, or declines it, with reasons.
       - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).

@@ -142,6 +142,8 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 
 Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
+**Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the 48-hour **closing window** before the matter is decided, so that every contact is published before the decision.
+
 **Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
 
 - each influence-contact record of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
@@ -154,8 +156,9 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 **Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
 
 - pays anyone, or is paid, to make influence contact;
-- acts for another interested party, including through a system it operates; or
-- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff.
+- acts for another interested party, including through a system it operates;
+- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff; or
+- crosses a major-influencer threshold of §7.1 (*Who Is a Major Influencer*), whatever its size, from the day it crosses it.
 
 Those acting together or through intermediaries declare together, and each names the others.
 
@@ -165,7 +168,7 @@ Those acting together or through intermediaries declare together, and each names
 - **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
 - **yearly income** exceeds 50 times the median local yearly wage.
 
-An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 **Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
 
@@ -193,7 +196,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
   - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
 - **What it shows, and when:**
   - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, and before the matter it concerns is decided where it was filed in time, so that other participants can respond on the open Forum Case Record.
+  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
   - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>
@@ -214,8 +217,9 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 **Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
-- a declaration or filing that differs from the other in who, when, what was asked or offered, or how much; and
-- a filing or declaration not made within the gift-register entry window.
+- a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
+- a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
+- a contact made in the 48-hour closing window before a decision.
 
 **Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
 
