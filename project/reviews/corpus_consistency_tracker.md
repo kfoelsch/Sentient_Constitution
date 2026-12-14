@@ -78,7 +78,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Done |  |
 | 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Done |  |
 | 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
-| 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Not checked |  |
+| 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
 | 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Not checked |  |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
 | 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Not checked |  |

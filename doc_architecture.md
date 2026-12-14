@@ -1753,4 +1753,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and twenty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Checked the three Chapter Sixteen references in the System Certification Record and System Classification Record traces against the Chapter Sixteen source. Corrected the parenthetical chapter number from 21.000 to 16.000 in each. No duty, authority, threshold, clock, or scope changed. The focused list review continues: 48 long lists and 13 inline lists remain in 3-L2.
 
+**One thousand seven hundred and twenty-third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.210 checked: 2 cleanup items (the file-level Read with list flattened from malformed part groupings into one list with the two topic-routing lines beside it; §7 now names Subcore 13-A §4 as the home of the full remedy-parity funding rules). The §7 parity rules already sit in Chapter Twelve §3.4, Chapter Thirteen §5.2 and Subcore 13-A §4, so nothing moves. No rule changes.
+
 **Next file:** [README.md](README.md)

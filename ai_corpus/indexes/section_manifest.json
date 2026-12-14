@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:35:33+00:00",
+  "generated_at": "2026-12-14T15:39:36+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3610,16 +3610,16 @@
       ]
     },
     "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md": {
-      "total_lines": 159,
+      "total_lines": 162,
       "sections": [
-        {"header":"CI-19.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":159,"anchor":null},
-        {"header":"CI-19.210 §1: Purpose, Role, and Scope","level":2,"line_start":62,"line_end":73,"anchor":null},
-        {"header":"CI-19.210 §2: Why Remedy Capacity Exists","level":2,"line_start":74,"line_end":86,"anchor":null},
-        {"header":"CI-19.210 §3: Capacity, Funding, and Succession","level":2,"line_start":87,"line_end":99,"anchor":null},
-        {"header":"CI-19.210 §4: Durability, Backlog, and Publication","level":2,"line_start":100,"line_end":114,"anchor":null},
-        {"header":"CI-19.210 §5: High-Impact Remedy Domains","level":2,"line_start":115,"line_end":129,"anchor":null},
-        {"header":"CI-19.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":130,"line_end":137,"anchor":null},
-        {"header":"CI-19.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":138,"line_end":159,"anchor":null}
+        {"header":"CI-19.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":162,"anchor":null},
+        {"header":"CI-19.210 §1: Purpose, Role, and Scope","level":2,"line_start":65,"line_end":76,"anchor":null},
+        {"header":"CI-19.210 §2: Why Remedy Capacity Exists","level":2,"line_start":77,"line_end":89,"anchor":null},
+        {"header":"CI-19.210 §3: Capacity, Funding, and Succession","level":2,"line_start":90,"line_end":102,"anchor":null},
+        {"header":"CI-19.210 §4: Durability, Backlog, and Publication","level":2,"line_start":103,"line_end":117,"anchor":null},
+        {"header":"CI-19.210 §5: High-Impact Remedy Domains","level":2,"line_start":118,"line_end":132,"anchor":null},
+        {"header":"CI-19.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":133,"line_end":140,"anchor":null},
+        {"header":"CI-19.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":141,"line_end":162,"anchor":null}
       ]
     },
     "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md": {
