@@ -970,7 +970,7 @@ See **§7.5** (*Reclassification Edges*) — **L → C or higher** row.
 
 - **Topic routing:**
   - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-  - [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — proportionate Chapter Eight §4 evaluation).
+  - [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — proportionate Subcore 8-B §4 evaluation).
   - [§4](#4-dependency-types-dep-ap) (*Dependency types* — Limited dependency often coincides).
   - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - **Read with:**

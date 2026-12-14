@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-14T13:10:11+00:00",
+  "generated_at": "2026-12-14T13:16:55+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -23127,7 +23127,7 @@
     [1112,1914,4],
     [1112,1915,2],
     [1112,1916,1],
-    [1112,1917,4],
+    [1112,1917,6],
     [1112,1080,3],
     [1112,1384,2],
     [1112,1918,2],

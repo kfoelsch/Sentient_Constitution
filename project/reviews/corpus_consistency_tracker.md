@@ -37,7 +37,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 17 | [corpus_systems.md](../../corpus_systems.md) | Done |  |
 | 18 | [cs_00.305_registry_and_reading_rules.md](../../corpus_systems/cs_00.305_registry_and_reading_rules.md) | Done |  |
 | 19 | [cs_00.310_scope_purpose_identifier_rules.md](../../corpus_systems/cs_00.310_scope_purpose_identifier_rules.md) | Done |  |
-| 20 | [cs_04.305_information_types_and_handling.md](../../corpus_systems/cs_04.305_information_types_and_handling.md) | Not checked |  |
+| 20 | [cs_04.305_information_types_and_handling.md](../../corpus_systems/cs_04.305_information_types_and_handling.md) | Done |  |
 | 21 | [cs_04.315_comprehensibility_complexity_stewardship.md](../../corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) | Not checked |  |
 | 22 | [cs_04.320_justice_safeguards_restitution_rehabilitation.md](../../corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md) | Not checked |  |
 | 23 | [cs_04.325_adaptive_sustainability_ecosystem_resilience.md](../../corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md) | Not checked |  |

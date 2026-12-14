@@ -987,6 +987,10 @@
       "snippet": "Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition "
     },
     {
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::1a2a7b759b56",
+      "snippet": "**Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) "
+    },
+    {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::223e7d51e709",
       "snippet": "Owner detail remains in the institutional family, including **CI-16.205** (*Procedure integrity, contestability, and secondary review*), **CI-4.205** (*Transpar"
     },
@@ -1005,10 +1009,6 @@
     {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::b48b81f65a2b",
       "snippet": "For a forum's emergency departure, apply [CF-16.450 §5 Activation Triggers](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-5-activation-triggers), [CF-1"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::c008fa103b55",
-      "snippet": "**Class L** and **Class P** systems follow **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) "
     },
     {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::cc62b3eb886c",
@@ -1075,7 +1075,7 @@
       "snippet": "Subcore 4-A (*Data Types*) keeps the strongest applicable protections under [Subcore 4-A §3 Determination of Classification](../subcore_04.070_data_types.md#3-d"
     },
     {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::970d9f596941",
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::5daaaac18fc1",
       "snippet": "Failure to update the System Data Types Record after material change is non-compliance and a **certification defect** under [Subcore 4-A §8.1 Reclassification a"
     },
     {
@@ -1095,6 +1095,10 @@
       "snippet": "Where this file is silent, the governing sources are **Article XX** (*Comprehensibility and Complexity Stewardship*), the six operational terms in **CJS-3.120**"
     },
     {
+      "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::6dcd4d9a0cbd",
+      "snippet": "**Class L:** Simplified validation records are permitted where effects remain bounded and local under **CS-8.305 (*System classification machinery*) and Subcore"
+    },
+    {
       "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::6fb7f47fa44e",
       "snippet": "Emergency action and its recording follow [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergenc"
     },
@@ -1105,10 +1109,6 @@
     {
       "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::bc28328fa8b6",
       "snippet": "Validation and review rigor must scale with **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) classification (and *"
-    },
-    {
-      "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::c2ce0939d304",
-      "snippet": "**Class L:** Simplified validation records are permitted where effects remain bounded and local under **CS-8.305 (*System classification machinery*) and Subcore"
     },
     {
       "key": "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md::c7c77738675a",
