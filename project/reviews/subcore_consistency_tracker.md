@@ -46,7 +46,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 10 | 3-J | [subcore_03.068_apex_constitutional_performance.md](../../subcore_03.068_apex_constitutional_performance.md) | Done 2026-12-11 (moves 1531–1532; custodian signed off; re-lettered from 3-O) |  |
 | 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Split 2026-12-14 (move 1627; 3-K1–3-K3); not checked | Large: consistency review follows the split and mechanical pass |
 | 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Split 2026-12-14 (move 1626; 3-L1–3-L4); not checked | Large: consistency review follows the split and mechanical pass |
-| 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
+| 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Checked 2026-12-14 (move 1630; cleanup applied; custodian confirmation pending) | Compared with the core, the rest of the subcore, and implementation files; no meaning change identified. Mechanical list flags reviewed; real grouped items were split and implementation references routed. |
 | 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
 | 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Split 2026-12-14 (move 1628; 3-O1–3-O2); not checked | Large: consistency review follows the split and mechanical pass |
 | 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |

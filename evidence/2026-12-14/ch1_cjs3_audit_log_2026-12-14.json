@@ -1,50 +1,50 @@
 {
-  "timestamp": "2026-11-25",
+  "timestamp": "2026-12-14",
   "workflow": "CH1_CJS3_PRINCIPLE_ALIGNMENT_CHECK",
   "principles": {
     "Preamble \u00a71": {
       "title": "The Model",
-      "line": 68,
+      "line": 84,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a72": {
       "title": "Measurements Overview",
-      "line": 114,
+      "line": 130,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a72.1": {
       "title": "Purpose and Standards",
-      "line": 118,
+      "line": 134,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a72.2": {
       "title": "Public Measurement",
-      "line": 128,
+      "line": 144,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a72.3": {
       "title": "Measurement Categories",
-      "line": 132,
+      "line": 148,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a72.4": {
       "title": "Effect of the Categories",
-      "line": 148,
+      "line": 164,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a73": {
       "title": "Governance and Stewardship",
-      "line": 152,
+      "line": 168,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a73.1": {
       "title": "Using Measurements in Governance",
-      "line": 161,
+      "line": 177,
       "file": "core_00.000_preamble.md"
     },
     "Preamble \u00a73.2": {
       "title": "Governance Layers",
-      "line": 170,
+      "line": 186,
       "file": "core_00.000_preamble.md"
     },
     "1": {
@@ -54,92 +54,97 @@
     },
     "2": {
       "title": "Flourishing Aim: Introduction",
-      "line": 193,
+      "line": 195,
       "file": "core_02.000_values_principles.md"
     },
     "2.1": {
       "title": "Non-Negotiable Principle Constraints: Safety and Truth",
-      "line": 282,
+      "line": 286,
       "file": "core_02.000_values_principles.md"
     },
     "3": {
       "title": "Foundational Objective: Wellbeing (Flourishing Aim)",
-      "line": 316,
+      "line": 320,
       "file": "core_02.000_values_principles.md"
     },
     "3.1": {
       "title": "Fairness",
-      "line": 391,
+      "line": 397,
       "file": "core_02.000_values_principles.md"
     },
     "3.2": {
       "title": "Recognition, Reinforcement, and Aspiration",
-      "line": 524,
+      "line": 532,
       "file": "core_02.000_values_principles.md"
     },
     "3.3": {
       "title": "Anti-Degrading Process",
-      "line": 649,
+      "line": 672,
       "file": "core_02.000_values_principles.md"
     },
     "4": {
       "title": "Safety (Harm Constraint)",
-      "line": 732,
+      "line": 781,
+      "file": "core_02.000_values_principles.md"
+    },
+    "4.1": {
+      "title": "Engaging Risk",
+      "line": 851,
       "file": "core_02.000_values_principles.md"
     },
     "5": {
       "title": "Truth (Epistemic Integrity Constraint)",
-      "line": 791,
+      "line": 916,
       "file": "core_02.000_values_principles.md"
     },
     "5.1": {
       "title": "Science-Informed Inquiry and Decision Support",
-      "line": 845,
+      "line": 978,
       "file": "core_02.000_values_principles.md"
     },
     "5.2": {
       "title": "Plain-Language Accessibility (Participation and Stewardship Duty)",
-      "line": 919,
+      "line": 1054,
       "file": "core_02.000_values_principles.md"
     },
     "6": {
       "title": "Trust and Trustworthiness (Coordination Integrity)",
-      "line": 1028,
+      "line": 1171,
       "file": "core_02.000_values_principles.md"
     },
     "6.1": {
       "title": "Correction and Remedy",
-      "line": 1094,
+      "line": 1254,
       "file": "core_02.000_values_principles.md"
     },
     "7": {
       "title": "Freedom (Bounded Agency)",
-      "line": 1150,
+      "line": 1312,
       "file": "core_02.000_values_principles.md"
     },
     "7.1": {
       "title": "Limitation Discipline",
-      "line": 1244,
+      "line": 1410,
       "file": "core_02.000_values_principles.md"
     },
     "7.2": {
       "title": "Assembly, Collective Organization, and Institutional Formation",
-      "line": 1312,
+      "line": 1487,
       "file": "core_02.000_values_principles.md"
     },
     "7.3": {
       "title": "Dissent and Peaceful Protest",
-      "line": 1400,
+      "line": 1575,
       "file": "core_02.000_values_principles.md"
     },
     "7.4": {
       "title": "Voluntary Discontinuation, Major Self-Modification, and Exit Rights",
-      "line": 1455,
+      "line": 1634,
       "file": "core_02.000_values_principles.md"
     },
     "7.5": {
       "title": "Expression and the Harm Line",
-      "line": 1519,
+      "line": 1700,
       "file": "core_02.000_values_principles.md"
     },
     "8": {
@@ -149,252 +154,277 @@
     },
     "9": {
       "title": "Shared-System Capacity",
-      "line": 117,
+      "line": 124,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "9.1": {
       "title": "Productive Capacity (Instrumental Good)",
-      "line": 202,
+      "line": 209,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "9.2": {
       "title": "Constitutional Efficiency",
-      "line": 305,
+      "line": 312,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "10": {
       "title": "Resilience and Self-Healing Design",
-      "line": 366,
+      "line": 375,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "11": {
       "title": "Market Structure",
-      "line": 429,
+      "line": 440,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "11.1": {
       "title": "Market Concentration Threshold Mechanism (Adopter-Tunable)",
-      "line": 497,
+      "line": 511,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "11.2": {
       "title": "Pro-Competition and Anti-Domination",
-      "line": 598,
+      "line": 612,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "11.3": {
       "title": "Consolidation Ceiling",
-      "line": 761,
+      "line": 781,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "11.4": {
       "title": "Resource and Dependency Concentration (Adopter-Tunable)",
-      "line": 920,
+      "line": 943,
       "file": "core_02.010_values_principles_continuity_aim.md"
     },
     "12": {
-      "title": "Systemic Evaluation Requirement",
-      "line": 992,
-      "file": "core_02.010_values_principles_continuity_aim.md"
-    },
-    "13": {
       "title": "Constitutional Collision Resolution Process",
       "line": 79,
       "file": "core_02.020_interaction_interpretation.md"
     },
-    "13.1": {
+    "12.1": {
       "title": "Core Tradeoff Principles",
-      "line": 176,
+      "line": 178,
       "file": "core_02.020_interaction_interpretation.md"
     },
-    "13.2": {
+    "12.2": {
       "title": "Epistemic Disclosure Constraints",
-      "line": 599,
+      "line": 619,
       "file": "core_02.020_interaction_interpretation.md"
     },
-    "13.3": {
+    "12.3": {
       "title": "Minimization of Avoidable Burden",
-      "line": 938,
+      "line": 984,
+      "file": "core_02.020_interaction_interpretation.md"
+    },
+    "13": {
+      "title": "Prohibition on Absolute Override",
+      "line": 1049,
       "file": "core_02.020_interaction_interpretation.md"
     },
     "14": {
-      "title": "Prohibition on Absolute Override",
-      "line": 999,
-      "file": "core_02.020_interaction_interpretation.md"
-    },
-    "15": {
       "title": "Constitutional Interpretation",
       "line": 23,
       "file": "core_02.030_constitutional_interpretation.md"
     },
-    "15.1": {
+    "14.1": {
       "title": "Constitutional No-Bypass Principle",
-      "line": 74,
+      "line": 81,
       "file": "core_02.030_constitutional_interpretation.md"
     },
-    "15.2": {
+    "14.2": {
       "title": "Definitional Layer and Required Disciplines",
-      "line": 231,
+      "line": 250,
       "file": "core_02.030_constitutional_interpretation.md"
     },
-    "15.3": {
+    "14.3": {
       "title": "Ambiguity Resolution",
-      "line": 299,
+      "line": 320,
       "file": "core_02.030_constitutional_interpretation.md"
     },
-    "15.4": {
+    "14.4": {
       "title": "Constitutional Meaning Conflict Resolution",
-      "line": 328,
+      "line": 353,
       "file": "core_02.030_constitutional_interpretation.md"
     },
-    "16": {
+    "15": {
       "title": "Stewardship in Depth",
       "line": 34,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
-    "16.1": {
+    "15.1": {
       "title": "Distributed Understanding",
-      "line": 202,
+      "line": 212,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.2": {
+      "title": "Institutional Development",
+      "line": 287,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.3": {
+      "title": "Openness Aspiration",
+      "line": 369,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.4": {
+      "title": "Document at Action",
+      "line": 440,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.5": {
+      "title": "Automation",
+      "line": 523,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.6": {
+      "title": "Default Window",
+      "line": 625,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.7": {
+      "title": "Missed Windows Escalate",
+      "line": 671,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "15.8": {
+      "title": "Emergency Reserve Roster",
+      "line": 743,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "16": {
+      "title": "Consequential Stewardship: The Steward Role",
+      "line": 798,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "16.1": {
+      "title": "Shared Stewardship Standard",
+      "line": 908,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.2": {
-      "title": "Institutional Development",
-      "line": 275,
+      "title": "Alignment under Pressure",
+      "line": 984,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.3": {
-      "title": "Openness Aspiration",
-      "line": 355,
+      "title": "Logging the Role, Not the Steward",
+      "line": 1052,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.4": {
-      "title": "Document at Action",
-      "line": 423,
+      "title": "Aligned Self-Organization",
+      "line": 1124,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
     "16.5": {
-      "title": "Automation",
-      "line": 504,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "16.6": {
-      "title": "Default Window",
-      "line": 604,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17": {
-      "title": "Consequential Stewardship: The Steward Role",
-      "line": 648,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.1": {
-      "title": "Shared Stewardship Standard",
-      "line": 752,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.2": {
-      "title": "Alignment under Pressure",
-      "line": 826,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.3": {
-      "title": "Logging the Role, Not the Steward",
-      "line": 892,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.4": {
-      "title": "Aligned Self-Organization",
-      "line": 962,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.5": {
       "title": "Duty to Resist",
-      "line": 1087,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.6": {
-      "title": "Portable Competence",
-      "line": 1177,
-      "file": "core_02.040_stewardship_capacity_principles.md"
-    },
-    "17.7": {
-      "title": "Duty to Represent Stakeholder Interests",
       "line": 1255,
       "file": "core_02.040_stewardship_capacity_principles.md"
     },
-    "18": {
+    "16.6": {
+      "title": "Portable Competence",
+      "line": 1347,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "16.7": {
+      "title": "Duty to Represent Stakeholder Interests",
+      "line": 1435,
+      "file": "core_02.040_stewardship_capacity_principles.md"
+    },
+    "17": {
       "title": "Governance under Stewardship Discipline",
       "line": 24,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.1": {
+    "17.1": {
       "title": "Governance as Authorized Structure",
-      "line": 76,
+      "line": 81,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.2": {
+    "17.2": {
       "title": "Institutional Secularism and Worldview Neutrality",
-      "line": 149,
+      "line": 156,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.3": {
+    "17.3": {
       "title": "Separation of Duties",
-      "line": 196,
+      "line": 205,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.4": {
+    "17.4": {
       "title": "Ongoing Justification",
-      "line": 252,
+      "line": 250,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.5": {
+    "17.5": {
       "title": "Modular Architecture and Dependency Discipline",
       "line": 308,
       "file": "core_02.050_governance_incentive_application.md"
     },
-    "18.6": {
+    "17.6": {
       "title": "Standardization",
-      "line": 397,
+      "line": 399,
+      "file": "core_02.050_governance_incentive_application.md"
+    },
+    "17.7": {
+      "title": "Disclosure and Recusal",
+      "line": 489,
+      "file": "core_02.050_governance_incentive_application.md"
+    },
+    "17.8": {
+      "title": "One Public Primary Role",
+      "line": 523,
+      "file": "core_02.050_governance_incentive_application.md"
+    },
+    "17.9": {
+      "title": "Private Primary Roles",
+      "line": 570,
+      "file": "core_02.050_governance_incentive_application.md"
+    },
+    "18": {
+      "title": "Systemic Evaluation Requirement",
+      "line": 639,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19": {
       "title": "Incentive Alignment and System Capture",
-      "line": 485,
+      "line": 716,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.1": {
       "title": "Alignment Requirement",
-      "line": 564,
+      "line": 797,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.2": {
       "title": "Convenient Proxies and Proxy Divergence",
-      "line": 695,
+      "line": 933,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.3": {
       "title": "Misalignment Detection",
-      "line": 746,
+      "line": 986,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.4": {
       "title": "Misalignment Correction and Capture Response",
-      "line": 834,
+      "line": 1076,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.5": {
       "title": "Contingent Claims, Games of Chance, and Event-Contract Markets",
-      "line": 899,
+      "line": 1143,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.6": {
       "title": "Keeping Responsibility When Ownership or Structure Changes",
-      "line": 1078,
+      "line": 1330,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "20": {
       "title": "Integrated Application",
-      "line": 1157,
+      "line": 1411,
       "file": "core_02.050_governance_incentive_application.md"
     }
   },
@@ -431,23 +461,23 @@
       "end_line": 254,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.2",
-        "15.2",
+        "12.2",
+        "14.2",
         "19.1",
         "19.2",
         "6",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
+        "14.2",
         "6",
-        "13.2",
+        "12.2",
         "19.1",
         "19.2"
       ],
       "owner_refs": [
-        "Article XVII",
-        "Article XVII-A",
+        "Article XVIII",
+        "Article XVIII-A",
         "CS"
       ],
       "op_rules": [
@@ -563,29 +593,29 @@
       "end_line": 382,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.2",
+        "14.2",
         "19.1",
         "19.2",
         "6",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
+        "14.2",
         "6",
         "19.1",
         "19.2"
       ],
       "owner_refs": [
         "Article VII-B",
-        "Article XIV-A",
-        "Article XIV-B",
-        "Article XVII",
         "Article XVII-A",
         "Article XVII-B",
-        "Article XVII-C",
+        "Article XVIII",
+        "Article XVIII-A",
+        "Article XVIII-B",
+        "Article XVIII-C",
         "Article XX-B",
-        "Article XX-C",
-        "Article XXIV-B",
+        "Article XXVIII-B",
+        "Article XXVIII-E",
         "CF",
         "CI",
         "CS",
@@ -660,25 +690,25 @@
       "end_line": 603,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.1.5",
-        "15",
-        "15.2",
-        "18",
-        "18.2",
+        "12.1.5",
+        "14",
+        "14.2",
+        "17",
+        "17.2",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
-        "18.2",
-        "18",
+        "14.2",
+        "17.2",
+        "17",
         "19.1",
-        "15"
+        "14"
       ],
       "owner_refs": [
         "Article VII-B",
-        "Article XVII",
-        "Article XVII-A",
+        "Article XVIII",
+        "Article XVIII-A",
         "CF",
         "CS"
       ],
@@ -806,7 +836,7 @@
       "end_line": 757,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.2",
+        "14.2",
         "19.1",
         "19.2",
         "5.1",
@@ -814,15 +844,15 @@
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
+        "14.2",
         "5.1",
         "6",
         "19.1",
         "19.2"
       ],
       "owner_refs": [
-        "Article XVII",
-        "Article XVII-A",
+        "Article XVIII",
+        "Article XVIII-A",
         "CF",
         "CS"
       ],
@@ -917,15 +947,15 @@
       "end_line": 1121,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.1",
-        "15.2",
+        "14.1",
+        "14.2",
         "19.1",
         "19.2",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "15.2",
+        "14.1",
+        "14.2",
         "19.1",
         "19.2"
       ],
@@ -933,6 +963,8 @@
         "CF",
         "CI",
         "CS",
+        "Chapter Four",
+        "Chapter Fourteen",
         "Core definitions",
         "core_16.000_forum.md"
       ],
@@ -1148,26 +1180,26 @@
       "end_line": 301,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.2",
-        "15",
-        "15.1",
+        "12.2",
+        "14",
+        "14.1",
+        "16",
         "17",
-        "18",
         "6",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
+        "14.1",
         "6",
-        "13.2",
-        "18",
-        "15",
-        "17"
+        "12.2",
+        "17",
+        "14",
+        "16"
       ],
       "owner_refs": [
         "Article X-B",
-        "Article XII",
-        "Article XII-A"
+        "Article XIV",
+        "Article XIV-A"
       ],
       "op_rules": [
         {
@@ -1326,21 +1358,21 @@
       "end_line": 519,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.2",
-        "15",
+        "12.2",
+        "14",
         "19.1",
         "5.2",
         "linked"
       ],
       "inferred_principles": [
         "5.2",
-        "13.2",
+        "12.2",
         "19.1",
-        "15"
+        "14"
       ],
       "owner_refs": [
         "Article VI-D",
-        "Article XXIV",
+        "Article XX",
         "CS"
       ],
       "op_rules": [
@@ -1478,8 +1510,8 @@
       "end_line": 725,
       "read_with": [],
       "direct_ch1_refs": [
-        "15",
-        "15.2",
+        "14",
+        "14.2",
         "19.1",
         "3",
         "6",
@@ -1487,13 +1519,13 @@
       ],
       "inferred_principles": [
         "3",
-        "15.2",
+        "14.2",
         "6",
         "19.1",
-        "15"
+        "14"
       ],
       "owner_refs": [
-        "Article XVII-A",
+        "Article XVIII-A",
         "Chapter Four"
       ],
       "op_rules": [
@@ -1617,29 +1649,29 @@
       "title": "Participation: Disclosure Sufficiency and Observability Terms",
       "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 726,
-      "end_line": 882,
+      "end_line": 887,
       "read_with": [],
       "direct_ch1_refs": [
-        "15",
-        "15.1.2",
-        "15.2",
-        "18.2",
+        "14",
+        "14.1.2",
+        "14.2",
+        "17.2",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
-        "18.2",
+        "14.2",
+        "17.2",
         "19.1",
-        "15"
+        "14"
       ],
       "owner_refs": [
         "Article III-F",
         "Article VI-D",
         "Article VII-B",
-        "Article XIV-C",
-        "Article XIV-D",
-        "Article XVII-A"
+        "Article XVII-C",
+        "Article XVII-D",
+        "Article XVIII-A"
       ],
       "op_rules": [
         {
@@ -1699,7 +1731,7 @@
         },
         {
           "label": "Ratings, rankings, and paid promotion",
-          "line": 845,
+          "line": 850,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1710,7 +1742,7 @@
         },
         {
           "label": "Verification and comparative interpretation enablement",
-          "line": 862,
+          "line": 867,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1739,28 +1771,28 @@
         "11.3",
         "11.3.1",
         "11.3.2",
-        "13.2",
-        "13.2.4",
-        "15.1",
-        "17",
+        "12.2",
+        "12.2.4",
+        "14.1",
+        "16",
         "19.2",
         "6",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
+        "14.1",
         "6",
-        "13.2",
+        "12.2",
         "19.2",
-        "17"
+        "16"
       ],
       "owner_refs": [
         "Article I-D",
         "Article III-C",
-        "Article XIV-A",
-        "Article XIV-E",
-        "Article XV-A",
-        "Article XXII",
+        "Article XVII-A",
+        "Article XVII-E",
+        "Article XXIV",
+        "Article XXVII-A",
         "CI",
         "CS",
         "Chapter Four"
@@ -1911,22 +1943,22 @@
       "end_line": 668,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.1.5",
+        "12.1.5",
+        "14",
         "15",
-        "16",
-        "18",
-        "18.1",
-        "18.3",
+        "17",
+        "17.1",
+        "17.3",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "18.1",
-        "18.3",
-        "18",
+        "17.1",
+        "17.3",
+        "17",
         "19.1",
-        "15",
-        "16"
+        "14",
+        "15"
       ],
       "owner_refs": [
         "CF",
@@ -2080,21 +2112,21 @@
       "end_line": 948,
       "read_with": [],
       "direct_ch1_refs": [
-        "15",
-        "15.1",
+        "14",
+        "14.1",
+        "16",
         "17",
-        "18",
         "19.1",
         "5.2",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
+        "14.1",
         "5.2",
-        "18",
+        "17",
         "19.1",
-        "15",
-        "17"
+        "14",
+        "16"
       ],
       "owner_refs": [
         "CF",
@@ -2258,19 +2290,19 @@
       "end_line": 1110,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.1",
-        "16",
-        "18",
-        "18.1",
+        "14.1",
+        "15",
+        "17",
+        "17.1",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "18.1",
-        "18",
+        "14.1",
+        "17.1",
+        "17",
         "19.1",
-        "16"
+        "15"
       ],
       "owner_refs": [
         "CF"
@@ -2366,25 +2398,25 @@
       "end_line": 1321,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.2",
-        "15.1",
-        "15.2",
+        "12.2",
+        "14.1",
+        "14.2",
         "19.1",
         "19.2",
         "3.1.5",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "15.2",
-        "13.2",
+        "14.1",
+        "14.2",
+        "12.2",
         "19.1",
         "19.2"
       ],
       "owner_refs": [
         "Article III-F",
-        "Article XIV-A",
-        "Article XIV-B",
+        "Article XVII-A",
+        "Article XVII-B",
         "CF",
         "CI",
         "CS"
@@ -2467,7 +2499,7 @@
           ]
         },
         {
-          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../subcore_03.075_band_continuity.md#system-classification-record), the [System Data Types Record](../subcore_03.075_band_continuity.md#system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
+          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record), the [System Data Types Record](../subcore_03.075_band_continuity_2.md#system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
           "line": 1235,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -2534,18 +2566,18 @@
       "end_line": 259,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.1",
-        "16",
+        "14.1",
+        "15",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
+        "14.1",
         "19.1",
-        "16"
+        "15"
       ],
       "owner_refs": [
-        "Article XVII-A",
+        "Article XVIII-A",
         "CI",
         "CS"
       ],
@@ -2670,31 +2702,32 @@
       "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
       "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 260,
-      "end_line": 610,
+      "end_line": 614,
       "read_with": [],
       "direct_ch1_refs": [
+        "14",
+        "14.1",
         "15",
-        "15.1",
-        "16",
-        "18.1",
+        "17.1",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "18.1",
+        "14.1",
+        "17.1",
         "19.1",
-        "15",
-        "16"
+        "14",
+        "15"
       ],
       "owner_refs": [
         "Article II-E",
         "Article II-F",
-        "Article XIX-E",
-        "Article XIX-F",
-        "Article XVII-A",
-        "Article XXII",
-        "Article XXII-D",
+        "Article XVIII-A",
+        "Article XXIII-E",
+        "Article XXIII-F",
+        "Article XXIII-G",
+        "Article XXIV",
+        "Article XXIV-D",
         "CI",
         "CS",
         "Foundational Rights"
@@ -2735,7 +2768,7 @@
         },
         {
           "label": "Collection-time exportability and continuity-critical data integrity",
-          "line": 353,
+          "line": 357,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2746,7 +2779,7 @@
         },
         {
           "label": "Commitment, renewal, and charge-exit integrity",
-          "line": 370,
+          "line": 374,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2757,7 +2790,7 @@
         },
         {
           "label": "Continuity-preserving handoff safeguards",
-          "line": 387,
+          "line": 391,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2768,7 +2801,7 @@
         },
         {
           "label": "Dependency-based coercion and reputation-lock pathway integrity",
-          "line": 404,
+          "line": 408,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2779,7 +2812,7 @@
         },
         {
           "label": "Digital self-service pathway integrity",
-          "line": 421,
+          "line": 425,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2790,7 +2823,7 @@
         },
         {
           "label": "Exit-feasibility disclosure and dependency transparency",
-          "line": 438,
+          "line": 442,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2801,7 +2834,7 @@
         },
         {
           "label": "High-vulnerability personal-service pathway integrity",
-          "line": 455,
+          "line": 459,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2812,7 +2845,7 @@
         },
         {
           "label": "Innovation reward boundary and anti-enclosure controls",
-          "line": 472,
+          "line": 476,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2823,7 +2856,7 @@
         },
         {
           "label": "Innovation-reward duration and reclassification controls",
-          "line": 489,
+          "line": 493,
           "has_what_it_is": true,
           "has_how_to_measure": false,
           "has_what_must_hold": false,
@@ -2836,8 +2869,8 @@
           ]
         },
         {
-          "label": "Claims over inventions, processes, and other functional works should use `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years, during which use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% without reducing total reward as use widens ([Article XIX-F](../core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.",
-          "line": 496,
+          "label": "Claims over inventions, processes, and other functional works should use an exclusivity term with `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years ([Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). During the open-licensing phase, use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% (unless the inventor voluntarily chooses a lower fee or waives it) without reducing total reward as use widens ([Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.",
+          "line": 500,
           "has_what_it_is": false,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2850,7 +2883,7 @@
         },
         {
           "label": "Interchange and open-interface baseline",
-          "line": 508,
+          "line": 512,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2861,7 +2894,7 @@
         },
         {
           "label": "Lock-in and anti-coercion safeguards",
-          "line": 525,
+          "line": 529,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2872,7 +2905,7 @@
         },
         {
           "label": "Open data-format and protocol presumption",
-          "line": 542,
+          "line": 546,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2883,7 +2916,7 @@
         },
         {
           "label": "Portability quality and non-obstruction controls",
-          "line": 559,
+          "line": 563,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2894,7 +2927,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 576,
+          "line": 580,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2905,7 +2938,7 @@
         },
         {
           "label": "Right-to-exit pathway integrity",
-          "line": 593,
+          "line": 597,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2923,23 +2956,23 @@
       "cluster_id": "CJS-3.130 \u00a718",
       "title": "Continuity: Data-Retention and Lifecycle-Integrity Terms",
       "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 611,
-      "end_line": 837,
+      "start_line": 615,
+      "end_line": 841,
       "read_with": [],
       "direct_ch1_refs": [
+        "14",
+        "14.2",
         "15",
-        "15.2",
-        "16",
-        "18.2",
+        "17.2",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
-        "18.2",
+        "14.2",
+        "17.2",
         "19.1",
-        "15",
-        "16"
+        "14",
+        "15"
       ],
       "owner_refs": [
         "CS"
@@ -2947,7 +2980,7 @@
       "op_rules": [
         {
           "label": "data-retention and lifecycle-integrity terms",
-          "line": 650,
+          "line": 654,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2958,7 +2991,7 @@
         },
         {
           "label": "Accountability-preserving record minimum",
-          "line": 667,
+          "line": 671,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2969,7 +3002,7 @@
         },
         {
           "label": "Anti-surveillance and anti-coercion accumulation limits",
-          "line": 684,
+          "line": 688,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2980,7 +3013,7 @@
         },
         {
           "label": "Classification and information-type alignment",
-          "line": 701,
+          "line": 705,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2991,7 +3024,7 @@
         },
         {
           "label": "Handoff continuity and authority-transfer lifecycle integrity",
-          "line": 718,
+          "line": 722,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3002,7 +3035,7 @@
         },
         {
           "label": "Justification and bounded-retention minimum",
-          "line": 735,
+          "line": 739,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3013,7 +3046,7 @@
         },
         {
           "label": "Lifecycle expiry, deletion, de-identification, and reclassification controls",
-          "line": 752,
+          "line": 756,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3024,7 +3057,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 769,
+          "line": 773,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3035,7 +3068,7 @@
         },
         {
           "label": "Purpose and proportionality criteria",
-          "line": 786,
+          "line": 790,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3046,7 +3079,7 @@
         },
         {
           "label": "Review, revalidation, and prohibited patterns",
-          "line": 803,
+          "line": 807,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3057,7 +3090,7 @@
         },
         {
           "label": "Transparency disclosures and stakeholder legibility",
-          "line": 820,
+          "line": 824,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3075,21 +3108,21 @@
       "cluster_id": "CJS-3.130 \u00a719",
       "title": "Continuity: Graceful Degradation and Failure-Mode Integrity Terms",
       "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 838,
-      "end_line": 1065,
+      "start_line": 842,
+      "end_line": 1069,
       "read_with": [],
       "direct_ch1_refs": [
-        "14",
-        "15.1",
-        "16",
-        "18.1",
+        "13",
+        "14.1",
+        "15",
+        "17.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "18.1",
-        "14",
-        "16"
+        "14.1",
+        "17.1",
+        "13",
+        "15"
       ],
       "owner_refs": [
         "CS"
@@ -3097,7 +3130,7 @@
       "op_rules": [
         {
           "label": "graceful degradation and failure-mode integrity terms",
-          "line": 878,
+          "line": 882,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3108,7 +3141,7 @@
         },
         {
           "label": "Bounded operation, safe-mode transitions, and shutdown discipline",
-          "line": 895,
+          "line": 899,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3119,7 +3152,7 @@
         },
         {
           "label": "Cross-boundary propagation controls",
-          "line": 912,
+          "line": 916,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3130,7 +3163,7 @@
         },
         {
           "label": "Degraded-condition preservation order",
-          "line": 929,
+          "line": 933,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3141,7 +3174,7 @@
         },
         {
           "label": "Fail-soft within constraints and non-externalization",
-          "line": 946,
+          "line": 950,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3152,7 +3185,7 @@
         },
         {
           "label": "Failure-integrity minimum",
-          "line": 963,
+          "line": 967,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3163,7 +3196,7 @@
         },
         {
           "label": "Graceful degradation minimum and defined failure-mode coverage",
-          "line": 980,
+          "line": 984,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3174,7 +3207,7 @@
         },
         {
           "label": "Monitoring, transition traceability, escalation, and revalidation",
-          "line": 997,
+          "line": 1001,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3185,7 +3218,7 @@
         },
         {
           "label": "Priority order and honest representation",
-          "line": 1014,
+          "line": 1018,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3196,7 +3229,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 1031,
+          "line": 1035,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3207,7 +3240,7 @@
         },
         {
           "label": "Signaling integrity and anti-silent-failure controls",
-          "line": 1048,
+          "line": 1052,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3225,31 +3258,31 @@
       "cluster_id": "CJS-3.130 \u00a720",
       "title": "Continuity: Reversibility and Containment Terms",
       "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 1066,
-      "end_line": 1190,
+      "start_line": 1070,
+      "end_line": 1194,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.1",
-        "16",
-        "18.1",
+        "14.1",
+        "15",
+        "17.1",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "18.1",
+        "14.1",
+        "17.1",
         "19.1",
-        "16"
+        "15"
       ],
       "owner_refs": [
-        "Article XIV-F",
-        "Article XVIII",
+        "Article XIX",
+        "Article XVII-F",
         "CS"
       ],
       "op_rules": [
         {
           "label": "reversibility and containment terms",
-          "line": 1105,
+          "line": 1109,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3260,7 +3293,7 @@
         },
         {
           "label": "Compensatory restoration and limitation disclosure",
-          "line": 1122,
+          "line": 1126,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3271,7 +3304,7 @@
         },
         {
           "label": "Higher-impact tested-recovery requirement",
-          "line": 1139,
+          "line": 1143,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3282,7 +3315,7 @@
         },
         {
           "label": "Irreversibility-limitation minimum",
-          "line": 1156,
+          "line": 1160,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3293,7 +3326,7 @@
         },
         {
           "label": "Rollback and containment capability",
-          "line": 1173,
+          "line": 1177,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3311,32 +3344,32 @@
       "cluster_id": "CJS-3.130 \u00a721",
       "title": "Continuity: Adversarial Robustness and Abuse-Resistance Terms",
       "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 1191,
-      "end_line": 1456,
+      "start_line": 1195,
+      "end_line": 1460,
       "read_with": [],
       "direct_ch1_refs": [
-        "15.1",
-        "15.2",
-        "16",
+        "14.1",
+        "14.2",
+        "15",
         "19.1",
         "19.2",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "15.2",
+        "14.1",
+        "14.2",
         "19.1",
         "19.2",
-        "16"
+        "15"
       ],
       "owner_refs": [
-        "Article XIV",
+        "Article XVII",
         "CS"
       ],
       "op_rules": [
         {
           "label": "adversarial robustness and abuse-resistance terms",
-          "line": 1232,
+          "line": 1236,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3347,7 +3380,7 @@
         },
         {
           "label": "Adversarial robustness minimum",
-          "line": 1249,
+          "line": 1253,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3358,7 +3391,7 @@
         },
         {
           "label": "Automated auditing where feasible",
-          "line": 1266,
+          "line": 1270,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3369,7 +3402,7 @@
         },
         {
           "label": "Best-practices and external-learning revalidation",
-          "line": 1283,
+          "line": 1287,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3380,7 +3413,7 @@
         },
         {
           "label": "Defense-boundary and Rights-Floor limits",
-          "line": 1300,
+          "line": 1304,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3391,7 +3424,7 @@
         },
         {
           "label": "Detection, monitoring, and response integrity",
-          "line": 1317,
+          "line": 1321,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3402,7 +3435,7 @@
         },
         {
           "label": "False-positive and overreach governance",
-          "line": 1334,
+          "line": 1338,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3413,7 +3446,7 @@
         },
         {
           "label": "High-risk exploitation-surface controls",
-          "line": 1351,
+          "line": 1355,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3424,7 +3457,7 @@
         },
         {
           "label": "Partial-compromise resilience and graceful degradation",
-          "line": 1368,
+          "line": 1372,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3435,7 +3468,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 1385,
+          "line": 1389,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3446,7 +3479,7 @@
         },
         {
           "label": "Testing, regression, and hardening cycle obligations",
-          "line": 1402,
+          "line": 1406,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3457,7 +3490,7 @@
         },
         {
           "label": "Threat modeling and vulnerability mapping discipline",
-          "line": 1419,
+          "line": 1423,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3468,7 +3501,7 @@
         },
         {
           "label": "Threat-model transparency, auditability, and update cadence",
-          "line": 1436,
+          "line": 1440,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3490,26 +3523,26 @@
       "end_line": 192,
       "read_with": [],
       "direct_ch1_refs": [
+        "14",
+        "14.2",
         "15",
-        "15.2",
-        "16",
-        "18",
-        "18.2",
+        "17",
+        "17.2",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.2",
-        "18.2",
-        "18",
+        "14.2",
+        "17.2",
+        "17",
         "19.1",
-        "15",
-        "16"
+        "14",
+        "15"
       ],
       "owner_refs": [
         "Article VII-B",
-        "Article XV-A",
-        "Article XVII"
+        "Article XVIII",
+        "Article XXVII-A"
       ],
       "op_rules": [
         {
@@ -3591,20 +3624,20 @@
       "end_line": 409,
       "read_with": [],
       "direct_ch1_refs": [
-        "13.1.5",
-        "15.1",
-        "16",
-        "18",
-        "18.1",
+        "12.1.5",
+        "14.1",
+        "15",
+        "17",
+        "17.1",
         "19.1",
         "linked"
       ],
       "inferred_principles": [
-        "15.1",
-        "18.1",
-        "18",
+        "14.1",
+        "17.1",
+        "17",
         "19.1",
-        "16"
+        "15"
       ],
       "owner_refs": [
         "CF",
@@ -3779,7 +3812,7 @@
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
         "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-        "line": 489,
+        "line": 493,
         "rule": "Innovation-reward duration and reclassification controls",
         "missing": [
           "How to measure and assess",
@@ -3790,8 +3823,8 @@
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
         "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-        "line": 496,
-        "rule": "Claims over inventions, processes, and other functional works should use `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years, during which use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% without reducing total reward as use widens ([Article XIX-F](../core_04.020_rights_part_c.md#article-xix-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.",
+        "line": 500,
+        "rule": "Claims over inventions, processes, and other functional works should use an exclusivity term with `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years ([Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). During the open-licensing phase, use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% (unless the inventor voluntarily chooses a lower fee or waives it) without reducing total reward as use widens ([Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.",
         "missing": [
           "What it is"
         ]
