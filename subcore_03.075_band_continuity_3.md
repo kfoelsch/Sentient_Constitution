@@ -818,12 +818,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - stability; or
     - participation.
 
-    A core input to [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). Includes relationships that are:
-    - direct or indirect;
-    - chained across multiple systems;
-    - asymmetric, where one side relies far more than the other;
-    - non-transparent or hard to see; and
-    - hard to leave, such as lock-in or the absence of a viable exit path.
+    A core input to [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). Includes relationships with these features:
+    - **Structure and balance:** relationships may be direct or indirect, chained across multiple systems, or asymmetric, where one side relies far more than the other.
+    - **Visibility and exit:** relationships may be non-transparent or hard to see, or hard to leave because of lock-in or the absence of a viable exit path.
   - **Out of scope:**
     - mere coexistence;
     - optional convenience; or
