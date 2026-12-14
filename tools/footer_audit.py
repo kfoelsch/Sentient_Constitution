@@ -73,6 +73,7 @@ CORE_CHAIN = (
     "subcore_07.130_public_backup_office.md",
     "subcore_07.140_public_compensation_office.md",
     "subcore_07.150_public_consular_and_treaty_office.md",
+    "subcore_07.160_public_infrastructure_office.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",

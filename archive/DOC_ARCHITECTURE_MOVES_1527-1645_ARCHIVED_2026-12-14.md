@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1644
+# Archived doc_architecture move history: moves 1527–1645
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -300,3 +300,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and forty-third move (Subcore 3-L3 ecological continuity template cleanup; 2026-12-14; cleanup only; uncommitted).** Applied Covers, Rule, and Not a defense structure to Sustainability and Intergenerational Responsibility, grouped their topic and Trace lists by ecological, community, and review themes, and preserved the existing future-effects and no-burden-shifting requirements. The focused long-list count fell from 80 to 78; 25 inline-list flags remain.
 
 **One thousand six hundred and forty-fourth move (Subcore 3-L3 emergency owner wiring; 2026-12-14; cleanup only; uncommitted).** Corrected four Chapter Seventeen §5.1 labels that incorrectly identified the source as 22.000, separated three Owner floor links from their Read with lists, and aligned the emergency cluster's continuation wording with §5.1's documented reauthorization burden. The source permits documented continuation and bars using emergency measures to bypass the listed floors; no new duty or scope was added.
+
+**One thousand six hundred and forty-fifth move (Subcore 3-L3 emergency definition template; 2026-12-14; cleanup only; uncommitted).** Applied Covers, Rule, and Not a defense structure to Emergency and Contingency, grouped its qualifying triggers and floor-protection lists, and made the Chapter Seventeen §5.1 default-expiry, independent-review, restoration, rollback, and documented-continuation requirements explicit within their stated scope. These requirements already govern under §5.1; no separate clock or new emergency scope was added.

@@ -1,0 +1,274 @@
+<a id="subcore-7-p-public-infrastructure-office"></a>
+# SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-P**. It was added on 2026-12-14.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Infrastructure Office*); [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
+> **Read with:** [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers), [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), and [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+> **Downstream:** adopted implementation text that sets the countercyclical throttle curve, the reserve target, asset-condition grading scales, and shelf-readiness checklists.
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession).
+
+</details>
+
+<br>
+
+*In plain terms: assemblies decide what public infrastructure the community wants built, and this independent office keeps the asset inventory honest, prepares a pre-permitted shelf of shovel-ready projects, banks money during economic booms, and automatically ramps new construction up when the economy slows down so idle labor and materials build lasting public assets.*
+
+**Purpose:** The Public Infrastructure Office maintains public physical infrastructure through a steady maintenance and project-readiness baseline and an automatic countercyclical spending engine, spending more when the economy has verified slack and banking reserves when the economy is running hot.
+
+**Role:** Subcore 7-P is the constitutional owner of the **public asset-condition register**, the **pre-permitted shovel-ready project shelf**, the **Countercyclical Infrastructure Reserve**, and the **formula-driven countercyclical spending throttle**. Where it sits:
+
+- **The duties it serves:**
+  - [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) preserves durable shared infrastructure as an instrumental good;
+  - [Subcore 7-C §4 Long-Term Outlook](subcore_07.030_public_stewardship_office.md#4-long-term-outlook) tracks maintenance left undone as an obligation passed to future generations; and
+  - [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
+- **What stays elsewhere:**
+  - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers);
+  - evaluating the material effects of major project proposals belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do));
+  - publishing official labor, output, and median-income statistics belongs to the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)); and
+  - verifying economic triggers, debt headroom, and accounts belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) and the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
+
+**Scope:** The office:
+
+- **Its work:**
+  - keeps the public asset-condition inventory and prepares a pre-approved shovel-ready shelf (§4 *Public Asset Inventory and Shovel-Ready Shelf*);
+  - runs the steady maintenance floor, the graduated countercyclical throttle, and the ring-fenced reserve (§5 *Countercyclical Spending Throttle and Reserve*); and
+  - carries out assembly-approved priorities through open, anti-capture procurement (§6 *Assembly Priorities and Anti-Capture Procurement*);
+- **Its bounds:**
+  - works within firm limits on its power (§7 *Limits on Its Power*);
+  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not:
+
+- **Choose political priorities:** invent or substitute its own capital priorities for the pipeline enacted by assemblies;
+- **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized debt-headroom rules; or
+- **Decide cases or enforce regulations:** adjudicate land-use disputes, exercise eminent domain on its own say-so, or impose sanctions.
+
+<a id="2-why-the-public-infrastructure-office-exists"></a>
+### 2. Why the Public Infrastructure Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
+- Read with: [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake).
+
+</details>
+
+<br>
+
+*In plain terms: governments tend to spend on construction during booms when labor and materials cost the most, and slash maintenance during recessions when sentients need work most. Separating what gets built from when construction starts turns downturns into lasting public assets instead of deferred maintenance.*
+
+Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time revenues encourage expensive new projects that overheat labor and materials markets, while downturns tempt assemblies to cut capital maintenance first, deepening slumps and passing decaying infrastructure to later generations. Even when governments try to spend countercyclically, planning and permitting lags often cause funds to arrive after the recovery has begun. Keeping a pre-permitted shovel-ready shelf and placing the spending throttle and reserve inside an Independent Body solves both problems without taking priority-setting away from assemblies.
+
+**Grounded in:**
+
+- Preamble:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight), because public asset condition, project costs, and reserve draws are published and audited;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because shared infrastructure stays maintained and downturns build durable productive capacity;
+- Chapter Two principles:
+  - [§9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);
+  - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
+  - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
+- Chapter Four Articles:
+  - [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*);
+  - [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*);
+  - [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
+*In plain terms: the office meets every Chapter Seven independence rule, no official can raid its reserve in a boom or delay a countercyclical start for politics, and no one with a stake in construction contractors sits on its board.*
+
+The Public Infrastructure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+
+- **No contractor stakes:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in a construction firm, engineering consultancy, materials supplier, or infrastructure operator bidding on or affected by the office's projects, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
+- **No override of the throttle:** neither an assembly nor an executive may order the office to accelerate new starts during a verified boom, hold back triggered starts during a verified downturn, or divert its reserve to other spending.
+- **Competencies:** its competency gate covers civil and systems engineering, lifecycle asset management, public finance, countercyclical economics, and open procurement integrity.
+
+<a id="4-public-asset-inventory-and-shovel-ready-shelf"></a>
+### 4. Public Asset Inventory and Shovel-Ready Shelf
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
+
+</details>
+
+<br>
+
+*In plain terms: countercyclical building only works if projects are designed and permitted before a recession hits. The office keeps an honest register of what public infrastructure needs repair, and maintains a pre-approved shelf of shovel-ready projects ready to launch immediately when slack appears.*
+
+The office prepares projects continuously across all phases of the economic cycle:
+
+- **Public asset-condition register:** the office maintains an open register of public physical infrastructure (transport, water, energy grids, flood protection, communications conduits, and civic facilities), grading each asset's physical condition, remaining service life, safety risk, and deferred-maintenance backlog.
+- **Shovel-ready project shelf:** working from the ranked project pipelines enacted by assemblies under §6 (*Assembly Priorities and Anti-Capture Procurement*), the office completes engineering design, environmental and accessibility checks, land or right-of-way clearance, and [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) impact evaluations in advance so that projects sit ready for immediate release.
+- **Shelf depth and currency:** the office keeps a published minimum shelf depth scaled to expected downturn capacity and refreshes permits and cost estimates regularly so shelf projects do not go stale before release.
+
+<a id="5-countercyclical-spending-throttle-and-reserve"></a>
+### 5. Countercyclical Spending Throttle and Reserve
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*); [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+
+</details>
+
+<br>
+
+*In plain terms: safety-critical repairs and project planning run steadily in all times. New capital starts dial up automatically when verified economic slack appears and dial down when the economy is running hot, while never abandoning a project mid-build.*
+
+The office manages its capital program through three linked rules:
+
+<a id="51-steady-baseline-floor"></a>
+#### 5.1 Steady Baseline Floor
+
+Two functions run steadily across every phase of the economic cycle and are never dialed down during a boom:
+
+- **Safety-critical maintenance:** urgent repairs and lifecycle upkeep required to prevent failure of essential infrastructure, protect public safety, or avoid far costlier reconstruction later.
+- **Readiness and planning:** engineering design, permitting, asset-condition inspection, and shelf maintenance under §4 (*Public Asset Inventory and Shovel-Ready Shelf*).
+
+<a id="52-graduated-countercyclical-throttle"></a>
+#### 5.2 Graduated Countercyclical Throttle
+
+New capital project starts above the steady baseline floor follow a published, **graduated countercyclical formula** applied without political discretion:
+
+- **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators (unemployment and underemployment, real median-income gap, and output gap):
+  - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
+  - verified by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)); and
+  - read together with the median-sentient recession test of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession).
+- **Boom restraint:** when the economy runs at or above trend with tight labor markets, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
+- **Slowdown and recession release:** as verified slack widens, the office automatically releases projects from the shovel-ready shelf in the ranked order assemblies approved, scaling disbursements up smoothly with slack depth and dialing new starts back down smoothly as slack closes.
+- **No mid-build abandonment:** an economic recovery never halts an already-started project mid-construction. Projects underway are funded through completion; the throttle governs the rate of *new starts*.
+- **Regional slack:** where a verified downturn hits one region harder than others, the formula weights shelf releases toward affected regions within their approved pipelines.
+
+<a id="53-countercyclical-infrastructure-reserve-and-borrowing"></a>
+#### 5.3 Countercyclical Infrastructure Reserve and Borrowing
+
+The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept separate from its own running costs and subject to the reserve safeguards of Chapter Seven §3 (*Protected funding*):
+
+- **Steady formula inflow:** assemblies enact a published baseline funding formula (such as a fixed share of public capital revenue or trend output) that flows into the office's program account each funding cycle.
+- **Unraidable in booms:** unspent capital inflows during booms accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept back into general spending.
+- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only when the reserve is exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §7.6 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#76-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
+- **Restored in recovery:** once verified slack closes, surplus inflows refill the reserve before any discretionary capital expansion above the baseline floor.
+
+<a id="6-assembly-priorities-and-anti-capture-procurement"></a>
+### 6. Assembly Priorities and Anti-Capture Procurement
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+- Read with: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+
+</details>
+
+<br>
+
+*In plain terms: assemblies decide what gets built and in what order; the office enforces open bidding, fair pay, and anti-monopoly limits so public works never become contractor pork.*
+
+The office separates democratic priority-setting from execution integrity:
+
+- **Assemblies set the pipeline:** each tier's assembly (local, regional, or national under [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers)) approves and ranks the capital projects eligible for its share of the shelf. The office may advise on asset urgency and lifecycle cost, and may decline to place a project on the shelf only if it fails published safety, technical-standard, or Rights-Floor compliance checks (publishing its reasons).
+- **Open competitive procurement:** every material contract is competed openly on published unit-cost benchmarks, lifecycle durability criteria, and verified past cost and quality performance, with per-contractor concentration caps consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+- **Fair labor floor:** every project funded by the office meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
+- **No permanent builder monopoly:** the office funds and contracts public works rather than building a permanent monopoly workforce that crowds out local capacity or cannot scale down during booms.
+
+<a id="7-limits-on-its-power"></a>
+### 7. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+
+</details>
+
+<br>
+
+*In plain terms: the office runs the readiness shelf and the countercyclical throttle; it never writes laws, overrides assembly priorities, or taxes sentients.*
+
+The office's power is limited as follows:
+
+- **No unapproved projects:** it may not fund a capital project outside an assembly-approved pipeline, except urgent safety-critical maintenance under §5.1 (*Steady Baseline Floor*) or emergency restoration under a declared critical-infrastructure emergency ([Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies)).
+- **No taxing or discretionary borrowing:** it sets no tax and cannot borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
+- **No adjudication or sanctions:** it decides no procurement or land-use dispute and imposes no penalties; suspected bid-rigging or misconduct is referred to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+
+<a id="8-working-with-other-bodies"></a>
+### 8. Working with Other Bodies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*); [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*).
+
+</details>
+
+<br>
+
+*In plain terms: the office relies on independent statistics, audits, policy evaluations, and debt ceilings rather than grading its own homework.*
+
+The office works with other bodies as follows:
+
+- **The Public Information Office:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes the official labor, output, and median-income figures that drive the countercyclical throttle.
+- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
+- **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
+- **The Public Policy Office and Public Stewardship Office:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
+
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications).
+
+</details>
+
+<br>
+
+*In plain terms: the asset register, shelf queue, throttle inputs, reserve balance, and every contract cost are public; only narrow security details and personal data stay protected; and anyone affected can challenge a refusal or award.*
+
+**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), the asset-condition register, shovel-ready shelf queue, countercyclical throttle formula and trigger inputs, reserve balance and draws, contract awards, change orders, and post-completion cost and quality reviews are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow exploit-sensitive critical-infrastructure details (such as control-system vulnerabilities) are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of affected sentients stays **Type I** (*Personal Data*). The office reports each year.
+
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An assembly, a bidder, a community, or any affected sentient may challenge a throttle trigger, a shelf exclusion, a procurement act, or a reserve draw before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
+
+**Scaling:** a small adopter may share a Public Infrastructure Office or pool its countercyclical reserve with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's project pipeline, reserve accounting, and challenge routes separate.
+
+---
+
+**Previous file:** [subcore_07.150_public_consular_and_treaty_office.md](subcore_07.150_public_consular_and_treaty_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)

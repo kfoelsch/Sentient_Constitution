@@ -243,4 +243,4 @@ The office works with other bodies as follows:
 
 **Previous file:** [subcore_07.140_public_compensation_office.md](subcore_07.140_public_compensation_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.160_public_infrastructure_office.md](subcore_07.160_public_infrastructure_office.md)
