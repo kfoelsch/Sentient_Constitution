@@ -97,7 +97,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Done |  |
 | 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Done | placement block lacks Upstream/Downstream lines |
 | 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Done | placement block lacks Upstream/Downstream lines |
-| 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Not checked |  |
+| 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Done |  |
 | 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Not checked |  |
 | 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Not checked |  |
 | 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |

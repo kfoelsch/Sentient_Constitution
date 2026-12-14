@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:22:04+00:00",
+  "generated_at": "2026-12-14T06:23:37+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2635,12 +2635,12 @@
       ]
     },
     "subcore_20.010_governance_disclosure.md": {
-      "total_lines": 65,
+      "total_lines": 95,
       "sections": [
-        {"header":"SUBCORE 20-A: GOVERNANCE DISCLOSURE","level":1,"line_start":2,"line_end":65,"anchor":"#subcore-20-a-governance-disclosure"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why Every Institution Reports the Same Way","level":3,"line_start":23,"line_end":45,"anchor":null},
-        {"header":"3. Governance Disclosure Report","level":3,"line_start":46,"line_end":65,"anchor":"#3-governance-disclosure-report"}
+        {"header":"SUBCORE 20-A: GOVERNANCE DISCLOSURE","level":1,"line_start":2,"line_end":95,"anchor":"#subcore-20-a-governance-disclosure"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why Every Institution Reports the Same Way","level":3,"line_start":32,"line_end":63,"anchor":null},
+        {"header":"3. Governance Disclosure Report","level":3,"line_start":64,"line_end":95,"anchor":"#3-governance-disclosure-report"}
       ]
     },
     "subcore_20.020_selection_funding.md": {
