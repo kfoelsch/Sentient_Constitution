@@ -550,7 +550,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4).
+- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
 - Read with:
   - [Primary-Stakes Routing](subcore_03.070_band_accountability_3.md#primary-stakes-routing),
   - [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record),
@@ -601,7 +601,7 @@ See **Anti-Segmentation Principle**.
   - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with
   - [Chapter Sixteen §4.4](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (21.000 §4.4),
   - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6), and
-  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4).
+  - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
 
 </details>
 
@@ -631,7 +631,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.1](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (22.000 §3.1); read with [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
+- Owner: [Chapter Seventeen §3.1](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) (17.000 §3.1); read with [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) primary-stakes routing.
 
 </details>
 
@@ -660,7 +660,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.2](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (22.000 §3.2).
+- Owner: [Chapter Seventeen §3.2](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2).
 
 </details>
 
@@ -695,7 +695,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3); read with [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
+- Owner: [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3); read with [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) supervised-scope language.
 
 </details>
 
@@ -724,7 +724,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (17.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
 
 </details>
 
@@ -753,7 +753,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (22.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
+- Owner: [Chapter Seventeen §3.5](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (17.000 §3.5); read with Chapter Fourteen designation due-process cross-references in Chapter Seventeen §4.
 
 </details>
 
@@ -797,7 +797,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (22.000 §3.6); read with [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
+- Owner: [Chapter Seventeen §3.6](core_17.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums) (17.000 §3.6); read with [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) certification hooks.
 
 </details>
 

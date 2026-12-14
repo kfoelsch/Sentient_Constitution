@@ -1625,7 +1625,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream:
   - [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when an Institutional Charter is required, what it states, and how it changes*);
   - [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the Institutional Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
-  - [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3) (*institutional mandate and supervised-scope disputes*);
+  - [Chapter Seventeen §3.3](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*institutional mandate and supervised-scope disputes*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).

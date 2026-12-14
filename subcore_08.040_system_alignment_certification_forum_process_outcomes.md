@@ -136,7 +136,7 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
     - [§3.1.1](#311-four-seats-in-a-certification)*);
   - **Seat placement and forum rules:**
     - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) (*where the seats for a certification are placed*);
-    - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (22.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
+    - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
     - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
   - **Tetrad and contest:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**;
@@ -150,7 +150,7 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
     - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*the challenge path*);
   - **Standing and escalation:**
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (*verified-input gate*);
-    - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4) (*family-to-family escalation and constitutional certification*).
+    - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*family-to-family escalation and constitutional certification*).
 - Read with:
   - **Forum structure:**
     - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4;

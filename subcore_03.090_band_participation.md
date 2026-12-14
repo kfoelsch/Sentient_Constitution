@@ -396,7 +396,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4) (*representative filing for continuity and integrity interests*).
+- Downstream: [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (17.000 §3.4) (*representative filing for continuity and integrity interests*).
 - Read with:
   - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity) (*indigenous-continuity holder as a published-representative class*);
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);

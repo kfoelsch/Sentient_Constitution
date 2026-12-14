@@ -656,6 +656,58 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 ---
 
+<a id="correction-urgency"></a>
+
+#### Correction Urgency
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns; the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage Targets and Outer Bounds*).
+- Cluster component: none.
+- Read with:
+  - [Intake Target](subcore_03.075_band_continuity.md#intake-target);
+  - [Notification Urgency](subcore_03.075_band_continuity.md#notification-urgency);
+  - [Tier Window](subcore_03.075_band_continuity.md#tier-window); and
+  - [Correction Urgency (CU) discipline](corpus_joint_structure/cjs_03.125_accountability_operations.md#correction-urgency-cu-discipline) (*working terms for structural review*).
+
+</details>
+
+<br>
+
+*In plain terms: **Correction Urgency** (**CU**) sorts a structural issue into one of four categories, CU-1 the most urgent. Each category borrows the clocks of a materiality tier: the issue must be contained inside the tier's intake target and corrected inside its outer bound.*
+
+- **What it is**
+  - **In scope:** The category given to a structural issue by its impact, propagation risk, and irreversibility, and the two windows that category sets.
+    - **Categories:** **CU-1** takes the column of Tier A, **CU-2** Tier B, **CU-3** Tier C, and **CU-4** Tier L (Tier P for an issue contained in a private unit). A category borrows that column's figures and is not a tier classification.
+    - **Containment window:** the column's intake target. Containment, or a documented decision not to contain, is made inside it.
+    - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)).
+    - Both windows are compliance lines. The slower complexity settings do not apply.
+    - **CU-1** requires immediate containment, coupled with safe mode or graceful degradation where feasible. "Where feasible" qualifies the coupling and never the time of containment.
+    - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+  - **Out of scope:**
+    - the tier of a dispute: where a CU issue is also before a forum, that matter's tier window governs, and a CU category never changes a dispute's tier; or
+    - how a domain detects, records, and fixes structural issues, which the corpus working terms state —
+    those sit under their own homes, not under this entry.
+  - **Depends on:** [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier) and [Intake Target](subcore_03.075_band_continuity.md#intake-target).
+<a id="correction-urgency-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. each structural issue carries a CU category that fits its impact, propagation risk, and irreversibility;
+    2. containment and correction happened inside the category's windows, or an extension was documented; and
+    3. the category changed how fast and how carefully the issue was handled.
+<a id="correction-urgency-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a serious issue left without timely containment;
+    - a correction window passed without a documented extension;
+    - a CU label that does not change actual response; or
+    - a CU category used to set or change a dispute's tier.
+
+---
+
 <a id="essential-environment-non-commodification-constitutional"></a>
 
 #### Essential-Environment Non-Commodification
@@ -979,7 +1031,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Canonical owner: [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) (S9-B) (*institution class, institutional evaluation, forum roles, record, cascade from system certifications, and reopening*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (22.000 §3.3) (*institutional mandate and duty-compliance components*).
+- Downstream: [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*an Institution's certification point*); [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3) (*institutional mandate and duty-compliance components*).
 - Read with:
   - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record),
   - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
@@ -1131,7 +1183,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
 - Cluster component: none.
 - Read with:
   - [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier), and
@@ -1258,7 +1310,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*stage targets and outer bounds*).
 - Cluster component: none.
 - Read with:
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
@@ -1335,6 +1387,60 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary failure:**
     - exercising new material authority before the recertification clears it; or
     - splitting or staging an authority so that no part counts as new or material.
+
+---
+
+<a id="notification-urgency"></a>
+
+#### Notification Urgency
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*) for the tier columns.
+- Cluster component: none.
+- Read with:
+  - [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency);
+  - [Tier Window](subcore_03.075_band_continuity.md#tier-window); and
+  - [Incident and assurance notification urgency (NU)](corpus_joint_structure/cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*working terms for incident notice*).
+
+</details>
+
+<br>
+
+*In plain terms: **Notification Urgency** (**NU**) sorts an incident into one of four bands, NU-1 the most urgent. The top three borrow the clocks of a materiality tier, and the band sets how fast those who need to know must be told.*
+
+- **What it is**
+  - **In scope:** The band given to a material control failure, integrity incident, data-handling incident, or verified corruption or fraud discovery, by its harm, reversibility, data sensitivity, dependency, and class, and the windows that band sets. Adopting documents may tighten the bands but must not weaken them without lawful authority.
+    - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction risk; active corruption, fraud, or capture in progress; or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
+    - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
+    - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
+    - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Seventeen §5 review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
+    - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
+    - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
+    - **Declaration window:** for **NU-1** only, the column's outer bound.
+    - Both windows are compliance lines. An institution's published windows may be shorter and never longer.
+    - **Type N** incidents are at least **NU-2**, and **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
+    - Routine attestation never replaces the notice an **NU-1**, **NU-2**, or **NU-3** event requires.
+  - **Out of scope:**
+    - the notice routes, content, order, and follow-up, and the external-assurance triggers, which the corpus working terms state; or
+    - the enforceability declaration under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), which is bounded directly by a tier's outer bound and is not a declaration window —
+    those sit under their own homes, not under this entry.
+  - **Depends on:** [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency) and [Intake Target](subcore_03.075_band_continuity.md#intake-target).
+<a id="notification-urgency-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. each incident carries a band that fits it;
+    2. notice, and for **NU-1** the declaration, went out inside the band's windows; and
+    3. published windows are no longer than the defaults.
+<a id="notification-urgency-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - waiting for the next routine attestation when an incident requires notice;
+    - hiding a violation or corruption discovery; or
+    - an NU label that does not change actual notice timing.
 
 ---
 

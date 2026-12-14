@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:25:57+00:00",
+  "generated_at": "2026-12-14T12:30:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -213,9 +213,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 926,
+      "total_lines": 928,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":926,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":928,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -229,17 +229,17 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":622,"anchor":"#6-compass-and-definition-map"},
-        {"header":"Definitions A-Z","level":4,"line_start":259,"line_end":597,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":598,"line_end":622,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":623,"line_end":926,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":642,"line_end":697,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"No-Bypass","level":5,"line_start":650,"line_end":697,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":698,"line_end":926,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":706,"line_end":926,"anchor":null},
-        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":795,"line_end":846,"anchor":null},
-        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":847,"line_end":880,"anchor":null},
-        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":881,"line_end":926,"anchor":null}
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":624,"anchor":"#6-compass-and-definition-map"},
+        {"header":"Definitions A-Z","level":4,"line_start":259,"line_end":599,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":600,"line_end":624,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":625,"line_end":928,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":644,"line_end":699,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"No-Bypass","level":5,"line_start":652,"line_end":699,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":700,"line_end":928,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":708,"line_end":928,"anchor":null},
+        {"header":"Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":797,"line_end":848,"anchor":null},
+        {"header":"Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":849,"line_end":882,"anchor":null},
+        {"header":"Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":883,"line_end":928,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -1241,12 +1241,12 @@
       ]
     },
     "subcore_03.075_band_continuity.md": {
-      "total_lines": 1960,
+      "total_lines": 2066,
       "sections": [
-        {"header":"SUBCORE 3-L: CONTINUITY DEFINITIONS","level":1,"line_start":3,"line_end":1960,"anchor":"#subcore-3-l-continuity-definitions"},
+        {"header":"SUBCORE 3-L: CONTINUITY DEFINITIONS","level":1,"line_start":3,"line_end":2066,"anchor":"#subcore-3-l-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":36,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":37,"line_end":53,"anchor":null},
-        {"header":"Continuity: Independent Terms","level":3,"line_start":54,"line_end":1960,"anchor":"#adoption-charter"},
+        {"header":"Continuity: Independent Terms","level":3,"line_start":54,"line_end":2066,"anchor":"#adoption-charter"},
         {"header":"Adoption Charter","level":4,"line_start":58,"line_end":121,"anchor":null},
         {"header":"Adoption Transition","level":4,"line_start":122,"line_end":176,"anchor":"#adoption-transition"},
         {"header":"Adoption Transition Record","level":4,"line_start":177,"line_end":241,"anchor":"#adoption-transition-record"},
@@ -1259,35 +1259,37 @@
         {"header":"Challenge Path","level":4,"line_start":531,"line_end":573,"anchor":"#challenge-path"},
         {"header":"Cited System","level":4,"line_start":574,"line_end":617,"anchor":"#cited-system"},
         {"header":"Clean Recertification","level":4,"line_start":618,"line_end":660,"anchor":"#clean-recertification"},
-        {"header":"Essential-Environment Non-Commodification","level":4,"line_start":661,"line_end":709,"anchor":"#essential-environment-non-commodification-constitutional"},
-        {"header":"Fresh Review","level":4,"line_start":710,"line_end":752,"anchor":"#fresh-review"},
-        {"header":"Full Certification","level":4,"line_start":753,"line_end":801,"anchor":"#full-certification"},
-        {"header":"Funding Cycle","level":4,"line_start":802,"line_end":839,"anchor":"#funding-cycle"},
-        {"header":"Go-Live","level":4,"line_start":840,"line_end":893,"anchor":"#go-live"},
-        {"header":"Governance Violation","level":4,"line_start":894,"line_end":937,"anchor":"#governance-violation"},
-        {"header":"Institution Class","level":4,"line_start":938,"line_end":974,"anchor":"#institution-class"},
-        {"header":"Institutional Alignment Certification","level":4,"line_start":975,"line_end":1041,"anchor":"#institutional-alignment-certification"},
-        {"header":"Institutional Certification Record","level":4,"line_start":1042,"line_end":1092,"anchor":"#institutional-certification-record"},
-        {"header":"Institutional Data Types and Handling","level":4,"line_start":1093,"line_end":1128,"anchor":"#institutional-data-types-and-handling"},
-        {"header":"Intake Target","level":4,"line_start":1129,"line_end":1170,"anchor":"#intake-target"},
-        {"header":"Interim Protection","level":4,"line_start":1171,"line_end":1212,"anchor":"#interim-protection"},
-        {"header":"Lead Forum","level":4,"line_start":1213,"line_end":1255,"anchor":"#lead-forum"},
-        {"header":"Materiality Tier","level":4,"line_start":1256,"line_end":1298,"anchor":"#materiality-tier"},
-        {"header":"New Material Authority","level":4,"line_start":1299,"line_end":1342,"anchor":"#new-material-authority"},
-        {"header":"One-System Evaluation","level":4,"line_start":1343,"line_end":1386,"anchor":"#one-system-evaluation"},
-        {"header":"Operator","level":4,"line_start":1387,"line_end":1428,"anchor":"#operator"},
-        {"header":"Pilot","level":4,"line_start":1429,"line_end":1480,"anchor":"#pilot"},
-        {"header":"Portfolio","level":4,"line_start":1481,"line_end":1522,"anchor":"#portfolio"},
-        {"header":"Provisional Certification","level":4,"line_start":1523,"line_end":1570,"anchor":"#provisional-certification"},
-        {"header":"Promptly","level":4,"line_start":1571,"line_end":1614,"anchor":"#promptly"},
-        {"header":"Recertification","level":4,"line_start":1615,"line_end":1668,"anchor":"#recertification"},
-        {"header":"Reliance Limits","level":4,"line_start":1669,"line_end":1711,"anchor":"#reliance-limits"},
-        {"header":"Reopened Review","level":4,"line_start":1712,"line_end":1754,"anchor":"#reopened-review"},
-        {"header":"Reopening Trigger","level":4,"line_start":1755,"line_end":1795,"anchor":"#reopening-trigger"},
-        {"header":"Residual Risk / Misalignment","level":4,"line_start":1796,"line_end":1816,"anchor":"#residual-risk--misalignment"},
-        {"header":"Tier Window","level":4,"line_start":1817,"line_end":1861,"anchor":"#tier-window"},
-        {"header":"Urgent Protection","level":4,"line_start":1862,"line_end":1902,"anchor":"#urgent-protection"},
-        {"header":"Voluntary Discontinuation","level":4,"line_start":1903,"line_end":1960,"anchor":"#voluntary-discontinuation-constitutional"}
+        {"header":"Correction Urgency","level":4,"line_start":661,"line_end":712,"anchor":"#correction-urgency"},
+        {"header":"Essential-Environment Non-Commodification","level":4,"line_start":713,"line_end":761,"anchor":"#essential-environment-non-commodification-constitutional"},
+        {"header":"Fresh Review","level":4,"line_start":762,"line_end":804,"anchor":"#fresh-review"},
+        {"header":"Full Certification","level":4,"line_start":805,"line_end":853,"anchor":"#full-certification"},
+        {"header":"Funding Cycle","level":4,"line_start":854,"line_end":891,"anchor":"#funding-cycle"},
+        {"header":"Go-Live","level":4,"line_start":892,"line_end":945,"anchor":"#go-live"},
+        {"header":"Governance Violation","level":4,"line_start":946,"line_end":989,"anchor":"#governance-violation"},
+        {"header":"Institution Class","level":4,"line_start":990,"line_end":1026,"anchor":"#institution-class"},
+        {"header":"Institutional Alignment Certification","level":4,"line_start":1027,"line_end":1093,"anchor":"#institutional-alignment-certification"},
+        {"header":"Institutional Certification Record","level":4,"line_start":1094,"line_end":1144,"anchor":"#institutional-certification-record"},
+        {"header":"Institutional Data Types and Handling","level":4,"line_start":1145,"line_end":1180,"anchor":"#institutional-data-types-and-handling"},
+        {"header":"Intake Target","level":4,"line_start":1181,"line_end":1222,"anchor":"#intake-target"},
+        {"header":"Interim Protection","level":4,"line_start":1223,"line_end":1264,"anchor":"#interim-protection"},
+        {"header":"Lead Forum","level":4,"line_start":1265,"line_end":1307,"anchor":"#lead-forum"},
+        {"header":"Materiality Tier","level":4,"line_start":1308,"line_end":1350,"anchor":"#materiality-tier"},
+        {"header":"New Material Authority","level":4,"line_start":1351,"line_end":1394,"anchor":"#new-material-authority"},
+        {"header":"Notification Urgency","level":4,"line_start":1395,"line_end":1448,"anchor":"#notification-urgency"},
+        {"header":"One-System Evaluation","level":4,"line_start":1449,"line_end":1492,"anchor":"#one-system-evaluation"},
+        {"header":"Operator","level":4,"line_start":1493,"line_end":1534,"anchor":"#operator"},
+        {"header":"Pilot","level":4,"line_start":1535,"line_end":1586,"anchor":"#pilot"},
+        {"header":"Portfolio","level":4,"line_start":1587,"line_end":1628,"anchor":"#portfolio"},
+        {"header":"Provisional Certification","level":4,"line_start":1629,"line_end":1676,"anchor":"#provisional-certification"},
+        {"header":"Promptly","level":4,"line_start":1677,"line_end":1720,"anchor":"#promptly"},
+        {"header":"Recertification","level":4,"line_start":1721,"line_end":1774,"anchor":"#recertification"},
+        {"header":"Reliance Limits","level":4,"line_start":1775,"line_end":1817,"anchor":"#reliance-limits"},
+        {"header":"Reopened Review","level":4,"line_start":1818,"line_end":1860,"anchor":"#reopened-review"},
+        {"header":"Reopening Trigger","level":4,"line_start":1861,"line_end":1901,"anchor":"#reopening-trigger"},
+        {"header":"Residual Risk / Misalignment","level":4,"line_start":1902,"line_end":1922,"anchor":"#residual-risk--misalignment"},
+        {"header":"Tier Window","level":4,"line_start":1923,"line_end":1967,"anchor":"#tier-window"},
+        {"header":"Urgent Protection","level":4,"line_start":1968,"line_end":2008,"anchor":"#urgent-protection"},
+        {"header":"Voluntary Discontinuation","level":4,"line_start":2009,"line_end":2066,"anchor":"#voluntary-discontinuation-constitutional"}
       ]
     },
     "subcore_03.075_band_continuity_2.md": {
@@ -2881,15 +2883,15 @@
       ]
     },
     "corpus_joint_structure/cjs_03.110_oversight_operations.md": {
-      "total_lines": 1143,
+      "total_lines": 1134,
       "sections": [
-        {"header":"CJS-3.110: Oversight Leg Operations (oDef.2–oDef.6)","level":1,"line_start":1,"line_end":1143,"anchor":null},
+        {"header":"CJS-3.110: Oversight Leg Operations (oDef.2–oDef.6)","level":1,"line_start":1,"line_end":1134,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":50,"anchor":null},
         {"header":"CJS-3.110 §2 Oversight: Reflexive Transparency and Accountability Terms","level":2,"line_start":51,"line_end":257,"anchor":null},
         {"header":"CJS-3.110 §3 Oversight: Auditability and Reconstructability Terms (Annex)","level":2,"line_start":258,"line_end":391,"anchor":"#transparency-audit-and-verification-integrity-duties-c"},
         {"header":"CJS-3.110 §4 Oversight: Transparency Levels and Audit-Access Terms","level":2,"line_start":392,"line_end":616,"anchor":"#operational-transparency-and-structured-logging-requirements-c"},
         {"header":"CJS-3.110 §5 Oversight: Independent Verification and Claim-Integrity Terms","level":2,"line_start":617,"line_end":775,"anchor":"#restriction-scope-and-justification-discipline-c"},
-        {"header":"CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations","level":2,"line_start":776,"line_end":1143,"anchor":"#structured-review-and-incentive-integrity-minimum-c"}
+        {"header":"CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations","level":2,"line_start":776,"line_end":1134,"anchor":"#structured-review-and-incentive-integrity-minimum-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.115_audit_process.md": {
@@ -2917,9 +2919,9 @@
       ]
     },
     "corpus_joint_structure/cjs_03.125_accountability_operations.md": {
-      "total_lines": 1340,
+      "total_lines": 1334,
       "sections": [
-        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1340,"anchor":null},
+        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1334,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":48,"anchor":null},
         {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":423,"anchor":null},
         {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":172,"anchor":"#distributed-and-proportional-authority-terms-c"},
@@ -2928,7 +2930,7 @@
         {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":424,"line_end":677,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
         {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":678,"line_end":962,"anchor":"#temporal-discipline-and-revalidation-c"},
         {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":963,"line_end":1125,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
-        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1126,"line_end":1340,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
+        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1126,"line_end":1334,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.130_continuity_operations.md": {
