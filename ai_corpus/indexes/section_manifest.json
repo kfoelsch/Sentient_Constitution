@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T04:35:11+00:00",
+  "generated_at": "2026-12-14T04:50:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2076,21 +2076,21 @@
       ]
     },
     "subcore_08.050_system_certification_record_contents.md": {
-      "total_lines": 219,
+      "total_lines": 280,
       "sections": [
-        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":219,"anchor":"#subcore-8-e-system-certification-record-contents"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Contents Are the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
-        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":46,"line_end":219,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
-        {"header":"3.1 System Identity, Scope, and Prior System Certification Record","level":4,"line_start":54,"line_end":67,"anchor":"#31-system-identity-scope-and-prior-system-certification-record"},
-        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":68,"line_end":89,"anchor":"#32-classification-and-whole-system-findings"},
-        {"header":"3.3 System Data Types Record","level":4,"line_start":90,"line_end":106,"anchor":"#33-system-data-types-record"},
-        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":107,"line_end":132,"anchor":"#34-rights-floor-and-domain-findings"},
-        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":133,"line_end":153,"anchor":"#35-technical-evidence-and-review-findings"},
-        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":154,"line_end":166,"anchor":"#36-supervision-independence-and-challenge-paths"},
-        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":167,"line_end":186,"anchor":"#37-concerns-cause-and-remediation-readiness"},
-        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":187,"line_end":198,"anchor":"#38-outcome-and-reliance-limits"},
-        {"header":"3.9 Operating Plan","level":4,"line_start":199,"line_end":219,"anchor":"#39-operating-plan"}
+        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":280,"anchor":"#subcore-8-e-system-certification-record-contents"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Contents Are the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
+        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":66,"line_end":280,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
+        {"header":"3.1 System Identity, Scope, and Prior System Certification Record","level":4,"line_start":84,"line_end":100,"anchor":"#31-system-identity-scope-and-prior-system-certification-record"},
+        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":101,"line_end":125,"anchor":"#32-classification-and-whole-system-findings"},
+        {"header":"3.3 System Data Types Record","level":4,"line_start":126,"line_end":145,"anchor":"#33-system-data-types-record"},
+        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":146,"line_end":182,"anchor":"#34-rights-floor-and-domain-findings"},
+        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":183,"line_end":206,"anchor":"#35-technical-evidence-and-review-findings"},
+        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":207,"line_end":219,"anchor":"#36-supervision-independence-and-challenge-paths"},
+        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":220,"line_end":239,"anchor":"#37-concerns-cause-and-remediation-readiness"},
+        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":240,"line_end":254,"anchor":"#38-outcome-and-reliance-limits"},
+        {"header":"3.9 Operating Plan","level":4,"line_start":255,"line_end":280,"anchor":"#39-operating-plan"}
       ]
     },
     "subcore_08.060_system_alignment_certification_records_recertification.md": {

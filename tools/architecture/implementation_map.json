@@ -754,6 +754,14 @@
         "CS-8.315"
       ],
       "why": "Subcore files have no Core home of their own; the step-by-step certification run sheet is in the systems corpus."
+    },
+    {
+      "file": "subcore_08.050_system_certification_record_contents.md",
+      "heading": "3.9 Operating Plan",
+      "owners": [
+        "CS-4.345"
+      ],
+      "why": "Subcore files have no Core home of their own; testing and monitoring methods are carried out in the system lifecycle file."
     }
   ]
 }
