@@ -142,7 +142,7 @@ The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3
 
 Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
-**Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the 48-hour **closing window** before the matter is decided, so that every contact is published before the decision.
+**Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided, so that every contact is published before the decision.
 
 **Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
 
@@ -219,7 +219,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
 - a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
-- a contact made in the 48-hour closing window before a decision.
+- a contact made in the seven-day closing window before a decision.
 
 **Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
 
