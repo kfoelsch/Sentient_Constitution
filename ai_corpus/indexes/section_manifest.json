@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T16:05:34+00:00",
+  "generated_at": "2026-12-14T16:06:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2390,9 +2390,9 @@
       ]
     },
     "subcore_10.020_standing_assessment.md": {
-      "total_lines": 1081,
+      "total_lines": 1108,
       "sections": [
-        {"header":"SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED","level":1,"line_start":1,"line_end":1081,"anchor":null},
+        {"header":"SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED","level":1,"line_start":1,"line_end":1108,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":107,"anchor":"#chapter-ten-orientation"},
         {"header":"2. Why Standing Records Exist","level":3,"line_start":108,"line_end":143,"anchor":"#2-why-standing-records-exist"},
         {"header":"3. The Three Questions","level":3,"line_start":144,"line_end":213,"anchor":null},
@@ -2422,7 +2422,7 @@
         {"header":"6.3 Collective and Actor-Specific Records","level":4,"line_start":600,"line_end":649,"anchor":"#63-collective-and-actor-specific-records"},
         {"header":"6.4 Versioning","level":4,"line_start":650,"line_end":676,"anchor":"#64-versioning"},
         {"header":"6.5 Implementation Tools","level":4,"line_start":677,"line_end":695,"anchor":"#65-implementation-tools"},
-        {"header":"7. Record Custody and Opening Authority","level":3,"line_start":696,"line_end":937,"anchor":"#7-record-custody-and-opening-authority"},
+        {"header":"7. Record Custody and Opening Authority","level":3,"line_start":696,"line_end":964,"anchor":"#7-record-custody-and-opening-authority"},
         {"header":"7.1 Separation of Duties","level":4,"line_start":742,"line_end":764,"anchor":"#71-separation-of-duties"},
         {"header":"7.2 Named Record-Opening Authority","level":4,"line_start":765,"line_end":775,"anchor":"#72-named-record-opening-authority"},
         {"header":"7.3 Record Custodian","level":4,"line_start":776,"line_end":785,"anchor":"#73-record-custodian"},
@@ -2431,13 +2431,14 @@
         {"header":"7.6 Conflicted Custodian on a Single Standing Record","level":4,"line_start":819,"line_end":840,"anchor":"#76-conflicted-custodian-on-a-single-standing-record"},
         {"header":"7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed","level":4,"line_start":841,"line_end":903,"anchor":"#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed"},
         {"header":"7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record","level":4,"line_start":904,"line_end":917,"anchor":"#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"},
-        {"header":"7.9 Informal and Small-Scope Records","level":4,"line_start":918,"line_end":937,"anchor":"#79-informal-and-small-scope-records"},
-        {"header":"8. Handling a Standing Record","level":3,"line_start":938,"line_end":1081,"anchor":"#8-handling-a-standing-record"},
-        {"header":"8.1 Recorder Statements Are Inputs","level":4,"line_start":975,"line_end":994,"anchor":"#81-recorder-statements-are-inputs"},
-        {"header":"8.2 Attributed Entry","level":4,"line_start":995,"line_end":1010,"anchor":"#82-attributed-entry"},
-        {"header":"8.3 Challenge Received on the Standing Record","level":4,"line_start":1011,"line_end":1033,"anchor":"#83-challenge-received-on-the-standing-record"},
-        {"header":"8.4 Custody Is Not Delay, and Custody Is Not Ownership","level":4,"line_start":1034,"line_end":1053,"anchor":"#84-custody-is-not-delay-and-custody-is-not-ownership"},
-        {"header":"8.5 Physical Backup and Certified Copies","level":4,"line_start":1054,"line_end":1081,"anchor":"#85-physical-backup-and-certified-copies"}
+        {"header":"7.9 Informal and Small-Scope Records","level":4,"line_start":918,"line_end":936,"anchor":"#79-informal-and-small-scope-records"},
+        {"header":"7.10 Who May Hold a Standing-Record Seat","level":4,"line_start":937,"line_end":964,"anchor":"#710-who-may-hold-a-standing-record-seat"},
+        {"header":"8. Handling a Standing Record","level":3,"line_start":965,"line_end":1108,"anchor":"#8-handling-a-standing-record"},
+        {"header":"8.1 Recorder Statements Are Inputs","level":4,"line_start":1002,"line_end":1021,"anchor":"#81-recorder-statements-are-inputs"},
+        {"header":"8.2 Attributed Entry","level":4,"line_start":1022,"line_end":1037,"anchor":"#82-attributed-entry"},
+        {"header":"8.3 Challenge Received on the Standing Record","level":4,"line_start":1038,"line_end":1060,"anchor":"#83-challenge-received-on-the-standing-record"},
+        {"header":"8.4 Custody Is Not Delay, and Custody Is Not Ownership","level":4,"line_start":1061,"line_end":1080,"anchor":"#84-custody-is-not-delay-and-custody-is-not-ownership"},
+        {"header":"8.5 Physical Backup and Certified Copies","level":4,"line_start":1081,"line_end":1108,"anchor":"#85-physical-backup-and-certified-copies"}
       ]
     },
     "subcore_10.030_route_descriptor_constitutional_input_tables.md": {
@@ -3541,23 +3542,23 @@
       ]
     },
     "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md": {
-      "total_lines": 390,
+      "total_lines": 373,
       "sections": [
-        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":390,"anchor":null},
+        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":373,"anchor":null},
         {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":83,"line_end":95,"anchor":null},
         {"header":"CI-6.205 §2: Functional Separation Lanes","level":2,"line_start":96,"line_end":109,"anchor":null},
         {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":110,"line_end":128,"anchor":null},
         {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":129,"line_end":134,"anchor":null},
         {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":135,"line_end":140,"anchor":null},
-        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":141,"line_end":390,"anchor":null},
+        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":141,"line_end":373,"anchor":null},
         {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":182,"line_end":202,"anchor":null},
         {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":203,"line_end":218,"anchor":null},
-        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":219,"line_end":283,"anchor":null},
-        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":284,"line_end":299,"anchor":null},
-        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":300,"line_end":328,"anchor":null},
-        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":329,"line_end":348,"anchor":"#ci-6205-66-periodic-review"},
-        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":349,"line_end":371,"anchor":null},
-        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":372,"line_end":390,"anchor":null}
+        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":219,"line_end":266,"anchor":null},
+        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":267,"line_end":282,"anchor":null},
+        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":283,"line_end":311,"anchor":null},
+        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":312,"line_end":331,"anchor":"#ci-6205-66-periodic-review"},
+        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":332,"line_end":354,"anchor":null},
+        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":355,"line_end":373,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md": {

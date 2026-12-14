@@ -103,10 +103,6 @@
       "snippet": "Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Sh"
     },
     {
-      "key": "core_05.000_charters.md::37362e7c0e2b",
-      "snippet": "- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF"
-    },
-    {
       "key": "core_05.000_charters.md::69e322695477",
       "snippet": "- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*"
     },
@@ -117,6 +113,10 @@
     {
       "key": "core_05.000_charters.md::e73ccaf1bebb",
       "snippet": "**Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-"
+    },
+    {
+      "key": "core_05.000_charters.md::f6533f0d74ff",
+      "snippet": "- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF"
     },
     {
       "key": "core_07.000_independent_bodies.md::f019889d2f14",
@@ -323,6 +323,10 @@
       "snippet": "Those subjects are governed by **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **CF-16.445** (*Forum performance, backlog"
     },
     {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::008cdd7dea6e",
+      "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
+    },
+    {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::0d4e1e8bb8f2",
       "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](../core_05.000_charters.md#35-when-a-"
     },
@@ -349,10 +353,6 @@
     {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::3374c55ab6f6",
       "snippet": "Intake under **CF-16.415 §3** (*Published Intake Classes*) and **CF-16.415 §4** (*Intake Triage Body*) must not refuse an Environment-forum filing solely becaus"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::47f1cfad58fe",
-      "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
     },
     {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::71048ab91aa7",
@@ -2043,6 +2043,10 @@
       "snippet": "Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the "
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::8743d7eb6e47",
+      "snippet": "This section adds what is specific to Standing Records: who is excluded from a Standing Record ([§7.4 No Self-Custody](#74-no-self-custody)); how that exclusion"
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::89e5dfc12946",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
     },
@@ -2057,10 +2061,6 @@
     {
       "key": "subcore_10.020_standing_assessment.md::cae741632008",
       "snippet": "Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Art"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::dafc766ee660",
-      "snippet": "This section adds what is specific to Standing Records: who is excluded from a Standing Record ([§7.4 No Self-Custody](#74-no-self-custody)); how that exclusion"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::6fd8023e12a2",

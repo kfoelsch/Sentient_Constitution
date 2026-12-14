@@ -632,7 +632,7 @@ The map can change in two ways, and each has its own route:
 - **Who holds a seat now:** Changing the current holder is an update, not an amendment. It is done by publishing a new dated version of the map.
   - **Notice and a chance to contest:** For the record seat, the contest seat, and any verify-or-authorize seat the map places, the new version takes effect only after notice and a chance to contest. Notice goes at once to the subject, each claimant, and each challenger on every open Standing Record the seat touches.
   - **Where a contest goes:** A contest goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not only to the path the System Charter or Institutional Charter names for amendments, and a pending contest holds the change back: the current holder stays in the seat.
-  - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+  - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
     - The tests have one objective: the seat must be held by a body that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
     - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
   - **An empty seat:** A seat that is actually empty is handled under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records), not by this provision.
@@ -658,7 +658,7 @@ Where the System Charter or Institutional Charter names no route (a gap under [�
 
 - **Record-opening authority:** The Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*) is the default.
 - **Custodian:** The Backup Record Custodian under **CF-16.415 §11** (*Backup Record Custodian*) is the default. It also holds the Standing Record where the named custodian cannot act.
-- **Who may be named, and the tests:** Who may be named to these seats, and the tests each holder must pass, are in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+- **Who may be named, and the tests:** Who may be named to these seats, and the tests each holder must pass, are in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
 
 <a id="662-stakeholder-standing-records"></a>
 ##### 6.6.2 Stakeholder Standing Records
@@ -692,7 +692,7 @@ Until the gap is resolved, no one may perform the function of the unfilled seat 
 - **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) to verify and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)) to hold, or to a forum instead, so nobody's record waits on the Chartered Party's repair ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *No self-custody*).
 - **When custody goes back:** The Backup Record Authority and Backup Record Custodian keep handling the Standing Record until all three of these have happened. Then custody goes back to the named holders.
   - **All seats are filled:** Every seat the map requires has a named holder again.
-  - **The holders pass the tests:** The Backup Record Authority or a forum confirms that each holder passes the tests in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+  - **The holders pass the tests:** The Backup Record Authority or a forum confirms that each holder passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
   - **Notice and a chance to contest have run:** The notice and chance to contest in [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders) have been completed.
 
 <a id="673-if-events-remove-the-last-qualified-substitute"></a>
@@ -701,7 +701,7 @@ Until the gap is resolved, no one may perform the function of the unfilled seat 
 If something nobody could have foreseen leaves one of those seats without a qualified holder, the Chartered Party gets the usual response window and resolution window ([§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
 - **Emergency substitution:** It is allowed only for a seat that is actually empty, and it is temporary.
-- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum confirms that it passes the tests in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
+- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum confirms that it passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
 - **When the substitution lapses:** An emergency substitute is a stopgap. It ends when its check window ends, unless it has by then become a regular holder change under [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders).
   - **Who sets the window:** The System Charter or Institutional Charter sets the length of that window, but it can't be longer than the maximum for your Tier.
   - **The maximums:** 7 days for Tier A, 14 for Tier B, 30 for Tier C, and 60 for Tier L (the resolution windows in the [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing) table).
