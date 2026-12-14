@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1654
+# Archived doc_architecture move history: moves 1527–1655
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -318,3 +318,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and fifty-third move (CJS-0.110 consistency check; cleanup only; 2026-12-14; committed).** [CJS-0.110](../corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-scope-purpose-and-boundary-interface) (*Scope, Purpose, and Boundary Interface*) was compared with Chapters Two, Three, and Twenty-Four and the other corpora. No change of meaning and nothing to migrate: its shared-contract table points to Chapter Two §14.4 rather than setting rules of its own. Cleanup, 11 items: 7 long lists grouped (the definition widget is left as flat rows) and spacing fixed in four code references.
 
 **One thousand six hundred and fifty-fourth move (CJS-3.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.105](../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) (*Operational Cluster Library (oDef)*) was compared with Chapters Two, Eleven, Twelve, and Twenty, Subcores 3-B, 8-A, and 8-B, and the other corpora. No change of meaning and nothing to migrate: its role preface points to the clearance and lock rules in Chapters Eleven and Twelve rather than setting them. Cleanup, 6 items: a plain-terms line that named Chapters Seventeen and Eighteen for clearances and standing locks now names Chapters Eleven and Twelve; two bare section links (one of which read as Chapter Twelve but pointed into Chapter Eleven) now name their chapters; the Chapter Two principles in the §1 Trace are nested under it; and spacing fixed in a code reference.
+
+**One thousand six hundred and fifty-fifth move (Subcore 3-L3 Ecological Integrity measurement grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references by ecological conditions and continuity, and standing and impact controls; grouped the primary assessment dimensions by reach, time, and recovery. The focused long-list count fell from 75 to 72; 25 inline-list flags remain. No duty or scope changed.

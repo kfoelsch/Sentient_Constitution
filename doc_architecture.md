@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1654:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1654_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1654_ARCHIVED_2026-12-14.md) (base commit `d3c9b59`). Entries retain their original wording.
-
-**One thousand six hundred and fifty-fifth move (Subcore 3-L3 Ecological Integrity measurement grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references by ecological conditions and continuity, and standing and impact controls; grouped the primary assessment dimensions by reach, time, and recovery. The focused long-list count fell from 75 to 72; 25 inline-list flags remain. No duty or scope changed.
+**Historical moves 1527–1655:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1655_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1655_ARCHIVED_2026-12-14.md) (base commit `3a51416`). Entries retain their original wording.
 
 **One thousand six hundred and fifty-sixth move (Subcore 3-L3 Ecological Integrity co-measure grouping; 2026-12-14; layout only; uncommitted).** Grouped the secondary measures as condition and continuity, and harm and governance scale; grouped the assessment outcomes as system condition, and renewal and future continuity. The focused long-list count fell from 72 to 70; 25 inline-list flags remain. No measurement duty or scope changed.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.230 checked: 1 cleanup item, applied across the CI folder. File-level Read with lines no longer list the file itself, in CI-4.230, CI-4.235, CI-4.260, CI-4.270 and CI-16.205. No migration candidates. No rule changes.
 
 **One thousand seven hundred and fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.240 checked: 1 cleanup item (bold markup on the CS-8.305 and Subcore 8-A pointer). Checked against **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*): the core already holds the record-relief duty and the anti-circumvention rule, so there are no migration candidates. The tracker also records CI-0.205 to CI-4.235 as done (the tracker update had missed CI rows), CI-4.235 with no changes, and CI-4.215 as checked with a decision pending. No rule changes.
+
+**One thousand seven hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.250 checked: 3 cleanup items, and the same fix swept across the CI and CF folders. A section's Trace Read with list no longer cites the section itself, in 31 places across 7 CI and 7 CF files. CI-4.245 was checked with no changes. No migration candidates. No rule changes.
 
 **Next file:** [README.md](README.md)
