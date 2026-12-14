@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:51:47+00:00",
+  "generated_at": "2026-12-14T13:54:35+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3264,11 +3264,11 @@
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {
-      "total_lines": 366,
+      "total_lines": 372,
       "sections": [
-        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":366,"anchor":null},
-        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":37,"line_end":124,"anchor":null},
-        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":125,"line_end":366,"anchor":"#14-alignment-status-certification-and-ambiguity-default"}
+        {"header":"CS-8.305: System Classification Machinery","level":1,"line_start":2,"line_end":372,"anchor":null},
+        {"header":"CS-8.305 §1 Purpose, Role, and Scope","level":2,"line_start":40,"line_end":127,"anchor":null},
+        {"header":"CS-8.305 §7 Classification Governance, Disclosure, and Challenge","level":2,"line_start":128,"line_end":372,"anchor":"#14-alignment-status-certification-and-ambiguity-default"}
       ]
     },
     "corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md": {

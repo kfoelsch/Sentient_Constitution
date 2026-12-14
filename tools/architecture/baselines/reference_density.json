@@ -1375,12 +1375,12 @@
       "snippet": "**CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what can go"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::68a371f8ef93",
-      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::602be54cbc46",
+      "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::7309830ea5d0",
-      "snippet": "- **Defects** — skipping required regression, relying on outdated results, or leaving known breaks unfixed are certification defects under CS-4.345 (*System lif"
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::68a371f8ef93",
+      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Seventee"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::840cda5acc2f",
@@ -1403,12 +1403,12 @@
       "snippet": "How certification verifies that interval and §3.5 Reclassification requirement reassessment, and treats failure to update after material change as a **certifica"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c21e3e860979",
-      "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
-    },
-    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c5cfb194f053",
       "snippet": "How those failures count as **certification defects**, and any standing bridge, live under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_a"
+    },
+    {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c88331afb8b7",
+      "snippet": "- **Defects** — skipping required regression, relying on outdated results, or leaving known breaks unfixed are certification defects under CS-4.345 (*System lif"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::ec1471ab35be",
