@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:42:58+00:00",
+  "generated_at": "2026-12-14T05:45:45+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2367,15 +2367,15 @@
       ]
     },
     "subcore_10.050_integration_record_processing_order.md": {
-      "total_lines": 147,
+      "total_lines": 215,
       "sections": [
-        {"header":"SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER","level":1,"line_start":2,"line_end":147,"anchor":"#subcore-10-e-integration-record-and-processing-order"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Mechanics Are the Same for Every Adopter","level":3,"line_start":23,"line_end":44,"anchor":null},
-        {"header":"3. Contents of the Standing Records Used","level":3,"line_start":45,"line_end":69,"anchor":"#3-contents-of-the-standing-records-used"},
-        {"header":"4. What the Integration Record Identifies","level":3,"line_start":70,"line_end":93,"anchor":"#4-what-the-integration-record-identifies"},
-        {"header":"5. Processing Order","level":3,"line_start":94,"line_end":136,"anchor":"#5-processing-order"},
-        {"header":"6. Outage Continuity","level":3,"line_start":137,"line_end":147,"anchor":"#6-outage-continuity"}
+        {"header":"SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER","level":1,"line_start":2,"line_end":215,"anchor":"#subcore-10-e-integration-record-and-processing-order"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Mechanics Are the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
+        {"header":"3. Contents of the Standing Records Used","level":3,"line_start":65,"line_end":105,"anchor":"#3-contents-of-the-standing-records-used"},
+        {"header":"4. What the Integration Record Identifies","level":3,"line_start":106,"line_end":139,"anchor":"#4-what-the-integration-record-identifies"},
+        {"header":"5. Processing Order","level":3,"line_start":140,"line_end":194,"anchor":"#5-processing-order"},
+        {"header":"6. Outage Continuity","level":3,"line_start":195,"line_end":215,"anchor":"#6-outage-continuity"}
       ]
     },
     "subcore_10.060_standing_integration.md": {
