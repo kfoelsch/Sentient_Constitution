@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1613
+# Archived doc_architecture move history: moves 1527–1615
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -238,3 +238,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and twelfth move (Subcore 16-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 16-A](../subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*Forum Intake and Default Venue*) was compared with Chapters Twelve, Sixteen, and Seventeen, Subcore 10-B, and the Forum Corpus. No change of meaning. Cleanup, 10 items: Trace blocks added to all eight sections, the section 1 plain-terms line moved to the top, and a sentence in section 4 that named only Chapter Ten now also names Subcore 10-B.
 
 **One thousand six hundred and thirteenth move (Subcore 16-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 16-B](../subcore_16.020_forum_case_seats_contest_routing.md#subcore-16-b-forum-case-seats-and-contest-routing) (*Forum Case Seats and Contest Routing*) was compared with Chapters Six, Thirteen, Sixteen, and Seventeen, Subcores 8-F, 9-F, 10-B, and 16-A, and the Forum and Institutions Corpora. No change of meaning. Cleanup, 15 items: 6 long lists grouped, Trace blocks added to all seven sections, the section 1 plain-terms line moved to the top, and the placement note now says Chapter Sixteen keeps the one-line guarantees.
+
+**One thousand six hundred and fourteenth move (Subcore 18-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 18-A](../subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) was compared with Chapters Two, Four, Eighteen, and Nineteen and the Institutions Corpus. No change of meaning. Cleanup, 21 items: 11 long lists grouped (the revenue-priority groups keep their order) and Trace blocks added to all ten sections.
+
+**One thousand six hundred and fifteenth move (Subcore 19-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*) was compared with Chapters Six, Twelve, Thirteen, Nineteen, and Twenty-One, Article XXIX, Subcore 19-B, and the Institutions Corpus. No change of meaning. Cleanup, 24 items: 15 uses of "this chapter" changed to "this file", the placement note now names the subcore and gains Upstream and Downstream lines, 2 long lists grouped, and Trace blocks added to all six sections.

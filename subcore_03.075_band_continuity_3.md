@@ -398,11 +398,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - **Ecological conditions:**
-    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
-    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
-    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
-    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+    - **Integrity and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity); and
+    - **Footprint and conditions:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
   - **Community continuity:**
     - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
     - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and
@@ -445,26 +442,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - stewardship; and
     - disclosure.
   - **Secondary measure:** co-measures that can defeat intergenerational-responsibility claims even when present-horizon accounting appears satisfied:
-    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
-    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity);
-    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint);
-    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability);
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity);
-    - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage);
-    - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing);
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility); and
-    - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
+    - **Ecological condition and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+    - **Footprint and continuity:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
+    - **Community continuity and standing:** [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity), [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing).
+    - **Assessment controls:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
 
     **Secondary assessment:** When evaluating the primary trace, require consistency with ecological integrity, recovery capacity, sustainability, cultural and heritage continuity, and materiality under uncertainty — including where future affected parties are not yet identified.
 <a id="intergenerational-responsibility-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** shifting to future sentients or communities, without adequate justification, mitigation, reversibility, and accountability under the governing rights and principles, foreseeable:
-    - material harm;
-    - depletion;
-    - lock-in;
-    - ecological degradation; or
-    - cultural-continuity loss —
+    - **Material burdens:** material harm and depletion;
+    - **Ecological and path-dependent effects:** lock-in and ecological degradation; or
+    - **Community continuity:** cultural-continuity loss —
     including present-benefit accounting that ignores those reasonably foreseeable future burdens.
   - **Secondary failure:** present-benefit accounting that treats future affected parties as out of scope merely because they are:
     - not yet identified; or

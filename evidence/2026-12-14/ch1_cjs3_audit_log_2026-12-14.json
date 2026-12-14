@@ -944,7 +944,7 @@
       "title": "Oversight: Integrity Assurance and Resilience Operations",
       "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 776,
-      "end_line": 1143,
+      "end_line": 1134,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -962,9 +962,9 @@
       "owner_refs": [
         "CF",
         "CI",
-        "CS",
         "Chapter Four",
         "Chapter Fourteen",
+        "Chapter Three",
         "Core definitions",
         "core_16.000_forum.md"
       ],
@@ -2396,7 +2396,7 @@
       "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
       "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 1126,
-      "end_line": 1340,
+      "end_line": 1334,
       "read_with": [],
       "direct_ch1_refs": [
         "12.2",
@@ -2418,9 +2418,9 @@
         "Article III-F",
         "Article XVII-A",
         "Article XVII-B",
-        "CF",
         "CI",
-        "CS"
+        "CS",
+        "Chapter Three"
       ],
       "op_rules": [
         {
@@ -2438,32 +2438,16 @@
           "label": "Correction Urgency (CU) discipline",
           "line": 1189,
           "has_what_it_is": true,
-          "has_how_to_measure": false,
-          "has_what_must_hold": false,
-          "has_op_o": true,
-          "has_op_e": false,
-          "has_op_c": false,
-          "missing": [
-            "How to measure and assess",
-            "What must hold"
-          ]
-        },
-        {
-          "label": "Where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the **Emergency setting** ([Chapter Seventeen \u00a75 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)): containment screening starts inside its 6-hour intake target and the protective steps finish inside its 3-day bound ([CF-16.445 \u00a75.1](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure ([Chapter Seventeen \u00a75.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)). Where a CU issue is also before a forum, that matter's tier window governs, and a CU category never changes a dispute's tier.",
-          "line": 1200,
-          "has_what_it_is": false,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
-          "has_op_o": false,
+          "has_op_o": true,
           "has_op_e": true,
           "has_op_c": true,
-          "missing": [
-            "What it is"
-          ]
+          "missing": []
         },
         {
           "label": "Feedback integration and effectiveness verification",
-          "line": 1212,
+          "line": 1206,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2474,7 +2458,7 @@
         },
         {
           "label": "Harm reports and corrective notices",
-          "line": 1229,
+          "line": 1223,
           "has_what_it_is": true,
           "has_how_to_measure": false,
           "has_what_must_hold": false,
@@ -2487,8 +2471,8 @@
           ]
         },
         {
-          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency (CU) discipline](#correction-urgency-cu-discipline)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
-          "line": 1238,
+          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
+          "line": 1232,
           "has_what_it_is": false,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2501,7 +2485,7 @@
         },
         {
           "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record), the [System Data Types Record](../subcore_03.075_band_continuity_2.md#system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
-          "line": 1254,
+          "line": 1248,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2512,7 +2496,7 @@
         },
         {
           "label": "Realignment resistance and dissolution-review trigger minimum",
-          "line": 1269,
+          "line": 1263,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2523,7 +2507,7 @@
         },
         {
           "label": "Stakeholder scope and targeted transparency",
-          "line": 1286,
+          "line": 1280,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2534,7 +2518,7 @@
         },
         {
           "label": "Structural records, risk-relevant data, and disclosure timing",
-          "line": 1303,
+          "line": 1297,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2545,7 +2529,7 @@
         },
         {
           "label": "Systemic-pattern detection and escalation",
-          "line": 1320,
+          "line": 1314,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3771,28 +3755,7 @@
         "cluster_id": "CJS-3.125 \u00a715",
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
         "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-        "line": 1189,
-        "rule": "Correction Urgency (CU) discipline",
-        "missing": [
-          "How to measure and assess",
-          "What must hold"
-        ]
-      },
-      {
-        "cluster_id": "CJS-3.125 \u00a715",
-        "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
-        "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-        "line": 1200,
-        "rule": "Where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the **Emergency setting** ([Chapter Seventeen \u00a75 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)): containment screening starts inside its 6-hour intake target and the protective steps finish inside its 3-day bound ([CF-16.445 \u00a75.1](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure ([Chapter Seventeen \u00a75.1 Emergency Measures and Continuation Burden](../core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)). Where a CU issue is also before a forum, that matter's tier window governs, and a CU category never changes a dispute's tier.",
-        "missing": [
-          "What it is"
-        ]
-      },
-      {
-        "cluster_id": "CJS-3.125 \u00a715",
-        "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
-        "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-        "line": 1229,
+        "line": 1223,
         "rule": "Harm reports and corrective notices",
         "missing": [
           "How to measure and assess",
@@ -3803,8 +3766,8 @@
         "cluster_id": "CJS-3.125 \u00a715",
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
         "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-        "line": 1238,
-        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency (CU) discipline](#correction-urgency-cu-discipline)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
+        "line": 1232,
+        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
         "missing": [
           "What it is"
         ]
