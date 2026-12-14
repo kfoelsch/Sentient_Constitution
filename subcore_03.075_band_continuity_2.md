@@ -1179,13 +1179,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Cluster component: [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality).
 - Read with:
-  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
-  - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold),
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), and
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+  - Stewardship and governance:
+    - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship); and
+    - [Governance](subcore_03.070_band_accountability_2.md#governance).
+  - Capacity and efficiency:
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Concentration and measurement:
+    - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold); and
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Constitutional aims:
+    - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
 </details>
 
@@ -1249,12 +1253,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Stewardship integration: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), where materially impactful governance responsibility, burden reduction, review, or correction is at issue.
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection), and
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Capacity and burden:
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
+  - Proportionality and harm selection:
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection).
+  - Outcome integrity:
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
 
 </details>
 
@@ -1412,13 +1419,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Stewardship integration: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), where materially impactful governance responsibility, burden reduction, review, or correction is at issue.
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency), and
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Feasibility constraints:
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+    - [Feasibility](subcore_03.070_band_accountability.md#feasibility).
+  - Burden and capacity reduction:
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection);
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Outcome integrity:
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
 
 </details>
 
