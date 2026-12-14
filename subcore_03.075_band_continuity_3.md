@@ -107,18 +107,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The condition of natural and living systems sufficient to sustain:
-    - sentient survival;
-    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
-    - ecological relationships, including existing and historical interspecies relationships; and
-    - the [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) protected by **Article I-A** (*Environmental Preconditions and Ecological Integrity*).
-  - **In scope — integrity dimensions:**
-    - resilience;
-    - functional continuity;
-    - diversity;
-    - regeneration capacity;
-    - interdependence of living systems; and
-    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) where recovery after harm is material.
+  - **In scope:**
+    - **Covers:** The condition of natural and living systems sufficient to sustain:
+      - sentient survival;
+      - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+      - ecological relationships, including existing and historical interspecies relationships; and
+      - the [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) protected by **Article I-A** (*Environmental Preconditions and Ecological Integrity*).
+    - It also covers these integrity dimensions:
+      - **Function and relationships:** resilience, functional continuity, diversity, and interdependence of living systems; and
+      - **Renewal:** regeneration capacity and [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) where recovery after harm is material.
+    - **Rule:** Natural systems' interests count alongside sentient interests when interpreting **Article I-A** (*Environmental Preconditions and Ecological Integrity*). Material harm that violates this Ecological Integrity definition is non-compliant.
+    - **Not a defense:** local or paper compliance, offsets, single-metric reporting, or green branding does not excuse material whole-system ecological degradation.
   - **Out of scope:**
     - ordinary local amenity preferences with no ecosystem stake; or
     - operational system restore after fault ([Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)) or rollback of specific decisions ([Reversibility](subcore_03.075_band_continuity_2.md#reversibility)) —
@@ -194,17 +193,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 **Ecological recovery capacity disambiguation:** this entry names ecological and life-supporting recovery only; the neighboring senses it does not govern are carved out under **Out of scope** below.
 
 - **What it is**
-  - **In scope:** The capacity of ecosystems, living systems, and the [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) they support, after severe harm, depletion, or disruption, to:
-    - regenerate;
-    - restore functional continuity; and
-    - sustain sentient survival.
-  - **In scope — recovery domains:** the regeneration processes on which [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) depends, including:
-    - biodiversity;
-    - soil;
-    - water;
-    - climate stability;
-    - habitat connectivity; and
-    - other regenerative processes of comparable ecological function.
+  - **In scope:**
+    - **Covers:** The capacity of ecosystems, living systems, and the [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) they support, after severe harm, depletion, or disruption, to:
+      - regenerate;
+      - restore functional continuity; and
+      - sustain sentient survival.
+    - **Recovery domains:** the regeneration processes on which [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) depends, including:
+      - biodiversity, soil, and water;
+      - climate stability and habitat connectivity; and
+      - other regenerative processes of comparable ecological function.
+    - **Not a defense:** systems-layer [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) or [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), or a species-only or population-only metric, does not substitute for ecological recovery capacity where affected ecosystem condition and regeneration are materially implicated.
   - **Out of scope:**
     - operational system restore after fault ([Self-Healing](subcore_03.075_band_continuity_2.md#self-healing));
     - rollback of specific decisions or commitments ([Reversibility](subcore_03.075_band_continuity_2.md#reversibility)); or
