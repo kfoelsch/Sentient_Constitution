@@ -284,19 +284,25 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Evaluate whether:
     1. the System Certification Record is scope-bound, time-bound, and contestable under Chapter Ten;
     2. the System Certification Record states, as Chapter Eight requires:
-       - system identity;
-       - scope;
-       - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) (or its required dual-axis contents) under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation);
-       - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) (or its required contents) under Subcore 4-A (*Data Types*) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
-       - risk-evaluation and risk-disclosure findings where systemic risk is in scope under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) — stated on this System Certification Record, not as a separate named risk-disclosure record;
-       - ecological footprint evaluation where material;
-       - cross-system resource stewardship evaluation under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) where the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) materiality trigger applies;
-       - technical and stakeholder review components;
-       - supervisory sequence;
-       - outcome;
-       - reliance limits;
-       - certification interval; and
-       - contestability chain and named contestability paths under [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
+       - Identity and scope:
+         - system identity;
+         - scope;
+         - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) (or its required dual-axis contents), with:
+           - dual-axis contents under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and
+           - incorporation into certification evaluated under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation); and
+         - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) (or its required contents) under Subcore 4-A (*Data Types*) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
+       - Domain evaluations:
+         - risk-evaluation and risk-disclosure findings where systemic risk is in scope under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) — stated on this System Certification Record, not as a separate named risk-disclosure record;
+         - ecological footprint evaluation where material; and
+         - cross-system resource stewardship evaluation under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) where the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) materiality trigger applies;
+       - Process review:
+         - technical and stakeholder review components; and
+         - supervisory sequence;
+       - Outcome and reliance:
+         - outcome;
+         - reliance limits;
+         - certification interval; and
+         - contestability chain and named contestability paths under [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
     3. where a Chapter Eight evaluation was required by an applicable materiality trigger, the System Certification Record states the actual findings from that evaluation — not section titles or checkmarks alone — under [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents); and
     4. the System Certification Record remains separately traceable from Standing Records and standing effects.
 <a id="system-certification-record-constitutional-c"></a>
