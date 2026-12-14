@@ -1053,6 +1053,9 @@
     "long-bullet-list-audit": {
       "scope": "corpus"
     },
+    "custodian-signoff-audit": {
+      "scope": "corpus"
+    },
     "data-type-description-audit": {
       "scope": "corpus"
     }
