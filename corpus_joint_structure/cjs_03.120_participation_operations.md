@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with: [CJS-3.105 §1](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) (*Library: Constitutional Compass and Cluster Map*) constitutional compass.
 </details>
@@ -49,12 +49,14 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*); **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
-- Read with: [Chapter Twenty §6 Voting and Binding Collective Choice Protocols](../core_20.000_governance.md#6-voting-and-binding-collective-choice-protocols) (20.000 §6).
-- Read with: [Article X-B Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
-- Read with: [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+- Read with:
+  - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*); **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
+  - [Chapter Twenty §6 Voting and Binding Collective Choice Protocols](../core_20.000_governance.md#6-voting-and-binding-collective-choice-protocols) (20.000 §6).
+  - [Article X-B Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
+  - [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
+- Constitutional basis:
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -65,7 +67,7 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
 - [Constitutional Contract Layer](../subcore_03.080_band_integrative.md#constitutional-contract-layer) · [O](../subcore_03.080_band_integrative.md#constitutional-contract-layer) · [M](../subcore_03.080_band_integrative.md#constitutional-contract-layer-a) · [A](../subcore_03.080_band_integrative.md#constitutional-contract-layer-a) · [C](../subcore_03.080_band_integrative.md#constitutional-contract-layer-c)
 - [Material Impact](../subcore_03.085_band_oversight.md#material-impact) · [O](../subcore_03.085_band_oversight.md#material-impact) · [M](../subcore_03.085_band_oversight.md#material-impact-a) · [A](../subcore_03.085_band_oversight.md#material-impact-a) · [C](../subcore_03.085_band_oversight.md#material-impact-c)
 - [Contestability](../subcore_03.070_band_accountability.md#contestability) · [O](../subcore_03.070_band_accountability.md#contestability) · [M](../subcore_03.070_band_accountability.md#contestability-a) · [A](../subcore_03.070_band_accountability.md#contestability-a) · [C](../subcore_03.070_band_accountability.md#contestability-c)
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 
 </details>
@@ -317,7 +319,7 @@ Weighted participation
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
 - [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
@@ -522,13 +524,17 @@ Summary integrity
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
-- Read with: **Chapter Four** incentive-alignment constraints
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - **Article XVIII-A** (*Auditability and Observable Evidence*)
+    - [Chapter Two §19 Incentive Alignment and System Capture](../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)
+  - **Joint Structure:**
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -538,10 +544,10 @@ Summary integrity
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
 - [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 - [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
-- [Sentient](../subcore_03.090_band_participation.md#sentient-composite) · [O](../subcore_03.090_band_participation.md#sentient-composite) · [M](../subcore_03.090_band_participation.md#sentient-composite-a) · [A](../subcore_03.090_band_participation.md#sentient-composite-a) · [C](../subcore_03.090_band_participation.md#sentient-composite-c)
+- [Sentient](../subcore_03.090_band_participation_2.md#sentient-composite) · [O](../subcore_03.090_band_participation_2.md#sentient-composite) · [M](../subcore_03.090_band_participation_2.md#sentient-composite-a) · [A](../subcore_03.090_band_participation_2.md#sentient-composite-a) · [C](../subcore_03.090_band_participation_2.md#sentient-composite-c)
 - [Consent](../subcore_03.090_band_participation.md#consent) · [O](../subcore_03.090_band_participation.md#consent) · [M](../subcore_03.090_band_participation.md#consent-constitutional-a) · [A](../subcore_03.090_band_participation.md#consent-constitutional-a) · [C](../subcore_03.090_band_participation.md#consent-constitutional-c)
-- [System](../subcore_03.075_band_continuity.md#system) · [O](../subcore_03.075_band_continuity.md#system) · [M](../subcore_03.075_band_continuity.md#system-definition-a) · [A](../subcore_03.075_band_continuity.md#system-definition-a) · [C](../subcore_03.075_band_continuity.md#system-definition-c)
-- [Risk](../subcore_03.075_band_continuity.md#risk) · [O](../subcore_03.075_band_continuity.md#risk) · [M](../subcore_03.075_band_continuity.md#risk-a) · [A](../subcore_03.075_band_continuity.md#risk-a) · [C](../subcore_03.075_band_continuity.md#risk-c)
+- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
+- [Risk](../subcore_03.075_band_continuity_2.md#risk) · [O](../subcore_03.075_band_continuity_2.md#risk) · [M](../subcore_03.075_band_continuity_2.md#risk-a) · [A](../subcore_03.075_band_continuity_2.md#risk-a) · [C](../subcore_03.075_band_continuity_2.md#risk-c)
 
 </details>
 
@@ -566,7 +572,7 @@ salience integrity and attention-allocation terms
     **Primary assessment:** Reviewers must look at the full attention-shaping system, not one feature in isolation.
 <a id="salience-integrity-and-attention-allocation-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if any important part of its attention-shaping behavior is misleading, manipulative, or unsupported.
+  - **Primary failure:** A system fails if any important part of its attention-shaping behavior is misleading, manipulative, or unsupported.
 
 <a id="anti-manipulation-and-prohibited-pattern-controls"></a>
 Anti-manipulation and prohibited-pattern controls
@@ -668,7 +674,7 @@ Material-visibility and risk legibility controls
     **Primary assessment:** Reviewers must check that display placement, timing, ranking, or suppression does not hide what sentients need for safety, consent, participation, or oversight.
 <a id="material-visibility-and-risk-legibility-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it regularly makes something look less important, less likely, less harmful, more common, or more settled than it really is.
+  - **Primary failure:** A system fails if it regularly makes something look less important, less likely, less harmful, more common, or more settled than it really is.
 
 <a id="proportional-application-2"></a>
 Proportional application
@@ -727,13 +733,18 @@ User agency and control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*) where dependencies matter.
-- Read with: [Article III-F Safe Products and Health Information](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) for product and service health and safety information.
-- Read with: **Article XVIII-A** (*Auditability and Observable Evidence*)
-- Read with: **Article VII-B** (*Self-Ownership of Mind*)
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Read with:
+  - **Constitution:**
+    - [Article III-F Safe Products and Health Information](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) for product and service health and safety information.
+    - **Article VII-B** (*Self-Ownership of Mind*)
+    - **Article XVIII-A** (*Auditability and Observable Evidence*)
+  - **Joint Structure:**
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*) where dependencies matter.
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -743,7 +754,7 @@ User agency and control
 - [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
 - [Verifiability](../subcore_03.085_band_oversight.md#verifiability) · [O](../subcore_03.085_band_oversight.md#verifiability) · [M](../subcore_03.085_band_oversight.md#verifiability-a) · [A](../subcore_03.085_band_oversight.md#verifiability-a) · [C](../subcore_03.085_band_oversight.md#verifiability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 - [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
 - [Consent](../subcore_03.090_band_participation.md#consent) · [O](../subcore_03.090_band_participation.md#consent) · [M](../subcore_03.090_band_participation.md#consent-constitutional-a) · [A](../subcore_03.090_band_participation.md#consent-constitutional-a) · [C](../subcore_03.090_band_participation.md#consent-constitutional-c)
@@ -771,7 +782,7 @@ disclosure sufficiency and observability terms
     **Primary assessment:** Reviewers must look at the whole disclosure path, including summaries, detailed records, audit routes, privacy limits, and dependency information where relevant.
 <a id="disclosure-sufficiency-and-observability-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it claims transparency while leaving out information affected parties reasonably need for consent, participation, oversight, challenge, or independent verification.
+  - **Primary failure:** A system fails if it claims transparency while leaving out information affected parties reasonably need for consent, participation, oversight, challenge, or independent verification.
 
 <a id="impact-and-dependency-proportional-disclosure-sufficiency"></a>
 Impact- and dependency-proportional disclosure sufficiency
@@ -844,7 +855,7 @@ Product and service health and safety information
     **Primary assessment:** Reviewers must compare what the system says in every channel it uses with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties, and must check that sentients who depend on the information can find and use it.
 <a id="product-and-service-health-and-safety-information-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it states or implies that a product is safe, healthy, or free of an allergen or ingredient without having checked; leaves out a known hazard or allergen; buries safety information where the sentients who need it will not see it; passes along supplier claims it has reason to doubt; or lets old information stay live after the product has changed.
+  - **Primary failure:** A system fails if it states or implies that a product is safe, healthy, or free of an allergen or ingredient without having checked; leaves out a known hazard or allergen; buries safety information where the sentients who need it will not see it; passes along supplier claims it has reason to doubt; or lets old information stay live after the product has changed.
 
 <a id="ratings-rankings-and-paid-promotion"></a>
 Ratings, rankings, and paid promotion
@@ -878,7 +889,7 @@ Verification and comparative interpretation enablement
     **Primary assessment:** Reviewers must verify at least one realistic path for qualified independent checking, including access to enough records, methods, samples, logs, or explanations to test the claim.
 <a id="verification-and-comparative-interpretation-enablement-c"></a>
 - **What must hold**
-  - **Primary failure:** A disclosure if it sounds informative but cannot actually be used to verify what happened, compare options, find errors, or assign responsibility.
+  - **Primary failure:** A disclosure fails if it sounds informative but cannot actually be used to verify what happened, compare options, find errors, or assign responsibility.
 
 ---
 

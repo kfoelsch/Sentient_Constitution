@@ -375,7 +375,7 @@ Draft provenance
 - [सामूहिक उत्तरदायित्व अपयश](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
 - [सामूहिक हानी सीमा](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
 - [सामूहिक संगठन](../../../../subcore_03.090_band_participation.md#collective-organization)
-- [लढाऊ / लढाऊ नसलेला भेद](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [लढाऊ / लढाऊ नसलेला भेद](../../../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
 - [क्षमता पट्टी](../../../../subcore_03.070_band_accountability.md#competency-bar)
 - [क्षमता मंजुरी](../../../../subcore_03.070_band_accountability.md#competency-clearance)

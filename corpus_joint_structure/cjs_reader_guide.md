@@ -97,13 +97,14 @@ Binding parse rules: [CJS-3.140 §13](cjs_03.140_odef_parse_mechanics.md#cjs-314
 
 | Family | What it covers | Typical reader | Start here |
 |---|---|---|---|
-| **Reader guide** (this file) | How to enter the layer | Average humans | this file |
+| **Reader guide** (this file) | How to enter the layer | Most readers | this file |
 | **CJS-0.105** | Registry, identifier notes, topic router | Editors, auditors, readers who are lost | [cjs_00.105_registry_and_reading_rules.md](cjs_00.105_registry_and_reading_rules.md) |
 | **CJS-0.110** | Scope, shared contract, identifiers | Editors, auditors; general readers when cited | [cjs_00.110_scope_purpose_boundary_interface.md](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-scope-purpose-and-boundary-interface) |
 | **CJS-24.105 §7**–**CJS-24.105 §8.1** | Drafting and seam contracts | Editors and auditors | [cjs_24.105_drafting_contracts.md](cjs_24.105_drafting_contracts.md) |
 | **CJS-3.140 §13**–**CJS-3.140 §14** | How to parse **oDef** entries | Anyone using [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) | [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md) |
 | **CJS-6.105** | Support roles, hosting independence, and classification alignment | Readers following a support or hosting interface | [cjs_06.105_support_hosting_classification.md](cjs_06.105_support_hosting_classification.md) |
 | **CJS-24.110** | Specific joint interlocks | Topic-driven readers when routed | [cjs_24.110_specific_joint_interlocks.md](cjs_24.110_specific_joint_interlocks.md) |
+| **CJS-14.105** | Worked examples that add no duty | Readers who want to see the rules applied | [cjs_14.105_application_vignettes.md](cjs_14.105_application_vignettes.md) |
 | [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) / **oDef** | Shared operational definitions | Readers needing joint how-to terms | [cjs_03.105_cross_implementation_operational_terms.md](cjs_03.105_cross_implementation_operational_terms.md) |
 
 Come back to a CJS family file when a citation sends you there, when you need to know which file owns a topic, or when you are editing or auditing cross-file routing. Day-to-day domain doctrine lives in **CS**, **CI**, and **CF**.

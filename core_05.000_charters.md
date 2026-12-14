@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Five**: the requirement to publish scope documents for a system and for an institution: the System Charter and the Institutional Charter. It follows the Chapter Four Rights Floor and precedes [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), which separates the seats inside any materially binding act.
 >
 > - **Constitutional owner:** when a system must publish a System Charter and when an institution must publish an Institutional Charter (required at Class L or higher, voluntary at Class P), the minimum each must state, how each changes and is reviewed, and the formation check on the standing and authenticity of the holders of covered offices.
-> - **Definition home:** [System Charter](subcore_03.075_band_continuity.md#system-charter), [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), [Chartered Party](subcore_03.075_band_continuity.md#chartered-party), and [Operating Party](subcore_03.085_band_oversight.md#operating-party) are defined in Chapter Three. This chapter applies them and does not redefine them.
+> - **Definition home:** [System Charter](subcore_03.075_band_continuity_3.md#system-charter), [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party), and [Operating Party](subcore_03.085_band_oversight.md#operating-party) are defined in Chapter Three. This chapter applies them and does not redefine them.
 > - **Implementation owner:** [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) holds the full field template, the review checklist, the formation procedure, and the formation check statement template. It may be stricter and may add fields. It may not narrow this chapter. Its text binds as incorporated implementation text only within valid adoption scope ([Chapter Twenty-Four §5 Adoption Framing and Scope of Authority](core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); the requirements in this chapter bind as core text.
 > - **Downstream consumers:** [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires the Charter Role Map. Chapter Eight reads the System Charter for scope and boundary findings, and Chapter Eleven tests the formation check statement for an Institution. [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) applies it to Standing Records. [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) hears disputes about the Institutional Charter.
 >
@@ -35,8 +35,8 @@
   - [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) designated implementation text named above.
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
-  - [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity);
+  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
+  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity);
   - [System Creation](subcore_03.090_band_participation.md#system-creation);
   - [Business Creation](subcore_03.090_band_participation.md#business-creation).
 </details>
@@ -66,7 +66,7 @@ Chapter Five is the constitutional owner of **System Charters, Institutional Cha
 
 Three chapters work as one chain:
 
-- **Chapter Five (this chapter):** says what a [Chartered Party](subcore_03.075_band_continuity.md#chartered-party) claims to do and who may hold each seat when it acts.
+- **Chapter Five (this chapter):** says what a [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) claims to do and who may hold each seat when it acts.
 - **[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):** says how those seats must be kept apart.
 - **[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation):** certifies a system, and separately an institution, each of which is one binding act that uses the seats. It sends what it finds back to the System Charter or Institutional Charter.
 
@@ -134,16 +134,16 @@ Every later check (certification, standing, forum review) asks whether a system 
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-16.415 §7** (*Institutional and Local Registrars*);
   - **CI-8.210** (*Classification-linked institutional obligations*);
-  - [Chapter Three System Charter](subcore_03.075_band_continuity.md#system-charter) (S3-K);
-  - [Chapter Three Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) (S3-K);
+  - [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3);
+  - [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [System Charter](subcore_03.075_band_continuity.md#system-charter) · [O](subcore_03.075_band_continuity.md#system-charter) · [M](subcore_03.075_band_continuity.md#system-charter-a) · [A](subcore_03.075_band_continuity.md#system-charter-a) · [C](subcore_03.075_band_continuity.md#system-charter-c)
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) · [O](subcore_03.075_band_continuity.md#institutional-charter) · [M](subcore_03.075_band_continuity.md#institutional-charter-a) · [A](subcore_03.075_band_continuity.md#institutional-charter-a) · [C](subcore_03.075_band_continuity.md#institutional-charter-c)
+- [System Charter](subcore_03.075_band_continuity_3.md#system-charter) · [O](subcore_03.075_band_continuity_3.md#system-charter) · [M](subcore_03.075_band_continuity_3.md#system-charter-a) · [A](subcore_03.075_band_continuity_3.md#system-charter-a) · [C](subcore_03.075_band_continuity_3.md#system-charter-c)
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) · [O](subcore_03.075_band_continuity_3.md#institutional-charter) · [M](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [A](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [C](subcore_03.075_band_continuity_3.md#institutional-charter-c)
 - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
 
 </details>
@@ -167,11 +167,11 @@ The five system impact classes are the frame for everything below. From most to 
 <a id="31-who-must-publish"></a>
 #### 3.1 Who Must Publish
 
-A System of Class L or higher must publish and maintain a [System Charter](subcore_03.075_band_continuity.md#system-charter). An Institution of Class L or higher must publish and maintain the one of these that fits the Systems it runs:
+A System of Class L or higher must publish and maintain a [System Charter](subcore_03.075_band_continuity_3.md#system-charter). An Institution of Class L or higher must publish and maintain the one of these that fits the Systems it runs:
 
 | What the Institution operates, stewards, or materially controls | What it publishes |
 | --- | --- |
-| Exactly one System that needs a System Charter | That System Charter and no second document. It names the Institution as steward and serves as the [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter): one document covers both. |
+| Exactly one System that needs a System Charter | That System Charter and no second document. It names the Institution as steward and serves as the [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter): one document covers both. |
 | More than one such System | An Institutional Charter. It includes every System Charter in force for those Systems and states why the Institution runs those particular Systems ([§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state)). |
 | No such System | An Institutional Charter that states the Institution's own items from [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) and has no System Charters to include. |
 
@@ -208,16 +208,16 @@ An Operating Party is Class P only while its activity stays below the line in ev
 - **Staying below every line:** It stays Class P however many members it has.
 - **Those inside:** Class P also depends on those inside it. Anyone inside who notices the Operating Party crossing a line has a duty to report it, and the report is protected ([Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)).
 
-The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
+The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
 
 <a id="34-class-p-optional-charters-and-when-they-become-required"></a>
 #### 3.4 Class P: Optional Charters, and When They Become Required
 
-A Class P Operating Party is encouraged to publish the [System Charter](subcore_03.075_band_continuity.md#system-charter) (for a single system) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) (for more than one system, or none) that fits what it runs. It may use the content list in [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) and the seat map in [§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody) as a template. Publishing one creates no duty under this chapter's process:
+A Class P Operating Party is encouraged to publish the [System Charter](subcore_03.075_band_continuity_3.md#system-charter) (for a single system) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (for more than one system, or none) that fits what it runs. It may use the content list in [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) and the seat map in [§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody) as a template. Publishing one creates no duty under this chapter's process:
 
 - no due date ([§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-charter-is-due));
 - no formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity));
-- no required [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)), though it may keep one with its voluntary System Charter or Institutional Charter or publish it on its own; and
+- no required [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)), though it may keep one with its voluntary System Charter or Institutional Charter or publish it on its own; and
 - no required amendment or review cycle ([§9 Amendment, Review, and Scope Misalignment](#9-amendment-review-and-scope-misalignment)).
 
 If either of these happens, publishing stops being optional.
@@ -232,7 +232,7 @@ The Operating Party must then publish the System Charter or Institutional Charte
 <a id="35-when-a-system-charter-or-institutional-charter-is-due"></a>
 #### 3.5 When a System Charter or Institutional Charter Is Due
 
-A covered System or Institution publishes its [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) on this schedule:
+A covered System or Institution publishes its [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) on this schedule:
 
 - **A new System or Institution:** before it goes live or begins to exercise authority over others.
 - **One that already operates:** at its next classification review or certification, or within the resolution window after a request under [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing), whichever comes first. It is in default until it does.
@@ -275,7 +275,7 @@ The windows work like this:
   - **New evidence:** New evidence about a crossing is shown.
 
   A request that shows either of the above is not a repeat. It is a new request, handled separately and independently of the earlier one. It has its own response window and resolution window, counted from its own date, and the earlier response, finding, and windows neither satisfy it nor are changed by it.
-- **Scope in the meantime:** A missing System Charter or Institutional Charter is not a reason to treat the Chartered Party as unbounded. Until it exists, the Chartered Party's real [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries) and its class control, and a certification or forum may reconstruct scope from observed operation.
+- **Scope in the meantime:** A missing System Charter or Institutional Charter is not a reason to treat the Chartered Party as unbounded. Until it exists, the Chartered Party's real [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) and its class control, and a certification or forum may reconstruct scope from observed operation.
 
 <a id="37-the-process-at-a-glance"></a>
 #### 3.7 The Process at a Glance
@@ -413,7 +413,7 @@ None of the three gates stops a new Operating Party from publishing its System C
 The fourth limit works on a named act, not on forming an Operating Party:
 
 - **Not a gate on an Operating Party:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XIII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
+- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) that **Article XIII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
   - **Practice license:** required for acts that risk serious or irreversible harm if done badly.
   - **Practice clearance:** required for acts that risk real but lesser harm if done badly.
 - **What it attaches to:** performing the act. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or operating.
@@ -447,7 +447,7 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](subcore_03.075_band_continuity.md#system-charter) (S3-K); [Chapter Three Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) (S3-K).
+- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3); [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3).
 - Downstream:
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
   - [§9](#9-amendment-review-and-scope-misalignment);
@@ -463,9 +463,9 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [System Charter](subcore_03.075_band_continuity.md#system-charter) · [O](subcore_03.075_band_continuity.md#system-charter) · [M](subcore_03.075_band_continuity.md#system-charter-a) · [A](subcore_03.075_band_continuity.md#system-charter-a) · [C](subcore_03.075_band_continuity.md#system-charter-c)
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) · [O](subcore_03.075_band_continuity.md#institutional-charter) · [M](subcore_03.075_band_continuity.md#institutional-charter-a) · [A](subcore_03.075_band_continuity.md#institutional-charter-a) · [C](subcore_03.075_band_continuity.md#institutional-charter-c)
-- [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) · [O](subcore_03.075_band_continuity.md#charter-role-map) · [M](subcore_03.075_band_continuity.md#charter-role-map-a) · [A](subcore_03.075_band_continuity.md#charter-role-map-a) · [C](subcore_03.075_band_continuity.md#charter-role-map-c)
+- [System Charter](subcore_03.075_band_continuity_3.md#system-charter) · [O](subcore_03.075_band_continuity_3.md#system-charter) · [M](subcore_03.075_band_continuity_3.md#system-charter-a) · [A](subcore_03.075_band_continuity_3.md#system-charter-a) · [C](subcore_03.075_band_continuity_3.md#system-charter-c)
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) · [O](subcore_03.075_band_continuity_3.md#institutional-charter) · [M](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [A](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [C](subcore_03.075_band_continuity_3.md#institutional-charter-c)
+- [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) · [O](subcore_03.075_band_continuity_3.md#charter-role-map) · [M](subcore_03.075_band_continuity_3.md#charter-role-map-a) · [A](subcore_03.075_band_continuity_3.md#charter-role-map-a) · [C](subcore_03.075_band_continuity_3.md#charter-role-map-c)
 
 </details>
 
@@ -485,10 +485,10 @@ A System Charter states, in plain language that affected sentients and auditors 
 4. **Out-of-scope limits:** the material activities, authorities, and domains it is not authorized to exercise.
 5. **Affected communities and dependencies:** who relies on the Chartered Party, and which systems or infrastructure it depends on or gates, where material.
    - **Not an opt-out:** Leaving a group off this list does not take it out of scope. A sentient the Chartered Party materially affects keeps every Rights Floor protection whether or not the document names it, and a list narrower than the real reliance is read against the real reliance.
-6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) to **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
-7. **Charter Role Map:** the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), or a Charter Pointer to the published document that is the Charter Role Map ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
+6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
+7. **Charter Role Map:** the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a Charter Pointer to the published document that is the Charter Role Map ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
 8. **Binding stakeholder-choice Charter Pointers:**
-   - **When it applies:** when a real disagreement among affected sentients requires a binding stakeholder choice inside the system. [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) calls this its admission scope.
+   - **When it applies:** when a real disagreement among affected sentients requires a binding stakeholder choice inside the system. [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) calls this its admission scope.
    - **What it points to:** live Charter Pointers to three published sets of rules: the decision sequence (how the choice is made), the weighting rules (who gets how much say), and the rights-collision-record rules (what the Stakeholder Rights-Collision Record must show when rights collide).
    - **Who carries what:** the System Charter holds only the pointers. The three sets of rules hold the actual content: how the choice is made, how weight is set, and what the Stakeholder Rights-Collision Record shows. The System Charter does not carry that content itself, and its own text cannot be offered in place of those rules. A dead pointer, or System Charter text offered in place of the rules, fails the System Charter duty.
 9. **Amendment authority:** who may amend, what counts as a material amendment, and the notice and contest path.
@@ -503,12 +503,12 @@ A System Charter states, in plain language that affected sentients and auditors 
     - **Never a gate on forming:** a missing or weak plan is a missing item to log and correct, and it does not stop the Chartered Party from forming or publishing.
     - **In place before operations:** an Institution has its plan in place before it begins to exercise material authority over others, and in Class A, B, or C waits for a finding of readiness. A plan found missing or not reasonable, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed is grounds for dissolution ([Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)).
 
-13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) to its current [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
+13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to its current [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) or the current public view of that System Data Types Record. The System Data Types Record remains independently maintained and auditable under [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types). Disclosure and protected information follow **CS-4.305 §8.2** (*Disclose the System Data Types Record*); a public view does not replace the underlying System Data Types Record.
 
 <a id="52-charter-pointers"></a>
 #### 5.2 Charter Pointers
 
-A System Charter or Institutional Charter may point to another published document or provision (a rule set, the Charter Role Map, a System Charter) instead of copying it. Each such reference is a [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer). It must resolve to a live, current, published document. A dead or stale Charter Pointer counts as a missing item.
+A System Charter or Institutional Charter may point to another published document or provision (a rule set, the Charter Role Map, a System Charter) instead of copying it. Each such reference is a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer). It must resolve to a live, current, published document. A dead or stale Charter Pointer counts as a missing item.
 
 <a id="53-what-an-institutional-charter-adds"></a>
 #### 5.3 What an Institutional Charter Adds
@@ -566,15 +566,15 @@ Some parts of a System Charter or Institutional Charter scale with class and som
   - **CI-6.205 §2** (*Functional Separation Lanes*);
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*);
   - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
-- Read with: [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); [Standing Record](subcore_03.070_band_accountability.md#standing-record).
+- Read with: [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) · [O](subcore_03.075_band_continuity.md#charter-role-map) · [M](subcore_03.075_band_continuity.md#charter-role-map-a) · [A](subcore_03.075_band_continuity.md#charter-role-map-a) · [C](subcore_03.075_band_continuity.md#charter-role-map-c)
-- [System Charter](subcore_03.075_band_continuity.md#system-charter) · [O](subcore_03.075_band_continuity.md#system-charter) · [M](subcore_03.075_band_continuity.md#system-charter-a) · [A](subcore_03.075_band_continuity.md#system-charter-a) · [C](subcore_03.075_band_continuity.md#system-charter-c)
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) · [O](subcore_03.075_band_continuity.md#institutional-charter) · [M](subcore_03.075_band_continuity.md#institutional-charter-a) · [A](subcore_03.075_band_continuity.md#institutional-charter-a) · [C](subcore_03.075_band_continuity.md#institutional-charter-c)
+- [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) · [O](subcore_03.075_band_continuity_3.md#charter-role-map) · [M](subcore_03.075_band_continuity_3.md#charter-role-map-a) · [A](subcore_03.075_band_continuity_3.md#charter-role-map-a) · [C](subcore_03.075_band_continuity_3.md#charter-role-map-c)
+- [System Charter](subcore_03.075_band_continuity_3.md#system-charter) · [O](subcore_03.075_band_continuity_3.md#system-charter) · [M](subcore_03.075_band_continuity_3.md#system-charter-a) · [A](subcore_03.075_band_continuity_3.md#system-charter-a) · [C](subcore_03.075_band_continuity_3.md#system-charter-c)
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) · [O](subcore_03.075_band_continuity_3.md#institutional-charter) · [M](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [A](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [C](subcore_03.075_band_continuity_3.md#institutional-charter-c)
 
 </details>
 
@@ -582,17 +582,17 @@ Some parts of a System Charter or Institutional Charter scale with class and som
 
 *In plain terms: the System Charter or Institutional Charter is where the seats get names. It carries a published list of who may hold each seat for the acts it covers, so a party can't pick its own checker. The rules for what counts as a valid seat placement stay in Chapter Six. Keeping the Standing Records safe isn't a separate list: it's the same map.*
 
-Every System Charter or Institutional Charter carries a [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map): a published list of who holds each seat. [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires it of every adopter that takes materially binding acts and says what it must name. This section says what the System Charter or Institutional Charter does with it.
+Every System Charter or Institutional Charter carries a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map): a published list of who holds each seat. [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires it of every adopter that takes materially binding acts and says what it must name. This section says what the System Charter or Institutional Charter does with it.
 
 <a id="61-what-the-seats-are-and-why-they-exist"></a>
 #### 6.1 What the Seats Are, and Why They Exist
 
-Every [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) has four jobs, and [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) keeps them apart:
+Every [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) has four jobs, and [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) keeps them apart:
 
-- **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat):** begins the act by requesting, proposing, operating, or claiming it.
-- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** checks the evidence and authority, then verifies, authorizes, conditions, or declines the act.
-- **[Record Seat](subcore_03.070_band_accountability.md#record-seat):** keeps the official record of what the Verify-or-Authorize Seat decided.
-- **[Contest Seat](subcore_03.070_band_accountability.md#contest-seat):** hears a challenge, and corrects, limits, or routes it.
+- **[Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat):** begins the act by requesting, proposing, operating, or claiming it.
+- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat):** checks the evidence and authority, then verifies, authorizes, conditions, or declines the act.
+- **[Record Seat](subcore_03.070_band_accountability_2.md#record-seat):** keeps the official record of what the Verify-or-Authorize Seat decided.
+- **[Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat):** hears a challenge, and corrects, limits, or routes it.
 
 The seats exist so that no party can ask for an outcome, check its own request, control the record of that checking, and also judge the challenge to it. A seat is a job on one act, not a job title, so the same sentient, office, or system may hold different seats for different acts, but never a pairing Chapter Six prohibits on the same act. The map is where each seat gets a named holder.
 
@@ -601,7 +601,7 @@ The seats exist so that no party can ask for an outcome, check its own request, 
 
 Chapter Six sets the tests, and the map only records who sits where:
 
-- **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) for the act.
+- **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for the act.
 - **Independence:** a seat that checks an act is not independent if the party whose act is at issue can control it ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). So the map must put the record seat, the contest seat, and every verify-or-authorize seat outside that party's Material Control Line. The party also can't change who holds those seats by its own decision alone ([§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders)).
 - **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)).
 - **Merged hosting:** the only cases where a small party may put two seats in one office. The map lists each permitted arrangement and the independence safeguard that goes with it ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)).
@@ -634,7 +634,7 @@ The map can change in two ways, and each has its own route:
   - **Where a contest goes:** A contest goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not only to the path the System Charter or Institutional Charter names for amendments, and a pending contest holds the change back: the current holder stays in the seat.
   - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
     - The tests have one objective: the seat must be held by a body that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
-    - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
+    - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
   - **An empty seat:** A seat that is actually empty is handled under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records), not by this provision.
 
 **Which version applies:** An act is judged against the map that was in force on the day it was taken. If a forum sets a holder change aside, the change is treated as never having taken effect, and the acts that holder took in the seat are open to review.
@@ -642,7 +642,7 @@ The map can change in two ways, and each has its own route:
 <a id="66-standing-record-custody"></a>
 #### 6.6 Standing-Record Custody
 
-What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
+What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
 
 <a id="661-operator-standing-records"></a>
 ##### 6.6.1 Operator Standing Records
@@ -762,8 +762,8 @@ The same clock applies to certification seats. If the map does not name who star
   - [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) for the statement template.
 - Read with:
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line);
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record);
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line);
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record);
   - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing);
   - [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
@@ -783,7 +783,7 @@ The formation check sets out which offices it covers, who falls outside it, and 
 
 - **Covered offices:**
   - each office of the governing authority, including every office that holds the amendment authority named under [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) (item 7);
-  - each office the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) names for a seat, a substitute, or the independent route ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)); and
+  - each office the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names for a seat, a substitute, or the independent route ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)); and
   - any other office, delegate, or contractor whose acts materially bind others within the chartered scope or who controls the official records, keys, or funds that chartered scope depends on.
 - **Other staff:** are not checked one by one. They are covered by the staff safeguards check below.
 - **Any substrate:** the formation check is the same whatever the substrate of the holder. Where the holder of a covered office is a System, the formation check runs on that System's operator or steward, whose interests and control are the ones that matter, as well as on the System's own System Certification Record.
@@ -798,7 +798,7 @@ Before a sentient takes a covered office, the Chartered Party checks and records
 - the published [competency bar](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for that gated pathway is met, with competency clearance where the gated pathway needs it; and
 - each conflict is disclosed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and cleared by a seat independent of the holder, and any cooling-off period under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) is observed.
 
-Only verified Standing Records count, and only through the [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing) gate. An unverified allegation, a rumor, a reputation, social prestige, or the holder's identity, background, health, or disability as such is not standing and is not considered. This section creates no lock, no hold, no bar, and no Standing Record.
+Only verified Standing Records count, and only through the [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) gate. An unverified allegation, a rumor, a reputation, social prestige, or the holder's identity, background, health, or disability as such is not standing and is not considered. This section creates no lock, no hold, no bar, and no Standing Record.
 
 <a id="73-authenticity-check"></a>
 #### 7.3 Authenticity Check
@@ -904,7 +904,7 @@ What follows a failed or late formation check is in [§8 When a Holder Fails the
 The formation check is kept in proportion to what it protects:
 
 - The Chartered Party collects only what each of the three checks needs. Retaliation, surveillance, or targeting of founders is non-compliant under [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
-- The formation check scales with class and [material stake](core_00.000_preamble.md#material-stake). At Class L it is a short statement for the few covered offices, and for a sole founder it reduces to the disclosure of interests and of any outside control. More than that is [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
+- The formation check scales with class and [material stake](core_00.000_preamble.md#material-stake). At Class L it is a short statement for the few covered offices, and for a sole founder it reduces to the disclosure of interests and of any outside control. More than that is [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
 
 <a id="8-when-a-holder-fails-the-formation-check"></a>
 ### 8. When a Holder Fails the Formation Check
@@ -1064,15 +1064,15 @@ A holder who receives an adverse standing finding is protected as follows:
 
 - Upstream: [§5](#5-what-system-and-institutional-charters-must-state); [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4).
 - Downstream: [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*System Charter amendment and mismatch as reopening triggers*); [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3)
-- Read with: [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity); **CI-6.205 §1** (*Non-Delegable Governing Duties*); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*).
+- Read with: [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity); **CI-6.205 §1** (*Non-Delegable Governing Duties*); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [System Charter](subcore_03.075_band_continuity.md#system-charter) · [O](subcore_03.075_band_continuity.md#system-charter) · [M](subcore_03.075_band_continuity.md#system-charter-a) · [A](subcore_03.075_band_continuity.md#system-charter-a) · [C](subcore_03.075_band_continuity.md#system-charter-c)
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) · [O](subcore_03.075_band_continuity.md#institutional-charter) · [M](subcore_03.075_band_continuity.md#institutional-charter-a) · [A](subcore_03.075_band_continuity.md#institutional-charter-a) · [C](subcore_03.075_band_continuity.md#institutional-charter-c)
-- [Governance](subcore_03.070_band_accountability.md#governance) · [O](subcore_03.070_band_accountability.md#governance) · [M](subcore_03.070_band_accountability.md#governance-a) · [A](subcore_03.070_band_accountability.md#governance-a) · [C](subcore_03.070_band_accountability.md#governance-c)
+- [System Charter](subcore_03.075_band_continuity_3.md#system-charter) · [O](subcore_03.075_band_continuity_3.md#system-charter) · [M](subcore_03.075_band_continuity_3.md#system-charter-a) · [A](subcore_03.075_band_continuity_3.md#system-charter-a) · [C](subcore_03.075_band_continuity_3.md#system-charter-c)
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) · [O](subcore_03.075_band_continuity_3.md#institutional-charter) · [M](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [A](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [C](subcore_03.075_band_continuity_3.md#institutional-charter-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
 
 </details>
 
@@ -1099,7 +1099,7 @@ A Chartered Party stays inside the scope its System Charter or Institutional Cha
 
 - **What counts as a failure:** Operating materially outside the chartered scope is a failure of the System Charter or Institutional Charter. So is widening the chartered scope by habit, by delegation, or by reading the words differently, without an amendment.
 - **The worst version:** Pointing to the System Charter or Institutional Charter as current permission for work that lies outside it is the main failure.
-- **A narrow document is no shelter:** Writing a narrow chartered scope does not reduce what the Chartered Party is held to. Its class, its boundary, and its duties follow what it really does and what depends on it ([System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity)), and a document that claims less is read against them.
+- **A narrow document is no shelter:** Writing a narrow chartered scope does not reduce what the Chartered Party is held to. Its class, its boundary, and its duties follow what it really does and what depends on it ([System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)), and a document that claims less is read against them.
 
 <a id="93-regular-review"></a>
 #### 9.3 Regular Review
@@ -1114,7 +1114,7 @@ The Chartered Party reviews its System Charter or Institutional Charter on a sch
   - there is a credible challenge; or
   - the Chartered Party is seen operating outside its stated scope.
 - **What every review checks:**
-  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
   - whether the classification assumptions are honest;
   - whether the amendment and contest paths work in practice;
   - whether every Charter Pointer still leads somewhere; and

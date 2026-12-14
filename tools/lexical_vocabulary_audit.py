@@ -533,7 +533,7 @@ def run_internal_regression_checks() -> None:
         "Level 2 includes Animal Life, and Level 4 includes Level 3.\n"
         "A level of detail is not a scale, and a required level is a qualified form.\n"
         "Keep the protections of those levels.\n"
-        "See [Subcore 3-O — Treatment of Life by Status](subcore_03.090_band_participation.md#treatment-of-life-by-status) and `the level` in code.\n"
+        "See [Subcore 3-O — Treatment of Life by Status](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) and `the level` in code.\n"
         "Levels differ by stewardship.\n",
     )
     if len(level_findings) != 3:

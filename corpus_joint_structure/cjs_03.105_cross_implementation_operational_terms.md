@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 </details>
 
@@ -48,21 +48,21 @@ Use these clusters as shared operational terms within standalone implementation 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Chapter Two basis: §3.1, §5.2, §7.2, §13, §16 (see [cluster map](#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R23** (*Seat types, local role maps, and wrong-seat routing*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-20.205** (*Appointment, Competency, Rotation, and Removal*).
+- Topic routing (mandatory read-with): **CJS-R23** (*Seat types, local role maps, and wrong-seat routing*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-20.205** (*Appointment, Competency, Rotation, and Removal*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Competency Bar](../subcore_03.070_band_accountability.md#competency-bar) · [O](../subcore_03.070_band_accountability.md#competency-bar) · [M](../subcore_03.070_band_accountability.md#competency-bar-a) · [A](../subcore_03.070_band_accountability.md#competency-bar-a) · [C](../subcore_03.070_band_accountability.md#competency-bar-c)
-- [Competency Clearance](../subcore_03.070_band_accountability.md#competency-clearance) · [O](../subcore_03.070_band_accountability.md#competency-clearance) · [M](../subcore_03.070_band_accountability.md#competency-clearance-a) · [A](../subcore_03.070_band_accountability.md#competency-clearance-a) · [C](../subcore_03.070_band_accountability.md#competency-clearance-c)
+- [Competency Bar](../subcore_03.070_band_accountability_3.md#competency-bar) · [O](../subcore_03.070_band_accountability_3.md#competency-bar) · [M](../subcore_03.070_band_accountability_3.md#competency-bar-a) · [A](../subcore_03.070_band_accountability_3.md#competency-bar-a) · [C](../subcore_03.070_band_accountability_3.md#competency-bar-c)
+- [Competency Clearance](../subcore_03.070_band_accountability_3.md#competency-clearance) · [O](../subcore_03.070_band_accountability_3.md#competency-clearance) · [M](../subcore_03.070_band_accountability_3.md#competency-clearance-a) · [A](../subcore_03.070_band_accountability_3.md#competency-clearance-a) · [C](../subcore_03.070_band_accountability_3.md#competency-clearance-c)
 - [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
 - [Contestability](../subcore_03.070_band_accountability.md#contestability) · [O](../subcore_03.070_band_accountability.md#contestability) · [M](../subcore_03.070_band_accountability.md#contestability-a) · [A](../subcore_03.070_band_accountability.md#contestability-a) · [C](../subcore_03.070_band_accountability.md#contestability-c)
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability.md#governance) · [O](../subcore_03.070_band_accountability.md#governance) · [M](../subcore_03.070_band_accountability.md#governance-a) · [A](../subcore_03.070_band_accountability.md#governance-a) · [C](../subcore_03.070_band_accountability.md#governance-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
+- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
 
 </details>
 
@@ -70,17 +70,17 @@ Use these clusters as shared operational terms within standalone implementation 
 
 *In plain terms: Read this first whenever a later cluster turns on who is allowed to do something. It fixes the shared vocabulary for roles and competency across CJS, without displacing the governance rules that define those roles.*
 
-Use this preface first whenever a later CJS cluster depends on who may hold authority, support review, staff a lane, operate a material function, or make a binding decision. It gives shared role vocabulary for CJS only. It does not replace the role rules in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution); **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*); [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*), [§4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Special Locks*), and [§3.2](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*); [**CI-20.205**](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*); [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*); or [CF-16.405](../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) forum-formation rules. Where a later cluster turns on **which seat** a role holder occupies on a given act — who may request, verify, record, hear a challenge, command containment, set participation terms, or release evidence — the seat types and their operational boundaries are fixed in [CI-20.205 §6](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--process-role-archetypes-and-operational-boundaries) (*Seat catalog*), which every local role map under **CI-20.205 §5** (*Authorized Roles and Accountability Chains*) instantiates; this preface supplies vocabulary and does not define seats.
+Use this preface first whenever a later CJS cluster depends on who may hold authority, support review, staff a lane, operate a material function, or make a binding decision. It gives shared role vocabulary for CJS only. It does not replace the role rules in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution); **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*); [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*General standing locks*), [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks); and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); [**CI-20.205**](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*); [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*); or [CF-16.405](../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) forum-formation rules. Where a later cluster turns on **which seat** a role holder occupies on a given act — who may request, verify, record, hear a challenge, command containment, set participation terms, or release evidence — the seat types and their operational boundaries are fixed in [CI-20.205 §6](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--process-role-archetypes-and-operational-boundaries) (*Seat catalog*), which every local role map under **CI-20.205 §5** (*Authorized Roles and Accountability Chains*) instantiates; this preface supplies vocabulary and does not define seats.
 
 Two preface terms are pinned at the top of this section in functional reading order rather than alphabetical order. They state how competency bars, clearances, and standing locks interface with trust-sensitive roles, and what facts must be verified before any role label in CJS is treated as valid. Read them in listed order before applying any later [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) cluster that depends on role authority.
 
 <a id="competency-bar-clearance-and-standing-interface"></a>
 Competency bar, clearance, and standing interface
 
-*In plain terms: before taking a trust-sensitive role, delegated authority, oversight eligibility, enhanced recognition, or consequential stewardship, a sentient must meet the applicable Chapter Seventeen competency clearance and Chapter Eighteen standing-lock requirements.*
+*In plain terms: before taking a trust-sensitive role, delegated authority, oversight eligibility, enhanced recognition, or consequential stewardship, a sentient must meet the applicable Chapter Eleven competency clearance and Chapter Twelve standing-lock requirements.*
 
 - **What it is**
-  - **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold any applicable [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency clearance against the published competency bar, subject first to any controlling [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [§4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) standing lock.
+  - **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold any applicable [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency clearance against the published competency bar, subject first to any controlling [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) standing lock.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in competency bar, clearance, and standing.
 <a id="competency-bar-clearance-and-standing-interface-a"></a>
 - **How to measure and assess**
@@ -89,7 +89,7 @@ Competency bar, clearance, and standing interface
     **Primary assessment:** Reviewers must verify demonstrated competence, relevant experience, contribution records, training or qualification criteria, standing locks, disqualification grounds, contestability, and restoration limits. The depth of review scales with role impact, dependency, risk, and reversibility.
 <a id="competency-bar-clearance-and-standing-interface-c"></a>
 - **What must hold**
-  - **Primary failure:** A competency clearance if it becomes insider sponsorship, prestige screening, inaccessible specialization, reputation substitution, or a way to ignore unresolved violation findings, standing locks, Rights Floors, remediation, safeguards, or lawful review.
+  - **Primary failure:** A competency clearance fails if it becomes insider sponsorship, prestige screening, inaccessible specialization, reputation substitution, or a way to ignore unresolved violation findings, standing locks, Rights Floors, remediation, safeguards, or lawful review.
 
 <a id="role-definition-reading-rule"></a>
 Role-definition reading rule
@@ -106,7 +106,7 @@ Role-definition reading rule
     **Primary assessment:** Before applying a CJS term that assumes authority, independence, quorum, support, review, intervention, secrecy, or adjudicative capacity, reviewers must verify the role's real scope.
 <a id="role-definition-reading-rule-c"></a>
 - **What must hold**
-  - **Primary failure:** A role label if it is only a title, hides credentialing, enables arbitrary gatekeeping, bypasses standing rules, or is used instead of the appointment, competency, removal, recusal, or due-process rules in the owner file.
+  - **Primary failure:** A role label fails if it is only a title, hides credentialing, enables arbitrary gatekeeping, bypasses standing rules, or is used instead of the appointment, competency, removal, recusal, or due-process rules in the owner file.
 
 The role terms below define shared CJS role labels. They assume the preface requirements above are satisfied and are ordered alphabetically by title for lookup and maintenance.
 
@@ -176,7 +176,7 @@ Constitutional lane
     **Primary assessment:** Reviewers must verify the lane's owner-file source, host institution or forum relationship, accountable roles, independence safeguards, competency redundancy, succession coverage, and relationship to system class or stewardship burden.
 <a id="constitutional-lane-c"></a>
 - **What must hold**
-  - **Primary failure:** A lane if it is undefined, merged, understaffed, over-concentrated, or staffed in a way that defeats separation, auditability, challenge, succession, or binding accountability.
+  - **Primary failure:** A lane fails if it is undefined, merged, understaffed, over-concentrated, or staffed in a way that defeats separation, auditability, challenge, succession, or binding accountability.
 
 <a id="critical-system-steward"></a>
 Critical system steward
@@ -185,10 +185,10 @@ Critical system steward
 
 - **What it is**
   - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency for the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one. The organization is an organizational dependency for functioning, maintenance, recovery, or oversight. **Failure, withdrawal, capture, or degradation** would **materially impair** those systems within required operational or recovery timeframes. Systems-layer admission tests remain in [Subcore 8-A §13 Classification as Steward](../subcore_08.010_system_classification.md#13-classification-as-steward).
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in critical system steward; [Stewardship](../subcore_03.075_band_continuity.md#stewardship) as the principle-layer orientation; [Stewardship role](#stewardship-role) as the generic joint role without that load-bearing dependency.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in critical system steward; [Stewardship](../subcore_03.075_band_continuity_4.md#stewardship) as the principle-layer orientation; [Stewardship role](#stewardship-role) as the generic joint role without that load-bearing dependency.
 <a id="critical-system-steward-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the affected system's [System Classification Record](../subcore_03.075_band_continuity.md#system-classification-record), the owner-file relationship tests in [Subcore 8-A §13](../subcore_08.010_system_classification.md#13-classification-as-steward) (*Classification as Steward*), and [Dependency](../subcore_03.075_band_continuity.md#dependency) substitutability, recovery time, and exit cost under **CJS-3.130 §16** (*dependency integrity and disclosure terms*)
+  - **Primary measure:** the affected system's [System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record), the owner-file relationship tests in [Subcore 8-A §13](../subcore_08.010_system_classification.md#13-classification-as-steward) (*Classification as Steward*), and [Dependency](../subcore_03.075_band_continuity_3.md#dependency) substitutability, recovery time, and exit cost under **CJS-3.130 §16** (*dependency integrity and disclosure terms*)
 
     **Primary assessment:** Reviewers must verify that the System Classification Record and [Subcore 8-A §13](../subcore_08.010_system_classification.md#13-classification-as-steward) (*Classification as Steward*) relationship tests admit the organization, that it actually operates, governs, recovers, or holds material authority over the affected system or dependency, and that failure, withdrawal, capture, or degradation would materially impair operation, recovery, or governance within the published required timeframes.
 <a id="critical-system-steward-c"></a>
@@ -210,7 +210,7 @@ Delegated body and forum-role pointer
     **Primary assessment:** Reviewers must verify formation authority, role composition, competence, quorum, independence, records, and contest routes under both this preface and the applicable procedural term.
 <a id="delegated-body-and-forum-role-pointer-c"></a>
 - **What must hold**
-  - **Primary failure:** A procedural role term if the underlying role authority, competency clearance, standing status, or owner-file formation rule is missing or bypassed.
+  - **Primary failure:** A procedural role term fails if the underlying role authority, competency clearance, standing status, or owner-file formation rule is missing or bypassed.
 
 <a id="deposition-facilitator-or-record-preserving-testimony-role"></a>
 Deposition facilitator or record-preserving testimony role
@@ -227,7 +227,7 @@ Deposition facilitator or record-preserving testimony role
     **Primary assessment:** Reviewers must verify the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, limits on legal or merits advice, chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
 <a id="deposition-facilitator-or-record-preserving-testimony-role-c"></a>
 - **What must hold**
-  - **Primary failure:** A testimony-support role if it is used to disguise adjudicative authority, coerce participation, hide sponsorship or conflicts, exclude required participants, alter testimony, suppress objections, or present voluntary community testimony as compelled or forum-tested evidence.
+  - **Primary failure:** A testimony-support role fails if it is used to disguise adjudicative authority, coerce participation, hide sponsorship or conflicts, exclude required participants, alter testimony, suppress objections, or present voluntary community testimony as compelled or forum-tested evidence.
 
 <a id="local-enforcement-role"></a>
 Local enforcement role
@@ -340,10 +340,10 @@ Stewardship role
 
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
-  - [Chapter Two](../core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) principles —
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad),
-  - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and
-  - [material stake](../core_00.000_preamble.md#material-stake).
+  - [Chapter Two](../core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) principles:
+    - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad),
+    - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), and
+    - [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream: constitutional orientation for all **oDef.2–oDef.23** / **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*)–**CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*) operational clusters.
 - Read with: [CJS-3.105 §0](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*) role preface when role authority is in play; **CJS-0.105 §1** (*Cross-File Routing*) topic router when a cross-layer topic is triggered; [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*) for **oDef** / **Def** identifier rules.
 </details>
@@ -358,9 +358,9 @@ Use this compass before applying any **oDef** / [CJS-3.105 Operational Cluster L
 
 1. This compass and the constitutional bands below.
 2. The constitutional band file for the relevant Tetrad leg, **Continuity** band, or **Integrative** band.
-3. **CJS-0.105 §1** (*Topic router*) mandatory read-with when a topic-router row applies.
+3. **CJS-0.105 §1** (*Cross-File Routing*) mandatory read-with when a topic-router row applies.
 4. Individual **oDef** OP terms (pinned cluster minimum first, then sub-rules).
-5. Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../subcore_03.070_band_accountability.md#non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
+5. Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
 
 **Constitutional bands**
 
@@ -377,7 +377,7 @@ Use this compass before applying any **oDef** / [CJS-3.105 Operational Cluster L
 
 > Per-cluster constitutional framing lives in each cluster's Trace block; use this map for cross-cluster lookup, audits, and migration reference.
 
-**Finding profile shorthand (non-operative).** Each cluster's **Default profile** is a starter label for a material **non-compliance** finding that arises under that cluster's operational constraints. The code names which constitutional leg and aim the finding most concerns and which governance layer it primarily sits in — for routing and audits, not as a pass/fail or standing verdict. Code key: **O** Oversight · **P** Participation · **A** Accountability · **T** Timeliness · **INT** integrative cross-leg; **F** Flourishing · **C** Continuity aim; **CCL** constitutional contract layer · **SSP** stakeholder system participation · **INT** integrative layer. Canonical field rules: [Non-Compliance Finding Profile](../subcore_03.070_band_accountability.md#non-compliance-finding-profile). Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles). Adjust the default when facts require; add **failure character** and **severity level** per finding.
+**Finding profile shorthand (non-operative).** Each cluster's **Default profile** is a starter label for a material **non-compliance** finding that arises under that cluster's operational constraints. The code names which constitutional leg and aim the finding most concerns and which governance layer it primarily sits in — for routing and audits, not as a pass/fail or standing verdict. Code key: **O** Oversight · **P** Participation · **A** Accountability · **T** Timeliness · **INT** integrative cross-leg; **F** Flourishing · **C** Continuity aim; **CCL** constitutional contract layer · **SSP** stakeholder system participation · **INT** integrative layer. Canonical field rules: [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile). Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles). Adjust the default when facts require; add **failure character** and **severity level** per finding.
 
 **Preamble measurement routing (non-operative).** **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) clusters implement [Preamble §2 Measurements Overview](../core_00.000_preamble.md#2-measurements-overview) constitutional measurement categories — not a separate taxonomy. Default orientation: **Oversight** clusters → Oversight measurement family; **Participation** clusters → Participation measurement family; **Accountability** clusters → Accountability measurement family and Timeliness measurement family where resolution-pathway discipline applies; **Continuity** band clusters → Continuity measurement family. Integrative Materiality ([Materiality](../subcore_03.085_band_oversight.md#materiality)) scales all categories. Technical measurement methods must remain traceable to these categories via [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Preamble §3.1](../core_00.000_preamble.md#31-using-measurements-in-governance).
 

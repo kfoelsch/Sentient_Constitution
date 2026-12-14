@@ -17,6 +17,15 @@
 <a id="1-purpose-role-and-scope"></a>
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+- Read with: [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers).
+
+</details>
+
+<br>
 
 *In plain terms: Chapter Eighteen says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
 
@@ -29,6 +38,15 @@
 <a id="2-why-the-tax-rules-are-the-same-for-every-adopter"></a>
 
 ### 2. Why the Tax Rules Are the Same for Every Adopter
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+- Read with: [§3 Tests Every Tax Must Pass](#3-tests-every-tax-must-pass).
+
+</details>
+
+<br>
 
 *In plain terms: taxes reach almost everyone, are backed by force, and are easy to bend toward whoever writes them. A shared floor keeps every tax fair, readable, and contestable, whatever rates an adopter picks.*
 
@@ -45,40 +63,62 @@ A tax is the most common way a polity takes something from the sentients it serv
     - [Flourishing](core_00.000_preamble.md#flourishing): taxes never reach what sentients need to survive, and the cost of complying is kept low;
     - [Continuity](core_00.000_preamble.md#continuity): stable, adequate, broadly shared revenue keeps public institutions running;
 - Chapter Four Articles:
-  - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
-  - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*);
-  - [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*);
-  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
-  - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+  - **Survival and equal treatment:**
+    - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
+    - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*);
+    - [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*);
+  - **Capture and redress:**
+    - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+    - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 
 <a id="3-tests-every-tax-must-pass"></a>
 
 ### 3. Tests Every Tax Must Pass
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide).
+- Read with: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*).
+
+</details>
+
+<br>
 
 *In plain terms: before an assembly enacts or keeps a tax, it must be able to say yes to each of these questions, in writing.*
 
-Every tax, and every change to a tax, must pass these tests. The assembly states in its [Act Record](subcore_03.070_band_accountability.md#act-record) how the tax passes each one:
+Every tax, and every change to a tax, must pass these tests. The assembly states in its [Act Record](subcore_03.070_band_accountability_2.md#act-record) how the tax passes each one:
 
-- **Lawful and open:**
-  - **Lawful:** the tax is enacted by the assembly's general rule, within the tier's matters, and states its base, its rates, who owes it, and when.
-  - **Visible:** taxpayers can see the tax and know what they paid. No tax is hidden inside another charge.
-- **Fair:**
-  - **Between equals:** taxpayers in the same economic position pay the same tax. Two ways of earning, holding, or spending the same amount are taxed alike unless the assembly states a reason tied to the tax's purpose.
-  - **By ability to pay:** the tax system taken as a whole asks more of those with more. A tax that falls harder on those with less is allowed only as part of a system that offsets it, and the assembly publishes the combined effect.
-- **Easy to use:**
-  - **Simple:** an ordinary taxpayer can learn from a plain-language summary what is taxed, at what rate, and what they must do.
-  - **Certain:** the amount owed, the due date, and the way to pay can be worked out in advance from published rules, without needing an official's discretion.
-  - **Convenient:** the tax is collected at a time and in a way that suits those who pay it, such as at the time of payment or receipt.
-- **Efficient:**
-  - **Cheap to run:** the cost of collecting the tax and the cost to taxpayers of complying are small compared with what it raises. Both are estimated and published.
-  - **Neutral:** the tax does not steer choices about work, saving, investment, or how to organize a business, except where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
-- **Dependable:**
-  - **Adequate and stable:** the tax system as a whole raises what the budgets adopted under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) need, without frequent changes.
-  - **Enforceable:** the tax can be enforced evenly with the information the revenue office can lawfully obtain, so honest taxpayers are not left to carry those who evade.
+- **Fair and open:**
+  - **Lawful and open:**
+    - **Lawful:** the tax is enacted by the assembly's general rule, within the tier's matters, and states its base, its rates, who owes it, and when.
+    - **Visible:** taxpayers can see the tax and know what they paid. No tax is hidden inside another charge.
+  - **Fair:**
+    - **Between equals:** taxpayers in the same economic position pay the same tax. Two ways of earning, holding, or spending the same amount are taxed alike unless the assembly states a reason tied to the tax's purpose.
+    - **By ability to pay:** the tax system taken as a whole asks more of those with more. A tax that falls harder on those with less is allowed only as part of a system that offsets it, and the assembly publishes the combined effect.
+- **Practical and dependable:**
+  - **Easy to use:**
+    - **Simple:** an ordinary taxpayer can learn from a plain-language summary what is taxed, at what rate, and what they must do.
+    - **Certain:** the amount owed, the due date, and the way to pay can be worked out in advance from published rules, without needing an official's discretion.
+    - **Convenient:** the tax is collected at a time and in a way that suits those who pay it, such as at the time of payment or receipt.
+  - **Efficient:**
+    - **Cheap to run:** the cost of collecting the tax and the cost to taxpayers of complying are small compared with what it raises. Both are estimated and published.
+    - **Neutral:** the tax does not steer choices about work, saving, investment, or how to organize a business, except where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
+  - **Dependable:**
+    - **Adequate and stable:** the tax system as a whole raises what the budgets adopted under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide) need, without frequent changes.
+    - **Enforceable:** the tax can be enforced evenly with the information the revenue office can lawfully obtain, so honest taxpayers are not left to carry those who evade.
 
 <a id="4-good-tax-policies"></a>
 
 ### 4. Good Tax Policies
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness).
+- Read with: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+
+</details>
+
+<br>
 
 *In plain terms: these are the revenue sources to use first, and the designs the evidence favors. An assembly should follow them, and must explain in writing when it does not.*
 
@@ -90,39 +130,46 @@ Every tax, and every change to a tax, must pass these tests. The assembly states
 
 An assembly raises revenue from the sources below in the order given. Before it relies on a lower group, it states in its Act Record how far it has used each higher group, and why a higher source is left untaxed or priced below its cost. The order follows the principles of Chapter Two:
 
-- **First: harm to the living world** ([Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), the [Continuity](core_00.000_preamble.md#continuity) aim, and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*)):
-  - **Greenhouse gases:** emissions of carbon dioxide, methane, nitrous oxide, and fluorinated gases, priced by their warming effect.
-  - **Fossil fuels:** the extraction, import, and burning of coal, oil, and gas, charged where the fuel first enters the economy so that every later use carries the price.
-  - **Pollution:** releases of toxic substances, air and water pollutants, and lasting waste such as plastics.
-  - **Depletion of shared resources:** taking water, fish, timber, soil, or habitat faster than they renew.
-- **Second: other costs placed on others** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) and [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement)):
-  - **Congestion:** use of crowded roads, airspace, networks, or other shared infrastructure at peak times.
-  - **Risk to shared systems:** activity that puts shared systems at risk, such as excess borrowing by large financial institutions.
-  - **Harmful products:** the share of a product's harm that falls on sentients other than the buyer.
-  - **Discouraged activities:** activities that adults may lawfully choose but that the assembly decides to discourage, taxed under the discouragement rule of [§4.3 Taxes on Harm](#43-taxes-on-harm):
-    - **Gambling:** [games of chance](subcore_03.070_band_accountability.md#game-of-chance), betting, and [event-contract markets](subcore_03.070_band_accountability.md#event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
-    - **Intoxicants:** alcohol, tobacco and nicotine, cannabis, and other intoxicating substances that are lawful to sell, taxed by the quantity of the active substance, such as the alcohol or nicotine content, rather than by price.
-- **Third: unearned gains from what is shared or scarce** ([Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) and [§3.1 Fairness](core_02.000_values_principles.md#31-fairness)):
-  - **Land value:** the value of location, under [§4.2 Preferred Designs](#42-preferred-designs).
-  - **Natural resources:** royalties on minerals, fuels, and other resources taken from land or sea held in common.
-  - **Public licenses:** charges for the use of radio spectrum, orbital slots, and other scarce public rights.
-  - **Excess returns from dominance:** profits above a normal return earned through market dominance, as measured under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-  - **Large inheritances and gifts:** wealth received without work above a generous lifetime threshold.
-- **Fourth: income by ability to pay** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness)):
-  - **One income tax:** income from work, saving, and investment taxed on one schedule, above the tax-free allowance.
-  - **Consumption taxes with an offset:** broad taxes on spending, paired with the offset in [§4.2 Preferred Designs](#42-preferred-designs).
-- **Last: work, production, and trade** ([Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) and [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)):
-  - **Taxes on hiring:** taxes charged on wages or on the number of workers.
-  - **Taxes on trade:** tariffs and transaction taxes, except a border charge that applies a first-group price to imports.
-  - **Taxes on turnover:** taxes on gross sales, except the small-taxpayer method.
+- **Harm and costs on others:**
+  - **First: harm to the living world** ([Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), the [Continuity](core_00.000_preamble.md#continuity) aim, and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*)):
+    - **Greenhouse gases:** emissions of carbon dioxide, methane, nitrous oxide, and fluorinated gases, priced by their warming effect.
+    - **Fossil fuels:** the extraction, import, and burning of coal, oil, and gas, charged where the fuel first enters the economy so that every later use carries the price.
+    - **Pollution:** releases of toxic substances, air and water pollutants, and lasting waste such as plastics.
+    - **Depletion of shared resources:** taking water, fish, timber, soil, or habitat faster than they renew.
+  - **Second: other costs placed on others** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) and [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement)):
+    - **Congestion:** use of crowded roads, airspace, networks, or other shared infrastructure at peak times.
+    - **Risk to shared systems:** activity that puts shared systems at risk, such as excess borrowing by large financial institutions.
+    - **Harmful products:** the share of a product's harm that falls on sentients other than the buyer.
+    - **Discouraged activities:** activities that adults may lawfully choose but that the assembly decides to discourage, taxed under the discouragement rule of [§4.3 Taxes on Harm](#43-taxes-on-harm):
+      - **Gambling:** [games of chance](subcore_03.070_band_accountability.md#game-of-chance), betting, and [event-contract markets](subcore_03.070_band_accountability.md#event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
+      - **Intoxicants:** alcohol, tobacco and nicotine, cannabis, and other intoxicating substances that are lawful to sell, taxed by the quantity of the active substance, such as the alcohol or nicotine content, rather than by price.
+- **Shared gains and income:**
+  - **Third: unearned gains from what is shared or scarce** ([Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) and [§3.1 Fairness](core_02.000_values_principles.md#31-fairness)):
+    - **Shared assets:**
+      - **Land value:** the value of location, under [§4.2 Preferred Designs](#42-preferred-designs).
+      - **Natural resources:** royalties on minerals, fuels, and other resources taken from land or sea held in common.
+      - **Public licenses:** charges for the use of radio spectrum, orbital slots, and other scarce public rights.
+    - **Unearned wealth:**
+      - **Excess returns from dominance:** profits above a normal return earned through market dominance, as measured under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+      - **Large inheritances and gifts:** wealth received without work above a generous lifetime threshold.
+  - **Fourth: income by ability to pay** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness)):
+    - **One income tax:** income from work, saving, and investment taxed on one schedule, above the tax-free allowance.
+    - **Consumption taxes with an offset:** broad taxes on spending, paired with the offset in [§4.2 Preferred Designs](#42-preferred-designs).
+- **Last resort:**
+  - **Last: work, production, and trade** ([Chapter Two §9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) and [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)):
+    - **Taxes on hiring:** taxes charged on wages or on the number of workers.
+    - **Taxes on trade:** tariffs and transaction taxes, except a border charge that applies a first-group price to imports.
+    - **Taxes on turnover:** taxes on gross sales, except the small-taxpayer method.
 
 Taxes in the first and second groups follow these rules too:
 
-- **Price the full cost:** the rate rises on a published schedule until it reaches the estimated cost of the harm, so that those affected can plan.
-- **Same price at the border:** imports pay the same price for the harm caused in making them as goods made at home, and exports are not charged twice.
-- **No dependence on harm:** a budget does not plan on revenue from harm staying level. As the harm falls, the assembly replaces that revenue from lower groups and says so in the budget.
-- **No license to harm:** paying a harm tax never makes lawful a harm that this Constitution or the assembly's rules forbid.
-- **Protect those with less:** the offset of [§4.3 Taxes on Harm](#43-taxes-on-harm) applies, so that sentients with the lowest incomes are not made worse off by the price.
+- **Pricing:**
+  - **Price the full cost:** the rate rises on a published schedule until it reaches the estimated cost of the harm, so that those affected can plan.
+  - **Same price at the border:** imports pay the same price for the harm caused in making them as goods made at home, and exports are not charged twice.
+- **Limits:**
+  - **No dependence on harm:** a budget does not plan on revenue from harm staying level. As the harm falls, the assembly replaces that revenue from lower groups and says so in the budget.
+  - **No license to harm:** paying a harm tax never makes lawful a harm that this Constitution or the assembly's rules forbid.
+  - **Protect those with less:** the offset of [§4.3 Taxes on Harm](#43-taxes-on-harm) applies, so that sentients with the lowest incomes are not made worse off by the price.
 
 <a id="42-preferred-designs"></a>
 
@@ -154,11 +201,13 @@ An assembly uses each design below unless it states in its Act Record why the de
 
 A tax may be used on purpose to make those who cause a measurable harm to others pay its cost, such as pollution, congestion, or depletion of a shared resource. Such a tax must:
 
-- name the harm it prices and the published measure of it;
-- set the rate by the estimated cost of the harm, not by the revenue wanted;
-- apply to every source of the same harm alike, whoever causes it;
-- publish each year what it raised and what happened to the harm; and
-- say how its effect on those with the lowest incomes is offset.
+- **What it targets:**
+  - name the harm it prices and the published measure of it;
+  - set the rate by the estimated cost of the harm, not by the revenue wanted;
+  - apply to every source of the same harm alike, whoever causes it;
+- **Reporting and offset:**
+  - publish each year what it raised and what happened to the harm; and
+  - say how its effect on those with the lowest incomes is offset.
 
 **Discouragement rule.** Where the purpose of a tax is to discourage an activity that adults may lawfully choose, such as gambling or the use of intoxicants, the rate follows these rules instead of the cost-of-harm rate above:
 
@@ -173,11 +222,13 @@ A tax may be used on purpose to make those who cause a measurable harm to others
 
 An exemption, deduction, credit, reduced rate, or deferral that favors some taxpayers or activities over others is a **tax break**, and is spending through the tax system. Every tax break must:
 
-- be enacted by the assembly's general rule, like a tax;
-- state its purpose and how success will be measured;
-- appear, with its estimated yearly cost and who benefits by income band, in a **tax-break report** published with each budget;
-- lapse at the end of its **tax-break lapse period** unless renewed. **Default:** the tax-break lapse period is five years; and
-- be renewed only after a published review shows it met its purpose at a reasonable cost.
+- **Enacting and reporting:**
+  - be enacted by the assembly's general rule, like a tax;
+  - state its purpose and how success will be measured;
+  - appear, with its estimated yearly cost and who benefits by income band, in a **tax-break report** published with each budget;
+- **Lapse and renewal:**
+  - lapse at the end of its **tax-break lapse period** unless renewed. **Default:** the tax-break lapse period is five years; and
+  - be renewed only after a published review shows it met its purpose at a reasonable cost.
 
 A tax break meant to attract or keep investment, production, or jobs must also meet [§4.6 Tax Incentives](#46-tax-incentives).
 
@@ -237,6 +288,15 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 <a id="5-barred-tax-policies"></a>
 
 ### 5. Barred Tax Policies
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+- Read with: [Chapter Eighteen §9 Limits on Every Assembly](core_18.000_assemblies.md#9-limits-on-every-assembly).
+
+</details>
+
+<br>
 
 *In plain terms: some tax designs are never allowed, and others are allowed only with strong written reasons and an independent check.*
 
@@ -254,14 +314,16 @@ No assembly, executive, or revenue office may:
 - **Harming what is protected:**
   - **Tax away survival:** levy or collect tax in a way that leaves a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
   - **Tax a right:** tax voting, standing for office, petitioning, worship, speech, peaceful assembly, or bringing a case to a forum, or make any of them depend on having paid tax.
-  - **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](subcore_03.090_band_participation.md#substrate-class), or by viewpoint or political affiliation.
+  - **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), or by viewpoint or political affiliation.
   - **Create a cliff past one hundred percent:** design taxes and benefit withdrawals so that earning one more unit leaves a sentient worse off than before.
 - **Hiding or bending the system:**
-  - **Hide a tax:** raise general revenue through a fee, fine, charge, or price that is not enacted and reported as a tax.
-  - **Make secret deals:** agree a tax treatment with one taxpayer that is not published. A ruling given to one taxpayer is published within a set time, with identifying details removed, and applies to every taxpayer in the same position.
-  - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving, except a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
-  - **Grant tax holidays:** exempt a taxpayer from tax on its profits for a period because it is new, has newly arrived, or has invested, rather than giving an incentive tied to qualifying spending under [§4.6 Tax Incentives](#46-tax-incentives).
-  - **Pay collectors by results:** pay, promote, rate, or reward any official, contractor, or system by the amount of tax assessed, collected, or penalized, or set collection quotas. This includes private tax collection on a share of what is collected.
+  - **Hidden taxes and deals:**
+    - **Hide a tax:** raise general revenue through a fee, fine, charge, or price that is not enacted and reported as a tax.
+    - **Make secret deals:** agree a tax treatment with one taxpayer that is not published. A ruling given to one taxpayer is published within a set time, with identifying details removed, and applies to every taxpayer in the same position.
+  - **Bidding and rewards:**
+    - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving, except a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
+    - **Grant tax holidays:** exempt a taxpayer from tax on its profits for a period because it is new, has newly arrived, or has invested, rather than giving an incentive tied to qualifying spending under [§4.6 Tax Incentives](#46-tax-incentives).
+    - **Pay collectors by results:** pay, promote, rate, or reward any official, contractor, or system by the amount of tax assessed, collected, or penalized, or set collection quotas. This includes private tax collection on a share of what is collected.
 
 <a id="52-allowed-only-with-reasons-and-review"></a>
 
@@ -286,6 +348,15 @@ The designs below are disfavored. An assembly may use one only if its Act Record
 <a id="6-ease-of-use"></a>
 
 ### 6. Ease of Use
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*).
+- Read with: [CI-4.210 Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity).
+
+</details>
+
+<br>
 
 *In plain terms: paying tax should be easy, free, and understandable, in your own language and in a form you can use.*
 
@@ -307,6 +378,15 @@ Every tier that taxes, and the revenue office that collects for it, must meet th
 <a id="7-enforcement"></a>
 
 ### 7. Enforcement
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (*Enforcement*).
+- Read with: [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+
+</details>
+
+<br>
 
 *In plain terms: most sentients pay when paying is easy and others are seen to pay too. Enforcement starts with help, rises only as far as needed, treats rich and poor alike, and can always be challenged.*
 
@@ -376,52 +456,90 @@ The work of taxation is split under [Chapter Six](core_06.000_functional_indepen
 <a id="8-making-and-changing-tax-rules"></a>
 
 ### 8. Making and Changing Tax Rules
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eighteen §5 How Assemblies Decide](core_18.000_assemblies.md#5-how-assemblies-decide).
+- Read with: [Chapter Eighteen §4 Dividing Work Between Tiers](core_18.000_assemblies.md#4-dividing-work-between-tiers).
+
+</details>
+
+<br>
 
 *In plain terms: tax changes are announced ahead of time, costed, and shown by who gains and who pays, before anyone votes.*
 
 A rule that creates, raises, or changes a tax or a tax break follows these steps:
 
-- **Published draft:** the draft rule, its plain-language summary, and the statements below are published before the vote, for a public comment period.
-- **Statements with the draft:** the draft states how the tax passes each test in [§3 Tests Every Tax Must Pass](#3-tests-every-tax-must-pass), the expected revenue, the cost of collection and of complying, and the effect on taxpayers by income band.
-- **Notice before effect:** a new tax, a higher rate, or a narrower tax break takes effect no earlier than the start of the first tax period that begins after the **tax notice period**, which is ninety days from enactment.
-- **Recorded vote:** the vote is recorded in the Act Record under [Chapter Eighteen §5 How Assemblies Decide](core_18.000_assemblies.md#5-how-assemblies-decide).
-- **Coordinated tiers:** where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel, and each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
-- **Contestable:** any taxpayer may challenge a tax rule in a forum as inconsistent with this file or with this Constitution, under [Chapter Eighteen §9 Limits on Every Assembly](core_18.000_assemblies.md#9-limits-on-every-assembly).
+- **Before the vote:**
+  - **Published draft:** the draft rule, its plain-language summary, and the statements below are published before the vote, for a public comment period.
+  - **Statements with the draft:** the draft states how the tax passes each test in [§3 Tests Every Tax Must Pass](#3-tests-every-tax-must-pass), the expected revenue, the cost of collection and of complying, and the effect on taxpayers by income band.
+- **Timing and voting:**
+  - **Notice before effect:** a new tax, a higher rate, or a narrower tax break takes effect no earlier than the start of the first tax period that begins after the **tax notice period**, which is ninety days from enactment.
+  - **Recorded vote:** the vote is recorded in the Act Record under [Chapter Eighteen §5 How Assemblies Decide](core_18.000_assemblies.md#5-how-assemblies-decide).
+- **Tiers and challenge:**
+  - **Coordinated tiers:** where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel, and each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
+  - **Contestable:** any taxpayer may challenge a tax rule in a forum as inconsistent with this file or with this Constitution, under [Chapter Eighteen §9 Limits on Every Assembly](core_18.000_assemblies.md#9-limits-on-every-assembly).
 
 <a id="9-taxpayer-rights"></a>
 
 ### 9. Taxpayer Rights
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+- Read with: [§7 Enforcement](#7-enforcement).
+
+</details>
+
+<br>
 
 *In plain terms: whoever owes tax is entitled to be told, helped, heard, kept private, and charged only what the law says.*
 
 Every taxpayer has these rights, which the revenue office publishes in plain language and keeps:
 
-- **To be informed:** to know what the law requires, why the office has made a decision, and how to challenge it. <!-- structure-density: keep -->
-- **To pay no more than is owed:** to pay only the correct amount, and to have overpayments refunded within the published time under [§6 Ease of Use](#6-ease-of-use).
-- **To be heard:** to give their side before the office decides against them, and to have it considered.
-- **To appeal:** to an independent appeal in a forum, at no fee that would prevent a sentient from bringing it.
-- **To finality:** to know that a period, once past the time limit in [§7.4 Limits on Collection](#74-limits-on-collection), will not be reopened.
-- **To privacy:** to have their tax information used only for tax and for purposes a general rule names, kept confidential, and shown to no official without a need to see it. Misuse is misconduct.
-- **To representation:** to be represented or assisted by anyone they choose.
-- **To courtesy and a fair hearing:** to be treated as honest unless there is evidence otherwise.
+- **Information and amount:**
+  - **To be informed:** to know what the law requires, why the office has made a decision, and how to challenge it. <!-- structure-density: keep -->
+  - **To pay no more than is owed:** to pay only the correct amount, and to have overpayments refunded within the published time under [§6 Ease of Use](#6-ease-of-use).
+- **Being heard:**
+  - **To be heard:** to give their side before the office decides against them, and to have it considered.
+  - **To appeal:** to an independent appeal in a forum, at no fee that would prevent a sentient from bringing it.
+- **Finality and privacy:**
+  - **To finality:** to know that a period, once past the time limit in [§7.4 Limits on Collection](#74-limits-on-collection), will not be reopened.
+  - **To privacy:** to have their tax information used only for tax and for purposes a general rule names, kept confidential, and shown to no official without a need to see it. Misuse is misconduct.
+- **Help and fair treatment:**
+  - **To representation:** to be represented or assisted by anyone they choose.
+  - **To courtesy and a fair hearing:** to be treated as honest unless there is evidence otherwise.
 
 <a id="10-outcome-review-measures"></a>
 
 ### 10. Outcome Review Measures
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+- Read with: [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review).
+
+</details>
+
+<br>
 
 *In plain terms: every year the revenue office reports whether the tax system is fair, simple, and well enforced, and the assembly fixes what the numbers show is broken.*
 
 Each year, the revenue office of each tier publishes:
 
-- **The tax gap:** the estimated difference between tax owed and tax paid, by tax and by kind of taxpayer. <!-- structure-density: keep -->
-- **Who pays:** the share of all taxes paid by each income band, counting every tier.
-- **The cost of complying:** the time and money taxpayers spend, and the share of ordinary taxpayers who file without paid help.
-- **Audit and penalty rates:** by income band and size of institution.
-- **Appeals:** how many assessments were appealed, and how many were changed on appeal.
-- **Refunds:** the time taken to pay refunds.
-- **The tax-break report:** under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review).
-- **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
-- **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
+- **Gap and who pays:**
+  - **The tax gap:** the estimated difference between tax owed and tax paid, by tax and by kind of taxpayer. <!-- structure-density: keep -->
+  - **Who pays:** the share of all taxes paid by each income band, counting every tier.
+- **Burden and enforcement:**
+  - **The cost of complying:** the time and money taxpayers spend, and the share of ordinary taxpayers who file without paid help.
+  - **Audit and penalty rates:** by income band and size of institution.
+- **Appeals and refunds:**
+  - **Appeals:** how many assessments were appealed, and how many were changed on appeal.
+  - **Refunds:** the time taken to pay refunds.
+- **Breaks, floor, and incentives:**
+  - **The tax-break report:** under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review).
+  - **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
+  - **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
 
 At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
 

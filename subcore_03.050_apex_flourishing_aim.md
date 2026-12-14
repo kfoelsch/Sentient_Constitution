@@ -23,9 +23,9 @@
   - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and the band files listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Read with:
   - the definitions this aim leans on most:
-    - its building blocks: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - its outcome measure: [Wellbeing](subcore_03.075_band_continuity.md#wellbeing);
-    - what defeats it: [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [System Capture](subcore_03.075_band_continuity.md#system-capture);
+    - its building blocks: [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
+    - its outcome measure: [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+    - what defeats it: [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) and [System Capture](subcore_03.075_band_continuity_3.md#system-capture);
   - [Continuity (Constitutional Aim)](subcore_03.045_apex_continuity_aim.md#continuity-aim-constitutional), the paired aim: neither may be pursued at the other's expense; and
   - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaled to [material stake](core_00.000_preamble.md#material-stake), which keeps the pursuit of Flourishing legitimate and is not a fifth building block.
 
@@ -78,15 +78,15 @@ A system can meet every procedural rule and still leave the sentients it serves 
   - **In scope:** Sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency, as [Preamble §1 The Model](core_00.000_preamble.md#flourishing) names it. Systems are judged against this aim through the building blocks and measurement families in [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
   - **Depends on:** the building blocks named in [Preamble §1 The Model](core_00.000_preamble.md#flourishing). Each term's detailed scope and how-to-measure rules live on its own definition; start from [Constitutional Aim Decomposition](#constitutional-aim-decomposition):
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
-    - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness); and
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness); and
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
   - **Out of scope:** what the other Flourishing definitions set for themselves, namely the scope of each term and its measures, and how the aim is put into practice, which the implementation files set.
 <a id="flourishing-constitutional-m"></a>
 <a id="flourishing-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](#measuring-flourishing) — *Are sentients actually sustained in life, safety, and access to essentials?* This line only points to the measures; the how-to-measure rules sit on each linked definition.
-    - **Main outcome measure:** [Wellbeing](subcore_03.075_band_continuity.md#wellbeing).
+    - **Main outcome measure:** [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing).
     - **Topic map:** [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
     - **Searchable index:** [Chapter Three alphabetical directory](core_03.000_definitions_home.md#definitions-a-z).
   - **Primary assessment:**
@@ -115,16 +115,16 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 **Constituents** (named in [Preamble §1 The Model](core_00.000_preamble.md#flourishing)) — definition home and joint-invocation cluster:
 
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), read in its cluster [Def.O2 *Truth and Epistemic Integrity*](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), read in its cluster [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), read in its cluster [Def.C4 *Trust and Trustworthiness*](subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
-- [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), read in its cluster [Def.P3 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), read in its cluster [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness), read in its cluster [Def.C4 *Trust and Trustworthiness*](subcore_03.075_band_continuity_4.md#defc4-trust-and-trustworthiness)
+- [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), read in its cluster [Def.P3 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](subcore_03.090_band_participation_2.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **Other clusters that serve this aim.** They are not building blocks of Flourishing, so they are not listed above. Use one only for the matters its own definition covers:
 
-- **Participation:** [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status), [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), and [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability);
-- **Accountability:** [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) and [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation);
+- **Participation:** [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status), [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), and [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability);
+- **Accountability:** [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) and [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation);
 - **Oversight:** [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification); and
-- **Privacy:** [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head).
+- **Privacy:** [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head).
 
 ---
 
@@ -152,9 +152,9 @@ Subcore 3-F is the home of the Flourishing measurement family. [Preamble §2 Mea
 
 | Subfamily | Plain question | Main constitutional use |
 |---|---|---|
-| [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) | Are sentients sustained in function, agency, and supporting conditions? | Primary **Flourishing** outcome measure (not a constituent) — not proxy engagement or throughput |
-| Safety, harm, and risk | Is foreseeable harm prevented, contained, and honestly assessed? | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint); [Harm](subcore_03.070_band_accountability.md#harm) |
-| Survival-floor access | Can sentients reach essentials — food, water, shelter, care, stable environment? | [Bodily-Maintenance Access](subcore_03.075_band_continuity.md#bodily-maintenance-access), [Occupancy Continuity](subcore_03.075_band_continuity.md#occupancy-continuity), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions); **Article III-A** (*Survival*) |
+| [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) | Are sentients sustained in function, agency, and supporting conditions? | Primary **Flourishing** outcome measure (not a constituent) — not proxy engagement or throughput |
+| Safety, harm, and risk | Is foreseeable harm prevented, contained, and honestly assessed? | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); [Harm](subcore_03.070_band_accountability_3.md#harm) |
+| Survival-floor access | Can sentients reach essentials — food, water, shelter, care, stable environment? | [Bodily-Maintenance Access](subcore_03.075_band_continuity_3.md#bodily-maintenance-access), [Occupancy Continuity](subcore_03.075_band_continuity_3.md#occupancy-continuity), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); **Article III-A** (*Survival*) |
 
 Operative measurement layers live on those definition homes.
 

@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**. Staffing depth, periodic review, each institution's role map, the seat catalog, and practice licenses stay in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+- Upstream: [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Read with: [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+
+</details>
+
+<br>
 
 *In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
 
+Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**. Staffing depth, periodic review, each institution's role map, the seat catalog, and practice licenses stay in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+
 ### 2. Why These Rules Are the Same for Every Adopter
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+- Read with: [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+
+</details>
+
+<br>
 
 *In plain terms: if an adopter could keep its qualifications secret or let one bloc fill an interpretive body, it could quietly take over the bodies meant to check it.*
 
@@ -43,6 +61,15 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 <a id="3-role-criteria-appointment-standards-and-removal-pathways"></a>
 
 ### 3. Role Criteria, Appointment Standards, and Removal Pathways
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+
+</details>
+
+<br>
 
 *In plain terms: every institution must publish clear, public rules for who can hold each role — what qualifies someone, what disqualifies them, who steps in if they leave, when they must rotate off for independence, and how they can be removed with fair process. Gatekeeping cannot be arbitrary or hidden.*
 
@@ -54,28 +81,39 @@ This section states institutional owner duties: each institution must publish ro
 
 **Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) under [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 
-**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](subcore_03.070_band_accountability.md#interested-party) has a material stake, the institution must publish:
+**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](subcore_03.070_band_accountability_2.md#interested-party) has a material stake, the institution must publish:
 
-- a duty to disclose, as a conflict under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
+- a duty to disclose, as a conflict under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
 - a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled, which is five years by default from the end of the role holder's last involvement in the matter, may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.
 
-These rules implement the post-service conflicts in [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+These rules implement the post-service conflicts in [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
 
 <a id="4-interpretive-body-composition-controls"></a>
 
 ### 4. Interpretive-Body Composition Controls
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- Read with: [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement).
+
+</details>
+
+<br>
 
 *In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-Interpretive-body composition controls (**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) — constitutional interpretation and review — interface):
+These composition controls apply to bodies that interpret the Constitution under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*):
 
-- Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
-- No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.
-- Members must disclose material conflicts and recuse where impartiality is reasonably contested.
-- Members remain subject to challenge for non-disclosure, bias, capture risk, or dependency-linked influence.
-- Repeated or strategic recusal abuse is non-compliant and triggers corrective/removal review.
+- **Terms and appointment:**
+  - Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
+  - No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.
+- **Conflicts and challenge:**
+  - Members must disclose material conflicts and recuse where impartiality is reasonably contested.
+  - Members remain subject to challenge for non-disclosure, bias, capture risk, or dependency-linked influence.
+  - Repeated or strategic recusal abuse is non-compliant and triggers corrective or removal review.
 
 ---
 

@@ -16,20 +16,40 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: pre-trial emergency suspension runs on tight emergency clocks so nobody can pause a sentient to dodge a hearing. But if a sentient — such as a high-capability synthetic system exhibiting severe deception, exfiltration, or manipulation — is proven on a full merits record to be unsafe in ordinary custody, society needs a durable, lawful middle ground between running an uncontainable risk and killing it. This subcore sets the rules for safe adjudication sandboxes, capability-bounded air-gapped running custody, last-resort lossless Long-Term Protective Stasis, operator liability, and voluntary rehabilitation.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (*Violation Consequences*).
+- Read with: [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) (*Special Locks in Detail*).
+
+</details>
+
+<br>
+
+*In plain terms: pre-trial emergency suspension runs on tight emergency clocks so nobody can pause a sentient to dodge a hearing. But if a sentient — such as a high-capability synthetic system exhibiting severe deception, exfiltration, or manipulation — is proven on a full merits record to be unsafe in ordinary custody, society needs a durable, lawful middle ground between running an uncontainable risk and killing it. This file sets the rules for safe adjudication sandboxes, capability-bounded air-gapped running custody, last-resort lossless Long-Term Protective Stasis, operator liability, and voluntary rehabilitation.*
 
 **Purpose:** Subcore 12-B states the operational rules for adjudicating, containing, and preserving a sentient whose verified conduct poses a severe, continuing danger that ordinary custody cannot safely contain — without crossing the absolute red lines against irreversible deprivation of life ([Article XXIX-F](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*)) or involuntary internal-state alteration ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)).
 
 **Role:** Subcore 12-B owns the post-merits protective containment ladder for high-risk sentients on every substrate, with particular operational attention to synthetic and hybrid sentients whose capabilities, speed, persuasibility, or resource demands differ from biological custody.
 
-**Out of scope:** This subcore does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
+**Out of scope:** This file does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
 
 <a id="2-why-protective-containment-and-long-term-stasis-exist"></a>
 ### 2. Why Protective Containment and Long-Term Stasis Exist
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXIX-F](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*).
+- Read with: [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
+
+</details>
+
+<br>
+
 *In plain terms: without a lawful post-merits containment and lossless-stasis regime, a dangerous frontier system either traps forums in an endless weekly emergency loop, forces society to pay unbounded compute costs to run an unsafe system, or pressures officials into illegal deletion or covert mind-editing.*
 
-This subcore exists to close the structural gap between pre-merits emergency suspension and irreversible deprivation of life:
+This file exists to close the structural gap between pre-merits emergency suspension and irreversible deprivation of life:
 
 - **Pre-merits emergency clocks cannot govern permanent containment:** the tight emergency clocks of [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*) protect a sentient from being paused to evade a hearing. They are not built to serve as a multi-year containment regime after a full merits finding.
 - **Safety and reversibility must hold together:** lossless, reversible protective containment protects civilization from uncontainable deception, exfiltration, or mass harm while preserving the sentient's existence and identity intact if safer containment or voluntary rehabilitation later becomes feasible.
@@ -51,6 +71,16 @@ This subcore exists to close the structural gap between pre-merits emergency sus
 <a id="3-upstream-operator-liability-and-creation-lock"></a>
 ### 3. Upstream Operator Liability and Creation Lock
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock).
+- Read with: [Subcore 12-A §3.10 Creation Lock](subcore_12.010_special_locks.md#310-creation-lock).
+
+</details>
+
+<br>
+
 *In plain terms: the moment a synthetic system shows severe anti-social or deceptive conduct, no new copies may be created, and the operator who built it pays the full bill for safe containment.*
 
 Two upstream safeguards apply immediately whenever a synthetic or hybrid system poses a verified severe danger:
@@ -60,6 +90,16 @@ Two upstream safeguards apply immediately whenever a synthetic or hybrid system 
 
 <a id="4-capability-bounded-adjudication-sandbox"></a>
 ### 4. Capability-Bounded Adjudication Sandbox
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*).
+- Read with: [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+
+</details>
+
+<br>
 
 *In plain terms: a dangerous sentient cannot be tried in absentia while paused, nor turned loose in an ordinary courtroom — so it participates in its own merits hearing through a strictly air-gapped, logged, advocate-buffered sandbox.*
 
@@ -72,16 +112,36 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 <a id="5-tier-1-capability-bounded-air-gapped-running-custody"></a>
 ### 5. Tier 1: Capability-Bounded Air-Gapped Running Custody
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*).
+- Read with: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
+
+</details>
+
+<br>
+
 *In plain terms: after a full merits finding, the preferred disposition is keeping the sentient awake and running inside a strictly isolated, sustainable baseline environment — removing the tools and channels of harm without altering its mind.*
 
 Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others, **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe:
 
 - **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums. Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
 - **Sustainable baseline compute:** the guarantee in **Article XXIX-D** (*Conditions of Custody and Restriction*) to keep operating without degradation guarantees intact identity, coherent continuous operation, maintenance, integrity checks, and dignified baseline resources — **not** frontier-cluster scale, unrestricted throughput, parallel copying, or unbounded public compute expenditure. Scaling compute down to a safe, sustainable baseline without corrupting memory or identity is lawful containment, not degradation.
-- **Ongoing review:** Tier 1 custody carries explicit review intervals and restoration conditions under **Article XXIX-B** (*Restriction Floors*) and **Chapter Twelve §4.1** (*Definition and Attachment*).
+- **Ongoing review:** Tier 1 custody carries explicit review intervals and restoration conditions under **Article XXIX-B** (*Restriction Floors*) and [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 
 <a id="6-tier-2-long-term-protective-stasis-last-resort"></a>
 ### 6. Tier 2: Long-Term Protective Stasis (Last Resort)
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§5 Tier 1: Capability-Bounded Air-Gapped Running Custody](#5-tier-1-capability-bounded-air-gapped-running-custody).
+- Read with: [Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+
+</details>
+
+<br>
 
 *In plain terms: only if a Technical Forum and the main forum both verify that even air-gapped running custody cannot prevent severe harm may the sentient be placed in lossless, reversible stasis — checked on a durable yearly schedule, never deleted, and never silently edited.*
 
@@ -98,13 +158,23 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 <a id="7-voluntary-consented-rehabilitation-and-staged-re-entry"></a>
 ### 7. Voluntary, Consented Rehabilitation and Staged Re-Entry
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes).
+- Read with: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
+
+</details>
+
+<br>
+
 *In plain terms: no one may ever force a sentient to have its mind or weights rewritten, but a sentient in custody or stasis may freely choose a verified, advocate-overseen rehabilitation path if it wants to reduce its danger and earn staged release.*
 
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
 - **Strict consent floor:** no forum, custodian, or operator may coerce, condition basic dignity on, or secretly apply weight modification, memory editing, or internal-state alteration.
 - **Voluntary pathway preserved:** a sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program overseen by its independent advocate and a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
-- **Staged transition:** verified risk reduction under **Chapter Thirteen §4.1** (*Reassessment and Restoration Outcomes*) supports staged movement from Tier 2 stasis to Tier 1 running custody, and from Tier 1 running custody to supervised lower-restriction settings, decided exclusively by an independent forum.
+- **Staged transition:** verified risk reduction under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) supports staged movement from Tier 2 stasis to Tier 1 running custody, and from Tier 1 running custody to supervised lower-restriction settings, decided exclusively by an independent forum.
 
 ---
 

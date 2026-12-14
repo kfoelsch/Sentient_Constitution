@@ -232,7 +232,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 **Illustrative matters.** This family includes contests over:
 - institutional mandate, permitted action, or charged function;
 - supervised-scope boundaries and classification under adopted documents;
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
 - institutional-duty compliance and performance under **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Institutional design, separation of powers, and authority custody*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Classification-linked institutional obligations*), and cognate layers;
 - local enforcement of shared cross-jurisdiction or cross-institution standards;
 - the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority and not by the other adopter ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
@@ -424,7 +424,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*the five moves between forums*); [Interim Protection](#interim-protection) (*status-quo pending merits and multi-forum interim-order conflict coordination*); [Interim Hold on a Named Sentient's Pathway](#interim-hold-on-a-named-sentients-pathway) (*specific verified facts, narrow, time-bound, no standing effect*).
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
+  - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) (S3-N);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
 </details>
@@ -575,7 +575,7 @@ This subsection sets out the [Interim Hold](subcore_03.070_band_accountability.m
 
 **What a hold does not do:**
 
-- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](subcore_03.070_band_accountability.md#standing-record), a Chapter Ten input, or a Chapter Fourteen designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), a Chapter Ten input, or a Chapter Fourteen designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **No re-issue:** After a hold lapses or ends, no new hold issues on the same or substantially the same facts without new verified facts.
 - **Lock and time:** A hold is never converted into a standing lock. If the merits process verifies a violation finding, the lock rules apply from the finding, and time spent under a hold on the same gated pathway counts toward the lock's time bound as [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) provides.
 
@@ -653,7 +653,7 @@ This subsection sets out how sentience-status claims are routed:
   - Every filing declined at intake must be logged with the indicator cited and the reason for decline.
   - The **Integrity** family samples that log on a published cadence.
   - A pattern of declines concentrated on any of the following is itself a credible indicator that the gate is being used as a withholding device, and opens Integrity review without a further filing:
-    - one [Substrate Class](subcore_03.090_band_participation.md#substrate-class);
+    - one [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class);
     - one parent system; or
     - one operator.
   - Adopters must publish a minimum set of indicators that no intake desk may treat as insufficient on its own.
@@ -685,12 +685,12 @@ This subsection sets out how sentience-status claims are routed:
   - **lead family** — Technical Forum Domains by default, with the special routes above;
   - **specialist-chamber allowance** — expert panels or chambers may assist indicator evaluation but must not displace merits-floor rules or default inclusion;
   - **filing trigger** — materially disputed, contested, unsettled, narrowed, revoked, or restored status before granting, withdrawing, or narrowing status-dependent protections;
-  - **interim Contested treatment** — [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
+  - **interim Contested treatment** — [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
   - **review trigger** — a declared end-date or mandatory review for this posture (time-bound review, not a species list);
   - **reopening evidence standard** — new verified evidence, not calendar-only reopening;
   - **independent representative** — the appointment path, conflict screen, and access terms for the entity's representative under this hook; and
   - **intake-decline log** — where declined filings are recorded, on what cadence **Integrity** samples them, and the published floor set of indicators.
-- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation.md#sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Four](core_24.000_incorporation.md) as [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
+- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation_2.md#sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Four](core_24.000_incorporation.md) as [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
 
 #### Referral Distinguished from Expansion
 
@@ -731,8 +731,8 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
   - [Materiality](subcore_03.085_band_oversight.md#materiality);
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency).
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways);
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
 - Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -741,8 +741,8 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 
 - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-c)
-- [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity.md#constitutional-efficiency-c)
+- [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-c)
+- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity_2.md#constitutional-efficiency-c)
 
 </details>
 
@@ -852,7 +852,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
 - <a id="class-repair-window"></a>**Class repair window:** When a constitutional process breaks down for a System, Institution, or adopter, so that a required seat falls vacant or cannot act, a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document is missing or out of date, or a required step stalls, the party responsible must fix it within its **class repair window**: the timeliness duty applied to the repair of constitutional processes. It has two parts, each taken from the tier with the same letter as the responsible party's class in [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*), and each counted from the logged notice of the breakdown:
   - **Response:** inside the intake target, the party logs the breakdown, names the stand-in that acts meanwhile, and gives the date of the fix (24 hours for Class A, and 2, 4, 8, and 12 calendar days for Classes B, C, L, and P).
   - **Resolution:** inside the integrated resolution outer bound, the fix is made and published (7, 14, 30, 60, and 90 calendar days for Classes A, B, C, L, and P).
-  - **Meanwhile:** the published substitute, the independent route, or the backup authority the governing rule names acts in the gap, so no one's matter waits on the repair. The function never passes to the party responsible for the breakdown or to its [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+  - **Meanwhile:** the published substitute, the independent route, or the backup authority the governing rule names acts in the gap, so no one's matter waits on the repair. The function never passes to the party responsible for the breakdown or to its [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
   - **Which class:** a party with no class on record is counted at Tier C, and a party whose class is disputed is counted at the more critical class, as in [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
   - **More specific rules:** a rule elsewhere in this Constitution that sets its own window for a particular breakdown governs that breakdown, and a shorter window required by Rights-Floor urgency governs over this one. Otherwise this window applies.
   - **If it is missed:** a breakdown not fixed inside the resolution part is a defect that anyone may take to the forum with jurisdiction, and it is reviewed as delay under this section.
@@ -878,7 +878,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
   - treating allegations as verified standing inputs to buy time ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;
   - efficiency claims contrary to Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
     - skip fact-checking;

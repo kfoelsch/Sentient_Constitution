@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
 >
 > **Upstream:** [Subcore 10-D §5 Route Descriptor Catalogs and Measurement Roles](subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) and [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment).
 > **Downstream:** [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization), which attaches standing effects to these descriptors.
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
+
 Subcore 10-C is the constitutional owner of the **tables** Question 2 works from: the catalog of benefit-route descriptors and the catalog of harm-route descriptors, each in five domains, with what each descriptor measures; and the tables that route a measurement to the definitions, principles, and Chapter Four Articles that bear on it. [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using them: descriptors stack and rank below the slot, the catalogs are a base and not the full set, every applicable source must be identified, and none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Ten says how to measure how good or bad something was. This file holds the reference tables used along the way: the named kinds of help and harm, and the constitutional sources to check.*
+*In plain terms: Subcore 10-D says how to measure how good or bad something was. This file holds the reference tables used along the way: the named kinds of help and harm, and the constitutional sources to check.*
 
 ### 2. Why the Tables Are the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: **Article XXVIII** (*Standing and Participation Status*).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
 
 *In plain terms: if each adopter named kinds of help and harm differently, the same act would be measured differently from place to place.*
 
@@ -42,6 +62,16 @@ Standing Records move between adopters, and effects on standing are drawn from t
 
 <a id="3-contribution-route-descriptors"></a>
 ### 3. Contribution Route Descriptors
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles).
+- Read with: [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling).
+
+</details>
+
+<br>
 
 *In plain terms: the named kinds of verified help, in five domains, and what each one measures in Question 2.*
 
@@ -98,6 +128,16 @@ These tables are used under [Subcore 10-D §5.1 Contribution Route Descriptor Ca
 <a id="4-violation-route-descriptors"></a>
 ### 4. Violation Route Descriptors
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §5.2 Violation Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles).
+- Read with: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*).
+
+</details>
+
+<br>
+
 *In plain terms: the named kinds of verified harm, in the same five domains, and what each one measures in Question 2.*
 
 These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles).
@@ -140,7 +180,7 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 | **Harm-route descriptor** | **What it measures in Question 2** |
 | --- | --- |
 | **System Misconduct** | Diffusion (responsibility spread across actors) and structural enablement are recorded separately. |
-| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review) in Chapter Fourteen. Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen decides that separately. |
+| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review) in Chapter Fourteen. Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen decides that separately. |
 | **Exit and Lock-In Misconduct** | Carries the features of System Misconduct, plus diffusion or capture when these are structural (built into how the system works). |
 | **Lifecycle and Irreversibility Misconduct** | Irreversibility affects the size of the LEQU loss. Concealment or negligence stays separately recorded as character. |
 | **Anti-Constitutional Misconduct** (descriptor) | Sends a violation in the highest slots (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) to Chapter Fourteen designation review without changing its impact slot. |
@@ -151,11 +191,21 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 
 | **Harm-route descriptor** | **What it measures in Question 2** |
 | --- | --- |
-| **Ecological Misconduct** | The LEQU loss is weighted by the loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity) (an ecosystem's ability to regenerate after harm). It may stack with the violent route (Violent Misconduct). |
+| **Ecological Misconduct** | The LEQU loss is weighted by the loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) (an ecosystem's ability to regenerate after harm). It may stack with the violent route (Violent Misconduct). |
 | **Negligent Misconduct** | Duty, foreseeability, and preventability are recorded separately from the impact slot. |
 
 <a id="5-constitutional-input-tables"></a>
 ### 5. Constitutional Input Tables
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment).
+- Read with: [Standing State, Contribution, and Violation](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation).
+
+</details>
+
+<br>
 
 *In plain terms: the definitions, principles, and Articles to check before a slot is chosen, and what each does on each axis.*
 
@@ -167,12 +217,12 @@ These tables are used under [Subcore 10-D §7 Constitutional Inputs to Axis Assi
 
 | Canonical source | Contribution Axis role | Violation Axis role |
 | --- | --- | --- |
-| [Standing State, Contribution, and Violation](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) | Explains what counts as a contribution and which checked facts can be used to measure it. It also makes sure a contribution Standing Record tracks only the good side, never mixed with the bad. | Explains what counts as a violation and how it is recorded. It also sends the most serious cases to Anti-Constitutional Misconduct Review, a separate review for conduct that undermines the Constitution itself. |
+| [Standing State, Contribution, and Violation](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation) | Explains what counts as a contribution and which checked facts can be used to measure it. It also makes sure a contribution Standing Record tracks only the good side, never mixed with the bad. | Explains what counts as a violation and how it is recorded. It also sends the most serious cases to Anti-Constitutional Misconduct Review, a separate review for conduct that undermines the Constitution itself. |
 | [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) | Checks whether a claim of good stewardship or repair really keeps someone answerable. It must still show who did what, who has to answer for it, and how it can be reviewed, made right, and corrected, in proportion to its impact. | Finds cases where it is unclear who did something or who must answer for it. This includes cases where responsibility stops working after the organization or its structure changes. |
-| [Harm](subcore_03.070_band_accountability.md#harm) | Harm that is pushed onto others or hidden can limit or cancel a claimed benefit. Repairing harm can count as a benefit, but only when the repair is verified and independently shown. | Spells out the kinds of damage that count when measuring loss and severity: direct, indirect, delayed, cumulative, spread across systems, and harm to a sentient's mind or emotional wellbeing. |
+| [Harm](subcore_03.070_band_accountability_3.md#harm) | Harm that is pushed onto others or hidden can limit or cancel a claimed benefit. Repairing harm can count as a benefit, but only when the repair is verified and independently shown. | Spells out the kinds of damage that count when measuring loss and severity: direct, indirect, delayed, cumulative, spread across systems, and harm to a sentient's mind or emotional wellbeing. |
 | [Materiality](subcore_03.085_band_oversight.md#materiality) and [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) | Set how much a verified benefit counts, based on how widely it reaches, how vulnerable those affected are, and how long it lasts. The result is measured in LEQU, the shared yardstick for a full life's worth of benefit. | Set how much a verified loss or danger counts, based on how widely it reaches, how vulnerable those affected are, how long it lasts, and how hard it is to undo. The result is measured in LEQU, the same yardstick used for a full life's worth of loss. |
-| [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature) | Decides whether something counts as a contribution. It must be good only, never mixed with harm, and backed by a verified contribution record that can be shown. Without both, it cannot get a Contribution Axis assignment. | Has no role here. It does not decide what counts as harm, and it never lowers how serious a violation is. |
-| [Violation Nature](subcore_03.070_band_accountability.md#violation-nature) | Has no role here. A violation is never counted as a negative contribution, and it does not wipe out verified benefit that has nothing to do with it. | Decides whether something counts as a violation. It must be classed as harmful and backed by a verified finding that a violation occurred. Without both, it cannot get a Violation Axis assignment. |
+| [Contribution Nature](subcore_03.070_band_accountability_3.md#contribution-nature) | Decides whether something counts as a contribution. It must be good only, never mixed with harm, and backed by a verified contribution record that can be shown. Without both, it cannot get a Contribution Axis assignment. | Has no role here. It does not decide what counts as harm, and it never lowers how serious a violation is. |
+| [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature) | Has no role here. A violation is never counted as a negative contribution, and it does not wipe out verified benefit that has nothing to do with it. | Decides whether something counts as a violation. It must be classed as harmful and backed by a verified finding that a violation occurred. Without both, it cannot get a Violation Axis assignment. |
 | [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint), [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and [Auditability](subcore_03.085_band_oversight.md#auditability) | Stop a claimed benefit from counting when it depends on defeating the Constitution, dodging its rules, shrinking the Rights Floor (the minimum protections the Constitution guarantees), or complying on paper only. | Flag what affects how serious a violation really is: breaking a constitutional limit that matters, putting something above the Constitution's authority, evading the rules, or making them impossible to enforce. |
 | [Auditability](subcore_03.085_band_oversight.md#auditability) and [Contestability](subcore_03.070_band_accountability.md#contestability) | Require that a claimed benefit can be shown and checked, and that anyone who disagrees has a working way to challenge it. | Require findings that can be checked and challenged. An accusation, or a label with no explanation, cannot set how serious a violation is. |
 

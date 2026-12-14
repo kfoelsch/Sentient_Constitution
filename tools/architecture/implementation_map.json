@@ -641,6 +641,22 @@
     },
     {
       "file": "subcore_03.080_band_integrative.md",
+      "heading": "Innovation Reward and Anti-Enclosure",
+      "owners": [
+        "CS-8.305"
+      ],
+      "why": "The systems corpus sets the class-scaled sunset machinery for exclusion of dependency-critical innovations."
+    },
+    {
+      "file": "subcore_03.080_band_integrative.md",
+      "heading": "Open Systems, Data, and Auditing",
+      "owners": [
+        "CS-4.305"
+      ],
+      "why": "The systems corpus carries out information-type handling rules that bound the openness default."
+    },
+    {
+      "file": "subcore_03.080_band_integrative.md",
       "heading": "Authority Stack and Internal Hierarchy",
       "owners": [
         "CJS-0.105"
@@ -698,6 +714,23 @@
         "CI-20.205"
       ],
       "why": "Subcore files have no Core home of their own; each institution's published lane map, its authority custody and delegation controls, and the seat catalog are carried out in the institutions implementation files."
+    },
+    {
+      "file": "subcore_06.010_constitutional_lanes.md",
+      "heading": "3. Composition of Delegated Binding Bodies",
+      "owners": [
+        "CJS-24.110",
+        "CI-8.210"
+      ],
+      "why": "Subcore files have no Core home of their own; routing of the composition rule to institutions and forums, and institutional attachment detail, are carried out in the joint-structure interlocks file and the institutions classification file."
+    },
+    {
+      "file": "subcore_06.010_constitutional_lanes.md",
+      "heading": "4. Governance Continuity When Governance Bodies Are Compromised",
+      "owners": [
+        "CS-4.355"
+      ],
+      "why": "Subcore files have no Core home of their own; landscape triage, containment, replacement, and restoration engineering are carried out in the systems subversion-response file."
     },
     {
       "file": "subcore_07.090_public_disclosure_office.md",

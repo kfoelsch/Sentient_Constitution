@@ -487,12 +487,12 @@ Three asymmetry rules keep routing available where the table assigns the stake:
 
 #### 5.1 Intakes
 
-A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](subcore_03.070_band_accountability.md#direct-case)), or as a [Review Case](subcore_03.070_band_accountability.md#review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 16-B §3 Intake Table](subcore_16.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
+A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](subcore_03.070_band_accountability_3.md#direct-case)), or as a [Review Case](subcore_03.070_band_accountability_3.md#review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 16-B §3 Intake Table](subcore_16.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
 
 These rules apply to every intake:
 
 - A claim is routed by what it contests in substance, not by how it is filed. A claim that in substance contests a Certification Record, a Standing Record, or an Adoption Transition Record is a review case.
-- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](subcore_03.070_band_accountability.md#forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-16.415 §12 Transfer Procedure](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-12-transfer-procedure)).
+- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-16.415 §12 Transfer Procedure](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-12-transfer-procedure)).
 - A direct case may end in a verified violation finding that opens or corrects a Standing Record. The forum then acts as record-opening authority on the terms in [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), and a contest of that Standing Record is a new review case heard by a forum that did not make the finding.
 
 <a id="52-seats-in-a-forum-case"></a>
@@ -513,7 +513,7 @@ The full seat table and the rules for each kind of party are in [Subcore 16-B §
 
 A forum works with four kinds of record, and none of them by itself changes anyone's standing:
 
-- A [**forum case record**](subcore_03.070_band_accountability.md#forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
+- A [**forum case record**](subcore_03.070_band_accountability_3.md#forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
   - the claims;
   - evidence;
   - routing choices;
@@ -521,7 +521,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - questions for ruling; and
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- A **Standing Record** is a Chapter Ten **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](subcore_03.070_band_accountability.md#standing-record)).
+- A **Standing Record** is a Chapter Ten **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](subcore_03.070_band_accountability_3.md#standing-record)).
 - An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
@@ -556,7 +556,7 @@ These rules cover how forum work reaches Standing Records:
 
 #### 5.4 Contests of Certification Records
 
-A certification contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). The paths and who takes each are in full in [Subcore 16-B §5 Certification Contest Paths](subcore_16.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
+A certification contest is a [Review Case](subcore_03.070_band_accountability_3.md#review-case). The paths and who takes each are in full in [Subcore 16-B §5 Certification Contest Paths](subcore_16.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
 
 - **Four paths into the forums:** the published record challenge path, the component forum path, the lead-integrity path, and the escalation path, which are routes into the forums and not a new forum. Internal operator review, vendor attestation, or technical sign-off is not the published path.
 - **The clock runs from receipt:** a challenge is logged on the Certification Record, and the tier windows under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) run from its receipt.
@@ -567,7 +567,7 @@ A certification contest is a [Review Case](subcore_03.070_band_accountability.md
 
 #### 5.5 Contests of Standing Records
 
-A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). The full rules are in [Subcore 16-B §6 Standing-Record Contests](subcore_16.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
+A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability_3.md#review-case). The full rules are in [Subcore 16-B §6 Standing-Record Contests](subcore_16.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
 
 - **Any time, from receipt:** a Standing Record may be contested before or after any filing; the challenge is logged and the Standing Record set *under challenge*, and the tier windows run from receipt.
 - **Never back to its author:** a contest of a Standing Record opened by a Backup Record Authority goes to a forum with jurisdiction, never back to that authority.
@@ -580,7 +580,7 @@ A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability.
 
 #### 5.6 Contests of Adoption Transition Records
 
-A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is a [Review Case](subcore_03.070_band_accountability.md#review-case). The full rules are in [Subcore 16-B §7 Adoption Transition Record Contests](subcore_16.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
+A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is a [Review Case](subcore_03.070_band_accountability_3.md#review-case). The full rules are in [Subcore 16-B §7 Adoption Transition Record Contests](subcore_16.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
 
 - **What may be contested:** an affected sentient, institution, community, or oversight body may contest a gate decision, an enforcement-readiness declaration, an unverifiable ledger entry, interim authority beyond its limits, or a provisional entry presented as settled.
 - **Independent hearing:** no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision holds a seat on the review.
@@ -596,10 +596,10 @@ A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#a
 
 Forum Case Records are kept where the sentients who need them can reach them and where no single failure can erase them.
 
-- The public part of a Forum Case Record is kept in the [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library). The restricted part is kept whole in the [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive), and every sealed item leaves a marker in the Library.
+- The public part of a Forum Case Record is kept in the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library). The restricted part is kept whole in the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), and every sealed item leaves a marker in the Library.
 - A custodian independent of the forum that made the entries keeps the Library and the Archive.
 - When a matter closes, each non-routine entry gets a physical backup, held offline and apart from the forum's own systems. Routine entries do not need one, and doubt resolves as non-routine.
-- An [Essential Record](subcore_03.070_band_accountability.md#essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- An [Essential Record](subcore_03.070_band_accountability_3.md#essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
 
 <a id="6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture"></a>
 

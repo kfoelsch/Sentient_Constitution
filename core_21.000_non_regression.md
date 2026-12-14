@@ -104,7 +104,7 @@ Protections are most often lost not by repeal but by small steps: a narrower def
 
 - Upstream:
   - Floor sources: [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) constraints, [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), and [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); integrated definitions —
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) (canonical O/M/A/C under
   - [Truth and Epistemic Integrity](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)),

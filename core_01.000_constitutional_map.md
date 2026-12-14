@@ -209,15 +209,15 @@ This section summarizes the requirements for System Charters, Institutional Char
 **[Chapter Five — System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters)**
 
 - **What it owns:** The requirements for publishing a System Charter or Institutional Charter:
-  - which systems and institutions of Class L or higher must publish a [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) (Class P may publish one voluntarily);
-  - the minimum a System Charter or Institutional Charter must state, including the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) and [Charter Pointers](subcore_03.075_band_continuity.md#charter-pointer) to the published binding stakeholder-choice rules;
+  - which systems and institutions of Class L or higher must publish a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (Class P may publish one voluntarily);
+  - the minimum a System Charter or Institutional Charter must state, including the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) and [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published binding stakeholder-choice rules;
   - how a System Charter or Institutional Charter is amended and reviewed so that its chartered scope does not change silently; and
   - what a System Charter or Institutional Charter cannot do: set class, define the boundary, replace certification, carry decision rules, or grant authority.
 - **What it produces:** A published, versioned statement of scope and seat placement that [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), certification, Standing Records, and forums can test behavior against.
 
 **[Chapter Six — Functional independence and separation of duties](core_06.000_functional_independence_separation_of_duties.md)**
 
-- **What it owns:** The cross-process requirement that every [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) assign four functions separately:
+- **What it owns:** The cross-process requirement that every [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) assign four functions separately:
   - initiation;
   - verification or authorization;
   - official record custody; and
@@ -225,8 +225,8 @@ This section summarizes the requirements for System Charters, Institutional Char
 
   It also governs:
 
-  - the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
-  - independence from the actor's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line);
+  - the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
+  - independence from the actor's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line);
   - published placement and substitutes;
   - proportionate merged hosting and emergency bounds; and
   - attributable handoffs and wrong-seat routing.
@@ -244,7 +244,7 @@ Each **Materially Binding Act** must observe these same-act safeguards:
 - The initiating seat must not verify or authorize its own act.
 - The verify-or-authorize seat must not hold official record custody for the act.
 - The verify-or-authorize seat must not review a challenge to the act.
-- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): four-seat separation map</span></strong></summary>
@@ -394,7 +394,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - Before a system that materially affects sentients is certified or relied on at scale, evidence must be gathered and reviewed under forum supervision.
   - The review must cover:
     - whether the system respects survival essentials;
-    - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource allocation and dependency stewardship — including [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support) where shared-infrastructure reliance is materially at issue;
+    - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource allocation and dependency stewardship — including [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support) where shared-infrastructure reliance is materially at issue;
     - safety;
     - participation; and
     - other constitutional floors.

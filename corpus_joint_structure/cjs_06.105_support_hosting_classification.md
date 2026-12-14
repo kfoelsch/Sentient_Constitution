@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream: [CJS-6.105 §9](#cjs-6105-9-boundary-between-support-roles-and-merits-decisions) (*Boundary between Support Roles and Merits Decisions*); [CJS-6.105 §10](#cjs-6105-10-institution-hosted-or-forum-adjacent-operations) (*Institution-Hosted or Forum-Adjacent Operations*); [CJS-6.105 §11](#cjs-6105-11-classification-alignment-for-supervised-scope) (*Classification Alignment for Supervised Scope*).
 - Read with:
@@ -54,14 +54,14 @@ This file is the joint-structure implementation home for **CJS-6.105 §9** (*Bou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*); **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination).
+- Read with: **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination).
 </details>
 
 <br>
 
 *In plain terms: sentients who monitor performance, give forensic help, or support investigations help the process — they do not decide who wins, unless a separate lawful document clearly says they may.*
 
-Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and **Adjudication and Dispute Resolution**. The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
+Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Adjudication and Dispute Resolution](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution). The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
 
 Institutions must publish what each role may do and what it may **not** decide — including who the role reports to, how often it reports, and how it connects to assurance work. Oversight and support roles must not quietly take over merits decisions assigned to a lawfully constituted forum family under **Chapter Sixteen**.
 
@@ -76,7 +76,7 @@ See **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*), **C
 
 When an institution hosts, funds, administers, or technically runs forum infrastructure, it must make forum independence and contestability work in practice — including budget, staffing, records, security, procurement, clerking, digital systems, and personnel systems. Independence on paper is not enough.
 
-Assess those arrangements for the particular act under [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines). Shared infrastructure alone does not establish a Material Control Line; practical power over the verification, evidence, credentials, funding, removal, or record does. If the holder is absent or conflicted, use the published substitute or independent route under [Chapter Six §5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and [§6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), preserving evidence and logging the handoff. Hosting does not let the institution fill a missing independent seat with an interested operator.
+Assess those arrangements for the particular act under [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines). Shared infrastructure alone does not establish a [Material Control Line](../subcore_03.070_band_accountability_2.md#material-control-line); practical power over the verification, evidence, credentials, funding, removal, or record does. If the holder is absent or conflicted, use the published substitute or independent route under [Chapter Six §5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), preserving evidence and logging the handoff. Hosting does not let the institution fill a missing independent seat with an interested operator.
 
 ## CJS-6.105 §11: Classification Alignment for Supervised Scope
 

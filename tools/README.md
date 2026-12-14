@@ -84,7 +84,7 @@ Chapter Three and CJS-3.105, CJS-3.110, CJS-3.115, CJS-3.120, CJS-3.125, CJS-3.1
 
 `alignment_audit.py` is the operator entry point for a structural alignment pass across principles, Chapter Three **Def.*** entries, CJS-3.105, CJS-3.110, CJS-3.115, CJS-3.120, CJS-3.125, CJS-3.130, and CJS-3.135 **oDef** clusters, and Chapter Four Articles. It writes `alignment_audit_index_<date>.md` plus the three per-layer report / CSV / JSON families under `evidence/<date>/`. Semantic adequacy stays a manual-review item; the full pass is advisory and is not in `make regression`.
 
-`reference_audit.py` builds the **canonical Chapter Four map** from merged `### Article …:` headings in `core_06.0*_rights_part_*.md` (falling back across part files as needed). If a citation fails the audit, fix the citing file or the heading—not the audit script.
+`reference_audit.py` builds the **canonical Chapter Four map** from merged `### Article …:` headings in `core_04.0*_rights_part_*.md` (falling back across part files as needed). If a citation fails the audit, fix the citing file or the heading—not the audit script.
 
 `data_type_description_audit.py` (DATA-TYPE-DESCRIPTION-01; `make data-type-description-audit`) scans the binding corpus for retired Type H/I titles and known ambiguous pre-migration mappings of personal data. It also compares recognized exhaustive type-count phrases and immediately following bullet inventories against the Type headings in Subcore 4-A; marked Mermaid `TypeGrid` diagrams in the binding corpus and guides are also checked for every canonical type and named Public/Private subtype. Partial or unmarked lists and diagrams still require contextual review. Its tests cover the old and current descriptions. It is a targeted text check, not a general semantic consistency check; review other type claims when meanings change.
 
@@ -134,7 +134,7 @@ Machine-checkable editorial rules: [tools/architecture/rule_registry.json](archi
 
 One-off structural rewrite and migration helpers (Chapter Three cluster inserts, Chapter Four renumbering, corpus splits, O/M/A/C widget attachment, doc_architecture slim-down, etc.) were moved to `archive/tools_retired/` on **2026-06-17** and removed from the tree on **2026-09-24**; recover them from git history (`git log --all -- archive/tools_retired`) if needed. **Do not run** them against the current tree unless you are deliberately replaying history; they can desync the corpus.
 
-For **current** article numbers and titles, use `make reference-audit` or read Chapter Four in `core_06.0*_rights_part_*.md`.
+For **current** article numbers and titles, use `make reference-audit` or read Chapter Four in `core_04.0*_rights_part_*.md`.
 
 ## Mapped section migrations
 

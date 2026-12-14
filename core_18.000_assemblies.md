@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Eighteen**, *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), and the limits on every assembly (§9). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Eighteen**, *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
 >
 > - **Attached subcore file:** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
 >
@@ -25,7 +25,9 @@
   - [§6](#6-executives);
   - [§7](#7-community-referendums);
   - [§8](#8-emergencies);
-  - [§9](#9-limits-on-every-assembly).
+  - [§9](#9-limits-on-every-assembly);
+  - [§10](#10-members-pay);
+  - [§11](#11-foreign-affairs-treaties-and-diplomatic-service).
 - Attached subcore: [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*).
 - Downstream: [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
 </details>
@@ -51,8 +53,9 @@ Chapter Eighteen is the constitutional owner of **what an assembly of a polity d
 - executives (**section 6**);
 - community referendums (**section 7**);
 - emergencies (**section 8**);
-- the limits on every assembly (**section 9**); and
-- members' pay (**section 10**).
+- the limits on every assembly (**section 9**);
+- members' pay (**section 10**); and
+- foreign affairs, treaties, and diplomatic service (**section 11**).
 
 <a id="2-why-assemblies-exist"></a>
 ### 2. Why Assemblies Exist
@@ -119,11 +122,12 @@ Matters are divided between tiers by these rules:
 Every assembly decides by these rules:
 
 - **In public:** sessions and their papers are public, except narrow, time-limited operational secrets under section 8.
-- **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) is recorded in its Act Record.
+- **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act) is recorded in its Act Record.
 - **Majorities:** a general rule, a budget, and the choice or removal of an executive pass by a majority of members. These need two-thirds of members:
   - any act that limits a right;
   - any assent under [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption);
   - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
+  - ratification of a treaty or binding international agreement that touches rights, defense, or long-term binding commitments under section 11;
   - a change to the election method or the draw rules, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
@@ -266,6 +270,55 @@ A member who holds the polity's debt could favor creditors over everyone else: h
 - **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.7 (*What the Brake Never Does*).
 - **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §7.6 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
 - **Ordinary lives:** the outcome part rewards members only when median income holds up.
+
+<a id="11-foreign-affairs-treaties-and-diplomatic-service"></a>
+### 11. Foreign Affairs, Treaties, and Diplomatic Service
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§4 Dividing Work Between Tiers](#4-dividing-work-between-tiers); [§5 How Assemblies Decide](#5-how-assemblies-decide); [§6 Executives](#6-executives).
+- Downstream: [Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) (*Public Consular and Treaty Office*).
+- Read with: [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (*Expansion, Supremacy, and External Legal Orders*); [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+
+</details>
+
+<br>
+
+*In plain terms: foreign policy and diplomatic negotiation stay with the national executive and national assembly, so the polity speaks with one accountable voice. Ambassadors and diplomats are chosen on competence rather than donations, no treaty can be kept secret, every binding agreement is evaluated and ratified by the assembly, and consular protection plus the public treaty register are insulated from executive pressure through an independent office.*
+
+This section governs foreign affairs, treaties, and diplomatic representation for a polity adopter at the national tier under [§4 Dividing Work Between Tiers](#4-dividing-work-between-tiers):
+
+<a id="111-conduct-of-foreign-policy-and-diplomatic-service"></a>
+#### 11.1 Conduct of Foreign Policy and Diplomatic Service
+
+The national executive conducts foreign policy and diplomatic negotiations, subject to the rules and oversight of the national assembly under [§6 Executives](#6-executives):
+
+- **Accountable direction:** foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, which answers to the national assembly and may be removed by a vote of no confidence.
+- **Competency-gated diplomatic service:** ambassadors, envoys, and diplomatic staff are selected through published competency gates under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). Political donations, personal patronage, or factional loyalty never qualify a candidate or substitute for the competency gate.
+- **Influence and conflict disclosure:** diplomatic officials and negotiators are covered by:
+  - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
+  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
+  - the public register of [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+
+<a id="112-treaties-and-international-agreements"></a>
+#### 11.2 Treaties and International Agreements
+
+No treaty or binding international agreement binds the polity unless it meets all of the following:
+
+- **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) for independent review.
+- **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Three](core_23.000_expansion_supremacy.md#chapter-twenty-three-expansion-supremacy-and-external-legal-orders) (*Expansion, Supremacy, and External Legal Orders*).
+- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
+- **Public registration:** every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)).
+- **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
+
+<a id="113-consular-protection-abroad"></a>
+#### 11.3 Consular Protection Abroad
+
+A polity adopter owes covered sentients abroad neutral, non-discriminatory consular protection and travel or identity credentials:
+
+- **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
+- **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Three §5.3 Conflict Disclosure and Mitigation](core_23.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
 ---
 

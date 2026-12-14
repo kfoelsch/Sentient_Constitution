@@ -32,8 +32,8 @@
 - Read with:
   - the definitions this leg depends on, listed under **Depends on** below;
   - [*Materiality, Impact, Risk, and Proxy Integrity*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability) and [System Capture](subcore_03.075_band_continuity.md#system-capture); and
-  - [*Governance Architecture, Decentralization, and Concentration*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration), which reads this leg with how authority is organized.
+  - [Contestability](subcore_03.070_band_accountability.md#contestability) and [System Capture](subcore_03.075_band_continuity_3.md#system-capture); and
+  - [*Governance Architecture, Decentralization, and Concentration*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration), which reads this leg with how authority is organized.
 
 </details>
 
@@ -97,15 +97,15 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
 - **What it is**
   - **Oversight** is the Tetrad leg that watches systems, checks them, and keeps them within bounds.
   - **In scope:**
-    - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support constitutionally aligned [Governance](subcore_03.070_band_accountability.md#governance);
-    - **who does it:** stewards acting under [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent reviewers, and institutions, with the work shared among several of them wherever that is workable;
+    - **what oversight does:** watch, check, verify, and constrain how systems behave, to catch and fix non-compliance and to support constitutionally aligned [Governance](subcore_03.070_band_accountability_2.md#governance);
+    - **who does it:** stewards acting under [Stewardship](subcore_03.075_band_continuity_4.md#stewardship), [Stakeholders](subcore_03.090_band_participation.md#stakeholder), independent reviewers, and institutions, with the work shared among several of them wherever that is workable;
     - **what it needs:**
       - [Auditability](subcore_03.085_band_oversight.md#auditability) and related audit mechanisms under **Article XVIII** (*Audit, Transparency, and Independent Verification*);
-      - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one especially large, high-stakes audit under that requirement, not the only one; and
-    - **how much is required:** scales with the overseen system's or institution's [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk).
+      - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large, high-stakes audit under that requirement, not the only one; and
+    - **how much is required:** scales with the overseen system's or institution's [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk).
   - **Depends on:** oversight works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) maps them all:
-    - **what sets how much oversight is needed:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity.md#dependency), and [Risk](subcore_03.075_band_continuity.md#risk); and
-    - **what makes oversight possible:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability.md#independence).
+    - **what sets how much oversight is needed:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk); and
+    - **what makes oversight possible:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability_2.md#independence).
   - **Out of scope:** this entry leaves two things to other texts:
     - what each Oversight definition covers and how it is measured, which that definition sets for itself; and
     - how oversight is carried out in practice, which the implementation files set.
@@ -122,7 +122,7 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
       - oversight rests on labels or ceremonies that do not actually change the governed behavior;
     - **oversight cannot change anything:** reviewers can find a problem but have no way to make it change outcomes;
     - **the system checks itself:** the system being overseen, or those who run it, alone control its oversight; or
-    - **one audit stands in for all:** [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is treated as the only audit the system needs.
+    - **one audit stands in for all:** [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is treated as the only audit the system needs.
 
 ---
 
@@ -165,7 +165,7 @@ Subcore 3-G is the home of the Oversight measurement family. [Preamble §2 Measu
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
-| Visibility and verification | Can independent reviewers see enough, and check it, to find problems and change outcomes? | Tests the [Primary failure](#oversight-constitutional-c) of this leg through [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability.md#independence) |
+| Visibility and verification | Can independent reviewers see enough, and check it, to find problems and change outcomes? | Tests the [Primary failure](#oversight-constitutional-c) of this leg through [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability_2.md#independence) |
 | Truth and epistemic integrity | Are claims, records, and disclosures honest enough for safe decisions? | Protects informed participation, remedy, and correction |
 | Trustworthiness | Is reliance justified, or is trust being degraded? | Protects sentients from false confidence and misleading reliance |
 
@@ -173,7 +173,7 @@ The detailed how-to-measure rules live on each definition:
 
 - **Visibility and verification:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability);
 - **Truth:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
-- **Reliance:** [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).
+- **Reliance:** [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
 
 Binding reliability, audit, or review requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 

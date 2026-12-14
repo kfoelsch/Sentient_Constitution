@@ -8,12 +8,14 @@ This page is the non-operative navigation home for the Joint Structure layer. Th
 
 **Scope:**
 
-- How the systems, institutions, and forum layers fit together when more than one applies to the same facts
-- How shared contracts set authority, readability, identifiers, and “who owns this topic”
-- How topic routing and mandatory read-with order work across implementation files
-- How joint obligations and interlocks must be satisfied together — not restated as domain doctrine
-- Shared operational definitions (**oDef**) across the operational cluster chapters
-- Interface and drafting homes for shared work across layers
+- **How the layers fit together:**
+  - How the systems, institutions, and forum layers fit together when more than one applies to the same facts
+  - How shared contracts set authority, readability, identifiers, and “who owns this topic”
+  - How topic routing and mandatory read-with order work across implementation files
+- **Joint duties, shared terms, and drafting:**
+  - How joint obligations and interlocks must be satisfied together — not restated as domain doctrine
+  - Shared operational definitions (**oDef**) across the operational cluster chapters
+  - Interface and drafting homes for shared work across layers
 
 The operational cluster chapters are **CJS-3.105** (*operational cluster library*), **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*), **CJS-3.115 §3** (*Audit process home*), **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*), **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*), **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*), and **CJS-3.135 §22** (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*). The [CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) explains the shared audit process.
 
@@ -34,11 +36,14 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
 
 **Siblings:**
 
-- Core [README](README.md) — constitutional reading order before joint-structure detail
-- [Systems and Data](corpus_systems.md) — start here for typing, classification, and system protocols
-- [Institutions](corpus_institutions.md) — start here for body formation, oversight, and institutional remedy
-- [Forums](corpus_forum.md) — start here for panels, routing, appeals, and hearing operations
-- [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject; this router table is integrator/maintainer detail.
+- **Core:**
+  - Core [README](README.md) — constitutional reading order before joint-structure detail
+- **Other corpora:**
+  - [Systems and Data](corpus_systems.md) — start here for typing, classification, and system protocols
+  - [Institutions](corpus_institutions.md) — start here for body formation, oversight, and institutional remedy
+  - [Forums](corpus_forum.md) — start here for panels, routing, appeals, and hearing operations
+- **Topic entry:**
+  - [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject; this router table is integrator/maintainer detail.
 
 **Binding:** When an adopter incorporates this layer under [Chapter Twenty-Four](core_24.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 

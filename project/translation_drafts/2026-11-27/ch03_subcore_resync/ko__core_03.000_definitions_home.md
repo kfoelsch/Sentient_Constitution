@@ -375,7 +375,7 @@ Draft provenance
 - [집단 책무 실패](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
 - [집단 해 경계](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
 - [집단 조직](../../../../subcore_03.090_band_participation.md#collective-organization)
-- [전투원 / 비전투원 구분](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [전투원 / 비전투원 구분](../../../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
 - [역량 문턱](../../../../subcore_03.070_band_accountability.md#competency-bar)
 - [역량 허가](../../../../subcore_03.070_band_accountability.md#competency-clearance)

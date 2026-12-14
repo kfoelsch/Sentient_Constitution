@@ -140,8 +140,8 @@ Systems change after they are certified: new versions ship, owners change, and r
     - [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*evaluation outputs reflected on the System Certification Record*);
   - **Record rules:**
     - [Subcores 3-A to 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (*definition, burden, traceability, and verification substrate*);
-    - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) (*Chapter Three meaning*);
-    - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) (*Chapter Three meaning*);
+    - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
     - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity) (*the reliability rule this section applies to the System Certification Record*);
   - **Act records and oversight:**
     - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
@@ -169,7 +169,7 @@ Systems change after they are certified: new versions ship, owners change, and r
 
 This section is **Phase V, Record**, after [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (**Phase IV, Decide**). The System Certification Record is opened for forum review in Phase III and completed here with the outcome.
 
-A **System Certification Record** is bounded, reviewable, scope-bound, time-bound, and contestable, as the Chapter Three meaning in [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) says. In overview, it is about one particular (the full minimum contents are in [§3.1 Minimum Record Contents](#31-minimum-record-contents)):
+A **System Certification Record** is bounded, reviewable, scope-bound, time-bound, and contestable, as the Chapter Three meaning in [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) says. In overview, it is about one particular (the full minimum contents are in [§3.1 Minimum Record Contents](#31-minimum-record-contents)):
 
 - **The system and decision:**
   - **system, and the decision about it:**
@@ -203,7 +203,7 @@ It also records:
 The System Certification Record must also meet [Record Integrity](subcore_03.070_band_accountability.md#record-integrity). For this System Certification Record:
 
 - **Custody:**
-  - **Who keeps it:** the [Record Seat](subcore_03.070_band_accountability.md#record-seat) opens, enters, amends, preserves, and publishes it ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)).
+  - **Who keeps it:** the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) opens, enters, amends, preserves, and publishes it ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)).
     - **Others may ask, not change:** the operator, steward, or proponent may submit evidence and ask for a change, but may not enter or change the System Certification Record.
     - **Requests are logged:** each request is logged, whether or not it is acted on.
   - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters the outcome under [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and the operating plan under [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan) and publishes it. While it is open, each amendment is a new Record Version that shows what changed.
@@ -224,7 +224,7 @@ The System Certification Record must also meet [Record Integrity](subcore_03.070
 
 #### 3.1 Minimum Record Contents
 
-Certifying a system is a materially binding act. So the System Certification Record has to meet the rules for a [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) and for [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and then add to them. It can hold those items itself, or link to them under those rules: each link must show who made it, and its version history must stay intact. It does not need a second, parallel record.
+Certifying a system is a materially binding act. So the System Certification Record has to meet the rules for a [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) and for [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and then add to them. It can hold those items itself, or link to them under those rules: each link must show who made it, and its version history must stay intact. It does not need a second, parallel record.
 
 What the System Certification Record must contain is set out in full in [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_system_certification_record_contents.md#3-minimum-contents-of-the-system-certification-record): system identity and scope, classification and whole-system findings, the System Data Types Record, Rights-Floor and domain findings, technical evidence and review findings, supervision, independence, and challenge paths, concerns, cause, and remediation readiness, outcome and reliance limits, and the operating plan. The opening of [§3 System Certification Record](#3-system-certification-record) gives each in overview, and [§3.1.10 Completeness](#3110-completeness) says when a System Certification Record counts as incomplete.
 
@@ -314,7 +314,7 @@ This section applies [Transparency](subcore_03.085_band_oversight.md#transparenc
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
     - [Subcore 3-B §3](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and
     - [Subcore 3-B §4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (*definition integrity and evasion*);
-    - [System Charter](subcore_03.075_band_continuity.md#system-charter) (*System Charter–behavior mismatch and overdue review*).
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) (*System Charter–behavior mismatch and overdue review*).
 - Downstream:
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*reopened forum supervision*);
@@ -383,7 +383,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
   - **Change in the system or its context:**
     - a material change in the system, its use, or its operating context;
     - dependency growth, including growing reliance on the system and growing extraction from shared foundations, and including concentration past a threshold an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (the step-up does not wait for a threshold: [Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
-    - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
+    - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support).
   - **Something observed or reported:**
     - **Non-compliance and concealment:**
       - verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation));
@@ -401,7 +401,7 @@ Review reopens under Chapter Sixteen and incorporated system implementation duti
     - data-type or handling misalignment, or an overdue or skipped scheduled data-type re-evaluation, under **[Subcore 4-A §8 Cross-Domain Governance Principles](subcore_04.070_data_types.md#8-cross-domain-governance-principles)**, specifically its [Subcore 4-A §8.1 reclassification and lifecycle governance](subcore_04.070_data_types.md#81-reclassification-and-lifecycle-governance);
     - classification misalignment.
   - **System Charter and operator governance:**
-    - a [System Charter](subcore_03.075_band_continuity.md#system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
+    - a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
     - a governance violation of an Institution whose [portfolio](subcore_03.075_band_continuity.md#portfolio) includes the System (a determination that its governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or a cause finding that places another System's misalignment in the Institution), as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it. Only a material one reopens.
 - **Evaluation:**
   - **Evaluation misalignment:** misalignment or a defect reflected on the System Certification Record under any evaluation that applied, from [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations). That includes risk-evaluation or risk-disclosure defects under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors).
@@ -643,7 +643,7 @@ Direct access to a forum path remains available when delay would materially enda
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - **Verified inputs:**
-    - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing).
+    - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing).
 - Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
 - Read with: **Article III-A** (*survival-essential access where certification gates delivery*).
 - Subsections:
@@ -668,7 +668,7 @@ This section is sub-phase **VIb** of Phase VI (Operate), after [§4 Recertificat
 
 #### 6.1 What a System Certification Record Can Pass on to Standing
 
-Only the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) can pass facts on to standing, and which side they land on follows the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Nothing counts until it clears the verified-input gate, set out in [§6.3 Verified-Input Gate](#63-verified-input-gate) below:
+Only the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) can pass facts on to standing, and which side they land on follows the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Nothing counts until it clears the verified-input gate, set out in [§6.3 Verified-Input Gate](#63-verified-input-gate) below:
 
 - A System Certification Record showing that a system really lines up with the Rights Floor can supply verified **Flourishing**-side input.
 - A System Certification Record documenting that a system was misclassified, hid defects, or ran in ways that defeat the Rights Floor can supply verified **Accountability**-side input.
@@ -679,7 +679,7 @@ Only the [System Certification Record](subcore_03.075_band_continuity.md#system-
   - The bridge carries facts from the System Certification Record and nothing else.
 - **Other operations:**
   - An operation that passes any other information on to the standing process is not covered by this bridge or by the certified system's record.
-  - Such an operation is its own [System](subcore_03.075_band_continuity.md#system), because a System is identified by what it actually does and not by the label or the certification next to it.
+  - Such an operation is its own [System](subcore_03.075_band_continuity_3.md#system), because a System is identified by what it actually does and not by the label or the certification next to it.
   - It is evaluated, classified, and certified as a System on its own.
   - What it passes on still has to clear the verified-input gate in [§6.3 Verified-Input Gate](#63-verified-input-gate).
 

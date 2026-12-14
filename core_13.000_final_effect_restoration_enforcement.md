@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Seventeen §3); and [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Eighteen §§3–4). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); and [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4). Each chapter numbers its own sections.
 >
 > - **Constitutional owner (joint with Chapters Ten – Twelve):** the single statement of effect at the end of Question 3, and the conditions for restoring it and for making it enforceable. Chapter Thirteen takes the contribution outcomes of Chapter Eleven and the violation outcomes of Chapter Twelve as given; a lock controls.
-> - **Anti-relocation rule:** Chapter Nineteen does not restate Chapter Seventeen contribution rules or Chapter Eighteen remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> - **Anti-relocation rule:** Chapter Thirteen does not restate Chapter Eleven contribution rules or Chapter Twelve remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 </details>
 
@@ -202,7 +202,7 @@ This subsection sets out what is public, what stays private, and how a public no
 
 - **Sentients harmed and others protected:** The notice does not identify the sentient harmed, or any protected reporter or witness, unless that sentient chooses to be identified.
   - The choice must be informed and free of pressure from the subject, the forum, or any party, and it may be withdrawn for later publication.
-  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard).
+  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard).
   - A sentient who chooses to be identified is named as the sentient harmed.
 - **Developing sentients:** A violation finding against a developing sentient is not published. The notice for the adult, institution, or system responsible is.
 
@@ -275,7 +275,7 @@ Restoration is not automatic forgiveness, record erasure, or contribution offset
 A lock is permanent only where the forum that sets it records, in the lock record and on the verified violation findings, one of two permanent-lock grounds:
 
 - **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, with a finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
-- **Unremedied Irreversible Harm:** verified [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
+- **Unremedied Irreversible Harm:** verified [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
 
 - **Which locks can be permanent:**
   - Only the Dissolution Reformation Lock is defined here as able to be permanent.

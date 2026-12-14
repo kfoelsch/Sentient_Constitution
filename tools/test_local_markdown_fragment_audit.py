@@ -128,7 +128,7 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
         """HTML-ANCHOR-LINK-01: the editor preview only follows heading anchors."""
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "subcore_03.075_band_continuity.md").write_text(
+            (root / "subcore_03.075_band_continuity_2.md").write_text(
                 '<a id="safety-constraint"></a>\n\n'
                 "##### Safety (Constitutional Constraint)\n\n"
                 '<a id="safety-constraint-a"></a>\n'
@@ -137,9 +137,9 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-L — flagged](subcore_03.075_band_continuity.md#safety-constraint)\n"
-                "[Subcore 3-L — heading](subcore_03.075_band_continuity.md#safety-constitutional-constraint)\n"
-                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity.md#safety-constraint-a)\n",
+                "[Subcore 3-L — flagged](subcore_03.075_band_continuity_2.md#safety-constraint)\n"
+                "[Subcore 3-L — heading](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)\n"
+                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity_2.md#safety-constraint-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)

@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with: [CJS-3.105 §1](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) (*Library: Constitutional Compass and Cluster Map*) constitutional compass.
 </details>
@@ -52,17 +52,21 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
-  - **CI-4.215** (*Resource stewardship and incentive integrity*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
-- Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+  - **Joint Structure:**
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
+  - **Other corpora:**
+    - **CI-4.215** (*Resource stewardship and incentive integrity*).
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
+  - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -73,8 +77,8 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
 - [Feasibility](../subcore_03.070_band_accountability.md#feasibility) · [O](../subcore_03.070_band_accountability.md#feasibility) · [M](../subcore_03.070_band_accountability.md#feasibility-a) · [A](../subcore_03.070_band_accountability.md#feasibility-a) · [C](../subcore_03.070_band_accountability.md#feasibility-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability.md#governance) · [O](../subcore_03.070_band_accountability.md#governance) · [M](../subcore_03.070_band_accountability.md#governance-a) · [A](../subcore_03.070_band_accountability.md#governance-a) · [C](../subcore_03.070_band_accountability.md#governance-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
+- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
 - [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
@@ -100,7 +104,7 @@ dependency integrity and disclosure terms
     **Primary assessment:** Reviewers must look at the full dependency picture, not isolated pieces that make the system look safer than it is.
 <a id="dependency-integrity-and-disclosure-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it claims its dependencies are under control while leaving out, contradicting, or ignoring an important dependency.
+  - **Primary failure:** A system fails if it claims its dependencies are under control while leaving out, contradicting, or ignoring an important dependency.
 
 <a id="care-respite-and-support-dependency-adequacy"></a>
 Care, respite, and support-dependency adequacy
@@ -117,7 +121,7 @@ Care, respite, and support-dependency adequacy
     **Primary assessment:** Evaluation must compare funding, staffing, scheduling, accessibility, household or platform dependence, market intermediaries, care-recipient safety, carer exploitation risk, and continuity of support together. Reviewers must verify that dependency concentration, reproductive or embodiment-related labor, and maintenance burdens are visible enough for governance, fiscal, labor, and service-routing decisions, while institutional program design remains with the applicable **CI** owner section.
 <a id="care-respite-and-support-dependency-adequacy-c"></a>
 - **What must hold**
-  - **Primary failure:** A service pathway if it claims continuity or access while hiding material care labor, making crisis support practically unavailable, treating reproductive or maintenance labor as an invisible default obligation, or using eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
+  - **Primary failure:** A service pathway fails if it claims continuity or access while hiding material care labor, making crisis support practically unavailable, treating reproductive or maintenance labor as an invisible default obligation, or using eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
 
 <a id="criticality-and-impact-classification"></a>
 Criticality and impact classification
@@ -185,7 +189,7 @@ Hidden, indirect, and externalized risk controls
     **Primary assessment:** Reviewers must follow indirect dependencies when they can materially affect sentients, communities, institutions, the environment, or other systems.
 <a id="hidden-indirect-and-externalized-risk-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A system if it pushes dependency risk onto others without clear disclosure, justification, mitigation, and where appropriate compensation or remedy pathways.
+  - **Primary failure:** A system fails if it pushes dependency risk onto others without clear disclosure, justification, mitigation, and where appropriate compensation or remedy pathways.
 
 <a id="monitoring-cadence-map-adequacy-and-anti-evasion-structure"></a>
 Monitoring cadence, map adequacy, and anti-evasion structure
@@ -219,7 +223,7 @@ Proportional application
     **Primary assessment:** Reviewers must make sure simplified controls for lower-risk systems do not hide a real material exposure.
 <a id="proportional-application-c"></a>
 - **What must hold**
-  - **Primary failure:** A simplified dependency process if important risks still exist but are not disclosed, monitored, or addressed.
+  - **Primary failure:** A simplified dependency process fails if important risks still exist but are not disclosed, monitored, or addressed.
 
 <a id="resource-and-continuity-dependency-adequacy"></a>
 Resource and continuity dependency adequacy
@@ -262,20 +266,25 @@ Substitutability, exit constraints, and mitigation duties
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*).
-- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)
-- Read with: [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
-- Read with: [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
-- Read with: [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
-- Read with: [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
-- Read with: [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
-- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
-- Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
+    - [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
+    - [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+    - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
+  - **Joint Structure:**
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+  - **Other corpora:**
+    - **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*).
+    - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)
+    - [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
+    - [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
+  - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -286,7 +295,7 @@ Substitutability, exit constraints, and mitigation duties
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
 - [Feasibility](../subcore_03.070_band_accountability.md#feasibility) · [O](../subcore_03.070_band_accountability.md#feasibility) · [M](../subcore_03.070_band_accountability.md#feasibility-a) · [A](../subcore_03.070_band_accountability.md#feasibility-a) · [C](../subcore_03.070_band_accountability.md#feasibility-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Necessity](../subcore_03.070_band_accountability.md#necessity) · [O](../subcore_03.070_band_accountability.md#necessity) · [M](../subcore_03.070_band_accountability.md#necessity-a) · [A](../subcore_03.070_band_accountability.md#necessity-a) · [C](../subcore_03.070_band_accountability.md#necessity-c)
 - [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
 
@@ -385,7 +394,7 @@ Commitment, renewal, and charge-exit integrity
     **Primary assessment:** Evaluation must compare commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 <a id="commitment-renewal-and-charge-exit-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A charge pathway if it relies on obscured defaults, preselected paid options, trial conversion without informed commitment, renewal notice that hides amount or timing, continued charges after valid exit except for a previously disclosed lawful notice period, bundled structures whose primary effect is to block proportionate exit, or post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
+  - **Primary failure:** A charge pathway fails if it relies on obscured defaults, preselected paid options, trial conversion without informed commitment, renewal notice that hides amount or timing, continued charges after valid exit except for a previously disclosed lawful notice period, bundled structures whose primary effect is to block proportionate exit, or post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
 
 <a id="continuity-preserving-handoff-safeguards"></a>
 Continuity-preserving handoff safeguards
@@ -436,7 +445,7 @@ Digital self-service pathway integrity
     **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A self-service pathway if it substitutes choice architecture for informed consent; makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception; requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis; hides exit behind unrelated tasks; mislabels continued obligations or charges; uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or denies substantive accessibility parity for exit and obligation management. Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
+  - **Primary failure:** A self-service pathway fails if it substitutes choice architecture for informed consent; makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception; requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis; hides exit behind unrelated tasks; mislabels continued obligations or charges; uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or denies substantive accessibility parity for exit and obligation management. Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
 
 <a id="exit-feasibility-disclosure-and-dependency-transparency"></a>
 Exit-feasibility disclosure and dependency transparency
@@ -470,7 +479,7 @@ High-vulnerability personal-service pathway integrity
     **Primary assessment:** Evaluation must compare labor, safety, contract, consumer, platform, payment, licensing, housing, data, reputation, reporting, dispute, and Adoption Transition pathways together. Reviewers must verify that heightened controls rest on documented risk rather than stigma, moral disapproval, stereotype, blanket exclusion, or functional prohibition through fines, zoning, licensing, platform visibility, payment denial, housing exclusion, or data practices; that fraud, coercion, consent defects, exploitation, harassment, privacy injury, and unfair terms remain enforceable through accessible routes; and that intermediaries or financial plumbing do not use generic risk categories to suppress lawful activity without proportionate justification.
 <a id="high-vulnerability-personal-service-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A personal-service pathway if it makes lawful participation functionally unavailable through fines, fees, zoning, licensing, platform visibility, payment denial, housing exclusion, data practices, or reporting design whose primary practical effect is prohibition or harassment without a lawful risk predicate; if decriminalization or non-penal treatment is used to deprioritize exploitation response; or if Adoption Transition rules preserve obsolete penalties, records, or training norms after the governing rule has changed.
+  - **Primary failure:** A personal-service pathway fails if it makes lawful participation functionally unavailable through fines, fees, zoning, licensing, platform visibility, payment denial, housing exclusion, data practices, or reporting design whose primary practical effect is prohibition or harassment without a lawful risk predicate; if decriminalization or non-penal treatment is used to deprioritize exploitation response; or if Adoption Transition rules preserve obsolete penalties, records, or training norms after the governing rule has changed.
 
 <a id="innovation-reward-boundary-and-anti-enclosure-controls"></a>
 Innovation reward boundary and anti-enclosure controls
@@ -495,9 +504,12 @@ Innovation-reward duration and reclassification controls
 *In plain terms: copyright-like claims over fixed expressive works carry an outer exclusivity term capped at the lesser of 100 years from publication or 70 years after the creator's death, and claims over inventions and other functional works use a disclosure-based two-phase term with LEQU-based open-licensing fees.*
 
 - **What it is**
-  - **In scope:** Copyright-like claims over fixed expressive works follow the outer exclusivity term of [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*). Publication means the creator's or lawful right-holder's intentional release to the public, commercial market, or a materially open audience; private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Published works carry an outer exclusivity term of no more than the lesser of `publication+100` years or `creator's death+70` years (capped at `publication+100` where no natural-life death applies). Non-commercial drafts or unpublished expressive works that have made an initial non-confidential public appearance carry an exclusivity term of no more than the lesser of `initial appearance+100` years or `creator's death+70` years, and if later published, the exclusivity term is capped by the earliest of `initial appearance+100`, `publication+100`, or `creator's death+70`.
+  - **In scope:** Exclusivity terms for innovation-reward claims, and their review as a claim's dependency profile changes. The terms are set in the core, and this entry does not restate them:
+    - expressive works, including what counts as publication and initial appearance: [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+    - inventions, processes, and other functional works, with their exclusive and open-licensing phases: [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); and
+    - fees in the open-licensing phase: [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 
-    Claims over inventions, processes, and other functional works should use an exclusivity term with `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years ([Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). During the open-licensing phase, use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% (unless the inventor voluntarily chooses a lower fee or waives it) without reducing total reward as use widens ([Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.
+    Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in innovation-reward duration and reclassification.
 <a id="innovation-reward-duration-and-reclassification-controls-a"></a>
 - **How to measure and assess**
@@ -617,17 +629,21 @@ Right-to-exit pathway integrity
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
-  - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
-- Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Oversight, accountability and continuity:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
+  - **Support roles:**
+    - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+  - **Other corpora:**
+    - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
+  - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -636,11 +652,11 @@ Right-to-exit pathway integrity
 
 - [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
 - [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
 - [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 
 </details>
 
@@ -665,7 +681,7 @@ data-retention and lifecycle-integrity terms
     **Primary assessment:** Reviewers must assess purpose, S1 data type or types, duration, detail, access, deletion or de-identification, reclassification, disclosure, and audit needs together.
 <a id="data-retention-and-lifecycle-integrity-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A retention-integrity claim if those lifecycle elements cannot be reviewed together, if an important element has not been fully evaluated or is unusable, or if one element defeats another.
+  - **Primary failure:** A retention-integrity claim fails if those lifecycle elements cannot be reviewed together, if an important element has not been fully evaluated or is unusable, or if one element defeats another.
 
 <a id="accountability-preserving-record-minimum"></a>
 Accountability-preserving record minimum
@@ -733,7 +749,7 @@ Handoff continuity and authority-transfer lifecycle integrity
     **Primary assessment:** Reviewers must verify authority custody, review authority, evidence custody, interim scope, sunset and reauthorization records, unresolved-risk explanations, rollback or recovery options, and whether the handoff prevents governance vacuum, unmanaged authority transfer, or anti-constitutional lock-in.
 <a id="handoff-continuity-and-authority-transfer-lifecycle-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A handoff lifecycle if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
+  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
 
 <a id="justification-and-bounded-retention-minimum"></a>
 Justification and bounded-retention minimum
@@ -844,18 +860,19 @@ Transparency disclosures and stakeholder legibility
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*) and
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and
-  - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
-- Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Joint Structure:**
+    - **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*) and **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
+  - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -863,12 +880,12 @@ Transparency disclosures and stakeholder legibility
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Material Risk](../subcore_03.085_band_oversight.md#material-risk) · [O](../subcore_03.085_band_oversight.md#material-risk) · [M](../subcore_03.085_band_oversight.md#material-risk-a) · [A](../subcore_03.085_band_oversight.md#material-risk-a) · [C](../subcore_03.085_band_oversight.md#material-risk-c)
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
 - [Corpus](../subcore_03.080_band_integrative.md#corpus) · [O](../subcore_03.080_band_integrative.md#corpus) · [M](../subcore_03.080_band_integrative.md#corpus-a) · [A](../subcore_03.080_band_integrative.md#corpus-a) · [C](../subcore_03.080_band_integrative.md#corpus-c)
-- [System](../subcore_03.075_band_continuity.md#system) · [O](../subcore_03.075_band_continuity.md#system) · [M](../subcore_03.075_band_continuity.md#system-definition-a) · [A](../subcore_03.075_band_continuity.md#system-definition-a) · [C](../subcore_03.075_band_continuity.md#system-definition-c)
+- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
 
 </details>
 
@@ -1072,30 +1089,36 @@ Signaling integrity and anti-silent-failure controls
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XIX](../core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
-- Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article XIX](../core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
+  - **Oversight and continuity:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+    - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+  - **Continuity:**
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
+  - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Irreversible Harm](../subcore_03.070_band_accountability.md#irreversible-harm) · [O](../subcore_03.070_band_accountability.md#irreversible-harm) · [M](../subcore_03.070_band_accountability.md#irreversible-harm-a) · [A](../subcore_03.070_band_accountability.md#irreversible-harm-a) · [C](../subcore_03.070_band_accountability.md#irreversible-harm-c)
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Irreversible Harm](../subcore_03.070_band_accountability_3.md#irreversible-harm) · [O](../subcore_03.070_band_accountability_3.md#irreversible-harm) · [M](../subcore_03.070_band_accountability_3.md#irreversible-harm-a) · [A](../subcore_03.070_band_accountability_3.md#irreversible-harm-a) · [C](../subcore_03.070_band_accountability_3.md#irreversible-harm-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [System](../subcore_03.075_band_continuity.md#system) · [O](../subcore_03.075_band_continuity.md#system) · [M](../subcore_03.075_band_continuity.md#system-definition-a) · [A](../subcore_03.075_band_continuity.md#system-definition-a) · [C](../subcore_03.075_band_continuity.md#system-definition-c)
+- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
 
 </details>
 
@@ -1120,7 +1143,7 @@ reversibility and containment terms
     **Primary assessment:** Reviewers must assess rollback, containment, restoration, records, dependencies, and verification as one working chain.
 <a id="reversibility-and-containment-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A reversibility or containment claim if an important part of that chain is missing, unusable, or inconsistent with another part.
+  - **Primary failure:** A reversibility or containment claim fails if an important part of that chain is missing, unusable, or inconsistent with another part.
 
 <a id="compensatory-restoration-and-limitation-disclosure"></a>
 Compensatory restoration and limitation disclosure
@@ -1197,31 +1220,37 @@ Rollback and containment capability
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
-- Read with: **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
-- Read with: **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) — Evolution, Revalidation, and Non-Entrenchment
-- Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) for distributed authority and participation legitimacy
-- Read with: **CJS-3.125 §12 — Burden of Justification and Constraint**
-- Read with: **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVII](../core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
-- Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - **Constitution:**
+    - [Article XVII](../core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
+  - **Oversight, participation and accountability:**
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) — Evolution, Revalidation, and Non-Entrenchment
+    - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) for distributed authority and participation legitimacy
+  - **Accountability and continuity:**
+    - **CJS-3.125 §12 — Burden of Justification and Constraint**
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
+  - **Integrative:**
+    - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
+  - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Reversibility](../subcore_03.075_band_continuity.md#reversibility) · [O](../subcore_03.075_band_continuity.md#reversibility) · [M](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity.md#dependency) · [O](../subcore_03.075_band_continuity.md#dependency) · [M](../subcore_03.075_band_continuity.md#dependency-a) · [A](../subcore_03.075_band_continuity.md#dependency-a) · [C](../subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
 - [Good Faith](../subcore_03.070_band_accountability.md#good-faith) · [O](../subcore_03.070_band_accountability.md#good-faith) · [M](../subcore_03.070_band_accountability.md#good-faith-a) · [A](../subcore_03.070_band_accountability.md#good-faith-a) · [C](../subcore_03.070_band_accountability.md#good-faith-c)
-- [Governance](../subcore_03.070_band_accountability.md#governance) · [O](../subcore_03.070_band_accountability.md#governance) · [M](../subcore_03.070_band_accountability.md#governance-a) · [A](../subcore_03.070_band_accountability.md#governance-a) · [C](../subcore_03.070_band_accountability.md#governance-c)
+- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
 - [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
 
 </details>
@@ -1247,7 +1276,7 @@ adversarial robustness and abuse-resistance terms
     **Primary assessment:** Reviewers must assess threat modeling, controls, monitoring, response, testing, auditability, remediation, and governance updates as one working chain.
 <a id="adversarial-robustness-and-abuse-resistance-terms-c"></a>
 - **What must hold**
-  - **Primary failure:** A robustness or abuse-resistance claim if an important part of that chain is missing, stale, ineffective, or inconsistent with another part.
+  - **Primary failure:** A robustness or abuse-resistance claim fails if an important part of that chain is missing, stale, ineffective, or inconsistent with another part.
 
 <a id="adversarial-robustness-minimum"></a>
 Adversarial robustness minimum

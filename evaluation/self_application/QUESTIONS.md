@@ -99,7 +99,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Does it keep shared doors contestable — markets, platforms, infrastructure, credentials — rather than letting a winner take the only door?
 
-**Named homes (start here):** [Market Structure](../../subcore_03.070_band_accountability.md#market-structure); [Chapter Two §11](../../core_02.010_values_principles_continuity_aim.md#11-market-structure).
+**Named homes (start here):** [Market Structure](../../subcore_03.070_band_accountability_2.md#market-structure); [Chapter Two §11](../../core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
 ---
 
@@ -107,7 +107,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Do heavy users of shared foundations have to contribute back, rather than extracting without proportionate support?
 
-**Named homes (start here):** [Proportionate Cross-System Support](../../subcore_03.075_band_continuity.md#proportionate-cross-system-support); Continuity measurement family (dependency and resource flows).
+**Named homes (start here):** [Proportionate Cross-System Support](../../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support); Continuity measurement family (dependency and resource flows).
 
 ---
 

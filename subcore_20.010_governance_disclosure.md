@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Subcore 20-A is the constitutional owner of the **governance disclosure report**: the standard report every institution publishes on a fixed schedule, and the fields it must contain at minimum. How often an institution publishes, and in what format, stay in the institutions corpus.
+- Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
+- Read with: [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
+
+</details>
+
+<br>
 
 *In plain terms: every institution publishes the same kind of governance report, so anyone can compare one institution with another and with its own past reports.*
 
+Subcore 20-A is the constitutional owner of the **governance disclosure report**: the standard report every institution publishes on a fixed schedule, and the fields it must contain at minimum. How often an institution publishes, and in what format, stay in the institutions corpus.
+
 ### 2. Why Every Institution Reports the Same Way
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Read with: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
+
+</details>
+
+<br>
 
 *In plain terms: a report that each institution designs for itself tends to show what flatters it. A fixed list of contents makes the uncomfortable parts appear too.*
 
@@ -44,19 +62,31 @@ Governing power is legitimate only while those it affects can see how it is used
 <a id="3-governance-disclosure-report"></a>
 
 ### 3. Governance Disclosure Report
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
+- Read with: [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
+
+</details>
+
+<br>
 
 *In plain terms: every institution must publish a standard governance report on a fixed schedule — not a marketing brochure, but a checklist covering what it oversees, what went wrong, what it is fixing, who had conflicts, and what outside reviewers or supervisors found.*
 
 Each institution publishes a standard governance report on a fixed schedule. At minimum, the report contains:
 
-- institutional scope and class/stewardship-level coverage;
-- a summary of the institution's risk profile;
-- its declaration of material controls;
-- material incidents and their current status;
-- conflict and related-party disclosures;
-- remediation actions and whether each is complete;
-- the outcomes of external assurance; and
-- sanctions and supervisory actions.
+- **Scope and risk:**
+  - institutional scope and class/stewardship-level coverage;
+  - a summary of the institution's risk profile;
+  - its declaration of material controls;
+- **Incidents and conflicts:**
+  - material incidents and their current status;
+  - conflict and related-party disclosures;
+- **Fixes and outside findings:**
+  - remediation actions and whether each is complete;
+  - the outcomes of external assurance; and
+  - sanctions and supervisory actions.
 
 ---
 

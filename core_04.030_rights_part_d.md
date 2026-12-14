@@ -93,7 +93,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Survival:** Read with **Article III-A** (*Survival*) where system behavior sustains survival essentials.
-- **Read together:** [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
+- **Read together:** [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
 
 </details>
 
@@ -111,10 +111,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) · [O](subcore_03.075_band_continuity.md#trustworthiness) · [M](subcore_03.075_band_continuity.md#trustworthiness-a) · [A](subcore_03.075_band_continuity.md#trustworthiness-a) · [C](subcore_03.075_band_continuity.md#trustworthiness-c)
-- [Trust](subcore_03.075_band_continuity.md#trust) · [O](subcore_03.075_band_continuity.md#trust) · [M](subcore_03.075_band_continuity.md#trust-a) · [A](subcore_03.075_band_continuity.md#trust-a) · [C](subcore_03.075_band_continuity.md#trust-c)
-- [Wellbeing](subcore_03.075_band_continuity.md#wellbeing) · [O](subcore_03.075_band_continuity.md#wellbeing) · [M](subcore_03.075_band_continuity.md#wellbeing-a) · [A](subcore_03.075_band_continuity.md#wellbeing-a) · [C](subcore_03.075_band_continuity.md#wellbeing-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) · [O](subcore_03.075_band_continuity_4.md#trustworthiness) · [M](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [A](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [C](subcore_03.075_band_continuity_4.md#trustworthiness-c)
+- [Trust](subcore_03.075_band_continuity_4.md#trust) · [O](subcore_03.075_band_continuity_4.md#trust) · [M](subcore_03.075_band_continuity_4.md#trust-a) · [A](subcore_03.075_band_continuity_4.md#trust-a) · [C](subcore_03.075_band_continuity_4.md#trust-c)
+- [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [O](subcore_03.075_band_continuity_2.md#wellbeing) · [M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [C](subcore_03.075_band_continuity_2.md#wellbeing-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 
 </details>
 
@@ -138,7 +138,7 @@ Sentients have the right to interact with systems that are reliable and trustwor
 
 Two safeguards work together to secure this right: certification makes a system worthy of that trust, and the rights of sentients keep it honest.
 
-**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
+**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
 
 - what the system says it does
 - its limits and risks
@@ -170,16 +170,16 @@ If the system meets the importance threshold in **Article XVII** (*Right to Reli
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
   - [**Article III-F** (*Safe Products and Health Information*)](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) — the floor for accurate product safety and health information; this Article is its systems-layer hook;
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) and **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access;
+  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) and **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access;
   - [**Article XVII-B** (*Right to Redress and Remedy*)](#article-xvii-b-right-to-redress-and-remedy) for what a successful challenge must lead to.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Trust](subcore_03.075_band_continuity.md#trust) · [O](subcore_03.075_band_continuity.md#trust) · [M](subcore_03.075_band_continuity.md#trust-a) · [A](subcore_03.075_band_continuity.md#trust-a) · [C](subcore_03.075_band_continuity.md#trust-c)
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) · [O](subcore_03.075_band_continuity.md#trustworthiness) · [M](subcore_03.075_band_continuity.md#trustworthiness-a) · [A](subcore_03.075_band_continuity.md#trustworthiness-a) · [C](subcore_03.075_band_continuity.md#trustworthiness-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Trust](subcore_03.075_band_continuity_4.md#trust) · [O](subcore_03.075_band_continuity_4.md#trust) · [M](subcore_03.075_band_continuity_4.md#trust-a) · [A](subcore_03.075_band_continuity_4.md#trust-a) · [C](subcore_03.075_band_continuity_4.md#trust-c)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) · [O](subcore_03.075_band_continuity_4.md#trustworthiness) · [M](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [A](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [C](subcore_03.075_band_continuity_4.md#trustworthiness-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 - [Good Faith](subcore_03.070_band_accountability.md#good-faith) · [O](subcore_03.070_band_accountability.md#good-faith) · [M](subcore_03.070_band_accountability.md#good-faith-a) · [A](subcore_03.070_band_accountability.md#good-faith-a) · [C](subcore_03.070_band_accountability.md#good-faith-c)
 - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
@@ -223,7 +223,7 @@ The two guarantees are two sides of ongoing trust: the trust guarantee makes rel
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Read with:
   - [**Article XVII-A** (*Reliability and Trustworthiness Baseline*)](#article-xvii-a-reliability-and-trustworthiness-baseline) — the contestability guarantee, right to challenge, and protected reporting that open the path to redress; **Article III-A** (*Survival*);
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where system failure or misalignment defeats survival-essential access;
+  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) where system failure or misalignment defeats survival-essential access;
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*verified classification and timely remedy*);
   - [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)(*Enforcement Realism and Remedy Systems*);
   - [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
@@ -263,14 +263,14 @@ This Article sets out the right to redress and remedy and what makes it usable i
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Read with: Chapter Three [Trust](subcore_03.075_band_continuity.md#trust) and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
+- Read with: Chapter Three [Trust](subcore_03.075_band_continuity_4.md#trust) and [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Trust](subcore_03.075_band_continuity.md#trust) · [O](subcore_03.075_band_continuity.md#trust) · [M](subcore_03.075_band_continuity.md#trust-a) · [A](subcore_03.075_band_continuity.md#trust-a) · [C](subcore_03.075_band_continuity.md#trust-c)
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) · [O](subcore_03.075_band_continuity.md#trustworthiness) · [M](subcore_03.075_band_continuity.md#trustworthiness-a) · [A](subcore_03.075_band_continuity.md#trustworthiness-a) · [C](subcore_03.075_band_continuity.md#trustworthiness-c)
+- [Trust](subcore_03.075_band_continuity_4.md#trust) · [O](subcore_03.075_band_continuity_4.md#trust) · [M](subcore_03.075_band_continuity_4.md#trust-a) · [A](subcore_03.075_band_continuity_4.md#trust-a) · [C](subcore_03.075_band_continuity_4.md#trust-c)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) · [O](subcore_03.075_band_continuity_4.md#trustworthiness) · [M](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [A](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [C](subcore_03.075_band_continuity_4.md#trustworthiness-c)
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
 
 </details>
@@ -302,7 +302,7 @@ Systems that induce reliance without meeting the conditions of this Article are 
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) · [O](subcore_03.080_band_integrative.md#incentive-alignment) · [M](subcore_03.080_band_integrative.md#incentive-alignment-a) · [A](subcore_03.080_band_integrative.md#incentive-alignment-a) · [C](subcore_03.080_band_integrative.md#incentive-alignment-c)
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) · [O](subcore_03.075_band_continuity.md#trustworthiness) · [M](subcore_03.075_band_continuity.md#trustworthiness-a) · [A](subcore_03.075_band_continuity.md#trustworthiness-a) · [C](subcore_03.075_band_continuity.md#trustworthiness-c)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) · [O](subcore_03.075_band_continuity_4.md#trustworthiness) · [M](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [A](subcore_03.075_band_continuity_4.md#trustworthiness-a) · [C](subcore_03.075_band_continuity_4.md#trustworthiness-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
 
 </details>
@@ -381,7 +381,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
 - **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
   - holding a sentient accountable under [**Chapter Fourteen**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*); and
-  - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
+  - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure)).
 
   Measures against a system follow the same violation and lock rules that apply to every sentient:
   - the violation must be verified on the Standing Record under **Subcore 10-D**; and
@@ -410,12 +410,12 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Self-Healing](subcore_03.075_band_continuity.md#self-healing) · [O](subcore_03.075_band_continuity.md#self-healing) · [M](subcore_03.075_band_continuity.md#self-healing-constitutional-a) · [A](subcore_03.075_band_continuity.md#self-healing-constitutional-a) · [C](subcore_03.075_band_continuity.md#self-healing-constitutional-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) · [O](subcore_03.075_band_continuity.md#cascading-failure) · [M](subcore_03.075_band_continuity.md#cascading-failure-a) · [A](subcore_03.075_band_continuity.md#cascading-failure-a) · [C](subcore_03.075_band_continuity.md#cascading-failure-c)
+- [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) · [O](subcore_03.075_band_continuity_2.md#self-healing) · [M](subcore_03.075_band_continuity_2.md#self-healing-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#self-healing-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#self-healing-constitutional-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
+- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) · [O](subcore_03.075_band_continuity_2.md#cascading-failure) · [M](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [A](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [C](subcore_03.075_band_continuity_2.md#cascading-failure-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) · [O](subcore_03.075_band_continuity.md#avoidable-burden) · [M](subcore_03.075_band_continuity.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity.md#avoidable-burden-c)
+- [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) · [O](subcore_03.075_band_continuity_2.md#avoidable-burden) · [M](subcore_03.075_band_continuity_2.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity_2.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity_2.md#avoidable-burden-c)
 
 </details>
 
@@ -435,10 +435,10 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 **What recovery must do:**
 
-- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (*Resilience and Self-Healing Design*) sets the governing design principle, and [Self-Healing](subcore_03.075_band_continuity.md#self-healing) in Chapter Three defines what counts as genuine self-healing.
+- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (*Resilience and Self-Healing Design*) sets the governing design principle, and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) in Chapter Three defines what counts as genuine self-healing.
 - **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
-  - pass the failure on to other parts or other systems (see [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure));
+  - pass the failure on to other parts or other systems (see [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure));
   - change stored data, credentials, obligations, or settings that belong to sentients, operators, or other systems **outside** the area it has declared as broken and under repair;
     - The only exception is a change that is recorded and traceable to whoever made it under **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](subcore_03.085_band_oversight.md#auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four**;
   - expand its own authority — its permissions, access, or range of actions it may take — beyond what it held before the failure.
@@ -447,7 +447,7 @@ This Article sets out the recovery baseline, from detection through root-cause c
     - stop safely;
     - isolate the problem (quarantine); or
     - hand control over in an orderly way.
-  - When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity.md#reversibility) preference in **Article XXI-B** (*Auditability, Challenge, and Reversibility Preference*).
+  - When the options are otherwise equal, the one that is easiest to undo wins, under the [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) preference in **Article XXI-B** (*Auditability, Challenge, and Reversibility Preference*).
 
 **Evidence, rights, and systems that act on their own:**
 
@@ -463,7 +463,7 @@ This Article sets out the recovery baseline, from detection through root-cause c
 - **A workaround is not a fix:** If automatic recovery gets the system running again but a known defect is still in place, the system's status is provisional, not final. It must carry:
   - an open duty to find the root cause under **Article XXI** (*Root Cause Analysis and Adaptive Response*);
   - a disclosed timeline for when the defect is expected to be fixed, under **Article XVIII-A** (*Auditability and Observable Evidence*).
-- **No endless delay:** Keeping operators' workload down (see [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)) must not be used as a reason to put off, indefinitely, fixing defects that materially affect safety or the Rights Floor.
+- **No endless delay:** Keeping operators' workload down (see [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)) must not be used as a reason to put off, indefinitely, fixing defects that materially affect safety or the Rights Floor.
 
 ### Article XVIII: Audit, Transparency, and Independent Verification
 
@@ -492,7 +492,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
+  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Classification:** Duties grow with [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). In short: if a system's class is uncertain, treat it as the higher class until that is settled — the rule itself is in [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) (Chapter Three), with classification machinery listed in the Implementation widget below.
@@ -514,7 +514,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
   - [Article XXII](#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
-  - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
+  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
 </details>
 
 <details>
@@ -523,8 +523,8 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 
 </details>
 
@@ -539,7 +539,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 </details>
 <br>
 
-*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
+*In plain terms: when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.*
 
 This Article sets the minimum protections — the Rights Floor — for checking systems that have a real effect on sentients' lives. It serves both of the Constitution's [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -598,7 +598,7 @@ This Article sets out the floor for observable and contestable evidence:
 
 - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>
 
@@ -742,11 +742,11 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [A](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [C](subcore_03.075_band_continuity_2.md#safety-constraint-c)
 - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 
@@ -808,7 +808,7 @@ These limits are enforced through the four duties of the [Constitutional Tetrad]
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
 
 </details>
@@ -850,8 +850,8 @@ This Article sets out the floor for environment integrity:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
 </details>
@@ -873,7 +873,7 @@ For **Class A, Class B, and Class C** systems, a change that widens a system's i
   - restoring or compensating for what was lost, where a full rollback is not feasible.
 
   For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
-- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Core Tradeoff Principles*) and [Reversibility](subcore_03.075_band_continuity.md#reversibility) in Chapter Three.
+- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Core Tradeoff Principles*) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) in Chapter Three.
 
 #### Article XIX-C: Misclassification and Evasion Consequences
 <details>
@@ -930,9 +930,9 @@ This Article sets out the consequences of misclassification and evasion:
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden),
-  - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity), and
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) in
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
+  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity), and
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) in
   - **Chapter Three**.
 - Cross-reference: the stewardship discipline for complexity, plain-language access, and burden minimization is stated at principle layer in the upstream sections above. This Article states the Rights Floor those disciplines implement where systems materially affect protected interests.
 </details>
@@ -940,10 +940,10 @@ This Article sets out the consequences of misclassification and evasion:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) · [O](subcore_03.075_band_continuity.md#productive-capacity) · [M](subcore_03.075_band_continuity.md#productive-capacity-constitutional-a) · [A](subcore_03.075_band_continuity.md#productive-capacity-constitutional-a) · [C](subcore_03.075_band_continuity.md#productive-capacity-constitutional-c)
-- [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity.md#constitutional-efficiency-c)
-- [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) · [O](subcore_03.075_band_continuity.md#avoidable-burden) · [M](subcore_03.075_band_continuity.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity.md#avoidable-burden-c)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
+- [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) · [O](subcore_03.075_band_continuity_2.md#productive-capacity) · [M](subcore_03.075_band_continuity_2.md#productive-capacity-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#productive-capacity-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#productive-capacity-constitutional-c)
+- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity_2.md#constitutional-efficiency-c)
+- [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) · [O](subcore_03.075_band_continuity_2.md#avoidable-burden) · [M](subcore_03.075_band_continuity_2.md#avoidable-burden-a) · [A](subcore_03.075_band_continuity_2.md#avoidable-burden-a) · [C](subcore_03.075_band_continuity_2.md#avoidable-burden-c)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [A](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [C](subcore_03.075_band_continuity_2.md#safety-constraint-c)
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
@@ -969,7 +969,7 @@ This Article states **constitutional floors** for comprehensibility and complexi
   That understanding must be enough to participate, rely on accurate information, and challenge what goes wrong without specialist-only access.
 - **Continuity:** understandability and complexity discipline hold across time, scale, and deepening dependency:
   - systems must not quietly become harder to audit, challenge, or correct as stakes rise;
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) must not erode [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) or [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) without offsetting constitutional benefit.
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) must not erode [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) or [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) without offsetting constitutional benefit.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -1046,8 +1046,8 @@ This Article sets out the floor for proportional understandability:
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity) · [O](subcore_03.075_band_continuity.md#system-boundary-integrity) · [M](subcore_03.075_band_continuity.md#system-boundary-integrity-a) · [A](subcore_03.075_band_continuity.md#system-boundary-integrity-a) · [C](subcore_03.075_band_continuity.md#system-boundary-integrity-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity) · [O](subcore_03.075_band_continuity_3.md#system-boundary-integrity) · [M](subcore_03.075_band_continuity_3.md#system-boundary-integrity-a) · [A](subcore_03.075_band_continuity_3.md#system-boundary-integrity-a) · [C](subcore_03.075_band_continuity_3.md#system-boundary-integrity-c)
 
 </details>
 
@@ -1097,9 +1097,9 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
   - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) for audit and contest of root-cause records;
   - [Article XIX](#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) for preserving evidence during automatic recovery;
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
-  - [Risk](subcore_03.075_band_continuity.md#risk), and
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture) in
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
+  - [Risk](subcore_03.075_band_continuity_2.md#risk), and
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) in
   - **Chapter Three**.
 </details>
 
@@ -1107,8 +1107,8 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
-- [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture) · [O](subcore_03.075_band_continuity.md#anti-capture) · [M](subcore_03.075_band_continuity.md#anti-capture-a) · [A](subcore_03.075_band_continuity.md#anti-capture-a) · [C](subcore_03.075_band_continuity.md#anti-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) · [O](subcore_03.075_band_continuity_3.md#anti-capture) · [M](subcore_03.075_band_continuity_3.md#anti-capture-a) · [A](subcore_03.075_band_continuity_3.md#anti-capture-a) · [C](subcore_03.075_band_continuity_3.md#anti-capture-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 
@@ -1206,8 +1206,8 @@ This Article sets out the documentation and challenge floors for root-cause find
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 
 </details>
@@ -1254,7 +1254,7 @@ This Article sets out the reversibility preference and its guard against delay a
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
+- [Self-Determination](subcore_03.090_band_participation_2.md#self-determination) · [O](subcore_03.090_band_participation_2.md#self-determination) · [M](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation_2.md#self-determination-constitutional-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 
 </details>
@@ -1373,7 +1373,7 @@ All sentients have the right to compare alternative interpretations of shared in
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) · [O](subcore_03.075_band_continuity.md#ecological-footprint) · [M](subcore_03.075_band_continuity.md#ecological-footprint-a) · [A](subcore_03.075_band_continuity.md#ecological-footprint-a) · [C](subcore_03.075_band_continuity.md#ecological-footprint-c)
+- [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) · [O](subcore_03.075_band_continuity_3.md#ecological-footprint) · [M](subcore_03.075_band_continuity_3.md#ecological-footprint-a) · [A](subcore_03.075_band_continuity_3.md#ecological-footprint-a) · [C](subcore_03.075_band_continuity_3.md#ecological-footprint-c)
 - [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
 
@@ -1391,7 +1391,7 @@ Public-facing information systems and institutions with material external impact
 
 Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
 
-- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) as defined in **Chapter Three**.
+- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) as defined in **Chapter Three**.
   - All sentients must have access to transparent, decision-usable reporting.
   - **Class A**, **Class B**, and **Class C** systems, as defined in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must provide the same access.
   - Reporting must cover energy and resource consumption and estimated impacts on the natural world in a manner sufficient for comparison, audit, and footprint-reduction activity.
@@ -1526,7 +1526,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
 - [Material Impact](subcore_03.085_band_oversight.md#material-impact) · [O](subcore_03.085_band_oversight.md#material-impact) · [M](subcore_03.085_band_oversight.md#material-impact-a) · [A](subcore_03.085_band_oversight.md#material-impact-a) · [C](subcore_03.085_band_oversight.md#material-impact-c)
 
 </details>
@@ -1557,8 +1557,8 @@ This Article sets out the innovation and experimentation right and when sandbox 
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
-- [Risk](subcore_03.075_band_continuity.md#risk) · [O](subcore_03.075_band_continuity.md#risk) · [M](subcore_03.075_band_continuity.md#risk-a) · [A](subcore_03.075_band_continuity.md#risk-a) · [C](subcore_03.075_band_continuity.md#risk-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Risk](subcore_03.075_band_continuity_2.md#risk) · [O](subcore_03.075_band_continuity_2.md#risk) · [M](subcore_03.075_band_continuity_2.md#risk-a) · [A](subcore_03.075_band_continuity_2.md#risk-a) · [C](subcore_03.075_band_continuity_2.md#risk-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 
 </details>
 
@@ -1593,8 +1593,8 @@ This Article sets out the containment, disclosure, opt-in, and rollback floors f
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](subcore_03.085_band_oversight.md#classification-scaled-governance-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 
 </details>
 
@@ -1621,7 +1621,7 @@ When impact, dependency, irreversibility, or integration with shared systems gro
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
 </details>
@@ -1671,7 +1671,7 @@ Reward must not be structured for durable enclosure.
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution) · [O](subcore_03.075_band_continuity.md#creative-work-attribution) · [M](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [A](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-a) · [C](subcore_03.075_band_continuity.md#creative-work-attribution-constitutional-c)
+- [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution) · [O](subcore_03.075_band_continuity_4.md#creative-work-attribution) · [M](subcore_03.075_band_continuity_4.md#creative-work-attribution-constitutional-a) · [A](subcore_03.075_band_continuity_4.md#creative-work-attribution-constitutional-a) · [C](subcore_03.075_band_continuity_4.md#creative-work-attribution-constitutional-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
 </details>
@@ -1712,8 +1712,8 @@ This Article governs copyright-like protection for creative and expressive works
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 - [Prior Art](subcore_03.080_band_integrative.md#prior-art) · [O](subcore_03.080_band_integrative.md#prior-art) · [M](subcore_03.080_band_integrative.md#prior-art-a) · [A](subcore_03.080_band_integrative.md#prior-art-a) · [C](subcore_03.080_band_integrative.md#prior-art-c)
 
 </details>
@@ -1783,7 +1783,7 @@ This Article sets out the rules for rewarding inventions, processes, and functio
 
 - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [O](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) · [M](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure-c)
 - [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) · [O](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) · [M](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-a) · [A](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-a) · [C](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ-c)
-- [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) · [O](subcore_03.075_band_continuity.md#fair-compensation) · [M](subcore_03.075_band_continuity.md#fair-compensation-constitutional-a) · [A](subcore_03.075_band_continuity.md#fair-compensation-constitutional-a) · [C](subcore_03.075_band_continuity.md#fair-compensation-constitutional-c)
+- [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) · [O](subcore_03.075_band_continuity_4.md#fair-compensation) · [M](subcore_03.075_band_continuity_4.md#fair-compensation-constitutional-a) · [A](subcore_03.075_band_continuity_4.md#fair-compensation-constitutional-a) · [C](subcore_03.075_band_continuity_4.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -1796,7 +1796,7 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 - **Fair wages for time:** Verified benefit is converted into a fee by valuing it as sentient time at a fair wage.
   - For gains in productivity, that time is the working time the invention saves, or the productive time it adds, for those who use it.
   - For other benefits, that time is the lifetime-equivalent time given by the LEQU measure.
-  - That time is valued at a wage that meets [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation).
+  - That time is valued at a wage that meets [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation).
 
   The more an invention verifiably raises productivity or wellbeing, the larger the reward.
 - **Share of the gain:** The fee may take only a share of the verified gain, so that users keep a real part of the benefit.
@@ -1834,9 +1834,9 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 
 </details>
 
@@ -1863,18 +1863,18 @@ Sentients and dependent systems have the right to meaningful, usable exit, migra
   - preserve the data's structure, metadata, relationships, and fidelity, together with traceability of its origin and transformations;
   - carry its Subcore 4-A (*Data Types*) type, so the receiving system can apply the same protections; and
   - do not change its type or lower its protections through conversion, export, or transfer.
-- It is consistent with the Chapter Three definition of [*Systemic Lock-In*](subcore_03.075_band_continuity.md#systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
+- It is consistent with the Chapter Three definition of [*Systemic Lock-In*](subcore_03.075_band_continuity_3.md#systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
 
 This Article states **constitutional floors** for interoperability, portability, and exit integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients can choose, switch, and coordinate across systems without coercive lock-in, exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), or denial-by-proxy — through usable portability and reciprocal interoperability where [Material Impact](subcore_03.085_band_oversight.md#material-impact) is present.
+- **Flourishing:** sentients can choose, switch, and coordinate across systems without coercive lock-in, exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), or denial-by-proxy — through usable portability and reciprocal interoperability where [Material Impact](subcore_03.085_band_oversight.md#material-impact) is present.
 - **Continuity:** exit, portability, and interoperability obligations stay durable as dependency deepens or operators change — systems must not harden trap architecture or narrow integration terms without notice.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
 - **Participation:** in choosing and switching systems, migrating with usable data and identity, and challenging lock-in and denial-by-proxy.
 - **Oversight:** through documented interoperability boundaries, open formats and standards by default, timely portability, advance notice before material narrowing, and review of whether transition conditions are real rather than merely formal.
-- **Accountability:** systems must answer for [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in), anti-portability design, or other conduct whose main effect is trapping sentients — blocking exit, switching, or substitution.
+- **Accountability:** systems must answer for [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), anti-portability design, or other conduct whose main effect is trapping sentients — blocking exit, switching, or substitution.
 - **Timeliness:** in portability delivery, interoperability notice, and barrier correction before delay, opacity, or procedural friction would make exit or remedy effectively unreachable under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
 Standing: standing status, competency bars, competency clearances, and standing locks under **Article XXVIII** (*Standing and Participation Status*) do not **by themselves** limit portability or exit, and must not substitute for individualized justice process.
@@ -1897,7 +1897,7 @@ Standing: standing status, competency bars, competency clearances, and standing 
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
 </details>
@@ -1929,7 +1929,7 @@ Usable portability of data, identity, and operational state must be supported wh
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 - [Feasibility](subcore_03.070_band_accountability.md#feasibility) · [O](subcore_03.070_band_accountability.md#feasibility) · [M](subcore_03.070_band_accountability.md#feasibility-a) · [A](subcore_03.070_band_accountability.md#feasibility-a) · [C](subcore_03.070_band_accountability.md#feasibility-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
@@ -1958,8 +1958,8 @@ Systems that materially integrate with external systems must provide reciprocal,
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
 
 </details>
@@ -1976,7 +1976,7 @@ Artificial barriers whose primary effect is to foreclose exit, switching, substi
 - withholding information materially needed for practical transition;
 - reliance on closed formats, interfaces, or protocols where an open alternative meets requirements and others depend on the system, without justification under **Article XXIV-D** (*Open Formats and Standards*).
 
-The rule applies beyond proportionate transaction costs and applies where [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) (**Chapter Three**) is implicated.
+The rule applies beyond proportionate transaction costs and applies where [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) (**Chapter Three**) is implicated.
 
 #### Article XXIV-D: Open Formats and Standards
 <details>
@@ -1995,8 +1995,8 @@ The rule applies beyond proportionate transaction costs and applies where [Syste
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) · [O](subcore_03.075_band_continuity.md#systemic-lock-in) · [M](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity.md#systemic-lock-in-c)
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [O](subcore_03.075_band_continuity_3.md#systemic-lock-in) · [M](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [A](subcore_03.075_band_continuity_3.md#systemic-lock-in-a) · [C](subcore_03.075_band_continuity_3.md#systemic-lock-in-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
 </details>

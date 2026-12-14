@@ -33,7 +33,7 @@
 **Role:** Subcore 7-N is the constitutional owner of the **public pay schedule**, the **outcome reward designs** behind it, and the **deferred reward accounts**. Where it sits:
 
 - **The duties it serves:** [Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) says what incentives must and must not do. This office applies those duties to the pay of public roles.
-- **The floor beneath it:** the [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) standard of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
+- **The floor beneath it:** the [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) standard of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
 - **What stays elsewhere:**
   - assembly members' pay is fixed by [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay), and this office does not change it;
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards); and
@@ -272,4 +272,4 @@ The office works with other bodies as follows:
 
 **Previous file:** [subcore_07.130_public_backup_office.md](subcore_07.130_public_backup_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.150_public_consular_and_treaty_office.md](subcore_07.150_public_consular_and_treaty_office.md)

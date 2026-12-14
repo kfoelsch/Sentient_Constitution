@@ -28,9 +28,9 @@
   - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Subcore 3-L — Continuity Definitions](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions).
 - Read with:
   - the definitions this aim leans on most:
-    - stewardship: [Stewardship](subcore_03.075_band_continuity.md#stewardship), [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
-    - ecology and dependency: [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - systemic risk: [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) and [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure);
+    - stewardship: [Stewardship](subcore_03.075_band_continuity_4.md#stewardship), [Stewardship Failure](subcore_03.075_band_continuity_4.md#stewardship-failure), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
+    - ecology and dependency: [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+    - systemic risk: [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure);
   - [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional), the paired aim: neither may be pursued at the other's expense;
   - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaled to [material stake](core_00.000_preamble.md#material-stake), which keeps the pursuit of Continuity legitimate and is not a fifth building block; and
   - the [Chapter Three alphabetical directory](core_03.000_definitions_home.md#definitions-a-z) (3.000).
@@ -78,11 +78,11 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
 - **What it is**
   - **In scope:** Long-horizon stability, sustainability, resilience, and ecological wellbeing for sentients and the life-supporting systems they depend on. Systems are judged against this aim through the building blocks and measurement families in [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
   - **Depends on:** the themes named in [Preamble §1 The Model](core_00.000_preamble.md#continuity). Each term's detailed scope and how-to-measure rules live on its own definition; start from [Constitutional Aim Decomposition](#constitutional-aim-decomposition):
-    - **stability and resilience:** [Stewardship](subcore_03.075_band_continuity.md#stewardship) and [Self-Healing](subcore_03.075_band_continuity.md#self-healing);
-    - **sustainability and ecology:** [Sustainability](subcore_03.075_band_continuity.md#sustainability), [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions), and [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility); and
-    - **shared foundations:** [Dependency](subcore_03.075_band_continuity.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support).
+    - **stability and resilience:** [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing);
+    - **sustainability and ecology:** [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), and [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility); and
+    - **shared foundations:** [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support).
   - **Out of scope:**
-    - [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity), unless the text expressly brings it in; and
+    - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity), unless the text expressly brings it in; and
     - what the other Continuity definitions set for themselves, namely the scope of each term and its measures, and how the aim is put into practice, which the implementation files set.
 <a id="continuity-aim-constitutional-m"></a>
 <a id="continuity-aim-constitutional-a"></a>
@@ -115,32 +115,32 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 **Main building blocks** (named in [Preamble §1 The Model](core_00.000_preamble.md#continuity) — long-horizon stability, sustainability, resilience, and ecological wellbeing) — where each term lives, and which cluster to read when several apply together:
 
 - **Stability and resilience:**
-  - [Stewardship](subcore_03.075_band_continuity.md#stewardship)
-  - [Self-Healing](subcore_03.075_band_continuity.md#self-healing)
-  - [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
-  - [Def.C2 *Stewardship, Governance Discipline, and Shared-System Capacity*](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
+  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship)
+  - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
+  - [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
+  - [Def.C2 *Stewardship, Governance Discipline, and Shared-System Capacity*](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
 - **Sustainability:**
-  - [Sustainability](subcore_03.075_band_continuity.md#sustainability)
-  - [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint)
-  - [*Ecological Integrity, Footprint, and Sustainability*](subcore_03.075_band_continuity.md#ecological-footprint-semi-independent)
+  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+  - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+  - [*Ecological Integrity, Footprint, and Sustainability*](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent)
 - **Ecological wellbeing:**
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity)
-  - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions)
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility)
+  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
 - **Dependency and cross-system support:**
-  - [Dependency](subcore_03.075_band_continuity.md#dependency) and **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*)
-  - [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction)
-  - [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support)
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency) and **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*)
+  - [Cross-System Extraction](subcore_03.075_band_continuity_3.md#cross-system-extraction)
+  - [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support)
   - **Article V-B** (*Cross-System Fairness and Sustainability*)
 
 **Other clusters that serve this aim.** They are not building blocks of Continuity, so they are not listed above. Use one only for the matters its own definition covers:
 
-- [Def.A2 *Forum Families and Dispute Routing*](subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+- [Def.A2 *Forum Families and Dispute Routing*](subcore_03.070_band_accountability_3.md#defa2-forum-families-and-dispute-routing)
+- [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability_3.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
 - [Def.I1 *Corpus and Authority Stack*](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
-- [Def.C1 *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
-- [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.C4 *Trust and Trustworthiness*](subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
+- [Def.C1 *Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work*](subcore_03.075_band_continuity_4.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head)
+- [Def.C4 *Trust and Trustworthiness*](subcore_03.075_band_continuity_4.md#defc4-trust-and-trustworthiness)
 
 ---
 
@@ -167,10 +167,10 @@ Subcore 3-E is the home of the Continuity measurement family. [Preamble §2 Meas
 
 | Subfamily | Plain question | Main constitutional use |
 |---|---|---|
-| Ecological footprint and environmental preconditions | What environmental burden is being created or shifted? | [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions); disclosure under **Articles I-A** (*Environmental Preconditions and Ecological Integrity*) and **I-B** (*Ecological Footprint and Transparency*) |
-| Resilience, reversibility, and systemic risk | Can failures be contained, reversed, and escalated honestly? | [Reversibility](subcore_03.075_band_continuity.md#reversibility), [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure), [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), [Self-Healing](subcore_03.075_band_continuity.md#self-healing); [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) |
-| Dependency and resource flows | Are shared dependencies visible and sustained? | [Dependency](subcore_03.075_band_continuity.md#dependency); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) |
-| Cross-system support | Does documented return sustain shared infrastructure and ecological repair? | [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction), [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support); **Article V-B** (*Cross-System Fairness and Sustainability*) |
+| Ecological footprint and environmental preconditions | What environmental burden is being created or shifted? | [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); disclosure under **Articles I-A** (*Environmental Preconditions and Ecological Integrity*) and **I-B** (*Ecological Footprint and Transparency*) |
+| Resilience, reversibility, and systemic risk | Can failures be contained, reversed, and escalated honestly? | [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing); [*Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) |
+| Dependency and resource flows | Are shared dependencies visible and sustained? | [Dependency](subcore_03.075_band_continuity_3.md#dependency); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) |
+| Cross-system support | Does documented return sustain shared infrastructure and ecological repair? | [Cross-System Extraction](subcore_03.075_band_continuity_3.md#cross-system-extraction), [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support); **Article V-B** (*Cross-System Fairness and Sustainability*) |
 
 The detailed how-to-measure rules live on each linked definition.
 

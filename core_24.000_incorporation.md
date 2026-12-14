@@ -12,7 +12,7 @@
 > Where this lives (navigation):
 > - **Constitutional owner:** the incorporation bridge: which **implementation text** files bind when adopted, **edition pinning** and **custody chain**, **safeguards** against silent drift and evasion, **invocation** of adopted obligations within the stated adoption scope, and **adoption framing**. Source-layer status lives under the **[Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)** in **Chapter Three**; textual and incorporation-layer conflict procedure lives in **[Chapter Two — §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** — neither is restated here.
 > - **Implementation owner:** designated **implementation text** files (`corpus_*.md` and further listings in the **Chapter Three** [**Corpus**](subcore_03.080_band_integrative.md#corpus) entry) supply the operating detail; this chapter **does not** copy that layer into a second constitutional source.
-> - **Anti-relocation rule:** adopters must not satisfy incorporated obligations through [**Safety (Constitutional Constraint)**](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [**Truth (Constitutional Constraint)**](subcore_03.085_band_oversight.md#truth-constitutional-constraint) violations; implementation-file obligations apply **together with Chapter Two** and remain subject to **Chapter Two** proportionality, necessity, systemic evaluation, and interaction rules where those govern.
+> - **Anti-relocation rule:** adopters must not satisfy incorporated obligations through [**Safety (Constitutional Constraint)**](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) or [**Truth (Constitutional Constraint)**](subcore_03.085_band_oversight.md#truth-constitutional-constraint) violations; implementation-file obligations apply **together with Chapter Two** and remain subject to **Chapter Two** proportionality, necessity, systemic evaluation, and interaction rules where those govern.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section. Reader-facing gloss only.
 
@@ -62,14 +62,14 @@ Chapter Twenty-Four is the constitutional owner of **the incorporation bridge**,
   - [**Material Impact**](subcore_03.085_band_oversight.md#material-impact) in
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*referenced in §3*);
   - [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**Safety (Constitutional Constraint)**](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [**Safety (Constitutional Constraint)**](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [**Truth (Constitutional Constraint)**](subcore_03.085_band_oversight.md#truth-constitutional-constraint), proportionality, necessity, systemic evaluation).
 - Downstream: [§3 Custody, Editions, and Operative Effect](#3-custody-editions-and-operative-effect) (*what is implemented, which edition is pinned, and who keeps it*); [§4 Safeguards](#4-safeguards) (*anti-drift and anti-evasion rules*); [§5 Adoption Framing and Scope of Authority](#5-adoption-framing-and-scope-of-authority) (*how adoption and jurisdiction are described*).
 - Read with:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Rights-Floor Interpretive Boundaries*);
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Trust](subcore_03.075_band_continuity.md#trust), and
-  - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) in
+  - [Trust](subcore_03.075_band_continuity_4.md#trust), and
+  - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) in
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Chapter Two §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*conflict procedure — not restated here*);
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and
@@ -164,7 +164,7 @@ Adopters must maintain an **auditable custody chain** for incorporated **impleme
 - custodian identity; and
 - linkage to the adoption document, in a form sufficient for provenance and applicable scope.
 
-The adoption records in the adoption chain and the custody records required above are [Essential Records](subcore_03.070_band_accountability.md#essential-record). Each must have an offline physical backup in at least three separate places in different regions, held by different custodians.
+The adoption records in the adoption chain and the custody records required above are [Essential Records](subcore_03.070_band_accountability_3.md#essential-record). Each must have an offline physical backup in at least three separate places in different regions, held by different custodians.
 
 #### 3.3 Implementation-File Scope
 
@@ -180,7 +180,7 @@ Each incorporated implementation file is binding **only as adopted** through a r
 
 #### 3.4 Process-Layer Alignment
 
-**Sentience-Status Adjudication Record:** This edition lists [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation.md#sentience-status-adjudication-record) format. They implement, and do **not** narrow, [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) and the [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook). The schema is machine-checkable form, **not** who-counts.
+**Sentience-Status Adjudication Record:** This edition lists [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation_2.md#sentience-status-adjudication-record) format. They implement, and do **not** narrow, [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) and the [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook). The schema is machine-checkable form, **not** who-counts.
 
 The following **support** verification of custody and adoption framing:
 

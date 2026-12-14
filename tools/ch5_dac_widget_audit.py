@@ -186,7 +186,7 @@ DETAILS_CLOSE_RE = re.compile(r"^\s*</details>\s*$")
 # middle-dot with single spaces. Each href must point into Chapter Three.
 #
 # Example:
-#   - [Subcore 3-L — Wellbeing](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-L — O](subcore_03.075_band_continuity.md#wellbeing) · [Subcore 3-L — M](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-L — A](subcore_03.075_band_continuity.md#wellbeing-a) · [Subcore 3-L — C](subcore_03.075_band_continuity.md#wellbeing-c)
+#   - [Subcore 3-L — Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [Subcore 3-L — O](subcore_03.075_band_continuity_2.md#wellbeing) · [Subcore 3-L — M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [Subcore 3-L — A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [Subcore 3-L — C](subcore_03.075_band_continuity_2.md#wellbeing-c)
 # M targets #{slug}-m when present (aim/leg apex heads); otherwise #{slug}-a
 # (leaf guidepost form interweaves Measurement with Assessment).
 ROW_RE = re.compile(

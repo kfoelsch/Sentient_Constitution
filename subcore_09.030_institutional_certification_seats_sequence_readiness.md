@@ -77,20 +77,20 @@ An Institution is often more powerful than any one sentient it affects, and it h
 
 *In plain terms: who holds each of the four seats when an Institution is certified, and what happens if the Institution places a seat inside its own control.*
 
-This section is how institutional certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), and it is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. An institutional certification is a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), so every certification pass has the four seats. This file adds no seat and relaxes no rule of Chapter Six. [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) applies with these substitutions:
+This section is how institutional certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), and it is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. An institutional certification is a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act), so every certification pass has the four seats. This file adds no seat and relaxes no rule of Chapter Six. [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) applies with these substitutions:
 
-- **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat):** the Institution's governing authority.
+- **[Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat):** the Institution's governing authority.
   - **Role:** it requests certification or is the proponent who must supply the evidence.
   - **A certification pass opened on a trigger:** it is opened by the lead forum's order, and the governing authority remains the proponent.
-- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Sixteen.
-  - **Seat placement:** the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) does not place this seat.
+- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Sixteen.
+  - **Seat placement:** the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) does not place this seat.
   - **What the Institution cannot do:** choose, appoint, fund through a channel it controls, or remove its own verifying authority.
   - **Who may hold it:** no one who works for the Institution, is owned by it, or answers to it may hold this seat for its certification, and everyone who holds it must have no interest that the outcome decides.
   - **Systems:** the same rule applies to a system certification ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *Outside the operator*).
-- **[Record Seat](subcore_03.070_band_accountability.md#record-seat):** the office the Institutional Charter's Charter Role Map places.
+- **[Record Seat](subcore_03.070_band_accountability_2.md#record-seat):** the office the Institutional Charter's Charter Role Map places.
   - **Role:** it opens, amends, preserves, and publishes the Institutional Certification Record.
-  - **Position:** it sits outside the Institution's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
-- **[Contest Seat](subcore_03.070_band_accountability.md#contest-seat):** the published record challenge path with the competent review or backup forum.
+  - **Position:** it sits outside the Institution's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+- **[Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat):** the published record challenge path with the competent review or backup forum.
   - **Position:** it is placed the same way and outside the same line.
 
 **Self-placement.** The Institution publishes the map that places the record seat and the contest seat for its own certification.
@@ -182,7 +182,7 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
     - changing its own reward structure, where that structure caused the finding;
     - replacing or disclosing an office-holder found not authentic (for example, a holder who fronts for an undisclosed controller) under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7);
   - **Seats, Institutional Charter, and Systems:**
-    - restoring an independent seat placement on its [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map);
+    - restoring an independent seat placement on its [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map);
     - correcting its Institutional Charter or its portfolio of Systems; and
     - answering for any System whose cause finding traced back to the Institution ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacity:** In addition to the factors in [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), the forums look at whether:

@@ -135,8 +135,8 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
     - [§10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) (*the four seats, and the duty to say how certification uses them; applied in
     - [§3.1.1](#311-four-seats-in-a-certification)*);
   - **Seat placement and forum rules:**
-    - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) (*where the seats for a certification are placed*);
-    - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (22.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
+    - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) (*where the seats for a certification are placed*);
+    - [Chapter Seventeen §3](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (17.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
     - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
   - **Tetrad and contest:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**;
@@ -150,7 +150,7 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
     - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*the challenge path*);
   - **Standing and escalation:**
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (*verified-input gate*);
-    - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (22.000 §4) (*family-to-family escalation and constitutional certification*).
+    - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4) (*family-to-family escalation and constitutional certification*).
 - Read with:
   - **Forum structure:**
     - [Dispute sequencing](core_16.000_forum.md#dispute-sequencing) under Chapter Sixteen §4;
@@ -215,7 +215,7 @@ Who holds each of the four seats in a system certification is set out in full in
   - **Four seats, as Chapter Six names them:** every certification pass has the initiating, verify-or-authorize, record, and contest seats of [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); this adds no seat and relaxes no rule of Chapter Six.
   - **The operator does not pick its checker:** the Charter Role Map does not place the verify-or-authorize seat; the lead forum and the component authorities are assigned under [§3.2 Supervisory Sequence](#32-supervisory-sequence) and Chapter Sixteen.
 - **Independence and separation:**
-  - **Outside the operator:** everyone who holds a verify-or-authorize seat is outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of the operator and the proponent and has no interest the outcome decides, and the record seat and the contest seat it names sit outside that line too; a seat placement that fails this is not valid, whatever any Charter Role Map says.
+  - **Outside the operator:** everyone who holds a verify-or-authorize seat is outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the operator and the proponent and has no interest the outcome decides, and the record seat and the contest seat it names sit outside that line too; a seat placement that fails this is not valid, whatever any Charter Role Map says.
   - **No merging by family label:** a forum family may hold different seats on different acts, but may not use its family label to merge seats that Chapter Six keeps apart on the same act.
   - **The lead does not keep the System Certification Record:** the lead forum directs the sequence but does not hold the record seat; the record holder enters what the deciding forums determined and decides nothing itself.
 
@@ -227,7 +227,7 @@ Technical Forums supply the technical component findings for the System Certific
 
 - health and safety information under **Article III-F** (*Safe Products and Health Information*);
 - durable-product facts under **Article II** (*Material Stewardship and Durable-Use Integrity*); and
-- the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component role.
+- the [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) component role.
 
 <a id="313-integrity-forums"></a>
 
@@ -246,7 +246,7 @@ Technical Forums supply the technical component findings for the System Certific
 **Environmental alignment when ecology matters:**
 
 - Hold the environmental-alignment component role where there is material ecological exposure, dependency on environmental preconditions, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk; and
-- Include [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) attribution, disclosure, and comparison under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material.
+- Include [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) attribution, disclosure, and comparison under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material.
 
 <a id="315-sentient-forums"></a>
 
@@ -400,7 +400,7 @@ When a forum-supervised challenge is required, internal operator review, vendor 
     - [Subcore 3-B §3](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and
     - [Subcore 3-B §4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (*definition integrity and evasion*);
     - [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) (S3-B §4.1) (*scope-and-boundary evasion*);
-    - [System Charter](subcore_03.075_band_continuity.md#system-charter) (*System Charter–behavior mismatch and overdue review*).
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) (*System Charter–behavior mismatch and overdue review*).
 - Downstream:
   - **Record and challenge:**
     - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (*the outcome is stated on the System Certification Record*);

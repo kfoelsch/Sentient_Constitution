@@ -350,7 +350,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Коллективный сбой подотчётности](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
 - [Граница коллективного вреда](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
 - [Коллективная организация](../../../../subcore_03.090_band_participation.md#collective-organization)
-- [Отличие комбатантов и некомбатантов](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Отличие комбатантов и некомбатантов](../../../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
 - [Планка компетентности](../../../../subcore_03.070_band_accountability.md#competency-bar)
 - [Допуск компетентности](../../../../subcore_03.070_band_accountability.md#competency-clearance)

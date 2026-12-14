@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
 >
 > **Upstream:** [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
-> **Downstream:** **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
+> **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
 
 </details>
 
@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Subcore 20-B is the constitutional owner of the **standard detail of the selection-funding boundaries**: the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures. [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries) states the guarantees: money given or spent to influence a selection is conduct, not expression; only members of the authorizing community may give, from their own resources; support is disclosed before the selection is decided; every donor is capped; and an independent body enforces the rules.
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums).
+
+</details>
+
+<br>
 
 *In plain terms: Chapter Twenty says who may pay for a campaign and that the money must be limited and public. This file gives the exact numbers and steps.*
 
+Subcore 20-B is the constitutional owner of the **standard detail of the selection-funding boundaries**: the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures. [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries) states the guarantees: money given or spent to influence a selection is conduct, not expression; only members of the authorizing community may give, from their own resources; support is disclosed before the selection is decided; every donor is capped; and an independent body enforces the rules.
+
 ### 2. Why the Funding Detail Is the Same for Every Adopter
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
+- Read with: [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*).
+
+</details>
+
+<br>
 
 *In plain terms: if each adopter could set its own loopholes, money would flow to wherever the rules are weakest, and a selection would reflect funders rather than the community.*
 
@@ -43,6 +61,15 @@ A funding rule protects a selection only if it is hard to get around. If adopter
 <a id="3-disclosure-register-and-protected-identity-route"></a>
 
 ### 3. Disclosure Register and Protected-Identity Route
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
+
+</details>
+
+<br>
 
 *In plain terms: who gave what is published in a searchable list. A donor who could face retaliation can keep their name sealed, but never the amount.*
 
@@ -50,14 +77,23 @@ The disclosure duty in [Chapter Twenty §3.2.4 Selection-Funding Boundaries](cor
 
 - The disclosure must name the real source, not only the intermediary, and must be published in a public, searchable, machine-readable register, which the Electoral Office keeps under [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
 - A donor who shows a credible risk of retaliation may use a **protected-identity route**. The amount and the fact of the gift stay public.
-    - **Credible risk:** The risk is credible if there is a reasonable likelihood, not a certainty, that disclosure would expose the donor, or those close to the donor, to harassment, threats, violence, or loss of work, housing, or benefits because of the gift. A pattern of retaliation against supporters of the recipient, the cause, or the group is enough, as is a specific threat. The donor need not prove past harm.
-    - **Decision:** The Electoral Office's protected-identity panel, an independent seat under Subcore 7-A §6 *Selection-Funding Register*, decides, viewpoint-neutrally and on a recorded basis, in time for the gift to be disclosed before the selection is decided. A pending request never delays disclosure of the amount and the fact of the gift. A decision lasts for one selection cycle and can be renewed.
-    - **Checks:** The seat verifies the donor's identity, eligibility, and total giving against the cap. The route is not open to candidates, nominees, appointers, or anyone acting for an institution.
-    - **Sealed records:** Identity records are open to auditors and the enforcing body for their audits and for violations. They are otherwise confidential and are deleted after a published retention period.
+  - **Credible risk:** The risk is credible if there is a reasonable likelihood, not a certainty, that disclosure would expose the donor, or those close to the donor, to harassment, threats, violence, or loss of work, housing, or benefits because of the gift. A pattern of retaliation against supporters of the recipient, the cause, or the group is enough, as is a specific threat. The donor need not prove past harm.
+  - **Decision:** The Electoral Office's protected-identity panel, an independent seat under Subcore 7-A §6 *Selection-Funding Register*, decides, viewpoint-neutrally and on a recorded basis, in time for the gift to be disclosed before the selection is decided. A pending request never delays disclosure of the amount and the fact of the gift. A decision lasts for one selection cycle and can be renewed.
+  - **Checks:** The seat verifies the donor's identity, eligibility, and total giving against the cap. The route is not open to candidates, nominees, appointers, or anyone acting for an institution.
+  - **Sealed records:** Identity records are open to auditors and the enforcing body for their audits and for violations. They are otherwise confidential and are deleted after a published retention period.
 
 <a id="4-anti-circumvention"></a>
 
 ### 4. Anti-Circumvention
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+
+</details>
+
+<br>
 
 *In plain terms: money routed through someone else still counts as coming from its real source.*
 
@@ -71,6 +107,15 @@ The eligible-source rules and the cap apply to gifts in every form:
 <a id="5-contribution-caps"></a>
 
 ### 5. Contribution Caps
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
+
+</details>
+
+<br>
 
 *In plain terms: each donor may give only a small, published amount per selection.*
 
@@ -82,6 +127,15 @@ The adopter's published mechanism must set a cap on what one donor may give in a
 <a id="6-third-party-spending-limits"></a>
 
 ### 6. Third-Party Spending Limits
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [§5 Contribution Caps](#5-contribution-caps).
+
+</details>
+
+<br>
 
 *In plain terms: outside groups that spend on a selection are limited to a fraction of what a candidate may spend.*
 
@@ -93,6 +147,15 @@ Anyone other than a candidate or nominee who spends to influence the selection m
 <a id="7-public-support-default-design"></a>
 
 ### 7. Public Support Default Design
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §3.2.4 Selection-Funding Boundaries](core_20.000_governance.md#324-selection-funding-boundaries).
+- Read with: [Chapter Twenty §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_20.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums).
+
+</details>
+
+<br>
 
 *In plain terms: an adopter may help candidates with public money, but no one is required to, and new candidates get the same terms as established ones.*
 
@@ -103,6 +166,15 @@ An adopter may offset the loss of institutional money with matching funds, vouch
 <a id="8-outcome-review-measures"></a>
 
 ### 8. Outcome Review Measures
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+
+</details>
+
+<br>
 
 *In plain terms: the adopter checks regularly whether the rules actually keep money from deciding selections, and fixes them if not.*
 

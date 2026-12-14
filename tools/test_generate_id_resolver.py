@@ -44,7 +44,7 @@ class IdResolverTests(unittest.TestCase):
         )
         self.assertEqual(
             ids["Def.P1"]["file"],
-            "subcore_03.090_band_participation.md",
+            "subcore_03.090_band_participation_2.md",
         )
         self.assertEqual(ids["Def.P1"]["kind"], "cluster")
 

@@ -19,7 +19,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 **Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-L into 3-L1 to 3-L4, 3-K into 3-K1 to 3-K3, and 3-O into 3-O1 and 3-O2, with numbered sub-letters (3-M and 3-N keep their letters; letters follow the 2026-12-11 re-lettering, move 1532, which moved Constitutional Performance to 3-J); split before the mechanical passes; In scope template labels Covers, Rule, and Not a defense (Excludes dropped, since Out of scope does that job), confirmed on a 3-M pilot and written into CONSISTENCY-CHECK-01 (move 1534). Phases:
 1. Apex files 3-D to 3-I and 3-J: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
 2. Template pilot: about five 3-M entries; template then written into CONSISTENCY-CHECK-01. Done (moves 1533 and 1534). The custodian then asked for the rest of 3-M on the template before the splits; done in move 1535.
-3. Split 3-L, 3-K, 3-O (one move each; anchors unchanged, file paths rewritten).
+3. Split 3-L, 3-K, 3-O (one move each; anchors unchanged, file paths rewritten). 3-L split into 3-L1–3-L4 in move 1626; 3-K split into 3-K1–3-K3 in move 1627; 3-O split into 3-O1–3-O2 in move 1628.
 4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels; inline lists (each flag from the INLINE-LIST count reviewed, then split into sub-items where the semicolons or links separate real items).
 5. File by file: consistency check and In scope rewrite. Order: 3-M, 3-N, 3-L2, 3-L3, 3-L4, 3-O1, 3-O2, 3-K1, 3-K2, 3-K3, 3-L1.
 6. Close-out: full audit report, tracker done, merge.
@@ -44,11 +44,11 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Done 2026-12-11 (move 1528; custodian signed off) |  |
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Done 2026-12-11 (move 1529; custodian signed off) |  |
 | 10 | 3-J | [subcore_03.068_apex_constitutional_performance.md](../../subcore_03.068_apex_constitutional_performance.md) | Done 2026-12-11 (moves 1531–1532; custodian signed off; re-lettered from 3-O) |  |
-| 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
-| 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Not checked | Large: check in cluster chunks |
-| 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
-| 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
-| 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
+| 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Split 2026-12-14 (move 1627; 3-K1–3-K3); not checked | Large: consistency review follows the split and mechanical pass |
+| 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Split 2026-12-14 (move 1626; 3-L1–3-L4); consistency pass in progress | 3-L2: fixed split labels and duplicate heading; moved implementation pointers; all 18 In scope entries now have Covers; grouped three topic lists; focused list review (50 long lists and 15 inline lists remain). 3-L3: corrected ecological cluster owner floors and anchor routing; applied Covers, Rule, and Not a defense to five ecological definitions using Articles I-A to I-D and XVIII-C; moved CS-4.335 to Implementation owner; corrected four §5.1 chapter labels and trace Owner floor placement; aligned continuation wording with §5.1 reauthorization; applied the template to Emergency and Contingency, Constitutional Emergency, Stakeholder Emergency, and Emergency Pre-Deliberation Action using existing Chapters Seventeen and Twenty rules; grouped Dependency relationship features by structure/balance and visibility/exit; grouped the Ecological Integrity Trace, assessment, co-measures, outcomes, and failure indicators; grouped Ecological Recovery Capacity Trace, causal pathways, and co-measures; grouped Ecological Footprint and Sustainability Trace links by role; grouped Intergenerational Responsibility ecology, co-measures, and failure lists. Focused list review is at 61 long lists and 25 inline lists and continues. |
+| 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Checked 2026-12-14 (move 1630; cleanup applied; custodian confirmation pending) | Compared with the core, the rest of the subcore, and implementation files; no meaning change identified. Mechanical list flags reviewed; real grouped items were split and implementation references routed. |
+| 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Checked 2026-12-14 (move 1631; cleanup applied; custodian confirmation pending) | Compared with core, the rest of Subcore 3, and implementation corpora. Materiality ownership wording clarified against 3-M. In scope template gaps and list flags recorded for follow-up. |
+| 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Split 2026-12-14 (move 1628; 3-O1–3-O2); not checked | Large: consistency review follows the split and mechanical pass |
 | 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |
 | 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Done 2026-12-13 (move 1566; custodian signed off) |  |
 | 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Done 2026-12-13 (move 1567; custodian signed off) |  |
@@ -77,34 +77,34 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 39 | 9-B | [subcore_09.020_institutional_alignment_certification_evaluation.md](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | Done | Compare with twin 8-B; former chapter: "this chapter" / "Chapter scope" residue |
 | 40 | 9-C | [subcore_09.030_institutional_certification_seats_sequence_readiness.md](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | Done |  |
 | 41 | 9-D | [subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | Done | Compare with twin 8-D; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Not checked |  |
-| 43 | 9-F | [subcore_09.060_institutional_alignment_certification_records_recertification.md](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | Not checked | Compare with twin 8-F; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Not checked |  |
-| 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 46 | 10-C | [subcore_10.030_route_descriptor_constitutional_input_tables.md](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | Not checked |  |
-| 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Not checked |  |
-| 49 | 10-F | [subcore_10.060_standing_integration.md](../../subcore_10.060_standing_integration.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Not checked |  |
-| 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Not checked |  |
-| 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Not checked |  |
-| 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Not checked |  |
-| 54 | 14-A | [subcore_14.010_misconduct_pattern_applications.md](../../subcore_14.010_misconduct_pattern_applications.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
-| 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Not checked |  |
-| 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Not checked |  |
-| 57 | 18-A | [subcore_18.010_taxation.md](../../subcore_18.010_taxation.md) | Not checked |  |
-| 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Not checked |  |
-| 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Not checked | placement block lacks Upstream/Downstream lines |
-| 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Not checked | placement block lacks Upstream/Downstream lines |
-| 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Not checked |  |
-| 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Not checked |  |
-| 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Not checked |  |
-| 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |
-| 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
-| 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
-| 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Not checked | New 2026-12-12 (move 1553) |
-| 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
+| 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Done |  |
+| 43 | 9-F | [subcore_09.060_institutional_alignment_certification_records_recertification.md](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | Done | Compare with twin 8-F; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Done |  |
+| 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 46 | 10-C | [subcore_10.030_route_descriptor_constitutional_input_tables.md](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | Done |  |
+| 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Done |  |
+| 49 | 10-F | [subcore_10.060_standing_integration.md](../../subcore_10.060_standing_integration.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Done |  |
+| 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Done |  |
+| 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Done |  |
+| 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Done |  |
+| 54 | 14-A | [subcore_14.010_misconduct_pattern_applications.md](../../subcore_14.010_misconduct_pattern_applications.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
+| 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Done |  |
+| 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Done |  |
+| 57 | 18-A | [subcore_18.010_taxation.md](../../subcore_18.010_taxation.md) | Done |  |
+| 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Done |  |
+| 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Done | placement block lacks Upstream/Downstream lines |
+| 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Done | placement block lacks Upstream/Downstream lines |
+| 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Done |  |
+| 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Done |  |
+| 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Done |  |
+| 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Done |  |
+| 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Done |  |
+| 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Done |  |
+| 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Done | New 2026-12-12 (move 1553) |
+| 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Done |  |
 
 ## Phase 2 (optional): implementation corpora
 

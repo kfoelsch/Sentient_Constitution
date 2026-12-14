@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-E**. Until 2026-11-20 its text was in Chapter Sixteen: §3 was the lists in §3.1 (*Records the Decision Uses*), §4 was §4.2 (*What the Integration Record Identifies*), §5 was the steps of §4.4 (*Processing Order*), and §6 was the second paragraph of §4.5 (*Inspection and Outage Continuity*). Chapter Sixteen keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-E**. Until 2026-11-20 its text was in the former Chapter Sixteen, now Subcore 10-F: §3 was the lists in §3.1 (*Records the Decision Uses*), §4 was §4.2 (*What the Integration Record Identifies*), §5 was the steps of §4.4 (*Processing Order*), and §6 was the second paragraph of §4.5 (*Inspection and Outage Continuity*). Subcore 10-F keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which keeps the absent-axis, fixed-measurement, verified-input, change-route, and Rights Floor rules whole, and one line for each guarantee in this file.
 > **Downstream:** [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*the steps of the processing order*).
@@ -16,15 +16,35 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Read with: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*).
+
+</details>
+
+<br>
+
 Subcore 10-E is the constitutional owner of the **mechanics of standing integration**: the fields each Standing Record brings to a Question 3 decision, the full contents of the integration record, the eight steps of the processing order, and the manual continuity process during an outage. [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Ten says what a Question 3 decision may and may not do. This file lists exactly what goes into the decision, what the integration record must show, and the order of the steps, so that every adopter runs the decision the same way.*
+*In plain terms: Subcore 10-F says what a Question 3 decision may and may not do. This file lists exactly what goes into the decision, what the integration record must show, and the order of the steps, so that every adopter runs the decision the same way.*
 
 ### 2. Why the Mechanics Are the Same for Every Adopter
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Read with: **Article XXVIII-E** (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
+
+</details>
+
+<br>
+
 *In plain terms: if adopters could change the order of the steps or leave fields off the integration record, a lock could be skipped or a contribution used to buy down a harm, and no one could tell.*
 
-The guarantees of Chapter Ten depend on the order in which the steps run and on what the integration record shows. Deciding contribution after locks, or letting a missing field hide which Standing Record a result came from, would let an adopter reach a preferred result while keeping the chapter's words. One order and one list of fields, the same for every adopter and for software and manual processing alike, mean any affected sentient can trace a result back to its source and see whether a step was skipped.
+The guarantees of Subcore 10-F depend on the order in which the steps run and on what the integration record shows. Deciding contribution after locks, or letting a missing field hide which Standing Record a result came from, would let an adopter reach a preferred result while keeping its words. One order and one list of fields, the same for every adopter and for software and manual processing alike, mean any affected sentient can trace a result back to its source and see whether a step was skipped.
 
 **Grounded in:**
 
@@ -44,30 +64,56 @@ The guarantees of Chapter Ten depend on the order in which the steps run and on 
 <a id="3-contents-of-the-standing-records-used"></a>
 ### 3. Contents of the Standing Records Used
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-A §4 Standing Record Fields](subcore_10.010_standing_record_event_types_fields_custody.md#4-standing-record-fields).
+- Read with: [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
+
+</details>
+
+<br>
+
 *In plain terms: each track brings its own verified Standing Record, with these fields.*
 
 The decision uses the following verified Standing Records, one for each axis that applies:
 
 - If contribution applies, use the **contribution Standing Record**, including:
-  - its verified facts;
-  - Contribution Axis slot;
-  - supporting evidence;
-  - scope;
-  - time period;
-  - review status; and
-  - contribution descriptors.
+  - **Facts and slot:**
+    - its verified facts;
+    - Contribution Axis slot;
+  - **Evidence, scope, and time:**
+    - supporting evidence;
+    - scope;
+    - time period;
+  - **Status and descriptors:**
+    - review status; and
+    - contribution descriptors.
 - If violation applies, use the **violation Standing Record**, including:
-  - its verified facts;
-  - Violation Axis slot;
-  - supporting evidence;
-  - scope;
-  - time period;
-  - review status;
-  - process or response character; and
-  - violation descriptors.
+  - **Facts and slot:**
+    - its verified facts;
+    - Violation Axis slot;
+  - **Evidence, scope, and time:**
+    - supporting evidence;
+    - scope;
+    - time period;
+  - **Status, character, and descriptors:**
+    - review status;
+    - process or response character; and
+    - violation descriptors.
 
 <a id="4-what-the-integration-record-identifies"></a>
 ### 4. What the Integration Record Identifies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
 
 *In plain terms: every integration record states its inputs, who and what is affected, the results, and what happens next.*
 
@@ -93,13 +139,23 @@ Each integration record must identify the following, in four groups:
 <a id="5-processing-order"></a>
 ### 5. Processing Order
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences).
+- Read with: [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention).
+
+</details>
+
+<br>
+
 *In plain terms: every decision, automated or manual, follows the same eight steps. The two tracks are decided separately and meet only at the final standing effect, where a lock controls.*
 
 The following processing order applies to both automated and manual decisions. It has eight numbered steps, grouped under four headings:
 
 **Prepare the inputs:**
 
-1. validate the Chapter Ten records and their current review status; and
+1. validate the Subcore 10-B Standing Records and their current review status; and
 2. normalize shared descriptors and attachments without changing either slot.
 
 **Decide the consequences on each track:**
@@ -112,11 +168,13 @@ The following processing order applies to both automated and manual decisions. I
    - locks;
    - voluntary public accountability expression, where used; and
    - then lock design and enforcement, which covers:
-     - definition and attachment;
-     - proportionality and calibration;
-     - record visibility and escalation;
-     - special violation rules; and
-     - special locks.
+     - **Definition and calibration:**
+       - definition and attachment;
+       - proportionality and calibration;
+     - **Visibility and special rules:**
+       - record visibility and escalation;
+       - special violation rules; and
+       - special locks.
 
 **State the outcome:**
 
@@ -130,11 +188,21 @@ The following processing order applies to both automated and manual decisions. I
 
 Steps 3 and 4 do not depend on each other. They can be decided in either order or together, and both are finished before step 5. Two rules govern how the tracks meet:
 
-- **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([§3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [§3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
-- **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway ([§3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)).
+- **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
+- **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)).
 
 <a id="6-outage-continuity"></a>
 ### 6. Outage Continuity
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+- Read with: [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation).
+
+</details>
+
+<br>
 
 *In plain terms: when the computers are down, a manual process takes over under the same rules, and the two sets of records are reconciled afterward.*
 

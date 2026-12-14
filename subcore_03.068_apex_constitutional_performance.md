@@ -8,7 +8,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Constitutional Performance band file in the core, and until 2026-12-11 it was Subcore 3-O, *Constitutional Performance Definitions*, placed after the band files. It is the **Chapter Three** home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
 > **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
-> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) in Subcore 3-L.
+> **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity_2.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) in Subcore 3-L.
 
 </details>
 
@@ -18,7 +18,7 @@
 - Upstream:
   - [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
-- Downstream: the definitions this family measures, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty).
+- Downstream: the definitions this family measures, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity_2.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty).
 - Read with: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (S8-B §6), where whole-system performance is in question.
 
 </details>
@@ -33,7 +33,7 @@
 
 **Purpose:** Subcore 3-J sets the **Constitutional Performance** measurement family: the questions that ask whether systems actually deliver constitutional results without pointless waste.
 
-**Role:** It is the constitutional owner of that measurement family. It holds no definitions of its own. The definitions it measures live in the Continuity band, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty), because they are about lasting capacity, waste, and real results for the resources spent. The family still serves both constitutional aims, [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity).
+**Role:** It is the constitutional owner of that measurement family. It holds no definitions of its own. The definitions it measures live in the Continuity band, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](subcore_03.075_band_continuity_2.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty), because they are about lasting capacity, waste, and real results for the resources spent. The family still serves both constitutional aims, [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity).
 
 **Subcore scope:** This Subcore covers the measurement family ([Measuring Constitutional Performance](#measuring-constitutional-performance)) and the rules for using it.
 
@@ -76,18 +76,18 @@ Subcore 3-J is the home of the Constitutional Performance measurement family. [P
 
 **Time returned to sentients:** Assess the time, attention, and effort that sentients regain through better design, prevention of harm, elimination of unnecessary work, and responsible delegation. Who takes on any remaining work? How much of the time saved can each affected sentient genuinely use as they choose?
 
-Apply these questions together when assessing [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency-a) and [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden-a). A system can produce more in the same hours while leaving sentients with no more time of their own.
+Apply these questions together when assessing [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) and [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden-a). A system can produce more in the same hours while leaving sentients with no more time of their own.
 
 The detailed how-to-measure rules live on each definition:
 
-- **Delivery:** [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency);
-- **Waste:** [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and [Burden-Reduction Duty](subcore_03.075_band_continuity.md#burden-reduction-duty); and
-- **Lasting ability to deliver:** [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity).
+- **Delivery:** [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
+- **Waste:** [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty); and
+- **Lasting ability to deliver:** [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity).
 
 **What must hold:**
 
 - **Targets must track outcomes:** performance targets, rewards, and resource measures count only while they stay traceable to constitutional outcomes.
-- **No gain at the expense of the floors:** no efficiency gain or burden reduction may come from weakening [Safety](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint), the Chapter Four Rights Floor, audit, [Contestability](subcore_03.070_band_accountability.md#contestability), or retrospective review, as the [topic group](subcore_03.075_band_continuity.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) already provides.
+- **No gain at the expense of the floors:** no efficiency gain or burden reduction may come from weakening [Safety](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint), the Chapter Four Rights Floor, audit, [Contestability](subcore_03.070_band_accountability.md#contestability), or retrospective review, as the [topic group](subcore_03.075_band_continuity_2.md#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty) already provides.
 
 ---
 

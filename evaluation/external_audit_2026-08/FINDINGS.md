@@ -54,7 +54,7 @@ No single scalar. A text that is stronger on scope and weaker on pedigree is **M
 
 ### Paired quotes
 
-**Who counts (corpus):** “Sentience-recognition and Rights-Floor application must remain substrate-agnostic — applying equally to: biological; synthetic; and hybrid entities — without regard to Substrate Class.” — [Sentience Non-Exclusion](../../subcore_03.090_band_participation.md#sentience-non-exclusion)
+**Who counts (corpus):** “Sentience-recognition and Rights-Floor application must remain substrate-agnostic — applying equally to: biological; synthetic; and hybrid entities — without regard to Substrate Class.” — [Sentience Non-Exclusion](../../subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 
 **Who counts (comparator):** “All human beings are born free and equal in dignity and rights.” — UDHR Art. 1
 
@@ -106,7 +106,7 @@ No single scalar. A text that is stronger on scope and weaker on pedigree is **M
 
 **Climate numerics (comparator):** *Neubauer* holds that the Basic Law’s protection of future generations bars the legislature from offloading an “irreversible” share of the carbon budget onto later generations. The ICJ 2025 advisory opinion affirms a due-diligence duty to prevent significant harm to the climate system.
 
-**Anti-offset (corpus):** Primary failure of Ecological Integrity includes “extinction of species, or comparable irreversible biodiversity loss, offered as offsettable, substitutable, or otherwise compensable.” — [Ecological Integrity](../../subcore_03.075_band_continuity.md#ecological-integrity)
+**Anti-offset (corpus):** Primary failure of Ecological Integrity includes “extinction of species, or comparable irreversible biodiversity loss, offered as offsettable, substitutable, or otherwise compensable.” — [Ecological Integrity](../../subcore_03.075_band_continuity_3.md#ecological-integrity)
 
 **Indigenous (corpus vs comparator):** Indigenous Continuity “does not decide historical land ownership or require restitution on its own.” — [Article VI-C](../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination). UNDRIP Arts. 26–32 and ILO 169 Arts. 13–16 do address lands, territories, resources, and FPIC.
 

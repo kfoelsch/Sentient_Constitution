@@ -302,7 +302,7 @@ Every evaluation follows the published template and states, at a minimum:
   - **The likely effects:**
       - who is likely to gain and who is likely to bear costs, including effects that fall unevenly by place, income, age, substrate, or other group;
       - effects on rights under the Chapter Four Rights Floor and on access to survival-floor goods and services;
-      - effects on [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity) and on [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden); and
+      - effects on [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) and on [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden); and
       - the cost to public money, now and over time.
   - **Uncertainty:** how confident the office is in each estimate, using the [Subcore 7-D §4.2 confidence ladder](subcore_07.040_public_information_office.md#42-the-confidence-ladder) and its [§4.3 application rules](subcore_07.040_public_information_office.md#43-applying-the-confidence-ladder), and what evidence would change it. The office rates its own estimates using the published criteria and independent checking those rules require.
 - **What it compares and tracks:**
@@ -371,7 +371,7 @@ Each evaluation is timed to inform the decision, and the office advises without 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
-- Read with: [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty).
+- Read with: [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty).
 
 </details>
 
@@ -384,7 +384,7 @@ Every evaluated policy is checked again after it takes effect:
 - **Review date:** every policy evaluated under §4 (*What Must Be Evaluated*) carries a review date, set at adoption. If none is set, it falls at the end of the **default review interval**, which is five years after adoption.
 - **The review:** compares what happened with what the evaluation and the sponsor predicted, using the indicators named in §5 (*What an Evaluation Contains*), and states whether the evidence supports keeping, changing, or ending the policy.
 - **Response:** the governing authority publishes a reasoned response to the review, as in §6 (*Timing, Response, and No Veto*).
-- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty) under [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
+- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty) under [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 
 <a id="8-even-handedness-and-no-steering"></a>
 

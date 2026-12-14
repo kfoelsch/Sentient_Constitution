@@ -35,9 +35,9 @@
 - Sibling Tetrad legs: [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) (*participation has to come in time to matter*).
 - Read with:
   - the definitions this leg depends on, listed under **Depends on** below;
-  - [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight), where the stakeholder layer applies, and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
+  - [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight), where the stakeholder layer applies, and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice);
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance); and
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 </details>
 
@@ -124,7 +124,7 @@ Decisions made without those they affect miss harms that only those sentients ca
     - **the paths are blocked:**
       - ways to contest decisions are inaccessible, captured, or ineffective where participation is materially required; or
       - access to roles is blocked by gatekeeping that is arbitrary or out of proportion to the [material stake](core_00.000_preamble.md#material-stake); or
-    - **voice is undermined:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) or [System Capture](subcore_03.075_band_continuity.md#system-capture) weakens sentients' ability to take part, with no exception justified under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+    - **voice is undermined:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) or [System Capture](subcore_03.075_band_continuity_3.md#system-capture) weakens sentients' ability to take part, with no exception justified under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 
 ---
 
@@ -139,10 +139,10 @@ Definitions under this leg inherit this leg's scope unless they expressly narrow
 
 **Dependent clusters** (**Def.P1–Def.P4**) — joint-invocation homes:
 
-- [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status)
-- [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)
-- [Def.P3 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
-- [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
+- [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status)
+- [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)
+- [Def.P3 *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity*](subcore_03.090_band_participation_2.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
 
 **Sibling Tetrad legs:** [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 
@@ -164,16 +164,16 @@ Subcore 3-H is the home of the Participation measurement family. [Preamble §2 M
 
 | Measurement family | Plain question | Main constitutional use |
 |---|---|---|
-| Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), and [Contestability](subcore_03.070_band_accountability.md#contestability) |
+| Voice and representation | Do affected sentients have a say that can change outcomes, in proportion to their stake? | Tests the [Primary failure](#participation-constitutional-c) of this leg through [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight), [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), and [Contestability](subcore_03.070_band_accountability.md#contestability) |
 | Fairness, access, and agency | Are affected sentients treated fairly, able to take part, and able to learn? | Guards against exclusion, disparate impact, and hollow access |
 | Privacy and data stewardship | Do sentients keep control of information about themselves, from when it is collected until it is deleted? | Keeps profiling, the combining of data across systems, and the threat of exposure from silencing sentients' voice |
 
 The detailed how-to-measure rules live on each definition:
 
-- **Voice:** [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
+- **Voice:** [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice);
 - **Fairness:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact);
-- **Access and agency:** [Accessibility](subcore_03.090_band_participation.md#accessibility), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Educational Agency](subcore_03.090_band_participation.md#educational-agency); and
-- **Privacy:** the [Privacy (Informational) cluster](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) in the Continuity band.
+- **Access and agency:** [Accessibility](subcore_03.090_band_participation.md#accessibility), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency); and
+- **Privacy:** the [Privacy (Informational) cluster](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head) in the Continuity band.
 
 Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 
