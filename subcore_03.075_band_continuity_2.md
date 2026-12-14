@@ -142,24 +142,27 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - deployment; or
       - material fulfillment of or release from certification conditions.
     - **Rule:**
-      - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
-      - SAC does not absorb or replace these sibling audit modes:
-        - System Data Types Record audits;
-        - System Classification Record audits;
-        - steward assurance reviews;
-        - continuous audit;
-        - complexity audits; and
-        - claim verification;
-      - each sibling audit mode keeps its own owner;
-      - the process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification;
-      - it supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
-        - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
-        - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies; and
-      - it supports **Continuity** through:
-        - class-scaled recertification;
-        - regression testing where required;
-        - misalignment reopening; and
-        - non-regressive review.
+      - Audit role:
+        - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
+        - SAC does not absorb or replace these sibling audit modes:
+          - System Data Types Record audits;
+          - System Classification Record audits;
+          - steward assurance reviews;
+          - continuous audit;
+          - complexity audits; and
+          - claim verification.
+      - Separate audit custody and required System Certification Record contents:
+        - each sibling audit mode keeps its own owner; and
+        - the process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification.
+      - Constitutional aims:
+        - it supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
+          - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
+          - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies; and
+        - it supports **Continuity** through:
+          - class-scaled recertification;
+          - regression testing where required;
+          - misalignment reopening; and
+          - non-regressive review.
     - **Not a defense:** vendor attestation, internal sign-off, a reputation score, or a permanent permission slip does not substitute for the forum-supervised Chapter Eight process.
   - **Depends on:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) — constitutive operating frame. Certification:
     - supplies **oversight** and **accountability** verification;
