@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:18:52+00:00",
+  "generated_at": "2026-12-14T06:20:31+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2613,14 +2613,14 @@
       ]
     },
     "subcore_19.030_domestic_violence_and_coercive_control.md": {
-      "total_lines": 116,
+      "total_lines": 167,
       "sections": [
-        {"header":"SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL","level":1,"line_start":1,"line_end":116,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":42,"line_end":59,"anchor":null},
-        {"header":"2. Why Domestic Violence and Coercive Control Need a Dedicated Floor","level":3,"line_start":60,"line_end":74,"anchor":null},
-        {"header":"3. Pattern Recognition and Bounded Cross-Pathway Review","level":3,"line_start":75,"line_end":86,"anchor":null},
-        {"header":"4. Emergency Protection, Separation Locks, and Safe Exit","level":3,"line_start":87,"line_end":101,"anchor":null},
-        {"header":"5. Enforcement, Escalation, and Institutional Routing","level":3,"line_start":102,"line_end":116,"anchor":null}
+        {"header":"SUBCORE 19-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL","level":1,"line_start":1,"line_end":167,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":74,"anchor":null},
+        {"header":"2. Why Domestic Violence and Coercive Control Need a Dedicated Floor","level":3,"line_start":75,"line_end":98,"anchor":null},
+        {"header":"3. Pattern Recognition and Bounded Cross-Pathway Review","level":3,"line_start":99,"line_end":119,"anchor":null},
+        {"header":"4. Emergency Protection, Separation Locks, and Safe Exit","level":3,"line_start":120,"line_end":143,"anchor":null},
+        {"header":"5. Enforcement, Escalation, and Institutional Routing","level":3,"line_start":144,"line_end":167,"anchor":null}
       ]
     },
     "subcore_19.040_violence_risk_and_survivor_safeguards.md": {
