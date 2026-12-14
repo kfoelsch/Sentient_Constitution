@@ -721,7 +721,7 @@ Those tools must keep the fields required by **section 6.1** separately visible 
     - [Subcore 6-A — **Subcore 6-A §1** *Constitutional Lanes and Functional Separation*](subcore_06.010_constitutional_lanes.md#1-constitutional-lanes-and-functional-separation) (*the five lanes the record duties are placed in; separation of duties*);
     - **CI-6.205 §2** (*Functional separation lanes — the published lane map*);
     - **CI-6.205 §3** (*authority chain and delegation controls*);
-    - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*) — the four record seats as seat types 1–4, with the wrong-seat rule;
+    - [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries) — the four record seats as seat types 1–4, with the wrong-seat rule;
   - **Investigation and backup:**
     - **CF-16.435 §7** (*no self-investigation*) and
     - **CF-16.435 §9** (*Records, Referrals, and Backup Routes*) for verified-finding handoff;

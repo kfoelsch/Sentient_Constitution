@@ -1730,7 +1730,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*),
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*), and
-  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
 - Read with:
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
@@ -1746,7 +1746,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Auditability](subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
-- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*), not in this entry. The mechanics of keeping the map current live in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
+- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries), not in this entry. The mechanics of keeping the map current live in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
 
 </details>
 
@@ -1762,7 +1762,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
     - the version, the effective date, and the change history.
   - **Out of scope:**
-    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*);
+    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries);
     - an organization chart, staff directory, or list of titles that places no seat;
     - the standards for qualifying a steward, which the map records the results of but does not set; and
     - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Sixteen, so the map does not choose them.

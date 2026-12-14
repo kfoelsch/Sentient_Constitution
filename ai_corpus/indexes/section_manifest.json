@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T16:48:56+00:00",
+  "generated_at": "2026-12-14T17:44:12+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1692,9 +1692,9 @@
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
-      "total_lines": 247,
+      "total_lines": 392,
       "sections": [
-        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":247,"anchor":"#subcore-6-a-constitutional-lanes"},
+        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":392,"anchor":"#subcore-6-a-constitutional-lanes"},
         {"header":"1. Constitutional Lanes and Functional Separation","level":3,"line_start":19,"line_end":97,"anchor":null},
         {"header":"1.1 Required Lanes","level":4,"line_start":40,"line_end":53,"anchor":null},
         {"header":"1.2 Separation of Duties on Each Act","level":4,"line_start":54,"line_end":68,"anchor":null},
@@ -1708,11 +1708,12 @@
         {"header":"3.2 The Hybrid Mix","level":4,"line_start":158,"line_end":169,"anchor":null},
         {"header":"3.3 Emergencies","level":4,"line_start":170,"line_end":179,"anchor":null},
         {"header":"3.4 When Institution and Forum Rules Both Apply","level":4,"line_start":180,"line_end":185,"anchor":null},
-        {"header":"4. Governance Continuity When Governance Bodies Are Compromised","level":3,"line_start":186,"line_end":247,"anchor":null},
+        {"header":"4. Governance Continuity When Governance Bodies Are Compromised","level":3,"line_start":186,"line_end":244,"anchor":null},
         {"header":"4.1 When Landscape Response May Start","level":4,"line_start":200,"line_end":215,"anchor":null},
         {"header":"4.2 The Steward of Last Resort","level":4,"line_start":216,"line_end":225,"anchor":null},
         {"header":"4.3 Quorum and Exclusion of Compromised Nodes","level":4,"line_start":226,"line_end":238,"anchor":null},
-        {"header":"4.4 No Lasting Power","level":4,"line_start":239,"line_end":247,"anchor":null}
+        {"header":"4.4 No Lasting Power","level":4,"line_start":239,"line_end":244,"anchor":null},
+        {"header":"5. Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":3,"line_start":245,"line_end":392,"anchor":"#5-seat-catalog--process-role-archetypes-and-operational-boundaries"}
       ]
     },
     "subcore_07.010_electoral_office.md": {
@@ -3660,18 +3661,18 @@
       ]
     },
     "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 506,
+      "total_lines": 367,
       "sections": [
-        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":506,"anchor":null},
+        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":367,"anchor":null},
         {"header":"CI-20.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":89,"line_end":108,"anchor":null},
         {"header":"CI-20.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":109,"line_end":114,"anchor":null},
         {"header":"CI-20.205 §3: Periodic Performance and Capability Review","level":2,"line_start":115,"line_end":132,"anchor":null},
         {"header":"CI-20.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":133,"line_end":138,"anchor":null},
         {"header":"CI-20.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":139,"line_end":185,"anchor":null},
-        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":330,"anchor":null},
-        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":331,"line_end":430,"anchor":"#ci-46-seat-advisory"},
-        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":431,"line_end":474,"anchor":null},
-        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":475,"line_end":506,"anchor":null}
+        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":191,"anchor":null},
+        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":192,"line_end":291,"anchor":null},
+        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":292,"line_end":335,"anchor":null},
+        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":336,"line_end":367,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
