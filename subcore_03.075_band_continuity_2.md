@@ -1124,11 +1124,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** An **instrumental outcome** produced and preserved through [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Governance](subcore_03.070_band_accountability_2.md#governance) operating under Values Principles (Chapter Two, Part A); not a freestanding trump value. It results in the durable, contestable ability of sentients and shared systems to achieve constitutionally aligned outcomes over time, including:
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - anti-concentration discipline; and
-    - the participation, exit, contestability, and ecological preconditions that keep capacity real rather than hollow.
+  - **In scope:**
+    - **Covers:** the durable, contestable ability of sentients and shared systems to achieve constitutionally aligned outcomes over time, produced and preserved through [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Governance](subcore_03.070_band_accountability_2.md#governance) operating under Values Principles (Chapter Two, Part A).
+    - **Rule:** this is an instrumental outcome, not a freestanding trump value. It includes:
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
+      - anti-concentration discipline; and
+      - the participation, exit, contestability, and ecological preconditions that keep capacity real rather than hollow.
+    - **Not a defense:** throughput, scale, or funding metrics do not establish shared-system capacity unless they show the durable, contestable ability to achieve constitutionally aligned outcomes.
   - **Out of scope:** ordinary throughput, scale, or funding metrics not claimed as durable, contestable shared-system capacity for constitutionally aligned outcomes.
 <a id="shared-system-capacity-constitutional-a"></a>
 - **How to measure and assess**
@@ -1190,14 +1193,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The ratio of constitutionally aligned outcomes achieved to the resources consumed to achieve them, evaluated under full functional scope and under [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) instrumental-claims discipline. Resources in the denominator include:
-    - sentient time;
-    - attention;
-    - effort;
-    - coordination;
-    - materials;
-    - infrastructure; and
-    - energy (electricity, fuel, and cognate inputs).
+  - **In scope:**
+    - **Covers:** the ratio of constitutionally aligned outcomes achieved to the resources consumed to achieve them.
+    - **Rule:** evaluate this ratio under full functional scope and under [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) instrumental-claims discipline. Resources in the denominator include:
+      - sentient time;
+      - attention;
+      - effort;
+      - coordination;
+      - materials;
+      - infrastructure; and
+      - energy (electricity, fuel, and cognate inputs).
+    - **Not a defense:** raw speed, administrative convenience, utilization, revenue, market share, headcount, or cost-cutting metrics do not establish constitutional efficiency by themselves.
   - **Out of scope:** raw speed, administrative convenience, utilization, revenue, market share, headcount, or cost-cutting metrics not claimed as constitutional efficiency — those are ordinary operational proxies, not this outcome-per-resource ratio.
 <a id="constitutional-efficiency-a"></a>
 - **How to measure and assess**
@@ -1264,20 +1270,22 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The system-level ability of sentients and institutions to support:
-    - meaningful productive participation;
-    - contribution;
-    - capability development; and
-    - access needed for participation in socially valuable activity, including:
-      - essential resources;
-      - safe environments;
-      - training;
-      - interoperability; and
-      - fiscal or social supports.
-  - It must preserve:
-    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
-    - non-coercive choice.
+  - **In scope:**
+    - **Covers:** the system-level ability of sentients and institutions to support:
+      - meaningful productive participation;
+      - contribution;
+      - capability development; and
+      - access needed for participation in socially valuable activity, including:
+        - essential resources;
+        - safe environments;
+        - training;
+        - interoperability; and
+        - fiscal or social supports.
+    - **Rule:** productive capacity must preserve:
+      - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
+      - non-coercive choice.
+    - **Not a defense:** raw production totals, throughput, utilization, headcount, revenue, asset growth, market share, or comparable proxies do not establish participation and contribution capacity.
   - **Out of scope:**
     - raw production totals, throughput, utilization, headcount, revenue, asset growth, market share, or comparable proxies not claimed as participation and contribution capacity; or
     - non-labor resource accounting with no productive-participation stake —
@@ -1349,14 +1357,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Cost that meets all of the following:
-    - it is process, compliance, coordination, or implementation cost;
-    - it is imposed on sentients, stewards, operators, or shared systems;
-    - it is not traceable to a constitutional outcome under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Necessity](subcore_03.070_band_accountability.md#necessity); and
-    - it is not required by:
-      - the Chapter Four Rights Floor;
-      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
-      - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+  - **In scope:**
+    - **Covers:** cost that meets all of the following:
+      - it is process, compliance, coordination, or implementation cost;
+      - it is imposed on sentients, stewards, operators, or shared systems;
+      - it is not traceable to a constitutional outcome under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Necessity](subcore_03.070_band_accountability.md#necessity); and
+      - it is not required by:
+        - the Chapter Four Rights Floor;
+        - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
+        - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
   - **Out of scope:**
     - ordinary transaction costs;
     - costs required by proportionate audit;
@@ -1435,17 +1444,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The stewardship duty — **co-equal with harm prevention** — to actively find and reduce [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and unproductive friction in governed systems, consistent with Chapter Two §12.3 (*Minimization of Avoidable Burden*) and with [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity), and [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency). Methods include:
-    - simplifying;
-    - consolidating;
-    - automating;
-    - clarifying; or
-    - removing unnecessary steps.
-  - The duty applies **only** among options that already satisfy:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-    - the Chapter Four Rights Floor; and
-    - the other tradeoff principles in Chapter Two §12.1 (*Core Tradeoff Principles*).
+  - **In scope:**
+    - **Covers:** the stewardship duty — **co-equal with harm prevention** — to actively find and reduce [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and unproductive friction in governed systems, consistent with Chapter Two §12.3 (*Minimization of Avoidable Burden*) and with [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity), and [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+    - **Rule:** methods include:
+      - simplifying;
+      - consolidating;
+      - automating;
+      - clarifying; or
+      - removing unnecessary steps.
+      The duty applies **only** among options that already satisfy:
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+      - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
+      - the Chapter Four Rights Floor; and
+      - the other tradeoff principles in Chapter Two §12.1 (*Core Tradeoff Principles*).
+    - **Not a defense:** reducing burden does not justify narrowing Safety, Truth, Chapter Four floor protections, audit, contestability, or retrospective-review obligations.
   - **Out of scope:** ordinary process simplification among options that already satisfy [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), the Chapter Four Rights Floor, and Chapter Two §12.1 (*Core Tradeoff Principles*) — when no burden-reduction duty claim is at issue.
 <a id="burden-reduction-duty-constitutional-a"></a>
 - **How to measure and assess**
