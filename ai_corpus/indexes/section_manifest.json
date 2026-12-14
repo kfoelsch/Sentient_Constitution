@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:27:57+00:00",
+  "generated_at": "2026-12-14T06:29:24+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2672,15 +2672,15 @@
       ]
     },
     "subcore_20.040_sortition_integrity.md": {
-      "total_lines": 118,
+      "total_lines": 183,
       "sections": [
-        {"header":"SUBCORE 20-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":118,"anchor":"#subcore-20-d-sortition-integrity"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":23,"line_end":43,"anchor":null},
-        {"header":"3. Anti-Capture Uses","level":3,"line_start":44,"line_end":57,"anchor":"#3-anti-capture-uses"},
-        {"header":"4. Published Integrity Rules","level":3,"line_start":58,"line_end":81,"anchor":"#4-published-integrity-rules"},
-        {"header":"5. Operational Safeguards","level":3,"line_start":82,"line_end":96,"anchor":"#5-operational-safeguards"},
-        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":97,"line_end":118,"anchor":"#6-lot-drawn-from-an-elected-pool"}
+        {"header":"SUBCORE 20-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":183,"anchor":"#subcore-20-d-sortition-integrity"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":32,"line_end":61,"anchor":null},
+        {"header":"3. Anti-Capture Uses","level":3,"line_start":62,"line_end":86,"anchor":"#3-anti-capture-uses"},
+        {"header":"4. Published Integrity Rules","level":3,"line_start":87,"line_end":123,"anchor":"#4-published-integrity-rules"},
+        {"header":"5. Operational Safeguards","level":3,"line_start":124,"line_end":150,"anchor":"#5-operational-safeguards"},
+        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":151,"line_end":183,"anchor":"#6-lot-drawn-from-an-elected-pool"}
       ]
     },
     "subcore_20.050_role_holders_interpretive_bodies.md": {
