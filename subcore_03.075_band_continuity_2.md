@@ -142,7 +142,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - deployment; or
       - material fulfillment of or release from certification conditions.
     - **Rule:**
-      - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); it does not absorb or replace sibling audit modes, including:
+      - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
+      - SAC does not absorb or replace these sibling audit modes:
         - System Data Types Record audits;
         - System Classification Record audits;
         - steward assurance reviews;
