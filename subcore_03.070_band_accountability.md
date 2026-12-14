@@ -1079,7 +1079,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
   - [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
-  - [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
+  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
 
 </details>
 

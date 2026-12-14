@@ -395,15 +395,15 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 **Trigger:** the lock is set by a final order of either of these kinds:
 
-- a final dissolution order under **CI-12.210 §4** (*Dissolution*), including the wind-down order of a forum whose dissolution or disbandment threshold under **CF-16.445 §6** (*Performance Thresholds and Alerts*) is crossed; or
-- a retirement order for a System under **CI-19.205 §5** (*Systems under Consequence Orders*).
+- a final dissolution order under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution), including the wind-down order of a forum whose dissolution or disbandment threshold under **CF-16.445 §6** (*Performance Thresholds and Alerts*) is crossed; or
+- a retirement order for a System under [Subcore 12-C §11 Systems under Consequence Orders](subcore_12.030_consequence_orders_dissolution.md#11-systems-under-consequence-orders).
 
 **Who the lock is about:**
 
 - the dissolved Chartered Party, or the dissolved Class P Operating Party that held no System Charter or Institutional Charter;
 - not any sentient who belonged to the dissolved party; and
 - not an Operating Party that is a single sentient, or a group of sentients acting together. For such a party:
-  - it is never dissolved under **CI-12.210 §4** (*Dissolution*);
+  - it is never dissolved under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution);
   - it is never the subject of this lock, and no lock under this entry reaches a sentient through it; and
   - the individual locks and **Chapter Fourteen** apply to the sentients involved instead.
 
@@ -424,7 +424,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - **Does not by itself restrict:**
   - **Other parties and buyers:**
     - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;
-    - a good-faith purchaser, an independent successor created by a structural-separation order under **CI-19.205 §3** (*Supervised Operation and Receivership*), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
+    - a good-faith purchaser, an independent successor created by a structural-separation order under [Subcore 12-C §8 Supervised Operation and Receivership](subcore_12.030_consequence_orders_dissolution.md#8-supervised-operation-and-receivership), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
   - **Members and named successors:**
     - members, workers, and dependents of the dissolved Chartered Party joining, working in, or being served by another Operating Party;
     - the receiver, liquidator, or successor that the dissolution order itself names to carry services, records, and challenge pathways forward;
@@ -440,7 +440,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 **Correction and review:**
 
 - **Corrective conditions:**
-  - **Permanent form:** where the order records pervasive anti-constitutional conduct or unremedied Irreversible Harm under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment), nothing runs with time. Passage of time, apology, a resolved cause, prior contribution, capital, a change of holders, or a change of name or form cannot lift the lock by itself. It ends only on a published finding of independent review that the dissolution order was set aside under **CI-19.205 §6** (*Review, Fairness, and Enforcement*) or that material new verified facts show the violation finding it rested on was wrong.
+  - **Permanent form:** where the order records pervasive anti-constitutional conduct or unremedied Irreversible Harm under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment), nothing runs with time. Passage of time, apology, a resolved cause, prior contribution, capital, a change of holders, or a change of name or form cannot lift the lock by itself. It ends only on a published finding of independent review that the dissolution order was set aside under [Subcore 12-C §12 Review, Fairness, and Enforcement](subcore_12.030_consequence_orders_dissolution.md#12-review-fairness-and-enforcement) or that material new verified facts show the violation finding it rested on was wrong.
   - **Restorable form:** where the order records neither permanent-lock ground, the lock ends on a published finding of independent review that the cause the order found is resolved, the remedy owed is delivered, the safeguards that would stop a repeat are in place, and a return is safer than continued exclusion for the protected interests. Apology, prior contribution, capital, or a change of name or form cannot satisfy that finding of independent review by itself.
 - **Review route and reassessment:**
   - **Who reviews:** an independent review, run outside the dissolved Chartered Party, outside the issuing panel, and outside any body whose authority the lock limits.
@@ -605,7 +605,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - **Through others:** doing any of these through a nominee, proxy, system, or successor.
 - **Reduction by default:** what the subject runs is brought down to a scale at which its risks are no longer material risks at scale, or under another lawful holder who is shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
   - **Safe handover first:** the reduction is staged so that those who depend on the activity are not cut off before substitutes are in place.
-  - **On an Operating Party:** it is carried out as a contraction order under **CI-19.205 §2** (*Contraction Order*). It reduces the activity and does not dissolve the Operating Party.
+  - **On an Operating Party:** it is carried out as a contraction order under [Subcore 12-C §7 Contraction Order](subcore_12.030_consequence_orders_dissolution.md#7-contraction-order). It reduces the activity and does not dissolve the Operating Party.
   - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way; only *Early easing, in steps* below or the end of the lock can.
 - **Does not by itself restrict:**
   - **Ordinary work and lesser risks:**

@@ -304,8 +304,8 @@ flowchart TB
     D{"§7 Does the formation check pass?"}
     F["§8 A holder fails the formation check<br/><br/>Fix the failure, not the Chartered Party:<br/>replace the holder, or fix the cause<br/>A short window to answer,<br/>a longer one to resolve it"]
     W{"§8 Is the resolution window still open?"}
-    R[["CI-12.210 and CI-19.205 — Structural review<br/><br/>Only a forum decides<br/>Lightest step that protects others<br/><br/>Outside this chapter"]]
-    E[["CI-12.210 and CI-19.205 — Contract below Class L, or dissolve<br/><br/>Dissolution only as a last step<br/>§7.5 A dissolved Chartered Party may<br/>not return while the lock stands<br/><br/>Outside this chapter"]]
+    R[["Subcore 12-C — Structural review<br/><br/>Only a forum decides<br/>Lightest step that protects others<br/><br/>Chapter Twelve subcore"]]
+    E[["Subcore 12-C — Contract below Class L, or dissolve<br/><br/>Dissolution only as a last step<br/>§7.5 A dissolved Chartered Party may<br/>not return while the lock stands<br/><br/>Chapter Twelve subcore"]]
     Q -->|"Yes"| C
     Q -->|"No"| P
     P -.->|"Becomes material, or claims compliance — §3"| C
@@ -403,7 +403,7 @@ This limit applies when a forum with jurisdiction has ordered an [Interim Hold](
 A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
 
 - A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
-- A dissolved Chartered Party: a final dissolution order under **CI-12.210 §4** (*Dissolution*) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
+- A dissolved Chartered Party: a final dissolution order under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
 
 None of the three gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
 
@@ -715,7 +715,7 @@ The same clock applies to certification seats. If the map does not name who star
 
 - **What the institution can do:**
   - **Keep operating and keep certifying:** The **CI-6.205 §2** (*Functional Separation Lanes*) lane map places the seat in the meantime, so no certification pass stops.
-  - **Fix the defect:** It places the seat by a dated amendment of the map. It has the usual response window and resolution window (**CI-12.210 §3** (*Notice, Response, and Resolution*), [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)), counted from the logged notice of the gap.
+  - **Fix the defect:** It places the seat by a dated amendment of the map. It has the usual response window and resolution window ([Subcore 12-C §5 Notice, Response, and Resolution](subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution), [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)), counted from the logged notice of the gap.
 - **What the institution cannot do:**
   - **Use the gap to stop a certification:** An unplaced certification seat is never a reason to pause, delay, or block a certification pass.
   - **Leave the gap open past the resolution window:** If the seat is still unplaced when that window ends, the System Charter or Institutional Charter is invalid on the same terms as for a gap in the Standing-Record entries ([§6.7.1 When a Gap Exists and How It Is Logged](#671-when-a-gap-exists-and-how-it-is-logged)).
@@ -936,8 +936,7 @@ The formation check is kept in proportion to what it protects:
 - Downstream:
   - [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (S9-D §4.5);
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - **CI-12.210** (*Institutional failure and dissolution*);
-  - **CI-19.205** (*Institutional accountability and sanctions*);
+  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 - Read with: [Interim Hold](subcore_03.070_band_accountability.md#interim-hold); [Freeze](subcore_03.070_band_accountability.md#freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
@@ -1024,8 +1023,8 @@ When the standing check or the authenticity check finds that the holder of a cov
 If a failure is still not resolved when the resolution window ends:
 
 - **Not stopped:** The Chartered Party is not stopped, and the miss is a finding in its next certification.
-- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under **CI-12.210** (*Institutional failure and dissolution*) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
-- **The ladder:** That review follows the ladder in **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*), each step only where the lighter measures cannot protect the Constitution's obligations:
+- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
+- **The ladder:** That review follows the ladder in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*), each step only where the lighter measures cannot protect the Constitution's obligations:
   - directed correction;
   - constrained authority;
   - a contraction order that returns the Chartered Party to below Class L;

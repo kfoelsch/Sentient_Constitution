@@ -195,7 +195,7 @@ A forum host, a certifying body, an Institutional Certification Record office, a
     - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
 - Downstream: [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening); [Subcore 9-F §6](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 - Read with:
-  - **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*);
+  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*);
   - **CI-20.205 §1** (*Shared Staffing and Competency Requirement*);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
@@ -276,7 +276,7 @@ Apart from the Systems and the certification conditions, an outcome has only the
   - **Reopening and the cascade:** A review can be reopened, and a failed System certification can affect the Institution. See [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
   - **Standing:** An outcome can touch a sentient's standing only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 
-Sanctions, dissolution, and institutional-failure consequences stay with **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*). This file creates none of them.
+Sanctions, dissolution, and institutional-failure consequences stay with [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*). This file creates none of them.
 
 <a id="42-certification-defects-and-correction"></a>
 
@@ -342,7 +342,7 @@ Two points are specific to an Institution:
    - The status does not certify or block any System by itself. The System's own certification pass decides.
 4. **Seats in other bodies' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
 5. **Referral:** Route each disputed institutional certification issue to the forum family with jurisdiction over that question. There are three routes:
-   - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*) where:
+   - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) where:
      - the finding is able and not willing;
      - a revocation rests on concealment or fraudulent evidence; or
      - a failed formation check was not resolved inside the resolution window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (*Resolution window*).
@@ -358,7 +358,7 @@ Not Certified status does not open any of the three narrow gates in **Article XI
 
 - a lock on a named sentient's authority;
 - an Interim Hold on a named sentient's authority; and
-- a lock on an Operating Party itself. This binds an Institution only where a lock actually sits on it, such as the Dissolution Reformation Lock under **CI-12.210 §4** (*Dissolution*). Not Certified status is not such a lock.
+- a lock on an Operating Party itself. This binds an Institution only where a lock actually sits on it, such as the Dissolution Reformation Lock under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution). Not Certified status is not such a lock.
 
 Whether an Operating Party falls outside the right to form, under *Authentic formation* in [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), is for the forums to decide on that Article's terms. This file does not decide it.
 

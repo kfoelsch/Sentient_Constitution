@@ -130,7 +130,7 @@
       "owners": [
         "CI-4.210",
         "CI-6.205",
-        "CI-12.210 §4"
+        "CI-12.210"
       ],
       "why": "Institutional design (Chapter Six) and dissolution (Chapter Twelve) carry out the registration and dissolution route of this right."
     },
@@ -373,9 +373,10 @@
       "file": "core_19.000_enforcement.md",
       "heading": "4. Who Carries Outcomes Out",
       "owners": [
-        "CI-19.205",
+        "CI-12.210",
         "CI-19.210"
-      ]
+      ],
+      "why": "Consequence orders against a Chartered Party are set in Chapter Twelve and Subcore 12-C; the institution's own duties while an order is carried out stay in the institutions file with Core home 12."
     },
     {
       "file": "subcore_08.020_system_alignment_certification_evaluation.md",
@@ -450,7 +451,7 @@
         "CI-6.205",
         "CI-16.205",
         "CI-16.210",
-        "CI-19.205",
+        "CI-12.210",
         "CJS-3.110 §6"
       ],
       "why": "Subcore files have no Core home of their own; receiving reports, assurance and incident notice, lane safeguards, fair procedure, escalation, sanctions, and the shared routing chain are carried out in the institutions and joint implementation files."

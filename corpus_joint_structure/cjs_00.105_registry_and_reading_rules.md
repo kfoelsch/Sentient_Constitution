@@ -352,16 +352,16 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 | **Audit midpoint** | interval | The audit that falls half-way between certification passes | Review cadence |
 | **Audit advance allowance** | interval | How far a body may move its own audit earlier | Review cadence |
 
-**B. The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check); [CI-12.210 §3](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-3-notice-response-and-resolution) (*Notice, Response, and Resolution*))
+**B. The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check); [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution))
 
 | Name | Kind | What it times | Set in |
 |---|---|---|---|
-| **Response window** | window | The short window for a Chartered Party to answer a request, a notice, a failed finding, or a classification challenge; it takes the length of the matching tier's intake target | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
-| **Resolution window** | window | The longer window to publish the missing System Charter or Institutional Charter or to resolve a failed finding; it takes the length of the matching tier's outer bound | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
+| **Response window** | window | The short window for a Chartered Party to answer a request, a notice, a failed finding, or a classification challenge; it takes the length of the matching tier's intake target | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); Subcore 12-C §5 (*Notice, Response, and Resolution*) |
+| **Resolution window** | window | The longer window to publish the missing System Charter or Institutional Charter or to resolve a failed finding; it takes the length of the matching tier's outer bound | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); Subcore 12-C §5 (*Notice, Response, and Resolution*) |
 | **Challenge extension** | window | Extends the resolution window while a classification challenge is pending | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*) |
-| **Good-faith extension** | window | One extension of the resolution window on a showing of good-faith progress and no continuing harm | CI-12.210 §3 (*Notice, Response, and Resolution*) |
+| **Good-faith extension** | window | One extension of the resolution window on a showing of good-faith progress and no continuing harm | Subcore 12-C §5 (*Notice, Response, and Resolution*) |
 
-Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L, and a class in question counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis, until it is settled, or at Tier C where it holds none or holds Class P. Class P takes Tier P where **CI-12.210 §3** (*Notice, Response, and Resolution*) applies to it.
+Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L, and a class in question counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis, until it is settled, or at Tier C where it holds none or holds Class P. Class P takes Tier P where [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) applies to it.
 
 The two extensions are different rules in different owners. Neither stands in for the other.
 
@@ -369,8 +369,8 @@ The two extensions are different rules in different owners. Neither stands in fo
 
 | Name | Kind | What it times | Set in |
 |---|---|---|---|
-| **Watch period** | period | Keeping a matter open after a verified resolution to see whether it holds | [CI-12.210 §3](../corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-3-notice-response-and-resolution) (*Notice, Response, and Resolution*) |
-| **Order term** | term | The life of a contraction order | [CI-19.205 §2](../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-2-contraction-order) (*Contraction Order*) |
+| **Watch period** | period | Keeping a matter open after a verified resolution to see whether it holds | [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) |
+| **Order term** | term | The life of a contraction order | [Subcore 12-C §7 Contraction Order](../subcore_12.030_consequence_orders_dissolution.md#7-contraction-order) |
 | **Host replacement window** | window | Time for members to adopt another host after a host fails | [CI-20.205 §7](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-7-practice-license-practice-clearance-and-joint-professional-practice) (*Practice License, Practice Clearance, and Joint Professional Practice*) |
 | **Cooling-off period** | period | The gap before a former member, panelist, or staff member may take an influence role | [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) |
 

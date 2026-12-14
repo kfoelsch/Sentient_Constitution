@@ -403,16 +403,16 @@
       "snippet": "The ordinary minimum is at least **CF-16.420 §3.2** (*Scope-Anchored Disposition Effect*) when pattern or shared-practice stakes are material. Adopting document"
     },
     {
-      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::86bf1da78d96",
-      "snippet": "- where a consequence matter is open, the findings, rung, order terms, verification result, term and review dates, and any defiance finding that **CI-12.210 §1*"
-    },
-    {
       "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::be955faff19b",
       "snippet": "They must remain consistent with **CF-16.430** (*Forum forensic and analytical support*) (forensic support), **CF-16.435** (*Independent investigative service a"
     },
     {
       "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::d6a19b35e708",
       "snippet": "Where feasible in cross-forum anti-self-judging cases, the **CF-16.410 §12** (*Certifier for Inability-to-Form Findings*) certifier should include or obtain rev"
+    },
+    {
+      "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::e951cd2c07a4",
+      "snippet": "- where a consequence matter is open, the findings, rung, order terms, verification result, term and review dates, and any defiance finding that [Subcore 12-C §"
     },
     {
       "key": "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md::ec575dbbf180",
@@ -443,6 +443,10 @@
       "snippet": "Operational detail for non-forum institutions sits in **[CI-16.205](../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-1"
     },
     {
+      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::5e494edaede2",
+      "snippet": "- dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, after a body outside the forum and its family has verified the f"
+    },
+    {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::77205b660e42",
       "snippet": "Remedy systems under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (*Remedy-System Durability*), *"
     },
@@ -453,10 +457,6 @@
     {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::e044b486d80b",
       "snippet": "When **backlog**, **accessibility**, **accuracy**, **publication**, **forum-damage**, **constitutional-alignment**, or **remediation-closure** failures cross **"
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::f091b274ccf1",
-      "snippet": "- dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, after a body outside the forum and its family has verified the f"
     },
     {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::fd673354da51",
@@ -691,12 +691,12 @@
       "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [CI-20.205 §6](ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::91fa2e376513",
-      "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../subcore_03.075_band_co"
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::7d38f95beab4",
+      "snippet": "For a certification seat, silence is a defect the **CI-6.205 §2** (*Functional Separation Lanes*) lane map covers in the meantime, not a reason a certification "
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::963895e1e175",
-      "snippet": "For a certification seat, silence is a defect the **CI-6.205 §2** (*Functional Separation Lanes*) lane map covers in the meantime, not a reason a certification "
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::91fa2e376513",
+      "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../subcore_03.075_band_co"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::a69e2eed7d2c",
@@ -711,7 +711,7 @@
       "snippet": "- System Certification Record duties remain with [Subcore 8-F §3 System Certification Record](../subcore_08.060_system_alignment_certification_records_recertifi"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::fc665c295a28",
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::f6e5d3b97b66",
       "snippet": "The lane map does not place the verify-or-authorize seat, which belongs to the forums assigned under [Subcore 8-D §3.2 Supervisory Sequence](../subcore_08.040_s"
     },
     {
@@ -751,28 +751,16 @@
       "snippet": "Where a multi-member body uses a different deciding-bench balance or materially different hybrid staging, the document must publish substitute capture safeguard"
     },
     {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::1aeb6c6edba4",
-      "snippet": "In **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*), \"Chartered Party\" reads to include "
-    },
-    {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::302cb753c07b",
-      "snippet": "This section, **CI-12.210 §2** (*Findings Before Any Order*), **CI-12.210 §3** (*Notice, Response, and Resolution*), **CI-12.210 §4** (*Dissolution*), and **CI-"
-    },
-    {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::31c1d014a5a3",
-      "snippet": "The pre-order findings in **CI-12.210 §2** (*Findings Before Any Order*) and the test in **CI-12.210 §4** (*Dissolution*) *When available* apply to a forum as t"
-    },
-    {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::77527d371ba3",
-      "snippet": "- for each rung ordered under **CI-19.205 §1** (*Correction and Constrained Authority*) through **CI-19.205 §5** (*Systems under Consequence Orders*), and for d"
-    },
-    {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::84b3c46bab15",
       "snippet": "- a duty to **open or join** dissolution review or alignment-supervision review within the **intake target** of the matching tier ([CF-16.445 §5.1](../corpus_fo"
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::9c2074eb4ace",
       "snippet": "- referrals to **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*), **CI-16.210** (*Cross-institution coordination and escalation*), **CI-4.2"
+    },
+    {
+      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::9ff64d51fe84",
+      "snippet": "- for each rung ordered under [Subcore 12-C §6 Correction and Constrained Authority](../subcore_12.030_consequence_orders_dissolution.md#6-correction-and-constr"
     },
     {
       "key": "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md::1569eb9a02fb",
@@ -791,20 +779,8 @@
       "snippet": "Shared coordination minimums live in **CJS-3.110 §6** (*integrity assurance and resilience operations*); forum routing and transfer detail lives in **CF-16.415*"
     },
     {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::577c431fb9d2",
-      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::66e659fbfa73",
-      "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-19.210** (*R"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::db28a68923b3",
-      "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](../core_04.050"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::fd317dc1b7e7",
-      "snippet": "The grounds for opening a matter, the pre-order findings, and the notice and resolution windows are in **CI-12.210 §1** (*Opening a Consequence Matter*) through"
+      "key": "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md::ca79fb8aa85d",
+      "snippet": "The grounds for opening a matter, the pre-order findings, and the notice and resolution windows are in [Subcore 12-C §3 Opening a Consequence Matter](../subcore"
     },
     {
       "key": "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md::018bd532fd41",
@@ -855,10 +831,6 @@
       "snippet": "The operational cluster chapters are **CJS-3.105** (*operational cluster library*), **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Term"
     },
     {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::1c6a38444278",
-      "snippet": "The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#"
-    },
-    {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::22d30051d387",
       "snippet": "Where owner text says a \"reasonable\" period or timeframe, it means **14 days**, the Tier B outer bound (the forum response time for a Tier B matter), whatever c"
     },
@@ -877,6 +849,10 @@
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::7ce93c5c30c4",
       "snippet": "When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-oper"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::cfb485b5d5bc",
+      "snippet": "The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::d534a1d7941a",
@@ -1715,7 +1691,7 @@
       "snippet": "- Owners: **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*), **Article XXIV** (*Interoperability, Portability, and Exit Integrity*), and **A"
     },
     {
-      "key": "subcore_03.090_band_participation.md::0abad93ef664",
+      "key": "subcore_03.090_band_participation.md::310129ff2848",
       "snippet": "Operational mechanics — registration, [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_contin"
     },
     {
@@ -1963,10 +1939,6 @@
       "snippet": "The protections covered are **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), **Arti"
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::26ce7e63d88e",
-      "snippet": "Suspension, receivership, structural separation, and dissolution stay with the forum with jurisdiction under **CI-12.210** (*Institutional failure and dissoluti"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::9eb602e630fc",
       "snippet": "- [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-"
     },
@@ -2003,16 +1975,16 @@
       "snippet": "The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-seque"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::11f434017722",
-      "snippet": "- **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findings, notice, response, and resolution window of **CI-12.210 §2** (*F"
-    },
-    {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::b56aad878989",
       "snippet": "It also covers a defect in the Institution's own conduct under an evaluation in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_align"
     },
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::b6412059bb0b",
       "snippet": "The notice opens a first certification limited to the new authority, judged against the Institutional Charter and the evaluations in [Subcore 9-B §4 Whole-Insti"
+    },
+    {
+      "key": "subcore_09.050_new_material_authority_system_reopening.md::f7c865a77021",
+      "snippet": "- **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findings, notice, response, and resolution window of [Subcore 12-C §4 Fin"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::9a43492d64e3",
@@ -2073,6 +2045,30 @@
     {
       "key": "subcore_12.010_special_locks.md::417e4118af07",
       "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::80ea630f85c4",
+      "snippet": "Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_ri"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::8a7c02a871e0",
+      "snippet": "The pre-order findings in [§4 Findings Before Any Order](#4-findings-before-any-order) and the test in [§9 Dissolution](#9-dissolution) *When available* apply t"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::a414d2bcdc28",
+      "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-19.210** (*R"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::a7428dfa547d",
+      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::ddae971568bd",
+      "snippet": "In this file, and in **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*), \"Chartered Party\""
+    },
+    {
+      "key": "subcore_12.030_consequence_orders_dissolution.md::ff36d26a7be0",
+      "snippet": "This section, [§4 Findings Before Any Order](#4-findings-before-any-order), [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution), [§6 Correc"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::6802b1181c27",

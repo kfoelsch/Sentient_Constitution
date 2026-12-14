@@ -1263,6 +1263,20 @@
       "ordinal_name": "12-B"
     },
     {
+      "old_id": "Subcore 12-C",
+      "original_file": "subcore_12.030_consequence_orders_dissolution.md",
+      "machine_id": "SUB-12030",
+      "display_id": "S12-C",
+      "layer": "SUBCORE",
+      "core_home": "12",
+      "title": "12-C",
+      "destination_file": "subcore_12.030_consequence_orders_dissolution.md",
+      "status": "active",
+      "machine_number": "12030",
+      "layer_digit": "0",
+      "ordinal_name": "12-C"
+    },
+    {
       "old_id": "Chapter 11",
       "original_file": "core_19.000_final_effect_restoration_enforcement.md",
       "machine_id": "13000",

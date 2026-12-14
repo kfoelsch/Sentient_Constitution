@@ -783,7 +783,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these gates limit;
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
-  - **CI-12.210 §4** (*Dissolution*); and
+  - [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution); and
   - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4).
 - Downstream: [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation), and Chapter Five [§4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).
 </details>
@@ -869,7 +869,7 @@ Every sentient has the right to form and run institutions and enterprises, which
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](#article-xiii-a-locks-and-holds-on-institutional-authority) for the three narrow gates;
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
-  - **CI-12.210 §4** (*Dissolution*);
+  - [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution);
   - [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (17.000 §4)
   - [**Article XIII-C** (*Recertification for New Material Authority*)](#article-xiii-c-recertification-for-new-material-authority) for the wait on new material authority
   - [**Article XIII-D** (*Practice Licenses and Practice Clearances*)](#article-xiii-d-practice-licenses-and-practice-clearances) for the requirements on named acts
@@ -892,7 +892,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 - [Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity)
 - [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
-- [Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-4-dissolution)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
 
 </details>
 <br>

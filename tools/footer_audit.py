@@ -101,6 +101,7 @@ CORE_CHAIN = (
     "core_12.000_violation_consequences.md",
     "subcore_12.010_special_locks.md",
     "subcore_12.020_protective_containment_and_stasis.md",
+    "subcore_12.030_consequence_orders_dissolution.md",
     "core_13.000_final_effect_restoration_enforcement.md",
     "subcore_13.010_cross_adopter_checks_remedy_durability.md",
     "core_14.000_misconduct_designation.md",
