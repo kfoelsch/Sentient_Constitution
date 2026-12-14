@@ -84,8 +84,8 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Done |  |
 | 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Done |  |
 | 66 | [cf_16.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Done | Migration candidate: §8 Class C floor for forum chambers and the one-year attachment maximum (with CI-8.210 §3.3) |
-| 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Not checked |  |
-| 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Not checked |  |
+| 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Done |  |
+| 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Done | Migration candidates: §9 Backup Record Authority and §11 Backup Record Custodian (Subcore 10-B §7 relies on them), with the seven-day registrar clocks in §7 and §8 and the §10 restricted-information clock |
 | 69 | [cf_16.420_appeal_secondary_review_exhaustion_pathways.md](../../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md) | Not checked |  |
 | 70 | [cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Not checked |  |
 | 71 | [cf_16.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_16.430_forum_forensic_analytical_support.md) | Not checked |  |

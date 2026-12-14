@@ -355,6 +355,22 @@
       "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
     },
     {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::71048ab91aa7",
+      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::8a1a55caf39b",
+      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::8a1a55caf39b#2",
+      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
+    },
+    {
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::a53eee89873a",
+      "snippet": "- It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup Record Custodian under **CF-16.415 §11** (*Backup Record Cu"
+    },
+    {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::afa4207f146d",
       "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)) and the registrars (**CF-16.415 §7** (*Institutional and Local Registrars*), *"
     },
