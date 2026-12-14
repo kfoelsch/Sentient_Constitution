@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:23:37+00:00",
+  "generated_at": "2026-12-14T06:25:08+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2644,17 +2644,17 @@
       ]
     },
     "subcore_20.020_selection_funding.md": {
-      "total_lines": 119,
+      "total_lines": 191,
       "sections": [
-        {"header":"SUBCORE 20-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":119,"anchor":"#subcore-20-b-selection-funding"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Funding Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":44,"anchor":null},
-        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":45,"line_end":59,"anchor":"#3-disclosure-register-and-protected-identity-route"},
-        {"header":"4. Anti-Circumvention","level":3,"line_start":60,"line_end":72,"anchor":"#4-anti-circumvention"},
-        {"header":"5. Contribution Caps","level":3,"line_start":73,"line_end":83,"anchor":"#5-contribution-caps"},
-        {"header":"6. Third-Party Spending Limits","level":3,"line_start":84,"line_end":94,"anchor":"#6-third-party-spending-limits"},
-        {"header":"7. Public Support Default Design","level":3,"line_start":95,"line_end":104,"anchor":"#7-public-support-default-design"},
-        {"header":"8. Outcome Review Measures","level":3,"line_start":105,"line_end":119,"anchor":"#8-outcome-review-measures"}
+        {"header":"SUBCORE 20-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-20-b-selection-funding"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why the Funding Detail Is the Same for Every Adopter","level":3,"line_start":32,"line_end":62,"anchor":null},
+        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":63,"line_end":86,"anchor":"#3-disclosure-register-and-protected-identity-route"},
+        {"header":"4. Anti-Circumvention","level":3,"line_start":87,"line_end":108,"anchor":"#4-anti-circumvention"},
+        {"header":"5. Contribution Caps","level":3,"line_start":109,"line_end":128,"anchor":"#5-contribution-caps"},
+        {"header":"6. Third-Party Spending Limits","level":3,"line_start":129,"line_end":148,"anchor":"#6-third-party-spending-limits"},
+        {"header":"7. Public Support Default Design","level":3,"line_start":149,"line_end":167,"anchor":"#7-public-support-default-design"},
+        {"header":"8. Outcome Review Measures","level":3,"line_start":168,"line_end":191,"anchor":"#8-outcome-review-measures"}
       ]
     },
     "subcore_20.030_voting_entitlement.md": {
