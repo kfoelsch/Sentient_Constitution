@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:25:41+00:00",
+  "generated_at": "2026-12-14T15:28:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3562,17 +3562,17 @@
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {
-      "total_lines": 252,
+      "total_lines": 246,
       "sections": [
-        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":252,"anchor":null},
-        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":91,"line_end":111,"anchor":null},
-        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":112,"line_end":122,"anchor":null},
-        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":123,"line_end":152,"anchor":null},
-        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":153,"line_end":171,"anchor":null},
-        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":172,"line_end":198,"anchor":null},
-        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":199,"line_end":217,"anchor":null},
-        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":218,"line_end":230,"anchor":null},
-        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":231,"line_end":252,"anchor":null}
+        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":246,"anchor":null},
+        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":85,"line_end":105,"anchor":null},
+        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":106,"line_end":116,"anchor":null},
+        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":117,"line_end":146,"anchor":null},
+        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":147,"line_end":165,"anchor":null},
+        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":166,"line_end":192,"anchor":null},
+        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":193,"line_end":211,"anchor":null},
+        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":212,"line_end":224,"anchor":null},
+        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":225,"line_end":246,"anchor":null}
       ]
     },
     "corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {

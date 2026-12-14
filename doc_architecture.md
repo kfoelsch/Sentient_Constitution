@@ -1755,4 +1755,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and seventeenth move (Subcore 3-L2 consistency check; layout and link-label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Compared the System Alignment Certification Trace with the Chapter Three numbering register and its cited owners. No duty, authority, threshold, clock, or scope changed. The Trace now groups its constitutional frame, downstream links, and read-with references by topic; the Chapter Sixteen locator is corrected from 21.000 to 16.000. The focused list review continues: 48 long lists and 13 inline lists remain in 3-L2.
 
+**One thousand seven hundred and eighteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-8.210 checked: 6 cleanup items. The file-level Read with list drops five self-references and gains Subcore 6-A §3. The composition cites in §3.2 now point straight to [Subcore 6-A §3 Composition of Delegated Binding Bodies](subcore_06.010_constitutional_lanes.md#3-composition-of-delegated-binding-bodies) and its §3.2, where the rules have lived since move 1675, instead of to CJS-24.110 §1 and §1.1, which now only point there. No rule changes.
+
 **Next file:** [README.md](README.md)
