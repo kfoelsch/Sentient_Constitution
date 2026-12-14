@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T10:25:04+00:00",
+  "generated_at": "2026-12-14T10:31:12+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1331,8 +1331,8 @@
         {"header":"Ecological Integrity","level":4,"line_start":86,"line_end":166,"anchor":"#ecological-integrity-constitutional"},
         {"header":"Ecological Recovery Capacity","level":4,"line_start":167,"line_end":259,"anchor":"#ecological-recovery-capacity-constitutional"},
         {"header":"Ecological Footprint","level":4,"line_start":260,"line_end":333,"anchor":"#ecological-footprint"},
-        {"header":"Sustainability","level":4,"line_start":334,"line_end":409,"anchor":"#sustainability"},
-        {"header":"Intergenerational Responsibility","level":4,"line_start":410,"line_end":491,"anchor":"#intergenerational-responsibility-constitutional"},
+        {"header":"Sustainability","level":4,"line_start":334,"line_end":406,"anchor":"#sustainability"},
+        {"header":"Intergenerational Responsibility","level":4,"line_start":407,"line_end":491,"anchor":"#intergenerational-responsibility-constitutional"},
         {"header":"Emergency and Contingency Cluster","level":4,"line_start":492,"line_end":527,"anchor":"#emergency-and-contingency-semi-independent"},
         {"header":"Emergency and Contingency","level":4,"line_start":528,"line_end":581,"anchor":"#emergency-and-contingency-constitutional"},
         {"header":"Constitutional Emergency and Contingency","level":4,"line_start":582,"line_end":636,"anchor":"#constitutional-emergency-and-contingency"},

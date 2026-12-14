@@ -352,16 +352,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The capacity of a system, activity, institution, or governance pathway to maintain, over time:
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
-    - resource continuity; and
-    - sentient [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing).
-  - **In scope — non-shifting condition:** without shifting material harm, depletion, or recovery burdens to:
-    - other communities;
-    - other systems;
-    - other species; or
-    - future sentients.
+  - **In scope:**
+    - **Covers:** The capacity of a system, activity, institution, or governance pathway to maintain, over time:
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
+      - resource continuity; and
+      - sentient [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing).
+    - It also covers maintaining those conditions without shifting material harm, depletion, or recovery burdens to:
+      - other communities, systems, or species; or
+      - future sentients.
+    - **Rule:** A sustainability claim must account for the continued condition of these environmental and wellbeing foundations and for material burdens shifted to others.
+    - **Not a defense:** productivity, efficiency, or growth does not establish sustainability where ecological integrity or environmental preconditions materially deteriorate.
   - **Out of scope:**
     - short-horizon efficiency or growth metrics not claimed as sustainability; or
     - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) accounting alone, or [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility) as a sibling duty —
@@ -395,12 +396,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="sustainability-c"></a>
 - **What must hold**
   - **Primary failure:** sustainability labels that mask:
-    - depletion;
-    - ecological degradation;
-    - unaccounted externalities;
-    - displaced harms;
-    - foreseeable future burden; or
-    - harm shifted to other communities or future sentients.
+    - **Depletion and degradation:** depletion, ecological degradation, or unaccounted externalities; or
+    - **Shifted burdens:** displaced harms, foreseeable future burden, or harm shifted to other communities or future sentients.
   - **Secondary failure:** productivity, efficiency, or growth offered as sustainable where ecological integrity or environmental preconditions materially deteriorate.
 
 ---
@@ -415,29 +412,32 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) ecological-preconditions discipline where decisions allocate foreseeable burdens across time.
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
-  - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
-  - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
-  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
-  - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage),
-  - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), and
-  - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
+  - **Ecological conditions:**
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
+    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
+    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
+    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+  - **Community continuity:**
+    - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
+    - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and
+    - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing); and
+  - **Assessment controls:**
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and
+    - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
 
 </details>
 
 <br>
 
 - **What it is**
-  - **In scope:** The duty to account for reasonably foreseeable material effects of present decisions on:
-    - future sentients;
-    - future communities;
-    - ecological systems;
-    - cultural and heritage continuity;
-    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity); and
-    - the durability of Rights-Floor conditions.
+  - **In scope:**
+    - **Covers:** The duty to account for reasonably foreseeable material effects of present decisions on:
+      - future sentients and future communities;
+      - ecological systems, including [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity); and
+      - cultural and heritage continuity and the durability of Rights-Floor conditions.
+    - **Rule:** Account for reasonably foreseeable material effects of present decisions on future sentients, communities, ecological systems, and Rights-Floor durability, including when those affected are not yet identified or participating.
+    - **Not a defense:** affected future parties are not out of scope merely because they are not yet identified or presently participating.
   - **Out of scope:** ordinary present-horizon planning with no reasonably foreseeable material effect on future sentients, communities, ecological systems, or Rights-Floor durability.
 <a id="intergenerational-responsibility-constitutional-a"></a>
 - **How to measure and assess**
