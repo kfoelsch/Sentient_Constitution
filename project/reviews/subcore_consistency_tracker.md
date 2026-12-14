@@ -99,7 +99,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Done | placement block lacks Upstream/Downstream lines |
 | 62 | 20-A | [subcore_20.010_governance_disclosure.md](../../subcore_20.010_governance_disclosure.md) | Done |  |
 | 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Done |  |
-| 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Not checked |  |
+| 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Done |  |
 | 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Not checked |  |
 | 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
 | 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
