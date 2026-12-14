@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:29:24+00:00",
+  "generated_at": "2026-12-14T06:30:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2684,13 +2684,13 @@
       ]
     },
     "subcore_20.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 84,
+      "total_lines": 122,
       "sections": [
-        {"header":"SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":84,"anchor":"#subcore-20-e-role-holders-and-interpretive-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":23,"line_end":44,"anchor":null},
-        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":45,"line_end":67,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
-        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":68,"line_end":84,"anchor":"#4-interpretive-body-composition-controls"}
+        {"header":"SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":122,"anchor":"#subcore-20-e-role-holders-and-interpretive-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":32,"line_end":62,"anchor":null},
+        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":63,"line_end":94,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
+        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":95,"line_end":122,"anchor":"#4-interpretive-body-composition-controls"}
       ]
     },
     "subcore_20.060_binding_collective_choice.md": {

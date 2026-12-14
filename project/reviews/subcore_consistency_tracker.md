@@ -101,7 +101,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 63 | 20-B | [subcore_20.020_selection_funding.md](../../subcore_20.020_selection_funding.md) | Done |  |
 | 64 | 20-C | [subcore_20.030_voting_entitlement.md](../../subcore_20.030_voting_entitlement.md) | Done |  |
 | 65 | 20-D | [subcore_20.040_sortition_integrity.md](../../subcore_20.040_sortition_integrity.md) | Done |  |
-| 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Not checked |  |
+| 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Done |  |
 | 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Not checked |  |
 | 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Not checked | New 2026-12-12 (move 1553) |
 | 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
