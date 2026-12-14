@@ -382,7 +382,12 @@
       "heading": "3. System Class Evaluation",
       "owners": [
         "CS-4.345",
-        "CS-8.305 §7"
+        "CS-8.305 §7",
+        "CJS-3.130 §19",
+        "CJS-3.130 §20",
+        "CJS-3.130 §21",
+        "CJS-3.135 §22",
+        "CJS-3.135 §23"
       ],
       "why": "Subcore files have no Core home of their own; class evaluation is carried out in the classification machinery and the system lifecycle files."
     },
