@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1671
+# Archived doc_architecture move history: moves 1527–1672
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -352,3 +352,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and seventieth move (CJS-3.140 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.140](../corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) (*oDef Parse Mechanics*) was compared with Chapters Two, Three, and Twenty-Four, Subcores 3-A and 3-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: the Trace of each of §13 and §14 no longer lists its own section under Read with.
 
 **One thousand six hundred and seventy-first move (CJS-6.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-6.105](../corpus_joint_structure/cjs_06.105_support_hosting_classification.md) (*Support, Hosting, and Classification*) was compared with Chapters Six and Sixteen, Subcore 3, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: a self-reference removed from the §9 Trace; a bare §6 link given its chapter; and Adjudication and Dispute Resolution and Material Control Line linked to their definitions.
+
+**One thousand six hundred and seventy-second move (CJS-14.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-14.105](../corpus_joint_structure/cjs_14.105_application_vignettes.md) (*Application Vignettes*) was compared with Chapters Eleven, Twelve, Fourteen, Sixteen, and Seventeen, Subcores 8-F, 10-B, 10-D, and 10-F, and the stage targets in CF-16.445 §5.1. The milestone tables match CF-16.445 §5.1. No change of meaning and nothing to migrate to the subcore: the vignettes are examples. Cleanup, 13 items: a bare Chapter Twelve §3.2 link given its chapter and title; a missing space before a gloss restored in 11 places across the corpora; and the CU-1 pointer in CF-16.445 now names the Correction Urgency definition.
