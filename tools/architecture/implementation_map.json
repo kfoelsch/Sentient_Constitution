@@ -707,6 +707,14 @@
       "why": "Subcore files have no Core home of their own; institutional custody of the Adoption Transition and system migration governance are carried out in the institutions and systems implementation files."
     },
     {
+      "file": "subcore_04.090_adoption_transition_architecture.md",
+      "heading": "11. Rights-Floor Attainment Ledger",
+      "owners": [
+        "CI-4.275"
+      ],
+      "why": "Subcore files have no Core home of their own; the ledger row format and each institution's ledger owner, verifying authority, and publication channel are carried out in the institutions Adoption Transition file."
+    },
+    {
       "file": "subcore_06.010_constitutional_lanes.md",
       "heading": "1. Constitutional Lanes and Functional Separation",
       "owners": [

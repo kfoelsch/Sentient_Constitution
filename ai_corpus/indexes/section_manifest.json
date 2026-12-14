@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:06:53+00:00",
+  "generated_at": "2026-12-14T15:10:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1665,19 +1665,30 @@
       ]
     },
     "subcore_04.090_adoption_transition_architecture.md": {
-      "total_lines": 343,
+      "total_lines": 488,
       "sections": [
-        {"header":"SUBCORE 4-C: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":343,"anchor":"#subcore-4-c-adoption-transition-architecture-and-operational-pushes"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":64,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":65,"line_end":98,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
-        {"header":"3. Overview: The Five Pushes and the Gate Loop","level":3,"line_start":99,"line_end":156,"anchor":"#3-overview-the-five-pushes-and-the-gate-loop"},
-        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":157,"line_end":182,"anchor":"#4-push-1-map-the-legacy-landscape"},
-        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":183,"line_end":214,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
-        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":215,"line_end":244,"anchor":"#6-push-3-build-constitutional-public-institutions"},
-        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":245,"line_end":274,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
-        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":275,"line_end":295,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
-        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":296,"line_end":315,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
-        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":316,"line_end":343,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"}
+        {"header":"SUBCORE 4-C: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":488,"anchor":"#subcore-4-c-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":66,"line_end":99,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
+        {"header":"3. Overview: The Five Pushes and the Gate Loop","level":3,"line_start":100,"line_end":157,"anchor":"#3-overview-the-five-pushes-and-the-gate-loop"},
+        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":158,"line_end":183,"anchor":"#4-push-1-map-the-legacy-landscape"},
+        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":184,"line_end":215,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
+        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":216,"line_end":245,"anchor":"#6-push-3-build-constitutional-public-institutions"},
+        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":246,"line_end":275,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
+        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":276,"line_end":296,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
+        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":297,"line_end":316,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
+        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":317,"line_end":340,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"},
+        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":341,"line_end":488,"anchor":"#11-rights-floor-attainment-ledger"},
+        {"header":"11.1 Minimum Measure Families","level":4,"line_start":358,"line_end":376,"anchor":"#111-minimum-measure-families"},
+        {"header":"11.2 Measurement Rules","level":4,"line_start":377,"line_end":388,"anchor":"#112-measurement-rules"},
+        {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":389,"line_end":410,"anchor":"#113-enforcement-readiness-declarations"},
+        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":411,"line_end":421,"anchor":"#114-interim-enforcement-of-restraint-duties"},
+        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":422,"line_end":430,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
+        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":431,"line_end":441,"anchor":"#116-verification-scaled-to-material-stake"},
+        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":442,"line_end":453,"anchor":"#117-indicators-that-verification-is-unreliable"},
+        {"header":"11.8 Status and Consequences","level":4,"line_start":454,"line_end":464,"anchor":"#118-status-and-consequences"},
+        {"header":"11.9 Publication","level":4,"line_start":465,"line_end":475,"anchor":"#119-publication"},
+        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":476,"line_end":488,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
@@ -3497,27 +3508,18 @@
       ]
     },
     "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md": {
-      "total_lines": 615,
+      "total_lines": 432,
       "sections": [
-        {"header":"CI-4.275: Adoption Transition Governance and Institutional Evolution","level":1,"line_start":1,"line_end":615,"anchor":null},
+        {"header":"CI-4.275: Adoption Transition Governance and Institutional Evolution","level":1,"line_start":1,"line_end":432,"anchor":null},
         {"header":"CI-4.275 §1: Interface — **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) (Non-Compliant Property, Seizure, Voluntary Incentives)","level":2,"line_start":113,"line_end":144,"anchor":"#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives"},
         {"header":"CI-4.275 §2: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Trigger Catalog, Anti-Abuse Metrics, and Publication Requirements","level":2,"line_start":145,"line_end":191,"anchor":"#ci-142-article-xxxiii-g-trigger-catalog-anti-abuse-metrics-and-publication-requirements"},
         {"header":"CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remediation Requirements","level":2,"line_start":192,"line_end":267,"anchor":null},
-        {"header":"CI-4.275 §4: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Rights-Floor Attainment Ledger: Measures, Verification, and Publication","level":2,"line_start":268,"line_end":526,"anchor":null},
-        {"header":"CI-4.275 §4.1: Ledger Structure","level":3,"line_start":303,"line_end":326,"anchor":null},
-        {"header":"CI-4.275 §4.2: Minimum Measure Families","level":3,"line_start":327,"line_end":351,"anchor":null},
-        {"header":"CI-4.275 §4.3: Measurement Rules","level":3,"line_start":352,"line_end":369,"anchor":null},
-        {"header":"CI-4.275 §4.4: Enforcement-Readiness Declarations","level":3,"line_start":370,"line_end":397,"anchor":null},
-        {"header":"CI-4.275 §4.5: Interim Enforcement of Restraint Duties","level":3,"line_start":398,"line_end":414,"anchor":null},
-        {"header":"CI-4.275 §4.6: Interim Safeguards for Gap-Affected Sentients","level":3,"line_start":415,"line_end":429,"anchor":null},
-        {"header":"CI-4.275 §4.7: Verification (Scaled to Material Stake)","level":3,"line_start":430,"line_end":446,"anchor":null},
-        {"header":"CI-4.275 §4.8: Indicators That Verification Is Unreliable","level":3,"line_start":447,"line_end":464,"anchor":null},
-        {"header":"CI-4.275 §4.9: Status and Consequences","level":3,"line_start":465,"line_end":481,"anchor":null},
-        {"header":"CI-4.275 §4.10: Publication","level":3,"line_start":482,"line_end":498,"anchor":null},
-        {"header":"CI-4.275 §4.11: Use in Gates, Reauthorization, and Re-Baselining","level":3,"line_start":499,"line_end":513,"anchor":null},
-        {"header":"CI-4.275 §4.12: Implementation Custody (Local Publication Required)","level":3,"line_start":514,"line_end":526,"anchor":null},
-        {"header":"CI-4.275 §5: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Prioritizing Institutional Adoption Transition Targets","level":2,"line_start":527,"line_end":573,"anchor":null},
-        {"header":"CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements","level":2,"line_start":574,"line_end":615,"anchor":null}
+        {"header":"CI-4.275 §4: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Rights-Floor Attainment Ledger: Measures, Verification, and Publication","level":2,"line_start":268,"line_end":343,"anchor":null},
+        {"header":"CI-4.275 §4.1: Ledger Structure","level":3,"line_start":294,"line_end":317,"anchor":null},
+        {"header":"CI-4.275 §4.2: Binding Ledger Rules","level":3,"line_start":318,"line_end":330,"anchor":null},
+        {"header":"CI-4.275 §4.3: Implementation Custody (Local Publication Required)","level":3,"line_start":331,"line_end":343,"anchor":null},
+        {"header":"CI-4.275 §5: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Prioritizing Institutional Adoption Transition Targets","level":2,"line_start":344,"line_end":390,"anchor":null},
+        {"header":"CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements","level":2,"line_start":391,"line_end":432,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md": {

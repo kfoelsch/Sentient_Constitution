@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1661
+# Archived doc_architecture move history: moves 1527–1663
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -332,3 +332,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and sixtieth move (Subcore 3-L3 Ecological Integrity failure grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing primary failure indicators as harm and degradation, misleading assurance, and irreplaceable loss. The focused long-list count fell from 70 to 69; 25 inline-list flags remain. No failure condition or scope changed.
 
 **One thousand six hundred and sixty-first move (CJS-3.125 consistency check; cleanup; 2026-12-14; committed).** [CJS-3.125](../corpus_joint_structure/cjs_03.125_accountability_operations.md) (*Accountability Leg Operations*) was compared with Chapters Two, Sixteen, Seventeen, and Twenty-Four, Articles III-C, III-F, XVII-A, XVII-B, XXIV, and XXVII-A, Subcores 3, 8-A, 8-B, and 14-A, and the other corpora. Cleanup, 92 items: five Trace blocks regrouped; the list of prohibited domination patterns grouped under three labels; a bare Chapter Two §11.2.2 link given its chapter; and a missing space after "(24.000)" restored in 85 places across the four corpora. Two migration candidates go to the custodian: the market concentration and consolidation ceiling rules (§11.1 and §11.3, including the rebuttable presumption on crossing a ceiling), and the Correction Urgency (CU) categories with their containment and correction windows, read with the Notification Urgency (NU) bands in CJS-3.110.
+
+**One thousand six hundred and sixty-second move (Subcore 3-L3 Ecological Recovery Capacity grouping; 2026-12-14; layout only; uncommitted).** Grouped the Trace links, causal pathways, and co-measures by ecological conditions, risk and continuity, recovery concepts, and effects on thresholds, capacity, and time. The focused long-list count fell from 69 to 66; 25 inline-list flags remain. No assessment item or scope changed.
+
+**One thousand six hundred and sixty-third move (Subcore 3-L3 Ecological Footprint Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as cluster and ecological conditions, environmental and intergenerational context, and evidence and evaluation. The focused long-list count fell from 66 to 65; 25 inline-list flags remain. No owner floor or scope changed.

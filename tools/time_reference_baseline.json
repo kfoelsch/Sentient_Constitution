@@ -163,10 +163,6 @@
       "snippet": "*In plain terms: Performance is measured by what an affected party can actually do: find out where the matter stands, reach a forum without "
     },
     {
-      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::duration::2e27c304e582",
-      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
-    },
-    {
       "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::duration::f8660c92a7ca",
       "snippet": "It says where each floor started, where it is now, where it must be and by when, which scopes it is already enforceable for, how the numbers"
     },
@@ -269,6 +265,10 @@
     {
       "key": "subcore_04.070_data_types.md::duration::d6776b1d0aa1",
       "snippet": "Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of three year"
+    },
+    {
+      "key": "subcore_04.090_adoption_transition_architecture.md::duration::2e27c304e582",
+      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
     },
     {
       "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",
