@@ -527,10 +527,10 @@ This subsection sets the requirements for the outcome records, gates, and method
 - Upstream: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) entitlement, records, and legitimacy-gate requirements.
 - Downstream: Rights-collision discipline under [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) and [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) as referenced; challenge and reopening pathways in Chapter Four.
 - Read with:
-  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), including
-  - [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process),
-  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), and
-  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#rights-collision-record-binding-stakeholder-choice); read also with
+  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), including
+  - [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process),
+  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), and
+  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice); read also with
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) for materially rights-affecting process design and
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 </details>

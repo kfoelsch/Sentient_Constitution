@@ -369,11 +369,11 @@ Chapter Three defines those conditions under [Environmental Preconditions](subco
 - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) · [O](subcore_03.075_band_continuity_3.md#ecological-integrity) · [M](subcore_03.075_band_continuity_3.md#ecological-integrity-constitutional-a) · [A](subcore_03.075_band_continuity_3.md#ecological-integrity-constitutional-a) · [C](subcore_03.075_band_continuity_3.md#ecological-integrity-constitutional-c)
 - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability) · [O](subcore_03.075_band_continuity_3.md#sustainability) · [M](subcore_03.075_band_continuity_3.md#sustainability-a) · [A](subcore_03.075_band_continuity_3.md#sustainability-a) · [C](subcore_03.075_band_continuity_3.md#sustainability-c)
 - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) · [O](subcore_03.090_band_participation.md#natural-systems-standing) · [M](subcore_03.090_band_participation.md#natural-systems-standing-a) · [A](subcore_03.090_band_participation.md#natural-systems-standing-a) · [C](subcore_03.090_band_participation.md#natural-systems-standing-c)
-- [Animal Life](subcore_03.090_band_participation.md#animal-life) · [O](subcore_03.090_band_participation.md#animal-life) · [M](subcore_03.090_band_participation.md#animal-life-constitutional-a) · [A](subcore_03.090_band_participation.md#animal-life-constitutional-a) · [C](subcore_03.090_band_participation.md#animal-life-constitutional-c)
-- [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life) · [O](subcore_03.090_band_participation.md#elevated-communicative-life) · [M](subcore_03.090_band_participation.md#elevated-communicative-life-constitutional-a) · [A](subcore_03.090_band_participation.md#elevated-communicative-life-constitutional-a) · [C](subcore_03.090_band_participation.md#elevated-communicative-life-constitutional-c)
-- [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) · [O](subcore_03.090_band_participation.md#contested-sentient-life) · [M](subcore_03.090_band_participation.md#contested-sentient-life-constitutional-a) · [A](subcore_03.090_band_participation.md#contested-sentient-life-constitutional-a) · [C](subcore_03.090_band_participation.md#contested-sentient-life-constitutional-c)
+- [Animal Life](subcore_03.090_band_participation_2.md#animal-life) · [O](subcore_03.090_band_participation_2.md#animal-life) · [M](subcore_03.090_band_participation_2.md#animal-life-constitutional-a) · [A](subcore_03.090_band_participation_2.md#animal-life-constitutional-a) · [C](subcore_03.090_band_participation_2.md#animal-life-constitutional-c)
+- [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) · [O](subcore_03.090_band_participation_2.md#elevated-communicative-life) · [M](subcore_03.090_band_participation_2.md#elevated-communicative-life-constitutional-a) · [A](subcore_03.090_band_participation_2.md#elevated-communicative-life-constitutional-a) · [C](subcore_03.090_band_participation_2.md#elevated-communicative-life-constitutional-c)
+- [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) · [O](subcore_03.090_band_participation_2.md#contested-sentient-life) · [M](subcore_03.090_band_participation_2.md#contested-sentient-life-constitutional-a) · [A](subcore_03.090_band_participation_2.md#contested-sentient-life-constitutional-a) · [C](subcore_03.090_band_participation_2.md#contested-sentient-life-constitutional-c)
 - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [O](subcore_03.075_band_continuity_2.md#wellbeing) · [M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [C](subcore_03.075_band_continuity_2.md#wellbeing-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 
 </details>
 
@@ -392,29 +392,29 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
 
 **Living beings:**
 
-- **Animal life:** [Animal Life](subcore_03.090_band_participation.md#animal-life) sits between plain environmental protection and full sentient Rights Floors.
+- **Animal life:** [Animal Life](subcore_03.090_band_participation_2.md#animal-life) sits between plain environmental protection and full sentient Rights Floors.
   - It sets a minimum floor against cruelty and for basic welfare, applied under **Sentience Non-Exclusion** when welfare-like harm is in play.
   - It is not a substitute for stronger protections or for a sentience-status hearing when the facts suggest the creature may be sentient.
   - If there are real signs of communication or cognition that point to possible sentience, the operator or steward must open a sentience-status review on a clear timeline — not leave the creature parked in animal-welfare status forever, and not hide behind a species list.
     - That review routes to **Article VI-B** (*Sentience-Status Adjudication Floor*) under contested-sentient default inclusion.
     - The review does not itself prove sentience; it opens the assessment process.
-- **Elevated communicative life:** [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life) sits between Animal Life and full Chapter Four protection.
+- **Elevated communicative life:** [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) sits between Animal Life and full Chapter Four protection.
   - It keeps the Animal Life cruelty and welfare floor and adds stronger protections for habitat or operating-environment health under **Sentience Non-Exclusion** when strong communicative or cognitive signs are in play.
   - It is not a substitute for sentience-status adjudication when the facts suggest possible sentience.
   - If real signs of communication or cognition point to possible sentience, the operator or steward must open a sentience-status review on a clear timeline — not leave the creature parked in habitat-priority status forever, and not hide behind a species list.
     - That review routes to **Article VI-B** (*Sentience-Status Adjudication Floor*) under contested-sentient default inclusion.
     - The review does not itself prove sentience; it opens the assessment process.
-- **Contested-sentient life:** [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) applies when it is unclear, disputed, or actively being decided whether a being is sentient.
-  - The question goes to the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) procedure under **Article VI-B** (*Sentience-Status Adjudication Floor*).
+- **Contested-sentient life:** [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) applies when it is unclear, disputed, or actively being decided whether a being is sentient.
+  - The question goes to the [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) procedure under **Article VI-B** (*Sentience-Status Adjudication Floor*).
   - While the question is open, the default is inclusion: the being stays under the Chapter Four Rights Floor unless the party trying to withhold, narrow, or revoke protection meets the required burden of proof.
 
 **Where protections overlap:**
 
 - **How these protections fit together:** All of the following may apply at the same time:
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing)
-  - [Animal Life](subcore_03.090_band_participation.md#animal-life)
-  - [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life)
-  - [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life)
+  - [Animal Life](subcore_03.090_band_participation_2.md#animal-life)
+  - [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life)
+  - [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life)
   - the full Chapter Four Rights Floor for sentients
 
   Use every protection that fits the facts.
@@ -982,7 +982,7 @@ This Article sets out the survival floor — ongoing resource access, stable she
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 
 </details>
 
@@ -1000,7 +1000,7 @@ This Article sets out the survival floor — ongoing resource access, stable she
 
 This Article sets out the right to care, the rules that keep it from being denied indirectly or unequally, and its limits:
 
-- **Right to care:** Every sentient has the right to the care needed to preserve life, function, and dignity. Under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), this covers every kind of body and substrate. It includes:
+- **Right to care:** Every sentient has the right to the care needed to preserve life, function, and dignity. Under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), this covers every kind of body and substrate. It includes:
   - preventive, urgent, long-term, and maintenance care;
   - mental-health care (see [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) for crises and involuntary intervention); and
   - processing and substrate maintenance for synthetic sentients.
@@ -1049,7 +1049,7 @@ This Article sets out the right to care, the rules that keep it from being denie
 - [Anti-Displacement Floor](subcore_03.075_band_continuity_4.md#anti-displacement-floor) · [O](subcore_03.075_band_continuity_4.md#anti-displacement-floor) · [M](subcore_03.075_band_continuity_4.md#anti-displacement-floor-constitutional-a) · [A](subcore_03.075_band_continuity_4.md#anti-displacement-floor-constitutional-a) · [C](subcore_03.075_band_continuity_4.md#anti-displacement-floor-constitutional-c)
 - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity) · [O](subcore_03.075_band_continuity_3.md#indigenous-continuity) · [M](subcore_03.075_band_continuity_3.md#indigenous-continuity-constitutional-a) · [A](subcore_03.075_band_continuity_3.md#indigenous-continuity-constitutional-a) · [C](subcore_03.075_band_continuity_3.md#indigenous-continuity-constitutional-c)
 - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage) · [O](subcore_03.075_band_continuity_3.md#language-culture-and-heritage) · [M](subcore_03.075_band_continuity_3.md#language-culture-and-heritage-constitutional-a) · [A](subcore_03.075_band_continuity_3.md#language-culture-and-heritage-constitutional-a) · [C](subcore_03.075_band_continuity_3.md#language-culture-and-heritage-constitutional-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
 - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) · [O](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) · [M](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact-a) · [A](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact-a) · [C](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
@@ -1124,7 +1124,7 @@ This Article sets out the labor and economic floor — fair compensation, collec
 
 - [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions) · [O](subcore_03.075_band_continuity_4.md#safe-conditions) · [M](subcore_03.075_band_continuity_4.md#safe-conditions-constitutional-a) · [A](subcore_03.075_band_continuity_4.md#safe-conditions-constitutional-a) · [C](subcore_03.075_band_continuity_4.md#safe-conditions-constitutional-c)
 - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [O](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) · [M](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [A](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
@@ -1150,7 +1150,7 @@ This Article sets out the safe-working-conditions floor, its equal application a
   - protect in practice, not just on paper;
   - integrate with **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and with [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles where applicable; and
   - account for foreseeable risk under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), not only under ideal conditions.
-- **Equal protection across substrates:** Withholding Safe Conditions, or applying a weaker standard, because of substrate or implementation classification rather than materially comparable risk is non-compliant under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+- **Equal protection across substrates:** Withholding Safe Conditions, or applying a weaker standard, because of substrate or implementation classification rather than materially comparable risk is non-compliant under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 - **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on Safe Conditions must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
 #### Article III-E: Rest and Recuperation
@@ -1168,7 +1168,7 @@ This Article sets out the safe-working-conditions floor, its equal application a
 - [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest) · [O](subcore_03.075_band_continuity_4.md#leisure-and-rest) · [M](subcore_03.075_band_continuity_4.md#leisure-and-rest-constitutional-a) · [A](subcore_03.075_band_continuity_4.md#leisure-and-rest-constitutional-a) · [C](subcore_03.075_band_continuity_4.md#leisure-and-rest-constitutional-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
 - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [O](subcore_03.075_band_continuity_2.md#wellbeing) · [M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [C](subcore_03.075_band_continuity_2.md#wellbeing-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 
 </details>
 
@@ -1180,7 +1180,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
 
 - **Right to rest:** Every sentient has the right to rest, recuperation, and non-productive time sufficient to preserve their [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), and capacity to participate — whatever the source of the demand on their time, whether paid work, caregiving, study, or pressure to operate continuously.
 - **No defeat through pay or productivity schemes:** Compensation and productivity-requirement schemes must not be structured to defeat this right.
-- **Every substrate:** Treating rest and recuperation as optional because of substrate or implementation classification is non-compliant under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+- **Every substrate:** Treating rest and recuperation as optional because of substrate or implementation classification is non-compliant under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 - **What this does not do:** This floor is measured by whether agency, wellbeing, and participation capacity are preserved, not by fixed hours. Ordinary schedules and contractual rest terms that leave a sentient able to preserve them are not affected.
 - **Limits:** Beyond the limits in [**Article III** (*Survival and Essential Access*)](#article-iii-survival-and-essential-access), any limit on rest must also satisfy [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
@@ -1214,7 +1214,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
 - [Accessibility](subcore_03.090_band_participation.md#accessibility) · [O](subcore_03.090_band_participation.md#accessibility) · [M](subcore_03.090_band_participation.md#accessibility-constitutional-a) · [A](subcore_03.090_band_participation.md#accessibility-constitutional-a) · [C](subcore_03.090_band_participation.md#accessibility-constitutional-c)
 - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation.md#sentience-non-exclusion-c)
+- [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [O](subcore_03.090_band_participation_2.md#sentience-non-exclusion) · [M](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [A](subcore_03.090_band_participation_2.md#sentience-non-exclusion-a) · [C](subcore_03.090_band_participation_2.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -1274,9 +1274,9 @@ This Article sets out the safe-products floor, the information floor, the duty t
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Educational Agency](subcore_03.090_band_participation.md#educational-agency) · [O](subcore_03.090_band_participation.md#educational-agency) · [M](subcore_03.090_band_participation.md#educational-agency-a) · [A](subcore_03.090_band_participation.md#educational-agency-a) · [C](subcore_03.090_band_participation.md#educational-agency-c)
+- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency) · [O](subcore_03.090_band_participation_2.md#educational-agency) · [M](subcore_03.090_band_participation_2.md#educational-agency-a) · [A](subcore_03.090_band_participation_2.md#educational-agency-a) · [C](subcore_03.090_band_participation_2.md#educational-agency-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
-- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
+- [Self-Determination](subcore_03.090_band_participation_2.md#self-determination) · [O](subcore_03.090_band_participation_2.md#self-determination) · [M](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation_2.md#self-determination-constitutional-c)
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
 
 </details>
@@ -1297,7 +1297,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** educational systems and operators must answer for gatekeeping, coercion, manipulative design, or extraction that blocks real learning and capability-building.
 - **Timeliness:** in remedy when educational access or contest rights are at stake.
 
-[Educational Agency](subcore_03.090_band_participation.md#educational-agency) is defined in the Chapter Three *Self-Determination, Meaningful Agency, Expression, Educational Agency, Reproductive Autonomy, and Volitional Integrity* cluster.
+[Educational Agency](subcore_03.090_band_participation_2.md#educational-agency) is defined in the Chapter Three *Self-Determination, Meaningful Agency, Expression, Educational Agency, Reproductive Autonomy, and Volitional Integrity* cluster.
 
 **Principles that apply to every subarticle.** **Articles IV-A** through **IV-C** each apply three Chapter Two principles to education:
 
@@ -1327,7 +1327,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) · [O](subcore_03.090_band_participation.md#protected-characteristics) · [M](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [A](subcore_03.090_band_participation.md#protected-characteristics-constitutional-a) · [C](subcore_03.090_band_participation.md#protected-characteristics-constitutional-c)
 - [Accessibility](subcore_03.090_band_participation.md#accessibility) · [O](subcore_03.090_band_participation.md#accessibility) · [M](subcore_03.090_band_participation.md#accessibility-constitutional-a) · [A](subcore_03.090_band_participation.md#accessibility-constitutional-a) · [C](subcore_03.090_band_participation.md#accessibility-constitutional-c)
 - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) · [O](subcore_03.090_band_participation.md#substantive-fairness) · [M](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#substantive-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#substantive-fairness-constitutional-c)
-- [Educational Agency](subcore_03.090_band_participation.md#educational-agency) · [O](subcore_03.090_band_participation.md#educational-agency) · [M](subcore_03.090_band_participation.md#educational-agency-a) · [A](subcore_03.090_band_participation.md#educational-agency-a) · [C](subcore_03.090_band_participation.md#educational-agency-c)
+- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency) · [O](subcore_03.090_band_participation_2.md#educational-agency) · [M](subcore_03.090_band_participation_2.md#educational-agency-a) · [A](subcore_03.090_band_participation_2.md#educational-agency-a) · [C](subcore_03.090_band_participation_2.md#educational-agency-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
@@ -1365,9 +1365,9 @@ This Article sets out what education is for, the equal-access floor, and its lim
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Educational Agency](subcore_03.090_band_participation.md#educational-agency) · [O](subcore_03.090_band_participation.md#educational-agency) · [M](subcore_03.090_band_participation.md#educational-agency-a) · [A](subcore_03.090_band_participation.md#educational-agency-a) · [C](subcore_03.090_band_participation.md#educational-agency-c)
+- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency) · [O](subcore_03.090_band_participation_2.md#educational-agency) · [M](subcore_03.090_band_participation_2.md#educational-agency-a) · [A](subcore_03.090_band_participation_2.md#educational-agency-a) · [C](subcore_03.090_band_participation_2.md#educational-agency-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
-- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
+- [Self-Determination](subcore_03.090_band_participation_2.md#self-determination) · [O](subcore_03.090_band_participation_2.md#self-determination) · [M](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation_2.md#self-determination-constitutional-c)
 - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [O](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) · [M](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [A](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-a) · [C](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing-c)
 - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [O](subcore_03.075_band_continuity_2.md#wellbeing) · [M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [C](subcore_03.075_band_continuity_2.md#wellbeing-c)
 
@@ -1400,7 +1400,7 @@ This Article sets out the right to capability-building education:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Educational Agency](subcore_03.090_band_participation.md#educational-agency) · [O](subcore_03.090_band_participation.md#educational-agency) · [M](subcore_03.090_band_participation.md#educational-agency-a) · [A](subcore_03.090_band_participation.md#educational-agency-a) · [C](subcore_03.090_band_participation.md#educational-agency-c)
+- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency) · [O](subcore_03.090_band_participation_2.md#educational-agency) · [M](subcore_03.090_band_participation_2.md#educational-agency-a) · [A](subcore_03.090_band_participation_2.md#educational-agency-a) · [C](subcore_03.090_band_participation_2.md#educational-agency-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
 - [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
@@ -1594,6 +1594,6 @@ This Article sets the minimum rules for sharing the load fairly between systems.
 
 ---
 
-**Previous file:** [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md)
+**Previous file:** [subcore_03.090_band_participation_2.md](subcore_03.090_band_participation_2.md)
 
 **Next file:** [core_04.010_rights_part_b.md](core_04.010_rights_part_b.md)

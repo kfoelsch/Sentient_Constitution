@@ -1254,7 +1254,7 @@ This Article sets out the reversibility preference and its guard against delay a
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Self-Determination](subcore_03.090_band_participation.md#self-determination) · [O](subcore_03.090_band_participation.md#self-determination) · [M](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation.md#self-determination-constitutional-c)
+- [Self-Determination](subcore_03.090_band_participation_2.md#self-determination) · [O](subcore_03.090_band_participation_2.md#self-determination) · [M](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [A](subcore_03.090_band_participation_2.md#self-determination-constitutional-a) · [C](subcore_03.090_band_participation_2.md#self-determination-constitutional-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 
 </details>
@@ -1867,7 +1867,7 @@ Sentients and dependent systems have the right to meaningful, usable exit, migra
 
 This Article states **constitutional floors** for interoperability, portability, and exit integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
-- **Flourishing:** sentients can choose, switch, and coordinate across systems without coercive lock-in, exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), or denial-by-proxy — through usable portability and reciprocal interoperability where [Material Impact](subcore_03.085_band_oversight.md#material-impact) is present.
+- **Flourishing:** sentients can choose, switch, and coordinate across systems without coercive lock-in, exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), or denial-by-proxy — through usable portability and reciprocal interoperability where [Material Impact](subcore_03.085_band_oversight.md#material-impact) is present.
 - **Continuity:** exit, portability, and interoperability obligations stay durable as dependency deepens or operators change — systems must not harden trap architecture or narrow integration terms without notice.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):

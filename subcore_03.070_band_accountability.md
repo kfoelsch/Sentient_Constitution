@@ -70,7 +70,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*).
 - Read with:
   - [Due Process](subcore_03.070_band_accountability.md#due-process),
-  - [Expression](subcore_03.090_band_participation.md#expression), and
+  - [Expression](subcore_03.090_band_participation_2.md#expression), and
   - [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance).
 
 </details>
@@ -82,7 +82,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **What it is**
   - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation_2.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
     - disclosures and responses this Constitution requires, which follow their own rules under **Article XVIII-D** (*Duties to Give Facts*); and
     - statements a sentient chooses to give, including under a valid waiver of the right of silence.

@@ -424,7 +424,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*the five moves between forums*); [Interim Protection](#interim-protection) (*status-quo pending merits and multi-forum interim-order conflict coordination*); [Interim Hold on a Named Sentient's Pathway](#interim-hold-on-a-named-sentients-pathway) (*specific verified facts, narrow, time-bound, no standing effect*).
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) (S3-N);
+  - [Chapter Three — Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) (S3-N);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
 </details>
@@ -653,7 +653,7 @@ This subsection sets out how sentience-status claims are routed:
   - Every filing declined at intake must be logged with the indicator cited and the reason for decline.
   - The **Integrity** family samples that log on a published cadence.
   - A pattern of declines concentrated on any of the following is itself a credible indicator that the gate is being used as a withholding device, and opens Integrity review without a further filing:
-    - one [Substrate Class](subcore_03.090_band_participation.md#substrate-class);
+    - one [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class);
     - one parent system; or
     - one operator.
   - Adopters must publish a minimum set of indicators that no intake desk may treat as insufficient on its own.
@@ -685,12 +685,12 @@ This subsection sets out how sentience-status claims are routed:
   - **lead family** — Technical Forum Domains by default, with the special routes above;
   - **specialist-chamber allowance** — expert panels or chambers may assist indicator evaluation but must not displace merits-floor rules or default inclusion;
   - **filing trigger** — materially disputed, contested, unsettled, narrowed, revoked, or restored status before granting, withdrawing, or narrowing status-dependent protections;
-  - **interim Contested treatment** — [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
+  - **interim Contested treatment** — [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
   - **review trigger** — a declared end-date or mandatory review for this posture (time-bound review, not a species list);
   - **reopening evidence standard** — new verified evidence, not calendar-only reopening;
   - **independent representative** — the appointment path, conflict screen, and access terms for the entity's representative under this hook; and
   - **intake-decline log** — where declined filings are recorded, on what cadence **Integrity** samples them, and the published floor set of indicators.
-- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation.md#sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Four](core_24.000_incorporation.md) as [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
+- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](subcore_03.090_band_participation_2.md#sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Four](core_24.000_incorporation.md) as [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
 
 #### Referral Distinguished from Expansion
 

@@ -54,7 +54,7 @@ No single scalar. A text that is stronger on scope and weaker on pedigree is **M
 
 ### Paired quotes
 
-**Who counts (corpus):** “Sentience-recognition and Rights-Floor application must remain substrate-agnostic — applying equally to: biological; synthetic; and hybrid entities — without regard to Substrate Class.” — [Sentience Non-Exclusion](../../subcore_03.090_band_participation.md#sentience-non-exclusion)
+**Who counts (corpus):** “Sentience-recognition and Rights-Floor application must remain substrate-agnostic — applying equally to: biological; synthetic; and hybrid entities — without regard to Substrate Class.” — [Sentience Non-Exclusion](../../subcore_03.090_band_participation_2.md#sentience-non-exclusion)
 
 **Who counts (comparator):** “All human beings are born free and equal in dignity and rights.” — UDHR Art. 1
 

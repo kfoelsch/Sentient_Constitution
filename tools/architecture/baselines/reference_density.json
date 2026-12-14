@@ -679,16 +679,16 @@
       "snippet": "**Classification assumptions** — system class, stewardship level, or equivalent burden assumptions relied on, with a [Charter Pointer](../subcore_03.075_band_co"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6164912dd903",
-      "snippet": "- Binding stakeholder-choice **substance** — decision sequence, weighting model, and rights-collision record — remains under [Def.P2 Binding Stakeholder Choice]"
-    },
-    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6c883b396660",
       "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [CI-20.205 §6](ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::963895e1e175",
       "snippet": "For a certification seat, silence is a defect the **CI-6.205 §2** (*Functional Separation Lanes*) lane map covers in the meantime, not a reason a certification "
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::a69e2eed7d2c",
+      "snippet": "- Binding stakeholder-choice **substance** — decision sequence, weighting model, and rights-collision record — remains under [Def.P2 Binding Stakeholder Choice]"
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::a73311d23e17",
@@ -1735,10 +1735,6 @@
       "snippet": "- **Owner floor:** implements [Article VIII-A](core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Ar"
     },
     {
-      "key": "subcore_03.090_band_participation.md::5fa33c71e685",
-      "snippet": "- **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual service"
-    },
-    {
       "key": "subcore_03.090_band_participation.md::629283f88a8c",
       "snippet": "- Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecyc"
     },
@@ -1751,12 +1747,16 @@
       "snippet": "- **Out of scope:** ordinary calendar time, informal \"years of life\" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The ["
     },
     {
-      "key": "subcore_03.090_band_participation.md::b356e13419a5",
-      "snippet": "- **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation D"
+      "key": "subcore_03.090_band_participation.md::9bd077a92645",
+      "snippet": "- **Primary failure:** Denial of equal standing or degradation of dignity where **Articles VI-A** (*Dignity and Equal Moral Standing*), **I-B** (*Ecological Foo"
     },
     {
-      "key": "subcore_03.090_band_participation.md::f003b6596885",
-      "snippet": "- **Primary failure:** Denial of equal standing or degradation of dignity where **Articles VI-A** (*Dignity and Equal Moral Standing*), **I-B** (*Ecological Foo"
+      "key": "subcore_03.090_band_participation_2.md::5fa33c71e685",
+      "snippet": "- **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual service"
+    },
+    {
+      "key": "subcore_03.090_band_participation_2.md::b356e13419a5",
+      "snippet": "- **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation D"
     },
     {
       "key": "subcore_04.070_data_types.md::230cfc2100f3",
@@ -2079,7 +2079,7 @@
       "snippet": "- care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*"
     },
     {
-      "key": "subcore_12.010_special_locks.md::e945850b6f08",
+      "key": "subcore_12.010_special_locks.md::417e4118af07",
       "snippet": "- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](co"
     },
     {

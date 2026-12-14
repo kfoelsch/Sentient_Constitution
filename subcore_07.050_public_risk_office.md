@@ -136,7 +136,7 @@ The office watches these risks:
     - **Institutions:** certification checks that an Institution is ready for the risks of its authority, under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) and [Subcore 9-E §3.4.1 Readiness for the Risks](subcore_09.050_new_material_authority_system_reopening.md#341-readiness-for-the-risks).
   - **The office adds an outside view:** it watches alongside that planning and does not replace it, and sends what it finds to the certifier under §6 (*Referral*).
 - **Not watched:**
-  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
+  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
   - risk to an authority's convenience, reputation, or control, which is not a risk to sentients.
 
 <a id="42-how-it-assesses-risk"></a>

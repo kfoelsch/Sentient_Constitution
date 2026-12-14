@@ -93,7 +93,7 @@ Where admission scope is met, this cluster is the joint-invocation home for:
 
 - [Harm](subcore_03.070_band_accountability_3.md#harm), as the general degradation concept;
 - [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), as the conduct-character construct for suffering inflicted as an end in itself or beyond necessity and proportionality;
-- [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty), as the application of that construct to beings covered by the [Animal Life](subcore_03.090_band_participation.md#animal-life) floor, including neglect by those responsible for their care;
+- [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty), as the application of that construct to beings covered by the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor, including neglect by those responsible for their care;
 - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying), as the patterned-conduct construct for unwanted conduct that materially degrades protected conditions in associational, institutional, dependency, and comparable cooperative settings; and
 - [Collective Harm Boundary](subcore_03.070_band_accountability_3.md#collective-harm-boundary), as the defined limit on freedom of action: the point where one sentient's, collective's, or system's freedom of action must yield to verifiable harm affecting another sentient's protected interests or constitutionally protected shared conditions.
 
@@ -260,7 +260,7 @@ The following limits also apply:
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
-  - [Animal Life](subcore_03.090_band_participation.md#animal-life),
+  - [Animal Life](subcore_03.090_band_participation_2.md#animal-life),
   - [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty),
   - [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature),
   - [Subcore 10-D §4.2.2](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) (S10-D §4.2.2) (*conduct-character stack*), and
@@ -277,7 +277,7 @@ The following limits also apply:
     - inflicts, designs, or continues suffering as an end in itself; or
     - adds gratuitous or degrading suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow —
     under the [Anti-Degrading-Process Principle (§3.3)](core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
-    Scope is [substrate-agnostic](subcore_03.090_band_participation.md#substrate-class).
+    Scope is [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class).
   - **In scope — humiliation subtype:** Humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) is [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) when verified as suffering-as-end or as gratuitous / degrading infliction. Ordinary public accountability that is unpleasant or reputationally adverse is not humiliation for its own sake, and is not Cruelty on that basis alone.
   - **Boundary — sibling §3.3 (*Anti-Degrading Process*) characters:** Spectacle used mainly to deter, retaliatory grievance, and comparable [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) degrading-process defects remain separately named under that principle. They may stack with [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) when the same verified facts also meet the suffering-as-end or gratuitous / degrading test; they are not automatic Cruelty subtypes.
   - **Out of scope:**
@@ -294,7 +294,7 @@ The following limits also apply:
     - Test for suffering as an end in itself, gratuitous infliction, or degrading / humiliating design under the [Anti-Degrading-Process Principle (§3.3)](core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
     - Treat verified humiliation for its own sake as the humiliation subtype of [Cruelty](subcore_03.070_band_accountability_3.md#cruelty); do not treat ordinary reputational adversity from fair accountability as that subtype.
     - Apply [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) to any claimed justification.
-    - Where animal welfare is implicated, read with [Animal Life](subcore_03.090_band_participation.md#animal-life) and apply [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty).
+    - Where animal welfare is implicated, read with [Animal Life](subcore_03.090_band_participation_2.md#animal-life) and apply [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty).
     - Where standing is implicated, record cruelty only from verified findings under [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) and keep it on the conduct-character stack — not as a slot input.
 <a id="cruelty-c"></a>
 - **What must hold**
@@ -319,11 +319,11 @@ The following limits also apply:
 - Cluster component: [Collective Harm Boundary, Harm, and Harassment and Bullying](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) cluster (subtype of [Cruelty](subcore_03.070_band_accountability_3.md#cruelty)).
 - Read with:
   - [Cruelty](subcore_03.070_band_accountability_3.md#cruelty),
-  - [Animal Life](subcore_03.090_band_participation.md#animal-life),
-  - [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life),
-  - [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life),
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion),
-  - [Substrate Class](subcore_03.090_band_participation.md#substrate-class),
+  - [Animal Life](subcore_03.090_band_participation_2.md#animal-life),
+  - [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life),
+  - [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life),
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion),
+  - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Harm](subcore_03.070_band_accountability_3.md#harm),
@@ -338,13 +338,13 @@ The following limits also apply:
 *In plain terms: animal cruelty is cruelty to an animal. It is making an animal suffer for its own sake, or causing or allowing suffering beyond what necessity and proportionality allow. It includes neglect by anyone responsible for an animal's care. Farming, research, pest control, hunting, and veterinary care are not automatically cruelty, and they are not automatically excused either. Each has to pass the same necessity and proportionality test as everything else. Calling something legal, customary, or "just livestock" does not pass it.*
 
 - **What it is**
-  - **In scope:** [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), as defined, where the one who suffers is covered by the [Animal Life](subcore_03.090_band_participation.md#animal-life) floor, by act or by omission, that:
+  - **In scope:** [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), as defined, where the one who suffers is covered by the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor, by act or by omission, that:
     - inflicts, designs, or continues suffering as an end in itself, including for entertainment, gratification, display, or contest;
     - adds gratuitous suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow, including in how an animal is handled, confined, transported, used, or killed; or
     - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness) where the failure was known or reasonably should have been known, and suffering results that [Necessity](subcore_03.070_band_accountability.md#necessity) does not justify.
     "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
-  - **In scope — who:** Coverage follows the [Animal Life](subcore_03.090_band_participation.md#animal-life) floor on [substrate-agnostic](subcore_03.090_band_participation.md#substrate-class) terms under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
-  - **In scope — higher protection levels:** Where [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life), [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life), or [Sentient](subcore_03.090_band_participation.md#sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) and Chapter Four directly, and the more protective rule governs.
+  - **In scope — who:** Coverage follows the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
+  - **In scope — higher protection levels:** Where [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life), [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life), or [Sentient](subcore_03.090_band_participation_2.md#sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) and Chapter Four directly, and the more protective rule governs.
   - **Boundary — not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
   - **Boundary — justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
   - **Out of scope:**
@@ -361,7 +361,7 @@ The following limits also apply:
     - Apply the [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) test first. Then ask the custody question: did the one responsible know, or reasonably should they have known, of the unmet need?
     - Apply [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) to any claimed justification. Test whether a less harmful means was reasonably available.
     - Evaluate [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), especially large-scale production, experimentation, captivity, extraction, and deployment regimes, where routine practice can hide gratuitous suffering.
-    - Where status is uncertain, do not use the uncertainty to close the question. Read with [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) and [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life).
+    - Where status is uncertain, do not use the uncertainty to close the question. Read with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life).
     - Where standing is implicated, record the finding only from verified inputs under [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing).
 <a id="animal-cruelty-c"></a>
 - **What must hold**
@@ -369,7 +369,7 @@ The following limits also apply:
     - inflicting, designing, or continuing an animal's suffering as an end in itself, including as entertainment or contest;
     - causing or allowing suffering beyond necessity and proportionality, in handling, confinement, transport, use, or killing;
     - neglect or abandonment by one who holds care, custody, or control, where the unmet need was known or reasonably knowable;
-    - "not sentient" or "just property / livestock / pest" framings used to avoid the welfare analysis (see [Animal Life](subcore_03.090_band_participation.md#animal-life));
+    - "not sentient" or "just property / livestock / pest" framings used to avoid the welfare analysis (see [Animal Life](subcore_03.090_band_participation_2.md#animal-life));
     - treating legality, custom, cost, convenience, or ownership as sufficient to show necessity; or
     - splitting a practice into small steps, delegating it, or scaling it so that no one step is called cruel while the practice as a whole is.
 
@@ -675,7 +675,7 @@ See **Anti-Segmentation Principle**.
     - knowledge governance;
     - standards stewardship;
     - reducing bounded uncertainty that matters to adjudication or regulation; or
-    - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication).
+    - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
   - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Sixteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
 <a id="forum-family-technical-a"></a>
 - **How to measure and assess**
@@ -2240,7 +2240,7 @@ See **Anti-Segmentation Principle**.
   - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) where materially implicated.
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) where materially implicated.
 
 </details>
 
@@ -2307,7 +2307,7 @@ See **Anti-Segmentation Principle**.
     - application to both force-users and force-affected sentients.
 
     Use of Force is constitutionally exceptional.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality) — validity bounds. Force is valid only where:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality) — validity bounds. Force is valid only where:
     - authority is lawful and published;
     - the objective is constitutionally legitimate and materially serious;
     - less harmful means are not reasonably sufficient; and
@@ -2522,7 +2522,7 @@ See **Anti-Segmentation Principle**.
     - demographic features;
     - protected-characteristic features; or
     - proxy features.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) and [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force) — constitutive bounds. The distinction:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force) — constitutive bounds. The distinction:
     - applies to all sentients without substrate-class narrowing; and
     - operates only within applicable Use of Force decisions.
   - **Out of scope:**
@@ -2578,7 +2578,7 @@ See **Anti-Segmentation Principle**.
   - [Weapons of Mass Harm](subcore_03.070_band_accountability_3.md#weapons-of-mass-harm),
   - [Autonomous Lethal System](subcore_03.070_band_accountability_3.md#autonomous-lethal-system),
   - [Autonomous Coercion Tool](subcore_03.070_band_accountability_3.md#autonomous-coercion-tool),
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), and
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), and
   - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm).
 
 </details>
@@ -2592,9 +2592,9 @@ See **Anti-Segmentation Principle**.
     - paradigmatically, deprivation of life by a state, operator, or comparable actor as a justice measure; and
     - analytically, any measure whose effect is foreclosed to [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 
-    Applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+    Applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
   - **Depends on:** Constitutive bounds for what counts as irreversible deprivation and who is protected:
-    - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
+    - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion);
     - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility); and
     - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
   - **Out of scope:**
@@ -2627,7 +2627,7 @@ See **Anti-Segmentation Principle**.
     - [Autonomous Coercion Tool](subcore_03.070_band_accountability_3.md#autonomous-coercion-tool).
 
     Those entries govern force and weapons discipline under their own owner floors without authorizing deprivation measures. Apply substrate-agnostically:
-    - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
+    - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion);
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing); and
     - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm).
 
@@ -2639,7 +2639,7 @@ See **Anti-Segmentation Principle**.
     - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Fourteen designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
     - using lasting but reversible containment under **Article XXIX-B** (*Restriction Floors*) as a stepping-stone or justification for the prohibited measure; or
     - re-labeling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
-  - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
+  - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)).
 
 ---
 
@@ -2681,7 +2681,7 @@ See **Anti-Segmentation Principle**.
     - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
 
     Substrate-agnostic, covering both non-lethal and lethal coercive effects.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) — constitutive bounds under [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) — constitutive bounds under [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
     - substrate-agnostic protection;
     - agency floors; or
     - justified-reliance and non-arbitrary conduct under [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).

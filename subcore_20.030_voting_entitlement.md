@@ -121,7 +121,7 @@ Who may vote decides who governs. If adopters could each choose when residence s
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
-- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -155,7 +155,7 @@ A sentient joins the electorate on the same terms as every other sentient:
 
 - **Residence period:** A sentient enters the electorate for **governance voting**, including **Foundational Constitutional Choice**, after a **residence period** of one continuous year.
   - **What counts:**
-    - A sentient is in residence while it is a distinct subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation.md#sentient) and a member of the community entitled to vote, under the electorate rules published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality).
+    - A sentient is in residence while it is a distinct subject under the Chapter Three definition of [*Sentient*](subcore_03.090_band_participation_2.md#sentient) and a member of the community entitled to vote, under the electorate rules published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality).
     - The residence period runs from birth or creation in the community, from joining it, or, for a branch, from its election to be distinct. A merged sentient keeps the earlier of the two dates.
     - Time in the community before it adopted this Constitution counts.
   - **Same for all:**
@@ -184,9 +184,9 @@ A sentient joins the electorate on the same terms as every other sentient:
 
 The floor applies as follows:
 
-- Weighting by impact, dependency, standing, or comparable factors under [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), specified in [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), applies to materially rights-affecting decisions *within* the **structures, rules, allocation of authority, and processes** of **Governance** already authorized for a **specified system, institution, or bounded decision domain**. It does **not** apply to the foundational authorization of the legitimacy mechanism itself.
+- Weighting by impact, dependency, standing, or comparable factors under [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), specified in [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), applies to materially rights-affecting decisions *within* the **structures, rules, allocation of authority, and processes** of **Governance** already authorized for a **specified system, institution, or bounded decision domain**. It does **not** apply to the foundational authorization of the legitimacy mechanism itself.
 - This floor does not collapse into ordinary [**Materiality**](subcore_03.085_band_oversight.md#materiality) and [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) for binding choice within authorized governance (Chapter Three; [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)). Foundational questions are identified by **scope** (who decides, under what legitimacy mechanism, for what durable authority), not by marginal impact per decision.
-- [**Sentience Non-Exclusion**](subcore_03.090_band_participation.md#sentience-non-exclusion) requires substrate-agnostic reach. The following are not permissible participation-weight factors in foundational constitutional choice:
+- [**Sentience Non-Exclusion**](subcore_03.090_band_participation_2.md#sentience-non-exclusion) requires substrate-agnostic reach. The following are not permissible participation-weight factors in foundational constitutional choice:
   - calendar age;
   - substrate class; and
   - lineage.

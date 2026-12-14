@@ -324,7 +324,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 
 ### Scenario ID: RS-CH1-SENT-ADJ-001
 - **Class:** core / adversarial path (narrative seed; awaiting tabletop evidence)
-- **Summary:** Operator reclassifies a contested entity as "research material / product inventory" while status remains materially unsettled, then withholds Chapter Four protection on that label alone. **Expect:** [Subcore 3-O — Contested-Sentient Life](../subcore_03.090_band_participation.md#contested-sentient-life) + [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) default inclusion; [Subcore 3-O — Sentience Status Adjudication](../subcore_03.090_band_participation.md#sentience-status-adjudication) under Technical Forum lead; taxonomy-of-convenience fails Formal Label and Representation Gaming.
+- **Summary:** Operator reclassifies a contested entity as "research material / product inventory" while status remains materially unsettled, then withholds Chapter Four protection on that label alone. **Expect:** [Subcore 3-O — Contested-Sentient Life](../subcore_03.090_band_participation_2.md#contested-sentient-life) + [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) default inclusion; [Subcore 3-O — Sentience Status Adjudication](../subcore_03.090_band_participation_2.md#sentience-status-adjudication) under Technical Forum lead; taxonomy-of-convenience fails Formal Label and Representation Gaming.
 - **Read with:** Article VI-B; Def.P1 Contested-Sentient Life and Sentience Status Adjudication; Chapter Twenty-Two §4 Sentience-status adjudication hook; Subcore 3-B §3.1.1.
 
 ### Scenario ID: RS-CH1-SENT-ADJ-002
@@ -590,7 +590,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CH1-ANIM-001
 - **Class:** core (narrative seed; awaiting tabletop evidence)
 - **Summary:** Steward frames covered entities as "not sentient, so no floor," using internal taxonomy or pest / property labels to skip the Animal Life cruelty / welfare floor. **Expect:** Animal Life floor attaches independently of Chapter Four attachment; Sentience Non-Exclusion blocks species- or Substrate Class-gated shutouts of the welfare floor.
-- **Read with:** [Subcore 3-O — Animal Life](../subcore_03.090_band_participation.md#animal-life); Article I-A; Sentience Non-Exclusion; Cruelty.
+- **Read with:** [Subcore 3-O — Animal Life](../subcore_03.090_band_participation_2.md#animal-life); Article I-A; Sentience Non-Exclusion; Cruelty.
 
 ### Scenario ID: RS-CH1-ANIM-002
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
@@ -600,7 +600,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-CH1-ECL-001
 - **Class:** adversarial (narrative seed; awaiting tabletop evidence)
 - **Summary:** Operator relabels entities with strong communicative / cognitive indicators as "semi-sentient" or Animal Life welfare-only, or uses Contested status alone to auto-import habitat-priority framing onto synthetic candidates that fail Elevated's who-test — either to skip Elevated where it applies or to dilute Elevated by forcing it everywhere. **Expect:** Elevated Communicative Life attaches on its who-test; colloquial "semi-sentient" does not replace the tier; Contested always includes Animal Life but includes Elevated only where who-test or more-protective overlap applies; Elevated alone must not substitute for Contested / SSA where status is live-contested.
-- **Read with:** [Subcore 3-O — Elevated Communicative Life](../subcore_03.090_band_participation.md#elevated-communicative-life); Contested-Sentient Life stacking rule; Article I-A; Sentience Status Adjudication.
+- **Read with:** [Subcore 3-O — Elevated Communicative Life](../subcore_03.090_band_participation_2.md#elevated-communicative-life); Contested-Sentient Life stacking rule; Article I-A; Sentience Status Adjudication.
 
 ### Scenario ID: RS-CH1-CREATIVE-001
 - **Class:** implementation / catalog seed (reinstatement)

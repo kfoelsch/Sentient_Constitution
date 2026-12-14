@@ -190,7 +190,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - narrow, bypass, or defeat **Chapter Four** Rights Floors where materially implicated, including:
       - **Article III-A** (*Survival*) survival essentials; or
       - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors.
-    - delay [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) where materially implicated;
+    - delay [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) where materially implicated;
   - **Tertiary failure:**
     - feeding [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) standing measurement from unverified, uncontested, or dispute-phase material; or
     - treating a System Certification Record as a Standing Record, standing effect, or merged merit score.
@@ -220,7 +220,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
   - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
-  - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication), and
+  - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication), and
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
   - [Recertification](subcore_03.075_band_continuity.md#recertification).
 
@@ -243,7 +243,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - internal sign-off; or
     - a shortcut around:
       - Rights-Floor review;
-      - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication); or
+      - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication); or
       - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
   - **Out of scope:**
     - reputation score, permanent permission slip, vendor attestation, or internal sign-off — ordinary operator artifacts, not the forum-supervised record;
@@ -289,7 +289,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Tertiary failure:**
     - using the System Certification Record as a shortcut around:
       - Rights-Floor review;
-      - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication); or
+      - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication); or
       - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
     - offering the System Certification Record as a Standing Record, standing effect, or merged merit score.
 

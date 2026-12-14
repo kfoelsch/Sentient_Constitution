@@ -27,7 +27,8 @@ EXPECTED_CLUSTER_IDS = [
 
 BAND_CLUSTER_RANGES = {
     "subcore_03.085_band_oversight.md": {"Def.O1", "Def.O2"},
-    "subcore_03.090_band_participation.md": {"Def.P1", "Def.P2", "Def.P3", "Def.P4"},
+    "subcore_03.090_band_participation.md": set(),
+    "subcore_03.090_band_participation_2.md": {"Def.P1", "Def.P2", "Def.P3", "Def.P4"},
     "subcore_03.070_band_accountability.md": set(),
     "subcore_03.070_band_accountability_2.md": set(),
     "subcore_03.070_band_accountability_3.md": {"Def.A1", "Def.A2", "Def.A3", "Def.A4"},

@@ -314,7 +314,7 @@ No assembly, executive, or revenue office may:
 - **Harming what is protected:**
   - **Tax away survival:** levy or collect tax in a way that leaves a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
   - **Tax a right:** tax voting, standing for office, petitioning, worship, speech, peaceful assembly, or bringing a case to a forum, or make any of them depend on having paid tax.
-  - **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](subcore_03.090_band_participation.md#substrate-class), or by viewpoint or political affiliation.
+  - **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), or by viewpoint or political affiliation.
   - **Create a cliff past one hundred percent:** design taxes and benefit withdrawals so that earning one more unit leaves a sentient worse off than before.
 - **Hiding or bending the system:**
   - **Hidden taxes and deals:**

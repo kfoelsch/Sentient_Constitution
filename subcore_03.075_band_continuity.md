@@ -678,7 +678,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept limiting market-structured commodification of essential shelter and operating environments where commodification pressure at scale materially implicates the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) survival-floor. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion). Covered environments include:
+  - **In scope:** The Rights-Floor concept limiting market-structured commodification of essential shelter and operating environments where commodification pressure at scale materially implicates the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) survival-floor. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Covered environments include:
     - physical dwellings;
     - healthy food;
     - clean water and air;
@@ -700,7 +700,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What must hold**
   - **Primary failure:**
     - commodification pressure whose effect defeats essential-environment access at materially implicated scale, regardless of market-structuring framing;
-    - schemes that defeat synthetic-hosting or compute-tenancy access contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
+    - schemes that defeat synthetic-hosting or compute-tenancy access contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion);
     - reading this entry to displace [Occupancy Continuity](subcore_03.075_band_continuity_3.md#occupancy-continuity) procedural discipline or to license intrusion contrary to **Article VII-A** (*Self-Ownership of Body*) or VII-B.
 
 ---
@@ -1898,7 +1898,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Verify genuine voluntariness:
     - adequate information, time, reviewability, and reversibility up to irreversible execution consistent with the reversibility-under-uncertainty rule;
     - detect dependency pressure, manipulation, rushed framing, and care-substitute routing where discontinuation is offered or operationalized instead of required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
-    - apply [Graduated Capability](subcore_03.090_band_participation.md#graduated-capability) for [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient) cases under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+    - apply [Graduated Capability](subcore_03.090_band_participation_2.md#graduated-capability) for [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) cases under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 <a id="voluntary-discontinuation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**

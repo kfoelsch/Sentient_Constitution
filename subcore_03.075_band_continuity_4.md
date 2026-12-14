@@ -77,7 +77,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) where materially implicated.
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) where materially implicated.
 
 </details>
 
@@ -160,7 +160,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering substantive adequacy of compensation for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), whether that activity is:
+  - **In scope:** The Rights-Floor concept covering substantive adequacy of compensation for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether that activity is:
     - waged;
     - contracted;
     - platformed;
@@ -207,7 +207,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What must hold**
   - **Primary failure:** compensation schemes whose effects track [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies, regardless of framing.
   - **Secondary failure:** compensation used as a coercion or dependency-pressure vector ([Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation)), including reliance on [Dependency](subcore_03.075_band_continuity_3.md#dependency) asymmetry to hold compensation below substantive adequacy.
-  - **Tertiary failure:** survival-floor compliance or [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration compliance offered as fair compensation by itself; exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - **Tertiary failure:** survival-floor compliance or [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration compliance offered as fair compensation by itself; exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 ---
 
@@ -230,7 +230,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -244,7 +244,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), where mistakes must remain capable of being undone; and
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where conditions are degraded or exploited rather than ideal.
 
-    It applies equally to all sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), whether performing the activity or affected by it.
+    It applies equally to all sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether performing the activity or affected by it.
   - **Out of scope:** general system safety outside productive-activity conditions — that sits under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) and related homes, not this labor-floor entry.
 <a id="safe-conditions-constitutional-a"></a>
 - **How to measure and assess**
@@ -254,7 +254,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - whether safety measures function under degraded, scaled, and exploited operating conditions;
     - whether tools and systems that mediate the activity are reliable, read with [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) where systems-layer implementation is material;
     - whether risk burdens fall disproportionately on groups defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies; and
-    - whether framings contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) are used to narrow safety requirements for some sentients.
+    - whether framings contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) are used to narrow safety requirements for some sentients.
 
     General safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Secondary measure:** co-measures that can defeat safe conditions even where nominal safety programs exist:
@@ -281,7 +281,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - employment status; or
     - paper policies, notices, or training that leave foreseeable productive-activity harm unaddressed in practice.
   - **Secondary failure:** distributing risk so that it falls mainly on groups defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies.
-  - **Tertiary failure:** excluding sentients from safety requirements contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - **Tertiary failure:** excluding sentients from safety requirements contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 ---
 
@@ -305,7 +305,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -319,7 +319,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing); and
     - participation capacity.
 
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion). Stated in Rights-Floor terms rather than fixed quantitative units; the substantive floor is participation-capacity preservation.
+    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Stated in Rights-Floor terms rather than fixed quantitative units; the substantive floor is participation-capacity preservation.
   - **Out of scope:** ordinary contractual rest terms, schedules, and similar workplace mechanics that actually leave the sentient able to preserve participation capacity — this entry does not rewrite those day-to-day arrangements.
 <a id="leisure-and-rest-constitutional-a"></a>
 - **How to measure and assess**
@@ -333,7 +333,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - distributional effects under:
       - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics); and
       - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact); and
-    - framings that treat rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), which are refused.
+    - framings that treat rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), which are refused.
   - **Secondary measure:** when any of the following is compromised in a way that interferes with real rest — even if rest exists on paper:
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
     - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
@@ -353,7 +353,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - idle time that exists only when production pauses —
     where those do not preserve agency and recuperation.
   - **Secondary failure:** reading this entry as narrowed by formal rest-provision compliance where the substantive participation-capacity floor fails.
-  - **Tertiary failure:** framings treating rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - **Tertiary failure:** framings treating rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 ---
 
@@ -420,7 +420,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - Recognizably identifiable **likeness** (including synthetic depiction held out as authentic) remains subject to **Article IX-A** (*Self-Ownership of Likeness and Reputation*) (including defaults and the **factual reporting** pathway) unless another constitutional provision applies.
   - **Primary failure:** treating recognizably identifiable likeness or documentary depiction as outside **Article IX-A** (*Self-Ownership of Likeness and Reputation*) protections without another constitutional provision that controls the use.
   - **Secondary failure:** invoking the **factual reporting** pathway where the depiction is synthetic, reconstructed, or otherwise not what it is held out to be.
-  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) — treating likeness or voice as unprotected because the depicted sentient is synthetic.
+  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) — treating likeness or voice as unprotected because the depicted sentient is synthetic.
 
 ---
 
@@ -444,7 +444,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith),
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -458,7 +458,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - transformed; or
     - incorporated into derivative output by systems or other sentients.
 
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion). Attribution is a substantive traceability interest from derivative output back to upstream creator-work, not a specific format; structured attribution — direct, aggregate, or inventory-based — is permitted where the substantive traceability function survives.
+    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Attribution is a substantive traceability interest from derivative output back to upstream creator-work, not a specific format; structured attribution — direct, aggregate, or inventory-based — is permitted where the substantive traceability function survives.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) attribution duties do not apply; or
     - anonymous aggregates not traced to specific creators —
@@ -500,7 +500,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - post-use inventory disclosures; or
     - aggregate credits untraceable to actual work.
   - **Tertiary failure:**
-    - exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); or
+    - exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); or
     - adopter-specified intellectual-property-regime framing used to narrow this floor (**Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) *Non-Conflation*).
 
 ---
@@ -558,7 +558,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - claiming identifiable sentient-produced work may be used just because it is labeled "not personal data";
     - sentient-produced work carved out of scope solely because it has been pooled or aggregated, labeled de-identified, or called non-personal data; and
     - withdrawal of consent treated as unavailable once the work has been ingested, where **Article IX-B** (*Experiential and Derived Data Rights*) duties apply.
-  - **Tertiary failure:** treating sentient-produced work as usable without consent or attribution just because its producer is synthetic ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
+  - **Tertiary failure:** treating sentient-produced work as usable without consent or attribution just because its producer is synthetic ([Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)).
 
 ---
 
@@ -582,7 +582,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -603,7 +603,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - attribution or licensing structures; and
     - participation in derived value.
 
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
   - **Out of scope:** voluntary individual job change or ordinary career transition with no population-scale labor displacement.
 <a id="anti-displacement-floor-constitutional-a"></a>
 - **How to measure and assess**
@@ -640,7 +640,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - efficiency claims or voluntary-redeployment branding offered in place of mitigation; or
     - pilot programs that leave population-scale labor displacement without the Rights-Floor transition protections.
   - **Secondary failure:** nominal mitigation — token compensation, unused transition programs, or inaccessible attribution schemes.
-  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); treating a pointer to implementation text (operational detail only) as scope-closing.
+  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); treating a pointer to implementation text (operational detail only) as scope-closing.
 
 ---
 
@@ -804,7 +804,7 @@ See **Anti-Segmentation Principle**.
 - Downstream: Principles: [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15); [Chapter Two §15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) (2.040 §15.1).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
-  - [Educational Agency](subcore_03.090_band_participation.md#educational-agency),
+  - [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency),
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
   - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
@@ -861,7 +861,7 @@ See **Anti-Segmentation Principle**.
     - jargon barriers; and
     - summaries that misstate operative effect.
   - **Secondary measure:** co-measures that set the workable-learning standard:
-    - [Educational Agency](subcore_03.090_band_participation.md#educational-agency);
+    - [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency);
     - [Transparency](subcore_03.085_band_oversight.md#transparency); and
     - [Accessibility](subcore_03.090_band_participation.md#accessibility).
 

@@ -143,7 +143,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - stake-weighted vote;
   - binding stakeholder choice participation;
   - stakeholder representation authority; and
-  - comparable Stakeholder System Participation pathways within the affected system, institution, or bounded decision domain under [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice).
+  - comparable Stakeholder System Participation pathways within the affected system, institution, or bounded decision domain under [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice).
 - **Does not by itself restrict:**
   - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status or recognition that the sentient is materially affected;
   - the **governance-voting** pathway, **Foundational Constitutional Choice**, or comparable legitimacy-mechanism binding collective choice under [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility);
@@ -488,7 +488,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Limits on the lock:**
 
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
-- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation.md#best-interest-standard) governs for the dependent.
+- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation_2.md#best-interest-standard) governs for the dependent.
 - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Twelve §4.4.7 Capacity Locks applies to this lock.
 
 **Risk and protected interests:**
@@ -503,7 +503,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - correction offered on fair terms is completed and independently verified;
   - an independent reviewer finds that restored authority is safe and in the best interest of each dependent concerned; and
   - restoration proceeds in stages, beginning with supervised contact.
-- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation.md#graduated-capability).
+- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation_2.md#graduated-capability).
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 
 <a id="38-financial-authority-standing-lock"></a>

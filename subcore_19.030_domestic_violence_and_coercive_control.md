@@ -70,7 +70,7 @@
 - general enforcement under **Chapter Nineteen** (*Enforcement*) and special enforcement under **Subcore 19-A** (*Special Enforcement*); and
 - institutional crisis routing under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
-**Scope:** This file applies wherever physical violence, credible threat of violence, or relational coercive control occurs inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+**Scope:** This file applies wherever physical violence, credible threat of violence, or relational coercive control occurs inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 ### 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor
 <details>

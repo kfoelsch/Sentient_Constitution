@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 >
 > **Upstream:** [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-> **Downstream:** the Chapter Three definitions under [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice); [CI-4.205 §1 Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) for institutional publication, and [CI-6.205 §6 System and Institutional Charter Contents, Review, and Formation Template](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) for the Charter Pointer field.
+> **Downstream:** the Chapter Three definitions under [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice); [CI-4.205 §1 Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) for institutional publication, and [CI-6.205 §6 System and Institutional Charter Contents, Review, and Formation Template](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) for the Charter Pointer field.
 
 </details>
 
@@ -118,7 +118,7 @@ This section sets out the official record, gate, and method-neutrality requireme
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- Read with: [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice).
+- Read with: [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice).
 
 </details>
 
@@ -128,9 +128,9 @@ This section sets out the official record, gate, and method-neutrality requireme
 
 Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must comply with the following Chapter Three definitions (operative specification and O/M/A/C decomposition reside there):
 
-- **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process).
-- **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
-- **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+- **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process).
+- **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
+- **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 - **Emergency exception:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice) — read with:
   - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency);
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated;

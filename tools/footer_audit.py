@@ -43,6 +43,7 @@ CORE_CHAIN = (
     "subcore_03.080_band_integrative.md",
     "subcore_03.085_band_oversight.md",
     "subcore_03.090_band_participation.md",
+    "subcore_03.090_band_participation_2.md",
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
     "core_04.020_rights_part_c.md",

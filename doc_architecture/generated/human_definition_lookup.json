@@ -70,7 +70,7 @@
     },
     {
       "query": "standing",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#standing-record-chapter-six",
       "title": "standing",
       "plain_terms": null,
@@ -78,15 +78,15 @@
     },
     {
       "query": "sentience",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#sentient",
       "title": "sentience",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#sentient"
+      "href": "../../subcore_03.090_band_participation_2.md#sentient"
     },
     {
       "query": "certification",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#system-alignment-certification-constitutional",
       "title": "certification",
       "plain_terms": null,
@@ -170,35 +170,35 @@
     },
     {
       "term": "Animal Cruelty",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#animal-cruelty",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#animal-cruelty"
     },
     {
       "term": "Animal Life",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#animal-life-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#animal-life"
+      "href": "../../subcore_03.090_band_participation_2.md#animal-life"
     },
     {
       "term": "Anti-Capture",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#anti-capture",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#anti-capture"
     },
     {
       "term": "Anti-Constitutional Misconduct Review",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#anti-constitutional-misconduct-review",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review"
     },
     {
       "term": "Anti-Displacement Floor",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#anti-displacement-floor-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#anti-displacement-floor"
@@ -247,49 +247,49 @@
     },
     {
       "term": "Autonomous Coercion Tool",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#autonomous-coercion-tool-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#autonomous-coercion-tool"
     },
     {
       "term": "Autonomous Lethal System",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#autonomous-lethal-system-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#autonomous-lethal-system"
     },
     {
       "term": "Avoidable Burden",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#avoidable-burden",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#avoidable-burden"
     },
     {
       "term": "Best-Interest Standard",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#best-interest-standard-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#best-interest-standard"
+      "href": "../../subcore_03.090_band_participation_2.md#best-interest-standard"
     },
     {
       "term": "Binding Stakeholder Choice — Decision-Resolution Requirements",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#binding-stakeholder-choice-decision-resolution-requirements",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements"
+      "href": "../../subcore_03.090_band_participation_2.md#binding-stakeholder-choice--decision-resolution-requirements"
     },
     {
       "term": "Bodily-Maintenance Access",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#bodily-maintenance-access-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#bodily-maintenance-access"
     },
     {
       "term": "Burden-Reduction Duty",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#burden-reduction-duty-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#burden-reduction-duty"
@@ -310,7 +310,7 @@
     },
     {
       "term": "Cascading Failure",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#cascading-failure",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#cascading-failure"
@@ -359,21 +359,21 @@
     },
     {
       "term": "Charter Pointer",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#charter-pointer",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#charter-pointer"
     },
     {
       "term": "Charter Role Map",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#charter-role-map",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#charter-role-map"
     },
     {
       "term": "Chartered Party",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#chartered-party",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#chartered-party"
@@ -422,7 +422,7 @@
     },
     {
       "term": "Collective Harm Boundary",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#collective-harm-boundary",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#collective-harm-boundary"
@@ -436,10 +436,10 @@
     },
     {
       "term": "Combatant / Non-Combatant Distinction",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#combatant-non-combatant-distinction-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction"
+      "href": "../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction"
     },
     {
       "term": "Commercial Compliance",
@@ -457,14 +457,14 @@
     },
     {
       "term": "Competency Bar",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#competency-bar",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#competency-bar"
     },
     {
       "term": "Competency Clearance",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#competency-clearance",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#competency-clearance"
@@ -485,14 +485,14 @@
     },
     {
       "term": "Constitutional Archive",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#constitutional-archive",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#constitutional-archive"
     },
     {
       "term": "Constitutional Charter",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#constitutional-charter",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#constitutional-charter"
@@ -534,21 +534,21 @@
     },
     {
       "term": "Constitutional Efficiency",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#constitutional-efficiency",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#constitutional-efficiency"
     },
     {
       "term": "Constitutional Emergency and Contingency",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#constitutional-emergency-and-contingency",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency"
     },
     {
       "term": "Constitutional Library",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#constitutional-library",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#constitutional-library"
@@ -562,7 +562,7 @@
     },
     {
       "term": "Contest Seat",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#contest-seat",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#contest-seat"
@@ -576,10 +576,10 @@
     },
     {
       "term": "Contested-Sentient Life",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#contested-sentient-life-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#contested-sentient-life"
+      "href": "../../subcore_03.090_band_participation_2.md#contested-sentient-life"
     },
     {
       "term": "Contingent Claim",
@@ -597,7 +597,7 @@
     },
     {
       "term": "Contribution Nature",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#contribution-nature",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#contribution-nature"
@@ -611,42 +611,42 @@
     },
     {
       "term": "Covered Body",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#covered-body",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#covered-body"
     },
     {
       "term": "Creative Work Attribution",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#creative-work-attribution-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#creative-work-attribution"
     },
     {
       "term": "Cross-System Extraction",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#cross-system-extraction",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#cross-system-extraction"
     },
     {
       "term": "Cruelty",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#cruelty",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#cruelty"
     },
     {
       "term": "Decentralization",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#decentralization",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#decentralization"
     },
     {
       "term": "Dependency",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#dependency",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#dependency"
@@ -667,10 +667,10 @@
     },
     {
       "term": "Developing Sentient",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#developing-sentient-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#developing-sentient"
+      "href": "../../subcore_03.090_band_participation_2.md#developing-sentient"
     },
     {
       "term": "Dignity and Equal Moral Standing",
@@ -681,14 +681,14 @@
     },
     {
       "term": "Direct Case",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#direct-case",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#direct-case"
     },
     {
       "term": "Distributed Understanding",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#distributed-understanding-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#distributed-understanding"
@@ -723,49 +723,49 @@
     },
     {
       "term": "Ecological Footprint",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#ecological-footprint",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#ecological-footprint"
     },
     {
       "term": "Ecological Integrity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#ecological-integrity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#ecological-integrity"
     },
     {
       "term": "Ecological Recovery Capacity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#ecological-recovery-capacity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#ecological-recovery-capacity"
     },
     {
       "term": "Educational Agency",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#educational-agency",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#educational-agency"
+      "href": "../../subcore_03.090_band_participation_2.md#educational-agency"
     },
     {
       "term": "Elevated Communicative Life",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#elevated-communicative-life-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#elevated-communicative-life"
+      "href": "../../subcore_03.090_band_participation_2.md#elevated-communicative-life"
     },
     {
       "term": "Emergency and Contingency",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#emergency-and-contingency-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#emergency-and-contingency"
     },
     {
       "term": "Emergency Pre-Deliberation Action (Binding Collective Choice)",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#emergency-pre-deliberation-action-binding-collective-choice",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice"
@@ -779,7 +779,7 @@
     },
     {
       "term": "Environmental Preconditions",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#environmental-preconditions-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#environmental-preconditions"
@@ -793,7 +793,7 @@
     },
     {
       "term": "Essential Record",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#essential-record",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#essential-record"
@@ -828,21 +828,21 @@
     },
     {
       "term": "Existential Risk",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#existential-risk",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#existential-risk"
     },
     {
       "term": "Expression",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#expression-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#expression"
+      "href": "../../subcore_03.090_band_participation_2.md#expression"
     },
     {
       "term": "Fair Compensation",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#fair-compensation-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#fair-compensation"
@@ -891,49 +891,49 @@
     },
     {
       "term": "Forum Case Record",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-case-record",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-case-record"
     },
     {
       "term": "Forum Family, Constitutional",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-constitutional"
     },
     {
       "term": "Forum Family, Environment",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-environment",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-environment"
     },
     {
       "term": "Forum Family, Institutional",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-institutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-institutional"
     },
     {
       "term": "Forum Family, Integrity",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-integrity",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-integrity"
     },
     {
       "term": "Forum Family, Sentient",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-sentient",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-sentient"
     },
     {
       "term": "Forum Family, Technical",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#forum-family-technical",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#forum-family-technical"
@@ -1010,7 +1010,7 @@
     },
     {
       "term": "Gated Pathway",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#gated-pathway",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#gated-pathway"
@@ -1031,7 +1031,7 @@
     },
     {
       "term": "Governance",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#governance",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#governance"
@@ -1045,28 +1045,28 @@
     },
     {
       "term": "Graduated Capability",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#graduated-capability-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#graduated-capability"
+      "href": "../../subcore_03.090_band_participation_2.md#graduated-capability"
     },
     {
       "term": "Harassment and Bullying",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#harassment-and-bullying",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#harassment-and-bullying"
     },
     {
       "term": "Hard Content",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#hard-content",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#hard-content"
+      "href": "../../subcore_03.090_band_participation_2.md#hard-content"
     },
     {
       "term": "Harm",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#harm",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#harm"
@@ -1094,7 +1094,7 @@
     },
     {
       "term": "Identity Data Protection",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#identity-data-protection",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#identity-data-protection"
@@ -1136,21 +1136,21 @@
     },
     {
       "term": "Independence",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#independent",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#independence"
     },
     {
       "term": "Indigenous Continuity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#indigenous-continuity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#indigenous-continuity"
     },
     {
       "term": "Influence Pathway",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#influence-pathway",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#influence-pathway"
@@ -1164,7 +1164,7 @@
     },
     {
       "term": "Initiating Seat",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#initiating-seat",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#initiating-seat"
@@ -1192,7 +1192,7 @@
     },
     {
       "term": "Institution",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#institution",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#institution"
@@ -1213,7 +1213,7 @@
     },
     {
       "term": "Institutional Authority Standing Lock",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#institutional-authority-standing-lock",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#institutional-authority-standing-lock"
@@ -1227,7 +1227,7 @@
     },
     {
       "term": "Institutional Charter",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#institutional-charter",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#institutional-charter"
@@ -1241,7 +1241,7 @@
     },
     {
       "term": "Institutional Development",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#institutional-development-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#institutional-development"
@@ -1255,21 +1255,21 @@
     },
     {
       "term": "Integrity Trigger",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#integrity-trigger",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#integrity-trigger"
     },
     {
       "term": "Interested Party",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#interested-party",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#interested-party"
     },
     {
       "term": "Intergenerational Responsibility",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#intergenerational-responsibility-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#intergenerational-responsibility"
@@ -1290,28 +1290,28 @@
     },
     {
       "term": "Irreversible Deprivation Measure",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#irreversible-deprivation-measure-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure"
     },
     {
       "term": "Irreversible Harm",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#irreversible-harm",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#irreversible-harm"
     },
     {
       "term": "Jurisdiction",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#jurisdiction",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#jurisdiction"
     },
     {
       "term": "Language, Culture, and Heritage",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#language-culture-and-heritage-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#language-culture-and-heritage"
@@ -1325,7 +1325,7 @@
     },
     {
       "term": "Leisure and Rest",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#leisure-and-rest-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#leisure-and-rest"
@@ -1339,28 +1339,28 @@
     },
     {
       "term": "Likeness and Documentary Depiction Interface",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#likeness-and-documentary-depiction-interface-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface"
     },
     {
       "term": "Major Influencer",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#major-influencer",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#major-influencer"
     },
     {
       "term": "Market Concentration Threshold",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#market-concentration-threshold-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#market-concentration-threshold"
     },
     {
       "term": "Market Structure",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#market-structure-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#market-structure"
@@ -1374,7 +1374,7 @@
     },
     {
       "term": "Material Control Line",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#material-control-line",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#material-control-line"
@@ -1437,14 +1437,14 @@
     },
     {
       "term": "Materially Binding Act",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#materially-binding-act",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#materially-binding-act"
     },
     {
       "term": "Materially Binding Act Record",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#materially-binding-act-record",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#materially-binding-act-record"
@@ -1535,7 +1535,7 @@
     },
     {
       "term": "Non-Compliance Finding Profile",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#non-compliance-finding-profile",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile"
@@ -1563,7 +1563,7 @@
     },
     {
       "term": "Occupancy Continuity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#occupancy-continuity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#occupancy-continuity"
@@ -1591,7 +1591,7 @@
     },
     {
       "term": "Openness Aspiration",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#openness-aspiration-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#openness-aspiration"
@@ -1633,7 +1633,7 @@
     },
     {
       "term": "Participant Standing",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#participant-standing-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#participant-standing"
@@ -1668,14 +1668,14 @@
     },
     {
       "term": "Primary Role",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#primary-role",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#primary-role"
     },
     {
       "term": "Primary-Stakes Routing",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#primary-stakes-routing",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#primary-stakes-routing"
@@ -1689,7 +1689,7 @@
     },
     {
       "term": "Privacy (Informational)",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#privacy-informational",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#privacy-informational"
@@ -1703,14 +1703,14 @@
     },
     {
       "term": "Process",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#process",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#process"
     },
     {
       "term": "Productive Capacity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#productive-capacity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#productive-capacity"
@@ -1724,7 +1724,7 @@
     },
     {
       "term": "Proportionate Cross-System Support",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#proportionate-cross-system-support-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support"
@@ -1752,7 +1752,7 @@
     },
     {
       "term": "Protected Internal-State Boundary",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#protected-internal-state-boundary-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#protected-internal-state-boundary"
@@ -1794,14 +1794,14 @@
     },
     {
       "term": "Psychological Harm",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#psychological-harm",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#psychological-harm"
     },
     {
       "term": "Public Figure",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#public-figure",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#public-figure"
@@ -1850,7 +1850,7 @@
     },
     {
       "term": "Record Custodian",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#record-custodian",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#record-custodian"
@@ -1864,14 +1864,14 @@
     },
     {
       "term": "Record Seat",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#record-seat",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#record-seat"
     },
     {
       "term": "Record-Opening Authority",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#record-opening-authority",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#record-opening-authority"
@@ -1948,28 +1948,28 @@
     },
     {
       "term": "Reversibility",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#reversibility-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#reversibility"
     },
     {
       "term": "Review and Correction Duty",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#review-and-correction-duty-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#review-and-correction-duty"
     },
     {
       "term": "Review Case",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#review-case",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#review-case"
     },
     {
       "term": "Risk",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#risk",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#risk"
@@ -1983,21 +1983,21 @@
     },
     {
       "term": "Risk Evaluation",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#risk-evaluation",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#risk-evaluation"
     },
     {
       "term": "Safe Conditions",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#safe-conditions-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#safe-conditions"
     },
     {
       "term": "Safety (Constitutional Constraint)",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#safety-constraint",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint"
@@ -2011,63 +2011,63 @@
     },
     {
       "term": "Self-Determination",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#self-determination-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#self-determination"
+      "href": "../../subcore_03.090_band_participation_2.md#self-determination"
     },
     {
       "term": "Self-Healing",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#self-healing-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#self-healing"
     },
     {
       "term": "Sentience Non-Exclusion",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#sentience-non-exclusion",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#sentience-non-exclusion"
+      "href": "../../subcore_03.090_band_participation_2.md#sentience-non-exclusion"
     },
     {
       "term": "Sentience Status Adjudication",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#sentience-status-adjudication-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#sentience-status-adjudication"
+      "href": "../../subcore_03.090_band_participation_2.md#sentience-status-adjudication"
     },
     {
       "term": "Sentience-Status Adjudication Record",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#sentience-status-adjudication-record-constitutional",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#sentience-status-adjudication-record"
+      "href": "../../subcore_03.090_band_participation_2.md#sentience-status-adjudication-record"
     },
     {
       "term": "Sentient",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#sentient",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#sentient"
+      "href": "../../subcore_03.090_band_participation_2.md#sentient"
     },
     {
       "term": "Shared-System Capacity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#shared-system-capacity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#shared-system-capacity"
     },
     {
       "term": "Short-Horizon Governance Failure",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#short-horizon-governance-defect",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#short-horizon-governance-failure"
     },
     {
       "term": "Single Catastrophic Incident",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#single-catastrophic-incident",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#single-catastrophic-incident"
@@ -2081,24 +2081,24 @@
     },
     {
       "term": "Stakeholder Emergency and Contingency",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#stakeholder-emergency-and-contingency",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency"
     },
     {
       "term": "Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"
+      "href": "../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"
     },
     {
       "term": "Stakeholder Rights-Collision Record (Binding Stakeholder Choice)",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#stakeholder-rights-collision-record-binding-stakeholder-choice",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice"
+      "href": "../../subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice"
     },
     {
       "term": "Stakeholder Weight",
@@ -2109,49 +2109,49 @@
     },
     {
       "term": "Standardization",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#standardization",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#standardization"
     },
     {
       "term": "Standing Effect",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#standing-effect-chapter-six",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#standing-effect"
     },
     {
       "term": "Standing Lock",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#standing-lock",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#standing-lock"
     },
     {
       "term": "Standing Record",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#standing-record-chapter-six",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#standing-record"
     },
     {
       "term": "Stewardship",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#stewardship-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#stewardship"
     },
     {
       "term": "Stewardship Failure",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#stewardship-defect",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#stewardship-failure"
     },
     {
       "term": "Strategic Stewardship Obligation",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#strategic-stewardship-obligation-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation"
@@ -2165,10 +2165,10 @@
     },
     {
       "term": "Substrate Class",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#substrate-agnostic",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#substrate-class"
+      "href": "../../subcore_03.090_band_participation_2.md#substrate-class"
     },
     {
       "term": "Subversion",
@@ -2179,77 +2179,77 @@
     },
     {
       "term": "Surveillance Boundary",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#surveillance-boundary",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#surveillance-boundary"
     },
     {
       "term": "Sustainability",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#sustainability",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#sustainability"
     },
     {
       "term": "Sustained High-Gravity Pattern",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#sustained-high-gravity-pattern",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#sustained-high-gravity-pattern"
     },
     {
       "term": "System",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#system-definition",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#system"
     },
     {
       "term": "System Alignment Certification",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#system-alignment-certification-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#system-alignment-certification"
     },
     {
       "term": "System Boundaries",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#system-boundaries",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#system-boundaries"
     },
     {
       "term": "System Boundary Integrity",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#system-boundary-integrity",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#system-boundary-integrity"
     },
     {
       "term": "System Capture",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#system-capture",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#system-capture"
     },
     {
       "term": "System Certification Record",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#system-certification-record-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#system-certification-record"
     },
     {
       "term": "System Charter",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#system-charter",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#system-charter"
     },
     {
       "term": "System Classification Record",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#system-classification-record-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#system-classification-record"
@@ -2263,28 +2263,28 @@
     },
     {
       "term": "System Data Types Record",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#system-data-types-record-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#system-data-types-record"
     },
     {
       "term": "Systemic",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#systemic",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#systemic"
     },
     {
       "term": "Systemic Lock-In",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#systemic-lock-in",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#systemic-lock-in"
     },
     {
       "term": "Systemic Materiality",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#systemic-materiality",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_3.md#systemic-materiality"
@@ -2305,7 +2305,7 @@
     },
     {
       "term": "Training-Data Use",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#training-data-use-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#training-data-use"
@@ -2319,21 +2319,21 @@
     },
     {
       "term": "Trust",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#trust",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#trust"
     },
     {
       "term": "Trust Degradation and Misleading Reliance",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#trust-degradation-and-misleading-reliance",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance"
     },
     {
       "term": "Trustworthiness",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_4.md",
       "anchor": "#trustworthiness",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_4.md#trustworthiness"
@@ -2361,14 +2361,14 @@
     },
     {
       "term": "Unified Incident",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#unified-incident",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#unified-incident"
     },
     {
       "term": "Unified Incident Record",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#unified-incident-record",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#unified-incident-record"
@@ -2382,7 +2382,7 @@
     },
     {
       "term": "Use of Force",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#use-of-force-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#use-of-force"
@@ -2396,31 +2396,31 @@
     },
     {
       "term": "Verified Inputs for Standing",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#verified-inputs-for-standing",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#verified-inputs-for-standing"
     },
     {
       "term": "Verify-or-Authorize Seat",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_2.md",
       "anchor": "#verify-or-authorize-seat",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_2.md#verify-or-authorize-seat"
     },
     {
       "term": "Violation Nature",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#violation-nature-chapter-six",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#violation-nature"
     },
     {
       "term": "Volitional Integrity",
-      "file": "subcore_03.090_band_participation.md",
+      "file": "subcore_03.090_band_participation_2.md",
       "anchor": "#volitional-integrity",
       "plain_terms": null,
-      "href": "../../subcore_03.090_band_participation.md#volitional-integrity"
+      "href": "../../subcore_03.090_band_participation_2.md#volitional-integrity"
     },
     {
       "term": "Voluntary Discontinuation",
@@ -2431,14 +2431,14 @@
     },
     {
       "term": "Weapons of Mass Harm",
-      "file": "subcore_03.070_band_accountability.md",
+      "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#weapons-of-mass-harm-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability_3.md#weapons-of-mass-harm"
     },
     {
       "term": "Wellbeing",
-      "file": "subcore_03.075_band_continuity.md",
+      "file": "subcore_03.075_band_continuity_2.md",
       "anchor": "#wellbeing",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#wellbeing"

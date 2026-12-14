@@ -227,7 +227,7 @@ Technical Forums supply the technical component findings for the System Certific
 
 - health and safety information under **Article III-F** (*Safe Products and Health Information*);
 - durable-product facts under **Article II** (*Material Stewardship and Durable-Use Integrity*); and
-- the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component role.
+- the [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) component role.
 
 <a id="313-integrity-forums"></a>
 

@@ -229,7 +229,7 @@ Detention, imprisonment, and other liberty restrictions are not standing locks (
 The two named gated pathways are distinct:
 
 - **governance-voting** covers participation in governance voting and comparable legitimacy-mechanism binding collective choice under [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility), including **Foundational Constitutional Choice**. It does **not** include stake-weighted voice inside an already-authorized system, institution, or bounded decision domain.
-- **stakeholder-participation** covers stake-weighted vote, binding stakeholder choice, and comparable Stakeholder System Participation pathways under [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice). It does **not** erase [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status itself, and it does **not** substitute for a **governance-voting** lock.
+- **stakeholder-participation** covers stake-weighted vote, binding stakeholder choice, and comparable Stakeholder System Participation pathways under [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice). It does **not** erase [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status itself, and it does **not** substitute for a **governance-voting** lock.
 
 <a id="323-special-locks-for-particular-findings"></a>
 ##### 3.2.3 Special Locks for Particular Findings
@@ -843,7 +843,7 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
 **When a capacity lock attaches:**
 
 - **Finding:** a verified violation finding in which the sentient's use of the named capacity was part of the violation. Having a capacity, or being able to use it, is never a finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)).
-- **Same terms on every substrate:** each lock is defined by the capacity and applies in the same way to every sentient able to exercise it. No capacity lock attaches because of [Substrate Class](subcore_03.090_band_participation.md#substrate-class), derivation, or origin, as **Article VI-C** (*Nondiscrimination*) requires.
+- **Same terms on every substrate:** each lock is defined by the capacity and applies in the same way to every sentient able to exercise it. No capacity lock attaches because of [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), derivation, or origin, as **Article VI-C** (*Nondiscrimination*) requires.
 - <a id="body-and-mind-limit"></a>**Body-and-mind limit:** a capacity lock is enforced only by denying or conditioning outside means: facilities, services, tools, access, resources, roles, and authorizations. It never authorizes:
   - intruding into a sentient's body or mind;
   - deleting, overwriting, or altering memory, values, or other state-bearing components; or
@@ -904,7 +904,7 @@ This rule fills the attachment fields as follows:
   - gaslighting of named sentients: dishonest statements meant to make them doubt their own memory, perception, or judgment, or to damage their trust;
   - threats or calls for force against named sentients, bodies, or places;
   - a named false claim the sentient knowingly spread to defraud, to falsify a custody or verification record, or to flood the info-sphere.
-- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm), or another Chapter Three definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](subcore_03.090_band_participation.md#hard-content) is never a finding.
+- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm), or another Chapter Three definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](subcore_03.090_band_participation_2.md#hard-content) is never a finding.
 - **Choosing the form:**
   - The lock is a limit based on what is said, so it must pass [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.

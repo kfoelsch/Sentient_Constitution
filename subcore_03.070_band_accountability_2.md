@@ -1135,7 +1135,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
   - [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 

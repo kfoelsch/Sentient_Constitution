@@ -145,7 +145,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
     - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism);
   - in other band files:
-    - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
+    - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice);
     - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight);
     - [Governance](subcore_03.070_band_accountability_2.md#governance).
 - Where this entry sits:
@@ -212,8 +212,8 @@ A constitution with many parts can be played off against itself: one rule cited 
 - Owner floor: [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (27.000 §6.1) (*Political-equality floor for foundational constitutional choice*; *Durable political-voice floor*); [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice),
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
+  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice),
+  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness).
 - Where this entry sits:
   - Cluster component: [*Constitutional Contract Layer and Foundational Constitutional Choice*](subcore_03.080_band_integrative.md#constitutional-contract-layer)
@@ -231,7 +231,7 @@ A constitution with many parts can be played off against itself: one rule cited 
       - who holds governing authority;
       - by what governance mechanism; and
       - how far that authority reaches, and on what lasting terms.
-    - **Rule:** every entitled sentient has an equal voice in these decisions, whatever their kind of sentience ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)):
+    - **Rule:** every entitled sentient has an equal voice in these decisions, whatever their kind of sentience ([Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)):
       - **the political-equality floor:** [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility); and
       - **the matching right:** [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
   - **Out of scope:** this entry does not govern:
@@ -247,20 +247,20 @@ A constitution with many parts can be played off against itself: one rule cited 
     **Primary assessment:**
     - **Is the question foundational?**
       - Treat a decision as foundational when it is about who may govern, by what mechanism, or on what lasting terms, not because one vote or one policy choice has a large short-term effect ([Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)).
-      - A foundational question may not be turned into a high-impact weighted choice under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
+      - A foundational question may not be turned into a high-impact weighted choice under [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
     - **Is the voice equal?**
-      - Apply [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion): do not give more or less founding voice based on substrate class (biological, synthetic, or digital kind), calendar age, or lineage (ancestry, species, or derivation).
+      - Apply [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion): do not give more or less founding voice based on substrate class (biological, synthetic, or digital kind), calendar age, or lineage (ancestry, species, or derivation).
       - Apply [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) to any disqualification raised against taking part.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** deciding a founding question, such as who governs or on what lasting terms, by a vote weighted by how much each stakeholder is affected, instead of by an equal vote for every entitled sentient.
-    - **where weighted votes belong:** ordinary decisions inside already-authorized systems, under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules;
+    - **where weighted votes belong:** ordinary decisions inside already-authorized systems, under the [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) rules;
     - **why it fails:** using them for a founding question takes away the equal voice every entitled sentient has there.
   - **Secondary failure:** building weighting by impact into the design of a legitimacy mechanism, so that the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
     - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Twenty §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
-    - giving more or less voice because of substrate class, calendar age, or lineage ([Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)).
+    - giving more or less voice because of substrate class, calendar age, or lineage ([Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)).
 
 ---
 
@@ -589,7 +589,7 @@ A constitution with many parts can be played off against itself: one rule cited 
     - [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act);
   - the official records that carry it:
     - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
-    - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice);
+    - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice);
   - keeping it reviewable:
     - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
     - [Auditability](subcore_03.085_band_oversight.md#auditability);
@@ -613,7 +613,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
       - **kept as an Essential Record:** each Collision Record is an [Essential Record](subcore_03.070_band_accountability_3.md#essential-record), so its required elements and links are kept in the Essential Record backups, under the access limits that apply;
       - **no extra filing:** it may sit inside the official record the process already keeps, such as:
         - a Forum Case Record, a Standing Record, or a System Certification Record; or
-        - a [Stakeholder Rights-Collision Record](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice).
+        - a [Stakeholder Rights-Collision Record](subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice).
 
         No separate copy is needed as long as the required elements stay identifiable, linked, versioned, preserved, and reachable through the official record; and
       - **confidentiality:** limits on disclosure follow [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints): disclose as much as can be disclosed, and give independent reviewers access.

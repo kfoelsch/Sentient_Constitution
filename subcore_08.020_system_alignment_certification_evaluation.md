@@ -1153,7 +1153,7 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
       - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Educational Agency as constitutional measurement*); **Article IV** (*Right to Sentient-Centered Education*);
     - **Defined terms:**
       - **Agency and lock-in:**
-        - [Educational Agency](subcore_03.090_band_participation.md#educational-agency),
+        - [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency),
         - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
         - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in),
       - **Contest and audit:**
@@ -1199,7 +1199,7 @@ Where the materiality trigger applies, certification must evaluate **educational
 
 - **Article IV** (*Right to Sentient-Centered Education*);
 - **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*); and
-- [Educational Agency](subcore_03.090_band_participation.md#educational-agency).
+- [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency).
 
 This section does not set the rules for how education itself works. Decisions about what to teach, which credentials exist, how work is graded, and how schools are funded are made in other documents that may be incorporated, and certification does not pick a curriculum, a credential format, or a grading method.
 
@@ -1614,7 +1614,7 @@ Reviewers must watch for:
   - "general access" claims that rely on default features but give no one real capacity to take part;
   - arguments that the system is only partly material, used to shrink the accommodations it owes;
 - **Exclusion:**
-  - exclusion that conflicts with [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
+  - exclusion that conflicts with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); and
   - design that shuts sentients out indirectly, through scheduling, venue choice, credentialing, compute access, or similar mechanics (denial by proxy).
 
 Certification must also apply [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) to how accommodations are designed. Any limit on accommodation must be documented and must satisfy [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).

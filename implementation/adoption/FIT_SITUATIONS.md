@@ -161,7 +161,7 @@ A new body that sets tool-use, payment, or routing rules among agents. Same stew
 <a id="46-cooperatives-with-ai-members"></a>
 ### 4.6 Cooperatives and worker bodies that include AI members
 
-Platform cooperatives, research cooperatives, and mutual-aid networks that treat AI members as stewards under [Sentience Non-Exclusion](../../subcore_03.090_band_participation.md#sentience-non-exclusion), not as tools with a side ethics policy. [System Creation](../../subcore_03.090_band_participation.md#system-creation) / [Collective Organization](../../subcore_03.090_band_participation.md#collective-organization) / [CI-4.255](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md). Same costly cases for human members. Kit door: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) Track A.
+Platform cooperatives, research cooperatives, and mutual-aid networks that treat AI members as stewards under [Sentience Non-Exclusion](../../subcore_03.090_band_participation_2.md#sentience-non-exclusion), not as tools with a side ethics policy. [System Creation](../../subcore_03.090_band_participation.md#system-creation) / [Collective Organization](../../subcore_03.090_band_participation.md#collective-organization) / [CI-4.255](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md). Same costly cases for human members. Kit door: [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION_FOUNDATION_KIT.md) Track A.
 
 <a id="47-critical-infrastructure-ops-guide"></a>
 ### 4.7 Critical-infrastructure operators using stacks without polity adoption

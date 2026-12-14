@@ -643,7 +643,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Stakeholder](subcore_03.090_band_participation.md#stakeholder),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
+  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice),
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
@@ -672,7 +672,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - identifies affected stakeholders where feasible;
     - records deferred participation or access;
     - restores or reopens stakeholder-participation pathways on the [Chapter Seventeen §5.1 restore-challenge windows](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); and
-    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="stakeholder-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
@@ -696,7 +696,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster member: [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency), especially [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency).
 - Read with:
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated,
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
+  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
   - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1);
@@ -725,7 +725,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - is documented;
     - is independently reviewable;
     - is reversible or restorable where feasible;
-    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
+    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*), and [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
     - where the same facts touch the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency).
 <a id="emergency-pre-deliberation-action-binding-collective-choice-c"></a>
 - **What must hold**
@@ -1561,12 +1561,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
   - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
+  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
-- Distinguish: a System Charter covers one System. An Institution that runs more than one System publishes an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which contains the System Charters. The founding document of a political community is a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), a different thing. A System Charter may **point to** published [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) process rules; it does not carry that process substance.
+- Distinguish: a System Charter covers one System. An Institution that runs more than one System publishes an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which contains the System Charters. The founding document of a political community is a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), a different thing. A System Charter may **point to** published [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) process rules; it does not carry that process substance.
 
 </details>
 
@@ -1583,13 +1583,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - amendment authority;
     - the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to the published document that is the Charter Role Map;
     - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability_3.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
-    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
+    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
 
     Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
   - **Out of scope:**
     - an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which gathers the System Charters of an Institution that runs more than one System and states why it runs them;
     - a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), the founding document of a political community; or
-    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves — those live in the published governance / participation rules the System Charter points to, under [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves — those live in the published governance / participation rules the System Charter points to, under [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="system-charter-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -1600,7 +1600,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     3. reviews are held on the class cadence, and amendment records match class, dependency, and risk;
     4. observed behavior, dependency, and impact remain within chartered scope — or material mismatch is disclosed and routed to amendment, recertification, or reopening;
     5. System Charter claims do not understate [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) defined by [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
-    6. where binding stakeholder choice is in admission scope, the System Charter points to usable published process rules rather than treating its text as a substitute for [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice); and
+    6. where binding stakeholder choice is in admission scope, the System Charter points to usable published process rules rather than treating its text as a substitute for [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice); and
     7. the named record-opening authority and record custodian are separate seats, resolve to offices outside the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party)'s own [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for records in which the entity is the subject, and the independent route under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) is live. A System Charter that leaves any of them unnamed fails this item, and its Chartered Party cannot issue valid Standing Records for the affected scope until it is resolved ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
 <a id="system-charter-c"></a>
 - **What must hold**
@@ -1656,7 +1656,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:**
     - a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) that stands alone for an Institution with one System;
     - a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), the founding document of a political community; or
-    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves, which live in the published rules the Institutional Charter points to.
+    - the operative [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) decision sequence, weighting model, or rights-collision record duties themselves, which live in the published rules the Institutional Charter points to.
 <a id="institutional-charter-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -1817,7 +1817,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
   - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map),
-  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
+  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and
   - [Auditability](subcore_03.085_band_oversight.md#auditability).
 - Distinguish: a Charter Pointer is the reference a System Charter or Institutional Charter itself carries, and it carries a duty to resolve. It is not the pointer, read-with routing, or express cross-reference that drafting practice uses between owner layers under the non-relocation rule in [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy). Those carry no such duty. It is also not a copy: the substance stays with the document it points to.
@@ -1831,7 +1831,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What it is**
   - **In scope:** A reference carried in a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) that names another published document or provision whose substance the System Charter or Institutional Charter does not itself carry. It includes a pointer to:
     - the published document that is the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), where the map is not kept in the System Charter or Institutional Charter itself;
-    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) admission scope applies, the published decision-sequence, weighting, and rights-collision-record rules;
+    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, the published decision-sequence, weighting, and rights-collision-record rules;
     - a System Charter that an Institutional Charter holds by reference and does not set out in full; and
     - the classification and stewardship provisions the System Charter or Institutional Charter relies on.
   - **Out of scope:**
@@ -2005,7 +2005,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) across materially relevant bodies and substrates. The floor covers:
+  - **In scope:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across materially relevant bodies and substrates. The floor covers:
     - preventive care;
     - acute care;
     - chronic care;
@@ -2038,9 +2038,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     Substrate-agnostic: substrate maintenance for synthetic sentients cannot be excluded on taxonomy grounds.
 <a id="bodily-maintenance-access-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** denial or material degradation of access whose effect defeats the floor, regardless of the formal framing of the gating mechanism — including exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) framed as allocation or administrative convenience.
+  - **Primary failure:** denial or material degradation of access whose effect defeats the floor, regardless of the formal framing of the gating mechanism — including exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) framed as allocation or administrative convenience.
   - **Secondary failure:** narrowings that defeat the floor without satisfying [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and applicable fairness tests, including:
-    - exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
+    - exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); and
     - narrowing the floor on efficiency, allocation, or administrative-convenience grounds.
 
 ---
@@ -2067,7 +2067,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -2111,7 +2111,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What must hold**
   - **Primary failure:** eviction, displacement, or ending of an essential shelter or operating-environment relationship without a concrete, case-specific reason, meaningful notice, and a real chance to contest.
   - **Secondary failure:**
-    - ending occupancy contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); or
+    - ending occupancy contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); or
     - treating this entry as overridden by [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) mechanics without resolving the collision under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 
 ---
@@ -2123,7 +2123,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where indigenous or community continuity and language, culture, or heritage protections are materially interdependent.
-- **Scope:** where joint invocation is met, community and cultural continuity protections, applied substrate-agnostically under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+- **Scope:** where joint invocation is met, community and cultural continuity protections, applied substrate-agnostically under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 - **Owner floor:** implements [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) community-continuity protections.
 
 **Topic group members.** This group comprises:
@@ -2160,7 +2160,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion),
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion),
   - [Necessity](subcore_03.070_band_accountability.md#necessity), and
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 
@@ -2177,7 +2177,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     The floor is:
     - community-anchored — distinct from but complementary to the individual-level protections of [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage);
-    - substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion); and
+    - substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); and
     - capability-functional — triggered by material implication of community continuity, not by a category label.
 
     Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Four](core_24.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
@@ -2206,7 +2206,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests; using this entry or [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents;
+  - **Primary failure:** narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests; using this entry or [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents;
   - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty-One non-regression](core_21.000_non_regression.md); [Chapter Twenty-Four §4 Safeguards](core_24.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect));
   - **Tertiary failure:** misreading the boundary of this entry, including:
     - category-label framings substituting for capability-functional evaluation; and
@@ -2233,7 +2233,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
   - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and
-  - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
 
 </details>
 
@@ -2252,7 +2252,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - cultural practice and observance;
     - heritage transmission across generations;
     - participation in the shared systems that sustain cultural and heritage continuity; and
-    - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
+    - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
   - **Out of scope:**
     - the community-anchored [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity) floor (distinct entry); and
     - ordinary content preference unrelated to protected-characteristic language, culture, or heritage burdens.
@@ -2280,7 +2280,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What must hold**
   - **Primary failure:** burdens, exclusions, or harms based on language, culture, or heritage that fail the [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) Necessity and Proportionality tests, regardless of framing;
   - **Secondary failure:** narrowing language-minority or heritage-community protections under accessibility-cost, translation-burden, or operational-scale framings without satisfying those tests;
-  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) where communication or cultural-practice modalities function as language- or culture-equivalents.
+  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) where communication or cultural-practice modalities function as language- or culture-equivalents.
 
 ---
 

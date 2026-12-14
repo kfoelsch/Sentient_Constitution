@@ -202,7 +202,7 @@ This subsection sets out what is public, what stays private, and how a public no
 
 - **Sentients harmed and others protected:** The notice does not identify the sentient harmed, or any protected reporter or witness, unless that sentient chooses to be identified.
   - The choice must be informed and free of pressure from the subject, the forum, or any party, and it may be withdrawn for later publication.
-  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard).
+  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard).
   - A sentient who chooses to be identified is named as the sentient harmed.
 - **Developing sentients:** A violation finding against a developing sentient is not published. The notice for the adult, institution, or system responsible is.
 

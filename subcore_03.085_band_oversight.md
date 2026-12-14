@@ -428,7 +428,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
       - source protection;
       - investigation; and
       - publication.
-    - **Rule:** sentients doing that work exercise the [Expression](subcore_03.090_band_participation.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights Floor. [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), against state and operator actions meant to impair that activity.
+    - **Rule:** sentients doing that work exercise the [Expression](subcore_03.090_band_participation_2.md#expression) and [Assembly](subcore_03.090_band_participation.md#assembly) Rights Floor. [Article XI-E](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny), against state and operator actions meant to impair that activity.
   - **Out of scope:** this entry does not govern:
     - press credentials or institutional titles; or
     - ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.

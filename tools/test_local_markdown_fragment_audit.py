@@ -128,7 +128,7 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
         """HTML-ANCHOR-LINK-01: the editor preview only follows heading anchors."""
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "subcore_03.075_band_continuity.md").write_text(
+            (root / "subcore_03.075_band_continuity_2.md").write_text(
                 '<a id="safety-constraint"></a>\n\n'
                 "##### Safety (Constitutional Constraint)\n\n"
                 '<a id="safety-constraint-a"></a>\n'
