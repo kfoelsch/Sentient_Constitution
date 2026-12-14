@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:05:41+00:00",
+  "generated_at": "2026-12-14T13:10:09+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3077,15 +3077,15 @@
       ]
     },
     "corpus_systems/cs_00.305_registry_and_reading_rules.md": {
-      "total_lines": 225,
+      "total_lines": 232,
       "sections": [
-        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":225,"anchor":null},
+        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":232,"anchor":null},
         {"header":"Systems Identifier and Article-Reference Rules","level":2,"line_start":62,"line_end":96,"anchor":null},
         {"header":"Systems Registry (Stable Section Families)","level":2,"line_start":97,"line_end":116,"anchor":null},
-        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":117,"line_end":225,"anchor":null},
-        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":147,"line_end":177,"anchor":null},
-        {"header":"Systems Overlap Discipline","level":3,"line_start":178,"line_end":201,"anchor":null},
-        {"header":"Systems Read-with Pointers","level":3,"line_start":202,"line_end":225,"anchor":null}
+        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":117,"line_end":232,"anchor":null},
+        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":154,"line_end":184,"anchor":null},
+        {"header":"Systems Overlap Discipline","level":3,"line_start":185,"line_end":208,"anchor":null},
+        {"header":"Systems Read-with Pointers","level":3,"line_start":209,"line_end":232,"anchor":null}
       ]
     },
     "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md": {
