@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1670:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1670_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1670_ARCHIVED_2026-12-14.md) (base commit `a39798e`). Entries retain their original wording.
-
-**One thousand six hundred and seventy-first move (CJS-6.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-6.105](corpus_joint_structure/cjs_06.105_support_hosting_classification.md) (*Support, Hosting, and Classification*) was compared with Chapters Six and Sixteen, Subcore 3, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: a self-reference removed from the §9 Trace; a bare §6 link given its chapter; and Adjudication and Dispute Resolution and Material Control Line linked to their definitions.
+**Historical moves 1527–1671:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1671_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1671_ARCHIVED_2026-12-14.md) (base commit `092f3ef`). Entries retain their original wording.
 
 **One thousand six hundred and seventy-second move (CJS-14.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md) (*Application Vignettes*) was compared with Chapters Eleven, Twelve, Fourteen, Sixteen, and Seventeen, Subcores 8-F, 10-B, 10-D, and 10-F, and the stage targets in CF-16.445 §5.1. The milestone tables match CF-16.445 §5.1. No change of meaning and nothing to migrate to the subcore: the vignettes are examples. Cleanup, 13 items: a bare Chapter Twelve §3.2 link given its chapter and title; a missing space before a gloss restored in 11 places across the corpora; and the CU-1 pointer in CF-16.445 now names the Correction Urgency definition.
 
@@ -1752,5 +1750,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
 
 **One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.
+
+**One thousand seven hundred and twenty-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.205 checked: 6 cleanup items (five extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence ladder is a migration candidate together with CI-12.210 and goes to the custodian as a decision. Enforcement item 7 already matches the custodian's CI-4.215 decision: clawback follows an individualized finding with notice and a hearing. No rule changes.
 
 **Next file:** [README.md](README.md)

@@ -77,7 +77,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Checked | Migration candidate: consequence and dissolution procedure (with CI-19.205), card to follow |
 | 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Done |  |
 | 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Done |  |
-| 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Not checked |  |
+| 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
 | 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Not checked |  |
 | 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Not checked |  |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
