@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1648:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1648_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1648_ARCHIVED_2026-12-14.md) (base commit `3abadaf`). Entries retain their original wording.
-
-**One thousand six hundred and forty-ninth move (Subcore 3-L3 pre-deliberation definition cleanup; 2026-12-14; cleanup only; uncommitted).** Grouped the Trace links by authorization and emergency safeguards, moved the Chapter Twenty §6.3 owner floor into Trace, and laid out the existing scope as Covers, Rule, and Not a defense. The focused count remains 75 long lists and 25 inline-list flags; no duty, authority, threshold, clock, or scope changed.
+**Historical moves 1527–1649:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1649_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1649_ARCHIVED_2026-12-14.md) (base commit `1d80df1`). Entries retain their original wording.
 
 **One thousand six hundred and fiftieth move (Subcore 3-L3 dependency grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing dependency-relation features as structure and balance, and visibility and exit. The focused long-list count fell from 75 to 74; 25 inline-list flags remain. The scope and measurement dimensions are unchanged.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand six hundred and ninety-eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-0.215 checked: 1 cleanup item, applied across the corpus. Citations of **CJS-0.105 §1** now give its heading title (*Cross-File Routing*) instead of the old label (*Topic router*), in 110 places across 45 corpus files and the Forum Foundation Kit. The compliance map was checked against the CI folder and lists every file. No migration candidates. No rule changes.
 
 **One thousand six hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.205 checked: 4 cleanup items. Three self-references are dropped from the file-level Read with list, since Downstream already lists them; two body lines that cited this file by number now say "this file"; the §4 orientation line now reads as a pointer to Subcore 20-A §3. No migration candidates: the file keeps only local publication, office, record and escalation duties. No rule changes.
+
+**One thousand seven hundredth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.210 checked: 4 cleanup items. The file-level Read with list drops two self-references and a repeat of the Upstream CJS-0.110 §3 entry, and now names **CI-8.210 §4** (survival floors and markets), which the orientation cites, in place of **CI-8.210 §3** (delegated subunits). No migration candidates. No rule changes.
 
 **Next file:** [README.md](README.md)

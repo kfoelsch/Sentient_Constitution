@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T14:25:48+00:00",
+  "generated_at": "2026-12-14T14:28:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3385,11 +3385,11 @@
       ]
     },
     "corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md": {
-      "total_lines": 123,
+      "total_lines": 120,
       "sections": [
-        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":123,"anchor":null},
-        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":72,"line_end":89,"anchor":null},
-        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":90,"line_end":123,"anchor":null}
+        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":120,"anchor":null},
+        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":69,"line_end":86,"anchor":null},
+        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":87,"line_end":120,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md": {
