@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-14T13:04:29+00:00",
+  "generated_at": "2026-12-14T13:13:35+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -422,7 +422,7 @@
     "CJS-RG": {"file":"corpus_joint_structure/cjs_reader_guide.md","heading":"Joint-structure reader guide (non-operative)","kind":"family"},
     "CS-0.305": {"file":"corpus_systems/cs_00.305_registry_and_reading_rules.md","anchor":"#cs-0305-systems-registry-and-identifier-rules","heading":"CS-0.305: Systems Registry and Identifier Rules","line":1,"kind":"family"},
     "CS-0.310": {"file":"corpus_systems/cs_00.310_scope_purpose_identifier_rules.md","anchor":"#cs-0310-scope-purpose-and-boundary-interface","heading":"CS-0.310: Scope, Purpose, and Boundary Interface","line":1,"kind":"family","gloss":"this file is the front door to the systems-and-data book. The Constitution says what must be true of systems; this layer tells you how to type data, classify systems, scale stewardship, and run the engineering families without rewriting those rules."},
-    "CS-0.310 §0": {"file":"corpus_systems/cs_00.310_scope_purpose_identifier_rules.md","anchor":"#cs-0310-0-purpose-role-and-scope","heading":"CS-0.310 §0: Purpose, Role, and Scope","line":91,"kind":"section","gloss":"this file is the front door to the systems-and-data book. The Constitution says what must be true of systems; this layer tells you how to type data, classify systems, scale stewardship, and run the engineering families without rewriting those rules."},
+    "CS-0.310 §0": {"file":"corpus_systems/cs_00.310_scope_purpose_identifier_rules.md","anchor":"#cs-0310-0-purpose-role-and-scope","heading":"CS-0.310 §0: Purpose, Role, and Scope","line":96,"kind":"section","gloss":"this file is the front door to the systems-and-data book. The Constitution says what must be true of systems; this layer tells you how to type data, classify systems, scale stewardship, and run the engineering families without rewriting those rules."},
     "CS-20.305": {"file":"corpus_systems/cs_20.305_critical_system_stewardship.md","anchor":"#cs-20305-critical-system-stewardship","heading":"CS-20.305: Critical System Stewardship","line":1,"kind":"family","gloss":"Some organizations are load-bearing: if they stop, a critical system cannot run, recover, or be governed, and no substitute is available in time. **CS-20.305** identifies those stewards and sets what they owe in return for that position — continuity planning, transparency about dependencies, and limits on using the position as leverage."},
     "CS-20.305 §10": {"file":"corpus_systems/cs_20.305_critical_system_stewardship.md","anchor":"#cs-20305-10-competency-succession-inspectable-action-and-oversight-effectiveness","heading":"CS-20.305 §10 Competency, Succession, Inspectable Action, and Oversight Effectiveness","line":203,"kind":"section"},
     "CS-20.305 §10.1": {"file":"corpus_systems/cs_20.305_critical_system_stewardship.md","anchor":"#cs-20305-101-competency-and-eligibility","heading":"CS-20.305 §10.1 Competency and Eligibility","line":212,"kind":"section"},

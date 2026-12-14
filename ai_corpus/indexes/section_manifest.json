@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:10:09+00:00",
+  "generated_at": "2026-12-14T13:13:31+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3089,10 +3089,10 @@
       ]
     },
     "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md": {
-      "total_lines": 126,
+      "total_lines": 130,
       "sections": [
-        {"header":"CS-0.310: Scope, Purpose, and Boundary Interface","level":1,"line_start":1,"line_end":126,"anchor":null},
-        {"header":"CS-0.310 §0: Purpose, Role, and Scope","level":2,"line_start":91,"line_end":126,"anchor":"#operates-in-conjunction-with"}
+        {"header":"CS-0.310: Scope, Purpose, and Boundary Interface","level":1,"line_start":1,"line_end":130,"anchor":null},
+        {"header":"CS-0.310 §0: Purpose, Role, and Scope","level":2,"line_start":96,"line_end":130,"anchor":"#operates-in-conjunction-with"}
       ]
     },
     "corpus_systems/cs_04.305_information_types_and_handling.md": {
