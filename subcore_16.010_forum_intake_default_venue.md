@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Subcore 16-A is the constitutional owner of **forum intake and default venue**: what each forum family's intake triage body (first-touch desk) does at filing, the sequence it follows, the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it. [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
+- Upstream: [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes).
+- Read with: [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication).
+
+</details>
+
+<br>
 
 *In plain terms: when a case is filed, the first-touch desk works out what the fight is really about and uses the table here to pick which forum family leads. The table is in the Constitution so the starting forum is the same for every adopter and cannot be chosen by whoever has the most power.*
 
+Subcore 16-A is the constitutional owner of **forum intake and default venue**: what each forum family's intake triage body (first-touch desk) does at filing, the sequence it follows, the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it. [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
+
 ### 2. Why Default Venue Is Fixed in the Constitution
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes).
+- Read with: the default venue table in [§5](#5-default-venue-table).
+
+</details>
+
+<br>
 
 *In plain terms: whoever picks the forum can often pick the result. A fixed, published table takes that choice away from the stronger party.*
 
@@ -47,6 +65,15 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
 <a id="3-intake-triage-body-first-touch-desk"></a>
 
 ### 3. Intake Triage Body (First-Touch Desk)
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seventeen §3 Forum Family Definitions](core_17.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication).
+- Read with: [Chapter Seventeen §5 Timely Resolution](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [CF-16.415 Routing Operations](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+
+</details>
+
+<br>
 
 *In plain terms: each forum family has a desk that sorts new cases by what they are really about. It routes cases; it never decides them. Filing costs the claimant nothing.*
 
@@ -68,10 +95,19 @@ That body also stays within three limits. It:
 <a id="4-routing-sequence-at-filing"></a>
 
 ### 4. Routing Sequence at Filing
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §6 Verification and Record Requirements](subcore_10.020_standing_assessment.md#6-verification-and-record-requirements).
+- Read with: [§5](#5-default-venue-table) and [§7](#7-special-routing-rules).
+
+</details>
+
+<br>
 
 *In plain terms: the desk first notes what is already verified, treats accusations as unproven, and then picks the lead forum from the table.*
 
-**Routing map from Subcore 10-B §6 (*Verification and Record Requirements*).** Chapter Ten tell forums how to record and *measure* what happened. They do **not** by themselves pick which forum hears the case. At filing, the family's **intake triage body** (first-touch desk) works through this sequence:
+**Routing map from Subcore 10-B §6 (*Verification and Record Requirements*).** Subcore 10-B and Chapter Ten tell forums how to record and *measure* what happened. They do **not** by themselves pick which forum hears the case. At filing, the family's **intake triage body** (first-touch desk) works through this sequence:
 
 1. **Check what is already verified:** Note any verified Chapter Ten **Contribution Axis** or **Violation Axis** material — including the impact slot, severity band, process / response character, and standing effect — when those already exist.
 2. **Do not treat accusations as settled facts:** Allegations and provisional labels guide routing and evidence preservation only, until findings exist under **Subcores 3-A to 3-C**.
@@ -80,6 +116,15 @@ That body also stays within three limits. It:
 <a id="5-default-venue-table"></a>
 
 ### 5. Default Venue Table
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §4 Default Venue and Primary Stakes](core_16.000_forum.md#4-default-venue-and-primary-stakes).
+- Read with: [Chapter Sixteen §4.4 Mixed Stakes and Routing Asymmetry](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry).
+
+</details>
+
+<br>
 
 *In plain terms: the table names which forum family leads, by who the parties are and what the main stake is.*
 
@@ -97,6 +142,15 @@ At filing, **default** venue follows these rules unless [Chapter Sixteen §6 Tra
 <a id="6-lead-default-limits"></a>
 
 ### 6. Lead-Default Limits
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §4.4 Mixed Stakes and Routing Asymmetry](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry).
+- Read with: [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+
+</details>
+
+<br>
 
 *In plain terms: these rules settle what happens when two default leads seem to apply at once.*
 
@@ -109,6 +163,15 @@ These rules limit how the table's default leads interact. They do not replace [C
 <a id="7-special-routing-rules"></a>
 
 ### 7. Special Routing Rules
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- Read with: [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+
+</details>
+
+<br>
 
 *In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, and system-alignment sign-off.*
 
@@ -130,6 +193,15 @@ These rules apply on top of the default venue table in **section 5**. **Section 
 <a id="8-limits-on-cross-institution-coordination"></a>
 
 ### 8. Limits on Cross-Institution Coordination
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- Read with: [CF-16.415 Routing Operations](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+
+</details>
+
+<br>
 
 *In plain terms: when two or more institutions could handle the same matter, they cannot leave it stuck, let a doubtful body break the tie, pass it on without reasons, or let anyone block the independent backup.*
 

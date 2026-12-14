@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:06:41+00:00",
+  "generated_at": "2026-12-14T06:08:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2518,17 +2518,17 @@
       ]
     },
     "subcore_16.010_forum_intake_default_venue.md": {
-      "total_lines": 147,
+      "total_lines": 219,
       "sections": [
-        {"header":"SUBCORE 16-A: FORUM INTAKE AND DEFAULT VENUE","level":1,"line_start":2,"line_end":147,"anchor":"#subcore-16-a-forum-intake-and-default-venue"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why Default Venue Is Fixed in the Constitution","level":3,"line_start":23,"line_end":48,"anchor":null},
-        {"header":"3. Intake Triage Body (First-Touch Desk)","level":3,"line_start":49,"line_end":69,"anchor":"#3-intake-triage-body-first-touch-desk"},
-        {"header":"4. Routing Sequence at Filing","level":3,"line_start":70,"line_end":81,"anchor":"#4-routing-sequence-at-filing"},
-        {"header":"5. Default Venue Table","level":3,"line_start":82,"line_end":98,"anchor":"#5-default-venue-table"},
-        {"header":"6. Lead-Default Limits","level":3,"line_start":99,"line_end":110,"anchor":"#6-lead-default-limits"},
-        {"header":"7. Special Routing Rules","level":3,"line_start":111,"line_end":131,"anchor":"#7-special-routing-rules"},
-        {"header":"8. Limits on Cross-Institution Coordination","level":3,"line_start":132,"line_end":147,"anchor":"#8-limits-on-cross-institution-coordination"}
+        {"header":"SUBCORE 16-A: FORUM INTAKE AND DEFAULT VENUE","level":1,"line_start":2,"line_end":219,"anchor":"#subcore-16-a-forum-intake-and-default-venue"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why Default Venue Is Fixed in the Constitution","level":3,"line_start":32,"line_end":66,"anchor":null},
+        {"header":"3. Intake Triage Body (First-Touch Desk)","level":3,"line_start":67,"line_end":96,"anchor":"#3-intake-triage-body-first-touch-desk"},
+        {"header":"4. Routing Sequence at Filing","level":3,"line_start":97,"line_end":117,"anchor":"#4-routing-sequence-at-filing"},
+        {"header":"5. Default Venue Table","level":3,"line_start":118,"line_end":143,"anchor":"#5-default-venue-table"},
+        {"header":"6. Lead-Default Limits","level":3,"line_start":144,"line_end":164,"anchor":"#6-lead-default-limits"},
+        {"header":"7. Special Routing Rules","level":3,"line_start":165,"line_end":194,"anchor":"#7-special-routing-rules"},
+        {"header":"8. Limits on Cross-Institution Coordination","level":3,"line_start":195,"line_end":219,"anchor":"#8-limits-on-cross-institution-coordination"}
       ]
     },
     "subcore_16.020_forum_case_seats_contest_routing.md": {

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1561
+# Archived doc_architecture move history: moves 1527–1562
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -129,3 +129,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand five hundred and sixtieth move (How the three offices work together, 2026-12-13, wording only, committed).** Reader request in the internal pilot. [Subcore 7-F §1](../subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) follows safety evidence from the office that records events to the offices that assess risk and measure results. The links now follow the explanation so readers can finish it without stopping for subcore numbers. No change to duties, independence, or data access.
 
 **One thousand five hundred and sixty-first move (Project trial register and first cases, 2026-12-13, project workflow, committed).** Custodian request in session. [TRIAL-RECORD-01](#project-trial-records-trial-record-01) requires recording live pilots and scenario tests as they occur. The [register](../project/trials/README.md) files the two Subcore 7-F reader edits, the fictional manufacturer's objection, and its repeated-filing continuation separately. The last exercise distinguishes the effect of a pending challenge from verified obstruction. No constitutional duty or audit changed.
+
+**One thousand five hundred and sixty-second move (Repeated filings and retest, 2026-12-13, new forum implementation requirements, committed).** Custodian requested the procedure proposed in trial 004. [CF-16.415 §4.1](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-41-repeated-filings) requires transparent comparison, protection of distinct and urgent issues, reuse of existing evidence, notice, contest, and separate handling of suspected obstruction. The authorized forum may use a controlling disposition for a true repeat. Intake and automation gain no power to decide merits or abuse. Existing clocks, review rights, and freeze rules stand. [Trial 005](../project/trials/pilot/005_repeated_filings_retest.md) tests the procedure and identifies the capacity needed for varied copies.
