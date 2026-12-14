@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1696:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1696_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1696_ARCHIVED_2026-12-14.md) (base commit `877f03152`). Entries retain their original wording.
-
-**One thousand six hundred and ninety-seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-0.210 checked: 4 cleanup items. Chapter Fourteen carries its full title; the Subcore 10-F trace link gains its anchor; a spacing slip and a grammar slip are fixed. No migration candidates. No rule changes.
+**Historical moves 1527–1697:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1697_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1697_ARCHIVED_2026-12-14.md) (base commit `3e5ca2f19`). Entries retain their original wording.
 
 **One thousand six hundred and ninety-eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-0.215 checked: 1 cleanup item, applied across the corpus. Citations of **CJS-0.105 §1** now give its heading title (*Cross-File Routing*) instead of the old label (*Topic router*), in 110 places across 45 corpus files and the Forum Foundation Kit. The compliance map was checked against the CI folder and lists every file. No migration candidates. No rule changes.
 
@@ -1752,5 +1750,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and forty-fifth move (archive-link and history recovery; 2026-12-14; uncommitted).** Restored the missing archived move 1693 from the shared work log and pointed the historical-moves entry to the generated archive through move 1694. This preserves the recorded move history; no corpus duties or meanings changed.
 
 **One thousand seven hundred and forty-sixth move (Custodian sign-off progress report in make audit-report; custodian decision; 2026-12-14; committed).** At the custodian's request, added a simple advisory custodian sign-off report (`make custodian-signoff-audit`, `tools/custodian_signoff_audit.py`) backed by `tools/architecture/custodian_signoff.json` and wired into `Makefile`, `tools/architecture/audit_registry.json`, and `tools/architecture/audit_scope_registry.json` (scope `corpus`). It reports signed-off vs. unsigned file and line counts and percentages across Core, Subcore, Corpus, and Total, and emits a one-line `ADVISORY: SIGN-OFF:` summary inside every `make audit-report` and `make preflight` run. Initialized the ledger with all core files except SAC (`core_08.000_system_alignment_certification_evaluation.md`) and IAC (`core_09.000_institutional_alignment_certification_evaluation.md`), plus Subcores 7-O, 7-P, and 7-Q signed off in session.
+
+**One thousand seven hundred and forty-seventh move (Update custodian sign-off ledger through Subcore 3-K; custodian decision; 2026-12-14; committed).** At the custodian's direction, added the 10 signed-off subcore files from `subcore_03.010_definition_structure.md` through `subcore_03.068_apex_constitutional_performance.md` to `tools/architecture/custodian_signoff.json` (total signed off: 46/196 files, 23.5%; 30,721/100,720 lines, 30.5%).
 
 **Next file:** [README.md](README.md)
