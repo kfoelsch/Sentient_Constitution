@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:19:45+00:00",
+  "generated_at": "2026-12-14T13:22:30+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3112,19 +3112,19 @@
       ]
     },
     "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md": {
-      "total_lines": 236,
+      "total_lines": 235,
       "sections": [
-        {"header":"CS-4.320: Justice Safeguards, Restitution, and Rehabilitation","level":1,"line_start":1,"line_end":236,"anchor":null},
-        {"header":"CS-4.320 §2 Scope and Trigger","level":2,"line_start":60,"line_end":68,"anchor":"#cs-4320-1-purpose-role-and-scope"},
-        {"header":"CS-4.320 §3 Mandatory Validation Record","level":2,"line_start":69,"line_end":84,"anchor":null},
-        {"header":"CS-4.320 §4 Class-Scaled Assurance Requirements","level":2,"line_start":85,"line_end":101,"anchor":null},
-        {"header":"CS-4.320 §5 Least-Restrictive, Time-Bounded, and Restoration Rules","level":2,"line_start":102,"line_end":112,"anchor":null},
-        {"header":"CS-4.320 §6 Prohibited Retaliatory Forms","level":2,"line_start":113,"line_end":121,"anchor":null},
-        {"header":"CS-4.320 §7 Voluntary Public Accountability Expression","level":2,"line_start":122,"line_end":132,"anchor":null},
-        {"header":"CS-4.320 §8 Metrics and Oversight","level":2,"line_start":133,"line_end":149,"anchor":null},
-        {"header":"CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls","level":2,"line_start":150,"line_end":176,"anchor":null},
-        {"header":"CS-4.320 §10 Proportional Compliance Templates (Class-Scaled)","level":2,"line_start":177,"line_end":213,"anchor":null},
-        {"header":"CS-4.320 §11 Lived-Condition Minimums, Continuity, and Re-Entry Alignment","level":2,"line_start":214,"line_end":236,"anchor":null}
+        {"header":"CS-4.320: Justice Safeguards, Restitution, and Rehabilitation","level":1,"line_start":1,"line_end":235,"anchor":null},
+        {"header":"CS-4.320 §2 Scope and Trigger","level":2,"line_start":59,"line_end":67,"anchor":"#cs-4320-1-purpose-role-and-scope"},
+        {"header":"CS-4.320 §3 Mandatory Validation Record","level":2,"line_start":68,"line_end":83,"anchor":null},
+        {"header":"CS-4.320 §4 Class-Scaled Assurance Requirements","level":2,"line_start":84,"line_end":100,"anchor":null},
+        {"header":"CS-4.320 §5 Least-Restrictive, Time-Bounded, and Restoration Rules","level":2,"line_start":101,"line_end":111,"anchor":null},
+        {"header":"CS-4.320 §6 Prohibited Retaliatory Forms","level":2,"line_start":112,"line_end":120,"anchor":null},
+        {"header":"CS-4.320 §7 Voluntary Public Accountability Expression","level":2,"line_start":121,"line_end":131,"anchor":null},
+        {"header":"CS-4.320 §8 Metrics and Oversight","level":2,"line_start":132,"line_end":148,"anchor":null},
+        {"header":"CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls","level":2,"line_start":149,"line_end":175,"anchor":null},
+        {"header":"CS-4.320 §10 Proportional Compliance Templates (Class-Scaled)","level":2,"line_start":176,"line_end":212,"anchor":null},
+        {"header":"CS-4.320 §11 Lived-Condition Minimums, Continuity, and Re-Entry Alignment","level":2,"line_start":213,"line_end":235,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md": {
