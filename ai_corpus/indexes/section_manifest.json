@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:10:53+00:00",
+  "generated_at": "2026-12-14T12:15:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2917,18 +2917,18 @@
       ]
     },
     "corpus_joint_structure/cjs_03.125_accountability_operations.md": {
-      "total_lines": 1321,
+      "total_lines": 1340,
       "sections": [
-        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1321,"anchor":null},
+        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1340,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":48,"anchor":null},
-        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":417,"anchor":null},
-        {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":115,"line_end":169,"anchor":"#distributed-and-proportional-authority-terms-c"},
-        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":170,"line_end":226,"anchor":"#market-concentration-threshold-activation-c"},
-        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":227,"line_end":417,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
-        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":418,"line_end":668,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
-        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":669,"line_end":948,"anchor":"#temporal-discipline-and-revalidation-c"},
-        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":949,"line_end":1110,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
-        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1111,"line_end":1321,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
+        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":423,"anchor":null},
+        {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":172,"anchor":"#distributed-and-proportional-authority-terms-c"},
+        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":173,"line_end":232,"anchor":"#market-concentration-threshold-activation-c"},
+        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":233,"line_end":423,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
+        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":424,"line_end":677,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
+        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":678,"line_end":962,"anchor":"#temporal-discipline-and-revalidation-c"},
+        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":963,"line_end":1125,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
+        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1126,"line_end":1340,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.130_continuity_operations.md": {
