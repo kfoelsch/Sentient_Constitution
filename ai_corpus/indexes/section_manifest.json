@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T03:26:46+00:00",
+  "generated_at": "2026-12-14T03:30:53+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1818,18 +1818,18 @@
       ]
     },
     "subcore_07.100_public_research_evaluation_office.md": {
-      "total_lines": 167,
+      "total_lines": 301,
       "sections": [
-        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":167,"anchor":"#subcore-7-j-public-research-evaluation-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":42,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":43,"line_end":69,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":70,"line_end":81,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Evaluating Research Claims","level":3,"line_start":82,"line_end":101,"anchor":"#4-evaluating-research-claims"},
-        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":102,"line_end":114,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
-        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":115,"line_end":126,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":127,"line_end":138,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":139,"line_end":150,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":151,"line_end":167,"anchor":"#9-records-track-record-audit-and-challenge"}
+        {"header":"SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE","level":1,"line_start":2,"line_end":301,"anchor":"#subcore-7-j-public-research-evaluation-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":67,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":68,"line_end":104,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":105,"line_end":126,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Evaluating Research Claims","level":3,"line_start":127,"line_end":165,"anchor":"#4-evaluating-research-claims"},
+        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":166,"line_end":191,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
+        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":192,"line_end":213,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":214,"line_end":243,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":244,"line_end":268,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"9. Records, Track Record, Audit, and Challenge","level":3,"line_start":269,"line_end":301,"anchor":"#9-records-track-record-audit-and-challenge"}
       ]
     },
     "subcore_07.110_public_creation_and_invention_office.md": {

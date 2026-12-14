@@ -62,7 +62,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Done 2026-12-13 (move 1574; custodian signed off) |  |
 | 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Done 2026-12-13 (move 1575; custodian signed off) |  |
 | 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Done |  |
-| 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Not checked |  |
+| 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Done |  |
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
 | 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |

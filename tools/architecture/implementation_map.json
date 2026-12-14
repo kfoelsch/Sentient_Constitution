@@ -709,6 +709,14 @@
         "CJS-3.110"
       ],
       "why": "Subcore files have no Core home of their own; the influence-contact record and its measures are parsed in the joint structure's oversight operations file."
+    },
+    {
+      "file": "subcore_07.100_public_research_evaluation_office.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-4.270"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' local duties for publication, peer review, replication, and evidence stewardship are carried out in the institutions implementation file."
     }
   ]
 }
