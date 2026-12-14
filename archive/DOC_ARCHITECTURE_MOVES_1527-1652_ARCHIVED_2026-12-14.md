@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1650
+# Archived doc_architecture move history: moves 1527–1652
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -312,3 +312,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and forty-ninth move (Subcore 3-L3 pre-deliberation definition cleanup; 2026-12-14; cleanup only; uncommitted).** Grouped the Trace links by authorization and emergency safeguards, moved the Chapter Twenty §6.3 owner floor into Trace, and laid out the existing scope as Covers, Rule, and Not a defense. The focused count remains 75 long lists and 25 inline-list flags; no duty, authority, threshold, clock, or scope changed.
 
 **One thousand six hundred and fiftieth move (Subcore 3-L3 dependency grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing dependency-relation features as structure and balance, and visibility and exit. The focused long-list count fell from 75 to 74; 25 inline-list flags remain. The scope and measurement dimensions are unchanged.
+
+**One thousand six hundred and fifty-second move ("Promptly" moves from CJS-0.105 to the subcore; custodian decision; 2026-12-14; committed).** The custodian chose to move the reading rule for "promptly" out of [CJS-0.105 §4](../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) (*Time-Window Names*) and into the subcore, so that it binds every adopter. It is now the Chapter Three definition [Promptly](../subcore_03.075_band_continuity.md#promptly) in Subcore 3-L, beside Tier Window: where owner text says "promptly" and names no window, it states a duty of diligence, implies no tier, setting, or window, and never excuses delay. CJS-0.105 keeps a one-line pointer. The Chapter Three directory gains the row, and the time-reference registry exempts the definition's name. While there, the Tier Window entry's three stale references to Chapter Twenty-Two (the old timeliness chapter) and its code now name Chapter Seventeen.
