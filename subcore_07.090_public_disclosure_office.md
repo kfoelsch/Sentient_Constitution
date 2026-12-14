@@ -115,7 +115,7 @@
 The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
 
 - **Held to the same rules:**
-  - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](subcore_03.070_band_accountability.md#covered-body) is, and its members and staff are bound as a covered body's members and staff.
+  - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](subcore_03.070_band_accountability_2.md#covered-body) is, and its members and staff are bound as a covered body's members and staff.
   - **No stake:** no decision-maker or senior staff member may be, work for, or hold a [material stake](core_00.000_preamble.md#material-stake) in an interested party that files with the office, or make influence contact for pay.
   - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every interested party whose filings a decision-maker handled during their term.
 - **Free of pull from filers:**
@@ -144,14 +144,14 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 
 **Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided, so that every contact is published before the decision.
 
-**Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
+**Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability_2.md#covered-body) files with the office:
 
 - each influence-contact record of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
 - each campaign record of [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
 - each gift-register entry and funding-change-log entry of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
 - each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
 
-**Filed by the Electoral Office:** the entries of the [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register) that concern an [interested party](subcore_03.070_band_accountability.md#interested-party), under the protected-identity route that register keeps.
+**Filed by the Electoral Office:** the entries of the [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register) that concern an [interested party](subcore_03.070_band_accountability_2.md#interested-party), under the protected-identity route that register keeps.
 
 **Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
 
@@ -228,7 +228,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 - **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
 - **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
 
-**Referral:** Each mismatch and each pattern flag is an [integrity trigger](subcore_03.070_band_accountability.md#integrity-trigger). The office refers it to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+**Referral:** Each mismatch and each pattern flag is an [integrity trigger](subcore_03.070_band_accountability_2.md#integrity-trigger). The office refers it to the investigating seat under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-B §8 Disclosure Audits](subcore_04.080_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
 
 **Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-B §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
 
@@ -239,7 +239,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Major Influencer](subcore_03.070_band_accountability.md#major-influencer).
+- Read with: [Major Influencer](subcore_03.070_band_accountability_2.md#major-influencer).
 
 </details>
 
@@ -250,7 +250,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 <a id="71-who-is-a-major-influencer"></a>
 #### 7.1 Who Is a Major Influencer
 
-An interested party is a [**major influencer**](subcore_03.070_band_accountability.md#major-influencer) for as long as, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, it:
+An interested party is a [**major influencer**](subcore_03.070_band_accountability_2.md#major-influencer) for as long as, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, it:
 
 - spends more than the **major-influencer spending threshold** to influence covered bodies; or
 - uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact.
@@ -274,7 +274,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability.md#essential-record). Its physical backup is held as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability_3.md#essential-record). Its physical backup is held as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §11 (*Records, Audit, and Challenge*).
 
@@ -300,7 +300,7 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
   - **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
 - **Whose entries:**
   - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
-  - **Public figures are named:** a [public figure](subcore_03.070_band_accountability.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+  - **Public figures are named:** a [public figure](subcore_03.070_band_accountability_2.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
 - **How long:**
   - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 

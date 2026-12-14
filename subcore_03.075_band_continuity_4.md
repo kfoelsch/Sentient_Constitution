@@ -227,7 +227,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest),
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
@@ -259,7 +259,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     General safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Secondary measure:** co-measures that can defeat safe conditions even where nominal safety programs exist:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-    - [Harm](subcore_03.070_band_accountability.md#harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
     - [Risk](subcore_03.075_band_continuity_2.md#risk);
     - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility); and
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
@@ -657,7 +657,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Continuity disambiguation: Constitutional **Continuity** aim — durable governance discipline.
 - Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
@@ -670,7 +670,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold), and
+  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold), and
   - [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality) where materially implicated.
 
 </details>
@@ -692,7 +692,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - Rights-Floor integrity; or
   - long- versus short-horizon constitutional alignment.
 
-  Outside that cluster's scope, [Governance](subcore_03.070_band_accountability.md#governance), [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity), or [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation) may operate alone.
+  Outside that cluster's scope, [Governance](subcore_03.070_band_accountability_2.md#governance), [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity), or [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation) may operate alone.
 - **Scope:** where admission scope is met, the joint-invocation home for principle-layer stewardship and capacity discipline where any of the following are materially interdependent:
   - stewardship orientation;
   - [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding);
@@ -741,7 +741,7 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with: [Chapter Two Part E](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) §§15–16; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (*cluster read-with principles*).
 - Read with:
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity),
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim,
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and
@@ -779,7 +779,7 @@ See **Anti-Segmentation Principle**.
     - intergenerational.
   - **Secondary measure:** other measures that spell out the duties of stewards and operators who have material influence:
     - [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation);
-    - [Governance](subcore_03.070_band_accountability.md#governance);
+    - [Governance](subcore_03.070_band_accountability_2.md#governance);
     - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity); and
     - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 
@@ -1051,7 +1051,7 @@ See **Anti-Segmentation Principle**.
   - [Stewardship Failure](subcore_03.075_band_continuity_4.md#stewardship-failure),
   - [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure),
   - [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability),
@@ -1115,7 +1115,7 @@ See **Anti-Segmentation Principle**.
 - Downstream: Principles: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19); [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
   - [Stewardship Failure](subcore_03.075_band_continuity_4.md#stewardship-failure),
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
@@ -1175,7 +1175,7 @@ See **Anti-Segmentation Principle**.
   - [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation),
   - [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure),
   - [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
@@ -1536,7 +1536,7 @@ See **Anti-Segmentation Principle**.
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Verifiability](subcore_03.085_band_oversight.md#verifiability), and
-  - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) where materially implicated.
+  - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) where materially implicated.
 
 </details>
 
@@ -1679,7 +1679,7 @@ See **Anti-Segmentation Principle**.
   - **Secondary failure:**
     - sustaining participation through [coercion](subcore_03.090_band_participation.md#coercion-and-manipulation), [lock-in](subcore_03.075_band_continuity_3.md#systemic-lock-in), or absence of viable alternatives;
     - obscuring behavior, risks, or dependencies that impair informed trust; and
-    - persistently destabilizing or manipulative behavior constituting [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) or [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation).
+    - persistently destabilizing or manipulative behavior constituting [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) or [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation).
   - **Tertiary failure:**
     - treating proxy or endorsement satisfaction as dispositive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable; and
     - cherry-picking one assessment element to bypass another where joint satisfaction is required.
@@ -1717,7 +1717,7 @@ See **Anti-Segmentation Principle**.
     - intent;
     - limits;
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - [standing](subcore_03.070_band_accountability.md#participant-standing); or
+    - [standing](subcore_03.070_band_accountability_3.md#participant-standing); or
     - cross-implementation assurance.
   - **In scope — included contexts:** contexts where trust degradation is reasonably detectable, or where prevention of misleading reliance is required, including:
     - subscription;
@@ -1761,7 +1761,7 @@ See **Anti-Segmentation Principle**.
     - **Proportional intensity scaling:** [Proportional](subcore_03.070_band_accountability.md#proportionality) intensity must scale with:
       - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
       - stakeholder [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-      - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) risk from failure; and
+      - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) risk from failure; and
       - reliance on system outputs for decision-making.
     - **Trust-erosion pattern mapping:** map each materially present pattern through:
       - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity);

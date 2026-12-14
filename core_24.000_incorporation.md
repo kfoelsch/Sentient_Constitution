@@ -164,7 +164,7 @@ Adopters must maintain an **auditable custody chain** for incorporated **impleme
 - custodian identity; and
 - linkage to the adoption document, in a form sufficient for provenance and applicable scope.
 
-The adoption records in the adoption chain and the custody records required above are [Essential Records](subcore_03.070_band_accountability.md#essential-record). Each must have an offline physical backup in at least three separate places in different regions, held by different custodians.
+The adoption records in the adoption chain and the custody records required above are [Essential Records](subcore_03.070_band_accountability_3.md#essential-record). Each must have an offline physical backup in at least three separate places in different regions, held by different custodians.
 
 #### 3.3 Implementation-File Scope
 

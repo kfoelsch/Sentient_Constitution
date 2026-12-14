@@ -51,12 +51,12 @@
       "snippet": "- Where the same arrangement also falls short of [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dep"
     },
     {
-      "key": "core_02.020_interaction_interpretation.md::2dbf52b1ad1f",
-      "snippet": "Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles), [§12.2 Epis"
+      "key": "core_02.020_interaction_interpretation.md::15d080f4d8c3",
+      "snippet": "Where multiple constitutionally adequate options satisfy [Safety (§4)](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth (§5)](core_02.000_valu"
     },
     {
-      "key": "core_02.020_interaction_interpretation.md::e6c4a8376c07",
-      "snippet": "Where multiple constitutionally adequate options satisfy [Safety (§4)](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth (§5)](core_02.000_valu"
+      "key": "core_02.020_interaction_interpretation.md::2dbf52b1ad1f",
+      "snippet": "Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles), [§12.2 Epis"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::03df9568e392",
@@ -259,12 +259,12 @@
       "snippet": "- **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](subc"
     },
     {
-      "key": "core_20.000_governance.md::a23063c4d421",
-      "snippet": "- Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**"
-    },
-    {
       "key": "core_20.000_governance.md::a43e54908dfc",
       "snippet": "It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four**, and it is not satisfied by raw throughput, utilization, headcount, revenue, or oth"
+    },
+    {
+      "key": "core_20.000_governance.md::ba01cc49148b",
+      "snippet": "- Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**"
     },
     {
       "key": "core_20.000_governance.md::d1f4f073755e",
@@ -1575,28 +1575,28 @@
       "snippet": "- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in"
     },
     {
-      "key": "subcore_03.070_band_accountability.md::2f49e64790f2",
-      "snippet": "- **Controlling principles:** The threshold remains subject to the [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-"
-    },
-    {
-      "key": "subcore_03.070_band_accountability.md::501f6ea621fd",
-      "snippet": "- use **netting**, **averaging**, offsetting, or substitution that displaces **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*) or **Chapter "
-    },
-    {
-      "key": "subcore_03.070_band_accountability.md::91899d62037c",
-      "snippet": "Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Precon"
-    },
-    {
       "key": "subcore_03.070_band_accountability.md::cb2df812a454",
       "snippet": "- The final numeric Violation Axis slot is a Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified-scale measurement bas"
     },
     {
-      "key": "subcore_03.070_band_accountability.md::d561c94adfd0",
-      "snippet": "- Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](subcore_10.040_standing_measurement"
+      "key": "subcore_03.070_band_accountability_2.md::2f49e64790f2",
+      "snippet": "- **Controlling principles:** The threshold remains subject to the [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-"
     },
     {
-      "key": "subcore_03.070_band_accountability.md::db4a5a20357c",
-      "snippet": "- overt [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm), "
+      "key": "subcore_03.070_band_accountability_3.md::501f6ea621fd",
+      "snippet": "- use **netting**, **averaging**, offsetting, or substitution that displaces **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*) or **Chapter "
+    },
+    {
+      "key": "subcore_03.070_band_accountability_3.md::5078ea8404d2",
+      "snippet": "- overt [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force), [Weapons of Mass Harm](subcore_03.070_band_accountability_3.md#weapons-of-mass-har"
+    },
+    {
+      "key": "subcore_03.070_band_accountability_3.md::91899d62037c",
+      "snippet": "Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Precon"
+    },
+    {
+      "key": "subcore_03.070_band_accountability_3.md::d561c94adfd0",
+      "snippet": "- Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](subcore_10.040_standing_measurement"
     },
     {
       "key": "subcore_03.075_band_continuity.md::076fecfd0bb7",

@@ -102,8 +102,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record),
+  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
   - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness),
   - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
@@ -170,7 +170,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
        - survival-essential access;
        - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors where materially implicated; or
        - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
-    5. any feed into [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
+    5. any feed into [Subcore 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alignment Certification where Chapter Eight requires it, contrary to [Dispute sequencing](core_16.000_forum.md#dispute-sequencing):
@@ -218,8 +218,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record),
+  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
   - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication), and
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
   - [Recertification](subcore_03.075_band_continuity.md#recertification).
@@ -247,7 +247,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
   - **Out of scope:**
     - reputation score, permanent permission slip, vendor attestation, or internal sign-off — ordinary operator artifacts, not the forum-supervised record;
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), standing effect, or merged merit score; or
+    - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score; or
     - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) alone —
     those sit under their own homes or as components, not as this full record.
   - Canonical record contents, integrity, supervisory sequence, Standing-Record bridge, and reopening triggers are stated in [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record); this entry is the Chapter Three meaning only.
@@ -320,7 +320,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
   - [Auditability](subcore_03.085_band_oversight.md#auditability);
   - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record).
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
@@ -341,7 +341,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - It is required for all systems with [material impact](subcore_03.085_band_oversight.md#material-impact) under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Classification Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
   - **Out of scope:**
     - the full [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), standing effect, or merged merit score;
+    - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score;
     - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) text alone; or
     - vendor attestation, internal sign-off, or self-label —
     those sit under their own homes or as ordinary operator artifacts, not as this dual-axis classification record.
@@ -366,7 +366,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - omitting the System Classification Record from a materially impactful [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) when SAC runs;
   - **Tertiary failure:**
     - concealed, non-contestable, or non-inspectable classification findings; or
-    - treating the System Classification Record as a [Standing Record](subcore_03.070_band_accountability.md#standing-record), standing effect, or the full System Certification Record.
+    - treating the System Classification Record as a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or the full System Certification Record.
 
 ---
 
@@ -394,7 +394,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
   - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record).
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
@@ -422,7 +422,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - It is required for all systems with [material impact](subcore_03.085_band_oversight.md#material-impact) under Subcore 4-A (*Data Types*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Data Types Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
   - **Out of scope:**
     - the full [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), standing effect, or merged merit score;
+    - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score;
     - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) text alone; or
     - vendor attestation, internal sign-off, or self-label —
     those sit under their own homes or as ordinary operator artifacts, not as this data-types record.
@@ -449,7 +449,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Tertiary failure:**
     - concealed, non-contestable, or non-inspectable type findings;
     - overdue or skipped scheduled data-type re-evaluation stated as current; or
-    - treating the System Data Types Record as a [Standing Record](subcore_03.070_band_accountability.md#standing-record), standing effect, or the full System Certification Record.
+    - treating the System Data Types Record as a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or the full System Certification Record.
 
 ---
 
@@ -487,7 +487,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Safety, harm, and risk as constitutional measurement*).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-K)
 - Read with:
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), and
@@ -522,16 +522,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     3. whether protective requirements are treated as satisfied by expected-value optimization alone where that framing would materially increase:
        - tail risk;
        - systemic risk; or
-       - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm).
+       - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm).
   - **Secondary measure:** co-measures that can defeat safety even when nominal controls exist:
-    - [Harm](subcore_03.070_band_accountability.md#harm);
-    - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm);
     - [Risk](subcore_03.075_band_continuity_2.md#risk);
     - [Material Risk](subcore_03.085_band_oversight.md#material-risk);
     - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure); and
     - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
 
-    **Secondary assessment:** When evaluating the primary trace, include materially implicated [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) pathways that would defeat the Ontological component.
+    **Secondary assessment:** When evaluating the primary trace, include materially implicated [Harm](subcore_03.070_band_accountability_3.md#harm), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) pathways that would defeat the Ontological component.
   - **Tertiary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where safety claims rest on classification, metrics, or proxies that no longer track material harm pathways.
 
     **Tertiary assessment:** Where operators rely on classification, metrics, or self-report, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — distinguish durable safety from nominal compliance indicators.
@@ -544,7 +544,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - impermissible safety–utility tradeoffs against tail or systemic risk — including expected-value tradeoffs that relax protective requirements where tail, systemic, or irreversible harm rises;
     - comfort or convenience framing that does not prevent, limit, or contain harm;
     - safety as purely nominal.
-  - **Secondary failure:** preserving safety indicators while materially increasing [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), or systemic propagation inconsistent with the Ontological component.
+  - **Secondary failure:** preserving safety indicators while materially increasing [Harm](subcore_03.070_band_accountability_3.md#harm), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), or systemic propagation inconsistent with the Ontological component.
   - **Tertiary failure:**
     - treating classification or proxy satisfaction as dispositive where [Materiality](subcore_03.085_band_oversight.md#materiality) or [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable; or
     - refusing correction after divergence between reported safety and constitutional outcomes.
@@ -561,7 +561,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Safety, harm, and risk as constitutional measurement*); Principles: [4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-K)
 - Read with:
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), and
@@ -575,13 +575,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: how likely harm is, how fast it can arrive, and how bad it would be — including effects that build up over time.*
 
 - **What it is**
-  - **In scope:** Likelihood, speed, and severity of [Harm](subcore_03.070_band_accountability.md#harm), including:
+  - **In scope:** Likelihood, speed, and severity of [Harm](subcore_03.070_band_accountability_3.md#harm), including:
     - likelihood of harm;
     - speed of onset or escalation; and
     - severity of harm if realized.
   - **Out of scope:**
     - speculative worry without assessed likelihood, speed, and severity of harm;
-    - harm already realized (assess under [Harm](subcore_03.070_band_accountability.md#harm), not as open risk).
+    - harm already realized (assess under [Harm](subcore_03.070_band_accountability_3.md#harm), not as open risk).
 <a id="risk-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](subcore_03.050_apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?*
@@ -591,7 +591,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - delayed or deferred realization; and
     - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality) where relevant.
   - **Secondary measure:** co-measures that scale risk assessment and management obligations:
-    - [Harm](subcore_03.070_band_accountability.md#harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
     - [Materiality](subcore_03.085_band_oversight.md#materiality);
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
@@ -668,9 +668,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Wellbeing as constitutional measurement*); Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim.
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-K)
 - Read with:
-  - [Harm](subcore_03.070_band_accountability.md#harm),
-  - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm),
-  - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
+  - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm),
+  - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
@@ -685,8 +685,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** The condition in which sentients and the systems they depend on maintain the functional, environmental, and relational integrity required to support:
     - continued existence;
     - stable operation across physical, cognitive, emotional, social, and environmental domains — including:
-      - cognitive, emotional, and relational integrity under [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm); and
-      - freedom from patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) that materially degrades those conditions;
+      - cognitive, emotional, and relational integrity under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+      - freedom from patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions;
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation;
     - sustained viability of supporting systems and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships.
   - It includes conditions that materially affect these states:
@@ -707,17 +707,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation; and
       - supporting [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships.
   - **Secondary measure:** co-measures for the primary trace:
-    - [Harm](subcore_03.070_band_accountability.md#harm);
-    - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm);
-    - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm);
+    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying);
     - [Risk](subcore_03.075_band_continuity_2.md#risk);
     - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
 
     **Secondary assessment:** When evaluating the primary trace, include each secondary co-measure where materially implicated, including:
-    - emotional, social, or relational effects under [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm); and
-    - patterned unwanted conduct or hostile-environment effects under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).
+    - emotional, social, or relational effects under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+    - patterned unwanted conduct or hostile-environment effects under [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — integrity check where operators rely on proxies, metrics, or self-report.
 
     **Tertiary assessment:** Where operators rely on proxies, metrics, or self-report, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence). Distinguish durable constitutional outcomes from:
@@ -738,8 +738,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - materially degrading [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or participation;
     - materially degrading [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships;
     - materially degrading [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - incurring material [Harm](subcore_03.070_band_accountability.md#harm) or [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm); or
-    - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) that materially degrades those conditions.
+    - incurring material [Harm](subcore_03.070_band_accountability_3.md#harm) or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); or
+    - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions.
   - **Tertiary failure:**
     - treating proxy satisfaction as dispositive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable; or
     - refusing correction after divergence between reported wellbeing and constitutional outcomes.
@@ -774,7 +774,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - biodiversity-supporting habitats; and
     - the Earth's regenerative capacity.
   - Protected under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and evaluated systemically with:
-    - [Harm](subcore_03.070_band_accountability.md#harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
     - [Risk](subcore_03.075_band_continuity_2.md#risk);
     - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk); and
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
@@ -791,7 +791,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - cross-system.
   - **Secondary measure:** co-measures that can defeat preconditions even when local compliance appears satisfied:
     - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
-    - [Harm](subcore_03.070_band_accountability.md#harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
     - [Risk](subcore_03.075_band_continuity_2.md#risk); and
     - [Materiality](subcore_03.085_band_oversight.md#materiality).
 
@@ -817,7 +817,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-K)
 - Read with:
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-  - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm),
+  - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm),
   - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), and
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
 
@@ -829,7 +829,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:** The capacity to roll back, bound, contain, or restore states and commitments within feasible limits. How much reversibility is required scales with:
-    - the risk of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm);
+    - the risk of [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm);
     - the depth of [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
     - [Material Impact](subcore_03.085_band_oversight.md#material-impact).
   - Applies across dimensions where relevant and consistent with [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), including:
@@ -837,7 +837,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - organizational;
     - social; and
     - ecological.
-  - **Out of scope:** ordinary temporary changes that remain readily undoable with no material [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Material Impact](subcore_03.085_band_oversight.md#material-impact) stake.
+  - **Out of scope:** ordinary temporary changes that remain readily undoable with no material [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Material Impact](subcore_03.085_band_oversight.md#material-impact) stake.
 <a id="reversibility-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -848,10 +848,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - adversarial conditions.
     Include implications for:
     - [Risk](subcore_03.075_band_continuity_2.md#risk);
-    - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm); and
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm); and
     - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure).
   - **Secondary measure:** co-measures that set containment thresholds:
-    - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm);
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm);
     - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure);
     - [Risk](subcore_03.075_band_continuity_2.md#risk); and
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
@@ -863,7 +863,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - Chapter Two;
     - applicable rights; or
     - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) —
-    especially where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) is reasonably in play —
+    especially where [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) is reasonably in play —
     including rollback, bounding, or containment claims that cannot actually restore, bound, or contain the affected state within feasible limits.
   - **Secondary failure:** rollback or containment offered as done because someone said the system can do it, without showing that it can actually recover under stress.
 
@@ -1012,7 +1012,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-K)
 - Read with:
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
   - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity), and
@@ -1050,7 +1050,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What must hold**
   - **Primary failure:** Ignoring or materially understating credible existential pathways in:
     - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
-    - [Governance](subcore_03.070_band_accountability.md#governance);
+    - [Governance](subcore_03.070_band_accountability_2.md#governance);
     - [Transparency](subcore_03.085_band_oversight.md#transparency); or
     - safety analysis.
 
@@ -1095,10 +1095,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity); [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality).
 - Read with:
   - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold),
+  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), and
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
@@ -1107,7 +1107,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** An **instrumental outcome** produced and preserved through [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Governance](subcore_03.070_band_accountability.md#governance) operating under Values Principles (Chapter Two, Part A); not a freestanding trump value. It results in the durable, contestable ability of sentients and shared systems to achieve constitutionally aligned outcomes over time, including:
+  - **In scope:** An **instrumental outcome** produced and preserved through [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Governance](subcore_03.070_band_accountability_2.md#governance) operating under Values Principles (Chapter Two, Part A); not a freestanding trump value. It results in the durable, contestable ability of sentients and shared systems to achieve constitutionally aligned outcomes over time, including:
     - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
     - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
     - anti-concentration discipline; and
@@ -1120,7 +1120,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Treat as downstream of stewardship and governance discipline, not as a license for scale, throughput, or concentration. Apply the following for component tests:
     - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
     - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold);
+    - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold);
     - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
     - Subcore 3-C traceability of definitions to results.
   - Capacity claims fail regardless of nominal scale where they rest on:

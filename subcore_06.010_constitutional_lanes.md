@@ -53,7 +53,7 @@ One institution may host more than one lane only when its independence safeguard
 
 #### 1.2 Separation of Duties on Each Act
 
-**Separation of duties** is the same rule applied to each act. [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) states it, and this file cannot narrow it. For any single [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) or record, the request, the verification, the entry and custody, and the contest are held by different seats.
+**Separation of duties** is the same rule applied to each act. [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) states it, and this file cannot narrow it. For any single [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act) or record, the request, the verification, the entry and custody, and the contest are held by different seats.
 
 **Where each Standing-Record seat sits.** Every lane map places the four seats of the Standing-Record lifecycle in [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties). It does so for the institution and for each system the institution runs or stewards:
 

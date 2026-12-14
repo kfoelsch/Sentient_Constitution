@@ -122,7 +122,7 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 **Other clusters that serve this aim.** They are not building blocks of Flourishing, so they are not listed above. Use one only for the matters its own definition covers:
 
 - **Participation:** [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation.md#defp1-animal-life-sentient-life-and-sentience-status), [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice), and [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability);
-- **Accountability:** [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) and [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation);
+- **Accountability:** [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) and [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation);
 - **Oversight:** [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification); and
 - **Privacy:** [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head).
 
@@ -153,7 +153,7 @@ Subcore 3-F is the home of the Flourishing measurement family. [Preamble §2 Mea
 | Subfamily | Plain question | Main constitutional use |
 |---|---|---|
 | [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) | Are sentients sustained in function, agency, and supporting conditions? | Primary **Flourishing** outcome measure (not a constituent) — not proxy engagement or throughput |
-| Safety, harm, and risk | Is foreseeable harm prevented, contained, and honestly assessed? | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); [Harm](subcore_03.070_band_accountability.md#harm) |
+| Safety, harm, and risk | Is foreseeable harm prevented, contained, and honestly assessed? | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); [Harm](subcore_03.070_band_accountability_3.md#harm) |
 | Survival-floor access | Can sentients reach essentials — food, water, shelter, care, stable environment? | [Bodily-Maintenance Access](subcore_03.075_band_continuity_3.md#bodily-maintenance-access), [Occupancy Continuity](subcore_03.075_band_continuity_3.md#occupancy-continuity), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); **Article III-A** (*Survival*) |
 
 Operative measurement layers live on those definition homes.

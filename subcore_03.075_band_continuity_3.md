@@ -92,7 +92,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
   - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk), and
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 
@@ -132,7 +132,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
     - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability);
     - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint);
-    - [Harm](subcore_03.070_band_accountability.md#harm);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
     - [Risk](subcore_03.075_band_continuity_2.md#risk); and
     - [Materiality](subcore_03.085_band_oversight.md#materiality).
 
@@ -532,7 +532,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Read with:
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency),
   - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice),
   - [Force Majeure](subcore_03.070_band_accountability.md#force-majeure),
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
@@ -587,7 +587,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
@@ -645,7 +645,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility). Owner floor:
   - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
@@ -775,7 +775,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support).
-- Cluster component: [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- Cluster component: [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration)
 - Read with:
   - [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support),
   - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing),
@@ -933,7 +933,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
   - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity),
   - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), and
-  - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold).
+  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold).
 
 </details>
 
@@ -1016,7 +1016,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 **Topic group members.** This group comprises:
 - [Systemic](subcore_03.075_band_continuity_3.md#systemic) — effects that arise from interaction and [Dependency](subcore_03.075_band_continuity_3.md#dependency), not from one component alone;
 - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality) — the threshold where interaction makes total [Material Impact](subcore_03.085_band_oversight.md#material-impact) exceed the sum of separable parts;
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) — the integrity overlay: concentrated incentives or power that distort [Governance](subcore_03.070_band_accountability.md#governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), or [Contestability](subcore_03.070_band_accountability.md#contestability);
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) — the integrity overlay: concentrated incentives or power that distort [Governance](subcore_03.070_band_accountability_2.md#governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), or [Contestability](subcore_03.070_band_accountability.md#contestability);
 - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) — the prevention overlay: foreseeable safeguards, scaled to [material stake](core_00.000_preamble.md#material-stake), that keep that distortion from taking hold.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
@@ -1179,7 +1179,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:** Control or bias from concentrated incentives or power that distorts:
-    - [Governance](subcore_03.070_band_accountability.md#governance);
+    - [Governance](subcore_03.070_band_accountability_2.md#governance);
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
     - [Contestability](subcore_03.070_band_accountability.md#contestability).
   - **Named form — Capture of Resolution Pathways:** Concentrated incentives, control, or privileged information bias the actors, processes, data feeds, or authorities that decide Contingent Claim settlements or similar rights-relevant outcomes. These decision-makers are called “outcome-resolution sources” in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Ordinary market competition, disclosed advocacy, or non-controlling participation without such bias is out of scope.
@@ -1251,7 +1251,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](subcore_03.075_band_continuity_3.md#system-capture) of:
-    - [Governance](subcore_03.070_band_accountability.md#governance);
+    - [Governance](subcore_03.070_band_accountability_2.md#governance);
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
     - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
@@ -1272,7 +1272,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Ask whether foreseeable capture pathways were identified before they hardened, and whether installed safeguards would still work under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), including the named form’s settlement and rights-relevant resolution sources. Check, scaled to [material stake](core_00.000_preamble.md#material-stake):
-    - whether acting and checking remain separated on [materially binding acts](subcore_03.070_band_accountability.md#materially-binding-act);
+    - whether acting and checking remain separated on [materially binding acts](subcore_03.070_band_accountability_2.md#materially-binding-act);
     - whether more than one independent path can detect, review, and challenge;
     - whether beneficial control and influence routes are disclosed and auditable; and
     - whether incentives cannot buy the referee or hollow the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
@@ -1332,7 +1332,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** A structured set of components producing effects on sentients, environment(s), or other systems, including:
     - technical components;
     - organizational components; and
-    - [Governance](subcore_03.070_band_accountability.md#governance) components.
+    - [Governance](subcore_03.070_band_accountability_2.md#governance) components.
   - **Out of scope:**
     - unstructured ad-hoc activity; and
     - named entities without a structured set of components producing effects on sentients, environments, or other systems.
@@ -1437,7 +1437,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Read with:
   - [System](subcore_03.075_band_continuity_3.md#system),
   - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Due Process](subcore_03.070_band_accountability.md#due-process),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
@@ -1492,12 +1492,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System](subcore_03.075_band_continuity_3.md#system),
   - [Process](subcore_03.075_band_continuity_3.md#process),
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
   - [Institutional Development](subcore_03.075_band_continuity_4.md#institutional-development),
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), and
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action).
 - Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Twenty](core_20.000_governance.md) (27.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) (dissolution), not in this entry.
 
@@ -1525,7 +1525,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     1. each use of authority can be attributed to an accountable office or steward;
     2. the mandate shown in practice matches the published [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) or equivalent document; and
     3. reorganizing, renaming, splitting, merging, or reincorporating the Institution leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — co-measures that test who actually directs the Institution.
+  - **Secondary measure:** [Governance](subcore_03.070_band_accountability_2.md#governance) and [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) — co-measures that test who actually directs the Institution.
 
     **Secondary assessment:** When evaluating the primary trace, identify any actor that holds real control without holding the formal office, and evaluate the Institution by where authority actually sits.
 <a id="institution-c"></a>
@@ -1560,7 +1560,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
   - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
   - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice),
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
@@ -1582,7 +1582,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - affected communities or dependencies where material;
     - amendment authority;
     - the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to the published document that is the Charter Role Map;
-    - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
+    - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability_3.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
     - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
 
     Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
@@ -1601,7 +1601,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     4. observed behavior, dependency, and impact remain within chartered scope — or material mismatch is disclosed and routed to amendment, recertification, or reopening;
     5. System Charter claims do not understate [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) defined by [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
     6. where binding stakeholder choice is in admission scope, the System Charter points to usable published process rules rather than treating its text as a substitute for [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice); and
-    7. the named record-opening authority and record custodian are separate seats, resolve to offices outside the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party)'s own [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) for records in which the entity is the subject, and the independent route under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) is live. A System Charter that leaves any of them unnamed fails this item, and its Chartered Party cannot issue valid Standing Records for the affected scope until it is resolved ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
+    7. the named record-opening authority and record custodian are separate seats, resolve to offices outside the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party)'s own [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for records in which the entity is the subject, and the independent route under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) is live. A System Charter that leaves any of them unnamed fails this item, and its Chartered Party cannot issue valid Standing Records for the affected scope until it is resolved ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
 <a id="system-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -1634,8 +1634,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map),
   - [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer),
   - [System](subcore_03.075_band_continuity_3.md#system),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line),
   - [Business Creation](subcore_03.090_band_participation.md#business-creation), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 - Distinguish: an Institution that runs exactly one System that needs a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) does not publish a second document; its System Charter is its Institutional Charter. A [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter) founds or authorizes a political community; an Institutional Charter states what an Institution says it does.
@@ -1667,7 +1667,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     3. the portfolio rationale is specific enough to test: each System can be traced to the Institution's stated purpose, and a System with no stated reason is a finding;
     4. the Institution's own purpose, limits, and amendment authority match its class, dependency, and risk;
     5. observed behavior shows the Institution operating only the Systems the Institutional Charter lists, within the scope each System Charter states; and
-    6. the Institution's record-opening authority and record custodian are separate seats outside the Institution's own [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) for records in which the Institution is the subject.
+    6. the Institution's record-opening authority and record custodian are separate seats outside the Institution's own [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for records in which the Institution is the subject.
 <a id="institutional-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -1689,7 +1689,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
 - Read with:
   - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism),
-  - [Governance](subcore_03.070_band_accountability.md#governance),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Institution](subcore_03.075_band_continuity_3.md#institution),
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter).
@@ -1746,12 +1746,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
   - [Institution](subcore_03.075_band_continuity_3.md#institution),
   - [System](subcore_03.075_band_continuity_3.md#system),
-  - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat),
-  - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat),
-  - [Record Seat](subcore_03.070_band_accountability.md#record-seat),
-  - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
-  - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record),
+  - [Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat),
+  - [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat),
+  - [Record Seat](subcore_03.070_band_accountability_2.md#record-seat),
+  - [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat),
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line),
+  - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record),
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Auditability](subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
@@ -1781,11 +1781,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Primary assessment:** Take a materially binding act within the chartered scope and test whether:
     1. the act can be traced to the version of the map in force when it was taken, and each seat's holder was listed for it;
-    2. the verify-or-authorize, record, and contest seats resolve to offices outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of the party whose act it is;
+    2. the verify-or-authorize, record, and contest seats resolve to offices outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the party whose act it is;
     3. each placed office and substitute is live, qualified, and unconflicted on the act;
     4. the change history shows who changed the map, under what authority, and when; and
     5. an unplaced, vacant, or conflicted seat was logged and routed to the substitute or independent route, not to the requester.
-  - **Secondary measure:** [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that test who actually directs a seat placement.
+  - **Secondary measure:** [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that test who actually directs a seat placement.
 
     **Secondary assessment:** When evaluating the primary trace, identify any actor that shapes a seat placement without holding the authority to change it, and evaluate the map by where authority actually sits.
 <a id="charter-role-map-c"></a>
@@ -1873,8 +1873,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
   - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map),
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
-  - [Governance](subcore_03.070_band_accountability.md#governance), and
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+  - [Governance](subcore_03.070_band_accountability_2.md#governance), and
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
 - Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), not in this entry.
 
 </details>
@@ -1903,7 +1903,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     1. the System or Institution that takes the materially binding acts in the chartered scope is the one its System Charter or Institutional Charter names, together with its steward;
     2. a System Charter or Institutional Charter held in another name, or by a related entity, does not leave the party that actually runs the work without one; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) — co-measures that test who actually directs the party.
+  - **Secondary measure:** [Governance](subcore_03.070_band_accountability_2.md#governance) and [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) — co-measures that test who actually directs the party.
 
     **Secondary assessment:** When evaluating the primary trace, identify any actor that holds real control over the party without being named in its System Charter or Institutional Charter, and evaluate the party by where authority actually sits.
 <a id="chartered-party-c"></a>
@@ -1922,7 +1922,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (heightened-risk index: **Systemic Lock-In**, **Reversibility**, **Dependency**); [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration) (2.040 §15.3) (anti-lock-in aspiration read with interoperability / exit artifacts).
-- Cluster component: [the dependent cluster *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- Cluster component: [the dependent cluster *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration)
 - Read with:
   - [Dependency](#dependency),
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),

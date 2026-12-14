@@ -304,7 +304,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - [Hard Content](subcore_03.090_band_participation.md#hard-content) · [O](subcore_03.090_band_participation.md#hard-content) · [M](subcore_03.090_band_participation.md#hard-content-a) · [A](subcore_03.090_band_participation.md#hard-content-a) · [C](subcore_03.090_band_participation.md#hard-content-c)
 - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) · [O](subcore_03.090_band_participation.md#consent-sexual) · [M](subcore_03.090_band_participation.md#consent-sexual-a) · [A](subcore_03.090_band_participation.md#consent-sexual-a) · [C](subcore_03.090_band_participation.md#consent-sexual-c)
-- [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability.md#harassment-and-bullying-c)
+- [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability_3.md#harassment-and-bullying-c)
 
 </details>
 
@@ -318,8 +318,8 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 
 - **Hard content is still expression:** Three kinds of content — together, [hard content](subcore_03.090_band_participation.md#hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity, within the consent and harm limits in *Consent and harm limits on hard content* below. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
   - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
-  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).
-  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and developing sentients are protected under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm), and developing sentients are protected under **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 - **Consent and harm limits on hard content:** Hard content keeps the protection above only within these limits.
   - **Consent of those depicted:** Hard content that depicts or identifies a real sentient is protected only when it is made and shared with that sentient's consent. Shared beyond what that sentient agreed to, it loses hard-content protection.
     - **Sexual or intimate depictions:** there is no exception. Consent is read under [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) and **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
@@ -333,7 +333,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
       - [Subcore 4-A §12.11.1](subcore_04.070_data_types.md#12111-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
       - [Subcore 4-A §12.12](subcore_04.070_data_types.md#1212-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.
   - **Consent of those who receive it:** Hard content may be published openly with labeling or routing, but it must not be sent or pushed directly to a sentient who has not chosen to receive it. Unsolicited hard content is not protected as hard content.
-  - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability.md#cruelty), [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
+  - **Purpose of harm:** Protection ends where hard content is made, sent, or used for the express purpose of harming a sentient — for example to threaten, terrorize, humiliate, coerce, or take revenge — and the act is assessed as conduct under [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying), [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
     - That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern. It must not be inferred from how disturbing the content is.
   - **When protection ends:** the content falls back to the ordinary limits on expression in **Article XI-B** (*Ordinary Expression*) and to the conduct rules above. Losing hard-content protection does not by itself make the expression punishable beyond what those rules reach.
 - **Audience routing for hard content:** When hard content is aimed at developing sentients, such as children, or at similarly vulnerable audiences, or is likely to reach them by default, it may be labeled, routed, or placed behind access controls. Those controls must:
@@ -624,10 +624,10 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) · [O](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) · [M](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-a) · [A](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-a) · [C](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-c)
-- [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability.md#harassment-and-bullying-c)
+- [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability_3.md#harassment-and-bullying-c)
 - [Consent](subcore_03.090_band_participation.md#consent) · [O](subcore_03.090_band_participation.md#consent) · [M](subcore_03.090_band_participation.md#consent-constitutional-a) · [A](subcore_03.090_band_participation.md#consent-constitutional-a) · [C](subcore_03.090_band_participation.md#consent-constitutional-c)
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) · [O](subcore_03.090_band_participation.md#meaningful-agency) · [M](subcore_03.090_band_participation.md#meaningful-agency-a) · [A](subcore_03.090_band_participation.md#meaningful-agency-a) · [C](subcore_03.090_band_participation.md#meaningful-agency-c)
-- [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
+- [Harm](subcore_03.070_band_accountability_3.md#harm) · [O](subcore_03.070_band_accountability_3.md#harm) · [M](subcore_03.070_band_accountability_3.md#harm-a) · [A](subcore_03.070_band_accountability_3.md#harm-a) · [C](subcore_03.070_band_accountability_3.md#harm-c)
 - [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
 
@@ -676,9 +676,9 @@ This Article sets out the floors for non-imposition and consent in association:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Collective Harm Boundary](subcore_03.070_band_accountability.md#collective-harm-boundary) · [O](subcore_03.070_band_accountability.md#collective-harm-boundary) · [M](subcore_03.070_band_accountability.md#collective-harm-boundary-a) · [A](subcore_03.070_band_accountability.md#collective-harm-boundary-a) · [C](subcore_03.070_band_accountability.md#collective-harm-boundary-c)
-- [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability.md#harassment-and-bullying-c)
-- [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
+- [Collective Harm Boundary](subcore_03.070_band_accountability_3.md#collective-harm-boundary) · [O](subcore_03.070_band_accountability_3.md#collective-harm-boundary) · [M](subcore_03.070_band_accountability_3.md#collective-harm-boundary-a) · [A](subcore_03.070_band_accountability_3.md#collective-harm-boundary-a) · [C](subcore_03.070_band_accountability_3.md#collective-harm-boundary-c)
+- [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [O](subcore_03.070_band_accountability_3.md#harassment-and-bullying) · [M](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [A](subcore_03.070_band_accountability_3.md#harassment-and-bullying-a) · [C](subcore_03.070_band_accountability_3.md#harassment-and-bullying-c)
+- [Harm](subcore_03.070_band_accountability_3.md#harm) · [O](subcore_03.070_band_accountability_3.md#harm) · [M](subcore_03.070_band_accountability_3.md#harm-a) · [A](subcore_03.070_band_accountability_3.md#harm-a) · [C](subcore_03.070_band_accountability_3.md#harm-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
 - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) · [O](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) · [M](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-a) · [A](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-a) · [C](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction-c)
 - [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
@@ -694,7 +694,7 @@ This Article sets out the floors for non-imposition and consent in association:
 This Article sets out where collective harm begins and how strictly that boundary applies:
 
 - **The boundary of collective harm:** Freedom of action is respected until it crosses verifiable material-harm thresholds.
-  - [Collective Harm Boundary](subcore_03.070_band_accountability.md#collective-harm-boundary) in **Chapter Three** supplies the definition.
+  - [Collective Harm Boundary](subcore_03.070_band_accountability_3.md#collective-harm-boundary) in **Chapter Three** supplies the definition.
   - Offense, disagreement, or preference alone do not cross that boundary without a **Material Impact** pathway under **Chapter Three**.
   - Thresholds include:
     - destruction of another sentient's resources required for wellbeing (**Article III-A** (*Survival*));
@@ -1026,7 +1026,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 - **Presumed cleared:** The authority is presumed cleared. It is not cleared only where the forum shows, on evidence stated on the Institutional Certification Record, one of six blockers that a certification condition could not contain ([Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)). Size, age, wealth, lack of an earlier Institutional Certification Record, competition, and protection of an incumbent are never blockers.
 - **Ready for the risks:** One blocker is that the Institution is not ready for the risks of the authority: in proportion to its class and to the harm at stake, it needs a credible assessment of those risks, a plan for them, a way to stop or hand over, and the capacity to carry it out ([Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)).
-- **Silence and grave risk:** If the forum is silent past its deadline, the delay is a forum defect and the request goes at once to another forum in the same family. If that forum is silent past its deadline too, the authority is cleared for the time being and the request escalates again, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). Silence never approves an unorthodox risk plan, and it does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
+- **Silence and grave risk:** If the forum is silent past its deadline, the delay is a forum defect and the request goes at once to another forum in the same family. If that forum is silent past its deadline too, the authority is cleared for the time being and the request escalates again, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). Silence never approves an unorthodox risk plan, and it does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or catastrophic harm: another forum in the family decides it inside the Tier A windows.
 - **On the clock:** The recertification runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier.
 
 **Safeguards:**
@@ -1072,7 +1072,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 **Practice license and practice clearance for named acts:** Two further requirements may stand, and neither is a gate on an Operating Party.
 
 - **What they are:**
-  - A [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) may be required of a named sentient before it performs a named act for others.
+  - A [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) may be required of a named sentient before it performs a named act for others.
   - The higher practice level is a *practice license* and the lower practice level is a *practice clearance*.
   - Each is a case of [Commercial Compliance](subcore_03.090_band_participation.md#commercial-compliance).
 - **What they attach to:** Each attaches to the sentient who performs the act, whatever the class of the Operating Party. It never stops anyone from forming, running, joining, or being served by an Operating Party, and it does not bar an Operating Party from operating.
@@ -1091,7 +1091,7 @@ Each may be required only where all of the following hold:
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Two governance layers:** [Governance](subcore_03.070_band_accountability.md#governance) in **Chapter Three** covers:
+- **Two governance layers:** [Governance](subcore_03.070_band_accountability_2.md#governance) in **Chapter Three** covers:
   - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)); and
   - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
 - **This Article's scope:** the second layer — **[Stakeholder](subcore_03.090_band_participation.md#stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
@@ -1110,7 +1110,7 @@ Each may be required only where all of the following hold:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Governance](subcore_03.070_band_accountability.md#governance) · [O](subcore_03.070_band_accountability.md#governance) · [M](subcore_03.070_band_accountability.md#governance-a) · [A](subcore_03.070_band_accountability.md#governance-a) · [C](subcore_03.070_band_accountability.md#governance-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
 - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [O](subcore_03.080_band_integrative.md#foundational-constitutional-choice) · [M](subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [A](subcore_03.080_band_integrative.md#foundational-constitutional-choice-a) · [C](subcore_03.080_band_integrative.md#foundational-constitutional-choice-c)
 - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) · [O](subcore_03.090_band_participation.md#stakeholder) · [M](subcore_03.090_band_participation.md#stakeholder-a) · [A](subcore_03.090_band_participation.md#stakeholder-a) · [C](subcore_03.090_band_participation.md#stakeholder-c)
 - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) · [O](subcore_03.090_band_participation.md#stakeholder-weight) · [M](subcore_03.090_band_participation.md#stakeholder-weight-a) · [A](subcore_03.090_band_participation.md#stakeholder-weight-a) · [C](subcore_03.090_band_participation.md#stakeholder-weight-c)
@@ -1154,7 +1154,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** leg (Stakeholder System Participation layer);
   - [material stake](core_00.000_preamble.md#material-stake) scaling;
-  - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) and
+  - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) and
   - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9).
 - Layer: **Stakeholder System Participation (SSP)**. Distinct from **Constitutional Contract Layer (CCL)** authorization.
 </details>
@@ -1188,7 +1188,7 @@ This Article sets out the floors for deliberation records, for representation in
   - affected-class coverage;
   - dissent recording;
   - explanation of how materially relevant non-selected alternatives were evaluated.
-- **Act Record:** Where such a decision is a [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act), its [Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) must carry or link:
+- **Act Record:** Where such a decision is a [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act), its [Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) must carry or link:
   - the stakeholder-class mapping and the representation pathways used;
   - the participation record, the legitimacy checks, and the explanation given;
   - the challenge route and its status.
@@ -1223,7 +1223,7 @@ This Article sets out the floors for deliberation records, for representation in
 This Article sets out the scope of participation weighting, the constraints on it, and the prohibition of token participation:
 
 - **Scope:** layered with **Article X-B** (*Governance Participation and Voting Entitlement*). The weighting rules in this Article:
-  - **apply** where **[Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)** is the governing rule — materially rights-affecting decisions *within* the **[Governance](subcore_03.070_band_accountability.md#governance)** **structures, rules, allocation of authority, and processes** already authorized for the **relevant system, institution, or bounded decision domain**;
+  - **apply** where **[Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)** is the governing rule — materially rights-affecting decisions *within* the **[Governance](subcore_03.070_band_accountability_2.md#governance)** **structures, rules, allocation of authority, and processes** already authorized for the **relevant system, institution, or bounded decision domain**;
   - do **not** authorize impact-, dependency-, or stake-proportional **vote weights** for **[Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice)** (**Article X-B** (*Governance Participation and Voting Entitlement*); [**Chapter twenty §6.1 Entitlement and eligibility**](core_20.000_governance.md#61-entitlement-and-eligibility)).
 - **Weighted participation constraints:** Participation weighting may account for:
   - impact;
@@ -1326,7 +1326,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Timeliness:** in disclosure and recusal before a matter is decided, and in remedy when these floors are contested.
 
 - **Scope:**
-  - **Who is covered:** The safeguards below apply to every [**covered body**](subcore_03.070_band_accountability.md#covered-body), that is, every body that exercises decision, adjudicative, or interpretive authority over others, together with the bodies that seat and remove their members:
+  - **Who is covered:** The safeguards below apply to every [**covered body**](subcore_03.070_band_accountability_2.md#covered-body), that is, every body that exercises decision, adjudicative, or interpretive authority over others, together with the bodies that seat and remove their members:
     - every **forum** family under **Chapter Sixteen**;
     - **Stakeholder System Participation** bodies under [Article XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*); and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
@@ -1508,7 +1508,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 - **Enforcers:** a sentient who holds enforcement power, such as carrying out outcomes, investigating, applying a lock, detaining, holding custody, or using force, including under delegated authority, takes the oath before first using that power.
 - **Stewards:** before first acting in the role, these sentients take the stewardship oath:
   - **Representatives:** every steward who represents constituents, that is, a steward chosen by, or seated to speak for, a group of stakeholders, such as workers, members, users, or a community, in an institution or system of any class;
-  - **Primary Roles in large institutions:** every sentient who holds a [Primary Role](subcore_03.070_band_accountability.md#primary-role) in an Institution of Class C or higher; and
+  - **Primary Roles in large institutions:** every sentient who holds a [Primary Role](subcore_03.070_band_accountability_2.md#primary-role) in an Institution of Class C or higher; and
   - **Large systems:** every steward with consequential authority over a System of Class A, B, or C under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - **Both oaths:** a sentient who must take both oaths takes them together.
 - **No role before the oath:** no one holds an office, enforcement power, or steward role named here until they have sworn or affirmed its oath, so nothing done before then is done in the office or role: it binds no one, and any force or restriction used in its name is undone at once. Acting in an office or role before taking its oath is a violation both by the sentient who acts and by whoever let them act, and those who relied on such an act in good faith keep the protection of the ordinary rules on authority.
@@ -1560,7 +1560,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Interested Party](subcore_03.070_band_accountability.md#interested-party) · [O](subcore_03.070_band_accountability.md#interested-party) · [M](subcore_03.070_band_accountability.md#interested-party-a) · [A](subcore_03.070_band_accountability.md#interested-party-a) · [C](subcore_03.070_band_accountability.md#interested-party-c)
+- [Interested Party](subcore_03.070_band_accountability_2.md#interested-party) · [O](subcore_03.070_band_accountability_2.md#interested-party) · [M](subcore_03.070_band_accountability_2.md#interested-party-a) · [A](subcore_03.070_band_accountability_2.md#interested-party-a) · [C](subcore_03.070_band_accountability_2.md#interested-party-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>
@@ -1640,7 +1640,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Interested Party](subcore_03.070_band_accountability.md#interested-party) · [O](subcore_03.070_band_accountability.md#interested-party) · [M](subcore_03.070_band_accountability.md#interested-party-a) · [A](subcore_03.070_band_accountability.md#interested-party-a) · [C](subcore_03.070_band_accountability.md#interested-party-c)
+- [Interested Party](subcore_03.070_band_accountability_2.md#interested-party) · [O](subcore_03.070_band_accountability_2.md#interested-party) · [M](subcore_03.070_band_accountability_2.md#interested-party-a) · [A](subcore_03.070_band_accountability_2.md#interested-party-a) · [C](subcore_03.070_band_accountability_2.md#interested-party-c)
 
 </details>
 
@@ -1661,8 +1661,8 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 **Scope:**
 
-- **Who it binds:** These floors apply to [**covered bodies**](subcore_03.070_band_accountability.md#covered-body). Requirements scale with material stake.
-- **What influence contact is:** an approach by an [**interested party**](subcore_03.070_band_accountability.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
+- **Who it binds:** These floors apply to [**covered bodies**](subcore_03.070_band_accountability_2.md#covered-body). Requirements scale with material stake.
+- **What influence contact is:** an approach by an [**interested party**](subcore_03.070_band_accountability_2.md#interested-party) to a member, panelist, staff member, facilitator, or briefing source, made to shape a pending or foreseeable matter outside that matter's open Forum Case Record. A document filed on a matter's open Forum Case Record is not influence contact. It is the Forum Case Record.
 - **Contact by systems or in bulk:** Contact made by, through, or at the scale of a system is influence contact under this sub-Article, with the added rules of [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 
 **Published rules for influence contact:** Covered bodies must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
@@ -1706,14 +1706,14 @@ The rules below apply that floor where impartiality is most often doubted:
 
 **Benefits that could buy influence:** Members, panelists, officers, and staff of covered bodies must not accept gifts, hospitality, travel, loans on non-commercial terms, or other benefits that could reasonably be seen as given to influence them:
 
-- **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
+- **From an interested party:** nothing of value from an [**interested party**](subcore_03.070_band_accountability_2.md#interested-party) with a pending or foreseeable matter before them, except refreshments or materials offered on equal terms to every participant;
 - **From anyone else:** nothing whose value, added up from one source over the twelve-month **gift-aggregation period**, exceeds the published **gift threshold**. Until an adopter publishes its threshold, the default is the median local daily wage;
 - **Handling:** a benefit that may not be accepted is declined, returned, or surrendered to the public, and the fact is recorded; and
 - **Register:** every accepted benefit above a nominal value is entered in the public gift register of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
 
 **Later roles and the revolving door:**
 
-- **Prospective-role conflict:** Discussing a later role, employment, contract, or benefit with an [**interested party**](subcore_03.070_band_accountability.md#interested-party) while that party's matter is open before a member, panelist, or staff member is a conflict. It must be disclosed, and that member, panelist, or staff member must recuse until an independent seat clears it.
+- **Prospective-role conflict:** Discussing a later role, employment, contract, or benefit with an [**interested party**](subcore_03.070_band_accountability_2.md#interested-party) while that party's matter is open before a member, panelist, or staff member is a conflict. It must be disclosed, and that member, panelist, or staff member must recuse until an independent seat clears it.
 - **Post-service rules:** Covered bodies must also publish post-service rules scaled to material stake. These rules bar accepting a role or benefit from an interested party in connection with a matter they handled until the cooling-off period has passed or an independent seat has cleared the offer in a published decision.
 - **Default cooling-off period:** The default is **five years** from the end of the member's, panelist's, or staff member's last involvement in the matter.
 - **Variation:** An adopting institution may set a longer period. It may set a shorter one only where material stake is low, and it must publish its reasons.
@@ -1772,14 +1772,14 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 This sub-Article applies to:
 
 - influence contact under [Article XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) that is made by, through, or at the scale of a system; and
-- the [**covered bodies**](subcore_03.070_band_accountability.md#covered-body) named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+- the [**covered bodies**](subcore_03.070_band_accountability_2.md#covered-body) named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 
 Such contact is influence contact like any other, with these added floors:
 
 **Who is speaking:**
 
 - **Attribution:** Contact produced or sent by a system must say so, name the **interested party** the system acts for, and name the sentient who authorized it. A synthetic sentient speaking for itself is a sentient like any other. Where it acts for an operator or other principal, the principal answers for the contact.
-- **Real voices only:** No one may approach a [**covered body**](subcore_03.070_band_accountability.md#covered-body) through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
+- **Real voices only:** No one may approach a [**covered body**](subcore_03.070_band_accountability_2.md#covered-body) through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
 - **Assistive use:** A sentient who uses a system to draft, translate, or send their own message, and approves it, makes their own contact.
 
 **How a body takes input:**

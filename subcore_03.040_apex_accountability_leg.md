@@ -120,10 +120,10 @@ Definitions under this leg inherit this leg's scope unless they expressly narrow
 
 **Dependent clusters** (**Def.A1–Def.A4**) — joint-invocation homes:
 
-- [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
-- [Def.A2 *Forum Families and Dispute Routing*](subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation)
-- [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
+- [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+- [Def.A2 *Forum Families and Dispute Routing*](subcore_03.070_band_accountability_3.md#defa2-forum-families-and-dispute-routing)
+- [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation)
+- [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability_3.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
 
 **Sibling Tetrad legs:** [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional), and [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional).
 
@@ -159,7 +159,7 @@ Subcore 3-D is the home of the Accountability measurement family. [Preamble §2 
 The detailed how-to-measure rules live on each definition:
 
 - **Incentives and proxies:** [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
-- **Markets:** [Market Structure](subcore_03.070_band_accountability.md#market-structure) and [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold);
+- **Markets:** [Market Structure](subcore_03.070_band_accountability_2.md#market-structure) and [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold);
 - **Attribution:** [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity); and
 - **Recourse:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
 

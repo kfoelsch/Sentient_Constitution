@@ -566,7 +566,7 @@
         },
         {
           "label": "Subcore 3-K — Market Structure",
-          "href": "subcore_03.070_band_accountability.md#market-structure-constitutional"
+          "href": "subcore_03.070_band_accountability_2.md#market-structure-constitutional"
         }
       ],
       "conflict_rule": "Adopter-tunable does not mean adopter-optional. Thresholds that foreseeably never bind, unused enforcement, or no actual review nullify the requirements.",

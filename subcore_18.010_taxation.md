@@ -86,7 +86,7 @@ A tax is the most common way a polity takes something from the sentients it serv
 
 *In plain terms: before an assembly enacts or keeps a tax, it must be able to say yes to each of these questions, in writing.*
 
-Every tax, and every change to a tax, must pass these tests. The assembly states in its [Act Record](subcore_03.070_band_accountability.md#act-record) how the tax passes each one:
+Every tax, and every change to a tax, must pass these tests. The assembly states in its [Act Record](subcore_03.070_band_accountability_2.md#act-record) how the tax passes each one:
 
 - **Fair and open:**
   - **Lawful and open:**

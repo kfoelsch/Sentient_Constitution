@@ -791,7 +791,7 @@ This applies to an unlawful or unconstitutional directive that is well supported
 - **Remedy, records, and force:**
   - access to remedies ([Remedy System](subcore_03.070_band_accountability.md#remedy-system));
   - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity) or [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation); or
-  - [Use of Force](subcore_03.070_band_accountability.md#use-of-force) or [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) aimed at constitutional authority.
+  - [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force) or [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) aimed at constitutional authority.
 
 When that is the case, all of the following apply:
 
@@ -1215,7 +1215,7 @@ any of the following for materially substantiated anti-constitutional misconduct
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
 - **Remedy, locks, and the like:**
   - pursuit, delivery, or enforcement of a remedy ([Remedy System](subcore_03.070_band_accountability.md#remedy-system));
-  - attachment or enforcement of a [Standing Lock](subcore_03.070_band_accountability.md#standing-lock); or
+  - attachment or enforcement of a [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock); or
   - a comparable accountability action.
 
 <a id="622-actors-in-scope"></a>
@@ -1363,7 +1363,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-  - [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional).
+  - [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional).
 
 </details>
 
@@ -1373,7 +1373,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
 
 </details>
 
@@ -1484,7 +1484,7 @@ The two subsections below apply the same sequence to control over what constitut
   - **Chapter Fourteen:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*).
 - Downstream: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*).
-- Read with: [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold) in **Chapter Three** for definitional anchoring referenced from the **§15.1** mechanism.
+- Read with: [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) in **Chapter Three** for definitional anchoring referenced from the **§15.1** mechanism.
 
 </details>
 
@@ -1546,7 +1546,7 @@ Three limits apply to this finding:
       - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
       - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
     - **Harm, materiality, and capture:**
-      - [Harm](subcore_03.070_band_accountability.md#harm),
+      - [Harm](subcore_03.070_band_accountability_3.md#harm),
       - [Materiality](subcore_03.085_band_oversight.md#materiality), and
       - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
@@ -1559,7 +1559,7 @@ Three limits apply to this finding:
 - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) · [O](subcore_03.075_band_continuity_2.md#cascading-failure) · [M](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [A](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [C](subcore_03.075_band_continuity_2.md#cascading-failure-c)
 - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [A](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [C](subcore_03.075_band_continuity_2.md#safety-constraint-c)
 - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
+- [Harm](subcore_03.070_band_accountability_3.md#harm) · [O](subcore_03.070_band_accountability_3.md#harm) · [M](subcore_03.070_band_accountability_3.md#harm-a) · [A](subcore_03.070_band_accountability_3.md#harm-a) · [C](subcore_03.070_band_accountability_3.md#harm-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>

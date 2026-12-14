@@ -95,7 +95,7 @@ flowchart TB
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
   - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*) for preserving challenge rights and justice constraints;
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional),
+  - [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional),
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
   - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) in
   - **Chapter Three**.
@@ -105,7 +105,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
 - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture) · [O](subcore_03.075_band_continuity_3.md#anti-capture) · [M](subcore_03.075_band_continuity_3.md#anti-capture-a) · [A](subcore_03.075_band_continuity_3.md#anti-capture-a) · [C](subcore_03.075_band_continuity_3.md#anti-capture-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
@@ -155,7 +155,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
 - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
@@ -206,7 +206,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
 
 </details>
 
@@ -239,7 +239,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
 - [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
+- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 
 </details>
@@ -298,7 +298,7 @@ This Article sets out the grounds for removing panelists, their periodic revalid
 
 ### Article XXXII: Constitutional Evolution and Non-Entrenchment
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Governance](subcore_03.070_band_accountability.md#governance) · [O](subcore_03.070_band_accountability.md#governance) · [M](subcore_03.070_band_accountability.md#governance-a) · [A](subcore_03.070_band_accountability.md#governance-a) · [C](subcore_03.070_band_accountability.md#governance-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
 
 *In plain terms: **Article XXXII** (*Constitutional Evolution and Non-Entrenchment*) is the no-permanent-lock-in floor for how we govern ourselves. Rules for who decides, how sentients participate, how votes are weighted, and how money flows must keep proving they still serve the Constitution — they cannot freeze in place just because they are old, familiar, or convenient for those already in power. When the Constitution itself evolves, that change must happen in the open, with stated reasons — not through emergency shortcuts or hidden implementation tricks. Review must speed up when capture, exclusion, or failure signals show up.*
 
@@ -577,7 +577,7 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
 
 **Staffing during the transition:**
 
-- **Provisional competency clearances:** Until an adopter can test a role's full [Competency Bar](subcore_03.070_band_accountability.md#competency-bar), it may issue a provisional [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) for that role on verified legacy credentials or demonstrated competence, so that essential roles are not left empty. Every provisional clearance:
+- **Provisional competency clearances:** Until an adopter can test a role's full [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar), it may issue a provisional [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) for that role on verified legacy credentials or demonstrated competence, so that essential roles are not left empty. Every provisional clearance:
   - **ends on a date:** it carries a published expiry date tied to the Adoption Transition plan and the reauthorization discipline of **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*);
   - **says what it is:** it is marked provisional on the official record and is never presented as a full clearance;
   - **converts only after a bridging check:** it becomes a full clearance only when the holder passes a bridging check on the constitutional duties the legacy training did not test; and

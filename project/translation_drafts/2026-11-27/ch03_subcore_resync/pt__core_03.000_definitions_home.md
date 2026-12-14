@@ -350,7 +350,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Falha coletiva da prestação de contas](../../../../subcore_03.070_band_accountability.md#collective-accountability-failure)
 - [Limite de dano coletivo](../../../../subcore_03.070_band_accountability.md#collective-harm-boundary)
 - [Organização coletiva](../../../../subcore_03.090_band_participation.md#collective-organization)
-- [Distinção entre Combatentes e Não Combatentes](../../../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Distinção entre Combatentes e Não Combatentes](../../../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](../../../../subcore_03.090_band_participation.md#commercial-compliance)
 - [Barra de competência](../../../../subcore_03.070_band_accountability.md#competency-bar)
 - [Habilitação de competência](../../../../subcore_03.070_band_accountability.md#competency-clearance)

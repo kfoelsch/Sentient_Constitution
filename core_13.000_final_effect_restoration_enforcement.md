@@ -275,7 +275,7 @@ Restoration is not automatic forgiveness, record erasure, or contribution offset
 A lock is permanent only where the forum that sets it records, in the lock record and on the verified violation findings, one of two permanent-lock grounds:
 
 - **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, with a finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
-- **Unremedied Irreversible Harm:** verified [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
+- **Unremedied Irreversible Harm:** verified [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
 
 - **Which locks can be permanent:**
   - Only the Dissolution Reformation Lock is defined here as able to be permanent.

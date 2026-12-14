@@ -6,7 +6,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-L**; until 2026-11-20 it was the Continuity band file in the core. It contains **Chapter Three, Continuity band** — Independent, Semi-independent, and Dependent cluster definitions assigned to the **Continuity** constitutional band. Reading order and the compass live in [core_03.000_definitions_home.md](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
+> **Upstream:** [Subcore 3-K3](subcore_03.070_band_accountability_3.md#subcore-3-k3-accountability-definitions--dependent-clusters).
 > **Downstream:** [Subcore 3-L2](subcore_03.075_band_continuity_2.md#subcore-3-l2-continuity-definitions--semi-independent-terms-part-1).
 
 </details>
@@ -69,7 +69,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Read with:
   - [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record),
   - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition),
-  - [Record Custodian](subcore_03.070_band_accountability.md#record-custodian),
+  - [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian),
   - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map),
   - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and
   - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational).
@@ -84,7 +84,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What it is**
   - **In scope:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:
     - the forum authority assignment: which forum decides the adopter's questions about the trust it extends to other adopters, and the route by which technical advice on privacy and security reaches that forum;
-    - the adopter's [Record Custodian](subcore_03.070_band_accountability.md#record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
+    - the adopter's [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
     - the level of trust the adopter extends to each other adopter for sharing across adopters, with the reasons and the technical advice each rests on, and the reasons for any departure from that advice;
     - standards the adopter has agreed with other adopters; and
     - a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to each [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) that applies to the adopter's systems and institutions.
@@ -104,7 +104,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Evaluate whether:
     1. an Adoption Charter is published and findable as Public Oversight Baseline Disclosure once the adopter's final gate is passed, and names offices and roles only;
     2. the forum authority assignment names a forum that is separate from the custodian seat for records that forum decides about, and names the route for technical advice;
-    3. a gatekeeper check sent to the named office reaches a working custodian and receives an answer inside the check-answer window of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), so that a [Record Custodian](subcore_03.070_band_accountability.md#record-custodian) named on paper is also reachable in practice;
+    3. a gatekeeper check sent to the named office reaches a working custodian and receives an answer inside the check-answer window of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), so that a [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian) named on paper is also reachable in practice;
     4. each level of trust extended is published with its reasons and the technical advice it rests on, and any departure from that advice gives written reasons; and
     5. the entries match the [Charter Role Maps](subcore_03.075_band_continuity_3.md#charter-role-map) that apply and confirm or replace the provisional entries the adopter carried in its Adoption Transition Record.
 <a id="adoption-charter-c"></a>
@@ -549,7 +549,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **In scope:** The published route, named on a Certification Record, by which a sentient contests the certification: who receives a challenge, how it is filed, and the windows. It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). It opens with the first outcome and stays open while the System has stakeholders.
   - **Out of scope:**
     - a challenge itself, which [Contestability](subcore_03.070_band_accountability.md#contestability) and Due Process govern;
-    - the [Contest Seat](subcore_03.070_band_accountability.md#contest-seat), which holds the published path together with the competent review or backup forum; or
+    - the [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat), which holds the published path together with the competent review or backup forum; or
     - internal operator review, vendor attestation, or technical sign-off, which are not challenge paths —
     those sit under their own homes, not under this entry.
   - **Depends on:** [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
@@ -1012,7 +1012,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
     - any permission to form, join, or run an Institution, which [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
     - forum-to-forum referral and sending for ruling under Chapter Sixteen; or
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record) or any standing effect —
+    - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter); [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
   - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); this entry is the Chapter Three meaning only.
@@ -1049,7 +1049,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Read with:
   - [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification),
   - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record),
-  - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record),
+  - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), and
@@ -1062,10 +1062,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an **Institutional Certification Record** is the auditable case file for one institution under forum-supervised review. It shows what was checked about the institution itself, which System Certification Records it relies on, what was decided, and how to challenge the decision. It is time-bound and open to challenge. It is not a System Certification Record, and it is not a Standing Record.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification). It is the [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
+  - **In scope:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification). It is the [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
   - **Out of scope:**
     - a [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), which stays the record of one System and is cited here and never absorbed;
-    - a [Standing Record](subcore_03.070_band_accountability.md#standing-record), which Chapter Ten owns; or
+    - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), which Chapter Ten owns; or
     - an Institution's own annual report, audit statement, or attestation offered in place of the Institutional Certification Record —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
@@ -1076,7 +1076,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Primary assessment:** Evaluate whether:
     1. the Institutional Certification Record names the Institutional Charter and Charter Role Map versions in force, and the version of each cited System Certification Record;
-    2. the Institutional Certification Record is kept by an office outside the Institution's own [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) and can be challenged through a published path; and
+    2. the Institutional Certification Record is kept by an office outside the Institution's own [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) and can be challenged through a published path; and
     3. a later pass opens a new linked Institutional Certification Record and leaves the earlier one as it stood.
 <a id="institutional-certification-record-c"></a>
 - **What must hold**
@@ -1219,8 +1219,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: none.
 - Read with:
   - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass),
-  - [Record Seat](subcore_03.070_band_accountability.md#record-seat), and
-  - [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat).
+  - [Record Seat](subcore_03.070_band_accountability_2.md#record-seat), and
+  - [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat).
 
 </details>
 
@@ -1229,12 +1229,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **lead forum** is the Integrity Forum that leads a certification pass. It directs the opening of the one coordinated record, brings the component findings together, and states the outcome.*
 
 - **What it is**
-  - **In scope:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
+  - **In scope:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
   - **Out of scope:**
     - a component forum or authority, which gives a bounded component finding; or
-    - the record seat holder, who keeps the System or Institutional Certification Record, since the lead forum directs the sequence and does not hold the [Record Seat](subcore_03.070_band_accountability.md#record-seat) on the same act —
+    - the record seat holder, who keeps the System or Institutional Certification Record, since the lead forum directs the sequence and does not hold the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) on the same act —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Record Seat](subcore_03.070_band_accountability.md#record-seat); [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat).
+  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Record Seat](subcore_03.070_band_accountability_2.md#record-seat); [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat).
   - The lead forum's steps are stated in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence); its place among the four seats is stated in [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification); this entry is the Chapter Three meaning only.
 <a id="lead-forum-a"></a>
 - **How to measure and assess**
@@ -1761,9 +1761,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Ensure boundedness and non-escalation under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) where applicable.
 <a id="residual-risk--misalignment-c"></a>
 - **What must hold**
-  - Residual risk must not create scalable [Harm](subcore_03.070_band_accountability.md#harm) pathways, [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), or unmanaged [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+  - Residual risk must not create scalable [Harm](subcore_03.070_band_accountability_3.md#harm) pathways, [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), or unmanaged [Material Risk](subcore_03.085_band_oversight.md#material-risk).
   - **Primary failure:**
-    - accepting residual risk that creates scalable [Harm](subcore_03.070_band_accountability.md#harm) pathways, [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), or unmanaged [Material Risk](subcore_03.085_band_oversight.md#material-risk); or
+    - accepting residual risk that creates scalable [Harm](subcore_03.070_band_accountability_3.md#harm) pathways, [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure), or unmanaged [Material Risk](subcore_03.085_band_oversight.md#material-risk); or
     - leftover risk closed merely because some mitigation was applied while scalable harm pathways remain.
 
 ---
@@ -1885,9 +1885,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <a id="voluntary-discontinuation-constitutional-o"></a>
 - **What it is**
-  - **In scope:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and distinct from [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure) or involuntary deprivation of life.
+  - **In scope:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and distinct from [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure) or involuntary deprivation of life.
   - **Out of scope:**
-    - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure);
+    - [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure);
     - third-party termination; or
     - involuntary deprivation of life —
     those sit under their own homes, not under this self-directed exit floor.
@@ -1905,12 +1905,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - pressured or uninformed exit framed as voluntary discontinuation;
     - illusory or pressured consent framed as voluntary discontinuation;
     - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
-    - conflating this entry with [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures;
+    - conflating this entry with [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures;
     - relabelling an involuntary outcome as voluntary to route around **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
 
 ---
 
 
-**Previous file:** [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md)
+**Previous file:** [subcore_03.070_band_accountability_3.md](subcore_03.070_band_accountability_3.md)
 
 **Next file:** [subcore_03.075_band_continuity_2.md](subcore_03.075_band_continuity_2.md)

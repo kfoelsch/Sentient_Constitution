@@ -301,7 +301,7 @@ Direktori ini mencantumkan **Definitions A–Z** dan **Clusters A–Z** secara t
 - [Collective Accountability Failure](../../subcore_03.070_band_accountability.md#collective-accountability-failure)
 - [Collective Harm Boundary](../../subcore_03.070_band_accountability.md#collective-harm-boundary)
 - [Collective Organization](../../subcore_03.090_band_participation.md#collective-organization)
-- [Combatant / Non-Combatant Distinction](../../subcore_03.070_band_accountability.md#combatant--non-combatant-distinction)
+- [Combatant / Non-Combatant Distinction](../../subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction)
 - [Commercial Compliance](../../subcore_03.090_band_participation.md#commercial-compliance)
 - [Competency Bar](../../subcore_03.070_band_accountability.md#competency-bar)
 - [Competency Clearance](../../subcore_03.070_band_accountability.md#competency-clearance)

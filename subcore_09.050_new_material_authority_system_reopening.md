@@ -239,7 +239,7 @@ For the new authority, and in proportion to the Institution's class and to the h
 
 - a credible assessment of the material harms reasonably foreseeable from the authority, including harm to sentients outside the Institution, to dependents, to ecosystems, and over the long term;
 - a plan to prevent, detect, contain, and repair those harms;
-- a way to suspend the authority, to reverse its effects where they can be reversed, and to hand over what others depend on, with a showing of how any foreseeable [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) is prevented; and
+- a way to suspend the authority, to reverse its effects where they can be reversed, and to hand over what others depend on, with a showing of how any foreseeable [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) is prevented; and
 - the competence, staff, systems, and secure funds to exercise the authority safely and to carry out the plan, remedy included.
 
 The plan is judged against the risks of that authority, and not against what larger or richer Institutions do. A short plan is enough where the risks are small.
@@ -248,7 +248,7 @@ The plan is judged against the risks of that authority, and not against what lar
 
 ##### 3.4.2 When Silence Does Not Clear
 
-Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or catastrophic harm.
+Silence does not clear authority that is credibly shown to risk [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or catastrophic harm.
 
 - **Who may show it:** an affected sentient, an auditor, a forum, or the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*) may file the evidence before the authority is cleared. An assertion alone is not enough.
 - **Who decides:** the request goes at once to another forum in the same family. Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown. If it is not, the authority is cleared for the time being. If it is, that forum decides the request inside the Tier A outer bound of [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.

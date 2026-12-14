@@ -381,7 +381,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
 - **Acting against a system is not acting against a being:** Containing, quarantining, impounding, or destroying a non-compliant deployment under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) is separate from:
   - holding a sentient accountable under [**Chapter Fourteen**](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*); and
-  - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)).
+  - **Article XXIX-B** (*Restriction Floors*), which governs restrictions on *sentients*, not *systems*, and forbids ever taking a sentient's life (see [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure)).
 
   Measures against a system follow the same violation and lock rules that apply to every sentient:
   - the violation must be verified on the Standing Record under **Subcore 10-D**; and
@@ -873,7 +873,7 @@ For **Class A, Class B, and Class C** systems, a change that widens a system's i
   - restoring or compensating for what was lost, where a full rollback is not feasible.
 
   For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
-- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Core Tradeoff Principles*) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) in Chapter Three.
+- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*Core Tradeoff Principles*) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) in Chapter Three.
 
 #### Article XIX-C: Misclassification and Evasion Consequences
 <details>
@@ -1863,7 +1863,7 @@ Sentients and dependent systems have the right to meaningful, usable exit, migra
   - preserve the data's structure, metadata, relationships, and fidelity, together with traceability of its origin and transformations;
   - carry its Subcore 4-A (*Data Types*) type, so the receiving system can apply the same protections; and
   - do not change its type or lower its protections through conversion, export, or transfer.
-- It is consistent with the Chapter Three definition of [*Systemic Lock-In*](subcore_03.075_band_continuity_3.md#systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
+- It is consistent with the Chapter Three definition of [*Systemic Lock-In*](subcore_03.075_band_continuity_3.md#systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
 
 This Article states **constitutional floors** for interoperability, portability, and exit integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 

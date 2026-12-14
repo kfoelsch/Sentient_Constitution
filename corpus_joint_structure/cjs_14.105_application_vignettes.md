@@ -604,7 +604,7 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A fixed Violation Axis record carries verified [Cruelty](../subcore_03.070_band_accountability.md#cruelty) conduct character — suffering as an end in itself, or gratuitous or degrading infliction beyond necessity and proportionality — whether or not violence or coercion descriptors also stack. The remedy, any protective lock, and any voluntary public accountability expression are still being designed.
+- **Example:** A fixed Violation Axis record carries verified [Cruelty](../subcore_03.070_band_accountability_3.md#cruelty) conduct character — suffering as an end in itself, or gratuitous or degrading infliction beyond necessity and proportionality — whether or not violence or coercion descriptors also stack. The remedy, any protective lock, and any voluntary public accountability expression are still being designed.
 - **Routes through:**
   - [Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction) (*remedy and correction must remain non-degrading*);
   - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective or safeguard locks on gated pathways that would let the same cruelty continue or recur*);

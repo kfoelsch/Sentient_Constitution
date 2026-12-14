@@ -8,6 +8,7 @@ CH5_PART_A = CH5_INDEX  # alias for legacy imports
 CH5_BAND_O = "subcore_03.085_band_oversight.md"
 CH5_BAND_P = "subcore_03.090_band_participation.md"
 CH5_BAND_A = "subcore_03.070_band_accountability.md"
+CH5_BAND_A_PARTS: tuple[str, ...] = (CH5_BAND_A, "subcore_03.070_band_accountability_2.md", "subcore_03.070_band_accountability_3.md")
 CH5_BAND_C = "subcore_03.075_band_continuity.md"
 CH5_BAND_C_PARTS: tuple[str, ...] = (
     CH5_BAND_C,
@@ -27,7 +28,7 @@ CH5_LEG_P = "subcore_03.060_apex_participation_leg.md"
 CH5_LEG_T = "subcore_03.065_apex_timeliness_leg.md"
 
 CH5_BANDS: tuple[str, ...] = (
-    CH5_BAND_A,
+    *CH5_BAND_A_PARTS,
     *CH5_BAND_C_PARTS,
     CH5_BAND_I,
     CH5_BAND_O,

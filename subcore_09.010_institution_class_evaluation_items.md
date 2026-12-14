@@ -85,14 +85,14 @@ Institution class is decided by the greatest material impact the Institution has
      - what it decides about other sentients' access to survival essentials, education, safety, livelihood, rights, or standing; and
      - what it holds, such as funds, records, memberships, custody of Standing Records, or the function of a forum, certifier, or record office.
    - **Whether it is material:**
-     - whether its own activity is material in any domain of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), including taking [Materially Binding Acts](subcore_03.070_band_accountability.md#materially-binding-act) that others must follow or may rely on as settled;
+     - whether its own activity is material in any domain of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), including taking [Materially Binding Acts](subcore_03.070_band_accountability_2.md#materially-binding-act) that others must follow or may rely on as settled;
      - an Institution that is material in any one domain is at least Class L under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*); and
      - giving aid, goods, labor, or services that others are free to take or leave, and that do not control anyone's access to what they need, binds no one. It is conduct and not a Materially Binding Act, and it counts only through the other factors.
    - **How much depends on it:**
      - how many sentients depend on it, and how substitutable it is;
      - how concentrated its authority is, within the meaning of the Material Control Line; and
      - how reversible its decisions are.
-3. **Common control:** Operating Parties that are one operation under the aggregation rule of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (common practical control within a [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); funding alone does not count) are classified together where they act as one Institution in practice. Dividing an Operating Party, its portfolio, or its authority so that no part reaches Class L is a scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns).
+3. **Common control:** Operating Parties that are one operation under the aggregation rule of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (common practical control within a [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); funding alone does not count) are classified together where they act as one Institution in practice. Dividing an Operating Party, its portfolio, or its authority so that no part reaches Class L is a scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns).
 4. **Reclassification:** The class is reassessed on the triggers in [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers). The classification is stated on the Institutional Certification Record with its reasons.
 
 <a id="4-the-eight-evaluation-items"></a>
@@ -131,7 +131,7 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - The [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) applies. Near-term metrics, local compliance, and short-horizon efficiency are not enough where foreseeable medium- or long-horizon damage to Safety, Truth, or wellbeing remains unaddressed, and a reward structure that pays for short-horizon results at that cost is a finding.
    - The institutional duties on incentive integrity stay with **CI-4.215** (*Resource stewardship and incentive integrity*) and are cited, not restated.
 5. **Role Map and custody:**
-   - The [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names offices that exist, are filled or substituted as it says, and are [independent](subcore_03.070_band_accountability.md#independence) of the Institution for any Institutional Certification Record in which the Institution is the subject.
+   - The [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names offices that exist, are filled or substituted as it says, and are [independent](subcore_03.070_band_accountability_2.md#independence) of the Institution for any Institutional Certification Record in which the Institution is the subject.
    - The independent route can be used in fact.
    - A seat left unplaced, a dead office, or a record custodian inside the Institution's own line is a finding.
 6. **Currency of each cited System certification:**

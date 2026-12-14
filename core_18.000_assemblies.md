@@ -119,7 +119,7 @@ Matters are divided between tiers by these rules:
 Every assembly decides by these rules:
 
 - **In public:** sessions and their papers are public, except narrow, time-limited operational secrets under section 8.
-- **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability.md#materially-binding-act) is recorded in its Act Record.
+- **Recorded votes:** every member's vote on every [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act) is recorded in its Act Record.
 - **Majorities:** a general rule, a budget, and the choice or removal of an executive pass by a majority of members. These need two-thirds of members:
   - any act that limits a right;
   - any assent under [Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption);

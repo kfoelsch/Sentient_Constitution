@@ -75,26 +75,26 @@ A certification is trusted only if the sentients who rely on it know that the op
 
 <br>
 
-This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires every later process to say how it assigns and uses all four seats, and this section is that statement for certification. A certification is a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), so every certification pass has the four seats Chapter Six defines, under the names Chapter Six gives them. This section adds no seat and relaxes no rule of Chapter Six. Other rules in Subcore 8-D and in this file may be stricter, never weaker.
+This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires every later process to say how it assigns and uses all four seats, and this section is that statement for certification. A certification is a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act), so every certification pass has the four seats Chapter Six defines, under the names Chapter Six gives them. This section adds no seat and relaxes no rule of Chapter Six. Other rules in Subcore 8-D and in this file may be stricter, never weaker.
 
 For the certification act, the seats are held as follows:
 
-- **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat):** the system operator, steward, vendor, or other proponent seeking certification. It requests, operates, or claims alignment.
-- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** the forum or bounded component authority that checks the evidence and authority against the governing standard and issues its finding, within that authority.
-- **[Record Seat](subcore_03.070_band_accountability.md#record-seat):** the office that opens, enters, amends, preserves, and publishes the coordinated System Certification Record. That System Certification Record is the Act Record for the certification act (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
-- **[Contest Seat](subcore_03.070_band_accountability.md#contest-seat):** the published record challenge path, together with the competent review or backup forum, for the challenged act (see [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)).
+- **[Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat):** the system operator, steward, vendor, or other proponent seeking certification. It requests, operates, or claims alignment.
+- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat):** the forum or bounded component authority that checks the evidence and authority against the governing standard and issues its finding, within that authority.
+- **[Record Seat](subcore_03.070_band_accountability_2.md#record-seat):** the office that opens, enters, amends, preserves, and publishes the coordinated System Certification Record. That System Certification Record is the Act Record for the certification act (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
+- **[Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat):** the published record challenge path, together with the competent review or backup forum, for the challenged act (see [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)).
 
 **Where the seats are placed:**
 
 - **Who places which seat:**
   - The system's [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) places the initiating, record, and contest seats for a certification. For each, it lists the eligible offices, the stewards now authorized to hold them, and the substitute.
-  - The record seat and the contest seat it names sit outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of the operator and proponent.
+  - The record seat and the contest seat it names sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the operator and proponent.
   - The map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and Chapter Sixteen, so the operator cannot choose its own verifying authority.
 - **Record and gaps:**
   - The System Certification Record names the Charter Role Map version in force for each certification pass (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
   - A seat the map leaves unplaced is a System Charter defect to log and correct, and the certification pass routes as [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) provides.
 
-**Outside the operator.** Everyone who holds a verify-or-authorize seat in a certification must be outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of the operator and the proponent, and must have no interest that the outcome decides. In particular:
+**Outside the operator.** Everyone who holds a verify-or-authorize seat in a certification must be outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the operator and the proponent, and must have no interest that the outcome decides. In particular:
 
 - The operator, steward, vendor, or other proponent cannot choose, appoint, fund through a channel it controls, or remove the forum or component authority that checks it.
 - No one who works for it, is owned by it, or answers to it may hold the seat for its certification.

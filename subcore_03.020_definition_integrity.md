@@ -286,7 +286,7 @@ Where uncertainty prevents definitive demonstration of compliance for materially
     - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
     - [Subcore 10-D — Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
     - [Subcore 10-F — Standing Effects and Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
-- Read with: [Non-Compliance Finding Profile](subcore_03.070_band_accountability.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+- Read with: [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
 </details>
 
@@ -380,7 +380,7 @@ A system can also be found non-compliant with the more detailed operating rules 
 
 *In plain terms: a finding profile is an optional label for routing and audit. It never decides whether a definition is met, whether there is a violation, how bad it is, or what follows.*
 
-A material non-compliance finding may carry a [Non-Compliance Finding Profile](subcore_03.070_band_accountability.md#non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
+A material non-compliance finding may carry a [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile). The profile is orientation and routing metadata only. It:
 
 - may name which [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation best describe the failure — for example Oversight, Participation, or Accountability crossed with Flourishing or Continuity;
 - does not change whether the underlying definition is met, and does not create a second verdict label; and

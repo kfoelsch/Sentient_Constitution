@@ -597,7 +597,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **What the lock closes:**
 
-- **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) to anyone.
+- **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) to anyone.
 - **Gated pathway:**
   - **Positions:** every office, seat, role, contract, or arrangement, in any field, through which the subject can decide, approve, direct, set the conditions for, advise on, audit, or otherwise influence how a material risk at scale to others is taken or managed;
   - **Expansion:** beginning or expanding material risk-taking at scale, in any field, by taking on new authority, by forming, leading, controlling, or owning an Operating Party that does, or by more reach, users, automation, speed, or leverage;

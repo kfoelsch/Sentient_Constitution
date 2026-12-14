@@ -208,7 +208,7 @@ An Operating Party is Class P only while its activity stays below the line in ev
 - **Staying below every line:** It stays Class P however many members it has.
 - **Those inside:** Class P also depends on those inside it. Anyone inside who notices the Operating Party crossing a line has a duty to report it, and the report is protected ([Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)).
 
-The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
+The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
 
 <a id="34-class-p-optional-charters-and-when-they-become-required"></a>
 #### 3.4 Class P: Optional Charters, and When They Become Required
@@ -413,7 +413,7 @@ None of the three gates stops a new Operating Party from publishing its System C
 The fourth limit works on a named act, not on forming an Operating Party:
 
 - **Not a gate on an Operating Party:** the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) does not apply it.
-- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) that **Article XIII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
+- **What it is:** a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) that **Article XIII-D** (*Practice Licenses and Practice Clearances*) lets an adopter require before a named act is performed for others, on a technical forum's published risk finding.
   - **Practice license:** required for acts that risk serious or irreversible harm if done badly.
   - **Practice clearance:** required for acts that risk real but lesser harm if done badly.
 - **What it attaches to:** performing the act. It never stops an Operating Party from forming, publishing its System Charter or Institutional Charter, or operating.
@@ -566,7 +566,7 @@ Some parts of a System Charter or Institutional Charter scale with class and som
   - **CI-6.205 §2** (*Functional Separation Lanes*);
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*);
   - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
-- Read with: [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); [Standing Record](subcore_03.070_band_accountability.md#standing-record).
+- Read with: [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 </details>
 
 <details>
@@ -587,12 +587,12 @@ Every System Charter or Institutional Charter carries a [Charter Role Map](subco
 <a id="61-what-the-seats-are-and-why-they-exist"></a>
 #### 6.1 What the Seats Are, and Why They Exist
 
-Every [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) has four jobs, and [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) keeps them apart:
+Every [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) has four jobs, and [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) keeps them apart:
 
-- **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat):** begins the act by requesting, proposing, operating, or claiming it.
-- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat):** checks the evidence and authority, then verifies, authorizes, conditions, or declines the act.
-- **[Record Seat](subcore_03.070_band_accountability.md#record-seat):** keeps the official record of what the Verify-or-Authorize Seat decided.
-- **[Contest Seat](subcore_03.070_band_accountability.md#contest-seat):** hears a challenge, and corrects, limits, or routes it.
+- **[Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat):** begins the act by requesting, proposing, operating, or claiming it.
+- **[Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat):** checks the evidence and authority, then verifies, authorizes, conditions, or declines the act.
+- **[Record Seat](subcore_03.070_band_accountability_2.md#record-seat):** keeps the official record of what the Verify-or-Authorize Seat decided.
+- **[Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat):** hears a challenge, and corrects, limits, or routes it.
 
 The seats exist so that no party can ask for an outcome, check its own request, control the record of that checking, and also judge the challenge to it. A seat is a job on one act, not a job title, so the same sentient, office, or system may hold different seats for different acts, but never a pairing Chapter Six prohibits on the same act. The map is where each seat gets a named holder.
 
@@ -601,7 +601,7 @@ The seats exist so that no party can ask for an outcome, check its own request, 
 
 Chapter Six sets the tests, and the map only records who sits where:
 
-- **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) for the act.
+- **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for the act.
 - **Independence:** a seat that checks an act is not independent if the party whose act is at issue can control it ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). So the map must put the record seat, the contest seat, and every verify-or-authorize seat outside that party's Material Control Line. The party also can't change who holds those seats by its own decision alone ([§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders)).
 - **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)).
 - **Merged hosting:** the only cases where a small party may put two seats in one office. The map lists each permitted arrangement and the independence safeguard that goes with it ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)).
@@ -634,7 +634,7 @@ The map can change in two ways, and each has its own route:
   - **Where a contest goes:** A contest goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not only to the path the System Charter or Institutional Charter names for amendments, and a pending contest holds the change back: the current holder stays in the seat.
   - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
     - The tests have one objective: the seat must be held by a body that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
-    - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
+    - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
   - **An empty seat:** A seat that is actually empty is handled under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records), not by this provision.
 
 **Which version applies:** An act is judged against the map that was in force on the day it was taken. If a forum sets a holder change aside, the change is treated as never having taken effect, and the acts that holder took in the seat are open to review.
@@ -642,7 +642,7 @@ The map can change in two ways, and each has its own route:
 <a id="66-standing-record-custody"></a>
 #### 6.6 Standing-Record Custody
 
-What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
+What the map must say depends on the kind of [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
 
 <a id="661-operator-standing-records"></a>
 ##### 6.6.1 Operator Standing Records
@@ -762,8 +762,8 @@ The same clock applies to certification seats. If the map does not name who star
   - [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) for the statement template.
 - Read with:
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line);
-  - [Standing Record](subcore_03.070_band_accountability.md#standing-record);
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line);
+  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record);
   - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing);
   - [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5);
   - [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
@@ -798,7 +798,7 @@ Before a sentient takes a covered office, the Chartered Party checks and records
 - the published [competency bar](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for that gated pathway is met, with competency clearance where the gated pathway needs it; and
 - each conflict is disclosed under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and cleared by a seat independent of the holder, and any cooling-off period under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) is observed.
 
-Only verified Standing Records count, and only through the [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing) gate. An unverified allegation, a rumor, a reputation, social prestige, or the holder's identity, background, health, or disability as such is not standing and is not considered. This section creates no lock, no hold, no bar, and no Standing Record.
+Only verified Standing Records count, and only through the [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) gate. An unverified allegation, a rumor, a reputation, social prestige, or the holder's identity, background, health, or disability as such is not standing and is not considered. This section creates no lock, no hold, no bar, and no Standing Record.
 
 <a id="73-authenticity-check"></a>
 #### 7.3 Authenticity Check
@@ -1072,7 +1072,7 @@ A holder who receives an adverse standing finding is protected as follows:
 
 - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) · [O](subcore_03.075_band_continuity_3.md#system-charter) · [M](subcore_03.075_band_continuity_3.md#system-charter-a) · [A](subcore_03.075_band_continuity_3.md#system-charter-a) · [C](subcore_03.075_band_continuity_3.md#system-charter-c)
 - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) · [O](subcore_03.075_band_continuity_3.md#institutional-charter) · [M](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [A](subcore_03.075_band_continuity_3.md#institutional-charter-a) · [C](subcore_03.075_band_continuity_3.md#institutional-charter-c)
-- [Governance](subcore_03.070_band_accountability.md#governance) · [O](subcore_03.070_band_accountability.md#governance) · [M](subcore_03.070_band_accountability.md#governance-a) · [A](subcore_03.070_band_accountability.md#governance-a) · [C](subcore_03.070_band_accountability.md#governance-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
 
 </details>
 

@@ -21,7 +21,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger).
+- Read with: [Integrity Trigger](subcore_03.070_band_accountability_2.md#integrity-trigger).
 
 </details>
 
@@ -88,8 +88,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger); and
-  - [Interested Party](subcore_03.070_band_accountability.md#interested-party).
+  - [Integrity Trigger](subcore_03.070_band_accountability_2.md#integrity-trigger); and
+  - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party).
 - Downstream: [Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
 
 </details>
@@ -98,7 +98,7 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 *In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, capture, hidden conflicts, offers of benefit, faked voices, and the rest — so training, control maps, and routing stay consistent. Each label says which rule it protects.*
 
-An [integrity trigger](subcore_03.070_band_accountability.md#integrity-trigger) is a report or sign, stating its basis, that one of the categories below has occurred in or around a covered body. Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+An [integrity trigger](subcore_03.070_band_accountability_2.md#integrity-trigger) is a report or sign, stating its basis, that one of the categories below has occurred in or around a covered body. Every institution uses these categories in its control maps and training under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 **Trigger categories, with the floor each carries:**
 
@@ -158,7 +158,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 
 **Investigation:**
 
-- **Independent seat by default:** The covered body's integrity seat investigates. That seat is outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+- **Independent seat by default:** The covered body's integrity seat investigates. That seat is outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
 - **Integrity Forum:** The matter goes to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns.
 - **Notice to the public:** The investigating seat assigns a **Notification Urgency** (**NU**) category under **CJS-3.110 §6** (*integrity assurance and resilience operations*) and publishes notice through **CI-6.215 §1** (*Controls Declaration*) without waiting for routine attestation.
 

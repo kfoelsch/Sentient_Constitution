@@ -11,7 +11,7 @@ The Constitution uses records to make consequential action traceable, contestabl
 
 1. **What does this record carry?** A claim, a classification, a certification finding, a dispute, a verified account of what happened, or a gated-pathway-specific effect?
 2. **What can it not decide?** A case file is not a Standing Record; a classification is not a certification; an integration record does not rewrite its sources; a record is not a general reputation score.
-3. **Who may touch it?** The Four-Seat Requirement separates initiation, verification or authorization, record custody, and challenge review for a [materially binding act](../subcore_03.070_band_accountability.md#materially-binding-act).
+3. **Who may touch it?** The Four-Seat Requirement separates initiation, verification or authorization, record custody, and challenge review for a [materially binding act](../subcore_03.070_band_accountability_2.md#materially-binding-act).
 4. **How can it be checked and changed?** Official records retain attributable versions, evidence links, correction and challenge routes, and continuity when ordinary systems fail.
 
 *The map shows selected relationships. It is not a universal workflow: not every matter has every record, and arrows identify possible source-grounded links rather than automatic permission or a required sequence.*
@@ -126,7 +126,7 @@ Correction and contest are not afterthoughts. A forum reviewing a Standing Recor
 
 ## The Boundaries Worth Remembering
 
-- **Evidence, logs, and attestations are inputs, not automatically official records or valid determinations** ([Act Record](../subcore_03.070_band_accountability.md#materially-binding-act-record)).
+- **Evidence, logs, and attestations are inputs, not automatically official records or valid determinations** ([Act Record](../subcore_03.070_band_accountability_2.md#materially-binding-act-record)).
 - **An Act Record is an accountability trail, not a substitute for a process-specific record’s independent requirements** ([Chapter Six §9](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)).
 - **A system classification or data-types record is not the full certification file, a Standing Record, or an operator’s self-label** ([System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record)).
 - **A Forum Case Record is not a Standing Record and does not by itself create a standing effect** ([Chapter Sixteen §5](../core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)).

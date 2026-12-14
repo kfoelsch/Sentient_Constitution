@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Six**: the cross-process requirement for functional independence and separation of duties. It follows [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters), which states the System Charter or Institutional Charter that carries the published seat map, and precedes the constitutional process chapters beginning with [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 >
-> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record); independence from the actor and the actor's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); published lane and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
+> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record); independence from the actor and the actor's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); published lane and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
 > - **Constitutional lanes:** [Subcore 6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) (*Constitutional Lanes*), attached to this chapter, states the required lanes the seats are hosted in and how a lane map is assessed.
 > - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*), and [CI-20.205 §6](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
@@ -80,7 +80,7 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
 - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines the terms it uses, including Materially Binding Act.
 - Every later constitutional process must explain how it assigns and uses all four seats. A later chapter may add stronger separation, recusal, custody, panel, or review requirements, and may not narrow this chapter's (**section 10**).
 
-**Chapter scope:** This chapter applies to every [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), as Chapter Three defines it, including:
+**Chapter scope:** This chapter applies to every [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act), as Chapter Three defines it, including:
 
 - a decision;
 - an authorization or certification;
@@ -229,10 +229,10 @@ The dotted arrows inside the seat box show a typical record lifecycle. The arrow
 
 Every materially binding act has four functionally distinct seats. Chapter Three supplies their canonical meanings; this section states the cross-process placement and incompatibility rules:
 
-1. **[Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat)** — requests, proposes, operates, claims, or otherwise begins the act.
-2. **[Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat)** — checks the evidence and authority against the governing standard and verifies, authorizes, declines, or conditions the act.
-3. **[Record Seat](subcore_03.070_band_accountability.md#record-seat)** — enters, amends, holds, preserves, and publishes the [Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) of what the Verify-or-Authorize Seat determined.
-4. **[Contest Seat](subcore_03.070_band_accountability.md#contest-seat)** — receives and reviews a challenge, orders correction or limits where authorized, and routes any issue outside its authority.
+1. **[Initiating Seat](subcore_03.070_band_accountability_2.md#initiating-seat)** — requests, proposes, operates, claims, or otherwise begins the act.
+2. **[Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat)** — checks the evidence and authority against the governing standard and verifies, authorizes, declines, or conditions the act.
+3. **[Record Seat](subcore_03.070_band_accountability_2.md#record-seat)** — enters, amends, holds, preserves, and publishes the [Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) of what the Verify-or-Authorize Seat determined.
+4. **[Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat)** — receives and reviews a challenge, orders correction or limits where authorized, and routes any issue outside its authority.
 
 These seats apply to human and AI stewards alike. If a system carries out an act, signs off on it, and then uses its own log as the proof, it is sitting in the initiating, verifying, and record seats at once. Automating the process doesn't make the verification independent.
 
@@ -261,7 +261,7 @@ Where scope is mixed or classification is uncertain, apply the highest applicabl
 
 - Upstream: [§3](#3-four-seat-constitutional-requirement); [Authority-scaled answerability](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight certification component roles; Chapter Fourteen record custody; Chapter Sixteen forum anti-self-judging.
-- Read with: [Material Control Line](subcore_03.070_band_accountability.md#material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
+- Read with: [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
 </details>
 
 <br>
@@ -270,12 +270,12 @@ Where scope is mixed or classification is uncertain, apply the highest applicabl
 
 Functional independence is judged by actual authority and control, not labels. On the same act:
 
-- the verify-or-authorize seat and contest seat must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line);
+- the verify-or-authorize seat and contest seat must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line);
 - a party whose own interest is determined by the act must not hold the verify-or-authorize or contest seat;
 - a conflicted record holder must pass that official record, with its full audit trail, to the published substitute rather than decide the conflict or abandon custody; and
 - recusal removes authority over the act; it does not transfer the seat to the requester, the requester's reporting line, or whoever is nearest.
 
-Trace the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) for the particular act. Shared infrastructure, administrative support, or appointment history does not alone establish the line, but those arrangements must not defeat independent judgment in practice.
+Trace the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) for the particular act. Shared infrastructure, administrative support, or appointment history does not alone establish the line, but those arrangements must not defeat independent judgment in practice.
 
 Independence is not satisfied by a second signature, a nominal committee, an internal label, or a tool-generated attestation where the supposed check lacks authority, evidence access, freedom from material control, or a real ability to decline and route.
 
@@ -370,7 +370,7 @@ A Class P adopter is outside this chapter ([§1 Purpose, Role, and Scope](#1-pur
 
 An unplaced seat, or a holder who is absent, excluded, captured, or conflicted, is a governance defect to log and correct.
 
-- The seat does not pass automatically to the initiating seat, an interested party, an operator, or a superior in their [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+- The seat does not pass automatically to the initiating seat, an interested party, an operator, or a superior in their [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
 - Until corrected, the act routes to the published substitute or independent path, however urgent the act.
 - <a id="63-general-seat-vacancy-rule"></a>**General seat-vacancy rule:** Every seat that falls vacant or whose holder cannot serve, whatever the cause, is filled, and the Charter Role Map or other published document that names it is updated, within the [Class Repair Window](subcore_03.070_band_accountability.md#class-repair-window) of the System's, Institution's, or adopter's class ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window)), counted from the logged notice of the vacancy, unless a more specific rule below or elsewhere sets its own window.
 - For a certification seat that the Charter Role Map leaves unplaced, the correction must meet the response and resolution windows, counted from the logged notice of the gap, as set out in [Chapter Five §6.7.4 Certification Seats](core_05.000_charters.md#674-certification-seats).
@@ -380,7 +380,7 @@ An unplaced seat, or a holder who is absent, excluded, captured, or conflicted, 
 
 A seat holder may delegate the seat only to a deputy or substitute that the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names. A delegation to anyone else leaves the seat unplaced, and [§6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve) applies. Naming a new deputy or substitute changes the map ([Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders)). A delegation cannot do it.
 
-A delegation keeps the same seat boundary, evidence duties, record, and clock, and the delegate stays subject to the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line). It does not create a new seat, merge seats, or allow a delegate to do what the delegating seat could not do. A delegate who holds a second seat on the same act is a merger, and only the merged-hosting arrangements the map lists under [§7 Proportional Scaling and Merged Hosting](#7-proportional-scaling-and-merged-hosting) allow one.
+A delegation keeps the same seat boundary, evidence duties, record, and clock, and the delegate stays subject to the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line). It does not create a new seat, merge seats, or allow a delegate to do what the delegating seat could not do. A delegate who holds a second seat on the same act is a merger, and only the merged-hosting arrangements the map lists under [§7 Proportional Scaling and Merged Hosting](#7-proportional-scaling-and-merged-hosting) allow one.
 
 A holder may use staff or tools to help with the seat's work, such as gathering evidence, drafting, or running routine checks. That is assistance, not delegation. The holder still makes the seat's decisions, stays answerable for the result, and stays responsible for the seat's independence. If someone else makes a decision or takes a step in the seat's name, that is a delegation and must meet this subsection. Assistance cannot be used to do what the seat itself could not do, including pressuring the holders of other seats to determine the outcome of an act.
 
@@ -439,7 +439,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
 
 **Independence of the group:**
 
-- **Independent of the business:** The holder is [independent](subcore_03.070_band_accountability.md#independence) of the initiating business. It is outside the business's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
+- **Independent of the business:** The holder is [independent](subcore_03.070_band_accountability_2.md#independence) of the initiating business. It is outside the business's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
 - **One map for the group:** The group publishes one [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
 - **Serving one another:** Members may serve one another's seats on different acts. Two members may not check each other's acts as a closed pair, and a rotation may not route an act to a holder inside its initiator's control line.
 - **The group's own acts:** Admitting or removing a member, assigning a seat, and ruling on a member's act are materially binding acts of the group. For these acts the group:
@@ -453,7 +453,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
 - **Admission limits:** A group may refuse or defer an applicant for a reason tied to what the group can serve, so that it is never forced to take on more than it can carry. Such reasons include:
   - **Capacity:** the applicant's expected volume of material acts would use up capacity that existing members rely on. The group may cap the volume it takes from any one member or keep a waiting list;
   - **Fit:** the applicant's kind of acts or class is outside what the group's seat holders are qualified and staffed to serve, such as work that needs more competency redundancy than the group has ([§7.6 Stake, Class, and What Does Not Justify a Merger](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Independence:** the group's holders could not serve the applicant's acts independently, because the applicant is inside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of one of them; and
+  - **Independence:** the group's holders could not serve the applicant's acts independently, because the applicant is inside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of one of them; and
   - **Conduct:** the applicant has broken the group's published terms before, or will not accept them.
 - **How the limits are applied:** Every admission limit:
   - is stated in the group's System Charter or Institutional Charter ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states)), so it is published before it is applied;
@@ -492,7 +492,7 @@ A sentient or small practice of Class L or higher may place its seats with a hos
 <a id="75-informal-and-community-work"></a>
 #### 7.5 Informal and Community Work
 
-Informal, unpaid, mutual-aid, care, repair, teaching, cooperative, and community-stewardship work may use an [independent](subcore_03.070_band_accountability.md#independence) relying body with published authority for the relevant verification. The Constitution does not require such work to build formal offices, staffing, or procedures beyond what its size and means can reasonably support, as long as the verification runs through a genuinely independent and accountable route.
+Informal, unpaid, mutual-aid, care, repair, teaching, cooperative, and community-stewardship work may use an [independent](subcore_03.070_band_accountability_2.md#independence) relying body with published authority for the relevant verification. The Constitution does not require such work to build formal offices, staffing, or procedures beyond what its size and means can reasonably support, as long as the verification runs through a genuinely independent and accountable route.
 
 <a id="76-stake-class-and-what-does-not-justify-a-merger"></a>
 #### 7.6 Stake, Class, and What Does Not Justify a Merger
@@ -557,7 +557,7 @@ None of the following is by itself an emergency:
 - Upstream:
   - [§3](#3-four-seat-constitutional-requirement) through
   - [§8](#8-emergency-and-urgent-action);
-  - [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
+  - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
   - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity).
@@ -569,7 +569,7 @@ None of the following is by itself an emergency:
 
 *In plain terms: every materially binding act has an Act Record showing what happened, who held each seat, what was decided, and where a challenge goes.*
 
-Every materially binding act must have an identifiable [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record) (**Act Record**). The Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records. A separate duplicate document is not required if the existing official record or linked set clearly identifies all required elements, preserves their links and version history, and remains accessible through the authorized official record path.
+Every materially binding act must have an identifiable [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) (**Act Record**). The Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records. A separate duplicate document is not required if the existing official record or linked set clearly identifies all required elements, preserves their links and version history, and remains accessible through the authorized official record path.
 
 The Act Record must identify, at a minimum:
 

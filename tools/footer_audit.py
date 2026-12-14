@@ -34,6 +34,8 @@ CORE_CHAIN = (
     "subcore_03.065_apex_timeliness_leg.md",
     "subcore_03.068_apex_constitutional_performance.md",
     "subcore_03.070_band_accountability.md",
+    "subcore_03.070_band_accountability_2.md",
+    "subcore_03.070_band_accountability_3.md",
     "subcore_03.075_band_continuity.md",
     "subcore_03.075_band_continuity_2.md",
     "subcore_03.075_band_continuity_3.md",

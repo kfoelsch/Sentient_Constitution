@@ -370,7 +370,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 
 | Name | Kind | What it times | Set in |
 |---|---|---|---|
-| **Record span** | span | The stretch of time a Standing Record covers. It is not a deadline and starts no window. | [Standing Record](../subcore_03.070_band_accountability.md#standing-record); [Subcore 8-F §3 System Certification Record](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) |
+| **Record span** | span | The stretch of time a Standing Record covers. It is not a deadline and starts no window. | [Standing Record](../subcore_03.070_band_accountability_3.md#standing-record); [Subcore 8-F §3 System Certification Record](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) |
 | **Retention period** | period | How long data or an official record is kept | [Subcore 4-A §1](../subcore_04.070_data_types.md#1-purpose-role-and-scope) (*Purpose and Scope*) and the adopter's published rule |
 | **Adoption Transition window** | window | The published run-in for a system already operating when an adopting document takes effect | [Article XXXIII-A](../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) |
 | **Early-instantiation window** | window | The early period in which a newly derived sentient is treated as a developing sentient with best-interest stewardship | [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*) |

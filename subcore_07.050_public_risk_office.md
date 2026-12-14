@@ -191,7 +191,7 @@ The office's information comes from three sources:
 
 **The register:** the office keeps a public **Public Risk Register** of the material risks to others it is watching. Each entry states the risk, who would bear it, the body or bodies that carry it, its likelihood, speed, severity, and reversibility, its confidence rung, what has been done about it, and its history. The register is updated as findings change, and an entry is closed with reasons when the risk is answered or found not material.
 
-**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) and may arrive before ordinary review could act. Each warning:
+**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) and may arrive before ordinary review could act. Each warning:
 
 - **States the finding:** the risk, the evidence, its confidence rung, the risks of restricting as well as of acting, and the lightest measure the office knows of that would answer the risk;
 - **Names what carries it:** the systems, Institutions, Operating Parties, and public bodies that carry the risk:

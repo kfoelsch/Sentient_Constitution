@@ -17,8 +17,8 @@
 - [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) · [O](subcore_03.075_band_continuity.md#adoption-transition-record) · [M](subcore_03.075_band_continuity.md#adoption-transition-record-a) · [A](subcore_03.075_band_continuity.md#adoption-transition-record-a) · [C](subcore_03.075_band_continuity.md#adoption-transition-record-c)
 - [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) · [O](subcore_03.075_band_continuity.md#adoption-charter) · [M](subcore_03.075_band_continuity.md#adoption-charter-a) · [A](subcore_03.075_band_continuity.md#adoption-charter-a) · [C](subcore_03.075_band_continuity.md#adoption-charter-c)
 - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
-- [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) · [O](subcore_03.070_band_accountability.md#competency-bar) · [M](subcore_03.070_band_accountability.md#competency-bar-a) · [A](subcore_03.070_band_accountability.md#competency-bar-a) · [C](subcore_03.070_band_accountability.md#competency-bar-c)
-- [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance) · [O](subcore_03.070_band_accountability.md#competency-clearance) · [M](subcore_03.070_band_accountability.md#competency-clearance-a) · [A](subcore_03.070_band_accountability.md#competency-clearance-a) · [C](subcore_03.070_band_accountability.md#competency-clearance-c)
+- [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) · [O](subcore_03.070_band_accountability_3.md#competency-bar) · [M](subcore_03.070_band_accountability_3.md#competency-bar-a) · [A](subcore_03.070_band_accountability_3.md#competency-bar-a) · [C](subcore_03.070_band_accountability_3.md#competency-bar-c)
+- [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) · [O](subcore_03.070_band_accountability_3.md#competency-clearance) · [M](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [A](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [C](subcore_03.070_band_accountability_3.md#competency-clearance-c)
 - [Gate](subcore_03.085_band_oversight.md#gate) · [O](subcore_03.085_band_oversight.md#gate) · [M](subcore_03.085_band_oversight.md#gate-a) · [A](subcore_03.085_band_oversight.md#gate-a) · [C](subcore_03.085_band_oversight.md#gate-c)
 - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) · [O](subcore_03.085_band_oversight.md#gate-criteria) · [M](subcore_03.085_band_oversight.md#gate-criteria-a) · [A](subcore_03.085_band_oversight.md#gate-criteria-a) · [C](subcore_03.085_band_oversight.md#gate-criteria-c)
 
@@ -186,7 +186,7 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
-- Read with: [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) and [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance).
+- Read with: [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) and [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance).
 
 </details>
 
@@ -194,10 +194,10 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 *In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
 
-Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](subcore_03.070_band_accountability.md#competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
+Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
 
 - **Bridging existing qualifications:**
-  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance). Start with the enabling roles:
+  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance). Start with the enabling roles:
     - forum panelists and Chapter Seven office staff;
     - certification assessors and auditors; and
     - operators of survival essentials.

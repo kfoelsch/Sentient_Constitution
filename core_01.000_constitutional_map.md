@@ -217,7 +217,7 @@ This section summarizes the requirements for System Charters, Institutional Char
 
 **[Chapter Six — Functional independence and separation of duties](core_06.000_functional_independence_separation_of_duties.md)**
 
-- **What it owns:** The cross-process requirement that every [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) assign four functions separately:
+- **What it owns:** The cross-process requirement that every [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) assign four functions separately:
   - initiation;
   - verification or authorization;
   - official record custody; and
@@ -225,8 +225,8 @@ This section summarizes the requirements for System Charters, Institutional Char
 
   It also governs:
 
-  - the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability.md#materially-binding-act-record);
-  - independence from the actor's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line);
+  - the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
+  - independence from the actor's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line);
   - published placement and substitutes;
   - proportionate merged hosting and emergency bounds; and
   - attributable handoffs and wrong-seat routing.
@@ -244,7 +244,7 @@ Each **Materially Binding Act** must observe these same-act safeguards:
 - The initiating seat must not verify or authorize its own act.
 - The verify-or-authorize seat must not hold official record custody for the act.
 - The verify-or-authorize seat must not review a challenge to the act.
-- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): four-seat separation map</span></strong></summary>

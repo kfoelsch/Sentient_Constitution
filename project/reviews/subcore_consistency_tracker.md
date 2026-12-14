@@ -19,7 +19,7 @@ Working file, not corpus text. Started 2026-12-11 for the custodian's pre-announ
 **Subcore 3 band-file plan (custodian approved 2026-12-11):** [Subcore 3 band files: readability and consistency plan](https://claude.ai/artifact/69J9A9Qg4nTKfg97k1p4fg). Decisions: split 3-L into 3-L1 to 3-L4, 3-K into 3-K1 to 3-K3, and 3-O into 3-O1 and 3-O2, with numbered sub-letters (3-M and 3-N keep their letters; letters follow the 2026-12-11 re-lettering, move 1532, which moved Constitutional Performance to 3-J); split before the mechanical passes; In scope template labels Covers, Rule, and Not a defense (Excludes dropped, since Out of scope does that job), confirmed on a 3-M pilot and written into CONSISTENCY-CHECK-01 (move 1534). Phases:
 1. Apex files 3-D to 3-I and 3-J: standard check, one file at a time (custodian, 2026-12-11); the shared findings below are applied file by file.
 2. Template pilot: about five 3-M entries; template then written into CONSISTENCY-CHECK-01. Done (moves 1533 and 1534). The custodian then asked for the rest of 3-M on the template before the splits; done in move 1535.
-3. Split 3-L, 3-K, 3-O (one move each; anchors unchanged, file paths rewritten). 3-L split into 3-L1–3-L4 in move 1626; 3-K and 3-O remain.
+3. Split 3-L, 3-K, 3-O (one move each; anchors unchanged, file paths rewritten). 3-L split into 3-L1–3-L4 in move 1626; 3-K split into 3-K1–3-K3 in move 1627; 3-O remains.
 4. Mechanical passes on all band files: Trace grouping and implementation pointers into widgets; measure and failure fields; variant labels; inline lists (each flag from the INLINE-LIST count reviewed, then split into sub-items where the semicolons or links separate real items).
 5. File by file: consistency check and In scope rewrite. Order: 3-M, 3-N, 3-L2, 3-L3, 3-L4, 3-O1, 3-O2, 3-K1, 3-K2, 3-K3, 3-L1.
 6. Close-out: full audit report, tracker done, merge.
@@ -44,7 +44,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 8 | 3-H | [subcore_03.060_apex_participation_leg.md](../../subcore_03.060_apex_participation_leg.md) | Done 2026-12-11 (move 1528; custodian signed off) |  |
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Done 2026-12-11 (move 1529; custodian signed off) |  |
 | 10 | 3-J | [subcore_03.068_apex_constitutional_performance.md](../../subcore_03.068_apex_constitutional_performance.md) | Done 2026-12-11 (moves 1531–1532; custodian signed off; re-lettered from 3-O) |  |
-| 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Not checked | Large: check in cluster chunks |
+| 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Split 2026-12-14 (move 1627; 3-K1–3-K3); not checked | Large: consistency review follows the split and mechanical pass |
 | 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Split 2026-12-14 (move 1626; 3-L1–3-L4); not checked | Large: consistency review follows the split and mechanical pass |
 | 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Not checked | Check in cluster chunks |
 | 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |

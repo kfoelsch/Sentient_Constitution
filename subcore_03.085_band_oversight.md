@@ -568,7 +568,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **In scope:**
     - **Covers:** decisions on whether [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) is constitutionally material, looking at the connected whole rather than isolated pieces, for:
       - a system, including [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); or
-      - an event, incident, or episode, including prospective [Harm](subcore_03.070_band_accountability.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+      - an event, incident, or episode, including prospective [Harm](subcore_03.070_band_accountability_3.md#harm) under [Material Risk](subcore_03.085_band_oversight.md#material-risk).
     - **Rule:** a materiality determination holds only if the classification is written down, [Auditable](subcore_03.085_band_oversight.md#auditability), and tied to effects that actually matter constitutionally.
   - **Out of scope:** this entry does not govern:
     - whether something crosses the [Material](subcore_03.085_band_oversight.md#material) threshold at all, which that entry decides (trivia, cosmetic details, or paperwork that changes no duty scaled to stake); or
@@ -578,7 +578,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
     - **use it here to ask:** under [material stake](core_00.000_preamble.md#material-stake), whether effects are big enough to change which duties apply, looking at the connected whole for the system or event at issue, covering:
       - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-      - [Material Risk](subcore_03.085_band_oversight.md#material-risk), including prospective [Harm](subcore_03.070_band_accountability.md#harm); and
+      - [Material Risk](subcore_03.085_band_oversight.md#material-risk), including prospective [Harm](subcore_03.070_band_accountability_3.md#harm); and
       - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), when system-wide effects are in play.
 
     **Primary assessment:**
@@ -633,7 +633,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **the question:** in each main area of life, when does an act, or an Operating Party's ongoing activity, matter enough that a duty applies at all?
   - **two jobs from one list:** it tests whether an act is material, and whether an Operating Party needs a System Charter or Institutional Charter.
 - Downstream:
-  - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act) (the test of whether its effect is material);
+  - [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act) (the test of whether its effect is material);
   - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3);
   - [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1); and
   - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): keeping Class P, and the move from Class P to Class L.
@@ -643,12 +643,12 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
   - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
   - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint),
-  - [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act),
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
+  - [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act),
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line),
   - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Harm](subcore_03.070_band_accountability.md#harm),
-  - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
+  - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm),
   - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 
@@ -662,7 +662,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** the two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
-      - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
+      - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
         - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
         - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
         - The authority question is about acts. Most of the others are mostly about ongoing conduct.
@@ -697,7 +697,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - Not material: sharing something others can easily get elsewhere.
         - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
       - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
-        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are:
+        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are:
           - the care of dependents;
           - products and services that can injure;
           - hazardous materials and vehicles;
@@ -707,7 +707,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
       - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
         - Material when either:
-          - the Operating Party takes an official act that others must follow or may rely on as settled, and that affects their access to survival essentials, education, safety, livelihood, rights, or standing. Such an act is then a [Materially Binding Act](subcore_03.070_band_accountability.md#materially-binding-act), which takes its materiality from this list and does not feed back into it; or
+          - the Operating Party takes an official act that others must follow or may rely on as settled, and that affects their access to survival essentials, education, safety, livelihood, rights, or standing. Such an act is then a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act), which takes its materiality from this list and does not feed back into it; or
           - it excludes, disciplines, or removes a member in a way that materially affects any of those.
         - Not material:
           - giving aid, goods, labor, or services that no one has to accept and that block no one's access;
@@ -721,7 +721,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - <a id="domain-specific-materiality-custody"></a>**Custody.** *Does the Operating Party hold things that matter to others, who depend on it to keep them safe?*
         - Material when any of these is true:
           - the Operating Party holds funds, assets, credentials, keys, or records and data about other sentients, beyond what its members put in for its own work, and others depend on it to keep them safe, accurate, or available. Personal or sensitive data about non-members counts;
-          - it holds [Standing Records](subcore_03.070_band_accountability.md#standing-record); or
+          - it holds [Standing Records](subcore_03.070_band_accountability_3.md#standing-record); or
           - it serves as a forum, certifier, or record office.
         - Not material: a members' kitty spent on the group's own materials, and a contact list kept with members' knowledge for the group's own notices.
         - Owners: **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVIII** (*Audit, Transparency, and Independent Verification*), and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
@@ -781,7 +781,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - the same sentients, office, or Operating Party can direct or override what each does (what it provides, to whom, on what terms, or whether it continues); or
         - they run the same activity as parts of one service.
 
-        This borrows the idea of common practical control from a [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), but it is its own test, applied to the activity of Operating Parties and not to the independence of seats in one act.
+        This borrows the idea of common practical control from a [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), but it is its own test, applied to the activity of Operating Parties and not to the independence of seats in one act.
 
         These do not make Operating Parties one operation:
         - funding alone;
@@ -796,7 +796,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
       Splitting an Operating Party into pieces to stay below a line is a boundary game under [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint).
     - **Lower the line for the vulnerable:** Each line sits lower where those affected are developing, dependent, or unable to protect themselves or to leave.
-    - **Lower the line for harm that cannot be undone:** Where an effect cannot be undone ([Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm)), a believable route to the harm is enough. It does not have to be likely.
+    - **Lower the line for harm that cannot be undone:** Where an effect cannot be undone ([Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm)), a believable route to the harm is enough. It does not have to be likely.
     - **Ordinary community activity is the expected case, and the Operating Party shows it:** Giving, making, teaching, caring, hosting, and sharing are expected to fall below every line unless a domain's own test is met.
       - An Operating Party that claims to be below every line carries the burden of showing it, as any claimant does ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)).
       - For ordinary community activity, the short written statement in the primary assessment is that showing.
@@ -897,8 +897,8 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party),
   - [System](subcore_03.075_band_continuity_3.md#system),
   - [Institution](subcore_03.075_band_continuity_3.md#institution),
-  - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
-  - [Governance](subcore_03.070_band_accountability.md#governance), and
+  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line),
+  - [Governance](subcore_03.070_band_accountability_2.md#governance), and
   - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint).
 - Distinguish:
   - **who it is:** an Operating Party is whoever the nine questions of Domain-Specific Materiality are put to, before it is known whether it is a System, an Institution, or a smaller group;
@@ -933,7 +933,7 @@ Implication can exist without misalignment. Misalignment always implies material
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
     2. Operating Parties run from one center of power are counted as one operation under Domain-Specific Materiality; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability.md#governance) and [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+  - **Secondary measure:** [Governance](subcore_03.070_band_accountability_2.md#governance) and [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
     - **use them here to ask:** who actually directs the party.
 
     **Secondary assessment:** alongside the primary assessment, identify any actor that directs the activity without being named as the party, and judge the party by where authority actually sits.
@@ -1010,7 +1010,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (material impact in the tradeoff index).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - [Harm](subcore_03.070_band_accountability.md#harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
   - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
@@ -1026,7 +1026,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 - **What it is**
   - **In scope:**
-    - **Covers:** effects that count for [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and constitutional evaluation, measured by:
+    - **Covers:** effects that count for [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and constitutional evaluation, measured by:
       - how far they reach;
       - how large they are; and
       - how severe they are.
@@ -1043,7 +1043,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - delayed effects;
     - cumulative effects; and
     - consequences across systems.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
     - **use them here to ask:** whether looking only at pieces understates the effects.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and spread across systems that would change the material classification.
@@ -1069,8 +1069,8 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (tail risks, existential risk posture);
   - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (**Risk**, **Irreversible Harm**, **Existential Risk** index).
 - Read with:
-  - [Harm](subcore_03.070_band_accountability.md#harm),
-  - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm),
+  - [Harm](subcore_03.070_band_accountability_3.md#harm),
+  - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm),
   - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
@@ -1083,13 +1083,13 @@ Implication can exist without misalignment. Misalignment always implies material
 
 - **What it is**
   - **In scope:**
-    - **Covers:** prospective [Harm](subcore_03.070_band_accountability.md#harm), measured by:
+    - **Covers:** prospective [Harm](subcore_03.070_band_accountability_3.md#harm), measured by:
       - how likely it is;
       - how fast it can arrive; and
       - how hard it is to undo.
   - **Out of scope:** this entry does not govern:
     - speculative worry without a plausible path to harm; or
-    - [Harm](subcore_03.070_band_accountability.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
+    - [Harm](subcore_03.070_band_accountability_3.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
 <a id="material-risk-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the likelihood and irreversibility of harm that Materiality classifies.
@@ -1097,18 +1097,18 @@ Implication can exist without misalignment. Misalignment always implies material
     **Primary assessment:** looking at the whole system, include:
     - expected outcomes;
     - rare but severe (tail) outcomes;
-    - how fast [Harm](subcore_03.070_band_accountability.md#harm) can arrive; and
+    - how fast [Harm](subcore_03.070_band_accountability_3.md#harm) can arrive; and
     - how irreversible that harm can be.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
     - **use them here to ask:** whether tail or systemic paths to harm were ignored.
 
-    **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) that would change the material-risk classification.
+    **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) that would change the material-risk classification.
 <a id="material-risk-c"></a>
 - **What must hold**
   - **Primary failure:**
     - harm that has already happened, labeled as only future risk; or
     - material risk that is not addressed and constrained under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
-  - **Secondary failure:** leaving out tail or irreversible paths to harm while [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
+  - **Secondary failure:** leaving out tail or irreversible paths to harm while [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) remains plausible.
 
 ---
 
@@ -1123,7 +1123,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
   - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm),
+  - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm),
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
@@ -1145,8 +1145,8 @@ Implication can exist without misalignment. Misalignment always implies material
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the cautious default for when materiality cannot be ruled out.
 
-    **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) remains plausible.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
+    **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) remains plausible.
+  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
     - **use them here to ask:** whether the uncertainty calls for a cautious classification.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) that would call for a cautious default classification.
@@ -1156,7 +1156,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - waiting for certainty before classifying;
     - choosing an optimistic low classification; or
     - failing to default to a cautious classification where [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) requires it.
-  - **Secondary failure:** optimism, or an informal low classification, where [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) calls for caution.
+  - **Secondary failure:** optimism, or an informal low classification, where [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) calls for caution.
 
 ---
 
@@ -2114,10 +2114,10 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 - **What it is**
   - **In scope:**
-    - **Covers:** publication through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability.md#harm), or shape how sentients coordinate.
+    - **Covers:** publication through channels that can broadly affect the shared information environment ([Info-Sphere](subcore_03.090_band_participation.md#info-sphere)), cause [Harm](subcore_03.070_band_accountability_3.md#harm), or shape how sentients coordinate.
     - **Rule:**
       - **even true publication is limited** where its primary or [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) effect is to enable:
-        - targeted [Harm](subcore_03.070_band_accountability.md#harm);
+        - targeted [Harm](subcore_03.070_band_accountability_3.md#harm);
         - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
         - harmful coordination at large scale;
         - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure); or
