@@ -495,10 +495,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **Joint invocation:** where emergency frameworks, constitutional or stakeholder emergency routing, or pre-deliberation binding action is material.
 - **Triggers:** invocation requires:
-  - imminent or manifest grave harm;
-  - systemic failure;
-  - comparable exigent conditions; or
-  - external events qualifying under [Force Majeure](subcore_03.070_band_accountability.md#force-majeure).
+  - **Grave conditions:** imminent or manifest grave harm or systemic failure; or
+  - **Other qualifying events:** comparable exigent conditions or external events qualifying under [Force Majeure](subcore_03.070_band_accountability.md#force-majeure).
 - **Scope:** where joint invocation is met, temporary deviation from ordinary rules during exigent conditions.
 - **Invocation discipline:** every emergency measure must be:
   - time-limited;
@@ -507,11 +505,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - reversible or restorable where feasible under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 - **Owner floor:** implements [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 - **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*):
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability) and audit;
-  - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice); or
-  - the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
+  - **Safety and review:**
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); and
+    - [Contestability](subcore_03.070_band_accountability.md#contestability) and audit.
+  - **Authorization:**
+    - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice); and
+    - the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer).
 
 **Topic group members.** This group comprises:
 - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency) — the cluster head governing all emergency frameworks;
@@ -548,14 +548,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Cluster head for temporary deviation from ordinary operating or governance rules in response to grave exigent conditions, covering:
-    - triggers — imminent or manifest grave harm, systemic failure, comparable exigent conditions, or external events qualifying under [Force Majeure](subcore_03.070_band_accountability.md#force-majeure);
-    - layers — use [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself, and [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) where the emergency affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain; and
-    - discipline —
-      - time-limited;
-      - documented;
-      - subject to [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); and
-      - reversible where feasible under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **In scope:**
+    - **Covers:** Temporary deviation from ordinary operating or governance rules in response to grave exigent conditions.
+    - **Triggers:**
+      - imminent or manifest grave harm or systemic failure; or
+      - comparable exigent conditions or external events qualifying under [Force Majeure](subcore_03.070_band_accountability.md#force-majeure).
+    - **Layers:**
+      - use [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
+      - use [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
+    - **Rule:** Under [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), each measure must:
+      - carry a default expiry, a predefined independent review cadence, and explicit restoration and rollback conditions; and
+      - obtain documented reauthorization to continue beyond default expiry or the restore-challenge window, showing continuing necessity, proportionality, and absence of a less-restrictive feasible alternative.
+    - **Not a defense:** an emergency label does not displace the listed Safety, Truth, contestability, audit, or constitutional-authorization floors.
+    - **Invocation discipline:** measures must be time-limited, documented, subject to [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) and independent review, and reversible or restorable where feasible under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
   - **Depends on:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality) — constitutive bounds under **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
     - be necessary under Safety and Truth; and
     - satisfy ongoing necessity and proportionality discipline.
