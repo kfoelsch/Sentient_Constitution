@@ -24,6 +24,7 @@
 <br>
 
 Core home: 24
+
 This file is the joint-structure implementation home for **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*), **CJS-24.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*), and **CJS-24.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*).
 
 *In plain terms: these sections are for editors and auditors. They say how to split a topic across files without writing two competing rulebooks, and how to keep **CJS** as a connector where another file owns the topic, while leaving CJS-owned rules with CJS.*

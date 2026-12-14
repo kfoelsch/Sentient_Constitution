@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1669
+# Archived doc_architecture move history: moves 1527–1670
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -348,3 +348,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and sixty-eighth move (CJS-3.130 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.130](../corpus_joint_structure/cjs_03.130_continuity_operations.md) (*Continuity Leg Operations*) was compared with Chapters Two and Twenty-Four, Articles XXIII-E to XXIII-G and XXIV, Subcore 4-A, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 7 items: six Trace blocks regrouped; and the Innovation-reward duration entry no longer restates the exclusivity terms of Articles XXIII-E to XXIII-G, which it had softened to "should" for functional works. It now points to those Articles.
 
 **One thousand six hundred and sixty-ninth move (CJS-3.135 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.135](../corpus_joint_structure/cjs_03.135_integrative_operations.md) (*Integrative Operations*) was compared with Chapters Seventeen and Twenty-Four and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: two Trace blocks regrouped.
+
+**One thousand six hundred and seventieth move (CJS-3.140 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.140](../corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) (*oDef Parse Mechanics*) was compared with Chapters Two, Three, and Twenty-Four, Subcores 3-A and 3-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: the Trace of each of §13 and §14 no longer lists its own section under Read with.

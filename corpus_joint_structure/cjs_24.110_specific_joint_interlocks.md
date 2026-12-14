@@ -60,6 +60,7 @@
 <br>
 
 Core home: 24
+
 This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*), and **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
 
 *In plain terms: this is the joint-structure adopted implementation text in [Corpus](../subcore_03.080_band_integrative.md#corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Twenty](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*

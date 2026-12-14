@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1669:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1669_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1669_ARCHIVED_2026-12-14.md) (base commit `5f1f2ef`). Entries retain their original wording.
-
-**One thousand six hundred and seventieth move (CJS-3.140 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.140](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) (*oDef Parse Mechanics*) was compared with Chapters Two, Three, and Twenty-Four, Subcores 3-A and 3-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: the Trace of each of §13 and §14 no longer lists its own section under Read with.
+**Historical moves 1527–1670:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1670_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1670_ARCHIVED_2026-12-14.md) (base commit `a39798e`). Entries retain their original wording.
 
 **One thousand six hundred and seventy-first move (CJS-6.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-6.105](corpus_joint_structure/cjs_06.105_support_hosting_classification.md) (*Support, Hosting, and Classification*) was compared with Chapters Six and Sixteen, Subcore 3, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: a self-reference removed from the §9 Trace; a bare §6 link given its chapter; and Adjudication and Dispute Resolution and Material Control Line linked to their definitions.
 
@@ -1752,5 +1750,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and eighteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-8.210 checked: 6 cleanup items. The file-level Read with list drops five self-references and gains Subcore 6-A §3. The composition cites in §3.2 now point straight to [Subcore 6-A §3 Composition of Delegated Binding Bodies](subcore_06.010_constitutional_lanes.md#3-composition-of-delegated-binding-bodies) and its §3.2, where the rules have lived since move 1675, instead of to CJS-24.110 §1 and §1.1, which now only point there. No rule changes.
 
 **One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
+
+**One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.
 
 **Next file:** [README.md](README.md)
