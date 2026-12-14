@@ -134,8 +134,8 @@ Every later check (certification, standing, forum review) asks whether a system 
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-16.415 §7** (*Institutional and Local Registrars*);
   - **CI-8.210** (*Classification-linked institutional obligations*);
-  - [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-K);
-  - [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-K);
+  - [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3);
+  - [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3);
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 </details>
 
@@ -447,7 +447,7 @@ The fifth limit works on one act of an Institution, exercising new material auth
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-K); [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-K).
+- Upstream: [§3](#3-when-system-and-institutional-charters-are-required); [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3); [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3).
 - Downstream:
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
   - [§9](#9-amendment-review-and-scope-misalignment);
