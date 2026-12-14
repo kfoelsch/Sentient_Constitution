@@ -716,6 +716,15 @@
       "why": "Subcore files have no Core home of their own; each institution's published lane map, its authority custody and delegation controls, and the seat catalog are carried out in the institutions implementation files."
     },
     {
+      "file": "subcore_06.010_constitutional_lanes.md",
+      "heading": "3. Composition of Delegated Binding Bodies",
+      "owners": [
+        "CJS-24.110",
+        "CI-8.210"
+      ],
+      "why": "Subcore files have no Core home of their own; routing of the composition rule to institutions and forums, and institutional attachment detail, are carried out in the joint-structure interlocks file and the institutions classification file."
+    },
+    {
       "file": "subcore_07.090_public_disclosure_office.md",
       "heading": "7. Major Influencers",
       "owners": [

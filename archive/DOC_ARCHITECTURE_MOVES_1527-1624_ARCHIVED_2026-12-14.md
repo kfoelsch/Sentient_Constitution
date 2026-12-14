@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1623
+# Archived doc_architecture move history: moves 1527–1624
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -258,3 +258,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and twenty-second move (Subcore 20-D consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-D](../subcore_20.040_sortition_integrity.md#subcore-20-d-sortition-integrity) (*Sortition Integrity*) was compared with Chapters Seven and Twenty, Article XVI-A, Subcores 7-A and 20-E, and the Institutions Corpus. No change of meaning. Cleanup, 11 items: 4 long lists grouped, Trace blocks added to all six sections, and the section 1 plain-terms line moved to the top.
 
 **One thousand six hundred and twenty-third move (Subcore 20-E consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-E](../subcore_20.050_role_holders_interpretive_bodies.md#subcore-20-e-role-holders-and-interpretive-bodies) (*Role Holders and Interpretive Bodies*) was compared with Chapters Seven, Eleven, Seventeen, and Twenty, Articles XV-D, XVI-B, and XXXI, and the Institutions and Joint Structure Corpora. No change of meaning. Cleanup, 10 items: 1 long list grouped, Trace blocks added to all four sections, the section 1 plain-terms line moved to the top, the section 4 lead sentence reworded in plain words, "corrective/removal" spelled out, and two implementation pointers linked.
+
+**One thousand six hundred and twenty-fourth move (Subcore 20-F consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-F](../subcore_20.060_binding_collective_choice.md#subcore-20-f-binding-collective-choice) (*Binding Collective Choice*) was compared with Chapters Two, Five, Seventeen, Twenty, Twenty-One, Twenty-Two, and Twenty-Three, Articles X-B and XIV-A, Subcore 7-A, Chapter Three, and the Institutions Corpus. No change of meaning. Cleanup, 14 items: 1 long list grouped, Trace blocks added to all six sections, the section 1 plain-terms line moved to the top, a Chapter Two link relabelled to the Constitutional Collision Record it points to, three later-chapter names linked, and the two downstream implementation pointers linked.

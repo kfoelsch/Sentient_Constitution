@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 6-A is the constitutional owner of the **constitutional lanes**: the required functional separations every institution must publish, and how a lane map is assessed. Chapter Six states the four-seat requirement for each materially binding act; this file states the lanes those seats are hosted in.
+Subcore 6-A is the constitutional owner of the **constitutional lanes**: the required functional separations every institution must publish, how a lane map is assessed, how Class A and Class B lanes are staffed, and how delegated binding bodies are composed. Chapter Six states the four-seat requirement for each materially binding act; this file states the lanes those seats are hosted in.
 
 ---
 
@@ -85,6 +85,16 @@ A lane fails if it is undefined, merged, or staffed in a way that defeats requir
   - **checking and hearing the challenge:** the verify-or-authorize seat also holds the contest seat; or
   - **checking itself:** the operator of a system, or the governing authority of an institution, verifies or authorizes an act about that system or institution.
 
+#### 1.6 Staffing a Lane (Class A and Class B)
+
+For a system of **Class A** or **Class B** under [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) (*System Classification*), each institution that hosts a constitutional lane with materially binding duties for it must have:
+
+- at least **three sentients** assigned to the lane;
+- documented competency and succession coverage for the lane; and
+- no single sentient who is the only qualified actor for the lane's materially binding duties.
+
+Staffing must be real, not just numerical: responsibility may not be spread so thin that nobody is competent, or knowledge held so tightly that the lane becomes fragile, captured, or unable to replace itself. Under [Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence), an alternate counts only if it would not fail for the same reason as the holder it covers, and succession and handoffs must be exercised, with gaps recorded and corrected. A second copy of an AI system with the same flaw is not coverage. Cross-training never lets a sentient check its own earlier work, bypass a competency bar, or reach evidence beyond its lawful access.
+
 ### 2. Why Institutions Keep Separate Lanes
 
 <details>
@@ -116,6 +126,60 @@ Chapter Six keeps the four seats apart on each single act. The lanes do the same
   - Chapter Five [§6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody);
   - Chapter Six [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); and
   - Chapter Six [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting).
+
+### 3. Composition of Delegated Binding Bodies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action).
+- Read with: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Specific Joint Interlocks and Shared Abstractions](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-specific-joint-interlocks-and-shared-abstractions)
+- [Classification-Linked Institutional Obligations](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)
+
+</details>
+<br>
+
+*In plain terms: a group that makes binding decisions cannot be all long-serving insiders or all newcomers. It must mix stable "home" members with rotating members, and home members must usually be the minority when the group decides together.*
+
+#### 3.1 Who This Covers
+
+This section covers:
+
+- **delegated binding bodies:** committees, divisions, and similar bodies below a parent institution that make binding decisions, within the applicability set by **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*); and
+- **forum chambers and panels:** chambers, divisions, and designated panels of a forum, under the institutional design minimum in **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
+
+#### 3.2 The Hybrid Mix
+
+Every covered body must use a **hybrid design** that includes both:
+
+- **home-based authority:** members who serve long enough to keep continuity and institutional memory; and
+- **rotating authority:** members who rotate in to bring broader perspective, case-specific expertise, and limits on insider control.
+
+- **When a group decides together:** home-based members must be a **minority** of the deciding group, unless the rules use an equivalent published alternative across stages, such as staged roles, mandatory review, or a second review step before the decision binds.
+- **Alternative designs:** a different balance or staged design must keep both home-based and rotating authority across the ordinary decision workflow. It never authorizes ordinary binding decisions by an entirely home-based or entirely rotating workflow.
+- **When one member may decide alone:** if the rules lawfully allow a single member or sole officer to decide, the workflow leading to that decision must still include both continuity and rotation.
+- **Publication:** the rules must publish a bounded formula for rotating service that members can understand before they serve, with no undefined discretion over its length, and the term, renewal, or stagger rules for home-based members. Those lengths are never changed in secret.
+
+#### 3.3 Emergencies
+
+An entirely home-based or entirely rotating workflow fails this section for ordinary binding decisions. A temporary departure is permitted only to the extent the owner's continuity rules authorize it and consistent with [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency), [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden), and [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action).
+
+- A published plan alone does not establish an emergency or authorize a departure.
+- The emergency predicate, necessity, proportionality, default expiry, independent review, continuation burden, notice and challenge restoration, and restoration or rollback requirements must all be met.
+- A staffing shortage, deadline, release target, or reputational concern is not by itself an emergency.
+- Emergency action keeps seat ownership and class-scaled separation, including the ban on merging the four seats for Class A. No actor may verify its own continuation, hold a conflicted record, or hear the challenge to its own act.
+- The return to the ordinary hybrid workflow is documented and carried out when the emergency conditions clear or lawful continuation fails.
+
+#### 3.4 When Institution and Forum Rules Both Apply
+
+Where institution and forum rules both speak to the same body, the clearly adopted rule with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs.
 
 ---
 
