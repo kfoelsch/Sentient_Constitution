@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:39:36+00:00",
+  "generated_at": "2026-12-14T15:44:40+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3623,18 +3623,18 @@
       ]
     },
     "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 497,
+      "total_lines": 506,
       "sections": [
-        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":497,"anchor":null},
+        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":506,"anchor":null},
         {"header":"CI-20.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":89,"line_end":108,"anchor":null},
         {"header":"CI-20.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":109,"line_end":114,"anchor":null},
         {"header":"CI-20.205 §3: Periodic Performance and Capability Review","level":2,"line_start":115,"line_end":132,"anchor":null},
         {"header":"CI-20.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":133,"line_end":138,"anchor":null},
         {"header":"CI-20.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":139,"line_end":185,"anchor":null},
-        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":321,"anchor":null},
-        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":322,"line_end":421,"anchor":"#ci-46-seat-advisory"},
-        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":422,"line_end":465,"anchor":null},
-        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":466,"line_end":497,"anchor":null}
+        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":330,"anchor":null},
+        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":331,"line_end":430,"anchor":"#ci-46-seat-advisory"},
+        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":431,"line_end":474,"anchor":null},
+        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":475,"line_end":506,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
