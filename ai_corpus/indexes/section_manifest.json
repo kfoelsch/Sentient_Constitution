@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:39:05+00:00",
+  "generated_at": "2026-12-14T12:42:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2948,12 +2948,12 @@
       ]
     },
     "corpus_joint_structure/cjs_03.135_integrative_operations.md": {
-      "total_lines": 409,
+      "total_lines": 414,
       "sections": [
-        {"header":"CJS-3.135: Integrative Cross-Leg Operations (oDef.22–oDef.23)","level":1,"line_start":1,"line_end":409,"anchor":null},
+        {"header":"CJS-3.135: Integrative Cross-Leg Operations (oDef.22–oDef.23)","level":1,"line_start":1,"line_end":414,"anchor":null},
         {"header":"Purpose and Role","level":2,"line_start":31,"line_end":44,"anchor":null},
-        {"header":"CJS-3.135 §22 Integrative: Constrained-Secrecy and Protected-Investigation Terms","level":2,"line_start":45,"line_end":192,"anchor":null},
-        {"header":"CJS-3.135 §23 Integrative: Intervention and Override Integrity Terms","level":2,"line_start":193,"line_end":409,"anchor":"#no-permanent-secrecy-and-anti-normalization-discipline-c"}
+        {"header":"CJS-3.135 §22 Integrative: Constrained-Secrecy and Protected-Investigation Terms","level":2,"line_start":45,"line_end":194,"anchor":null},
+        {"header":"CJS-3.135 §23 Integrative: Intervention and Override Integrity Terms","level":2,"line_start":195,"line_end":414,"anchor":"#no-permanent-secrecy-and-anti-normalization-discipline-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md": {

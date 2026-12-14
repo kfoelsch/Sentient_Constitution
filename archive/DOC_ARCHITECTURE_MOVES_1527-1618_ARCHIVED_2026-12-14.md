@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1617
+# Archived doc_architecture move history: moves 1527–1618
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -246,3 +246,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and sixteenth move (Subcore 19-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-B](../subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (*Special Enforcement Procedure*) was compared with Chapters Thirteen, Nineteen, and Twenty-Two, Article XXIX, Subcore 19-A, and the Institutions Corpus. No change of meaning. Cleanup, 14 items: 5 long lists grouped, Trace blocks added to all five sections, the file anchor corrected from 20-A to 19-B, the placement note now says Subcore 19-A keeps the one-line guarantees, and the Chapter Twenty-Two link names its anchor.
 
 **One thousand six hundred and seventeenth move (Subcore 19-C consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-C](../subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*) was compared with Chapters Twelve, Thirteen, Seventeen, and Nineteen, Articles VIII, X-A, XXVIII-H, and XXIX-B, Subcores 4-A, 19-A, and 19-D, and the Institutions Corpus. No change of meaning. Cleanup, 10 items: the placement note gains Upstream and Downstream lines, 3 uses of "this subcore" changed to "this file", 1 long list grouped, and Trace blocks added to all five sections.
+
+**One thousand six hundred and eighteenth move (Subcore 19-D consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*) was compared with Chapters Thirteen, Seventeen, and Nineteen, Articles III-A, VII-A, XXVIII-H, and XXIX-B, Subcores 4-A, 19-A, and 19-C, and the Institutions Corpus. No change of meaning. Cleanup, 6 items: the placement note gains Upstream and Downstream lines, and Trace blocks added to all five sections.
