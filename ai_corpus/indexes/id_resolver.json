@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-14T12:42:31+00:00",
+  "generated_at": "2026-12-14T12:54:28+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -369,7 +369,7 @@
     "CJS-24.105": {"file":"corpus_joint_structure/cjs_24.105_drafting_contracts.md","anchor":"#cjs-24105-drafting-contracts-and-owner-to-cjs-seam","heading":"CJS-24.105: Drafting Contracts and Owner-to-CJS Seam","line":1,"kind":"family"},
     "CJS-24.105 §7": {"file":"corpus_joint_structure/cjs_24.105_drafting_contracts.md","anchor":"#cjs-24105-7-intentional-overlap-non-duplication-discipline","heading":"CJS-24.105 §7: Intentional Overlap (Non-Duplication Discipline)","line":39,"kind":"section"},
     "CJS-24.105 §8": {"file":"corpus_joint_structure/cjs_24.105_drafting_contracts.md","anchor":"#cjs-24105-8-two-layer-definition-contract-binding-abstraction-owner-detail","heading":"CJS-24.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail)","line":59,"kind":"section"},
-    "CJS-24.105 §8.1": {"file":"corpus_joint_structure/cjs_24.105_drafting_contracts.md","anchor":"#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam","heading":"CJS-24.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","line":99,"kind":"section"},
+    "CJS-24.105 §8.1": {"file":"corpus_joint_structure/cjs_24.105_drafting_contracts.md","anchor":"#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam","heading":"CJS-24.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","line":98,"kind":"section"},
     "CJS-24.110": {"file":"corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md","anchor":"#cjs-24110-specific-joint-interlocks-and-shared-abstractions","heading":"CJS-24.110: Specific Joint Interlocks and Shared Abstractions","line":1,"kind":"family"},
     "CJS-24.110 §1": {"file":"corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md","anchor":"#cjs-24110-1-hybrid-delegated-authority-delegated-binding-bodies","heading":"CJS-24.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)","line":93,"kind":"section"},
     "CJS-24.110 §1.1": {"file":"corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md","anchor":"#cjs-24110-11-composition-minimum","heading":"CJS-24.110 §1.1 Composition Minimum","line":119,"kind":"section"},

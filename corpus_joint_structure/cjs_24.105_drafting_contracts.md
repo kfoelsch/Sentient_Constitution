@@ -41,7 +41,7 @@ Average readers can skip this file unless a citation sends them here. How to ent
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*); [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
+- Read with: [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
 </details>
 
 <br>
@@ -62,7 +62,6 @@ Domain-layer overlap discipline: apply [Institutions Overlap Discipline](../corp
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-24.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
   - **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*);
   - **CJS-24.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*);
@@ -87,7 +86,7 @@ When CJS text seems to conflict with a **primary owner** section, apply **CJS-24
 
 When that boundary does not resolve the conflict, use this order:
 
-1. The Sentient Constitution and core definitions, including **Chapter Twenty-Four**.
+1. The Sentient Constitution, core and subcore, including the Chapter Three definitions and **Chapter Twenty-Four**.
 2. The canonical owner meaning in **CJS**, **CS**, **CI**, or **CF**, as routed by **CJS-0.105 §1** (*Cross-File Routing*) and the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 3. The **Layer 1** CJS abstraction stated in this section.
 4. Local shorthand, examples, summaries, or other drafting convenience text, as described in **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*).
@@ -107,7 +106,6 @@ Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../cor
   - [CJS-24.105 §7](#cjs-24105-7-intentional-overlap-non-duplication-discipline) (*Intentional Overlap (Non-Duplication Discipline)*);
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
 - Read with:
-  - **CJS-24.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*);
   - **CJS-0.110 §1** (*Section Identifiers and Article References*);
   - **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*);
   - **CJS-24.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:42:28+00:00",
+  "generated_at": "2026-12-14T12:54:24+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3034,13 +3034,13 @@
       ]
     },
     "corpus_joint_structure/cjs_24.105_drafting_contracts.md": {
-      "total_lines": 135,
+      "total_lines": 133,
       "sections": [
-        {"header":"CJS-24.105: Drafting Contracts and Owner-to-CJS Seam","level":1,"line_start":1,"line_end":135,"anchor":null},
+        {"header":"CJS-24.105: Drafting Contracts and Owner-to-CJS Seam","level":1,"line_start":1,"line_end":133,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":38,"anchor":null},
         {"header":"CJS-24.105 §7: Intentional Overlap (Non-Duplication Discipline)","level":2,"line_start":39,"line_end":58,"anchor":null},
-        {"header":"CJS-24.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail)","level":2,"line_start":59,"line_end":135,"anchor":null},
-        {"header":"CJS-24.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","level":3,"line_start":99,"line_end":135,"anchor":null}
+        {"header":"CJS-24.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail)","level":2,"line_start":59,"line_end":133,"anchor":null},
+        {"header":"CJS-24.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","level":3,"line_start":98,"line_end":133,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md": {
