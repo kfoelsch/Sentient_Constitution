@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T03:54:36+00:00",
+  "generated_at": "2026-12-14T03:59:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1878,20 +1878,20 @@
       ]
     },
     "subcore_07.140_public_compensation_office.md": {
-      "total_lines": 180,
+      "total_lines": 275,
       "sections": [
-        {"header":"SUBCORE 7-N: PUBLIC COMPENSATION OFFICE","level":1,"line_start":2,"line_end":180,"anchor":"#subcore-7-n-public-compensation-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":47,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Compensation Office Exists","level":3,"line_start":48,"line_end":66,"anchor":"#2-why-the-public-compensation-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":67,"line_end":77,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Public Pay Schedule","level":3,"line_start":78,"line_end":94,"anchor":"#4-public-pay-schedule"},
-        {"header":"5. Outcome Rewards","level":3,"line_start":95,"line_end":129,"anchor":"#5-outcome-rewards"},
-        {"header":"5.1 Designing Outcome Rewards","level":4,"line_start":100,"line_end":118,"anchor":"#51-designing-outcome-rewards"},
-        {"header":"5.2 Keeping Measures Honest","level":4,"line_start":119,"line_end":129,"anchor":"#52-keeping-measures-honest"},
-        {"header":"6. Deferred Rewards","level":3,"line_start":130,"line_end":141,"anchor":"#6-deferred-rewards"},
-        {"header":"7. Limits on Its Power","level":3,"line_start":142,"line_end":153,"anchor":"#7-limits-on-its-power"},
-        {"header":"8. Working with Other Bodies","level":3,"line_start":154,"line_end":165,"anchor":"#8-working-with-other-bodies"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":166,"line_end":180,"anchor":"#9-records-audit-and-challenge"}
+        {"header":"SUBCORE 7-N: PUBLIC COMPENSATION OFFICE","level":1,"line_start":2,"line_end":275,"anchor":"#subcore-7-n-public-compensation-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":62,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Compensation Office Exists","level":3,"line_start":63,"line_end":91,"anchor":"#2-why-the-public-compensation-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":92,"line_end":112,"anchor":"#3-independence-and-placement"},
+        {"header":"4. Public Pay Schedule","level":3,"line_start":113,"line_end":139,"anchor":"#4-public-pay-schedule"},
+        {"header":"5. Outcome Rewards","level":3,"line_start":140,"line_end":184,"anchor":"#5-outcome-rewards"},
+        {"header":"5.1 Designing Outcome Rewards","level":4,"line_start":155,"line_end":173,"anchor":"#51-designing-outcome-rewards"},
+        {"header":"5.2 Keeping Measures Honest","level":4,"line_start":174,"line_end":184,"anchor":"#52-keeping-measures-honest"},
+        {"header":"6. Deferred Rewards","level":3,"line_start":185,"line_end":206,"anchor":"#6-deferred-rewards"},
+        {"header":"7. Limits on Its Power","level":3,"line_start":207,"line_end":228,"anchor":"#7-limits-on-its-power"},
+        {"header":"8. Working with Other Bodies","level":3,"line_start":229,"line_end":250,"anchor":"#8-working-with-other-bodies"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":251,"line_end":275,"anchor":"#9-records-audit-and-challenge"}
       ]
     },
     "subcore_08.010_system_classification.md": {

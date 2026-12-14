@@ -132,7 +132,7 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
   - **No removal for advice:** a member may be removed only for a published cause under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The content of the office's outlook, guidance, or submissions is never a cause.
 - **Pay and skills:**
   - **Rewarded for accuracy:** under [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Subcore 7-E §7 Limits on Its Power](subcore_07.050_public_risk_office.md#7-limits-on-its-power) (*Rewarded for accuracy, not volume*):
-      - **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve;
+      - **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards);
       - **What it never rewards:** whether advice is welcome; and
       - **No penalty:** a low score is never a cause for removal.
   - **Competencies:** the gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems, and at least one seat is held by a sentient under the age the adopter sets for its youth seat.

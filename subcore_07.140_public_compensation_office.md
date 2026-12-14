@@ -16,6 +16,16 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+
+</details>
+
+<br>
+
 *In plain terms: pay shapes what sentients do. An independent office sets the pay of public roles by published formula, ties part of it to long-term results where those can be measured honestly, holds the deferred part until the results are known, and checks that no measure is being gamed. No public body sets its own pay, and no one can use pay to lean on a body for what it finds.*
 
 **Purpose:** The Public Compensation Office sets the pay and rewards of public roles by published formula, so that they follow long-term outcomes and performance as [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*) requires, and so that pay can never be used to steer what a public institution finds or decides.
@@ -29,7 +39,7 @@
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards); and
   - the awards of the Stewardship Fund ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) and the registries of the Public Creation and Invention Office ([Subcore 7-K](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office)) stay with those offices.
 
-**Subcore scope:** The office:
+**Scope:** The office:
 
 - **Its work:**
   - sets the public pay schedule (§4 *Public Pay Schedule*);
@@ -42,10 +52,25 @@
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.
 
-**Out of scope:** The office does not set private pay, decide any case, find a violation, order forfeiture, set any body's funding floor, or direct any institution's work. It may publish model incentive designs that private bodies are free to adopt or ignore.
+**Out of scope:** The office does not:
+
+- **Private pay:** set private pay. It may publish model incentive designs that private bodies are free to adopt or ignore;
+- **Cases:** decide any case, find a violation, or order forfeiture;
+- **Funding:** set any body's funding floor; or
+- **Direction:** direct any institution's work.
 
 <a id="2-why-the-public-compensation-office-exists"></a>
 ### 2. Why the Public Compensation Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Read with: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+
+</details>
+
+<br>
 
 *In plain terms: when each body sets its own pay, it pays itself too much; when those who fund it set the pay, they can punish it for unwelcome findings. Pay tied to the wrong measure gets the wrong work. One independent office, working by published formula, avoids all three.*
 
@@ -66,16 +91,36 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body, and its own pay is set by a formula it does not control.*
 
 The Public Compensation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) sets the inputs for the office's own roles and verifies them. The office does not set or score its own pay.
-- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
+- **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting. The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **Not paid by those it pays:** no part of the office's funding comes from fees or charges on the bodies whose pay it sets.
 
 <a id="4-public-pay-schedule"></a>
 ### 4. Public Pay Schedule
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+- Read with: [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay).
+
+</details>
+
+<br>
 
 *In plain terms: every public role is paid by a published formula, by the kind of work, the skill it needs, and the responsibility it carries. Comparable work gets comparable pay, and pay changes only at the start of a funding cycle.*
 
@@ -93,6 +138,16 @@ The office publishes one **public pay schedule** for its adopter, by formula:
 
 <a id="5-outcome-rewards"></a>
 ### 5. Outcome Rewards
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Read with: [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence).
+
+</details>
+
+<br>
 
 *In plain terms: wherever results can be measured honestly over the long term, part of the pay follows them. The office designs the measures and the scoring, keeps them from being gamed, and drops any measure that stops tracking the real result.*
 
@@ -129,6 +184,16 @@ The office reviews each outcome measure for gaming and for proxy divergence:
 <a id="6-deferred-rewards"></a>
 ### 6. Deferred Rewards
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Read with: [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
+
+</details>
+
+<br>
+
 *In plain terms: rewards for long-term results are held until the results are known, in an account in the role holder's own name that no budget can touch, and paid even after the role holder has left.*
 
 Outcome rewards are deferred and held as follows:
@@ -140,6 +205,16 @@ Outcome rewards are deferred and held as follows:
 
 <a id="7-limits-on-its-power"></a>
 ### 7. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
+
+</details>
+
+<br>
 
 *In plain terms: the office sets pay by published formula and holds deferred rewards. It never judges anyone's conduct and never uses pay to steer any body.*
 
@@ -153,23 +228,43 @@ The office's power is limited as follows:
 <a id="8-working-with-other-bodies"></a>
 ### 8. Working with Other Bodies
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+
+</details>
+
+<br>
+
 *In plain terms: the office relies on others for the outcome data and for verifying its work, and other offices use its scoring.*
 
 The office works with other bodies as follows:
 
 - **Outcome data:** the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
-- **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)) and the Public Stewardship Office (Subcore 7-C) are scored and held under this Subcore.
+- **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)) and the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) are scored and held under this Subcore.
 - **The reserve corps:** the published scale on which the Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) pays members who answer a call is part of the public pay schedule.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+
+</details>
+
+<br>
+
 *In plain terms: everything about public pay is public except what would identify a sentient, and anyone affected can challenge it.*
 
 **Records:** the office publishes the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, totals of deferred rewards held and paid, and the results of independent audits, without identifying any sentient. Each role holder may see their own account in full. It reports each year.
 
-**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it before a forum that is not the office.
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 
 **Scaling:** a small adopter may share a Public Compensation Office with other adopters, or use another adopter's office, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), without reducing its protections or a sentient's route to challenge.
 
