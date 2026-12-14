@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:08:28+00:00",
+  "generated_at": "2026-12-14T06:11:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2532,16 +2532,16 @@
       ]
     },
     "subcore_16.020_forum_case_seats_contest_routing.md": {
-      "total_lines": 207,
+      "total_lines": 284,
       "sections": [
-        {"header":"SUBCORE 16-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":207,"anchor":"#subcore-16-b-forum-case-seats-and-contest-routing"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
-        {"header":"3. Intake Table","level":3,"line_start":46,"line_end":59,"anchor":"#3-intake-table"},
-        {"header":"4. Seats in a Forum Case","level":3,"line_start":60,"line_end":95,"anchor":"#4-seats-in-a-forum-case"},
-        {"header":"5. Certification Contest Paths","level":3,"line_start":96,"line_end":131,"anchor":"#5-certification-contest-paths"},
-        {"header":"6. Standing-Record Contests","level":3,"line_start":132,"line_end":164,"anchor":"#6-standing-record-contests"},
-        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":165,"line_end":207,"anchor":"#7-adoption-transition-record-contests"}
+        {"header":"SUBCORE 16-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":284,"anchor":"#subcore-16-b-forum-case-seats-and-contest-routing"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":32,"line_end":63,"anchor":null},
+        {"header":"3. Intake Table","level":3,"line_start":64,"line_end":86,"anchor":"#3-intake-table"},
+        {"header":"4. Seats in a Forum Case","level":3,"line_start":87,"line_end":131,"anchor":"#4-seats-in-a-forum-case"},
+        {"header":"5. Certification Contest Paths","level":3,"line_start":132,"line_end":176,"anchor":"#5-certification-contest-paths"},
+        {"header":"6. Standing-Record Contests","level":3,"line_start":177,"line_end":227,"anchor":"#6-standing-record-contests"},
+        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":228,"line_end":284,"anchor":"#7-adoption-transition-record-contests"}
       ]
     },
     "subcore_18.010_taxation.md": {

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. Until 2026-11-21 its text was in Chapter Twenty-One: §3 was the intake table of §5.1 (*Intakes*), §4 was the body of §5.2 (*Seats in a Forum Case*), and §§5–7 were the bodies of §§5.4–5.6 (*Contests of Certification Records*, *of Standing Records*, and *of Adoption Transition Records*). Chapter Twenty-One keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. Until 2026-11-21 its text was in Chapter Twenty-One: §3 was the intake table of §5.1 (*Intakes*), §4 was the body of §5.2 (*Seats in a Forum Case*), and §§5–7 were the bodies of §§5.4–5.6 (*Contests of Certification Records*, *of Standing Records*, and *of Adoption Transition Records*). Chapter Sixteen, which replaced Chapter Twenty-One, keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 16-A](subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*forum intake and default venue*).
 > **Downstream:** [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, and the full rules for contesting a Standing Record or an Adoption Transition Record. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+- Upstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
+- Read with: [Subcore 16-A](subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*Forum Intake and Default Venue*).
+
+</details>
+
+<br>
 
 *In plain terms: Chapter Sixteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
+Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, and the full rules for contesting a Standing Record or an Adoption Transition Record. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
 ### 2. Why the Detail Is the Same for Every Adopter
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
+- Read with: the intake table in [§3](#3-intake-table).
+
+</details>
+
+<br>
 
 *In plain terms: who sits on a case and which forum hears a challenge decide whether the challenge is fair. Those choices cannot be left to the side with the most power.*
 
@@ -44,6 +62,15 @@ A right to contest is only as good as the forum that hears it. If adopters could
 
 <a id="3-intake-table"></a>
 ### 3. Intake Table
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
+- Read with: [Subcore 16-A §5 Default Venue Table](subcore_16.010_forum_intake_default_venue.md#5-default-venue-table).
+
+</details>
+
+<br>
 
 *In plain terms: the four ways a case reaches a forum, and how each is routed.*
 
@@ -58,6 +85,15 @@ A case reaches a forum in one of four ways. The intake triage body records the i
 
 <a id="4-seats-in-a-forum-case"></a>
 ### 4. Seats in a Forum Case
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
+- Read with: [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
+
+</details>
+
+<br>
 
 *In plain terms: who holds each seat for each kind of case, and how the seats change with who is being heard.*
 
@@ -94,6 +130,15 @@ Who holds the seats also depends on who is being heard:
 
 <a id="5-certification-contest-paths"></a>
 ### 5. Certification Contest Paths
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths).
+- Read with: [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths).
+
+</details>
+
+<br>
 
 *In plain terms: the four ways to challenge a certification, and which forum takes each.*
 
@@ -130,49 +175,79 @@ While a challenge is pending:
 
 <a id="6-standing-record-contests"></a>
 ### 6. Standing-Record Contests
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record).
+- Read with: [Chapter Seventeen §5 Timely Resolution](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+
+</details>
+
+<br>
 
 *In plain terms: how a Standing Record is contested, what a challenge may claim, what the forum may do, and where each kind of challenge goes.*
 
 A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability.md#review-case). A Standing Record may be contested before or after any filing, as follows:
 
-- A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
-- Where the record-opening authority was a Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
-- A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
-  - wrong;
-  - incomplete;
-  - stale;
-  - mis-scoped;
-  - based on an invalid finding;
-  - missing required context;
-  - missing a required cross-reference; or
-  - being used for a purpose it does not cover.
-- The forum's job is to review the challenged record and the way it is being used. It may:
-  - confirm the Standing Record;
-  - require correction;
-  - order a new version;
-  - limit or pause reliance on the Standing Record;
-  - send an underlying issue to the right forum; or
-  - send a constitutional question for ruling.
-- The forum must **not** turn a Standing-Record contest into a general reputation trial or merge contribution and violation review into one undifferentiated merits hearing when the challenge targets only one axis-pure record.
-- Routing follows the real issue in the challenge:
-  - factual or evidentiary defects go to the forum family that can fairly review that material;
-  - institutional-use disputes go to **Institutional** forums where the main fight is about what an institution may do or whether it followed the rules that govern it;
-  - capture, concealment, retaliation, or process-integrity claims go to **Integrity** forums where integrity is primary;
-  - environmental merits go to **Environment** forums where ecological stakes are primary;
-  - constitutional validity or meaning goes to **Constitutional** forums through certification or direct routing where Chapter Sixteen allows it.
+- **Raising a challenge:**
+  - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
+  - Where the record-opening authority was a Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
+  - A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
+    - **Wrong or incomplete:**
+      - wrong;
+      - incomplete;
+      - stale;
+    - **Wrongly scoped or founded:**
+      - mis-scoped;
+      - based on an invalid finding;
+    - **Missing or misused:**
+      - missing required context;
+      - missing a required cross-reference; or
+      - being used for a purpose it does not cover.
+- **What the forum does:**
+  - The forum's job is to review the challenged record and the way it is being used. It may:
+    - **Settle the Standing Record:**
+      - confirm the Standing Record;
+      - require correction;
+      - order a new version;
+    - **Limit or send on:**
+      - limit or pause reliance on the Standing Record;
+      - send an underlying issue to the right forum; or
+      - send a constitutional question for ruling.
+  - The forum must **not** turn a Standing-Record contest into a general reputation trial or merge contribution and violation review into one undifferentiated merits hearing when the challenge targets only one axis-pure record.
+- **Routing:** Routing follows the real issue in the challenge:
+  - **Facts and institutional use:**
+    - factual or evidentiary defects go to the forum family that can fairly review that material;
+    - institutional-use disputes go to **Institutional** forums where the main fight is about what an institution may do or whether it followed the rules that govern it;
+  - **Integrity, environment, and constitution:**
+    - capture, concealment, retaliation, or process-integrity claims go to **Integrity** forums where integrity is primary;
+    - environmental merits go to **Environment** forums where ecological stakes are primary;
+    - constitutional validity or meaning goes to **Constitutional** forums through certification or direct routing where Chapter Sixteen allows it.
 
 <a id="7-adoption-transition-record-contests"></a>
 ### 7. Adoption Transition Record Contests
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+- Read with: [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust).
+
+</details>
+
+<br>
 
 *In plain terms: what in an adopter's transition can be contested, who hears it, and what the forum may and may not do.*
 
 A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) is a [Review Case](subcore_03.070_band_accountability.md#review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
 
-- a gate decision, its criteria, or the evidence it rested on;
-- an enforcement-readiness declaration, as premature or as withheld;
-- a ledger entry that cannot be independently verified, or a gap presented as closed without verified ledger data;
-- interim authority that has outrun its stated limits or been reauthorized without stated reasons; or
-- a provisional entry presented as settled, or a closing of the Adoption Transition Record without the hand-over.
+- **Gates and readiness:**
+  - a gate decision, its criteria, or the evidence it rested on;
+  - an enforcement-readiness declaration, as premature or as withheld;
+- **Ledger and interim authority:**
+  - a ledger entry that cannot be independently verified, or a gap presented as closed without verified ledger data;
+  - interim authority that has outrun its stated limits or been reauthorized without stated reasons; or
+- **Provisional entries and closing:**
+  - a provisional entry presented as settled, or a closing of the Adoption Transition Record without the hand-over.
 
 Who hears the contest:
 
@@ -189,12 +264,14 @@ Routing follows the real issue in the contest:
 
 The forum's job is to review the contested decision or entry and the way it is being relied on. It may:
 
-- confirm it;
-- require correction or a new entry;
-- order a gate reopened or a declaration issued;
-- limit reliance on it;
-- send an underlying issue to the right forum; or
-- send a constitutional question for ruling.
+- **Settle the entry:**
+  - confirm it;
+  - require correction or a new entry;
+  - order a gate reopened or a declaration issued;
+- **Limit or send on:**
+  - limit reliance on it;
+  - send an underlying issue to the right forum; or
+  - send a constitutional question for ruling.
 
 The forum must **not** set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
