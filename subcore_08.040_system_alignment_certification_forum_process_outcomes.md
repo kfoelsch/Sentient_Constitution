@@ -703,7 +703,7 @@ The forum finds whether:
 Readiness is shown by a **proof step**: a first piece of correction or interim protection that has been done and independently verified inside a window the forum sets from the tier in [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows). How far a plan can count depends on the system class:
 
 - **Class A and Class B systems:** no finding of ready rests on a plan alone.
-- **Class C and Class L systems:** the forum may accept a dated plan whose first verifiable step falls inside its window.
+- **Class C, Class L, and Class P systems:** the forum may accept a dated plan whose first verifiable step falls inside its window.
 
 <a id="434-findings"></a>
 
