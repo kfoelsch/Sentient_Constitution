@@ -85,6 +85,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, **participation**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (primary) and **Continuity**; scales with [material stake](core_00.000_preamble.md#material-stake).
 - Canonical owner: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*process, record contents, supervisory sequence, and Standing-Record bridge*); read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
+- Implementation owner: [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*), including the sibling audit modes owner map.
 - Downstream:
   - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
@@ -116,31 +117,34 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **system alignment certification** (non-operative shorthand: **SAC**) is the forum-supervised check that a system is actually aligned with constitutional outcomes before sentients rely on it at scale — including checks that critical Rights Floors such as food, water, and shelter are not quietly defeated by how the system is built, classified, or operated. Under the **oversight** Tetrad leg, oversight requires auditing; SAC is one especially large, high-stakes audit process among others — forum-supervised, multi-domain, and status-granting — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](subcore_03.085_band_oversight.md#auditability), and sibling audit modes remain).*
 
 - **What it is**
-  - **In scope:** The forum-supervised process — and the bounded [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) it produces — by which a [System](subcore_03.075_band_continuity_3.md#system), within stated scope, class, record span, and review cadence, demonstrates constitutional alignment sufficient for:
-    - certification;
-    - conditional certification;
-    - validation;
-    - recertification;
-    - continued reliance;
-    - deployment; or
-    - material fulfillment of or release from certification conditions.
-  - As an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*). It does not absorb or replace sibling audit modes, including:
-    - System Data Types Record audits;
-    - System Classification Record audits;
-    - steward assurance reviews;
-    - continuous audit;
-    - complexity audits; and
-    - claim verification.
-  - Each sibling audit mode keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home.
-  - The process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification.
-  - It supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
-    - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
-    - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies.
-  - It supports **Continuity** through:
-    - class-scaled recertification;
-    - regression testing where required;
-    - misalignment reopening; and
-    - non-regressive review.
+  - **In scope:**
+    - **Covers:** the forum-supervised process and the bounded [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) by which a [System](subcore_03.075_band_continuity_3.md#system), within stated scope, class, record span, and review cadence, demonstrates constitutional alignment for the following:
+      - certification;
+      - conditional certification;
+      - validation;
+      - recertification;
+      - continued reliance;
+      - deployment; or
+      - material fulfillment of or release from certification conditions.
+    - **Rule:**
+      - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); it does not absorb or replace sibling audit modes, including:
+        - System Data Types Record audits;
+        - System Classification Record audits;
+        - steward assurance reviews;
+        - continuous audit;
+        - complexity audits; and
+        - claim verification;
+      - each sibling audit mode keeps its own owner;
+      - the process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification;
+      - it supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
+        - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
+        - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies; and
+      - it supports **Continuity** through:
+        - class-scaled recertification;
+        - regression testing where required;
+        - misalignment reopening; and
+        - non-regressive review.
+    - **Not a defense:** vendor attestation, internal sign-off, a reputation score, or a permanent permission slip does not substitute for the forum-supervised Chapter Eight process.
   - **Depends on:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) — constitutive operating frame. Certification:
     - supplies **oversight** and **accountability** verification;
     - preserves **participation** and **contestability** through forum-supervised review;
@@ -229,11 +233,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **System Certification Record** is the auditable case file for one system under forum-supervised alignment review — what was checked, what was found, what was decided, and how to challenge it. It is time-bound and challengeable. It is not a popularity score, a forever pass, a vendor stamp, or a way to skip rights review or standing measurement.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable System Certification Record produced by [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification). A **System Certification Record** is:
-    - scope-bound;
-    - time-bound; and
-    - contestable.
-  - It incorporates the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) required under Subcore 4-A (*Data Types*) as components of every materially impactful System Certification Record.
+  - **In scope:**
+    - **Covers:** the bounded, reviewable System Certification Record produced by [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
+    - **Rule:** the System Certification Record must be:
+      - scope-bound;
+      - time-bound; and
+      - contestable.
+      It must incorporate the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) required under Subcore 4-A (*Data Types*) as components of every materially impactful System Certification Record.
+    - **Not a defense:** a Standing Record, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Certification Record.
   - It is not:
     - a reputation score;
     - a permanent permission slip;
@@ -327,16 +334,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **System Classification Record** is the honest, inspectable file stating how a system is classed — impact class and dependency type(s), why, under what assumptions, and what uncertainty remains. It is required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) for material-impact systems. When system alignment certification runs, that file must be produced or verified and included in the System Certification Record. It is not the full certification case file, a Standing Record, or a label the operator chooses by self-description.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable record of system classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*). A **System Classification Record** states:
-    - impact class;
-    - applicable dependency type(s);
-    - classification rationale;
-    - key assumptions;
-    - uncertainty and any precautionary class relied on;
-    - material ecological-exposure analysis where required; and
-    - monitoring and recertification triggers.
-  - It must be forum-inspectable without relying on operator self-description alone.
-  - It is required for all systems with [material impact](subcore_03.085_band_oversight.md#material-impact) under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Classification Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **In scope:**
+    - **Covers:** the bounded, reviewable record of system classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*).
+    - **Rule:** the System Classification Record states:
+      - impact class;
+      - applicable dependency type(s);
+      - classification rationale;
+      - key assumptions;
+      - uncertainty and any precautionary class relied on;
+      - material ecological-exposure analysis where required; and
+      - monitoring and recertification triggers.
+      The System Classification Record must be forum-inspectable without relying on operator self-description alone. All systems with [material impact](subcore_03.085_band_oversight.md#material-impact) require one under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Classification Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+    - **Not a defense:** a System Charter, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Classification Record.
   - **Out of scope:**
     - the full [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score;
@@ -401,23 +410,25 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **System Data Types Record** is the honest, inspectable file stating what kinds of data a system touches and how it handles them — types in scope, why, controls, lifecycle, and when types were last checked. Auditing processes need that file. It is required under Subcore 4-A (*Data Types*) for material-impact systems. When system alignment certification runs, that file must be produced or verified and included in the System Certification Record. It is not the full certification case file, a Standing Record, or a label the operator chooses by self-description.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*). A **System Data Types Record** is **material audited information** — data that auditing processes require. It states:
-    - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
-    - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
-    - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
-    - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**;
-    - classification rationale for ambiguous or multi-type data;
-    - separation and cross-domain-linkage controls relied on;
-    - retention and lifecycle posture;
-    - attribution capability sufficient to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-    - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes);
-    - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
-    - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers certified scope:
-      - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) fields relied on;
-      - boundary findings; and
-      - any coverage gaps or certification conditions.
-  - It must be forum-inspectable without relying on operator self-description alone.
-  - It is required for all systems with [material impact](subcore_03.085_band_oversight.md#material-impact) under Subcore 4-A (*Data Types*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Data Types Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **In scope:**
+    - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*); the System Data Types Record is **material audited information** — data that auditing processes require.
+    - **Rule:** the System Data Types Record states:
+      - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
+      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+      - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
+      - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**;
+      - classification rationale for ambiguous or multi-type data;
+      - separation and cross-domain-linkage controls relied on;
+      - retention and lifecycle posture;
+      - attribution capability sufficient to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
+      - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes);
+      - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
+      - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers certified scope:
+        - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) fields relied on;
+        - boundary findings; and
+        - any coverage gaps or certification conditions.
+      The System Data Types Record must be forum-inspectable without relying on operator self-description alone. All systems with [material impact](subcore_03.085_band_oversight.md#material-impact) require one under Subcore 4-A (*Data Types*). When [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, the System Data Types Record must be produced or verified and included as a required component of the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+    - **Not a defense:** a System Charter, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Data Types Record.
   - **Out of scope:**
     - the full [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score;
@@ -876,6 +887,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Owner floor: [Article XVII-F](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*).
+- Implementation owner:
+  - [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*);
+  - [CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*); and
+  - [CS-4.330](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*).
 - Read with:
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
@@ -929,7 +944,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) propagation;
     - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) for recovery decisions; and
     - autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability).
-  - Detailed recovery architecture requirements appear in incorporated implementation text, including [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), [CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience) (*Adaptive sustainability and ecosystem resilience*), and [CS-4.330](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md#cs-4330-decentralized-continuity-and-partition-resilience) (*Decentralized continuity and partition resilience*), and must not narrow this constitutional requirement.
+  - Incorporated implementation text must not narrow this constitutional requirement.
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** automatic recovery that:

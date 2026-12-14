@@ -1631,12 +1631,8 @@
       "snippet": "- the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) (or its required dual-axis contents) under CS-8.305 (*Sys"
     },
     {
-      "key": "subcore_03.075_band_continuity_2.md::344a5ea27b9d",
-      "snippet": "- Detailed recovery architecture requirements appear in incorporated implementation text, including [CS-4.345](corpus_systems/cs_04.345_design_testing_verificat"
-    },
-    {
-      "key": "subcore_03.075_band_continuity_2.md::5bc3ef83d11c",
-      "snippet": "- It incorporates the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) required under CS-8.305 (*System classifi"
+      "key": "subcore_03.075_band_continuity_2.md::401667bb03f8",
+      "snippet": "It must incorporate the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) required under CS-8.305 (*System classi"
     },
     {
       "key": "subcore_03.075_band_continuity_2.md::930f47f15697",
