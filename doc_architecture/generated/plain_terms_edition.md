@@ -938,7 +938,7 @@ in large private institutions, one sentient may not hold seats with real power i
 
 #### 18. Systemic Evaluation Requirement
 
-this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../subcore_03.085_band_oversight.md#auditability)).
+this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../subcore_03.085_band_oversight.md#auditability)).
 
 [Source](../../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)
 

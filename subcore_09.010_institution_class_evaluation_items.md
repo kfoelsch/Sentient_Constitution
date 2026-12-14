@@ -80,13 +80,13 @@ An Institution decides a great deal for those who depend on it, and it has every
 Institution class is decided by the greatest material impact the Institution has, under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), on these factors:
 
 1. **Impact through Systems:** An Institution's class is at least the highest class of any System in its portfolio ([Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)). The Systems are found from observed operation. A System missing from the Institutional Charter still counts.
-2. **Impact outside any System:** An Institution's own material impact and dependency count whether or not it runs a System. The class definitions of **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) are applied to the Institution's own decisions and holdings, using these factors:
+2. **Impact outside any System:** An Institution's own material impact and dependency count whether or not it runs a System. The class definitions of **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) are applied to the Institution's own decisions and holdings, using these factors:
    - **What it decides and holds:**
      - what it decides about other sentients' access to survival essentials, education, safety, livelihood, rights, or standing; and
      - what it holds, such as funds, records, memberships, custody of Standing Records, or the function of a forum, certifier, or record office.
    - **Whether it is material:**
      - whether its own activity is material in any domain of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), including taking [Materially Binding Acts](subcore_03.070_band_accountability_2.md#materially-binding-act) that others must follow or may rely on as settled;
-     - an Institution that is material in any one domain is at least Class L under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*); and
+     - an Institution that is material in any one domain is at least Class L under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*); and
      - giving aid, goods, labor, or services that others are free to take or leave, and that do not control anyone's access to what they need, binds no one. It is conduct and not a Materially Binding Act, and it counts only through the other factors.
    - **How much depends on it:**
      - how many sentients depend on it, and how substitutable it is;

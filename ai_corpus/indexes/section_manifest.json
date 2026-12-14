@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T14:53:03+00:00",
+  "generated_at": "2026-12-14T14:56:27+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3474,12 +3474,12 @@
       ]
     },
     "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md": {
-      "total_lines": 136,
+      "total_lines": 137,
       "sections": [
-        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":136,"anchor":null},
+        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":137,"anchor":null},
         {"header":"CI-4.265 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":63,"anchor":null},
         {"header":"CI-4.265 §2: Why Innovation Reward Needs Boundaries","level":2,"line_start":64,"line_end":76,"anchor":null},
-        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":136,"anchor":null}
+        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":137,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md": {

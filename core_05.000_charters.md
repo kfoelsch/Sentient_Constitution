@@ -129,7 +129,7 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
-- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class and certification depth*); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*the class of an Institution*); **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) for the class catalog.
+- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class and certification depth*); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*the class of an Institution*); **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) for the class catalog.
 - Read with:
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-16.415 §7** (*Institutional and Local Registrars*);
@@ -204,7 +204,7 @@ The class of the Chartered Party decides whether publishing is required or a cho
 
 An Operating Party is Class P only while its activity stays below the line in every one of the nine domains of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), which in practice means its acts and effects stay inside its [private unit](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit):
 
-- **Crossing a line:** Crossing the line in any one domain makes it at least Class L under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), whatever its size or what it calls itself.
+- **Crossing a line:** Crossing the line in any one domain makes it at least Class L under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), whatever its size or what it calls itself.
 - **Staying below every line:** It stays Class P however many members it has.
 - **Those inside:** Class P also depends on those inside it. Anyone inside who notices the Operating Party crossing a line has a duty to report it, and the report is protected ([Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)).
 
@@ -485,7 +485,7 @@ A System Charter states, in plain language that affected sentients and auditors 
 4. **Out-of-scope limits:** the material activities, authorities, and domains it is not authorized to exercise.
 5. **Affected communities and dependencies:** who relies on the Chartered Party, and which systems or infrastructure it depends on or gates, where material.
    - **Not an opt-out:** Leaving a group off this list does not take it out of scope. A sentient the Chartered Party materially affects keeps every Rights Floor protection whether or not the document names it, and a list narrower than the real reliance is read against the real reliance.
-6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
+6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
 7. **Charter Role Map:** the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a Charter Pointer to the published document that is the Charter Role Map ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
 8. **Binding stakeholder-choice Charter Pointers:**
    - **When it applies:** when a real disagreement among affected sentients requires a binding stakeholder choice inside the system. [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) calls this its admission scope.
