@@ -50,19 +50,19 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Not checked | Check in cluster chunks |
 | 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Not checked | Large: check in cluster chunks |
 | 16 | 4-A | [subcore_04.070_data_types.md](../../subcore_04.070_data_types.md) | Checked 2026-12-11 (data type pass, moves 1500–1502) |  |
-| 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Not checked |  |
-| 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Not checked |  |
-| 19 | 6-A | [subcore_06.010_constitutional_lanes.md](../../subcore_06.010_constitutional_lanes.md) | Not checked |  |
-| 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Not checked |  |
-| 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Not checked |  |
-| 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Not checked |  |
-| 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Not checked |  |
+| 17 | 4-B | [subcore_04.080_integrity_triggers_enforcement.md](../../subcore_04.080_integrity_triggers_enforcement.md) | Done 2026-12-13 (move 1566; custodian signed off) |  |
+| 18 | 4-C | [subcore_04.090_adoption_transition_architecture.md](../../subcore_04.090_adoption_transition_architecture.md) | Done 2026-12-13 (move 1567; custodian signed off) |  |
+| 19 | 6-A | [subcore_06.010_constitutional_lanes.md](../../subcore_06.010_constitutional_lanes.md) | Done 2026-12-13 (move 1568; custodian signed off) |  |
+| 20 | 7-A | [subcore_07.010_electoral_office.md](../../subcore_07.010_electoral_office.md) | Done 2026-12-13 (move 1569; custodian signed off) |  |
+| 21 | 7-B | [subcore_07.020_public_policy_office.md](../../subcore_07.020_public_policy_office.md) | Done 2026-12-13 (move 1570; no decisions needed) |  |
+| 22 | 7-C | [subcore_07.030_public_stewardship_office.md](../../subcore_07.030_public_stewardship_office.md) | Done 2026-12-13 (move 1571; no decisions needed) |  |
+| 23 | 7-D | [subcore_07.040_public_information_office.md](../../subcore_07.040_public_information_office.md) | Done 2026-12-13 (move 1572; custodian signed off) |  |
 | 24 | 7-E | [subcore_07.050_public_risk_office.md](../../subcore_07.050_public_risk_office.md) | Done 2026-12-13 (moves 1551, 1553–1555; custodian signed off) |  |
 | 25 | 7-F | [subcore_07.060_public_safety_office.md](../../subcore_07.060_public_safety_office.md) | Custodian editing | 2026-12-13. Purpose edit and readability pass (move 1558). Reader confirmation pending. |
-| 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Not checked |  |
-| 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Not checked |  |
-| 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Not checked |  |
-| 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Not checked |  |
+| 26 | 7-G | [subcore_07.070_public_audit_office.md](../../subcore_07.070_public_audit_office.md) | Done 2026-12-13 (move 1574; custodian signed off) |  |
+| 27 | 7-H | [subcore_07.080_public_tax_office.md](../../subcore_07.080_public_tax_office.md) | Done 2026-12-13 (move 1575; custodian signed off) |  |
+| 28 | 7-I | [subcore_07.090_public_disclosure_office.md](../../subcore_07.090_public_disclosure_office.md) | Done |  |
+| 29 | 7-J | [subcore_07.100_public_research_evaluation_office.md](../../subcore_07.100_public_research_evaluation_office.md) | Done |  |
 | 30 | 7-K | [subcore_07.110_public_creation_and_invention_office.md](../../subcore_07.110_public_creation_and_invention_office.md) | Not checked |  |
 | 31 | 7-L | [subcore_07.120_public_remedy_and_restoration_office.md](../../subcore_07.120_public_remedy_and_restoration_office.md) | Not checked |  |
 | 31a | 7-M | [subcore_07.130_public_backup_office.md](../../subcore_07.130_public_backup_office.md) | Not checked | New 2026-12-12 (move 1553) |

@@ -76,13 +76,15 @@ The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and
 
 **Second question:** a system fails it when any of the following pays, openly or quietly:
 
-- harm
-- misleading (including concealment and false trust)
-- unfair exclusion
-- delay
-- waste
-- unfair cost-shifting
-- exposing others to risks they did not accept, even when no harm follows ([Chapter Two §4.1 Engaging Risk](../../core_02.000_values_principles.md#41-engaging-risk))
+- **Harm, deception, and exclusion:**
+  - harm
+  - misleading (including concealment and false trust)
+  - unfair exclusion
+- **Delay, waste, and shifting costs or risks:**
+  - delay
+  - waste
+  - unfair cost-shifting
+  - exposing others to risks they did not accept, even when no harm follows ([Chapter Two §4.1 Engaging Risk](../../core_02.000_values_principles.md#41-engaging-risk))
 
 The reward can be recognition, advancement, protection, metric credit, or looking the other way ([Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](../../core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct)).
 
@@ -91,6 +93,18 @@ Neither question is a demand to be agreeable. Honest dissent, good-faith reporti
 The questions bind everyone who decides what a system rewards or penalizes. That includes operators, institutions, and stewards who set pay, promotion, access, targets, and ratings. It also includes the designers of systems that train or optimize AI, whose objectives and feedback signals are rewards in exactly this sense. Human and AI stewards stand under one standard ([Chapter Two §16.1 Shared Stewardship Standard](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)).
 
 Chapter Two turns the questions into rules for incentives: [Chapter Two §19.1.1 What Incentives Must Do](../../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) sits behind the first, and [Chapter Two §19.1.2 What Incentives Must Not Do](../../core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) behind the second. Answer them by checking what actually happens, not by taking anyone's word for it. [Incentive Alignment](../../subcore_03.080_band_integrative.md#incentive-alignment) and [Proxy Divergence](../../subcore_03.085_band_oversight.md#proxy-divergence) say how, and [**material stake**](../../core_00.000_preamble.md#material-stake) sets how hard to look. The four duties in section 1 are how the answers are kept honest.
+
+### The Practical Promise of Constitutional Alignment
+
+A constitutionally aligned system can simultaneously improve quality, reduce total cost, and shorten completion time by eliminating avoidable burdens, correcting misaligned incentives, and preventing recurring failures.
+
+Poorly designed systems consume enormous resources correcting preventable mistakes, resolving unnecessary disputes, duplicating work, reconstructing lost information, and managing the consequences of decisions that should have been better made in the first place. Much of this cost falls on the sentients those systems are meant to serve, through lost time, stress, uncertainty, and diminished opportunity.
+
+Constitutional alignment can reduce these burdens. Better decisions can prevent harm. Earlier participation can expose problems while they remain inexpensive to correct. Timely remedies can prevent small failures from becoming large ones. Reliable records can eliminate repeated work. Trustworthy institutions can reduce the need for defensive conduct.
+
+These benefits can reinforce one another, releasing resources for further improvement and returning time, energy, and opportunity to sentients. The extent to which these benefits are realized is a question for evidence and measurement.
+
+**How much of a sentient's finite existence can we return to them to spend as they choose?**
 
 ### 1. The Model
 
@@ -124,8 +138,8 @@ flowchart TB
 ```
 
 - **participation** — affected sentients get a real voice, fair representation, a fair chance to challenge decisions, and access to consequential roles in proportion to the stake
-- **oversight** — responsible actors watch, check, verify, and keep records so problems can be found; independent reviewers can constrain bad choices
-- **accountability** — responsibility traces to the right actors; those actors must answer for their choices; those harmed get redress; bad outcomes trigger real correction
+- **oversight** — responsible actors watch, check, verify, and keep records so problems can be found. Independent reviewers can constrain bad choices
+- **accountability** — responsibility traces to the right actors. Those actors must answer for their choices. Those harmed get redress. Bad outcomes trigger real correction
 - **timeliness** — problems must be detected, challenged, resolved, and fixed within time limits that match the stake. Delay is not legitimate governance when it effectively erases rights, remedies, or the chance of repair
 
 <a id="two-constitutional-aims"></a>Those four duties serve the [**Two Constitutional Aims**](../../core_00.000_preamble.md#two-constitutional-aims) — what shared systems must optimize for:

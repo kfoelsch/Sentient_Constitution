@@ -16,6 +16,16 @@
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+
+</details>
+
+<br>
+
 *In plain terms: each body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom, checks what the parties say against what the bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
 
 **Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the bodies that decide for others, which bodies and matters they approach, and how much effort they spend, so that influence cannot hide by being spread thin.
@@ -24,33 +34,54 @@
 
 - **The independent seat for influence records:** it is the seat independent of the member, panelist, or staff member contacted that [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) requires for the influence-contact record. Each covered body keeps its own copy.
 - **Collects, does not judge:** it collects, publishes, reconciles, and flags. Whether an integrity trigger is proven is decided under [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), never by this office.
-- **Influence from outside, not members' own ties:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) stay with their bodies and the disclosure audits of the Public Audit Office. This office covers the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+- **Influence from outside, not members' own ties:**
+  - **What it covers:** the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+  - **What it leaves alone:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*). These stay with their bodies and the disclosure audits of the Public Audit Office.
 
-**Chapter scope:** The office:
+**Scope:** The office:
 
-- collects filings from covered bodies and declarations from interested parties (§4 *What It Collects*);
-- keeps the public influence register (§5 *The Influence Register*);
-- reconciles filings and flags patterns (§6 *Reconciliation and Pattern Flags*);
-- documents major influencers in Essential Records (§7 *Major Influencers*);
-- keeps only what it needs (§8 *Privacy and What It Keeps*);
-- works within firm limits on its power (§9 *Limits on Its Power*);
-- works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
-- is itself audited and can be challenged (§11 *Records, Audit, and Challenge*).
+- **Gathering and publishing:**
+  - collects filings from covered bodies and declarations from interested parties (§4 *What It Collects*);
+  - keeps the public influence register (§5 *The Influence Register*);
+  - reconciles filings and flags patterns (§6 *Reconciliation and Pattern Flags*);
+  - documents major influencers in Essential Records (§7 *Major Influencers*);
+- **Its own limits and checks:**
+  - keeps only what it needs (§8 *Privacy and What It Keeps*);
+  - works within firm limits on its power (§9 *Limits on Its Power*);
+  - works with the other offices without being under any of them (§10 *Working with the Other Offices*); and
+  - is itself audited and can be challenged (§11 *Records, Audit, and Challenge*).
 
-**Out of scope:** The office does not decide whether a violation or misconduct took place, and it does not order, fine, sanction, bar, or punish anyone. It does not set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners. It does not audit members' and panelists' own disclosures.
+**Out of scope:** The office does not:
+
+- **Judge:** decide whether a violation or misconduct took place;
+- **Punish:** order, fine, sanction, bar, or punish anyone;
+- **Make rules:** set the rules for influence contact, gifts, funding, or selection funding, which stay with their owners; or
+- **Audit members:** audit members' and panelists' own disclosures.
 
 <a id="2-why-the-public-disclosure-office-exists"></a>
 ### 2. Why the Public Disclosure Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+- Read with: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+
+</details>
+
+<br>
 
 *In plain terms: a party that approaches ten bodies a little at a time looks small to each of them. Only someone who sees all ten records at once can tell how hard it is pushing.*
 
 [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) has every covered body record influence contact, campaigns, gifts, and funding changes. Without one office that brings those influence records together:
 
-- **Effort hides in pieces:** a party can approach many bodies, matters, and tiers at once, and no one body sees the whole effort;
-- **Concealment goes unseen:** a contact that one side records and the other does not can be caught only where the two sides' influence records are compared;
-- **Coordinated campaigns pass as many voices:** parties acting together or through intermediaries can stay under every body's own threshold;
-- **The seat can be captured:** if each body chooses its own independent seat for its influence records, the choice is one more thing that can be captured; and
-- **The influence record can be lost:** the records of the largest influencers are those most worth erasing, and records spread across many bodies are easier to lose.
+- **What one body cannot see:**
+  - **Effort hides in pieces:** a party can approach many bodies, matters, and tiers at once, and no one body sees the whole effort;
+  - **Concealment goes unseen:** a contact that one side records and the other does not can be caught only where the two sides' influence records are compared;
+  - **Coordinated campaigns pass as many voices:** parties acting together or through intermediaries can stay under every body's own threshold;
+- **What can be lost:**
+  - **The seat can be captured:** if each body chooses its own independent seat for its influence records, the choice is one more thing that can be captured; and
+  - **The influence record can be lost:** the records of the largest influencers are those most worth erasing, and records spread across many bodies are easier to lose.
 
 **Grounded in:**
 
@@ -69,24 +100,49 @@
 <a id="3-independence-and-placement"></a>
 ### 3. Independence and Placement
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
 *In plain terms: the office meets every test for an Independent Body. It is held to the same anti-influence rules as the bodies whose influence records it keeps, and no one who works for an influencer may work in it.*
 
 The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, access to information, audit, challenge, and scaling. In addition:
 
-- **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](subcore_03.070_band_accountability.md#covered-body) is, and its members and staff are bound as a covered body's members and staff.
-- **No stake:** no decision-maker or senior staff member may be, work for, or hold a [material stake](core_00.000_preamble.md#material-stake) in an interested party that files with the office, or make influence contact for pay.
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every interested party whose filings a decision-maker handled during their term.
-- **Not paid by filers:** no part of the office's funding comes from fees, charges, or gifts from those who must file with it.
-- **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
-- **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
-- **No removal for a listing:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A flag or a listing that a party dislikes is never a cause.
+- **Held to the same rules:**
+  - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](subcore_03.070_band_accountability.md#covered-body) is, and its members and staff are bound as a covered body's members and staff.
+  - **No stake:** no decision-maker or senior staff member may be, work for, or hold a [material stake](core_00.000_preamble.md#material-stake) in an interested party that files with the office, or make influence contact for pay.
+  - **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every interested party whose filings a decision-maker handled during their term.
+- **Free of pull from filers:**
+  - **Not paid by filers:** no part of the office's funding comes from fees, charges, or gifts from those who must file with it.
+  - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
+- **Skills and removal:**
+  - **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+  - **No removal for a listing:** a member may be removed only for a published cause under Chapter Seven §3 (*Removal*). A flag or a listing that a party dislikes is never a cause.
 
 <a id="4-what-it-collects"></a>
 ### 4. What It Collects
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+- Read with: [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity).
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Oversight Leg Operations (oDef.2–oDef.6)](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-oversight-leg-operations-odef2odef6).
+
 *In plain terms: the bodies send in what they recorded, and the parties who lobby for pay, for someone else, or for a large organization say what they did. A sentient speaking for their own stake never has to file anything, and neither does a small organization speaking for itself.*
 
 Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-B §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.080_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
+
+**Close to a decision:** the **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided, so that every contact is published before the decision.
 
 **Filed by covered bodies:** Each [covered body](subcore_03.070_band_accountability.md#covered-body) files with the office:
 
@@ -100,8 +156,9 @@ Each filing is made within the 30-day **gift-register entry window** of [Subcore
 **Declared by interested parties:** An interested party declares each material influence contact it makes, the matter and body it concerns, and, for each gift-aggregation period, what it spent and how many sentients and systems it used to influence covered bodies. This duty applies where the interested party:
 
 - pays anyone, or is paid, to make influence contact;
-- acts for another interested party, including through a system it operates; or
-- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff.
+- acts for another interested party, including through a system it operates;
+- is an institution that crosses any declaration threshold below, even where it speaks only for its own stake through its own members and staff; or
+- crosses a major-influencer threshold of §7.1 (*Who Is a Major Influencer*), whatever its size, from the day it crosses it.
 
 Those acting together or through intermediaries declare together, and each names the others.
 
@@ -111,7 +168,7 @@ Those acting together or through intermediaries declare together, and each names
 - **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
 - **yearly income** exceeds 50 times the median local yearly wage.
 
-An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 **Never required to file:** A sentient who speaks only for their own stake, unpaid and for no one else, never files or declares, however often they speak. Using a system to draft, translate, or send their own message does not change this, under the *Assistive use* item of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*). Their contact is recorded only as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) requires of the body.
 
@@ -120,26 +177,49 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 <a id="5-the-influence-register"></a>
 ### 5. The Influence Register
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register).
+
+</details>
+
+<br>
+
 *In plain terms: one public, searchable register shows, for each party, every body and matter it approached, and how much money, staff, and volume it used.*
 
 The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge:
 
-- **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
-- **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
-- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-- **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, and before the matter it concerns is decided where it was filed in time, so that other participants can respond on the open Forum Case Record.
-- **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
+- **How it is organized:**
+  - **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
+  - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
+- **What it shows, and when:**
+  - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
+  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §6 Selection-Funding Register](subcore_07.010_electoral_office.md#6-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
+  - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>
 ### 6. Reconciliation and Pattern Flags
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
+
+</details>
+
+<br>
 
 *In plain terms: the office compares what each party said with what each body recorded. When they do not match, or when the influence records show a pattern of hidden or coordinated influence, the office sends it to the integrity process, which decides what it means.*
 
 **Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed;
-- a declaration or filing that differs from the other in who, when, what was asked or offered, or how much; and
-- a filing or declaration not made within the gift-register entry window.
+- a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
+- a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
+- a contact made in the seven-day closing window before a decision.
 
 **Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
 
@@ -154,6 +234,16 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 <a id="7-major-influencers"></a>
 ### 7. Major Influencers
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Major Influencer](subcore_03.070_band_accountability.md#major-influencer).
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
 
 *In plain terms: a party that spends heavily or keeps a team working to influence the bodies that decide for others is a major influencer. Its full record is kept as an Essential Record, with backups in several regions, so that no one can make it disappear.*
 
@@ -174,12 +264,15 @@ An interested party is a [**major influencer**](subcore_03.070_band_accountabili
 
 For each major influencer the office keeps a **major-influencer record**, which states:
 
-- who the party is, and every party acting with it or through which it acts;
-- who funds its influence work, and how much;
-- what it spent, and the sentients and systems it used, in each gift-aggregation period;
-- the covered bodies and matters it approached, the campaigns it ran, and the gifts it offered;
-- the selection funding and later roles that the register links to it; and
-- every mismatch and flag about it, with its answer and the outcome.
+- **Who it is:**
+  - who the party is, and every party acting with it or through which it acts;
+  - who funds its influence work, and how much;
+- **What it did:**
+  - what it spent, and the sentients and systems it used, in each gift-aggregation period;
+  - the covered bodies and matters it approached, the campaigns it ran, and the gifts it offered;
+  - the selection funding and later roles that the register links to it; and
+- **What was found:**
+  - every mismatch and flag about it, with its answer and the outcome.
 
 **An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability.md#essential-record). Its physical backup is held as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
@@ -188,18 +281,41 @@ For each major influencer the office keeps a **major-influencer record**, which 
 <a id="8-privacy-and-what-it-keeps"></a>
 ### 8. Privacy and What It Keeps
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+
+</details>
+
+<br>
+
 *In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
 
 The office keeps identifiable data under Chapter Seven §3 (*Information handling and privacy*), and in addition:
 
-- **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
-- **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
-- **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
-- **Public figures are named:** a [public figure](subcore_03.070_band_accountability.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
-- **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
+- **Published or not:**
+  - **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
+  - **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
+- **Whose entries:**
+  - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
+  - **Public figures are named:** a [public figure](subcore_03.070_band_accountability.md#public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+- **How long:**
+  - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 
 <a id="9-limits-on-its-power"></a>
 ### 9. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 4-B §4 What a Trigger Sets Off](subcore_04.080_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
+
+</details>
+
+<br>
 
 *In plain terms: the office can require filings and send matters on. Only the integrity process and the forums can act on what it finds.*
 
@@ -222,6 +338,16 @@ The office keeps identifiable data under Chapter Seven §3 (*Information handlin
 <a id="10-working-with-the-other-offices"></a>
 ### 10. Working with the Other Offices
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+
+</details>
+
+<br>
+
 *In plain terms: the other offices keep their own registers. This office brings together the parts that show influence, and sends the checking to the auditor.*
 
 The office works with the other bodies as follows:
@@ -233,6 +359,16 @@ The office works with the other bodies as follows:
 
 <a id="11-records-audit-and-challenge"></a>
 ### 11. Records, Audit, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+
+</details>
+
+<br>
 
 *In plain terms: the office shows its methods, corrects its mistakes in public, is audited by someone it does not choose, and can be challenged by anyone its work names.*
 

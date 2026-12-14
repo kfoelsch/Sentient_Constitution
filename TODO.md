@@ -33,10 +33,10 @@
 
 ## Open Backlog
 
-- [x] Consolidate Chapters 8–16 into three accessible chapters for system certification, institutional certification, and standing assessment, with detailed rules in subcore; renumber later chapters and preserve all binding meaning. Follow the [migration plan](project/plans/certification_standing_consolidation_plan_2026-11-24.md).
 - [ ] Restore `project/translation_drafts/2026-11-11/ch12-standing-measurement/` from the custodian's backup; translations remain paused and this recovery is separate from English edits.
 
 - [ ] Write the corpus-institutions files that the Public Policy Office (Subcore 7-B) and Public Stewardship Office (Subcore 7-C) point to for their templates, including the form of the strategic-development list (carried 2026-11-24 from the closed core-reorganization item, 974th move).
+- [ ] Decide whether the "burden" in Article XIII-D and Subcore 11-A §4.5 also covers cost (fees). The 1289th move left this choice of meaning open; the move is now archived in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
 ### Everyday reader improvements
@@ -72,6 +72,7 @@ Items the custodian has set aside are in [project/SHELVED.md](project/SHELVED.md
 
 ## Archives
 
+- **2026-12-13 resolved TODO items:** [archive/TODO_RESOLVED_2026-12-13.md](archive/TODO_RESOLVED_2026-12-13.md)
 - **2026-11-24 archive run (base commit `044bc9a`):** [archive/DOC_ARCHITECTURE_MOVES_958-978_ARCHIVED_2026-11-24.md](archive/DOC_ARCHITECTURE_MOVES_958-978_ARCHIVED_2026-11-24.md) (moves 958–978); five checked TODO items, with their two emptied sections, moved to [archive/TODO_RESOLVED_2026-11-24.md](archive/TODO_RESOLVED_2026-11-24.md); two open parts carried into the backlog.
 - **2026-11-23 archive runs (base commits `170da7d4`, `8f9719c`, `ab27dfe`, and `100cb93`):** [archive/DOC_ARCHITECTURE_MOVES_925-957_ARCHIVED_2026-11-23.md](archive/DOC_ARCHITECTURE_MOVES_925-957_ARCHIVED_2026-11-23.md) (moves 925–926; moves 927–928, 929–932, and 933–957 added on later runs the same day); nine finished drafts from `project/plans/` moved to `archive/` with the suffix `_APPLIED_2026-11-23` (move 928); on the third run, fifteen checked TODO items moved to [archive/TODO_RESOLVED_2026-11-23.md](archive/TODO_RESOLVED_2026-11-23.md) (the capacity-lock item stays until the custodian reviews CJS-14.105 §10.13 and §10.14); on the fourth run, five more checked items moved to the same file.
 - **2026-11-22 archive runs (base commits `ceeee87`, `0a629ed`, and `a246db4`):** [archive/DOC_ARCHITECTURE_MOVES_874-924_ARCHIVED_2026-11-22.md](archive/DOC_ARCHITECTURE_MOVES_874-924_ARCHIVED_2026-11-22.md) (moves 874–924); no TODO item was checked, so none moved.

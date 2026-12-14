@@ -675,6 +675,48 @@
         "CJS-3.135"
       ],
       "why": "The joint implementation corpus sets the constrained-secrecy and protected-investigation terms that govern deferred disclosure of security-sensitive detail."
+    },
+    {
+      "file": "subcore_04.090_adoption_transition_architecture.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-4.275",
+        "CS-4.350"
+      ],
+      "why": "Subcore files have no Core home of their own; institutional custody of the Adoption Transition and system migration governance are carried out in the institutions and systems implementation files."
+    },
+    {
+      "file": "subcore_06.010_constitutional_lanes.md",
+      "heading": "1. Constitutional Lanes and Functional Separation",
+      "owners": [
+        "CI-6.205",
+        "CI-20.205"
+      ],
+      "why": "Subcore files have no Core home of their own; each institution's published lane map, its authority custody and delegation controls, and the seat catalog are carried out in the institutions implementation files."
+    },
+    {
+      "file": "subcore_07.090_public_disclosure_office.md",
+      "heading": "7. Major Influencers",
+      "owners": [
+        "CF-16.465 §7.1"
+      ],
+      "why": "Subcore files have no Core home of their own; the physical backup of each major-influencer record as an Essential Record is carried out in the forum records-and-forms file."
+    },
+    {
+      "file": "subcore_07.090_public_disclosure_office.md",
+      "heading": "4. What It Collects",
+      "owners": [
+        "CJS-3.110"
+      ],
+      "why": "Subcore files have no Core home of their own; the influence-contact record and its measures are parsed in the joint structure's oversight operations file."
+    },
+    {
+      "file": "subcore_07.100_public_research_evaluation_office.md",
+      "heading": "1. Purpose, Role, and Scope",
+      "owners": [
+        "CI-4.270"
+      ],
+      "why": "Subcore files have no Core home of their own; institutions' local duties for publication, peer review, replication, and evidence stewardship are carried out in the institutions implementation file."
     }
   ]
 }
