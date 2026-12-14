@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:20:31+00:00",
+  "generated_at": "2026-12-14T06:22:04+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2624,14 +2624,14 @@
       ]
     },
     "subcore_19.040_violence_risk_and_survivor_safeguards.md": {
-      "total_lines": 103,
+      "total_lines": 151,
       "sections": [
-        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":103,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":49,"anchor":null},
-        {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":50,"line_end":64,"anchor":null},
-        {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":65,"line_end":74,"anchor":null},
-        {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":75,"line_end":87,"anchor":null},
-        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":88,"line_end":103,"anchor":null}
+        {"header":"SUBCORE 19-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS","level":1,"line_start":1,"line_end":151,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":61,"anchor":null},
+        {"header":"2. Why At-Risk Sentients and Survivors Need Explicit Safeguards","level":3,"line_start":62,"line_end":85,"anchor":null},
+        {"header":"3. Immediate Safety and Interim Protection","level":3,"line_start":86,"line_end":104,"anchor":null},
+        {"header":"4. Privacy, Non-Disclosure, and Record Safety","level":3,"line_start":105,"line_end":126,"anchor":null},
+        {"header":"5. Trauma-Informed Participation, Evidence, and Restorative Support","level":3,"line_start":127,"line_end":151,"anchor":null}
       ]
     },
     "subcore_20.010_governance_disclosure.md": {
