@@ -193,7 +193,11 @@ Who holds each of the four seats in a system certification is set out in full in
 
 ##### 3.1.2 Technical Forums
 
-Technical Forums supply the technical component findings for the System Certification Record, within their lawful scope, and answer the technical questions the lead forum sends them for ruling. Their role in full, including health and safety information under **Article III-F** (*Safe Products and Health Information*) and the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component role, is in [Subcore 8-C §4.1 Technical Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#41-technical-forums).
+Technical Forums supply the technical component findings for the System Certification Record, within their lawful scope, and answer the technical questions the lead forum sends them for ruling. Their role in full is in [Subcore 8-C §4.1 Technical Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#41-technical-forums). It includes:
+
+- health and safety information under **Article III-F** (*Safe Products and Health Information*);
+- durable-product facts under **Article II** (*Material Stewardship and Durable-Use Integrity*); and
+- the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component role.
 
 <a id="313-integrity-forums"></a>
 

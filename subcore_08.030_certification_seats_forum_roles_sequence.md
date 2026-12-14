@@ -137,8 +137,9 @@ Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Compon
   - Maintain and apply technical specifications, measurement methods, testing protocols, expert-evidence standards, methods for reducing uncertainty, and technical adequacy findings, within their lawful scope;
   - Supply **component findings** for the System Certification Record. These include findings on system-class-scaled assurance and data-handling infrastructure under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
   - Answer the technical questions the lead forum sends them for ruling, for the System Certification Record, as [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) allows;
-- **Health and sentience status:**
-  - Supply component findings on health and safety information where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety. [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) tests this under **Article III-F** (*Safe Products and Health Information*). The technical finding is whether warnings, health claims, nutrition facts, ingredients, and allergen information are accurate, backed by evidence, and kept current, and whether they say plainly what is unknown or untested; and
+- **Products, health, and sentience status:**
+  - Supply component findings on health and safety information where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety. [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) tests this under **Article III-F** (*Safe Products and Health Information*). The technical finding is whether warnings, health claims, nutrition facts, ingredients, and allergen information are accurate, backed by evidence, and kept current, and whether they say plainly what is unknown or untested;
+  - Supply component findings on durable and network-dependent products where [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) applies under **Article II** (*Material Stewardship and Durable-Use Integrity*). The technical finding is whether durability, lifespan, and support claims are accurate, whether repair is practicable, what updates and network dependencies do to the product, and whether continuity plans would work; and
   - Hold the [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component role (indicator evaluation, expert evidence, and bounded uncertainty):
     - This applies where certification materially affects who counts as a **sentient** for rights, standing, or protection purposes, consistent with [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
     - Technical Forums are the default lead under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook).
@@ -184,9 +185,14 @@ Where an institution is involved, Institutional Forums:
     - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*);
     - **Article VI-C** (*Nondiscrimination*);
     - **Article VI-D** (*Accessibility*);
+  - **Products:**
+    - **Article II** (*Material Stewardship and Durable-Use Integrity*), Articles II-A to II-F;
+    - **Article III-F** (*Safe Products and Health Information*);
   - **Reliability:**
     - **Article XVII** (*Right to Reliable and Trustworthy Systems*); and
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*), with [**Safe Conditions**](subcore_03.075_band_continuity.md#safe-conditions).
+
+  For the two product floors, Technical Forums supply the factual findings under [§4.1 Technical Forums](#41-technical-forums), and Institutional Forums decide, on those findings, whether the floor holds.
 
 <a id="44-constitutional-and-other-regular-forum-families"></a>
 

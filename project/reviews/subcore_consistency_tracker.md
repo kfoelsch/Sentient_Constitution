@@ -69,7 +69,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 31b | 7-N | [subcore_07.140_public_compensation_office.md](../../subcore_07.140_public_compensation_office.md) | Done | New 2026-12-13 (move 1556) |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Done |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
-| 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Cleanup done; decision pending |  |
+| 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Done |  |
 | 35 | 8-D | [subcore_08.040_system_alignment_certification_forum_process_outcomes.md](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 36 | 8-E | [subcore_08.050_system_certification_record_contents.md](../../subcore_08.050_system_certification_record_contents.md) | Not checked |  |
 | 37 | 8-F | [subcore_08.060_system_alignment_certification_records_recertification.md](../../subcore_08.060_system_alignment_certification_records_recertification.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
