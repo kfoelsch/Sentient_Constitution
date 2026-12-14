@@ -52,7 +52,7 @@ This file is the joint-structure implementation home for **CJS-3.140 §13** (*Op
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
   - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
-- Read with: **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*).
+- Read with: **CJS-3.140 §14** (*Operational Clusters*).
 </details>
 
 <br>
@@ -93,7 +93,7 @@ Subsection-local shorthand applies only inside the subsection where it appears, 
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
   - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
-- Read with: **CJS-3.140 §14** (*Operational Clusters*); **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*).
+- Read with: **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*).
 </details>
 
 <br>
