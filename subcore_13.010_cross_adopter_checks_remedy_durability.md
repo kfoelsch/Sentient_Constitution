@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in Chapter Nineteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Nineteen keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen, now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), which keeps the final standing effect, anti-aggregation, the plain statement of effect, public notice, restoration, and the other enforcement-realism rules whole, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); [CS-4.320 §9](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls) (*Cross-jurisdiction execution and anti-evasion controls*).
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
-Subcore 13-A is the constitutional owner of two sets of detail that Chapter Nineteen relies on: how a gatekeeper check crosses from one adopter to another, with the levels of trust, the lock floor, and how a level of trust is set and lowered; and what makes a remedy system durable, with the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum. [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*Final Standing Effect, Restoration, and Enforcement*).
+- Read with: [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) (*Special Locks in Detail*).
+
+</details>
+
+<br>
+
+Subcore 13-A is the constitutional owner of two sets of detail that Chapter Thirteen relies on: how a gatekeeper check crosses from one adopter to another, with the levels of trust, the lock floor, and how a level of trust is set and lowered; and what makes a remedy system durable, with the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum. [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Chapter Thirteen says that a lock follows a sentient across a border without their whole Standing Record, and that remedies must be funded as well as punishments. This file sets out how both work, the same way for every adopter.*
 
 ### 2. Why the Detail Is the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*Final Standing Effect, Restoration, and Enforcement*).
+- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
+
+</details>
+
+<br>
 
 *In plain terms: if adopters wrote their own rules for sharing answers across borders or for funding remedy, a Standing Record could leak through a friendly neighbor, and punishments could be funded while repair starves.*
 
@@ -44,34 +64,49 @@ Two adopters that trust each other are tempted to share more than they should, a
 <a id="3-gatekeeper-checks-across-adopters"></a>
 ### 3. Gatekeeper Checks Across Adopters
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+- Read with: [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity).
+
+</details>
+
+<br>
+
 *In plain terms: who may ask across a border, what answer they get at each level of trust, who sets the level of trust, and how it is lowered.*
 
 This section sets out how a gatekeeper check crosses from one adopter to another, who sets the level of trust between adopters, and what a level of trust can never do:
 
 **The gatekeeper check and the levels of trust:**
 
-- **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
-- **Levels of trust:** Each adopter decides the level of trust it extends to each other adopter. The default is the public level. The levels of trust are:
-  - **Public level:** the adopter reads the other's public notices under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) and answers lock checks under the lock floor below, and nothing more. It sends and receives no other gatekeeper checks.
-  - **Notice level:** the public level, plus recognition of the other adopter's decision packages under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls), so that a lock or remedy can be recognized and acted on.
-  - **Query level:** the notice level, plus gatekeeper checks. The answering adopter answers a gatekeeper check from the other adopter's gatekeepers on the same terms as a local one, and records each request on the subject's Standing Record at the answering adopter, as Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects requires.
-  - **Joint level:** the query level, plus a transfer of Standing Records between the adopters, or custody under one record custodian. A transfer happens only after the sentient is told, under a key plan agreed before the transfer, and with a way for the sentient to exit that is reversible.
-- <a id="lock-floor"></a>**Lock floor:** Whatever the level of trust, every adopter answers a **lock check** from a gatekeeper of any adopter that has published an Adoption Charter or Adoption Transition Record.
-  - A lock check asks only whether a standing lock, including a special lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks), applies to the asker's own gated pathway for the subject.
-  - The answer is the same narrow answer Chapter Nineteen §3.1 Anti-Aggregation of Gated-Pathway Effects gives at home: whether a lock applies to that gated pathway, and nothing about slots, contribution, or the underlying events.
-  - The answering adopter confirms that the asker is a gatekeeper for that gated pathway at an adopter with a published document, records the request on the subject's Standing Record as Chapter Nineteen §3.1 Anti-Aggregation of Gated-Pathway Effects requires, and may refuse an asker that has passed answers on.
-  - The floor lets a verified lock follow the sentient across a boundary without letting the Standing Record behind it travel.
-- **Direction:** A level of trust is one-way unless the two adopters agree otherwise. What adopter A answers for adopter B rests on A's decision about B. Adopters may agree common standards among themselves, and levels between adopters that follow a common standard may follow it.
-- **What no level of trust does:** No level of trust widens what a gatekeeper check may answer under Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record to a party they name. Those limits hold at every level of trust.
+- **Finding the custodian and trust:**
+  - **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) ([Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
+  - **Levels of trust:** Each adopter decides the level of trust it extends to each other adopter. The default is the public level. The levels of trust are:
+    - **Public level:** the adopter reads the other's public notices under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) and answers lock checks under the lock floor below, and nothing more. It sends and receives no other gatekeeper checks.
+    - **Notice level:** the public level, plus recognition of the other adopter's decision packages under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls), so that a lock or remedy can be recognized and acted on.
+    - **Query level:** the notice level, plus gatekeeper checks. The answering adopter answers a gatekeeper check from the other adopter's gatekeepers on the same terms as a local one, and records each request on the subject's Standing Record at the answering adopter, as Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects requires.
+    - **Joint level:** the query level, plus a transfer of Standing Records between the adopters, or custody under one record custodian. A transfer happens only after the sentient is told, under a key plan agreed before the transfer, and with a way for the sentient to exit that is reversible.
+- **Lock floor and direction:**
+  - <a id="lock-floor"></a>**Lock floor:** Whatever the level of trust, every adopter answers a **lock check** from a gatekeeper of any adopter that has published an Adoption Charter or Adoption Transition Record.
+    - A lock check asks only whether a standing lock, including a special lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks), applies to the asker's own gated pathway for the subject.
+    - The answer is the same narrow answer Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects gives at home: whether a lock applies to that gated pathway, and nothing about slots, contribution, or the underlying events.
+    - The answering adopter confirms that the asker is a gatekeeper for that gated pathway at an adopter with a published document, records the request on the subject's Standing Record as Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects requires, and may refuse an asker that has passed answers on.
+    - The floor lets a verified lock follow the sentient across a boundary without letting the Standing Record behind it travel.
+  - **Direction:** A level of trust is one-way unless the two adopters agree otherwise. What adopter A answers for adopter B rests on A's decision about B. Adopters may agree common standards among themselves, and levels between adopters that follow a common standard may follow it.
+- **Limits:**
+  - **What no level of trust does:** No level of trust widens what a gatekeeper check may answer under Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record to a party they name. Those limits hold at every level of trust.
 
 **How a level of trust is set:**
 
 - **What sets the level of trust:**
-  - The adopter's Institutional Forum decides, under the forum authority assignment named in its Adoption Charter or Adoption Transition Record. That forum must be separate from the record custodian seat for the Standing Records it decides about. An adopter with no forum authority assignment, even a provisional one, extends only the public level. An adopter whose entries are still provisional extends no more than the notice level.
-  - Technical Forum Domains advise the Institutional Forum on privacy and security, including custody practice, key handling, and audit. Their advice is published with the decision.
-  - A decision that departs from that advice must meet [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny): written reasons that answer the advice, publication, and review by a forum outside the deciding adopter.
-  - A forum that also serves the other adopter says so in its published reasons and states how that conflict was screened. Recusal under [CF-16.410 §7 Recusal Triggers](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-7-recusal-triggers) applies to its members.
-  - The decision, its reasons, and the advice are published in the Adoption Charter. Raising or lowering a level of trust is a new dated version.
+  - **Who decides:**
+    - The adopter's Institutional Forum decides, under the forum authority assignment named in its Adoption Charter or Adoption Transition Record. That forum must be separate from the record custodian seat for the Standing Records it decides about. An adopter with no forum authority assignment, even a provisional one, extends only the public level. An adopter whose entries are still provisional extends no more than the notice level.
+    - Technical Forum Domains advise the Institutional Forum on privacy and security, including custody practice, key handling, and audit. Their advice is published with the decision.
+    - A decision that departs from that advice must meet [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny): written reasons that answer the advice, publication, and review by a forum outside the deciding adopter.
+  - **Conflicts and publication:**
+    - A forum that also serves the other adopter says so in its published reasons and states how that conflict was screened. Recusal under [CF-16.410 §7 Recusal Triggers](corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-16410-7-recusal-triggers) applies to its members.
+    - The decision, its reasons, and the advice are published in the Adoption Charter. Raising or lowering a level of trust is a new dated version.
 - **Lowering a level of trust:** An adopter lowers a level of trust on published reasons, for example passing a gatekeeper answer on, refusing an audit, or a failure in record custody or key practice, and gives notice to the other adopter. The Institutional Forum decides whether the lowering is urgent and says so in its reasons. An urgent lowering takes effect on notice. Any other lowering takes effect at the end of the **lowering notice period**, which is fourteen calendar days from the notice. Lowering a level of trust does not end a lock already in force; [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity) still applies through forums and law.
 - **Whose decision it is:** A level of trust is the deciding adopter's own decision. The adopter on the other side has no right to contest it, and no forum hears it on that adopter's application. Two checks stay inside the deciding adopter: a sentient under that adopter's authority may challenge the decision through that adopter's own forum process, and a departure from technical advice meets Heightened Scrutiny as set out above. Where a challenge alleges that the deciding forum was itself biased, captured, or conflicted, the cross-forum anti-self-judging rule in [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies.
 
@@ -83,18 +118,29 @@ This section sets out how a gatekeeper check crosses from one adopter to another
 <a id="4-remedy-system-durability-and-parity"></a>
 ### 4. Remedy-System Durability and Parity
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
+- Read with: [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
+
+</details>
+
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: remedy bodies need real staff, money, and independence, and remedies must be funded at least as well as locks and enforcement.*
 
 Forums, oversight bodies, complaint offices, technical review bodies, and rights-sensitive administrative systems must have sufficient:
 
-- staffing;
-- funding;
-- independence;
-- records capacity;
-- accessibility; and
-- succession planning.
+- **Staff and money:**
+  - staffing;
+  - funding;
+- **Independence and records:**
+  - independence;
+  - records capacity;
+- **Access and succession:**
+  - accessibility; and
+  - succession planning.
 
 Capacity duties scale with:
 
@@ -120,27 +166,32 @@ Those systems must meet the standards below, and each body has its own role:
 
 The following violate this rule where they foreseeably nullify challenge or remedy:
 
-- designed backlog;
-- inaccessible intake;
-- chronic underfunding;
-- dependence on a single fragile office; or
-- chronic milestone failure.
+- **Delay and access:**
+  - designed backlog;
+  - inaccessible intake;
+- **Funding and fragility:**
+  - chronic underfunding;
+  - dependence on a single fragile office; or
+  - chronic milestone failure.
 
 Under-appointment of **Integrity**, **Constitutional**, or **Environment** forum benches, or of **Technical Forum Domains** benches that hear sentience-status adjudication, is a durability failure under this section, read with [Chapter Twenty §3.2.5 Forum Appointment Independence Requirement](core_20.000_governance.md#325-forum-appointment-independence-requirement).
 
 <a id="remedy-parity-funding-minimum"></a>
 **Remedy-parity funding minimum.** For each system class an adopter administers:
 
-- **The minimum:** the capacity funded for remedy, restoration, and reassessment must be no less than the capacity funded for lock administration, enforcement, and safeguard imposition on the same class.
-- **Public figures:** the ratio must be published with the [§3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire figures.
-- **Departing from parity:** an adopter that departs from parity must:
-  - record the reasons under [Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction); and
-  - show, on the integration record, that remedy commencement and restoration review are nonetheless meeting their tier windows.
-- **Parity and the tripwire stay separate:**
-  - budget parity does not excuse a tripped [§3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire; and
-  - a met tripwire does not excuse silent departure from parity.
-- **Starting reserve:** when an adopter first stands up lock machinery for a class of systems, it must hold a reserve for remedy, restoration, and reassessment on that class. The reserve must be enough to meet the parity minimum until ongoing funding is in place.
-- **Ongoing funding:** revenue from a class of systems should support the necessary remedies that arise from their use. Where it does not, that points to misaligned funding levels, misaligned governance, or both.
+- **The minimum and its figures:**
+  - **The minimum:** the capacity funded for remedy, restoration, and reassessment must be no less than the capacity funded for lock administration, enforcement, and safeguard imposition on the same class.
+  - **Public figures:** the ratio must be published with the [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire figures.
+- **Departures and the tripwire:**
+  - **Departing from parity:** an adopter that departs from parity must:
+    - record the reasons under [Chapter Twenty §5.1 Stewardship Direction](core_20.000_governance.md#51-stewardship-direction); and
+    - show, on the integration record, that remedy commencement and restoration review are nonetheless meeting their tier windows.
+  - **Parity and the tripwire stay separate:**
+    - budget parity does not excuse a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire; and
+    - a met tripwire does not excuse silent departure from parity.
+- **Funding:**
+  - **Starting reserve:** when an adopter first stands up lock machinery for a class of systems, it must hold a reserve for remedy, restoration, and reassessment on that class. The reserve must be enough to meet the parity minimum until ongoing funding is in place.
+  - **Ongoing funding:** revenue from a class of systems should support the necessary remedies that arise from their use. Where it does not, that points to misaligned funding levels, misaligned governance, or both.
 
 ---
 

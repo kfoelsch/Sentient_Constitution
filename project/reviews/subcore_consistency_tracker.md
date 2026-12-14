@@ -88,7 +88,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Done |  |
 | 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Done |  |
 | 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Done |  |
-| 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Not checked |  |
+| 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Done |  |
 | 54 | 14-A | [subcore_14.010_misconduct_pattern_applications.md](../../subcore_14.010_misconduct_pattern_applications.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue |
 | 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Not checked |  |
 | 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Not checked |  |
