@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1630:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1630_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1630_ARCHIVED_2026-12-14.md) (base commit `49fe48c89`). Entries retain their original wording.
-
-**One thousand six hundred and thirty-first move (Subcore 3-N consistency check; cleanup; 2026-12-14; uncommitted).** [Subcore 3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions) (*Oversight Definitions*) was compared with the core, the rest of Subcore 3, and implementation corpora. Cleanup clarified that 3-N is the canonical text home for Oversight definitions while Materiality's cross-leg ownership as the Integrative threshold gate is stated in 3-M §1; the One-Way Statistics Rule now uses the Covers, Rule, and Not a defense labels, preserving its existing limits. No other meaning change was made. The focused long-list pass reviewed the remaining list flags. In scope blocks with missing Rule or Not a defense entries are recorded for follow-up rather than supplied without a source-backed basis.
+**Historical moves 1527–1631:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1631_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1631_ARCHIVED_2026-12-14.md) (base commit `676181481`). Entries retain their original wording.
 
 **One thousand six hundred and thirty-second move (Subcore 3-L2 split-residue cleanup; 2026-12-14; uncommitted).** In [Subcore 3-L2](subcore_03.075_band_continuity_2.md#subcore-3-l2-continuity-definitions--semi-independent-terms-part-1), removed a duplicate cluster heading and corrected nine stale cluster labels from S3-K to S3-L2 after the approved re-lettering and split. No duty, authority, threshold, clock, or scope changed. The full consistency and mechanical passes remain underway.
 
