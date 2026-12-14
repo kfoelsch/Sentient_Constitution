@@ -66,10 +66,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **Cluster boundary:** [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
-- [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) — the forum-supervised process for determining whether a system demonstrates constitutional alignment sufficient for certification, validation, continued reliance, or deployment;
-- [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) — the bounded, time-bound, and contestable file that process produces;
-- [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) — the bounded dual-axis class findings (impact class and dependency type(s)) required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and incorporated into the System Certification Record when SAC runs;
-- [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) — the bounded type-and-handling findings required under Subcore 4-A (*Data Types*) as material audited information and incorporated into the System Certification Record when SAC runs.
+- **Certification process and record:**
+  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) — the forum-supervised process for determining whether a system demonstrates constitutional alignment sufficient for certification, validation, continued reliance, or deployment;
+  - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) — the bounded, time-bound, and contestable file that process produces.
+- **Required record contents:**
+  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) — the bounded dual-axis class findings (impact class and dependency type(s)) required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and incorporated into the System Certification Record when SAC runs;
+  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) — the bounded type-and-handling findings required under Subcore 4-A (*Data Types*) as material audited information and incorporated into the System Certification Record when SAC runs.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -472,15 +474,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **Scope:** where joint invocation is met, the joint read-with home for how systems stay safe, manage risk, recover after failure, and maintain the environmental and wellbeing conditions sentients need — under the **Continuity** and **Flourishing** aims.
 
 **Topic group members.** This group comprises:
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) — the non-negotiable duty to prevent, limit, and contain harm;
-- [Risk](subcore_03.075_band_continuity_2.md#risk) — how likely, fast, and severe that harm may be;
-- [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation) — the duty to actually evaluate systemic risk, not only list it;
-- [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) — the flourishing outcome those duties protect;
-- [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) — the biophysical conditions survival and wellbeing depend on;
-- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) — rollback and containment after disturbance;
-- [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) — honest recovery after disturbance, without masking root cause;
-- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) — escalation where failures spread across dependencies;
-- [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) — escalation where failures threaten civilization-scale or survival-critical layers.
+- **Protection and risk:**
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) — the non-negotiable duty to prevent, limit, and contain harm;
+  - [Risk](subcore_03.075_band_continuity_2.md#risk) — how likely, fast, and severe that harm may be;
+  - [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation) — the duty to evaluate systemic risk, not only list it.
+- **Protected conditions:**
+  - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) — the flourishing outcome those duties protect;
+  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) — the biophysical conditions survival and wellbeing depend on.
+- **Recovery and spread:**
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) — rollback and containment after disturbance;
+  - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) — honest recovery after disturbance, without masking root cause;
+  - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) — escalation where failures spread across dependencies;
+  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) — escalation where failures threaten civilization-scale or survival-critical layers.
 
 *Measurements (family routing):* Measured under the Continuity measurement family and Flourishing measurement family. Find the concrete measures on the member definitions below.
 
@@ -1081,21 +1086,25 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **Scope:** where joint invocation is met, the relationship between resource investment and constitutional outcomes.
 - **Dependent cluster:** where proportionality, necessity, and feasibility constraints intersect, [the dependent cluster](subcore_03.070_band_accountability.md#proportionality) governs joint satisfaction.
 - **Floor protection:** does not authorize efficiency gains or burden reduction achieved by weakening:
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-  - the Chapter Four Rights Floor;
-  - audit;
-  - [Contestability](subcore_03.070_band_accountability.md#contestability); or
-  - retrospective-review obligations.
+  - **Rights and constraints:**
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
+    - the Chapter Four Rights Floor.
+  - **Oversight and review:**
+    - audit;
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); or
+    - retrospective-review obligations.
 
 **Evaluation measure.** Where magnitude assessment is material, [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) may serve as one potential calibration measure for evaluating the scale of productive capacity contribution, burden reduction achievement, or efficiency gains in constitutional-outcome terms.
 
 **Topic group members.** This group comprises:
-- [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity) — an instrumental Stewardship and Governance outcome: durable, contestable ability to achieve constitutionally aligned outcomes;
-- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) — outcome-per-resource-consumed for constitutionally aligned results;
-- [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) — the system-level ability for meaningful participation without exploitation;
-- [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) — costs not traceable to constitutional outcomes;
-- [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty) — the affirmative stewardship obligation to minimize such friction where constitutionally safe.
+- **Capacity and results:**
+  - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity) — an instrumental Stewardship and Governance outcome: durable, contestable ability to achieve constitutionally aligned outcomes;
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) — outcome-per-resource-consumed for constitutionally aligned results; and
+  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity) — the system-level ability for meaningful participation without exploitation.
+- **Burden:**
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) — costs not traceable to constitutional outcomes; and
+  - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty) — the affirmative stewardship obligation to minimize such friction where constitutionally safe.
 
 *Measurements (family routing):* Measured under the Constitutional Performance measurement family. Find the concrete measures on [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency), [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity), and [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty) below.
 
