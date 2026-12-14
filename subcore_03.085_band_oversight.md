@@ -26,7 +26,7 @@
 
 ### 1. Purpose, Role, and Scope
 
-Chapter Three, Oversight band, is the constitutional owner of the **leaf definitions under the Oversight Tetrad leg**, including transparency, auditability, verification, truth, epistemic integrity, materiality, and related disclosure and assurance terms. Binding O/M/A/C and [Tetrad Leg Decomposition](subcore_03.055_apex_oversight_leg.md#oversight-tetrad-leg-decomposition) live in [subcore_03.055_apex_oversight_leg.md](subcore_03.055_apex_oversight_leg.md#oversight-constitutional). Do not duplicate leg-head O/M/A/C here.
+Subcore 3-N is the canonical text home for the Oversight-band definitions, including transparency, auditability, verification, truth, epistemic integrity, and related disclosure and assurance terms. The [Materiality](subcore_03.085_band_oversight.md#materiality) definition also appears here as an Oversight application; its cross-leg ownership as the Integrative threshold gate is stated in [Subcore 3-M §1](subcore_03.080_band_integrative.md#1-purpose-role-and-scope). Binding O/M/A/C and [Tetrad Leg Decomposition](subcore_03.055_apex_oversight_leg.md#oversight-tetrad-leg-decomposition) live in [Subcore 3-G](subcore_03.055_apex_oversight_leg.md#oversight-constitutional). Do not duplicate leg-head O/M/A/C here.
 | Cluster | Section |
 |---|---|
 | **Def.O1** | Transparency, Auditability, and Verification |
@@ -73,12 +73,13 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 - **What it is**
   - **In scope:**
-    - **Covers:** operating conditions in which systems or actors act to maximize their advantage in ways that can change [Risk](subcore_03.075_band_continuity_2.md#risk), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [System Capture](subcore_03.075_band_continuity_3.md#system-capture). It includes:
-      - abuse of system structure;
-      - coordination across instances;
-      - high-scale deployment: volume, concurrency, or reach at which behavior or effects can differ from small-scale or lab use;
-      - repeated interaction; and
-      - adaptive or intentional misuse.
+    - **Covers:** operating conditions in which systems or actors act to maximize their advantage in ways that can change [Risk](subcore_03.075_band_continuity_2.md#risk), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [System Capture](subcore_03.075_band_continuity_3.md#system-capture). These include:
+      - **system structure and interaction:**
+        - abuse of system structure;
+        - coordination across instances; and
+        - repeated interaction;
+      - **scale:** high-scale deployment by volume, concurrency, or reach where behavior or effects can differ from small-scale or lab use; and
+      - **strategy:** adaptive or intentional misuse.
   - **Out of scope:** this entry does not govern:
     - ordinary benign use;
     - ideal-lab testing; or
@@ -151,12 +152,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Upstream: Principles: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Cluster component: [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Risk](subcore_03.075_band_continuity_2.md#risk),
-  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and
-  - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+  - **what changes the required level:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+  - **how to apply it:** [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity), [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
 - Downstream: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — class-scaled whole-system evaluation duty.
 
 </details>
@@ -194,10 +191,9 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <a id="classification-scaled-governance-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - one-size-fits-all oversight that ignores real differences in stake;
-    - a class label that understates the system's real stake, impact, dependency, or risk;
-    - running or labeling a system below what its full effects warrant; or
-    - skipping class-based duties when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Risk](subcore_03.075_band_continuity_2.md#risk) require stronger governance.
+    - **wrong oversight level:** one-size-fits-all oversight that ignores real differences in stake;
+    - **understated class:** a class label that understates the system's real stake, impact, dependency, or risk, or running or labeling a system below what its full effects warrant; or
+    - **skipped class duties:** failing to apply duties tied to the system's class when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Risk](subcore_03.075_band_continuity_2.md#risk) require stronger governance.
 
 ---
 
@@ -268,11 +264,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
 - Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
 - Read with:
-  - [Gate](subcore_03.085_band_oversight.md#gate),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **what must pass:** [Gate](subcore_03.085_band_oversight.md#gate), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability); and
+  - **how it scales and can be reversed:** [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 
 </details>
 
@@ -290,15 +283,11 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - **What it is**
   - **In scope:**
     - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
-      - what is measured;
-      - the threshold;
-      - who owns it; and
-      - who verifies it independently.
+      - **the test:** what is measured and the threshold; and
+      - **responsibility:** who owns the criterion and who verifies it independently.
     - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
-      - continuity of critical services and survival-supporting access;
-      - readiness of oversight, audit, and contestability pathways;
-      - whether rollback and fallback are feasible; and
-      - Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
+      - **continuity and oversight:** continuity of critical services and survival-supporting access, and readiness of oversight, audit, and contestability pathways; and
+      - **reversibility and rights:** whether rollback and fallback are feasible, and Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
   - **Out of scope:** this entry does not govern:
     - goals or aspirations that cannot be measured;
     - the contents of a particular plan's criteria, which stay with that plan; or
@@ -339,17 +328,21 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 - Upstream: Principles: [Chapter Two §12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (2.020 §12.1.3) (*heightened thresholds*).
 - Read with:
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and
-  - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
+  - **review standards:**
+    - [Necessity](subcore_03.070_band_accountability.md#necessity);
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+  - **scale and uncertainty:**
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance); and
+    - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
 - Downstream:
-  - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-  - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*);
-  - [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*);
-  - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*);
-  - [Chapter Twenty-Two §4](core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
+  - **rights and high-stakes acts:**
+    - [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
+    - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
+    - [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*); and
+  - **formal decisions:**
+    - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*); and
+    - [Chapter Twenty-Two §4](core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
 </details>
 
@@ -359,7 +352,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 - **What it is**
   - **In scope:**
-    - **Covers:** one stricter review standard with two levels. **Heightened scrutiny** applies wherever a provision calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. **Highest scrutiny** applies only where a provision expressly names it.
+    - **Covers:** one stricter review standard with two named levels: **Heightened scrutiny** applies wherever a provision calls for heightened scrutiny, heightened constitutional scrutiny, or heightened review. **Highest scrutiny** applies only where a provision expressly names it.
     - **Rule:** what each level of scrutiny requires:
       - **heightened scrutiny:**
         - the actor seeking to act, continue, or expand must show that the requirements are met;
@@ -465,15 +458,18 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - **Scope:** where joint invocation is met, the Oversight home for two questions — when do effects matter enough constitutionally, and do the metrics still track reality? Evaluation must rest on real effects — not on manipulable proxies.
 
 **Topic group members.** This group comprises:
-- [Material](subcore_03.085_band_oversight.md#material) — whether effects are big enough to matter constitutionally.
-- [Materiality](subcore_03.085_band_oversight.md#materiality) — the method for classifying that, for systems or events.
-- [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) — where the line sits in each of nine domains, which tells whether an act is material and whether an Operating Party needs a System Charter or Institutional Charter.
-- [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) — bars gaming boundaries to shrink the picture.
-- [Material Impact](subcore_03.085_band_oversight.md#material-impact) — how far, how large, and how severe the effects are.
-- [Material Risk](subcore_03.085_band_oversight.md#material-risk) — how likely, how fast, and how hard to undo the harm may be.
-- [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) — defaults to caution when the answer is unclear.
-- [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — flags when a metric no longer matches reality, including when the score is cooked while conditions worsen.
-- [Material Degradation](subcore_03.085_band_oversight.md#material-degradation) — a real drop in a protected condition such as safety, epistemic integrity, or meaningful agency.
+- **Threshold and scope:**
+  - [Material](subcore_03.085_band_oversight.md#material) — whether effects are big enough to matter constitutionally;
+  - [Materiality](subcore_03.085_band_oversight.md#materiality) — the method for classifying that, for systems or events; and
+  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) — where the line sits in each domain listed below, which tells whether an act is material and whether an Operating Party needs a System Charter or Institutional Charter.
+- **Effects and uncertainty:**
+  - [Material Impact](subcore_03.085_band_oversight.md#material-impact) — how far, how large, and how severe the effects are;
+  - [Material Risk](subcore_03.085_band_oversight.md#material-risk) — how likely, how fast, and how hard to undo the harm may be; and
+  - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty) — defaults to caution when the answer is unclear.
+- **Integrity and change:**
+  - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint) — bars gaming boundaries to shrink the picture;
+  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — flags when a metric no longer matches reality, including when the score is cooked while conditions worsen; and
+  - [Material Degradation](subcore_03.085_band_oversight.md#material-degradation) — a real drop in a protected condition such as safety, epistemic integrity, or meaningful agency.
 
 <a id="materiality-operator-phrases"></a>
 
@@ -500,11 +496,8 @@ Implication can exist without misalignment. Misalignment always implies material
   - **whole-system evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), for materiality and evaluation completeness;
   - **principles:** [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), where proportionality is read with material effects.
 - Read with:
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **effects:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); and
+  - **classification:** [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
 
 </details>
 
@@ -552,11 +545,8 @@ Implication can exist without misalignment. Misalignment always implies material
   - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and
-  - [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - **effects and scope:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); and
+  - **recording the determination:** [Auditability](subcore_03.085_band_oversight.md#auditability).
 
 </details>
 
@@ -638,42 +628,46 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1); and
   - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): keeping Class P, and the move from Class P to Class L.
 - Read with:
-  - [Material](subcore_03.085_band_oversight.md#material),
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
-  - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint),
-  - [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act),
-  - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line),
-  - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Harm](subcore_03.070_band_accountability_3.md#harm),
-  - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm),
-  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), and
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **materiality tests:**
+    - [Material](subcore_03.085_band_oversight.md#material);
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk); and
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality);
+  - **classification and integrity:**
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality);
+    - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint);
+    - [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act);
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); and
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
+  - **other factors that affect the threshold:**
+    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm); and
+    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
 
 - Read with: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*how risk is assessed, weighed, and borne*).
 </details>
 
 <br>
 
-*In plain terms: this one list of nine questions does two jobs. It tells whether an act, or an ongoing activity, is material: does it matter enough that duties attach to it? And it tells whether a group needs a System Charter or Institutional Charter: it does when what the group itself does is material in any one area. A quilting circle, a book club, and a community choir answer no to all nine, so they need neither a System Charter nor an Institutional Charter. A hospital (it answers yes on survival, safety, and custody) or a bank (livelihood, custody, and dependence) answers yes on several, so each needs one. A single yes is enough, and size does not matter: a three-member group that runs a clinic needs a System Charter or Institutional Charter just as a large hospital does. Either one is a public statement that the group writes and publishes itself, saying what it claims authority to do and who holds each role. No outside office approves it, and a group that is late or has none is told to fix it, not shut down. The right to form and run a group stands, with only the exceptions in [Chapter Five §4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).*
+*In plain terms: the domain questions test survival and essential access, safety, authority over others, livelihood and economic terms, custody, information and truth, dependence and exit, ecology, and systemic and irreversible effects. For an official act, a yes in any area makes the act material. For an Operating Party, a yes in any area means its activity is material and its duties attach; where that activity reaches beyond its own household or tightly bounded private circle, it must publish a System Charter or Institutional Charter. A quilting circle, book club, or community choir that falls below every area does not need to publish either document. A hospital may cross the line in survival, safety, and custody; a bank may cross it in livelihood, custody, and dependence. The test does not depend on size: a three-member group that runs a clinic follows it just as a large hospital does. Either a System Charter or Institutional Charter is a public statement the group writes and publishes, setting out its claimed authority and who holds each role. No outside office approves it. A group that is late or has published neither is told to fix that, not shut down. The right to form and run a group stands, subject to the exceptions in [Chapter Five §4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).*
 
 - **What it is**
   - **In scope:**
     - **Covers:** the two ways the list is used, both where a duty either applies or does not. Once a duty applies, how strong it is still follows [material stake](core_00.000_preamble.md#material-stake) under [Materiality](subcore_03.085_band_oversight.md#materiality).
       - **The act test, is this material?** For an official act, the list supplies the "material" half of a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act): an act that others must follow or may rely on as settled, and whose effect meets a "material when" test in any domain, is a materially binding act and takes the four seats and an Act Record.
-        - An act that is not material in any of the nine domains is not a materially binding act, however it is labeled.
+        - An act that is not material in any of the listed domains is not a materially binding act, however it is labeled.
         - For conduct that is not an official act, such as running a service, holding records, or working in an ecosystem, the list tells whether the conduct is material and so which owner's duties attach.
         - The authority question is about acts. Most of the others are mostly about ongoing conduct.
       - **The Operating Party test, does this Operating Party need a System Charter or Institutional Charter?** An act or activity counts as an Operating Party's own when the Operating Party takes it in its own name or sets it up to be taken.
-        - If what an Operating Party itself does is material in even one of the nine areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
+        - If what an Operating Party itself does is material in even one of the listed areas, and the effect reaches beyond its own household or tightly bounded private circle, the Operating Party is Class L or higher (Class L is the class for local, limited-impact Operating Parties), and it must publish a System Charter or Institutional Charter.
         - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) defines the classes.
         - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
         - A member acting alone does not make the Operating Party covered.
     - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them.
       - **beyond it:** effects that reach others, or that others rely on; and
-      - **not a private unit:** ordinary community activity open to others, which the nine questions test.
+      - **not a private unit:** ordinary community activity open to others, which the domain questions test.
     - **Small businesses:** how the act test applies to a small business, meaning one run by a single sentient or a few. It decides its own affairs without a seat unless an act crosses a line.
       - **Its own decisions:** these are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away:
         - what it makes or sells;
@@ -681,28 +675,25 @@ Implication can exist without misalignment. Misalignment always implies material
         - whom it hires, and its hours; and
         - whom it buys from.
 
-        It places seats only on an act that is material in at least one of the nine areas, and its routine decisions are not split off one by one.
+        It places seats only on an act that is material in at least one listed area, and its routine decisions are not split off one by one.
       - **Policy once:** a recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy.
         - **applying it:** applying the published policy to a case is a clerical step that carries out an act already recorded; and
         - **no seat of its own:** that step needs none, unless it departs from the policy or changes its effect.
-      - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the nine questions imply, are published and open to review, and cannot move the line. Core sets no number.
+      - **Limits for routine choices:** An adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
       - **Seats in common:** A small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
-    - **The nine questions:** each question tells whether an act, or an Operating Party's ongoing activity, is material in one area. Each gives the test for being above its line, what falls below it, and where the duty itself lives:
+    - **Domain questions:** each question tells whether an act, or an Operating Party's ongoing activity, is material in one area. Each gives the test for being above its line, what falls below it, and where the duty itself lives:
       - **above the line:** the activity is material, and the duties of that area attach; and
       - **below the line:** the activity is not material, though every Constitutional Constraint still applies (see *No gate* under What must hold).
 
-      The nine questions are:
+      The domain questions are:
       - <a id="domain-specific-materiality-survival"></a>**Survival and essential access.** *Could others lose something they need to live if the Operating Party stopped?*
         - Material when: the Operating Party supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage, and those who rely on it cannot get a substitute in time.
         - Not material: sharing something others can easily get elsewhere.
         - Owners: **Article I** (*Environmental Survival*) and **Article III** (*Survival and Essential Access*).
       - <a id="domain-specific-materiality-safety"></a>**Safety.** *Could the activity hurt someone who did not choose that risk and cannot walk away?*
-        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases are:
-          - the care of dependents;
-          - products and services that can injure;
-          - hazardous materials and vehicles;
-          - advice given as medical or psychological care; and
-          - the working conditions of those the Operating Party directs.
+        - Material when: the activity creates a credible causal pathway (a believable, traceable route from what the Operating Party does to the harm) to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for a sentient who has not knowingly accepted the risk and cannot freely leave it. Typical cases include:
+          - **care and work:** care of dependents, medical or psychological care, and the working conditions of those the Operating Party directs; and
+          - **products and hazards:** products or services that can injure, and hazardous materials or vehicles.
         - Not material: risks that adults knowingly accept, can freely leave, and that ordinary life already carries.
         - Owners: [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), **Article III-D** (*Safe Working Conditions*), **Article VII** (*Self-Ownership*), and **Article VIII** (*Family, Care, and Developing Sentients*).
       - <a id="domain-specific-materiality-authority"></a>**Authority over others.** *Does the Operating Party make decisions that others must follow, or can treat as final, and that change what they can get or do?*
@@ -766,11 +757,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - any approval or license: a finding of domain-specific materiality classifies an Operating Party for the duties that attach, and grants nothing.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the answer in each of the nine domains rests on what the Operating Party actually does, decides, holds, and affects, with the reason written down where others can check it.
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the answer in each listed domain rests on what the Operating Party actually does, decides, holds, and affects, with the reason written down where others can check it.
 
-    **Primary assessment:** Take the nine questions one at a time. For each, ask whether the act or activity meets the "material when" test. Go by what the Operating Party actually does, decides, holds, and affects, not by its label, size, or legal form. Write down the answer for each domain with a reason. The act or activity is material if any one is a yes. When the question is whether an Operating Party needs a System Charter or Institutional Charter, run the questions across everything the Operating Party does as an Operating Party, and the Operating Party is covered if any one is a yes. For an Operating Party that plainly crosses none, one short statement, written by the Operating Party, that it is below the line in every domain, with the reason, is enough.
+    **Primary assessment:** Take the domain questions one at a time. For each, ask whether the act or activity meets the "material when" test. Go by what the Operating Party actually does, decides, holds, and affects, not by its label, size, or legal form. Write down the answer for each domain with a reason. The act or activity is material if any one is a yes. When the question is whether an Operating Party needs a System Charter or Institutional Charter, run the questions across everything the Operating Party does as an Operating Party, and the Operating Party is covered if any one is a yes. For an Operating Party that plainly crosses none, one short statement, written by the Operating Party, that it is below the line in every domain, with the reason, is enough.
 
-    Apply the nine questions together under these rules:
+    Apply all domain questions together under these rules:
     - **One yes is enough:** An Operating Party is covered when any one question gets a yes. A no in one domain does not cancel a yes in another.
     - **A practice license settles Safety:**
       - **a license makes the act material:** a technical forum finding that names a practice license for an act (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety. An Operating Party that performs a licensed act for others is therefore at least Class L;
@@ -888,7 +879,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](core_00.000_preamble.md#material-stake).
 - Downstream:
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (*the nine questions are put to an Operating Party*);
+  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (*the domain tests are applied to an Operating Party*);
   - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*whether an Operating Party must publish a System Charter or Institutional Charter*);
   - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) (*its class*); and
   - [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) (*an Operating Party that has published a System Charter or Institutional Charter, or must*).
@@ -901,7 +892,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - [Governance](subcore_03.070_band_accountability_2.md#governance), and
   - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint).
 - Distinguish:
-  - **who it is:** an Operating Party is whoever the nine questions of Domain-Specific Materiality are put to, before it is known whether it is a System, an Institution, or a smaller group;
+  - **who it is:** an Operating Party is whoever the Domain-Specific Materiality tests are applied to, before it is known whether it is a System, an Institution, or a smaller group;
   - **wider than a Chartered Party:** it is wider than a System or an Institution, and wider than a [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party). Every Chartered Party is an Operating Party, but a Class P Operating Party that has not published a System Charter or Institutional Charter is not a Chartered Party;
   - **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), not in this entry. Naming an Operating Party adds no duty, no class, and no gate.
 
@@ -909,7 +900,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <br>
 
-*In plain terms: an **Operating Party** is whoever actually does the activity: a single sentient, a group of sentients acting together, a system, or an institution. The nine questions in Domain-Specific Materiality are put to it. If what it does is material in any one area, it is Class L or higher and must publish a System Charter or Institutional Charter, which makes it a Chartered Party. If not, it stays Class P. Naming the party adds no duty and gates nothing.*
+*In plain terms: an **Operating Party** is whoever actually does the activity: a single sentient, a group of sentients acting together, a system, or an institution. The Domain-Specific Materiality tests are applied to it. If its activity is material in any listed area, it is Class L or higher and must publish a System Charter or Institutional Charter, which makes it a Chartered Party. If not, it stays Class P. Naming the party adds no duty and gates nothing.*
 
 - **What it is**
   - **In scope:**
@@ -1866,6 +1857,9 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:** The rule that any source, including violation findings and case files, may be counted in statistics, research, or measurement, and that data held for those purposes is never used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any body that holds or receives it, unless the sentient concerned consents.
+    - **Covers:** counting data from any source, including violation findings and case files, in statistics, research, or measurement.
+    - **Rule:** data held for statistics, research, or measurement must never be used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any body that holds or receives it, unless the sentient concerned consents.
+    - **Not a defense:** holding or receiving data for statistics, research, or measurement does not authorize its use against a sentient it identifies without that sentient's consent.
   - **Out of scope:**
     - the uses that an original record, such as a violation finding or a case file, keeps under its own duties and review routes;
     - published totals that identify no sentient, and totals about a named body acted on through that body's ordinary routes —
