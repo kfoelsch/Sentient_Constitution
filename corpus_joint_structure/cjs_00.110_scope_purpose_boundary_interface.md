@@ -19,28 +19,34 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions; and [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
+- Upstream: [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions; and [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
 - Downstream:
-  - **CJS-0.110 §0** (*Purpose, Role, and Scope*),
-  - **CJS-0.110 §1** (*Section Identifiers and Article References*), and
-  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*) in this file;
-  - [CJS-24.105 §7](cjs_24.105_drafting_contracts.md#cjs-24105-7-intentional-overlap-non-duplication-discipline) (*Intentional Overlap (Non-Duplication Discipline)*) through
-  - [CJS-24.105 §8.1](cjs_24.105_drafting_contracts.md#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
-  - [CJS-6.105 §9](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions) (*Boundary between Support Roles and Merits Decisions*) through
-  - [CJS-6.105 §11](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Classification Alignment for Supervised Scope*);
-  - [CJS-3.140 §13](cjs_03.140_odef_parse_mechanics.md#cjs-3140-13-operational-structure-and-subsection-local-terminology) (*Operational Structure and Subsection-Local Terminology*) through
-  - [CJS-3.140 §14](cjs_03.140_odef_parse_mechanics.md#cjs-3140-14-operational-clusters) (*Operational Clusters*).
+  - **This file:**
+    - **CJS-0.110 §0** (*Purpose, Role, and Scope*),
+    - **CJS-0.110 §1** (*Section Identifiers and Article References*), and
+    - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*) in this file;
+  - **Drafting and support contracts:**
+    - [CJS-24.105 §7](cjs_24.105_drafting_contracts.md#cjs-24105-7-intentional-overlap-non-duplication-discipline) (*Intentional Overlap (Non-Duplication Discipline)*) through
+    - [CJS-24.105 §8.1](cjs_24.105_drafting_contracts.md#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
+    - [CJS-6.105 §9](cjs_06.105_support_hosting_classification.md#cjs-6105-9-boundary-between-support-roles-and-merits-decisions) (*Boundary between Support Roles and Merits Decisions*) through
+    - [CJS-6.105 §11](cjs_06.105_support_hosting_classification.md#cjs-6105-11-classification-alignment-for-supervised-scope) (*Classification Alignment for Supervised Scope*);
+  - **oDef parse mechanics:**
+    - [CJS-3.140 §13](cjs_03.140_odef_parse_mechanics.md#cjs-3140-13-operational-structure-and-subsection-local-terminology) (*Operational Structure and Subsection-Local Terminology*) through
+    - [CJS-3.140 §14](cjs_03.140_odef_parse_mechanics.md#cjs-3140-14-operational-clusters) (*Operational Clusters*).
 - Read with:
-  - **CJS-0.110** (*Scope, purpose, and boundary interface*);
-  - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*);
-  - **CJS-3.140** (*oDef Parse Mechanics*); and
-  - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
-  - **CJS-0.110 §0** (*Purpose, Role, and Scope*);
-  - **CJS-0.110 §1** (*Section Identifiers and Article References*);
-  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
-  - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
-  - **CJS-24.110** (*Specific joint interlocks and shared abstractions*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+  - **CJS families:**
+    - **CJS-0.110** (*Scope, purpose, and boundary interface*);
+    - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*);
+    - **CJS-3.140** (*oDef Parse Mechanics*); and
+    - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
+  - **Sections of this file:**
+    - **CJS-0.110 §0** (*Purpose, Role, and Scope*);
+    - **CJS-0.110 §1** (*Section Identifiers and Article References*);
+    - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
+  - **Reading stack and routing:**
+    - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
+    - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
+    - **CJS-24.110** (*Specific joint interlocks and shared abstractions*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 </details>
 
 <details>
@@ -71,19 +77,23 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 
 **What this layer owns**
 
-- joint structural expectations and integration interfaces that apply when two or more implementation layers materially interact;
-- the shared implementation-corpus contract other layers cite (**CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*));
-- section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md));
-- reusable joint operational definitions (**oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23));
-- cross-implementation topic routing and domain-specific joint rules (**CJS-0.105 §1** (*Cross-File Routing*), **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) through **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*), and **CJS-24.110** (*Specific joint interlocks*)). Drafting contracts: [cjs_24.105_drafting_contracts.md](cjs_24.105_drafting_contracts.md). Support, hosting, and classification seams: [cjs_06.105_support_hosting_classification.md](cjs_06.105_support_hosting_classification.md). Applicability, combined satisfaction, the default **CJS → CS → CI → CF** reading stack, and the [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) rule for jointly applicable incorporated obligations live in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer).
+- **Joint expectations and shared contract:**
+  - joint structural expectations and integration interfaces that apply when two or more implementation layers materially interact;
+  - the shared implementation-corpus contract other layers cite (**CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*));
+- **Identifiers, oDef, and routing:**
+  - section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md));
+  - reusable joint operational definitions (**oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23));
+  - cross-implementation topic routing and domain-specific joint rules (**CJS-0.105 §1** (*Cross-File Routing*), **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) through **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*), and **CJS-24.110** (*Specific joint interlocks*)). Drafting contracts: [cjs_24.105_drafting_contracts.md](cjs_24.105_drafting_contracts.md). Support, hosting, and classification seams: [cjs_06.105_support_hosting_classification.md](cjs_06.105_support_hosting_classification.md). Applicability, combined satisfaction, the default **CJS → CS → CI → CF** reading stack, and the [Fullest Protective Effect](../subcore_03.080_band_integrative.md#fullest-protective-effect) rule for jointly applicable incorporated obligations live in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer).
 
 **What this layer does not own**
 
-- constitutional term meaning and O/M/A/C definition mechanics — those remain in the Sentient Constitution (Chapter Three, including its subcore);
-- Rights Floors — those remain in Chapter Four;
-- system-class and steward taxonomies — those belong to **CS**;
-- institutional formation, authorization, oversight, correction, and dissolution — those belong to **CI**;
-- forum-family operational doctrine under Chapter Sixteen — those belong to **CF**.
+- **Constitutional text:**
+  - constitutional term meaning and O/M/A/C definition mechanics — those remain in the Sentient Constitution (Chapter Three, including its subcore);
+  - Rights Floors — those remain in Chapter Four;
+- **Other layers:**
+  - system-class and steward taxonomies — those belong to **CS**;
+  - institutional formation, authorization, oversight, correction, and dissolution — those belong to **CI**;
+  - forum-family operational doctrine under Chapter Sixteen — those belong to **CF**.
 
 **Authority stack.** This file does not create a separate authority stack. Use the constitutional [Authority Stack and Internal Hierarchy](../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) in Chapter Three, read with [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) for incorporation, edition custody, and anti-drift rules. Domain owners: [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
@@ -93,14 +103,16 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline; [Chapter Two §14.4](../core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) incorporation-layer reading; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
+- Upstream: [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline; [Chapter Two §14.4](../core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) incorporation-layer reading; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream:
-  - **CJS-0.110 §1** (*Section Identifiers and Article References*);
-  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
-  - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*);
-  - **CS-0.310** (*Scope, purpose, and boundary interface*);
-  - **CI-0.210** (*Scope, purpose, and legitimacy interface*);
-  - **CF-0.410** (*Scope, authority, and boundary rules*).
+  - **This file and routing:**
+    - **CJS-0.110 §1** (*Section Identifiers and Article References*);
+    - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
+    - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*);
+  - **Domain doors:**
+    - **CS-0.310** (*Scope, purpose, and boundary interface*);
+    - **CI-0.210** (*Scope, purpose, and legitimacy interface*);
+    - **CF-0.410** (*Scope, authority, and boundary rules*).
 - Read with:
   - **CJS-0.110 §0** (*Purpose, Role, and Scope*);
   - [Joint structure landing page](../corpus_joint_structure.md);
@@ -128,18 +140,20 @@ This file, **CJS-0.110** (*Scope, purpose, and boundary interface*), is the **bi
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [CJS-0.110 §0](#cjs-0110-0-purpose-role-and-scope) (*Purpose, Role, and Scope*) purpose of this layer; [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline; [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) combined satisfaction and default reading stack.
+- Upstream: [CJS-0.110 §0](#cjs-0110-0-purpose-role-and-scope) (*Purpose, Role, and Scope*) purpose of this layer; [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline; [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) combined satisfaction and default reading stack.
 - Downstream: **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*); **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 - Read with:
-  - **CJS-0.110 §1** (*Section Identifiers and Article References*);
-  - References:
-    - **CJS-0.110** (*Scope, purpose, and boundary interface*),
-    - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*),
-    - **CJS-3.140** (*oDef Parse Mechanics*), and
-    - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
-  - [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23);
-  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
-  - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
+  - **CJS families:**
+    - **CJS-0.110 §1** (*Section Identifiers and Article References*);
+    - References:
+      - **CJS-0.110** (*Scope, purpose, and boundary interface*),
+      - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*),
+      - **CJS-3.140** (*oDef Parse Mechanics*), and
+      - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
+  - **oDef, contract, and routing:**
+    - [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23);
+    - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
+    - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
 </details>
 
 <br>
@@ -179,17 +193,20 @@ How to read guidepost **oDef** entries (**What it is** / **How to measure and as
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with:
-  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
-  - **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) through
-  - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*);
-  - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - [Chapter Two §14.4.3](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3);
-  - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
-  - **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*);
-  - **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*).
+  - **Contracts:**
+    - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*);
+    - **CJS-24.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) through
+    - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*);
+  - **Reading stack and routing:**
+    - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
+    - [Chapter Two §14.4.3](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3);
+    - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
+  - **Intervention and override:**
+    - **CJS-3.135 §23** (*Integrative: Intervention and Override Integrity Terms*);
+    - **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*).
 </details>
 
 <br>

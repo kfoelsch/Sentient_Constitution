@@ -20,7 +20,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 |---|---|---|---|
 | 1 | [corpus_joint_structure.md](../../corpus_joint_structure.md) | Done |  |
 | 2 | [cjs_00.105_registry_and_reading_rules.md](../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md) | Done | Migrated "promptly" rule to Subcore 3-L (move 1652) |
-| 3 | [cjs_00.110_scope_purpose_boundary_interface.md](../../corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md) | Not checked |  |
+| 3 | [cjs_00.110_scope_purpose_boundary_interface.md](../../corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md) | Done |  |
 | 4 | [cjs_03.105_cross_implementation_operational_terms.md](../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md) | Not checked |  |
 | 5 | [cjs_03.110_oversight_operations.md](../../corpus_joint_structure/cjs_03.110_oversight_operations.md) | Not checked |  |
 | 6 | [cjs_03.115_audit_process.md](../../corpus_joint_structure/cjs_03.115_audit_process.md) | Not checked |  |

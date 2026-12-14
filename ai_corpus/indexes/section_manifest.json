@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T11:43:54+00:00",
+  "generated_at": "2026-12-14T11:46:06+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2863,12 +2863,12 @@
       ]
     },
     "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md": {
-      "total_lines": 220,
+      "total_lines": 237,
       "sections": [
-        {"header":"CJS-0.110: Scope, Purpose, and Boundary Interface","level":1,"line_start":1,"line_end":220,"anchor":null},
-        {"header":"CJS-0.110 §0: Purpose, Role, and Scope","level":2,"line_start":90,"line_end":125,"anchor":null},
-        {"header":"CJS-0.110 §1: Section Identifiers and Article References","level":2,"line_start":126,"line_end":173,"anchor":null},
-        {"header":"CJS-0.110 §3: Shared Implementation-Corpus Preamble Contract","level":2,"line_start":174,"line_end":220,"anchor":null}
+        {"header":"CJS-0.110: Scope, Purpose, and Boundary Interface","level":1,"line_start":1,"line_end":237,"anchor":null},
+        {"header":"CJS-0.110 §0: Purpose, Role, and Scope","level":2,"line_start":100,"line_end":137,"anchor":null},
+        {"header":"CJS-0.110 §1: Section Identifiers and Article References","level":2,"line_start":138,"line_end":187,"anchor":null},
+        {"header":"CJS-0.110 §3: Shared Implementation-Corpus Preamble Contract","level":2,"line_start":188,"line_end":237,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md": {
