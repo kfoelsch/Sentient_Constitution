@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1636
+# Archived doc_architecture move history: moves 1527–1637
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -284,3 +284,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and thirty-fifth move (Subcore 3-L2 entry template pass; 2026-12-14; cleanup only; uncommitted).** Applied the approved In scope labels to the System Alignment Certification, System Certification Record, System Classification Record, System Data Types Record, Safety, Risk, and Risk Evaluation entries. Moved existing scope, rule, and non-substitution statements into their matching labels without adding a new requirement. The remaining 3-L2 entries and focused list review remain underway.
 
 **One thousand six hundred and thirty-sixth move (Subcore 3-L2 entry template pass; 2026-12-14; cleanup only; uncommitted).** Applied the approved Covers label to the Wellbeing, Environmental Preconditions, Reversibility, Self-Healing, Cascading Failure, and Existential Risk entries, grouping their existing lists under that scope. Added Rule labels to Environmental Preconditions and Reversibility for the existing protection, evaluation, and scaling requirements. No new duty, authority, threshold, clock, or scope was added. The remaining 3-L2 entries and focused list review remain underway.
+
+**One thousand six hundred and thirty-seventh move (Subcore 3-L2 entry template pass; 2026-12-14; cleanup only; uncommitted).** Applied the approved Covers label to Shared-System Capacity, Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty. Added Rule and Not a defense labels by moving or restating existing requirements, exclusions, and failures; no new duty, authority, threshold, clock, or scope was added. All 18 In scope entries in 3-L2 now have a Covers line; the focused list review remains underway.

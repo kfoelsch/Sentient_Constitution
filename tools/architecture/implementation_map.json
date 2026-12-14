@@ -725,6 +725,14 @@
       "why": "Subcore files have no Core home of their own; routing of the composition rule to institutions and forums, and institutional attachment detail, are carried out in the joint-structure interlocks file and the institutions classification file."
     },
     {
+      "file": "subcore_06.010_constitutional_lanes.md",
+      "heading": "4. Governance Continuity When Governance Bodies Are Compromised",
+      "owners": [
+        "CS-4.355"
+      ],
+      "why": "Subcore files have no Core home of their own; landscape triage, containment, replacement, and restoration engineering are carried out in the systems subversion-response file."
+    },
+    {
       "file": "subcore_07.090_public_disclosure_office.md",
       "heading": "7. Major Influencers",
       "owners": [

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:43:17+00:00",
+  "generated_at": "2026-12-14T13:51:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1681,9 +1681,9 @@
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
-      "total_lines": 188,
+      "total_lines": 247,
       "sections": [
-        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":188,"anchor":"#subcore-6-a-constitutional-lanes"},
+        {"header":"SUBCORE 6-A: CONSTITUTIONAL LANES","level":1,"line_start":2,"line_end":247,"anchor":"#subcore-6-a-constitutional-lanes"},
         {"header":"1. Constitutional Lanes and Functional Separation","level":3,"line_start":19,"line_end":97,"anchor":null},
         {"header":"1.1 Required Lanes","level":4,"line_start":40,"line_end":53,"anchor":null},
         {"header":"1.2 Separation of Duties on Each Act","level":4,"line_start":54,"line_end":68,"anchor":null},
@@ -1692,11 +1692,16 @@
         {"header":"1.5 When a Lane Fails","level":4,"line_start":77,"line_end":87,"anchor":null},
         {"header":"1.6 Staffing a Lane (Class A and Class B)","level":4,"line_start":88,"line_end":97,"anchor":null},
         {"header":"2. Why Institutions Keep Separate Lanes","level":3,"line_start":98,"line_end":129,"anchor":null},
-        {"header":"3. Composition of Delegated Binding Bodies","level":3,"line_start":130,"line_end":188,"anchor":null},
+        {"header":"3. Composition of Delegated Binding Bodies","level":3,"line_start":130,"line_end":185,"anchor":null},
         {"header":"3.1 Who This Covers","level":4,"line_start":151,"line_end":157,"anchor":null},
         {"header":"3.2 The Hybrid Mix","level":4,"line_start":158,"line_end":169,"anchor":null},
         {"header":"3.3 Emergencies","level":4,"line_start":170,"line_end":179,"anchor":null},
-        {"header":"3.4 When Institution and Forum Rules Both Apply","level":4,"line_start":180,"line_end":188,"anchor":null}
+        {"header":"3.4 When Institution and Forum Rules Both Apply","level":4,"line_start":180,"line_end":185,"anchor":null},
+        {"header":"4. Governance Continuity When Governance Bodies Are Compromised","level":3,"line_start":186,"line_end":247,"anchor":null},
+        {"header":"4.1 When Landscape Response May Start","level":4,"line_start":200,"line_end":215,"anchor":null},
+        {"header":"4.2 The Steward of Last Resort","level":4,"line_start":216,"line_end":225,"anchor":null},
+        {"header":"4.3 Quorum and Exclusion of Compromised Nodes","level":4,"line_start":226,"line_end":238,"anchor":null},
+        {"header":"4.4 No Lasting Power","level":4,"line_start":239,"line_end":247,"anchor":null}
       ]
     },
     "subcore_07.010_electoral_office.md": {
@@ -3244,18 +3249,18 @@
       ]
     },
     "corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md": {
-      "total_lines": 232,
+      "total_lines": 195,
       "sections": [
-        {"header":"CS-4.355: Subversion Response, Replacement, and Reconstitution","level":1,"line_start":1,"line_end":232,"anchor":null},
-        {"header":"CS-4.355 §2 Landscape Compromise Declaration and Activation","level":2,"line_start":69,"line_end":87,"anchor":"#cs-4355-1-purpose-role-and-scope"},
-        {"header":"CS-4.355 §3 Priority Triage and Dependency-Aware Containment","level":2,"line_start":88,"line_end":104,"anchor":null},
-        {"header":"CS-4.355 §4 Governance Continuity under Multi-Node Compromise","level":2,"line_start":105,"line_end":143,"anchor":null},
-        {"header":"4.1 Steward-of-Last-Resort Quorum and Compromised-Node Exclusion","level":3,"line_start":118,"line_end":143,"anchor":null},
-        {"header":"CS-4.355 §5 Replacement and Reconstitution Procedure","level":2,"line_start":144,"line_end":158,"anchor":null},
-        {"header":"CS-4.355 §6 Supply-Chain and Cross-Jurisdiction Countermeasure Coordination","level":2,"line_start":159,"line_end":170,"anchor":null},
-        {"header":"CS-4.355 §7 Crisis Communications and Anti-Disinformation Controls","level":2,"line_start":171,"line_end":214,"anchor":null},
-        {"header":"7.1 Evidence-Quality Gates and Information-Integrity Escalation (High-Impact Decisions)","level":3,"line_start":185,"line_end":214,"anchor":null},
-        {"header":"CS-4.355 §8 Exit, Restoration, and Post-Incident Revalidation","level":2,"line_start":215,"line_end":232,"anchor":null}
+        {"header":"CS-4.355: Subversion Response, Replacement, and Reconstitution","level":1,"line_start":1,"line_end":195,"anchor":null},
+        {"header":"CS-4.355 §2 Landscape Compromise Declaration and Activation","level":2,"line_start":69,"line_end":75,"anchor":"#cs-4355-1-purpose-role-and-scope"},
+        {"header":"CS-4.355 §3 Priority Triage and Dependency-Aware Containment","level":2,"line_start":76,"line_end":92,"anchor":null},
+        {"header":"CS-4.355 §4 Governance Continuity under Multi-Node Compromise","level":2,"line_start":93,"line_end":106,"anchor":null},
+        {"header":"4.1 Steward-of-Last-Resort Quorum and Compromised-Node Exclusion","level":3,"line_start":100,"line_end":106,"anchor":null},
+        {"header":"CS-4.355 §5 Replacement and Reconstitution Procedure","level":2,"line_start":107,"line_end":121,"anchor":null},
+        {"header":"CS-4.355 §6 Supply-Chain and Cross-Jurisdiction Countermeasure Coordination","level":2,"line_start":122,"line_end":133,"anchor":null},
+        {"header":"CS-4.355 §7 Crisis Communications and Anti-Disinformation Controls","level":2,"line_start":134,"line_end":177,"anchor":null},
+        {"header":"7.1 Evidence-Quality Gates and Information-Integrity Escalation (High-Impact Decisions)","level":3,"line_start":148,"line_end":177,"anchor":null},
+        {"header":"CS-4.355 §8 Exit, Restoration, and Post-Incident Revalidation","level":2,"line_start":178,"line_end":195,"anchor":null}
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 6-A is the constitutional owner of the **constitutional lanes**: the required functional separations every institution must publish, how a lane map is assessed, how Class A and Class B lanes are staffed, and how delegated binding bodies are composed. Chapter Six states the four-seat requirement for each materially binding act; this file states the lanes those seats are hosted in.
+Subcore 6-A is the constitutional owner of the **constitutional lanes**: the required functional separations every institution must publish, how a lane map is assessed, how Class A and Class B lanes are staffed, how delegated binding bodies are composed, and who may act when governance bodies are compromised. Chapter Six states the four-seat requirement for each materially binding act; this file states the lanes those seats are hosted in.
 
 ---
 
@@ -180,6 +180,65 @@ An entirely home-based or entirely rotating workflow fails this section for ordi
 #### 3.4 When Institution and Forum Rules Both Apply
 
 Where institution and forum rules both speak to the same body, the clearly adopted rule with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs.
+
+---
+
+### 4. Governance Continuity When Governance Bodies Are Compromised
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) and **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+- Read with: [System Capture](subcore_03.075_band_continuity_3.md#system-capture) and [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency).
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Subversion Response, Replacement, and Reconstitution](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-4355-subversion-response-replacement-and-reconstitution).
+
+*In plain terms: if coordinated attack compromises many systems or the governance bodies themselves, a small, independent group may act, but only to contain the harm and restore normal governance, only for a short time, and always open to review and challenge.*
+
+#### 4.1 When Landscape Response May Start
+
+Landscape-scale response may be activated when at least one of these holds:
+
+- credible evidence of coordinated compromise across several Class A, B, or C systems or their critical dependencies;
+- concurrent compromise of governance pathways that materially impairs contestability, oversight, or adjudication integrity;
+- synthetic influence saturation, including bot farms or adversarial AI farms, that materially distorts legitimacy, standing measurement, or governance-voting and stakeholder-participation pathways; or
+- supply-chain compromise that creates cross-system integrity failure risk beyond local containment.
+
+Activation requires:
+
+- a declaration record with the trigger evidence, uncertainty bounds, alternatives considered, and scope boundaries;
+- a default expiry and an independent review cadence, set at activation;
+- a named accountable incident authority, with conflict disclosures and recusal constraints; and
+- immediate publication of a summary that stakeholders can see, subject only to justified and time-bounded confidentiality limits.
+
+#### 4.2 The Steward of Last Resort
+
+If the regular governance bodies are partly compromised or unavailable, a temporary **steward of last resort** may be activated, only under these limits:
+
+- its authority covers only containment, continuity, and restoration decisions needed to keep constitutional floors;
+- it has no power to redesign the Constitution or any institution permanently;
+- independent secondary review must begin inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+- challenge pathways and protected reporting channels stay open; and
+- it has a set sunset, and continuing past it carries the burden of reauthorization.
+
+#### 4.3 Quorum and Exclusion of Compromised Nodes
+
+The steward of last resort acts only through a quorum, and a compromised node is shut out of it:
+
+- **Quorum:** at least **three independent stewards**, drawn from more than one role, with at least one from outside the affected governance unit where feasible. No single node, organization, or credential authority may meet the quorum alone. Quorum members publish conflict disclosures and independence attestations at activation and at each reauthorization.
+- **Exclusion:** a node with material compromise indicators is suspended at once from the quorum and from binding authority, pending review. Each exclusion records the trigger evidence, uncertainty bounds, and the challenge path for those affected.
+- **Re-admission:** needs integrity revalidation, credential rotation, and independent approval by quorum members who were not affected.
+- **Substitutions:** emergency substitutions keep diversity and anti-capture limits and may not concentrate lasting control.
+- **Short of quorum:** if the minimum safe quorum cannot be met, only immediate harm containment and preparation for restoration are allowed until independent members are added.
+- **Logging:** every quorum and exclusion event is logged with its time, the identities or roles taking part, and the bounds of the decision.
+
+This is a system-level continuity safeguard and does not itself impose a standing effect on a sentient. Where the facts concern a named sentient's exercise of a named authority, any interim restriction follows [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+#### 4.4 No Lasting Power
+
+Any use of temporary continuity authority to concentrate power for the long term is non-compliant. Response ends, and normal governance is restored, as [CS-4.355 §8](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md#cs-4355-8-exit-restoration-and-post-incident-revalidation) (*Exit, Restoration, and Post-Incident Revalidation*) sets out.
 
 ---
 
