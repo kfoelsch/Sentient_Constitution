@@ -145,6 +145,7 @@ The office verifies these figures:
   - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
   - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
   - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
+- **Pay:**
   - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay);
   - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
 - **Certification and disclosures:**
