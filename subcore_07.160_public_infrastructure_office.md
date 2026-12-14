@@ -160,7 +160,7 @@ Two functions run steadily across every phase of the economic cycle and are neve
 <a id="52-graduated-countercyclical-throttle"></a>
 #### 5.2 Graduated Countercyclical Throttle
 
-New capital project starts above the steady baseline floor follow a published, **graduated countercyclical formula** applied without political discretion:
+Beyond that steady maintenance and planning baseline, how fast the office starts new construction projects follows a published, **graduated countercyclical formula** — speeding up when the economy slows and slowing down when it runs hot — applied automatically without political interference:
 
 - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators (unemployment and underemployment, real median-income gap, and output gap):
   - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
@@ -261,7 +261,9 @@ The office works with other bodies as follows:
 
 *In plain terms: the asset register, shelf queue, throttle inputs, reserve balance, and every contract cost are public; only narrow security details and personal data stay protected; and anyone affected can challenge a refusal or award.*
 
-**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), the asset-condition register, shovel-ready shelf queue, countercyclical throttle formula and trigger inputs, reserve balance and draws, contract awards, change orders, and post-completion cost and quality reviews are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow exploit-sensitive critical-infrastructure details (such as control-system vulnerabilities) are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of affected sentients stays **Type I** (*Personal Data*). The office reports each year.
+**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), the asset-condition register, shovel-ready shelf queue, countercyclical throttle formula and trigger inputs, reserve balance and draws, contract awards, change orders, and post-completion cost and quality reviews are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow exploit-sensitive critical-infrastructure details (such as control-system vulnerabilities) are restricted as time-bound **Type S** (*Safety, Security, and Restricted Investigation Data*), and any personal data of affected sentients stays **Type I** (*Personal Data*).
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering the overall condition of public infrastructure and deferred-maintenance backlog, the depth and readiness of the shovel-ready shelf, every project started, underway, or completed, how the countercyclical throttle responded to verified economic conditions, the balance and draws of the Countercyclical Infrastructure Reserve, and actual contract costs and quality outcomes measured against published benchmarks.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An assembly, a bidder, a community, or any affected sentient may challenge a throttle trigger, a shelf exclusion, a procurement act, or a reserve draw before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 

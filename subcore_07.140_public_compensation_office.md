@@ -262,7 +262,9 @@ The office works with other bodies as follows:
 
 *In plain terms: everything about public pay is public except what would identify a sentient, and anyone affected can challenge it.*
 
-**Records:** the office publishes the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, totals of deferred rewards held and paid, and the results of independent audits, without identifying any sentient. Each role holder may see their own account in full. It reports each year.
+**Records:** the office publishes the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, totals of deferred rewards held and paid, and the results of independent audits, without identifying any sentient. Each role holder may see their own account in full.
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, totals of deferred rewards held, adjusted, and paid, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 

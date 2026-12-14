@@ -88,6 +88,22 @@ Each institution publishes a standard governance report on a fixed schedule. At 
   - the outcomes of external assurance; and
   - sanctions and supervisory actions.
 
+<a id="31-public-institutions-yearly-report-and-reporting-section"></a>
+#### 3.1 Public Institutions: Yearly Report and Reporting Section
+
+*In plain terms: every public institution — whether an Independent Body, an executive agency, or a public service — must have a reporting section in its governing rules and publish a plain-language report every year showing what it did, what it spent, and what results it achieved.*
+
+In addition to the Governance Disclosure Report above, every public institution (as [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
+
+- **Dedicated reporting section:** the constitutional subcore, Institutional Charter, or adopted implementation text that governs the public institution includes a dedicated reporting section stating what it must publish, its data-type boundaries under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), and how affected sentients can audit or challenge its reports.
+- **Yearly public report:** at least once each reporting year, the public institution publishes a plain-language yearly report covering:
+  - its work, service levels, and how it met its duties;
+  - its accounts, reserve balances, and material spending;
+  - its measured outcomes against published benchmarks, including material errors, delays, or unmet targets and how each was corrected; and
+  - the results of independent financial and operational audits.
+
+Where the public institution is an Independent Body under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it also presents its yearly report in open public session under *Open decisions* (*Reports and hearings*).
+
 ---
 
 **Previous file:** [core_20.000_governance.md](core_20.000_governance.md)

@@ -251,7 +251,9 @@ The office works with other bodies as follows:
 
 *In plain terms: the office shows what it did, what it cost, and how ready it is, and anyone affected can challenge it.*
 
-**Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient. It reports each year.
+**Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient.
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering reserve corps readiness by field, open cross-training numbers and outcomes, every lending call and public-function handover with its cause, cost, and duration, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An institution, a trainee, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 
