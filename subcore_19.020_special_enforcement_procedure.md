@@ -1,9 +1,9 @@
-<a id="subcore-20-a-special-enforcement-procedure"></a>
+<a id="subcore-19-b-special-enforcement-procedure"></a>
 # SUBCORE 19-B: SPECIAL ENFORCEMENT PROCEDURE
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Chapter Twenty-Six keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 19-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
@@ -15,12 +15,30 @@
 ---
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*).
+- Read with: [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
+
+</details>
+
+<br>
 
 Subcore 19-B is the constitutional owner of the **full procedure of special enforcement**: how money and assets are frozen, seized, and returned; how force is approached, limited, climbed, paced, and ended; what happens when someone dies; and how root-cause evaluation opens and runs. [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) states the shared floors, issues the Enforcement Record, and states each guarantee in one line; this file gives the detail every adopter applies the same way. Where a line in Subcore 19-A and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Subcore 19-A says what a sentient is owed when money is taken or force is used. This file sets out, step by step, how that is done, so that it is done the same way everywhere.*
 
 ### 2. Why the Procedure Is the Same for Every Adopter
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 19-A §3 Shared Floors](subcore_19.010_special_enforcement.md#3-shared-floors).
+- Read with: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
+
+</details>
+
+<br>
 
 *In plain terms: when money is taken or force is used, the details decide whether someone is hurt. Those details cannot be left for each adopter to loosen.*
 
@@ -46,6 +64,15 @@ The guarantees in Subcore 19-A hold only if the steps that carry them out hold t
 
 <a id="3-money-assets-and-seizure"></a>
 ### 3. Money, Assets, and Seizure
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 19-A §4 Money, Assets, and Seizure](subcore_19.010_special_enforcement.md#4-money-assets-and-seizure).
+- Read with: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+
+</details>
+
+<br>
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
@@ -75,12 +102,14 @@ The issuing forum may raise either part for a particular case, but never lower i
 A seizure respects the claims of others, profits no one who carries it out, and returns anything taken in excess. Assets being used for violence or active harm are the exception.
 
 - <a id="331-assets-used-for-violence-or-active-harm"></a>**Assets used for violence or active harm:** these are handled differently from other assets:
-  - **What counts:** an asset that is being used, or is about to be used, for violence or other active harm, such as a weapon, a motor vehicle or drone used in an attack, a system running an attack, or funds paying for one.
-  - **Taken at once:** such an asset may be seized or disabled at once. The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected-minimum) do not delay it. Where a life is in immediate danger, the step may come first and the [Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after, as [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) allows.
-  - **Claims heard after:** anyone who claims an interest is heard as soon as the harm has stopped.
-  - **Return to those not involved:** an asset belonging to someone who took no part in the harm is returned, or its loss made good, once it is no longer needed to stop the harm.
-  - **Never back to the user:** a weapon or other means of harm is never returned to the sentient that used it.
-  - **Dependents:** dependents who relied on the asset are given survival essentials another way.
+  - **Taking and claims:**
+    - **What counts:** an asset that is being used, or is about to be used, for violence or other active harm, such as a weapon, a motor vehicle or drone used in an attack, a system running an attack, or funds paying for one.
+    - **Taken at once:** such an asset may be seized or disabled at once. The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected-minimum) do not delay it. Where a life is in immediate danger, the step may come first and the [Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after, as [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) allows.
+    - **Claims heard after:** anyone who claims an interest is heard as soon as the harm has stopped.
+  - **Return and care:**
+    - **Return to those not involved:** an asset belonging to someone who took no part in the harm is returned, or its loss made good, once it is no longer needed to stop the harm.
+    - **Never back to the user:** a weapon or other means of harm is never returned to the sentient that used it.
+    - **Dependents:** dependents who relied on the asset are given survival essentials another way.
 - **Third parties and dependents:** before a seizure, anyone who claims an interest in the asset is given notice and a chance to be heard. A seizure that would leave dependents without survival essentials is not taken.
 - **No profit for the enforcement body:** money or assets taken go first to the remedy the outcome orders. They never go to the budget of the enforcement body that took them, and no one who takes part in a seizure is paid by its size. Anything left after the remedy is dealt with as the outcome or the issuing forum directs.
 - **Valuation, accounting, and return:** assets are valued fairly, and an accounting of everything frozen, seized, sold, and paid out is kept and given to the affected party. Anything taken beyond what the outcome requires is returned.
@@ -95,6 +124,15 @@ Two further rules govern assets that are hidden or moved, and assets held by ins
 
 <a id="4-potential-violence-and-force"></a>
 ### 4. Potential Violence and Force
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 19-A §5 Potential Violence and Force](subcore_19.010_special_enforcement.md#5-potential-violence-and-force).
+- Read with: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
+
+</details>
+
+<br>
 
 *In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out an outcome. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
 
@@ -118,12 +156,15 @@ Force comes last; the risk is checked and talking is tried first.
 - **Risk check first:** before carrying out an outcome where violence is reasonably foreseeable, the enforcement body assesses the risk to everyone present and plans how to lower it.
 - **De-escalation first:** the enforcement body tries communication, time, distance, and other non-forceful steps first, and keeps trying them while it is safe to do so.
 - <a id="trusted-voices"></a>**Trusted voices:** the enforcement body offers the sentient contact with family, friends, a faith or community leader, or anyone else the sentient trusts, who may help persuade them to stop or to surrender. This happens on these terms:
-  - **Voluntary for everyone:** each helper takes part only by free choice, may stop at any time, and suffers nothing for declining. The sentient may refuse any helper.
-  - **Screened and guided:** a trained negotiator speaks with each helper first, about their relationship with the sentient and any risk the contact could raise, and guides what is said. A helper the negotiator judges likely to inflame the situation is not used.
-  - **Through the channel, not face to face:** contact goes through the negotiator, by relayed message, phone, or video, and the negotiator stays involved. A helper meets the sentient face to face only where the negotiator judges it safe, and never where the sentient is armed or holding anyone.
-  - **Never leverage:** a helper is never used as a threat, a bargaining chip, or an audience, and is never placed in danger ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)).
-  - **What is said stays protected:** a helper is not made to give evidence of what the sentient told them during the contact, except to prevent an imminent threat to life.
-  - **Care for helpers:** a helper is offered support afterward, whatever the outcome.
+  - **Consent and screening:**
+    - **Voluntary for everyone:** each helper takes part only by free choice, may stop at any time, and suffers nothing for declining. The sentient may refuse any helper.
+    - **Screened and guided:** a trained negotiator speaks with each helper first, about their relationship with the sentient and any risk the contact could raise, and guides what is said. A helper the negotiator judges likely to inflame the situation is not used.
+  - **How contact happens:**
+    - **Through the channel, not face to face:** contact goes through the negotiator, by relayed message, phone, or video, and the negotiator stays involved. A helper meets the sentient face to face only where the negotiator judges it safe, and never where the sentient is armed or holding anyone.
+    - **Never leverage:** a helper is never used as a threat, a bargaining chip, or an audience, and is never placed in danger ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)).
+  - **Protection and care:**
+    - **What is said stays protected:** a helper is not made to give evidence of what the sentient told them during the contact, except to prevent an imminent threat to life.
+    - **Care for helpers:** a helper is offered support afterward, whatever the outcome.
 - **Last resort and least force:** force is used only when no non-forceful step will carry the outcome out or prevent imminent harm, and only as much force as that requires. It stops as soon as the need ends.
 
 <a id="43-limits-on-force"></a>
@@ -187,24 +228,28 @@ No step may reach anyone but the sentient, and no cut is left to take a life:
 
 Not every use of the ladder ends in surrender. It ends in one of four ways, and every step, and how the ladder ended, is entered on the Forum Case Record:
 
-- **Ends on surrender:** every step ends the moment the sentient surrenders, and the protected minimum is restored at once.
-- <a id="surrender-is-unarmed"></a>**Surrender is unarmed:** a sentient surrenders only by coming unarmed and following the instructions they were given for doing so safely. A sentient who comes armed, or reaches for a weapon, has not surrendered: the ladder does not end, and the enforcement body may meet the threat with force under [§4.5 Pace: Active Attack and Standoff](#active-attack) (*Active attack*). That force stays within [§4.3 Limits on Force](#43-limits-on-force), and using more than the threat requires is mal-enforcement.
-- **Care on surrender:** at the surrender point, medical treatment the sentient needs, and anything else urgent such as water, food, warmth, or medication, is given at once.
-- **Taken in by force:** once the sentient is taken in, the ladder ends and *Care on surrender* applies as if they had surrendered.
-- **Death:** where the sentient dies, whether by force that risks death or as an unintended result of force used to stop an active attack, the ladder ends, and [§4.8 When Someone Dies](#48-when-someone-dies) applies.
-- **Ended by the forum:** the ladder ends when the issuing forum withdraws the [Subcore 19-A Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after a material change, or when a forum hearing a contest of the Standing Record ends reliance on it.
+- **Surrender:**
+  - **Ends on surrender:** every step ends the moment the sentient surrenders, and the protected minimum is restored at once.
+  - <a id="surrender-is-unarmed"></a>**Surrender is unarmed:** a sentient surrenders only by coming unarmed and following the instructions they were given for doing so safely. A sentient who comes armed, or reaches for a weapon, has not surrendered: the ladder does not end, and the enforcement body may meet the threat with force under [§4.5 Pace: Active Attack and Standoff](#active-attack) (*Active attack*). That force stays within [§4.3 Limits on Force](#43-limits-on-force), and using more than the threat requires is mal-enforcement.
+  - **Care on surrender:** at the surrender point, medical treatment the sentient needs, and anything else urgent such as water, food, warmth, or medication, is given at once.
+- **Other endings:**
+  - **Taken in by force:** once the sentient is taken in, the ladder ends and *Care on surrender* applies as if they had surrendered.
+  - **Death:** where the sentient dies, whether by force that risks death or as an unintended result of force used to stop an active attack, the ladder ends, and [§4.8 When Someone Dies](#48-when-someone-dies) applies.
+  - **Ended by the forum:** the ladder ends when the issuing forum withdraws the [Subcore 19-A Enforcement Record](subcore_19.010_special_enforcement.md#enforcement-record) after a material change, or when a forum hearing a contest of the Standing Record ends reliance on it.
 
 <a id="48-when-someone-dies"></a>
 #### 4.8 When Someone Dies
 
 A death during enforcement, whether from force that risks death or as an unintended result of force used to stop an active attack, is handled this way:
 
-- **Preserve:** the scene and all evidence, including recordings, are preserved, and the enforcement body that used the force does not investigate itself.
-- **Report and review:** the death is reported at once to the issuing forum and to an independent review body outside the enforcement body's Material Control Line, which reviews it as a possible violation inside the prompt-review window of the matter's tier.
-- **Step back:** those who used the force step back from force duties until that review ends. Stepping back is not a violation finding against them.
-- **Family and dignity:** the sentient's dependents and family are told at once and offered support, and the remains, or for a digital sentient their preserved state, are treated with dignity.
-- **Outcome of the review:** a death that resulted from force used within [§4 Potential Violence and Force](#4-potential-violence-and-force) is not a violation by those who used it. A death that resulted from force beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement, and is handled as a possible violation like any other.
-- **Learning:** every death is also referred for [§5 Root-Cause Evaluation](#5-root-cause-evaluation), to ask whether it could have been prevented.
+- **Immediate steps:**
+  - **Preserve:** the scene and all evidence, including recordings, are preserved, and the enforcement body that used the force does not investigate itself.
+  - **Report and review:** the death is reported at once to the issuing forum and to an independent review body outside the enforcement body's Material Control Line, which reviews it as a possible violation inside the prompt-review window of the matter's tier.
+  - **Step back:** those who used the force step back from force duties until that review ends. Stepping back is not a violation finding against them.
+- **Family, outcome, and learning:**
+  - **Family and dignity:** the sentient's dependents and family are told at once and offered support, and the remains, or for a digital sentient their preserved state, are treated with dignity.
+  - **Outcome of the review:** a death that resulted from force used within [§4 Potential Violence and Force](#4-potential-violence-and-force) is not a violation by those who used it. A death that resulted from force beyond [§4 Potential Violence and Force](#4-potential-violence-and-force) is mal-enforcement, and is handled as a possible violation like any other.
+  - **Learning:** every death is also referred for [§5 Root-Cause Evaluation](#5-root-cause-evaluation), to ask whether it could have been prevented.
 
 <a id="49-record-review-and-care"></a>
 #### 4.9 Record, Review, and Care
@@ -216,22 +261,34 @@ Every use of force is recorded and reviewed, and anyone hurt is cared for.
 
 <a id="5-root-cause-evaluation"></a>
 ### 5. Root-Cause Evaluation
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 19-A §6 Root-Cause Evaluation](subcore_19.010_special_enforcement.md#6-root-cause-evaluation).
+- Read with: [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability).
+
+</details>
+
+<br>
 
 *In plain terms: when enforcement keeps failing in the same way, someone independent finds out why. They look at design, incentives, and capacity, not just at the individuals involved. What they find is published, and a plan to fix it gets deadlines.*
 
 This section governs referrals under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) for patterns of enforcement failure.
 
-- **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of outcome repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
-- **Automatic triggers:** an evaluation also opens without a referral when:
-  - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes the share and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
-  - any step of enforcement causes a death or serious bodily injury.
+- **Opening an evaluation:**
+  - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement): the same kind of outcome repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
+  - **Automatic triggers:** an evaluation also opens without a referral when:
+    - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes the share and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
+    - any step of enforcement causes a death or serious bodily injury.
 
-  The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
-- **Independent evaluator:** the evaluation is led by a body independent of the one whose failure is in question, under the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
-- **What it looks at:** design, incentives, funding and capacity, training, data, and the rules themselves, as well as the conduct of individuals. Its purpose is to find what to change so the failure stops, not to find someone to blame. Individual accountability continues on its own path.
-- **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
-- **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
-- **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-Two](core_22.000_amendment_ratification.md) as a proposal for change.
+    The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
+- **Conducting it:**
+  - **Independent evaluator:** the evaluation is led by a body independent of the one whose failure is in question, under the anti-self-judging rule in [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*Transfer, Consolidation, and Anti-Self-Judging*).
+  - **What it looks at:** design, incentives, funding and capacity, training, data, and the rules themselves, as well as the conduct of individuals. Its purpose is to find what to change so the failure stops, not to find someone to blame. Individual accountability continues on its own path.
+- **Findings and follow-up:**
+  - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
+  - **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+  - **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-Two](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity) as a proposal for change.
 
 ---
 
