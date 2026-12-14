@@ -231,7 +231,7 @@ Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.00
 | Band | Subcore | File | **Def.** cluster range |
 |---|---|---|---|
 | **Accountability** | [3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) | [subcore_03.070_band_accountability.md](subcore_03.070_band_accountability.md) | **Def.A1–Def.A4** |
-| **Continuity** | [3-L](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions) | [subcore_03.075_band_continuity.md](subcore_03.075_band_continuity.md) | **Def.C1–Def.C4** |
+| **Continuity** | [3-L1–3-L4](subcore_03.075_band_continuity.md#subcore-3-l-continuity-definitions) | [3-L1](subcore_03.075_band_continuity.md), [3-L2](subcore_03.075_band_continuity_2.md), [3-L3](subcore_03.075_band_continuity_3.md), [3-L4](subcore_03.075_band_continuity_4.md) | **Def.C1–Def.C4** |
 | **Integrative** (cross-leg) | [3-M](subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions) | [subcore_03.080_band_integrative.md](subcore_03.080_band_integrative.md) | **Def.I1** |
 | **Oversight** | [3-N](subcore_03.085_band_oversight.md#subcore-3-n-oversight-definitions) | [subcore_03.085_band_oversight.md](subcore_03.085_band_oversight.md) | **Def.O1–Def.O2** |
 | **Participation** | [3-O](subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) | [subcore_03.090_band_participation.md](subcore_03.090_band_participation.md) | **Def.P1–Def.P4** |
@@ -268,9 +268,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Animal Cruelty](subcore_03.070_band_accountability.md#animal-cruelty)
 - [Animal Life](subcore_03.090_band_participation.md#animal-life)
-- [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture)
+- [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture)
 - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review)
-- [Anti-Displacement Floor](subcore_03.075_band_continuity.md#anti-displacement-floor)
+- [Anti-Displacement Floor](subcore_03.075_band_continuity_4.md#anti-displacement-floor)
 - [Assembly](subcore_03.090_band_participation.md#assembly)
 - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation)
 - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action)
@@ -279,23 +279,23 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
 - [Autonomous Coercion Tool](subcore_03.070_band_accountability.md#autonomous-coercion-tool)
 - [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system)
-- [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)
+- [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)
 - [Best-Interest Standard](subcore_03.090_band_participation.md#best-interest-standard)
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements)
-- [Bodily-Maintenance Access](subcore_03.075_band_continuity.md#bodily-maintenance-access)
-- [Burden-Reduction Duty](subcore_03.075_band_continuity.md#burden-reduction-duty)
+- [Bodily-Maintenance Access](subcore_03.075_band_continuity_3.md#bodily-maintenance-access)
+- [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty)
 - [Business Creation](subcore_03.090_band_participation.md#business-creation)
 - [Capability Requirement](subcore_03.085_band_oversight.md#capability-requirement)
-- [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)
+- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure)
 - [Cause Finding](subcore_03.075_band_continuity.md#cause-finding)
 - [Certification Condition](subcore_03.075_band_continuity.md#certification-condition)
 - [Certification Denial](subcore_03.075_band_continuity.md#certification-denial)
 - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
 - [Certification Revocation](subcore_03.075_band_continuity.md#certification-revocation)
 - [Challenge Path](subcore_03.075_band_continuity.md#challenge-path)
-- [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer)
-- [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map)
-- [Chartered Party](subcore_03.075_band_continuity.md#chartered-party)
+- [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer)
+- [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map)
+- [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party)
 - [Cited System](subcore_03.075_band_continuity.md#cited-system)
 - [Class Repair Window](subcore_03.070_band_accountability.md#class-repair-window)
 - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
@@ -312,14 +312,14 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Consent](subcore_03.090_band_participation.md#consent)
 - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)
 - [Constitutional Archive](subcore_03.070_band_accountability.md#constitutional-archive)
-- [Constitutional Charter](subcore_03.075_band_continuity.md#constitutional-charter)
+- [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter)
 - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision)
 - [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record)
 - [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community)
 - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint)
 - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer)
-- [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency)
-- [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency)
+- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency)
+- [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency)
 - [Constitutional Library](subcore_03.070_band_accountability.md#constitutional-library)
 - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat)
 - [Contestability](subcore_03.070_band_accountability.md#contestability)
@@ -329,39 +329,39 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Contribution Nature](subcore_03.070_band_accountability.md#contribution-nature)
 - [Corpus](subcore_03.080_band_integrative.md#corpus)
 - [Covered Body](subcore_03.070_band_accountability.md#covered-body)
-- [Creative Work Attribution](subcore_03.075_band_continuity.md#creative-work-attribution)
-- [Cross-System Extraction](subcore_03.075_band_continuity.md#cross-system-extraction)
+- [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution)
+- [Cross-System Extraction](subcore_03.075_band_continuity_3.md#cross-system-extraction)
 - [Cruelty](subcore_03.070_band_accountability.md#cruelty)
 - [Decentralization](subcore_03.070_band_accountability.md#decentralization)
-- [Dependency](subcore_03.075_band_continuity.md#dependency)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency)
 - [Derived Information](subcore_03.080_band_integrative.md#derived-information)
 - [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient)
 - [Developing Sentient](subcore_03.090_band_participation.md#developing-sentient)
 - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
 - [Direct Case](subcore_03.070_band_accountability.md#direct-case)
-- [Distributed Understanding](subcore_03.075_band_continuity.md#distributed-understanding)
+- [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding)
 - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism)
 - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
 - [Due Process](subcore_03.070_band_accountability.md#due-process)
 - [Duty to Resist](subcore_03.070_band_accountability.md#duty-to-resist)
-- [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint)
-- [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity)
-- [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity)
+- [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+- [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+- [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
 - [Educational Agency](subcore_03.090_band_participation.md#educational-agency)
 - [Elevated Communicative Life](subcore_03.090_band_participation.md#elevated-communicative-life)
-- [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency)
-- [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice)
+- [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency)
+- [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice)
 - [Enforcement Record](subcore_03.070_band_accountability.md#enforcement-record)
-- [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions)
+- [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
 - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
 - [Essential Record](subcore_03.070_band_accountability.md#essential-record)
 - [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification)
 - [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint)
 - [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market)
 - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation)
-- [Existential Risk](subcore_03.075_band_continuity.md#existential-risk)
+- [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
 - [Expression](subcore_03.090_band_participation.md#expression)
-- [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation)
+- [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation)
 - [Family and Care Relationships](subcore_03.090_band_participation.md#family-and-care-relationships)
 - [Feasibility](subcore_03.070_band_accountability.md#feasibility)
 - [Flourishing](subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional)
@@ -397,42 +397,42 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection)
 - [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny)
 - [High-Impact and Systemic Harm Publication Constraint](subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint)
-- [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection)
+- [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection)
 - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)
 - [Incentive Alignment — Baseline Constitutional Alignment](subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment)
 - [Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets](subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)
 - [Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation](subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation)
 - [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement)
 - [Independence](subcore_03.070_band_accountability.md#independence)
-- [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity)
+- [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity)
 - [Influence Pathway](subcore_03.070_band_accountability.md#influence-pathway)
 - [Info-Sphere](subcore_03.090_band_participation.md#info-sphere)
 - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat)
 - [Innovation Reward and Anti-Enclosure](subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure)
 - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage)
 - [Instantiation Consent](subcore_03.090_band_participation.md#instantiation-consent)
-- [Institution](subcore_03.075_band_continuity.md#institution)
+- [Institution](subcore_03.075_band_continuity_3.md#institution)
 - [Institution Class](subcore_03.075_band_continuity.md#institution-class)
 - [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification)
 - [Institutional Authority Standing Lock](subcore_03.070_band_accountability.md#institutional-authority-standing-lock)
 - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter)
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter)
 - [Institutional Data Types and Handling](subcore_03.075_band_continuity.md#institutional-data-types-and-handling)
-- [Institutional Development](subcore_03.075_band_continuity.md#institutional-development)
+- [Institutional Development](subcore_03.075_band_continuity_4.md#institutional-development)
 - [Intake Target](subcore_03.075_band_continuity.md#intake-target)
 - [Integrity Trigger](subcore_03.070_band_accountability.md#integrity-trigger)
 - [Interested Party](subcore_03.070_band_accountability.md#interested-party)
-- [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility)
+- [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
 - [Interim Hold](subcore_03.070_band_accountability.md#interim-hold)
 - [Interim Protection](subcore_03.075_band_continuity.md#interim-protection)
 - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure)
 - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm)
 - [Jurisdiction](subcore_03.070_band_accountability.md#jurisdiction)
-- [Language, Culture, and Heritage](subcore_03.075_band_continuity.md#language-culture-and-heritage)
+- [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage)
 - [Lead Forum](subcore_03.075_band_continuity.md#lead-forum)
-- [Leisure and Rest](subcore_03.075_band_continuity.md#leisure-and-rest)
+- [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest)
 - [Lifespan Equivalent Unit (LEQU)](subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ)
-- [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface)
+- [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface)
 - [Major Influencer](subcore_03.070_band_accountability.md#major-influencer)
 - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold)
 - [Market Structure](subcore_03.070_band_accountability.md#market-structure)
@@ -463,11 +463,11 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction)
 - [Non-Separation](subcore_03.090_band_participation.md#non-separation)
 - [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness)
-- [Occupancy Continuity](subcore_03.075_band_continuity.md#occupancy-continuity)
+- [Occupancy Continuity](subcore_03.075_band_continuity_3.md#occupancy-continuity)
 - [One-System Evaluation](subcore_03.075_band_continuity.md#one-system-evaluation)
 - [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule)
 - [Open Systems, Data, and Auditing](subcore_03.080_band_integrative.md#open-systems-data-and-auditing)
-- [Openness Aspiration](subcore_03.075_band_continuity.md#openness-aspiration)
+- [Openness Aspiration](subcore_03.075_band_continuity_4.md#openness-aspiration)
 - [Operating Party](subcore_03.085_band_oversight.md#operating-party)
 - [Operator](subcore_03.075_band_continuity.md#operator)
 - [Ordinary Participation](subcore_03.090_band_participation.md#ordinary-participation)
@@ -483,16 +483,16 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Primary Role](subcore_03.070_band_accountability.md#primary-role)
 - [Primary-Stakes Routing](subcore_03.070_band_accountability.md#primary-stakes-routing)
 - [Prior Art](subcore_03.080_band_integrative.md#prior-art)
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational)
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational)
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
-- [Process](subcore_03.075_band_continuity.md#process)
-- [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity)
+- [Process](subcore_03.075_band_continuity_3.md#process)
+- [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
-- [Proportionate Cross-System Support](subcore_03.075_band_continuity.md#proportionate-cross-system-support)
+- [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support)
 - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
 - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
 - [Protected Data and Internal-State Publication Constraint](subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint)
-- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary)
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary)
 - [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)
 - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
 - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference)
@@ -520,26 +520,26 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Reproductive Autonomy](subcore_03.090_band_participation.md#reproductive-autonomy)
 - [Residual Risk / Misalignment](subcore_03.075_band_continuity.md#residual-risk--misalignment)
 - [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility)
-- [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+- [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty)
 - [Review Case](subcore_03.070_band_accountability.md#review-case)
-- [Risk](subcore_03.075_band_continuity.md#risk)
+- [Risk](subcore_03.075_band_continuity_2.md#risk)
 - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure)
-- [Risk Evaluation](subcore_03.075_band_continuity.md#risk-evaluation)
-- [Safe Conditions](subcore_03.075_band_continuity.md#safe-conditions)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint)
+- [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation)
+- [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)
 - [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance)
 - [Self-Determination](subcore_03.090_band_participation.md#self-determination)
-- [Self-Healing](subcore_03.075_band_continuity.md#self-healing)
+- [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
 - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion)
 - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication)
 - [Sentience-Status Adjudication Record](subcore_03.090_band_participation.md#sentience-status-adjudication-record)
 - [Sentient](subcore_03.090_band_participation.md#sentient)
-- [Shared-System Capacity](subcore_03.075_band_continuity.md#shared-system-capacity)
-- [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure)
+- [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity)
+- [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure)
 - [Single Catastrophic Incident](subcore_03.070_band_accountability.md#single-catastrophic-incident)
 - [Stakeholder](subcore_03.090_band_participation.md#stakeholder)
-- [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency)
+- [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency)
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
 - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)
@@ -547,36 +547,36 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Standing Effect](subcore_03.070_band_accountability.md#standing-effect)
 - [Standing Lock](subcore_03.070_band_accountability.md#standing-lock)
 - [Standing Record](subcore_03.070_band_accountability.md#standing-record)
-- [Stewardship](subcore_03.075_band_continuity.md#stewardship)
-- [Stewardship Failure](subcore_03.075_band_continuity.md#stewardship-failure)
-- [Strategic Stewardship Obligation](subcore_03.075_band_continuity.md#strategic-stewardship-obligation)
+- [Stewardship](subcore_03.075_band_continuity_4.md#stewardship)
+- [Stewardship Failure](subcore_03.075_band_continuity_4.md#stewardship-failure)
+- [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation)
 - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
 - [Substrate Class](subcore_03.090_band_participation.md#substrate-class)
 - [Subversion](subcore_03.070_band_accountability.md#subversion)
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary)
-- [Sustainability](subcore_03.075_band_continuity.md#sustainability)
+- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary)
+- [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
 - [Sustained High-Gravity Pattern](subcore_03.070_band_accountability.md#sustained-high-gravity-pattern)
-- [System](subcore_03.075_band_continuity.md#system)
-- [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification)
-- [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries)
-- [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture)
-- [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record)
-- [System Charter](subcore_03.075_band_continuity.md#system-charter)
-- [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record)
+- [System](subcore_03.075_band_continuity_3.md#system)
+- [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification)
+- [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries)
+- [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture)
+- [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
+- [System Charter](subcore_03.075_band_continuity_3.md#system-charter)
+- [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record)
 - [System Creation](subcore_03.090_band_participation.md#system-creation)
-- [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record)
-- [Systemic](subcore_03.075_band_continuity.md#systemic)
-- [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in)
-- [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality)
+- [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record)
+- [Systemic](subcore_03.075_band_continuity_3.md#systemic)
+- [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in)
+- [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
 - [Tier Window](subcore_03.075_band_continuity.md#tier-window)
 - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional)
 - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
-- [Training-Data Use](subcore_03.075_band_continuity.md#training-data-use)
+- [Training-Data Use](subcore_03.075_band_continuity_4.md#training-data-use)
 - [Transparency](subcore_03.085_band_oversight.md#transparency)
-- [Trust](subcore_03.075_band_continuity.md#trust)
-- [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance)
-- [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness)
+- [Trust](subcore_03.075_band_continuity_4.md#trust)
+- [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance)
+- [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness)
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
 - [Under Challenge](subcore_03.070_band_accountability.md#under-challenge)
 - [Unified Incident](subcore_03.070_band_accountability.md#unified-incident)
@@ -590,7 +590,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Volitional Integrity](subcore_03.090_band_participation.md#volitional-integrity)
 - [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation)
 - [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm)
-- [Wellbeing](subcore_03.075_band_continuity.md#wellbeing)
+- [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing)
 
 <a id="clusters-a-z"></a>
 
@@ -602,13 +602,13 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Def.I1 Corpus and Authority Stack](subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack)
 - [Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
 - [Def.A2 Forum Families and Dispute Routing](subcore_03.070_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work](subcore_03.075_band_continuity.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
-- [Def.C3 Privacy (Informational) — Peer-Level Cluster Head](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
+- [Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work](subcore_03.075_band_continuity_4.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work)
+- [Def.C3 Privacy (Informational) — Peer-Level Cluster Head](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head)
 - [Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](subcore_03.090_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 - [Def.A3 Standing State, Contribution, and Violation](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation)
-- [Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
+- [Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity)
 - [Def.O1 Transparency, Auditability, and Verification](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification)
-- [Def.C4 Trust and Trustworthiness](subcore_03.075_band_continuity.md#defc4-trust-and-trustworthiness)
+- [Def.C4 Trust and Trustworthiness](subcore_03.075_band_continuity_4.md#defc4-trust-and-trustworthiness)
 - [Def.O2 Truth and Epistemic Integrity](subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity)
 - [Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm)
 
@@ -710,8 +710,8 @@ A dependent cluster adds a head before its members. The head says when the clust
 - Owner floor: [Chapter Twenty §6.3](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter);
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
@@ -727,8 +727,8 @@ A dependent cluster adds a head before its members. The head says when the clust
 - Implementation publication: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter) or
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) /
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -757,17 +757,17 @@ It does not replace:
 
 - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
 - equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**; or
-- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice).
+- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
 
 **System Charter and Institutional Charter relationship:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
+- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
   - the decision sequence;
   - the weighting model; or
   - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](subcore_03.075_band_continuity.md#charter-pointer) ordinarily resolve to:
+- **Where the pointers lead for institutions:** Those [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
 - **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
@@ -824,7 +824,7 @@ See **Anti-Segmentation Principle**.
     - **Plural evaluation where stakes rise:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](subcore_03.075_band_continuity.md#dependency); or
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       verify plural and appropriately independent evaluation rather than:
       - sole-authority lock-in; or
@@ -850,7 +850,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability.md#governance). How much say a stakeholder gets may track:
     - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - **standing**; or
     - similar factors.
     These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).

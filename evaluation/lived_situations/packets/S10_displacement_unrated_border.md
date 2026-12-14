@@ -83,7 +83,7 @@ Beyond the sitting’s bounded reading path, open:
 - [Climate-unlivability refuge (adopter-decided)](../../../core_04.040_rights_part_e.md#xxiii-b-climate-unlivability-refuge-adopter-decided) — this Article does not invent a yes or a no
 - [Article XXV-F](../../../core_04.040_rights_part_e.md#article-xxv-f-limitation-custody-and-emergency-discipline) — a score of how trusted you are is not, by itself, a border
 - [Article XXIV](../../../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity); [Article XXIV-C](../../../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule)
-- [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [Occupancy Continuity](../../../subcore_03.075_band_continuity.md#occupancy-continuity)
+- [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [Occupancy Continuity](../../../subcore_03.075_band_continuity_3.md#occupancy-continuity)
 - [Article I-A](../../../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) where the project made the place unlivable
 - [Article XXIX-B](../../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) if a verified restriction is later claimed
 - [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) — silence is the default; accusations are not findings

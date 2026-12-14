@@ -31,11 +31,11 @@ This Subcore implements those duties in the systems layer.
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 
 <a id="privacy-owner-link"></a>
-**Privacy:** This Subcore is also the systems-layer rulebook for the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster:
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational)
-- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary)
-- [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection)
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary)
+**Privacy:** This Subcore is also the systems-layer rulebook for the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster:
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational)
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary)
+- [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection)
+- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary)
 
 It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§12 Data Classifications](#privacy-link).
 
@@ -76,10 +76,10 @@ This Subcore implements:
         - **Typing integrity and anti-evasion:** these remain in [§3 Determination of Classification](#3-determination-of-classification)–[§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)
   - **Separation and documentation:**
     - **Separation and attribution** — keep higher-sensitivity domains from leaking through linkage or inference, and preserve attributable action ([§9 Data Separation and Attribution](#9-data-separation-and-attribution))
-    - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
+    - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
       - **System Charter access:** The System Charter points to the current System Data Types Record or its public view under [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states).
-      - **Audited information:** That System Data Types Record is **material audited information**: auditing processes require it, and System Data Types Record audits check it between and beside [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification) cycles ([§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)).
-      - **Certification bridge:** When System Alignment Certification runs, **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** must produce or verify the System Data Types Record and include it in the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
+      - **Audited information:** That System Data Types Record is **material audited information**: auditing processes require it, and System Data Types Record audits check it between and beside [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) cycles ([§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)).
+      - **Certification bridge:** When System Alignment Certification runs, **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** must produce or verify the System Data Types Record and include it in the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
 
 
 ### 2. Why Data Is Typed
@@ -384,7 +384,7 @@ Classification is **not** static. **Material** changes in any of the following m
 All data must be:
 - **re-evaluated** for appropriate classification (**CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)) on the certification schedule its system class sets:
   - verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*)
-  - recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
+  - recorded in the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
 - **reclassified** whenever necessary to maintain alignment with constitutional requirements
 - **stored** in alignment with its classification, including **duration limits** proportional to purpose, risk, and stakeholder impact
 
@@ -410,7 +410,7 @@ Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-acces
 It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Four](core_24.000_incorporation.md). Where applicable based on system impact (**CJS-3.125 §11** (*distributed and proportional authority terms*) and **CJS-3.120 §7** (*quorum and participatory legitimacy terms*)), systems must support:
 
 - **Identity and baseline visibility:**
-  - **Identity Data Protection:** [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§9.1 Separation of data domains](#91-separation-of-data-domains) for the domain-separation mechanics.
+  - **Identity Data Protection:** [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§9.1 Separation of data domains](#91-separation-of-data-domains) for the domain-separation mechanics.
   - **baseline accessibility** — sufficient visibility into behavior and effects for informed participation and risk evaluation
 - **Audit and access controls:**
   - **qualified audit access** — structured audit-access pathways for independent auditors to deeper data where verification requires it
@@ -533,7 +533,7 @@ General anti-circumvention and retyping rules for reconstruction, aggregation, a
 - [§5 Anti-Circumvention and Integrity of Classification](#5-anti-circumvention-and-integrity-of-classification)
 - [§8.3 Integrity of data handling and transformation](#83-integrity-of-data-handling-and-transformation)
 
-**Restricted linkages** are governed by [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection); this subsection applies the domain-separation mechanics above.
+**Restricted linkages** are governed by [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection); this subsection applies the domain-separation mechanics above.
 
 <a id="92-constraint-on-cross-domain-linkage"></a>
 
@@ -621,12 +621,12 @@ It is permitted **only if** all of the following are true:
 
 For **Class A**, **Class B**, and **Class C** systems, [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[§12.3 Type O](#123-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
 
-**Certification data, all classes.** The published content of every [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O**, whatever the system class, as [§12.3 Type O](#123-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems.
+**Certification data, all classes.** The published content of every [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O**, whatever the system class, as [§12.3 Type O](#123-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems.
 
-**Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from** the governing [System Charter](subcore_03.075_band_continuity.md#system-charter), the assigned system class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries). System Charter fields — purpose, in-scope and out-of-scope limits, affected communities and dependencies, and classification assumptions — are inputs to that coverage map; they are **not** the sole source of Type O content. Understated System Charter text, paper-only scope, or a missing System Charter where one is required must **not** shrink Type O publication duties. Sufficiency of Public Oversight Baseline Disclosure is:
+**Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from** the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter), the assigned system class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), and observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries). System Charter fields — purpose, in-scope and out-of-scope limits, affected communities and dependencies, and classification assumptions — are inputs to that coverage map; they are **not** the sole source of Type O content. Understated System Charter text, paper-only scope, or a missing System Charter where one is required must **not** shrink Type O publication duties. Sufficiency of Public Oversight Baseline Disclosure is:
 
 - verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*); and
-- recorded in the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
+- recorded in the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 
 **Substitutes for non-public or restricted source data.** If raw disclosure of **Type G**, **Type E**, or other protected source would harm privacy, identity, internal-state protection, safety, security, or an active restricted investigation, or if full release would exceed Public Oversight Baseline Disclosure, publish the strongest feasible **Type O** substitute instead — for example:
 - aggregation
@@ -791,9 +791,9 @@ These type letters name different kinds of data and how they are usually shared 
 - **Type N** — Neurocognitive and internal data: thoughts, feelings, and other inner states, including reconstructions or inferences of them; non-accessible by default.
 
 <a id="privacy-link"></a>
-**Privacy link.** The restricted and non-accessible bands carry out the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** below. Those Chapter Three definitions and Chapter Four articles own meaning. The type rules implement them and may not be read to narrow them.
+**Privacy link.** The restricted and non-accessible bands carry out the [**Def.C3** (*Privacy (Informational)* — peer-level cluster head)](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** below. Those Chapter Three definitions and Chapter Four articles own meaning. The type rules implement them and may not be read to narrow them.
 
-Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) maps each privacy category to its type.
+Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) maps each privacy category to its type.
 
 
 #### 12.1 Type E: Environmental, Emergency, and Survival-Coordination Data
@@ -922,7 +922,7 @@ Open and audit-accessible types do not switch privacy off. Personal or relationa
 
 **Definition:** Data released or required to be released as [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) for transparency, oversight, and contestability — including lawful substitutes where **Type G**, **Type E**, or other source records remain non-public, non-baseline, or otherwise restricted. It also includes **certification data** for every system class and every Institution (see below). Canonical meaning is in Chapter Three; this type owns systems-layer typing and handling.
 
-**Class A/B/C public-baseline content.** Where the [Type O baseline for Class A/B/C](#10-type-o-baseline-for-class-abc-systems) applies, **Type O** carries [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — the **public explanation** of chartered and certified scope — mapped under [§10 Type O Baseline for Class A/B/C Systems](#10-type-o-baseline-for-class-abc-systems) from the governing [System Charter](subcore_03.075_band_continuity.md#system-charter) (or equivalent), assigned class, and observed [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries) — not a second taxonomy. It includes information sentients need to understand:
+**Class A/B/C public-baseline content.** Where the [Type O baseline for Class A/B/C](#10-type-o-baseline-for-class-abc-systems) applies, **Type O** carries [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — the **public explanation** of chartered and certified scope — mapped under [§10 Type O Baseline for Class A/B/C Systems](#10-type-o-baseline-for-class-abc-systems) from the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) (or equivalent), assigned class, and observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) — not a second taxonomy. It includes information sentients need to understand:
 - **Purpose, classification, and dependencies:**
   - purpose and what the system does
   - how it is classified
@@ -937,14 +937,14 @@ Open and audit-accessible types do not switch privacy off. Personal or relationa
   - its degree of alignment with this Constitution
 
 Where that baseline applies, **Type O** also carries — at public-baseline fidelity, including lawful substitutes — publication or a usable public view of:
-- the governing [System Charter](subcore_03.075_band_continuity.md#system-charter)
-- the [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record)
-- the [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record)
-- the [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification), including material governance and audit outcomes required for baseline visibility
+- the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter)
+- the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record)
+- the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record)
+- the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), including material governance and audit outcomes required for baseline visibility
 
 Baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be satisfied through those System Classification, System Data Types, and System Certification Records, [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) where systemic risk is in scope, and other lawful **Type O** summaries or substitutes — not by omitting the topics.
 
-**Certification data (all classes).** Certification data is **Type O** for every system class, including Class L and Class P, and for every Institution. It is the published content of a [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record) or an [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record):
+**Certification data (all classes).** Certification data is **Type O** for every system class, including Class L and Class P, and for every Institution. It is the published content of a [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) or an [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record):
 - scope, assumptions, evidence basis, and uncertainty
 - findings, including the governance, incentive, and contestability facts established under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)
 - outcome and status
@@ -984,13 +984,13 @@ It is published at public-baseline fidelity under the substitute and holding-bac
   - Read with:
     - **Public disclosure and system scope:**
       - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
-      - [System Charter](subcore_03.075_band_continuity.md#system-charter);
-      - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries);
+      - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
+      - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
     - **Certification and records:**
-      - [System Alignment Certification](subcore_03.075_band_continuity.md#system-alignment-certification);
-      - [System Certification Record](subcore_03.075_band_continuity.md#system-certification-record);
-      - [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record);
-      - [System Data Types Record](subcore_03.075_band_continuity.md#system-data-types-record);
+      - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification);
+      - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
+      - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+      - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
     - **Evaluation and transparency:**
       - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
       - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
@@ -1059,7 +1059,7 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 **Accessibility posture:** Restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
 **Privacy homes:**
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
+- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
 
 Type H is non-personal, so the personal-data privacy homes do not attach to it as such. They attach as soon as information, alone or combined with other reasonably available information, concerns an identifiable sentient, because that information is then **Type I** ([§12.6 Type I](#126-type-i-personal-data)).
 
@@ -1117,12 +1117,12 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 **Accessibility posture:** Restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — personal and likeness information
-- [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) — identity-linked inference
-- [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) — personal and likeness information
+- [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection) — identity-linked inference
+- [Likeness and Documentary Depiction Interface](subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — health, biometric, and substrate-linked records
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — logging, monitoring, and activity tracking of sentients
+- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary) — logging, monitoring, and activity tracking of sentients
 
 **Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Identity and verification material in the examples below, such as credentials, keys, signatures, and identifiers, is **also Type K** where it performs an identification or authentication function ([§12.7 Type K](#127-type-k-key--identity-and-verification-data)). Examples include:
 - **Credentials and identifiers:**
@@ -1202,7 +1202,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 
 **Accessibility posture:** By subtype: **Public K** is open / accessible by default for its authorized purpose; **Private K** is restricted by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
-**Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity.md#identity-data-protection) apply where Type K information concerns a sentient.
+**Privacy homes:** [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) and [Identity Data Protection](subcore_03.075_band_continuity_4.md#identity-data-protection) apply where Type K information concerns a sentient.
 
 **Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution. It includes identifiers, identity bindings, verification material, credentials, and authentication keys where they perform those functions. A cryptographic key used only to encrypt other data is handled under its applicable type and [§6.2 Protective storage, transmission, and key custody](#62-protective-storage-transmission-and-key-custody); calling it a key does not by itself make it Type K.
 
@@ -1246,8 +1246,8 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 **Accessibility posture:** Non-accessible by default ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
 **Privacy homes:**
-- [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary)
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — internal-state-adjacent information
+- [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary)
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) — internal-state-adjacent information
 - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)
 - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)
 
@@ -1316,8 +1316,8 @@ Shared consent-integrity and security-/intelligence-use record duties are in [§
 
 **Privacy homes:**
 - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
-- [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary) — security monitoring and investigation that reaches sentients
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — protected-party, witness, and at-risk data held under this type
+- [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary) — security monitoring and investigation that reaches sentients
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) — protected-party, witness, and at-risk data held under this type
 
 **Definition:** Data whose disclosure would create material risk of enabling targeted or disproportionate harm, exploitation, evasion of safeguards, or compromise of critical systems or investigations. This category supports harm prevention, integrity, and response to adversarial or emergent threats. Examples include:
 
@@ -1409,7 +1409,7 @@ A lapsed or skipped revalidation must **not** become a route to exposing a prote
 **Accessibility posture:** Restricted by default, with **creator-directed release** ([§6 Access-posture bands](#6-access-posture-bands); [§12 Data Classifications](#12-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational) — private and shared works, as personal information kept under the creator's control
+- [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) — private and shared works, as personal information kept under the creator's control
 - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) — attribution, training-data use, and compensation for a creator's work
 
 **Definition:** Content that a sentient creates, authors, or provides as its own expressive, intellectual, or practical work, where a system holds, processes, or transmits it. Examples include:
@@ -1851,7 +1851,7 @@ A grant is valid only where it meets the shared consent-integrity standard in [�
 - **Consent, access, and payment:**
   - it is **not** a default setting, and is not bundled with other terms or obtained under pressure, deadline tactics, or dependency;
   - it is **not** a condition of access to any service, platform, market, or benefit, beyond the commercial arrangement the grant itself is for; and
-  - where compensation is owed, its terms meet [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
+  - where compensation is owed, its terms meet [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
 
 **Work agreements.** An employer or commissioning party may obtain a grant over works made in the course of a work or commission agreement only where that agreement meets the conditions above, names the kinds of works covered, and is limited to works made within the agreed duties. No grant arises by default, and works a sentient makes outside those duties stay theirs.
 

@@ -77,7 +77,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
   - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness),
   - [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality), and
@@ -119,9 +119,9 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - "general access" patterns that lean on defaults without producing real participation capacity;
     - accommodations that exist on paper but cannot be reached in practice; and
     - selective [Materiality](subcore_03.085_band_oversight.md#materiality) arguments used to scale accommodation below the participation floor.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Dependency](subcore_03.075_band_continuity.md#dependency) — related tests. A system can still fail accessibility under these even when formal accommodations exist on paper.
+  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency) — related tests. A system can still fail accessibility under these even when formal accommodations exist on paper.
 
-    **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](subcore_03.085_band_oversight.md#materiality)) and how hard it is to leave or work around the system ([Dependency](subcore_03.075_band_continuity.md#dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact). Whoever claims compliance must prove sentients can actually take part.
+    **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](subcore_03.085_band_oversight.md#materiality)) and how hard it is to leave or work around the system ([Dependency](subcore_03.075_band_continuity_3.md#dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact). Whoever claims compliance must prove sentients can actually take part.
 <a id="accessibility-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -228,7 +228,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - take part in decisions that affect them; and
     - exit or redirect engagement with systems.
   - **In scope — limits:**
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
     - the rights of others; and
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
@@ -251,7 +251,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) (including psychological trauma);
     - abuse;
     - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying); and
-    - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in).
+    - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in).
     Evaluate opt-out and workable alternatives under [Feasibility](subcore_03.070_band_accountability.md#feasibility). Read [Participation](subcore_03.060_apex_participation_leg.md#participation-constitutional) where collective voice is materially implicated.
 <a id="freedom-bounded-agency-c"></a>
 - **What must hold**
@@ -299,7 +299,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - collective resources.
   - **In scope — material effects on:**
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - [Trust](subcore_03.075_band_continuity.md#trust);
+    - [Trust](subcore_03.075_band_continuity_4.md#trust);
     - survival-relevant coordination;
     - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections; and
     - **Article XXII** (*Info-Sphere Integrity*) info-sphere protections.
@@ -311,7 +311,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability).
 <a id="info-sphere-c"></a>
 - **What must hold**
-  - **Primary failure:** material monopolization, [capture](subcore_03.075_band_continuity.md#system-capture), or degradation of mediation that forecloses plural, [contestable](subcore_03.070_band_accountability.md#contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
+  - **Primary failure:** material monopolization, [capture](subcore_03.075_band_continuity_3.md#system-capture), or degradation of mediation that forecloses plural, [contestable](subcore_03.070_band_accountability.md#contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
 
 ---
 
@@ -397,9 +397,9 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 
 - Downstream: [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4) (*representative filing for continuity and integrity interests*).
 - Read with:
-  - [Indigenous Continuity](subcore_03.075_band_continuity.md#indigenous-continuity) (*indigenous-continuity holder as a published-representative class*);
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity);
-  - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions);
+  - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity) (*indigenous-continuity holder as a published-representative class*);
+  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
+  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
   - **[CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) (*appointment, recusal, and publication of natural-systems representatives*).
 
 </details>
@@ -415,7 +415,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
-    **Primary assessment:** Align with [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions), [Harm](subcore_03.070_band_accountability.md#harm), and [Risk](subcore_03.075_band_continuity.md#risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition. [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) states the Environment-forum filing floor; **CF-16.415** — Routing operations, transfer, questions for ruling, and representative treatment, recusal, and publication rules must implement, not narrow, that floor.
+    **Primary assessment:** Align with [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Harm](subcore_03.070_band_accountability.md#harm), and [Risk](subcore_03.075_band_continuity_2.md#risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition. [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) states the Environment-forum filing floor; **CF-16.415** — Routing operations, transfer, questions for ruling, and representative treatment, recusal, and publication rules must implement, not narrow, that floor.
 <a id="natural-systems-standing-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -434,7 +434,7 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 - **What it is**
   - **In scope:** Where **Article XII-B** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
     - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - equal participation; or
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
     This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms.
@@ -587,12 +587,12 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 
 **Creation-rights limits.** Neither [System Creation](subcore_03.090_band_participation.md#system-creation) nor [Business Creation](subcore_03.090_band_participation.md#business-creation) extends to institutions or enterprises designed to:
 - violate [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint);
-- undermine [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
+- undermine [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
 - concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 
 The right is for a sentient who is authentically aligned with the purpose stated for the Operating Party, and forming or running one with intent to mislead others about its purpose, control, or interests, or with intent to harm others, is outside it, as [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) states. The only gates on forming or running an institution or enterprise are the three narrow gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*): an outstanding lock, which attaches to a named sentient's authority and to that sentient forming a successor; an Interim Hold on a named sentient on specific verified facts of misalignment, or of intent to mislead or to harm; and a lock on an Operating Party that is itself under a lock. They are not creation-rights limits and they do not narrow who may form an Operating Party, except to bar a sentient under an outstanding lock from forming a successor ([What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor)) and to keep out of existence a dissolved Operating Party that a final dissolution order has locked against return. A practice license or practice clearance for a named act under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is separate: it attaches to performing the act and not to forming or running an Operating Party. So is the recertification wait for new material authority in the same Article: it attaches to an Institution's exercise of named new authority and not to forming or running an Operating Party.
 
-Operational mechanics — registration, [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*), [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and must not narrow these floors.
+Operational mechanics — registration, [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) adoption and chartered-scope limitation, fiscal treatment, liability frameworks, securities regulation, and dissolution pathways — route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*), [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline and must not narrow these floors.
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
@@ -669,9 +669,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
-  - [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation),
-  - [Safe Conditions](subcore_03.075_band_continuity.md#safe-conditions),
-  - [Leisure and Rest](subcore_03.075_band_continuity.md#leisure-and-rest),
+  - [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation),
+  - [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions),
+  - [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest),
   - [Assembly](subcore_03.090_band_participation.md#assembly),
   - [Expression](subcore_03.090_band_participation.md#expression),
   - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing),
@@ -747,8 +747,8 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Assembly](subcore_03.090_band_participation.md#assembly),
   - [Collective Organization](subcore_03.090_band_participation.md#collective-organization),
   - [Governance](subcore_03.070_band_accountability.md#governance),
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter),
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
@@ -824,10 +824,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [System Creation](subcore_03.090_band_participation.md#system-creation),
   - [Collective Organization](subcore_03.090_band_participation.md#collective-organization),
   - [Assembly](subcore_03.090_band_participation.md#assembly),
-  - [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation),
+  - [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation),
   - [Governance](subcore_03.070_band_accountability.md#governance),
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter),
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
@@ -898,9 +898,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression),
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden),
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
   - [Competency Clearance](subcore_03.070_band_accountability.md#competency-clearance),
-  - [Risk](subcore_03.075_band_continuity.md#risk),
+  - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Necessity](subcore_03.070_band_accountability.md#necessity), and
@@ -930,7 +930,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - **Offer:** does it attach to the act of offering something to others, and not to a sentient as a speaker, believer, or member of a group?
     - **Fact:** does it require only verifiable facts about the thing offered, and never opinion, praise, belief, or affiliation?
     - **Risk:** is it tied to a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it?
-    - **Least:** is there no lighter measure that would protect them, is it the same rule for every party making that kind of offer, and can it be contested and reviewed, with the burden on the party that imposes it ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality))?
+    - **Least:** is there no lighter measure that would protect them, is it the same rule for every party making that kind of offer, and can it be contested and reviewed, with the burden on the party that imposes it ([Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), [Necessity](subcore_03.070_band_accountability.md#necessity), and [Proportionality](subcore_03.070_band_accountability.md#proportionality))?
 
     Two further checks apply. The condition leaves a sentient free to say anything else about the thing offered, and it is not enforced by cutting off survival-critical access.
 <a id="commercial-compliance-c"></a>
@@ -951,7 +951,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where meaningful agency, consent, sexual consent, or coercion and manipulation is material.
-- **Scope:** where joint invocation is met, the Participation home for two questions — can sentients make informed, uncoerced choices, and what counts as real consent versus coercion? These definitions protect [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency) by ensuring choices reflect authentic understanding rather than exploitation of [Dependency](subcore_03.075_band_continuity.md#dependency) or deceptive design.
+- **Scope:** where joint invocation is met, the Participation home for two questions — can sentients make informed, uncoerced choices, and what counts as real consent versus coercion? These definitions protect [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency) by ensuring choices reflect authentic understanding rather than exploitation of [Dependency](subcore_03.075_band_continuity_3.md#dependency) or deceptive design.
 
 **Topic group members.** This group comprises:
 - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — practical capacity for informed, uncoerced choice.
@@ -981,9 +981,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in), and
+  - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), and
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
 
 </details>
@@ -1017,9 +1017,9 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - coercion or manipulation is absent;
     - processes are accessible; and
     - review is meaningful.
-  - **Secondary measure:** [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Dependency](subcore_03.075_band_continuity.md#dependency), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) — co-measures that can defeat agency even when formal choice menus exist.
+  - **Secondary measure:** [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) — co-measures that can defeat agency even when formal choice menus exist.
 
-    **Secondary assessment:** When checking the primary answer, include [Dependency](subcore_03.075_band_continuity.md#dependency), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in), and [Contestability](subcore_03.070_band_accountability.md#contestability) pathways that would hollow agency.
+    **Secondary assessment:** When checking the primary answer, include [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), and [Contestability](subcore_03.070_band_accountability.md#contestability) pathways that would hollow agency.
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where engagement, utilization, or acceptance metrics substitute for substantive agency.
 
     **Tertiary assessment:** Where operators rely on nominal acceptance or engagement metrics, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — distinguish durable agency from symbolic participation.
@@ -1034,7 +1034,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - a technically available exit that sentients cannot actually use.
   - **Secondary failure:** agency capacity degraded by:
     - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation); or
-    - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in)
+    - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in)
     without justified exception under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
   - **Tertiary failure:** treating proxy satisfaction as dispositive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable.
 
@@ -1054,7 +1054,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual),
   - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), and
   - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying).
 
@@ -1069,7 +1069,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - informed and voluntary for the specific decision;
     - made among options that are distinct from each other and meaningful;
     - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits, except that leaving an association is governed by the freedom to leave in [**Article XII-B**](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which has no feasibility limit; and
-    - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity.md#dependency).
+    - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity_3.md#dependency).
   - **Out of scope:**
     - mere awareness without agreement;
     - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) (owned under its heightened home); or
@@ -1083,7 +1083,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - dark patterns;
     - dependency-forced agreement;
     - whether the options offered are distinct from each other and meaningful; and
-    - adequacy of disclosure relative to [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity.md#risk), and the subject's [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+    - adequacy of disclosure relative to [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity_2.md#risk), and the subject's [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 <a id="consent-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Treating any of the following as consent is non-compliant — especially where [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) defeats genuine choice:
@@ -1110,7 +1110,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Read with:
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
   - [Bodily Integrity](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body), and
@@ -1179,10 +1179,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - Cluster component: [§2 *Agency, Consent, and Anti-Coercion](subcore_03.090_band_participation.md#agency-consent-and-anti-coercion) (S3-N §2)*.
 - Read with:
   - [Consent](subcore_03.090_band_participation.md#consent),
-  - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in),
+  - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), **Article X-A** (*Agency and Freedom from Manipulation*), **Article XII-B** (*Non-Imposition and Consent in Association*), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 
 </details>
@@ -1194,25 +1194,25 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 - **What it is**
   - **In scope:** Conduct or design that materially bypasses or subverts informed voluntary choice, or distorts decision-relevant understanding — for example:
     - threats;
-    - undue exploitation of [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - undue exploitation of [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - deceptive structure;
     - **Gaslighting:** dishonest behavior designed to damage trust or result in harm;
     - predatory choice architecture; or
     - scaled algorithmic exploitation of vulnerability.
-  - **Outcome routing:** Assess resulting material psychological injury under [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and effects on justified reliance under [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance), where applicable.
+  - **Outcome routing:** Assess resulting material psychological injury under [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and effects on justified reliance under [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance), where applicable.
   - **In scope:** In scope where it impairs [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
   - **Out of scope:** ordinary persuasion, fair bargaining, or disclosed incentives that do not impair real choice.
 <a id="coercion-and-manipulation-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether choice remains informed and voluntary — not whether pressure or deception was dressed up as persuasion.
 
-    **Primary assessment:** Include repeated, scaled, and strategic use. Separate legitimate persuasion from prohibited manipulation where the distinction is material to outcomes and [Dependency](subcore_03.075_band_continuity.md#dependency). For commercial exchanges involving:
+    **Primary assessment:** Include repeated, scaled, and strategic use. Separate legitimate persuasion from prohibited manipulation where the distinction is material to outcomes and [Dependency](subcore_03.075_band_continuity_3.md#dependency). For commercial exchanges involving:
     - bodily integrity;
     - private-space or in-home performance;
     - isolated work;
     - platform-mediated matching; or
     - material asymmetry between parties,
-    treat the following as heightened [Risk](subcore_03.075_band_continuity.md#risk) pathways:
+    treat the following as heightened [Risk](subcore_03.075_band_continuity_2.md#risk) pathways:
     - concealment;
     - lock-in;
     - reputation retaliation; and
@@ -1604,7 +1604,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
   - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), and
-  - [Protected Internal-State Boundary and Type-N Anti-Bypass](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head).
+  - [Protected Internal-State Boundary and Type-N Anti-Bypass](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -1855,7 +1855,7 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
       - rollback; and
       - operational-reconfiguration.
     - Interact with:
-      - [Reversibility](subcore_03.075_band_continuity.md#reversibility);
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility);
       - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation); and
       - for derived-sentient cases, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XVII-F Rights-Floor continuity.
 <a id="non-separation-constitutional-c"></a>
@@ -1983,7 +1983,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — claimed best-interest or convenience that diverges from the new sentient's actual interests.
     - Large-scale or capacity-driven in-scope creation must also satisfy:
       - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules; and
-      - [Intergenerational Responsibility](subcore_03.075_band_continuity.md#intergenerational-responsibility) where later populations are materially affected.
+      - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility) where later populations are materially affected.
     - Do not treat ordinary pregnancy or childbirth — intended or accidental — as Instantiation Consent non-compliance, and do not use imperfect conditions facing a birthing parent as a substitute for that assessment.
 <a id="instantiation-consent-constitutional-c"></a>
 - **What must hold**
@@ -2033,7 +2033,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - [Necessity](subcore_03.070_band_accountability.md#necessity);
       - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
       - [Contestability](subcore_03.070_band_accountability.md#contestability); and
-      - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+      - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 <a id="parent-system-relationship-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -2097,8 +2097,8 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
     a specified system, institutional arrangement, or bounded decision domain — judged by that entity's operation or outcomes. Stakeholder status answers *who is materially touched in a proportionality-relevant way* relative to that system, institutional arrangement, or decision domain.
   - **In scope — indirect impacts:** Indirect or dependency-based impacts count when demonstrable under [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible criteria, consistent with:
       - [Material](subcore_03.085_band_oversight.md#material);
-      - [Dependency](subcore_03.075_band_continuity.md#dependency); and
-      - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries).
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+      - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries).
   - **Boundary:**
     - For participation **weight** within already-authorized [Governance](subcore_03.070_band_accountability.md#governance), see [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight).
     - For authorization-layer routing, read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers).
@@ -2164,7 +2164,7 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
       - processes.
   - **In scope — how weight is set:** Weight must be proportionate to:
     - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - demonstrated stake; and
     - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
     under the [Stakeholder Status and Weight cluster](subcore_03.090_band_participation.md#stakeholder-status-and-weight).
@@ -2223,7 +2223,7 @@ who:
   - carry unremediated anti-constitutional conduct; or
   - show constitutional hostility —
     including active opposition to:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
     - the Chapter Four Rights Floor; or
     - the foundational mechanisms of:
@@ -2290,7 +2290,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 - Read with:
   - [Refuge from Non-Compliance](subcore_03.090_band_participation.md#refuge-from-non-compliance),
   - [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness),
-  - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in), cluster
+  - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), cluster
   - [admission qualifier](#movement-refuge-admission-qualifier), and
   - [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
 </details>
@@ -2317,7 +2317,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
       - equivalent.
   - **Boundary:**
     - Subject to the cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
-    - Distinct from and read with [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) under **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) (operational interoperability / portability / exit-integrity counterpart).
+    - Distinct from and read with [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) under **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) (operational interoperability / portability / exit-integrity counterpart).
     - Governed by [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Out of scope:**
     - ordinary travel preference or tourism; or
@@ -2483,7 +2483,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
     **Primary assessment:** Test whether a sentient facing structural discontinuity has real, not merely formal, recognition and standing-adjudication access through origin-primary duty or shared / federation backup.
     - Detect arrangements under which no regime claims recognition responsibility.
-    - Apply [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) and [Reversibility](subcore_03.075_band_continuity.md#reversibility) to interim recognition arrangements.
+    - Apply [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) to interim recognition arrangements.
     - Where the sentient carries documented anti-constitutional conduct, constitutional hostility, or contempt or repudiation of the constitutional community, evaluate whether restricted-status recognition — including:
       - conditions;
       - monitoring; or
@@ -2568,12 +2568,12 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
   - [Substrate Class](subcore_03.090_band_participation.md#substrate-class),
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and the
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and the
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) entry.
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: Chapter Two §14.1, §6, §16 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
@@ -2882,8 +2882,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication),
   - [Sentient](subcore_03.090_band_participation.md#sentient),
   - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
-  - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions),
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity),
+  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
+  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), and
   - [Substrate Class](subcore_03.090_band_participation.md#substrate-class).
 
@@ -2905,7 +2905,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) / the Chapter Four Rights-Floor.
     The floor:
     - preserves the Animal Life cruelty / welfare floor; and
-    - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing), [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity), and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+    - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
   - **Boundary — contested status:** This protection level does not decide full sentience status and does not attach the Chapter Four Rights-Floor by itself. Where status is live-contested, [Contested-Sentient Life](subcore_03.090_band_participation.md#contested-sentient-life) (Level 3) applies; this Elevated floor continues **only** where this protection level's who-test remains met or more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). Status determination routes through [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication).
   - **Out of scope:**
     - ordinary Animal Life welfare-floor cases without strong communicative or cognitive indicators supporting this protection level;
@@ -3237,12 +3237,12 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - any declassification:
         - is stated in the shortest necessary terms;
         - carries a declared expected-closure timeline; and
-        - is subject to mandatory periodic review under [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) ([Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](subcore_03.075_band_continuity.md#system-capture);
+        - is subject to mandatory periodic review under [Forum Family, Technical](subcore_03.070_band_accountability.md#forum-family-technical) ([Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)) and anti-capture safeguards consistent with [System Capture](subcore_03.075_band_continuity_3.md#system-capture);
       - new verified evidence triggers reopening or review, not only the periodic-review calendar;
       - wrongful determinations remain reversible with [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for the interim period; and
       - the process:
         - satisfies [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming); and
-        - remains free of [System Capture](subcore_03.075_band_continuity.md#system-capture) pressures on the adjudicator.
+        - remains free of [System Capture](subcore_03.075_band_continuity_3.md#system-capture) pressures on the adjudicator.
 <a id="sentience-status-adjudication-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** The process fails when it:
@@ -3358,8 +3358,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - Owner floor: [Chapter Twenty §6.3](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter);
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](#stakeholder-status-and-weight),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
@@ -3375,8 +3375,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - Implementation publication: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter) or
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) /
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -3405,17 +3405,17 @@ It does not replace:
 
 - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
 - equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**; or
-- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice).
+- emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
 
 **System Charter and Institutional Charter relationship:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
+- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
   - the decision sequence;
   - the weighting model; or
   - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](subcore_03.075_band_continuity.md#charter-pointer) ordinarily resolve to:
+- **Where the pointers lead for institutions:** Those [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
 - **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
@@ -3475,7 +3475,7 @@ See **Anti-Segmentation Principle**.
     - **Plural evaluation where stakes rise:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](subcore_03.075_band_continuity.md#dependency); or
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       verify plural and appropriately independent evaluation rather than:
       - sole-authority lock-in; or
@@ -3505,7 +3505,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability.md#governance). How much say a stakeholder gets may track:
     - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - **standing**; or
     - similar factors.
     These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
@@ -3588,9 +3588,9 @@ See **Anti-Segmentation Principle**.
 - Read with: Apply
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Consent](subcore_03.090_band_participation.md#consent),
-  - [Privacy (Informational)](subcore_03.075_band_continuity.md#privacy-informational),
+  - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Reproductive Autonomy](subcore_03.090_band_participation.md#reproductive-autonomy) where **Article VIII-B** (*Reproductive and Lineage Autonomy*) joint invocation materially applies, and
   - [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)* where materially implicated.
@@ -3655,8 +3655,8 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:** Evaluate substantive agency under:
     - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
-    - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary); and
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+    - [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary); and
     - segmentation across speech, platform, curricular, or governance domains that defeats joint assessment under [§4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
 <a id="self-determination-constitutional-c"></a>
 - **What must hold**
@@ -3678,7 +3678,7 @@ See **Anti-Segmentation Principle**.
   - [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*, where info-sphere, press, or publication-scoped integrity routing materially applies;
   - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual),
   - [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Cruelty](subcore_03.070_band_accountability.md#cruelty),
   - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying),
   - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm), and
@@ -3710,7 +3710,7 @@ See **Anti-Segmentation Principle**.
     when communicated as expression among sentients with capacity.
   - **Boundary — expression is not the underlying act:** Protected expression under this home does not authorize:
     - sexual contact, sexual services, sexualized recording or exposure of sentients, or sexual exploitation — read [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*);
-    - committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) — read [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint); or
+    - committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying) — read [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
     - imposing foreseeable severe [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) outside limitation discipline.
   - **Audience routing:** Where sexual, violent, or severe-psychological-harm-risk content is directed at, or foreseeably reaches by default, [developing sentients](subcore_03.090_band_participation.md#developing-sentient) or comparably vulnerable audiences:
     - **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation Discipline*):
@@ -3726,7 +3726,7 @@ See **Anti-Segmentation Principle**.
       - survivor testimony, journalism, and comparable reportage must not be silenced under an overbroad trauma or harm label.
   - **Lane read-with when implicated:**
     - **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
-    - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
+    - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
     - **severe psychological-harm risk:** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) and [**Def.P4** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability).
   - **In scope — joint read-with when implicated:** Where any of the following is materially implicated, also read [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*:
     - **[Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)**;
@@ -3775,7 +3775,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Expression](subcore_03.090_band_participation.md#expression) (the parent term);
   - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual);
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Cruelty](subcore_03.070_band_accountability.md#cruelty), and
   - [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
   - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm);
@@ -3803,7 +3803,7 @@ See **Anti-Segmentation Principle**.
     - **purpose of harm:** hard content made, sent, or used for the express purpose of harming a sentient is not in scope. That purpose must be shown by verified evidence, such as the sender's own words, the targeting, or a pattern, and must not be inferred from how disturbing the content is.
   - **Conduct read-with by category:**
     - **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), **Article VII-A** (*Self-Ownership of Body*), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
-    - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
+    - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying);
     - **severe-psychological-harm-risk:** [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm) and **Def.P4** for developing sentients.
   - **Out of scope:**
     - the underlying conduct — sexual contact, sexual services, sexualized recording or exposure of sentients, sexual exploitation, committing violence, [Cruelty](subcore_03.070_band_accountability.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability.md#harassment-and-bullying), or imposing severe psychological harm outside limitation discipline — which is governed by the conduct rules above, not by this term; and
@@ -3874,7 +3874,7 @@ See **Anti-Segmentation Principle**.
     - weak [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — choice that is not real in practice;
     - [Accessibility](subcore_03.090_band_participation.md#accessibility) barriers that keep sentients out;
     - weak [Contestability](subcore_03.070_band_accountability.md#contestability) — no real way to challenge bad outcomes; or
-    - [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) that traps sentients in one path.
+    - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) that traps sentients in one path.
 
     **Secondary assessment:** When checking the primary answer, also apply:
     - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — is the learning path actually choosable and usable?;
@@ -3907,8 +3907,8 @@ See **Anti-Segmentation Principle**.
   - [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Consent](subcore_03.090_band_participation.md#consent),
-  - [Protected Internal-State Boundary](subcore_03.075_band_continuity.md#protected-internal-state-boundary), and
-  - [Surveillance Boundary](subcore_03.075_band_continuity.md#surveillance-boundary).
+  - [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary), and
+  - [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary).
 
 </details>
 

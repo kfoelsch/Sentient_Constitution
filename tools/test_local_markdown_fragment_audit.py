@@ -137,9 +137,9 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-L — flagged](subcore_03.075_band_continuity.md#safety-constraint)\n"
-                "[Subcore 3-L — heading](subcore_03.075_band_continuity.md#safety-constitutional-constraint)\n"
-                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity.md#safety-constraint-a)\n",
+                "[Subcore 3-L — flagged](subcore_03.075_band_continuity_2.md#safety-constraint)\n"
+                "[Subcore 3-L — heading](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)\n"
+                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity_2.md#safety-constraint-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)

@@ -37,7 +37,7 @@
   - the definitions this leg depends on, listed under **Depends on** below;
   - [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight), where the stakeholder layer applies, and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance); and
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 </details>
 
@@ -124,7 +124,7 @@ Decisions made without those they affect miss harms that only those sentients ca
     - **the paths are blocked:**
       - ways to contest decisions are inaccessible, captured, or ineffective where participation is materially required; or
       - access to roles is blocked by gatekeeping that is arbitrary or out of proportion to the [material stake](core_00.000_preamble.md#material-stake); or
-    - **voice is undermined:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) or [System Capture](subcore_03.075_band_continuity.md#system-capture) weakens sentients' ability to take part, with no exception justified under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+    - **voice is undermined:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) or [System Capture](subcore_03.075_band_continuity_3.md#system-capture) weakens sentients' ability to take part, with no exception justified under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 
 ---
 
@@ -173,7 +173,7 @@ The detailed how-to-measure rules live on each definition:
 - **Voice:** [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice);
 - **Fairness:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact);
 - **Access and agency:** [Accessibility](subcore_03.090_band_participation.md#accessibility), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Educational Agency](subcore_03.090_band_participation.md#educational-agency); and
-- **Privacy:** the [Privacy (Informational) cluster](subcore_03.075_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) in the Continuity band.
+- **Privacy:** the [Privacy (Informational) cluster](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head) in the Continuity band.
 
 Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 

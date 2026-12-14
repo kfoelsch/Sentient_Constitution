@@ -122,7 +122,7 @@ The Public Creation and Invention Office is an Independent Body and meets [Chapt
   - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
     - engineering and technical disclosure, and creative and expressive works;
     - [Prior Art](subcore_03.080_band_integrative.md#prior-art) research, including community and traditional knowledge; and
-    - LEQU and [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) valuation, and anti-enclosure rules.
+    - LEQU and [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) valuation, and anti-enclosure rules.
   - **No fee-funded capture:** the office is funded on a protected public track.
     - **No pay by volume:** no part of its budget, staff pay, or examiner evaluation may depend on filing counts, grant rates, or renewal fees.
     - **Nominal filing fees:** where an adopting document charges a nominal administrative filing fee to deter spam, that revenue goes to general public revenue, never to this office's budget, and is waived for low-resource individual creators and inventors.
@@ -210,7 +210,7 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 
 - **Published LEQU-based schedules:** before a functional work enters its open-licensing phase, the office publishes its fee schedule, showing:
   - the verified Contribution Axis benefit under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes);
-  - the sentient time saved or added, and the [Fair Compensation](subcore_03.075_band_continuity.md#fair-compensation) wage rate applied; and
+  - the sentient time saved or added, and the [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) wage rate applied; and
   - the beneficiary count, and the resulting share of the verified gain.
 - **Constitutional bounds enforced:** every published schedule must:
   - **Size of the fee:**

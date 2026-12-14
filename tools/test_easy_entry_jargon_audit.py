@@ -49,7 +49,7 @@ class ScanTests(unittest.TestCase):
 
     def test_skips_markdown_link_text(self) -> None:
         hits = self._audit(
-            "See: [Subcore 3-L — Occupancy Continuity](../../../subcore_03.075_band_continuity.md#occupancy-continuity-constitutional).\n"
+            "See: [Subcore 3-L — Occupancy Continuity](../../../subcore_03.075_band_continuity_3.md#occupancy-continuity-constitutional).\n"
         )
         self.assertEqual(hits, [])
 

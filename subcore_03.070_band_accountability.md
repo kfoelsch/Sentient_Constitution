@@ -112,7 +112,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (18.000 §4.4) (*Duty to resist — violation rule and standing effects*);
   - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
 - Read with:
-  - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
+  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
   - [Good Faith](subcore_03.070_band_accountability.md#good-faith),
   - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), and
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action).
@@ -160,7 +160,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: whether something required — an action, alternative, safeguard, or exit path — can actually be done in the real system, not just on paper. Saying "we can't" needs real proof; convenience or cost alone is not enough.*
 
 - **What it is**
-  - **In scope:** Whether a required action, alternative, safeguard, or exit path is practically achievable for the affected parties and systems when the system is running as a whole. The test applies even when sentients disagree about feasibility — including where [Dependency](subcore_03.075_band_continuity.md#dependency) or [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) makes a formal alternative empty in practice.
+  - **In scope:** Whether a required action, alternative, safeguard, or exit path is practically achievable for the affected parties and systems when the system is running as a whole. The test applies even when sentients disagree about feasibility — including where [Dependency](subcore_03.075_band_continuity_3.md#dependency) or [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) makes a formal alternative empty in practice.
   - **Out of scope:** theoretical possibility talk with no required action, alternative, safeguard, or exit at stake.
 <a id="feasibility-a"></a>
 - **How to measure and assess**
@@ -195,7 +195,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Use [Materiality](subcore_03.085_band_oversight.md#materiality) and [Risk](subcore_03.075_band_continuity.md#risk) to distinguish Good Faith from negligent error. Apply [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) when statements materially affect others' decisions.
+    **Primary assessment:** Use [Materiality](subcore_03.085_band_oversight.md#materiality) and [Risk](subcore_03.075_band_continuity_2.md#risk) to distinguish Good Faith from negligent error. Apply [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) when statements materially affect others' decisions.
 <a id="good-faith-c"></a>
 - **What must hold**
   - **Primary failure:** Material falsehoods, reckless disregard, or a pattern of fake compliance in these settings are non-compliant. A Good Faith label that does not affect conduct in the matter this Constitution governs is also non-compliant. This is especially true when the conduct defeats [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
@@ -220,7 +220,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when several lawful options remain, choose the one expected to cause the least total harm across affected sentients, connected systems, and both near- and long-term timeframes.*
 
 - **What it is**
-  - **In scope:** After applying binding [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), and system-wide requirements, more than one compliant option may remain. Choose the option that minimizes total [Harm](subcore_03.070_band_accountability.md#harm) across sentients, systems, and all relevant timeframes.
+  - **In scope:** After applying binding [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), and system-wide requirements, more than one compliant option may remain. Choose the option that minimizes total [Harm](subcore_03.070_band_accountability.md#harm) across sentients, systems, and all relevant timeframes.
   - **Out of scope:** ordinary preference among options when no material harm tradeoff remains after binding constraints.
 <a id="harm-minimization-tradeoff-selection-a"></a>
 - **How to measure and assess**
@@ -307,7 +307,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Compare each constraint with the harms and risks it addresses. Require stronger justification, closer review, and [Reversibility](subcore_03.075_band_continuity.md#reversibility) analysis when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Systemic Lock-In](subcore_03.075_band_continuity.md#systemic-lock-in) is reasonably possible. Look for both over-governance and under-governance, including too little governance of actors with greater authorized power or consequential institutional roles.
+    **Primary assessment:** Compare each constraint with the harms and risks it addresses. Require stronger justification, closer review, and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) analysis when [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) is reasonably possible. Look for both over-governance and under-governance, including too little governance of actors with greater authorized power or consequential institutional roles.
 <a id="proportionality-c"></a>
 - **What must hold**
   - **Primary failure:** Disproportionate limitations are non-compliant. So is governance weaker than the applicable classification requires when externalized or system-wide effects are material. A proportionality label that does not change the actual limitation or governance in the matter this Constitution governs is also non-compliant. Office, scarce expertise, staffing needs, or institutional self-protection cannot justify weakening constitutional [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) relative to the authority exercised.
@@ -331,7 +331,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
 - [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance) — a kind of Contingent Claim: chance-based payouts.
 - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
-- [Outcome-Resolution Source](subcore_03.070_band_accountability.md#outcome-resolution-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
+- [Outcome-Resolution Source](subcore_03.070_band_accountability.md#outcome-resolution-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
 
 *Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim), [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market), [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance), [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage), and [Outcome-Resolution Source](subcore_03.070_band_accountability.md#outcome-resolution-source) below.
 
@@ -349,11 +349,11 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Read with:
   - [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance),
   - [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
-  - [Risk](subcore_03.075_band_continuity.md#risk),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency), and
+  - [Risk](subcore_03.075_band_continuity_2.md#risk),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency), and
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation).
 
 </details>
@@ -369,10 +369,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the outcome-resolution source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](subcore_03.075_band_continuity.md#dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage), and [System Capture](subcore_03.075_band_continuity.md#system-capture).
+    **Primary assessment:** Identify the event that settles the payout, who or what decides that outcome (the outcome-resolution source under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)), and how much [Dependency](subcore_03.075_band_continuity_3.md#dependency) and concentration the structure creates. Where many such claims together could sway fiduciary, public, or rights-relevant decisions, also apply [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 <a id="contingent-claim-c"></a>
 - **What must hold**
-  - **Primary failure:** Structures that reliably pay for unlawful [Harm](subcore_03.070_band_accountability.md#harm), for twisting rights-relevant decisions, or for [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) — without proportionate safeguards — are non-compliant. A contingent-claim label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
+  - **Primary failure:** Structures that reliably pay for unlawful [Harm](subcore_03.070_band_accountability.md#harm), for twisting rights-relevant decisions, or for [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) — without proportionate safeguards — are non-compliant. A contingent-claim label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
 
 ---
 
@@ -387,7 +387,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
 - Read with:
   - [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment), and
@@ -415,7 +415,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - that whoever decides the outcome (the outcome-resolution source) is independent;
     - that more than one source is used where feasible;
     - privileged-information pathways, [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage), and coordination risk; and
-    - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+    - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 
     Do not treat settlement prices or odds as authoritative [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), prices or odds alone are not enough evidence for rights, safety, or governance decisions.
 <a id="event-contract-market-c"></a>
@@ -437,8 +437,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), and
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage).
 
 </details>
@@ -454,10 +454,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Check whether the random process is honest, whether the source that decides the outcome is independent, whether stakes are concentrated, whether the design exploits vulnerability, and whether it creates [Dependency](subcore_03.075_band_continuity.md#dependency). Addictive designs or designs that target vulnerable sentients trigger [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) review under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+    **Primary assessment:** Check whether the random process is honest, whether the source that decides the outcome is independent, whether stakes are concentrated, whether the design exploits vulnerability, and whether it creates [Dependency](subcore_03.075_band_continuity_3.md#dependency). Addictive designs or designs that target vulnerable sentients trigger [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) review under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="game-of-chance-c"></a>
 - **What must hold**
-  - **Primary failure:** A design is non-compliant if it exploits vulnerability, falsifies randomness, or produces [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways). A game-of-chance label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
+  - **Primary failure:** A design is non-compliant if it exploits vulnerability, falsifies randomness, or produces [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways). A game-of-chance label or paperwork when the structure does not actually work that way for the matter this Constitution governs is also non-compliant.
 
 ---
 
@@ -474,7 +474,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim),
   - [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market),
   - [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
   - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
@@ -501,7 +501,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - timing leverage such as timed pressure or selective disclosure; and
     - closeness to the source that decides the outcome.
 
-    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market) evaluation discipline, [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and [Contestability](subcore_03.070_band_accountability.md#contestability) under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+    Check whether disclosure, cooling-off periods, trading restrictions, blind procedures, or resolution by multiple sources reduce the advantage. Separate lawful skill and public information from an edge based on non-public power. Read with [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market) evaluation discipline, [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and [Contestability](subcore_03.070_band_accountability.md#contestability) under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
 <a id="insider-advantage-c"></a>
 - **What must hold**
   - **Primary failure:** A structure is non-compliant if it allows [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) based on non-public power without proportionate safeguards. An insider-advantage label or paperwork when no such advantage actually affects the matter this Constitution governs is also non-compliant.
@@ -519,7 +519,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Cluster component: [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
 - Read with:
   - [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage),
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
@@ -544,7 +544,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - independence from parties with a material stake;
     - more than one source where feasible;
     - contestable dispute pathways; and
-    - resistance to [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) and [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) where materially relevant.
+    - resistance to [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) and [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage) where materially relevant.
 <a id="outcome-resolution-source-c"></a>
 - **What must hold**
   - **Primary failure:** Authorization, design, or operation leaves the source:
@@ -588,9 +588,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - [Remedy System](subcore_03.070_band_accountability.md#remedy-system) — the lasting capacity that makes those dispute-resolution pathways work.
 - [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) — restorative priority where required.
 - [Force Majeure](subcore_03.070_band_accountability.md#force-majeure) — exceptional external disruptions.
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) — named form of System Capture addressing outcome-determination mechanisms.
+- [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) — named form of System Capture addressing outcome-determination mechanisms.
 
-*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Attributable Action](subcore_03.070_band_accountability.md#attributable-action), [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity), [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity), [Contestability](subcore_03.070_band_accountability.md#contestability), [Due Process](subcore_03.070_band_accountability.md#due-process), [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Formation Check](subcore_03.070_band_accountability.md#formation-check), [Negligence](subcore_03.070_band_accountability.md#negligence), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Remediation Readiness](subcore_03.070_band_accountability.md#remediation-readiness), [Remedy System](subcore_03.070_band_accountability.md#remedy-system), [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice), and [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) below.
+*Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Attributable Action](subcore_03.070_band_accountability.md#attributable-action), [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity), [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity), [Contestability](subcore_03.070_band_accountability.md#contestability), [Due Process](subcore_03.070_band_accountability.md#due-process), [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Formation Check](subcore_03.070_band_accountability.md#formation-check), [Negligence](subcore_03.070_band_accountability.md#negligence), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Remediation Readiness](subcore_03.070_band_accountability.md#remediation-readiness), [Remedy System](subcore_03.070_band_accountability.md#remedy-system), [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice), and [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) below.
 
 ---
 
@@ -837,7 +837,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — checks whether affected parties have a practical way to challenge a system or decision, obtain review, and seek correction.
 
-    **Primary assessment:** Check that challenge mechanisms work, are accessible, can be [audited](subcore_03.085_band_oversight.md#auditability), and are [trustworthy](subcore_03.075_band_continuity.md#trustworthiness).
+    **Primary assessment:** Check that challenge mechanisms work, are accessible, can be [audited](subcore_03.085_band_oversight.md#auditability), and are [trustworthy](subcore_03.075_band_continuity_4.md#trustworthiness).
   - **Secondary measure:** [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) — co-measures that can defeat contestability even when formal challenge menus exist.
 
     **Secondary assessment:** When evaluating the primary trace, check whether [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) or [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) failures make the challenge hollow in practice.
@@ -847,7 +847,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <a id="contestability-c"></a>
 - **What must hold**
   - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity.md#dependency), capture, or access interference makes them unusable; taking part is conditioned on waiving a protected right to challenge, audit, or standing; or independent review that a rule requires is skipped or suppressed.
+  - **Secondary failure:** Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity_3.md#dependency), capture, or access interference makes them unusable; taking part is conditioned on waiving a protected right to challenge, audit, or standing; or independent review that a rule requires is skipped or suppressed.
   - **Tertiary failure:** The system treats a challenge process as sufficient merely because it exists on paper, even when it is reasonably clear that the process does not work in practice ([Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)).
 
 ---
@@ -894,7 +894,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used together to assess whether dispute-resolution pathways are answerable and timely.
 
     **Primary assessment:**
-    - Apply [Due Process](subcore_03.070_band_accountability.md#due-process), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), [Contestability](subcore_03.070_band_accountability.md#contestability), [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Merits Determination](subcore_03.070_band_accountability.md#merits-determination), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and resistance to [System Capture](subcore_03.075_band_continuity.md#system-capture).
+    - Apply [Due Process](subcore_03.070_band_accountability.md#due-process), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), [Contestability](subcore_03.070_band_accountability.md#contestability), [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution), [Merits Determination](subcore_03.070_band_accountability.md#merits-determination), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and resistance to [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
     - Requirements for access, review, restoration, and timely resolution are governed here, in [Due Process](#due-process), [Timely Resolution](#timely-resolution), **Article XVII-B** (*Right to Redress and Remedy*), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
     - Designated incorporated governance, institutional, and forum texts may set owner-layer procedures, but they must not narrow this definition.
 <a id="adjudication-and-dispute-resolution-constitutional-c"></a>
@@ -975,7 +975,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
   - [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier),
   - [Intake Target](subcore_03.075_band_continuity.md#intake-target), and
-  - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map).
+  - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map).
 
 </details>
 
@@ -1023,9 +1023,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability).
 - Read with:
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency),
-  - [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden),
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Materiality](subcore_03.085_band_oversight.md#materiality), and
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
@@ -1044,9 +1044,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **Primary measure:** [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
 
     **Primary assessment:** Apply the materiality tiers and pipeline-stage milestones in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Measure timely access and verification, not just the number of matters processed.
-  - **Secondary measure:** [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), and [Contestability](subcore_03.070_band_accountability.md#contestability) — co-measures that can defeat timely resolution even when pipeline metrics appear on track.
+  - **Secondary measure:** [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), and [Contestability](subcore_03.070_band_accountability.md#contestability) — co-measures that can defeat timely resolution even when pipeline metrics appear on track.
 
-    **Secondary assessment:** When evaluating the primary trace, read with [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency), [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness). Speed does not excuse skipping checked facts under [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md), the joint requirements of **Article XXIX-B** (*Restriction Floors*), or core challenge and appeal rights.
+    **Secondary assessment:** When evaluating the primary trace, read with [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution), [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency), [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness). Speed does not excuse skipping checked facts under [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md), the joint requirements of **Article XXIX-B** (*Restriction Floors*), or core challenge and appeal rights.
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where throughput, milestone, or deadline metrics substitute for remedy while harm persists.
 
     **Tertiary assessment:** When operators rely on throughput or completed milestones, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence). Separate lasting Timely Resolution from speed that produces no real remedy.
@@ -1438,8 +1438,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - **What it is**
   - **In scope:** A failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material [Harm](subcore_03.070_band_accountability.md#harm). The harm may affect:
     - sentients;
-    - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions);
-    - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity); or
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity); or
     - dependent systems.
 
     The failure is Negligence only when it was reasonably avoidable under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) and [Materiality](subcore_03.085_band_oversight.md#materiality). Neglect includes prolonged inattention to:
@@ -1542,7 +1542,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **In scope:** Acknowledgment, correction pathways, and proportionate remedies for:
     - material [Harm](subcore_03.070_band_accountability.md#harm);
     - rights-affecting failures; or
-    - conduct that degrades [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).
+    - conduct that degrades [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
 
     This includes:
     - delayed harm;
@@ -1706,12 +1706,12 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - **What it is**
   - **In scope:** When constitutionally applicable documents require restorative responses, give priority to:
-    - restoring affected sentients' agentic [Wellbeing](subcore_03.075_band_continuity.md#wellbeing);
+    - restoring affected sentients' agentic [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
     - providing restitution where owed; and
     - removing the root causes of harmful behavior.
 
     This priority comes before retaliation or suffering as an end in itself when restoration is proportionate and feasible under:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint); and
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); and
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
   - **Out of scope:** ordinary apology circles or voluntary peacemaking outside constitutionally required restorative pathways.
 <a id="restorative-justice-a"></a>
@@ -1751,7 +1751,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency),
+  - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution), and
@@ -1769,23 +1769,23 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - broad infrastructure failure not caused by the system invoking Force Majeure; and
     - comparable unavoidable disruption.
 
-    It may justify temporary relief under [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency).
+    It may justify temporary relief under [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency).
   - **Out of scope:** ordinary operational disruption within reasonable control and preparedness.
 <a id="force-majeure-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Satisfy every requirement in [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency) and the [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability). During acute uncertainty, some duties may be temporarily limited, but the following must resume when conditions stabilize:
+    **Primary assessment:** Satisfy every requirement in [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency) and the [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability). During acute uncertainty, some duties may be temporarily limited, but the following must resume when conditions stabilize:
     - [Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint)-related reporting;
     - attribution;
     - [Contestability](subcore_03.070_band_accountability.md#contestability); and
     - later audit.
 
-    Procedural emergency controls remain in [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    Procedural emergency controls remain in [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - treat Force Majeure as a permanent waiver of [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Contestability](subcore_03.070_band_accountability.md#contestability), or audit;
+    - treat Force Majeure as a permanent waiver of [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Contestability](subcore_03.070_band_accountability.md#contestability), or audit;
     - apply a Force Majeure label to a self-caused, reasonably controllable, or insufficiently prepared-for condition;
     - use a Force Majeure label with no real effect in the situation being evaluated; or
     - call foreseeable risks unforeseeable without the [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) analysis.
@@ -1794,7 +1794,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 <a id="capture-of-resolution-pathways"></a>
 
-This legacy anchor now points to the named form within [System Capture](subcore_03.075_band_continuity.md#system-capture).
+This legacy anchor now points to the named form within [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 ---
 
@@ -1873,7 +1873,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation),
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 </details>
 
@@ -1896,7 +1896,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - using dependency as pressure;
     - misusing confidentiality; and
     - delaying procedure to exhaust the reporter or claimant.
-  - **Secondary measure:** [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), [Contestability](subcore_03.070_band_accountability.md#contestability), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and [System Capture](subcore_03.075_band_continuity.md#system-capture) — co-measures that can defeat anti-retaliation discipline even when policies exist on paper.
+  - **Secondary measure:** [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), [Contestability](subcore_03.070_band_accountability.md#contestability), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture) — co-measures that can defeat anti-retaliation discipline even when policies exist on paper.
 
     **Secondary assessment:** Treat interference with access as closely related to retaliation when it actually prevents reporting, review, or remedy.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>
@@ -1919,7 +1919,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - Read with:
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review),
   - [Necessity](subcore_03.070_band_accountability.md#necessity), and
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality).
@@ -1950,7 +1950,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - Ask what the conduct does, not what it is called. Look at its purpose and its effect on constitutional authority, process, and remedies.
     - Separate force, coercion, or usurpation from the second route (making process or remedies unusable). Each needs its own proof.
     - Disruption, inconvenience, offense, unpopularity, or pressure on authority is not subversion by itself.
-  - **Secondary measure:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Contestability](subcore_03.070_band_accountability.md#contestability), and [System Capture](subcore_03.075_band_continuity.md#system-capture) — co-measures that show whether pressure, lost challenge pathways, or captured control are doing the subverting.
+  - **Secondary measure:** [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Contestability](subcore_03.070_band_accountability.md#contestability), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture) — co-measures that show whether pressure, lost challenge pathways, or captured control are doing the subverting.
 
     **Secondary assessment:** When evaluating the primary trace, test whether a formally lawful step is being used to reach one of the four routes above. Test whether the actor is also claiming protected dissent for conduct that is separable and independently subversive.
 <a id="subversion-c"></a>
@@ -1969,7 +1969,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - **Joint invocation:** where governance architecture, functional independence, material control relationships, interested-party relationships, decentralization scale, market structure, or material concentration of authority is material.
 - **Scope:** where joint invocation is met, the Accountability home for how authority is organized, constrained, and separated through distributed, accountable authority structures.
-- **Owner floor:** implements [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) and constrains [System Capture](subcore_03.075_band_continuity.md#system-capture).
+- **Owner floor:** implements [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) and constrains [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 - **Principle-layer interface:** read with [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization). That principle explains how sentient-initiated and community-initiated constitutional work receives a real procedural path without allowing incumbents to monopolize initiative or review. It is not a grant of governing, enforcement, coercive, or decision-making authority and is not an additional definition in this group.
 
 **Topic group members.** This group comprises:
@@ -2008,18 +2008,18 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [material stake](core_00.000_preamble.md#material-stake) scaling);
   - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers);
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (governance capture discipline).
-- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
+- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
-  - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
+  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
   - [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4),
-  - [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure),
+  - [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure),
   - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Necessity](subcore_03.070_band_accountability.md#necessity), and
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 - Layer: route between **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -2035,20 +2035,20 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - economic; and
     - socio-technical layers that materially affect sentients.
 
-    At principle layer, **Governance** is subordinate to [Stewardship](subcore_03.075_band_continuity.md#stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Twenty** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
+    At principle layer, **Governance** is subordinate to [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Twenty** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
   - **Out of scope:** private club bylaws, brand style guides, or informal social coordination that do not direct or constrain systems this Constitution governs.
 <a id="governance-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Apply [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Contestability](subcore_03.070_band_accountability.md#contestability), [Proportionality](subcore_03.070_band_accountability.md#proportionality), [Necessity](subcore_03.070_band_accountability.md#necessity), and [System Capture](subcore_03.075_band_continuity.md#system-capture). Check whether authority is distributed, bounded, and reviewable in proportion to the [material stake](core_00.000_preamble.md#material-stake). Identify [Short-Horizon Governance Failure](subcore_03.075_band_continuity.md#short-horizon-governance-failure) when Governance optimizes immediate results without checking them again against medium- and long-term constitutional outcomes. Designated incorporated Governance implementation may add detail but must not narrow this definition.
+    **Primary assessment:** Apply [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), [Contestability](subcore_03.070_band_accountability.md#contestability), [Proportionality](subcore_03.070_band_accountability.md#proportionality), [Necessity](subcore_03.070_band_accountability.md#necessity), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture). Check whether authority is distributed, bounded, and reviewable in proportion to the [material stake](core_00.000_preamble.md#material-stake). Identify [Short-Horizon Governance Failure](subcore_03.075_band_continuity_4.md#short-horizon-governance-failure) when Governance optimizes immediate results without checking them again against medium- and long-term constitutional outcomes. Designated incorporated Governance implementation may add detail but must not narrow this definition.
 <a id="governance-c"></a>
 - **What must hold**
   - A claimed Governance arrangement remains in scope for evaluation when it seeks to seize, displace, bypass, or materially obstruct authority assigned through a valid constitutional authorization pathway. This rule does not prohibit challenge, review, amendment, replacement, or emergency action carried out through constitutionally authorized challenge, review, amendment, replacement, or emergency pathways.
   - **Primary failure:**
     - Governance arrangements that materially:
       - negate required [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), [Contestability](subcore_03.070_band_accountability.md#contestability), or [Accountability](subcore_03.040_apex_accountability_leg.md#accountability);
-      - produce or entrench [System Capture](subcore_03.075_band_continuity.md#system-capture) without mitigation when such capture is materially prohibited;
+      - produce or entrench [System Capture](subcore_03.075_band_continuity_3.md#system-capture) without mitigation when such capture is materially prohibited;
       - normalize permanent emergency;
       - suppress correction; or
       - entrench capture while preserving procedure only in name.
@@ -2078,10 +2078,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (which borrows the idea of common practical control to count Operating Parties as one operation, but has its own test), and
-  - [Dependency](subcore_03.075_band_continuity.md#dependency).
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -2105,7 +2105,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether formally separate seats are functionally independent in practice.
 
     **Primary assessment:** Map actual power for the particular act rather than relying on titles, legal entities, reporting charts, or nominal recusal. Identify who can exercise the powers listed above, including through indirect, emergency, economic, informational, or technical leverage. Assess the combined practical effect where no single lever is conclusive by itself.
-  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Dependency](subcore_03.075_band_continuity.md#dependency), [System Capture](subcore_03.075_band_continuity.md#system-capture), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity) — co-measures that reveal control hidden by formal separation or dispersed across several actors.
+  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Dependency](subcore_03.075_band_continuity_3.md#dependency), [System Capture](subcore_03.075_band_continuity_3.md#system-capture), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity) — co-measures that reveal control hidden by formal separation or dispersed across several actors.
 
     **Secondary assessment:** Distinguish ordinary coordination from practical control. Ask whether the seat can access and preserve evidence, apply the governing standard, decline or condition the act, route a challenge, and seek correction without permission, suppression, or retaliation by an interested party.
 <a id="material-control-line-c"></a>
@@ -2137,10 +2137,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Initiating Seat](subcore_03.070_band_accountability.md#initiating-seat),
   - [Governance](subcore_03.070_band_accountability.md#governance),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
-  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture),
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
+  - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture),
   - [Materiality](subcore_03.085_band_oversight.md#materiality), and
-  - [Dependency](subcore_03.075_band_continuity.md#dependency).
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -2150,14 +2150,14 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: an interested party is anyone with a real stake in how a particular matter comes out, and anyone acting for them or under their control. The label does not take away anyone's right to be heard. It means contact with the sentients deciding the matter is made on the official record, and an interested party cannot also be the one who checks, records, or decides it.*
 
 - **What it is**
-  - **In scope:** For a particular matter, a sentient, institution, or system that has a [material stake](core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](subcore_03.070_band_accountability.md#material-control-line). A matter is any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge. A material stake exists where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](subcore_03.075_band_continuity.md#dependency). Depending on the matter, interested parties include:
+  - **In scope:** For a particular matter, a sentient, institution, or system that has a [material stake](core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](subcore_03.070_band_accountability.md#material-control-line). A matter is any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge. A material stake exists where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](subcore_03.075_band_continuity_3.md#dependency). Depending on the matter, interested parties include:
     - the initiator, requester, claimant, subject, or challenger;
     - a bidder, counterparty, funder, or beneficiary; and
     - an affected sentient whose rights or position the outcome materially changes.
 
     Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
   - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three meaning only.
-  - **Depends on:** [Materiality](subcore_03.085_band_oversight.md#materiality); [Dependency](subcore_03.075_band_continuity.md#dependency); [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+  - **Depends on:** [Materiality](subcore_03.085_band_oversight.md#materiality); [Dependency](subcore_03.075_band_continuity_3.md#dependency); [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
 <a id="interested-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a body identified who has a material stake in a matter and kept those parties out of the checking seats.
@@ -2232,8 +2232,8 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 - Read with:
   - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
   - [Independence](subcore_03.070_band_accountability.md#independence),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
-  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture).
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
+  - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -2520,7 +2520,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Record Custodian](subcore_03.070_band_accountability.md#record-custodian),
   - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
   - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
-  - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), and
+  - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), and
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
@@ -2532,7 +2532,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 
 - **What it is**
   - **In scope:** The body that holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability.md#verify-or-authorize-seat) for a [Standing Record](subcore_03.070_band_accountability.md#standing-record). It is named and its authority published before it acts. It verifies the factual basis of an opening, correction, expiry, or supersession and authorizes it, and it names itself on the official record with its reason. It may be any of these:
-    - an office or role placed by a [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map);
+    - an office or role placed by a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map);
     - a forum acting as a record-opening authority;
     - a body that relies on the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it; or
     - the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)), which is the default where a System Charter or Institutional Charter names none or has a gap.
@@ -2617,7 +2617,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Standing Record](subcore_03.070_band_accountability.md#standing-record),
   - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
   - [Material Control Line](subcore_03.070_band_accountability.md#material-control-line),
-  - [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), and
+  - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), and
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
@@ -2628,7 +2628,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: the Record Custodian is the body that enters, keeps, and amends a Standing Record after an authority has authorized it. It keeps what was verified. It does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
 
 - **What it is**
-  - **In scope:** The body that holds the [Record Seat](subcore_03.070_band_accountability.md#record-seat) for a [Standing Record](subcore_03.070_band_accountability.md#standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)).
+  - **In scope:** The body that holds the [Record Seat](subcore_03.070_band_accountability.md#record-seat) for a [Standing Record](subcore_03.070_band_accountability.md#standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)).
   - **Out of scope:** The [Record-Opening Authority](subcore_03.070_band_accountability.md#record-opening-authority) that verifies and authorizes. The Contest Seat. A registrar that files and receipts. Incidental storage or a copy held without authority over the official record.
 <a id="record-custodian-a"></a>
 - **How to measure and assess**
@@ -2711,7 +2711,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
   - [Contest Seat](subcore_03.070_band_accountability.md#contest-seat),
   - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
   - [Governance](subcore_03.070_band_accountability.md#governance), and
-  - [Institution](subcore_03.075_band_continuity.md#institution).
+  - [Institution](subcore_03.075_band_continuity_3.md#institution).
 - Layer: applies within both the **Constitutional Contract Layer (CCL)** and **Stakeholder System Participation (SSP)** under [Preamble §3.2](core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -2728,7 +2728,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     - a verify-or-authorize, record, or contest seat; and
     - a standing advisory seat whose advice a rule requires the decider to follow or answer.
   - **Out of scope:** Ordinary employment that exercises no such authority, volunteer work, and one-off service drawn by lot for a single matter are not Primary Roles. A role held only as part of another Primary Role in the same institution, such as a committee seat within one's own assembly, is part of that role and not a second one.
-  - **Depends on:** [Governance](subcore_03.070_band_accountability.md#governance); [Institution](subcore_03.075_band_continuity.md#institution).
+  - **Depends on:** [Governance](subcore_03.070_band_accountability.md#governance); [Institution](subcore_03.075_band_continuity_3.md#institution).
 <a id="primary-role-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether an institution's published seat map marks which seats are Primary Roles from the authority each seat actually holds.
@@ -2880,10 +2880,10 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 - **What it is**
   - **In scope:** Put decision authority at the least centralized and smallest scale that can still satisfy every binding evaluation requirement. These include:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
     - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance); and
     - system-wide evaluation.
   - **Out of scope:** ordinary team task assignment or local operations detail with no decision-authority placement stake.
@@ -2892,7 +2892,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.065_apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Increase oversight, [Standardization](subcore_03.070_band_accountability.md#standardization), or central control when local capacity is not enough or effects on others are material. Do not use Decentralization to break apart [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity) or evade [Accountability](subcore_03.040_apex_accountability_leg.md#accountability). Check who can actually decide, fund, approve, veto, reverse, appoint, or remove. Sending work or consultation downward does not decentralize authority when those powers stay above without [Necessity](subcore_03.070_band_accountability.md#necessity).
+    **Primary assessment:** Increase oversight, [Standardization](subcore_03.070_band_accountability.md#standardization), or central control when local capacity is not enough or effects on others are material. Do not use Decentralization to break apart [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity) or evade [Accountability](subcore_03.040_apex_accountability_leg.md#accountability). Check who can actually decide, fund, approve, veto, reverse, appoint, or remove. Sending work or consultation downward does not decentralize authority when those powers stay above without [Necessity](subcore_03.070_band_accountability.md#necessity).
 <a id="decentralization-c"></a>
 <a id="subsidiarity-c"></a>
 - **What must hold**
@@ -2916,8 +2916,8 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture),
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 
 </details>
@@ -2939,7 +2939,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used alongside any other relevant measures to assess whether like cases are treated alike and whether the standard in use can be inspected and checked.
 
     **Primary assessment:** Identify each material variation in terms, interfaces, records, procedures, criteria, or treatment of like cases. For each, check whether a published common standard exists and whether the variation is supported by [Necessity](subcore_03.070_band_accountability.md#necessity), a binding safety, truth, or rights requirement, or a documented [Proportionality](subcore_03.070_band_accountability.md#proportionality) reason. Where [Decentralization](subcore_03.070_band_accountability.md#decentralization) places authority locally, check that local choices stay interoperable with the common standard unless a documented reason says otherwise.
-  - **Secondary measure:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — co-measures for who controls the standard, whether it can be challenged and revised, and whether it leaves real room for choice.
+  - **Secondary measure:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — co-measures for who controls the standard, whether it can be challenged and revised, and whether it leaves real room for choice.
 
     **Secondary assessment:** Test who writes, owns, and amends the standard; whether a dominant actor can use it to lock in dependents or exclude competitors; whether affected stakeholders can challenge it and propose revisions; and whether exit or substitution remains workable.
 <a id="standardization-c"></a>
@@ -2950,7 +2950,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - A Standardization label for a standard that is not published, versioned, open to review, and contestable has no effect in the situation being evaluated and is non-compliant.
   - **Secondary failure:**
     - A standard that overrides a Chapter Four right, a binding safety or truth requirement, or a lawful choice that falls outside what this definition standardizes is non-compliant to that extent.
-    - A standard captured by a dominant actor, or one that locks in dependents or blocks exit or substitution, is non-compliant. It must be corrected under [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture).
+    - A standard captured by a dominant actor, or one that locks in dependents or blocks exit or substitution, is non-compliant. It must be corrected under [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture).
     - Standardization used to centralize authority without [Necessity](subcore_03.070_band_accountability.md#necessity), or to break apart [Decentralization](subcore_03.070_band_accountability.md#decentralization) where local capacity suffices, is non-compliant.
 
 ---
@@ -2967,16 +2967,16 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1);
   - [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2);
   - [Chapter Two §11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (banned conduct and remedies); **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** (how to set the ceiling).
-- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
+- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold),
-  - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency),
+  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
-  - [Dependency](subcore_03.075_band_continuity.md#dependency),
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
   - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5).
 
 </details>
@@ -3011,9 +3011,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
 
     **Primary assessment:** Assess real concentration, domination, and consolidation risk, not just the formal number of entities or whether a market appears open on paper.
-  - **Secondary measure:** [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold), [Contestability](subcore_03.070_band_accountability.md#contestability), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Dependency](subcore_03.075_band_continuity.md#dependency) — co-measures that can defeat contestability even when formal market openness exists.
+  - **Secondary measure:** [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold), [Contestability](subcore_03.070_band_accountability.md#contestability), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Dependency](subcore_03.075_band_continuity_3.md#dependency) — co-measures that can defeat contestability even when formal market openness exists.
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold), the anti-domination rules in [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Dependency](subcore_03.075_band_continuity.md#dependency). Do so whenever livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depends on the arrangement.
+    **Secondary assessment:** When evaluating the primary trace, apply [Market Concentration Threshold](subcore_03.070_band_accountability.md#market-concentration-threshold), the anti-domination rules in [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Dependency](subcore_03.075_band_continuity_3.md#dependency). Do so whenever livelihood, agency, wellbeing, ecological integrity, interoperability, exit, or constitutional review depends on the arrangement.
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where entity count, competitiveness indices, or efficiency claims substitute for substantive contestability.
 
     **Tertiary assessment:** When operators rely on measures of competitiveness or efficiency, apply [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence). Separate lasting Contestability from market openness that exists only on paper.
@@ -3039,10 +3039,10 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Two §11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3).
 - Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability.md#governance-architecture-decentralization-and-concentration).
 - Read with:
-  - [Productive Capacity](subcore_03.075_band_continuity.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency),
+  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
   - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence),
-  - [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity),
+  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
   - [Essential-Environment Non-Commodification](subcore_03.075_band_continuity.md#essential-environment-non-commodification), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
@@ -3078,7 +3078,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - [Market Structure](subcore_03.070_band_accountability.md#market-structure);
     - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
     - [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity).
+    - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity).
 
     These co-measures can defeat threshold discipline even when nominal tests appear satisfied.
 
@@ -3120,9 +3120,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - Read with:
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
-  - [Risk](subcore_03.075_band_continuity.md#risk),
+  - [Risk](subcore_03.075_band_continuity_2.md#risk),
   - [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and
   - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection), where materially implicated. Those definitions support this cluster but are not themselves cluster members unless another cluster or owner provision independently requires their joint invocation.
 
@@ -3199,7 +3199,7 @@ The following limits also apply:
 *In plain terms: harm is a material worsening of a sentient's life, agency, functioning, or psychological health. Offense, discomfort, or disagreement alone is not harm without a material causal pathway to such effects.*
 
 - **What it is**
-  - **In scope:** Any effect that materially worsens survival, [Wellbeing](subcore_03.075_band_continuity.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), functional integrity, or [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm). This includes:
+  - **In scope:** Any effect that materially worsens survival, [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), functional integrity, or [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm). This includes:
     - acute trauma;
     - long-term psychological destabilization; and
     - materially harmful neglect.
@@ -3217,17 +3217,17 @@ The following limits also apply:
 
     Where material, also count psychologically mediated effects such as:
     - fear conditioning;
-    - coercive [Dependency](subcore_03.075_band_continuity.md#dependency);
+    - coercive [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - chronic intimidation;
     - sustained [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation); and
     - deterioration caused by neglect.
-  - **Secondary measure:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity.md#risk), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) — co-measures that scale harm assessment and constraint thresholds.
+  - **Secondary measure:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity_2.md#risk), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) — co-measures that scale harm assessment and constraint thresholds.
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Materiality](subcore_03.085_band_oversight.md#materiality), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint), and [Risk](subcore_03.075_band_continuity.md#risk) to aggregation and distribution effects.
+    **Secondary assessment:** When evaluating the primary trace, apply [Materiality](subcore_03.085_band_oversight.md#materiality), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), and [Risk](subcore_03.075_band_continuity_2.md#risk) to aggregation and distribution effects.
 <a id="harm-c"></a>
 - **What must hold**
   - **Primary failure:** dismissing harm because it is spread across many sentients or effects, even though [Materiality](subcore_03.085_band_oversight.md#materiality) would find the combined harm serious enough to count.
-  - **Secondary failure:** dismissing harm to individuals without considering whether its collective, accumulated, or system-wide effects create a material harm pathway under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) or [Risk](subcore_03.075_band_continuity.md#risk).
+  - **Secondary failure:** dismissing harm to individuals without considering whether its collective, accumulated, or system-wide effects create a material harm pathway under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) or [Risk](subcore_03.075_band_continuity_2.md#risk).
 
 ---
 
@@ -3252,7 +3252,7 @@ The following limits also apply:
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](subcore_03.050_apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Are sentients sustained in life, safety, and access to essentials?* / *Do reward structures, market power, and answerability keep duties real?*
 
-    **Primary assessment:** Assess severity, duration, [Reversibility](subcore_03.075_band_continuity.md#reversibility), how the harm is distributed, and the [Dependency](subcore_03.075_band_continuity.md#dependency) context. Include both sudden and cumulative harm pathways. Separate ordinary discomfort from constitutionally material harm by examining effects on [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), ability to participate, and [Trust](subcore_03.075_band_continuity.md#trust)-relevant stability.
+    **Primary assessment:** Assess severity, duration, [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), how the harm is distributed, and the [Dependency](subcore_03.075_band_continuity_3.md#dependency) context. Include both sudden and cumulative harm pathways. Separate ordinary discomfort from constitutionally material harm by examining effects on [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), ability to participate, and [Trust](subcore_03.075_band_continuity_4.md#trust)-relevant stability.
 <a id="psychological-harm-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to cause or leave unaddressed material psychological harm—including trauma-producing patterns or sustained degrading conditions—when a duty and feasible capacity to prevent or mitigate it exist.
@@ -3277,20 +3277,20 @@ The following limits also apply:
 
 - **What it is**
   - **In scope:** Damage that cannot be meaningfully undone within the relevant timescale, including damage to:
-    - [Wellbeing](subcore_03.075_band_continuity.md#wellbeing);
-    - [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions); or
+    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); or
     - conditions that support a system.
 
-    Such damage implicates [Reversibility](subcore_03.075_band_continuity.md#reversibility).
+    Such damage implicates [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
   - **Out of scope:** temporary, realistically recoverable injury within the relevant timescale.
 <a id="irreversible-harm-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](subcore_03.050_apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?*
 
-    **Primary assessment:** Consider both system and human timescales. Also assess [Dependency](subcore_03.075_band_continuity.md#dependency) and practical recovery limits under [Reversibility](subcore_03.075_band_continuity.md#reversibility).
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), [Reversibility](subcore_03.075_band_continuity.md#reversibility), and [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) — co-measures that set highest constraint thresholds.
+    **Primary assessment:** Consider both system and human timescales. Also assess [Dependency](subcore_03.075_band_continuity_3.md#dependency) and practical recovery limits under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **Secondary measure:** [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), and [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) — co-measures that set highest constraint thresholds.
 
-    **Secondary assessment:** When evaluating the primary trace, include [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity.md#risk), and [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) pathways that trigger highest constraint thresholds.
+    **Secondary assessment:** When evaluating the primary trace, include [Harm](subcore_03.070_band_accountability.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) pathways that trigger highest constraint thresholds.
 <a id="irreversible-harm-c"></a>
 - **What must hold**
   - **Primary failure:** moving forward without the strictest safeguards when there is a reasonable chance that the harm cannot be reversed in time.
@@ -3382,7 +3382,7 @@ The following limits also apply:
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
   - [Harm](subcore_03.070_band_accountability.md#harm),
-  - [Stewardship](subcore_03.075_band_continuity.md#stewardship),
+  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), and
   - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing).
 
@@ -3447,10 +3447,10 @@ The following limits also apply:
   - [Psychological Harm](subcore_03.070_band_accountability.md#psychological-harm);
   - [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm);
   - [Materiality](subcore_03.085_band_oversight.md#materiality);
-  - [Dependency](subcore_03.075_band_continuity.md#dependency);
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint);
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics).
 
@@ -3552,7 +3552,7 @@ The following limits also apply:
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and Chapter Fourteen mechanics where materially implicated.
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and Chapter Fourteen mechanics where materially implicated.
 
 </details>
 
@@ -3779,7 +3779,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity.md#environmental-preconditions).
+- Owner: [Chapter Seventeen §3.4](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums) (22.000 §3.4); read with [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
 
 </details>
 
@@ -4645,7 +4645,7 @@ See **Anti-Segmentation Principle**.
       - a challenger; or
       - an office in their control line.
 
-      Where the subject holds a [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
+      Where the subject holds a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
     - Chapter Three pointer; canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*); operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
     - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
   - **Out of scope:**
@@ -4759,8 +4759,8 @@ See **Anti-Segmentation Principle**.
   - [Standing Lock](subcore_03.070_band_accountability.md#standing-lock),
   - [Interested Party](subcore_03.070_band_accountability.md#interested-party),
   - [Insider Advantage](subcore_03.070_band_accountability.md#insider-advantage),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
-  - [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture),
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
+  - [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture),
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and
   - [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (S14-A §5.1) (*Bribery and Improper Benefit Exchange*).
 
@@ -5085,8 +5085,8 @@ See **Anti-Segmentation Principle**.
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review),
   - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record),
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [System Boundaries](subcore_03.075_band_continuity.md#system-boundaries),
-  - [System Boundary Integrity](subcore_03.075_band_continuity.md#system-boundary-integrity), and
+  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
+  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity), and
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
 
 </details>
@@ -5235,8 +5235,8 @@ See **Anti-Segmentation Principle**.
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review),
   - [Unified Incident](subcore_03.070_band_accountability.md#unified-incident),
   - [Unified Incident Record](subcore_03.070_band_accountability.md#unified-incident-record), Chapter Fourteen criterion 3 (*Material rollback effect*),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture),
-  - [Review and Correction Duty](subcore_03.075_band_continuity.md#review-and-correction-duty), and
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
+  - [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty), and
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
 
 </details>
@@ -5290,10 +5290,10 @@ See **Anti-Segmentation Principle**.
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
+  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), and
   - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion) where materially implicated.
 
@@ -5346,9 +5346,9 @@ See **Anti-Segmentation Principle**.
   - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
+  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk).
 
 </details>
 
@@ -5382,8 +5382,8 @@ See **Anti-Segmentation Principle**.
     - [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and narrow tailoring throughout the use;
     - targeting under [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction);
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) when scaled or adversarial deployment is foreseeable;
-    - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) when [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm) are materially implicated; and
-    - outcome discipline under [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
+    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) when [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm) are materially implicated; and
+    - outcome discipline under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 
     An emergency label fails this test if indefinite extension or routine reauthorization makes force normal in practice.
 <a id="use-of-force-constitutional-c"></a>
@@ -5419,9 +5419,9 @@ See **Anti-Segmentation Principle**.
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
   - [Weapons of Mass Harm](subcore_03.070_band_accountability.md#weapons-of-mass-harm),
   - [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction),
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk),
+  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and
   - [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming) (S3-B §4.1.1).
@@ -5452,9 +5452,9 @@ See **Anti-Segmentation Principle**.
 
     - that a human's substantive judgment materially shapes each targeting or engagement decision at operational speed, rather than merely approving it afterward;
     - classification accuracy, robustness under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), and failure-mode behavior independently satisfying [Combatant / Non-Combatant Distinction](subcore_03.070_band_accountability.md#combatant--non-combatant-distinction);
-    - whether capability, scale, or deployment conditions materially implicate [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), triggering [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
-    - whether recovery, override, and intervention pathways under [Self-Healing](subcore_03.075_band_continuity.md#self-healing) and [Article XVII-F](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
-    - outcome discipline under [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for each application.
+    - whether capability, scale, or deployment conditions materially implicate [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), triggering [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
+    - whether recovery, override, and intervention pathways under [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) and [Article XVII-F](core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
+    - outcome discipline under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for each application.
 <a id="autonomous-lethal-system-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
@@ -5479,10 +5479,10 @@ See **Anti-Segmentation Principle**.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](subcore_03.070_band_accountability.md#use-of-force),
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
-  - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure),
-  - [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity),
+  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
+  - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure),
+  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
   - [Info-Sphere](subcore_03.090_band_participation.md#info-sphere),
   - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure), and
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
@@ -5505,7 +5505,7 @@ See **Anti-Segmentation Principle**.
     - informational;
     - infrastructural; and
     - hybrid.
-  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), and [Ecological Integrity](subcore_03.075_band_continuity.md#ecological-integrity) — constitutive bounds. Possession, transfer, deployment, or use must satisfy:
+  - **Depends on:** [Use of Force](subcore_03.070_band_accountability.md#use-of-force), [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), and [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) — constitutive bounds. Possession, transfer, deployment, or use must satisfy:
     - Use of Force discipline; and
     - the harm-scale thresholds these entries supply.
   - **Out of scope:**
@@ -5524,9 +5524,9 @@ See **Anti-Segmentation Principle**.
 
     Also apply:
 
-    - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) when system-wide spread is plausible;
-    - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) when **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) thresholds are materially implicated; and
-    - [Reversibility](subcore_03.075_band_continuity.md#reversibility) to the recovery path.
+    - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) when system-wide spread is plausible;
+    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) when **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) thresholds are materially implicated; and
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) to the recovery path.
 
     Do not treat a weapon that meets these harm-scale thresholds as an ordinary force-escalation tool.
 <a id="weapons-of-mass-harm-constitutional-c"></a>
@@ -5625,7 +5625,7 @@ See **Anti-Segmentation Principle**.
 - Owner floor: [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Categorical prohibition of irreversible deprivation of life as a justice measure*). Interaction pointers: the least-restrictive and time-bounded floor in the same Article (durable-containment discipline); [Article XXXII](core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*) non-entrenchment; [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance and "no durable exception authority" rule.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](subcore_03.070_band_accountability.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
   - [Voluntary Discontinuation](subcore_03.075_band_continuity.md#voluntary-discontinuation),
@@ -5645,12 +5645,12 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:** Justice measures whose imposition produces irreversible deprivation of a sentient, including:
     - paradigmatically, deprivation of life by a state, operator, or comparable actor as a justice measure; and
-    - analytically, any measure whose effect is foreclosed to [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
+    - analytically, any measure whose effect is foreclosed to [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 
     Applies under [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion).
   - **Depends on:** Constitutive bounds for what counts as irreversible deprivation and who is protected:
     - [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion);
-    - [Reversibility](subcore_03.075_band_continuity.md#reversibility); and
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility); and
     - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
   - **Out of scope:**
     - durable but reversible containment under [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
@@ -5661,7 +5661,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](subcore_03.050_apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](subcore_03.075_band_continuity.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), regardless of its procedural form? Detect:
+    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), regardless of its procedural form? Detect:
 
     - re-introduction framings that route the prohibited measure through:
       - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
@@ -5711,9 +5711,9 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Autonomous Lethal System](subcore_03.070_band_accountability.md#autonomous-lethal-system),
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
-  - [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness),
+  - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness),
   - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Irreversible Deprivation Measure](subcore_03.070_band_accountability.md#irreversible-deprivation-measure),
   - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency),
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), and
@@ -5736,10 +5736,10 @@ See **Anti-Segmentation Principle**.
     - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
 
     Substrate-agnostic, covering both non-lethal and lethal coercive effects.
-  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness) — constitutive bounds under [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
+  - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation.md#sentience-non-exclusion), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness) — constitutive bounds under [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
     - substrate-agnostic protection;
     - agency floors; or
-    - justified-reliance and non-arbitrary conduct under [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness).
+    - justified-reliance and non-arbitrary conduct under [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
   - **Out of scope:**
     - systems that automate permitted tasks without coercing sentients; or
     - systems where a human's real, timely judgment shapes each coercive application.
@@ -5751,10 +5751,10 @@ See **Anti-Segmentation Principle**.
 
     - nominal human-in-the-loop and systems-layer classification claims under [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming);
     - the coercive effect on sentients, not the weapon-class label ("non-lethal" is not a defense when coercion is present);
-    - whether the system's behavior and demands are untrustworthy or arbitrary under [Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness);
+    - whether the system's behavior and demands are untrustworthy or arbitrary under [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness);
     - classification accuracy and failure modes under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions);
     - targeting logic under [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact); and
-    - outcome discipline under [Reversibility](subcore_03.075_band_continuity.md#reversibility) for each application.
+    - outcome discipline under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) for each application.
 <a id="autonomous-coercion-tool-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Coercion Tool when:
@@ -5766,7 +5766,7 @@ See **Anti-Segmentation Principle**.
     - "not what the operator intended."
   - **Tertiary failure:**
     - targeting logic keyed on protected characteristics or their material proxies; or
-    - using untrustworthy or arbitrary behavior and demands as a coercive means ([Trustworthiness](subcore_03.075_band_continuity.md#trustworthiness)).
+    - using untrustworthy or arbitrary behavior and demands as a coercive means ([Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness)).
 
 ---
 

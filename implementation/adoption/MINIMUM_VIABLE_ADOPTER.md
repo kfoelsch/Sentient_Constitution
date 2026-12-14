@@ -72,7 +72,7 @@ This page does **not**:
 | Input | What to count | What not to count |
 |---|---|---|
 | **Size *N*** | Sentients (human and AI) who can be assigned constitutional-lane, forum, remedy, or steward work for this scope | Marketing headcount, contractors with no lane duty, the parent company, “the internet” |
-| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#7-system-impact-classifications) of systems the body can **bind**, recorded on a [System Classification Record](../../subcore_03.075_band_continuity.md#system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#35-reclassification-requirement) dependency type |
+| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#7-system-impact-classifications) of systems the body can **bind**, recorded on a [System Classification Record](../../subcore_03.075_band_continuity_2.md#system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#35-reclassification-requirement) dependency type |
 
 **Class posture (one line each).** Binding titles live in CS-8.305 and Subcore 8-A. This table is a reader strip only.
 
@@ -126,7 +126,7 @@ Two **institution tracks** live in [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION
 
 | Track | Kit | What you are founding or naming | When it can go live |
 |---|---|---|---|
-| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity.md#institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Two adoption document is **not** required |
+| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity_3.md#institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Two adoption document is **not** required |
 | **Institution B** | Same kit, [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit) | Oversight, contest-route admin, Standing-Record admin, amendment admin, certification steward | After a recorded §10.1–§10.2 adoption document |
 | **Forum A** | Forum kit | A published backup, external reviewer, or existing adjudicative body the cooperating crew does **not** solely staff | Named on an adoption document, or used as operations-guide backup. **Not** a Chapter Sixteen forum family |
 | **Forum B** | Same kit | The six Chapter Sixteen families as a published CF-16.405 structure | After a recorded adoption document. Drafting the map before an adoption document is scaffolding only |

@@ -219,7 +219,7 @@ Each of the following would be a failure in this scenario:
 
 | Stage | Application |
 | --- | --- |
-| Stewardship | [Chapter Two §16 Consequential Stewardship: The Steward Role](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) — tetrad **timeliness** leg; [Stewardship Failure](../subcore_03.075_band_continuity.md#stewardship-failure) when chronic delay after notice |
+| Stewardship | [Chapter Two §16 Consequential Stewardship: The Steward Role](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) — tetrad **timeliness** leg; [Stewardship Failure](../subcore_03.075_band_continuity_4.md#stewardship-failure) when chronic delay after notice |
 | Q2 measurement | [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — verified harm from the deferred repair determines any slot 4–5 impact slot; **Response timeliness / avoidable delay** is a character descriptor and does not move the slot |
 | Q3 integration | [Chapter Thirteen §5.5 Timely Implementation](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation) — **Remedy commencement / pipeline delay** |
 | Pipeline windows | [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); **CF-16.445 §5.1** Tier B windows |
@@ -237,7 +237,7 @@ Each of the following would be a failure in this scenario:
 | Stage | Application |
 | --- | --- |
 | Tetrad hollow | **Timeliness** leg hollowed independently — participation and oversight structures exist but material matters do not move |
-| Definitions | [Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways) |
+| Definitions | [Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Capture of Resolution Pathways](../subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) |
 | High-impact designation guard | If verified impact reaches Subcore 10-D slot 7, 8, or 9 and conduct scales to institutional capture, [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) **tetrad capture** designation review; Chapter Fourteen does not assign the numeric slot |
 
 **Must not happen:** Using allegations as verified standing inputs to buy time; backlog treated as neutral operations metric.
@@ -598,7 +598,7 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock only when the forum-integrity / required-recusal trigger is met under [§10.1 Forum-Integrity Deception or Recusal Failure](#101-forum-integrity-deception-or-recusal-failure)*); and
   - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
 - **Related vignette:** [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) shows Capture of Resolution Pathways as a structural condition, in contrast to obstruction conduct.
-- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type. Ordinary gated pathway locks proceed from the fixed record at any slot. Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation). Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways) as a structural condition.
+- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type. Ordinary gated pathway locks proceed from the fixed record at any slot. Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation). Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) as a structural condition.
 
 ### 10.12 Verified Cruelty Character
 

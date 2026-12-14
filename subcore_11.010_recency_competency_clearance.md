@@ -250,7 +250,7 @@ The integration record must say, in plain view, for each clearance result:
     - It names a clearance where the finding shows harm that is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
 - **The tests and review:**
   - **Avoidable Burden test (nothing lighter protects them):**
-    - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden).
+    - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
     - The body that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
     - The test is applied to each listed act and each practice level.
     - The lesser the harm in the finding, the more likely a lighter measure is enough.
@@ -291,7 +291,7 @@ The integration record must say, in plain view, for each clearance result:
     - A learner may act under a supervisor who holds the license or clearance.
     - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - **Timing and renewal:**
-    - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+    - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)).
     - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
 
 **Safeguards:**

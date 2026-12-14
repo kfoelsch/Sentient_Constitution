@@ -24,7 +24,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Timeliness | *(open the source; no heading gloss)* | [Timeliness](../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) |
 | standing | *(open the source; no heading gloss)* | [standing](../../subcore_03.070_band_accountability.md#standing-record) |
 | sentience | *(open the source; no heading gloss)* | [sentience](../../subcore_03.090_band_participation.md#sentient) |
-| certification | *(open the source; no heading gloss)* | [certification](../../subcore_03.075_band_continuity.md#system-alignment-certification) |
+| certification | *(open the source; no heading gloss)* | [certification](../../subcore_03.075_band_continuity_2.md#system-alignment-certification) |
 | Contestability | *(open the source; no heading gloss)* | [Contestability](../../subcore_03.070_band_accountability.md#contestability) |
 | Auditability | *(open the source; no heading gloss)* | [Auditability](../../subcore_03.085_band_oversight.md#auditability) |
 | independent review | *(open the source; no heading gloss)* | [CHAPTER SIXTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) |
@@ -42,9 +42,9 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Adversarial, Scaled, and Exploited Conditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) |
 | Animal Cruelty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#animal-cruelty) |
 | Animal Life | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#animal-life) |
-| Anti-Capture | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#anti-capture) |
+| Anti-Capture | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#anti-capture) |
 | Anti-Constitutional Misconduct Review | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#anti-constitutional-misconduct-review) |
-| Anti-Displacement Floor | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#anti-displacement-floor) |
+| Anti-Displacement Floor | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#anti-displacement-floor) |
 | Assembly | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#assembly) |
 | Asset Remediation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#asset-remediation) |
 | Attributable Action | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#attributable-action) |
@@ -53,23 +53,23 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Authority Stack and Internal Hierarchy | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) |
 | Autonomous Coercion Tool | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#autonomous-coercion-tool) |
 | Autonomous Lethal System | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#autonomous-lethal-system) |
-| Avoidable Burden | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#avoidable-burden) |
+| Avoidable Burden | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#avoidable-burden) |
 | Best-Interest Standard | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#best-interest-standard) |
 | Binding Stakeholder Choice — Decision-Resolution Requirements | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#binding-stakeholder-choice--decision-resolution-requirements) |
-| Bodily-Maintenance Access | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#bodily-maintenance-access) |
-| Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#burden-reduction-duty) |
+| Bodily-Maintenance Access | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#bodily-maintenance-access) |
+| Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#burden-reduction-duty) |
 | Business Creation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#business-creation) |
 | Capability Requirement | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#capability-requirement) |
-| Cascading Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#cascading-failure) |
+| Cascading Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#cascading-failure) |
 | Cause Finding | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#cause-finding) |
 | Certification Condition | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#certification-condition) |
 | Certification Denial | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#certification-denial) |
 | Certification Pass | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#certification-pass) |
 | Certification Revocation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#certification-revocation) |
 | Challenge Path | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#challenge-path) |
-| Charter Pointer | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#charter-pointer) |
-| Charter Role Map | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#charter-role-map) |
-| Chartered Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#chartered-party) |
+| Charter Pointer | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#charter-pointer) |
+| Charter Role Map | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#charter-role-map) |
+| Chartered Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#chartered-party) |
 | Cited System | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#cited-system) |
 | Class Repair Window | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#class-repair-window) |
 | Classification-Scaled Governance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#classification-scaled-governance) |
@@ -86,14 +86,14 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Consent | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#consent) |
 | Consent, Sexual | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#consent-sexual) |
 | Constitutional Archive | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#constitutional-archive) |
-| Constitutional Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#constitutional-charter) |
+| Constitutional Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#constitutional-charter) |
 | Constitutional Collision | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#constitutional-collision) |
 | Constitutional Collision Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#constitutional-collision-record) |
 | Constitutional Community | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#constitutional-community) |
 | Constitutional Constraint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#constitutional-constraint) |
 | Constitutional Contract Layer | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#constitutional-contract-layer) |
-| Constitutional Efficiency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#constitutional-efficiency) |
-| Constitutional Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency) |
+| Constitutional Efficiency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#constitutional-efficiency) |
+| Constitutional Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) |
 | Constitutional Library | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#constitutional-library) |
 | Constitutional Tetrad | *(no plain-terms gloss in source)* | [Source](../../core_00.000_preamble.md#constitutional-tetrad) |
 | Contest Seat | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#contest-seat) |
@@ -104,39 +104,39 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Contribution Nature | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#contribution-nature) |
 | Corpus | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#corpus) |
 | Covered Body | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#covered-body) |
-| Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#creative-work-attribution) |
-| Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#cross-system-extraction) |
+| Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#creative-work-attribution) |
+| Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#cross-system-extraction) |
 | Cruelty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#cruelty) |
 | Decentralization | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#decentralization) |
-| Dependency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#dependency) |
+| Dependency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#dependency) |
 | Derived Information | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#derived-information) |
 | Derived Sentient | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#derived-sentient) |
 | Developing Sentient | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#developing-sentient) |
 | Dignity and Equal Moral Standing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) |
 | Direct Case | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#direct-case) |
-| Distributed Understanding | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#distributed-understanding) |
+| Distributed Understanding | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#distributed-understanding) |
 | Documented Legitimacy Mechanism | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) |
 | Domain-Specific Materiality | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#domain-specific-materiality) |
 | Due Process | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#due-process) |
 | Duty to Resist | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#duty-to-resist) |
-| Ecological Footprint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#ecological-footprint) |
-| Ecological Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#ecological-integrity) |
-| Ecological Recovery Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#ecological-recovery-capacity) |
+| Ecological Footprint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#ecological-footprint) |
+| Ecological Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#ecological-integrity) |
+| Ecological Recovery Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) |
 | Educational Agency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#educational-agency) |
 | Elevated Communicative Life | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#elevated-communicative-life) |
-| Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#emergency-and-contingency) |
-| Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) |
+| Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#emergency-and-contingency) |
+| Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice) |
 | Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#enforcement-record) |
-| Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#environmental-preconditions) |
+| Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#environmental-preconditions) |
 | Epistemic Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#epistemic-integrity) |
 | Essential Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#essential-record) |
 | Essential-Environment Non-Commodification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#essential-environment-non-commodification) |
 | Evaluation Completeness Constraint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#evaluation-completeness-constraint) |
 | Event-Contract Market | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#event-contract-market) |
 | Evidence Preservation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#evidence-preservation) |
-| Existential Risk | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#existential-risk) |
+| Existential Risk | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#existential-risk) |
 | Expression | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#expression) |
-| Fair Compensation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#fair-compensation) |
+| Fair Compensation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#fair-compensation) |
 | Family and Care Relationships | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#family-and-care-relationships) |
 | Feasibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#feasibility) |
 | Flourishing (principle layer) | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#flourishing) |
@@ -172,42 +172,42 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Harm Minimization (Tradeoff Selection) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection) |
 | Heightened Scrutiny | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#heightened-scrutiny) |
 | High-Impact and Systemic Harm Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint) |
-| Identity Data Protection | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#identity-data-protection) |
+| Identity Data Protection | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#identity-data-protection) |
 | Incentive Alignment | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#incentive-alignment) |
 | Incentive Alignment — Baseline Constitutional Alignment | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment) |
 | Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets) |
 | Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation) |
 | Incentive Alignment, Proxy Integrity, and Contingent Settlement | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement) |
 | Independence | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#independence) |
-| Indigenous Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#indigenous-continuity) |
+| Indigenous Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#indigenous-continuity) |
 | Influence Pathway | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#influence-pathway) |
 | Info-Sphere | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#info-sphere) |
 | Initiating Seat | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#initiating-seat) |
 | Innovation Reward and Anti-Enclosure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure) |
 | Insider Advantage | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#insider-advantage) |
 | Instantiation Consent | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#instantiation-consent) |
-| Institution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institution) |
+| Institution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#institution) |
 | Institution Class | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institution-class) |
 | Institutional Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-alignment-certification) |
 | Institutional Authority Standing Lock | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#institutional-authority-standing-lock) |
 | Institutional Certification Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-certification-record) |
-| Institutional Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-charter) |
+| Institutional Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#institutional-charter) |
 | Institutional Data Types and Handling | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-data-types-and-handling) |
-| Institutional Development | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#institutional-development) |
+| Institutional Development | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#institutional-development) |
 | Intake Target | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#intake-target) |
 | Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#integrity-trigger) |
 | Interested Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#interested-party) |
-| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#intergenerational-responsibility) |
+| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#intergenerational-responsibility) |
 | Interim Hold | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#interim-hold) |
 | Interim Protection | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#interim-protection) |
 | Irreversible Deprivation Measure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#irreversible-deprivation-measure) |
 | Irreversible Harm | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#irreversible-harm) |
 | Jurisdiction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#jurisdiction) |
-| Language, Culture, and Heritage | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#language-culture-and-heritage) |
+| Language, Culture, and Heritage | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#language-culture-and-heritage) |
 | Lead Forum | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#lead-forum) |
-| Leisure and Rest | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#leisure-and-rest) |
+| Leisure and Rest | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#leisure-and-rest) |
 | Lifespan Equivalent Unit (LEQU) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ) |
-| Likeness and Documentary Depiction Interface | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#likeness-and-documentary-depiction-interface) |
+| Likeness and Documentary Depiction Interface | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface) |
 | Major Influencer | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#major-influencer) |
 | Market Concentration Threshold | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#market-concentration-threshold) |
 | Market Structure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#market-structure) |
@@ -239,11 +239,11 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Non-Imposition (Cooperative Interaction) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) |
 | Non-Separation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-separation) |
 | Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-statelessness) |
-| Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#occupancy-continuity) |
+| Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#occupancy-continuity) |
 | One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#one-system-evaluation) |
 | One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#one-way-statistics-rule) |
 | Open Systems, Data, and Auditing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#open-systems-data-and-auditing) |
-| Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#openness-aspiration) |
+| Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#openness-aspiration) |
 | Operating Party | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#operating-party) |
 | Operator | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#operator) |
 | Ordinary Participation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#ordinary-participation) |
@@ -257,16 +257,16 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Primary Role | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#primary-role) |
 | Primary-Stakes Routing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#primary-stakes-routing) |
 | Prior Art | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#prior-art) |
-| Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#privacy-informational) |
+| Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#privacy-informational) |
 | Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#procedural-fairness) |
-| Process | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#process) |
-| Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#productive-capacity) |
+| Process | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#process) |
+| Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#productive-capacity) |
 | Proportionality | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#proportionality) |
-| Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#proportionate-cross-system-support) |
+| Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support) |
 | Protected Characteristic Proxying and Disparate Impact | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) |
 | Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#protected-characteristics) |
 | Protected Data and Internal-State Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint) |
-| Protected Internal-State Boundary | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#protected-internal-state-boundary) |
+| Protected Internal-State Boundary | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#protected-internal-state-boundary) |
 | Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) |
 | Protected Reporting (Whistleblowing) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) |
 | Protected Reporting Retaliation and Access Interference | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) |
@@ -294,26 +294,26 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Reproductive Autonomy | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#reproductive-autonomy) |
 | Residual Risk / Misalignment | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#residual-risk--misalignment) |
 | Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#restorative-justice) |
-| Reversibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#reversibility) |
-| Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#review-and-correction-duty) |
+| Reversibility | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#reversibility) |
+| Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#review-and-correction-duty) |
 | Review Case | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#review-case) |
-| Risk | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#risk) |
+| Risk | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#risk) |
 | Risk Disclosure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#risk-disclosure) |
-| Risk Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#risk-evaluation) |
-| Safe Conditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#safe-conditions) |
-| Safety (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#safety-constitutional-constraint) |
+| Risk Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#risk-evaluation) |
+| Safe Conditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#safe-conditions) |
+| Safety (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) |
 | Security-Sensitive Disclosure Balance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) |
 | Self-Determination | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#self-determination) |
-| Self-Healing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#self-healing) |
+| Self-Healing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#self-healing) |
 | Sentience Non-Exclusion | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentience-non-exclusion) |
 | Sentience Status Adjudication | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentience-status-adjudication) |
 | Sentience-Status Adjudication Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentience-status-adjudication-record) |
 | Sentient | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#sentient) |
-| Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#shared-system-capacity) |
-| Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#short-horizon-governance-failure) |
+| Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#shared-system-capacity) |
+| Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#short-horizon-governance-failure) |
 | Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#single-catastrophic-incident) |
 | Stakeholder | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#stakeholder) |
-| Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency) |
+| Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) |
 | Stakeholder Representation and Weight Limits (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) |
 | Stakeholder Rights-Collision Record (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) |
 | Stakeholder Weight | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#stakeholder-weight) |
@@ -321,35 +321,35 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Standing Effect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-effect) |
 | Standing Lock | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-lock) |
 | Standing Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#standing-record) |
-| Stewardship | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship) |
-| Stewardship Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#stewardship-failure) |
-| Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#strategic-stewardship-obligation) |
+| Stewardship | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#stewardship) |
+| Stewardship Failure | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#stewardship-failure) |
+| Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation) |
 | Substantive Fairness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#substantive-fairness) |
 | Substrate Class | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#substrate-class) |
 | Subversion | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#subversion) |
-| Surveillance Boundary | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#surveillance-boundary) |
-| Sustainability | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#sustainability) |
+| Surveillance Boundary | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#surveillance-boundary) |
+| Sustainability | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#sustainability) |
 | Sustained High-Gravity Pattern | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#sustained-high-gravity-pattern) |
-| System | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system) |
-| System Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-alignment-certification) |
-| System Boundaries | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-boundaries) |
-| System Boundary Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-boundary-integrity) |
-| System Capture | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-capture) |
-| System Certification Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-certification-record) |
-| System Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-charter) |
-| System Classification Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-classification-record) |
+| System | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#system) |
+| System Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#system-alignment-certification) |
+| System Boundaries | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#system-boundaries) |
+| System Boundary Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#system-boundary-integrity) |
+| System Capture | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#system-capture) |
+| System Certification Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#system-certification-record) |
+| System Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#system-charter) |
+| System Classification Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#system-classification-record) |
 | System Creation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#system-creation) |
-| System Data Types Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#system-data-types-record) |
-| Systemic | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#systemic) |
-| Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#systemic-lock-in) |
-| Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#systemic-materiality) |
+| System Data Types Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#system-data-types-record) |
+| Systemic | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#systemic) |
+| Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#systemic-lock-in) |
+| Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#systemic-materiality) |
 | Tier Window | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#tier-window) |
 | Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#timely-resolution) |
-| Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#training-data-use) |
+| Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#training-data-use) |
 | Transparency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#transparency) |
-| Trust | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#trust) |
-| Trust Degradation and Misleading Reliance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#trust-degradation-and-misleading-reliance) |
-| Trustworthiness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#trustworthiness) |
+| Trust | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#trust) |
+| Trust Degradation and Misleading Reliance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance) |
+| Trustworthiness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#trustworthiness) |
 | Truth (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) |
 | Two Constitutional Aims | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#two-constitutional-aims) |
 | Under Challenge | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#under-challenge) |
@@ -364,4 +364,4 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Volitional Integrity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#volitional-integrity) |
 | Voluntary Discontinuation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#voluntary-discontinuation) |
 | Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#weapons-of-mass-harm) |
-| Wellbeing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#wellbeing) |
+| Wellbeing | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#wellbeing) |

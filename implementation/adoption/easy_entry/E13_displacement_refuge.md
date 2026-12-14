@@ -65,7 +65,7 @@ See: [Article XXV-B](../../../core_04.040_rights_part_e.md#article-xxv-b-refuge-
 - **Today:** Someone offers a camp, an app, or a labor scheme as the only survival path, with no real exit. Camp or platform terms replace the floor.
 - **With this Constitution:** Survival still attaches. Ending essential shelter still requires a case-specific reason, notice, and a real chance to object.
 
-See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [Occupancy Continuity](../../../subcore_03.075_band_continuity.md#occupancy-continuity).
+See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [Occupancy Continuity](../../../subcore_03.075_band_continuity_3.md#occupancy-continuity).
 
 ## What you might reasonably object to
 

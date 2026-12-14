@@ -131,10 +131,10 @@ Where material disagreement requires a **binding stakeholder choice** within an 
 - **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation.md#binding-collective-choice-decision-resolution-process).
 - **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)).
 - **Stakeholder rights-collision discipline:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation.md#stakeholder-rights-collision-record-binding-stakeholder-choice) — read with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
-- **Emergency exception:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity.md#emergency-pre-deliberation-action-binding-collective-choice) — read with:
-  - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity.md#stakeholder-emergency-and-contingency);
-  - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated;
-  - [Emergency and Contingency](subcore_03.075_band_continuity.md#emergency-and-contingency); and
+- **Emergency exception:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice) — read with:
+  - [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency);
+  - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated;
+  - [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency); and
   - **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*).
 
 <a id="5-charter-pointer-rule"></a>
@@ -162,10 +162,10 @@ Where material disagreement requires a **binding stakeholder choice** within an 
 
 A governing System Charter or Institutional Charter points to the rules of [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) rather than repeating them:
 
-- **What it states:** a governing [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) states operated scope.
+- **What it states:** a governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope.
 - **What it points to:** where Def.P2 admission scope applies, it must **point to** the published process rules that satisfy [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), item 8).
 - **What stays here:** the System Charter or Institutional Charter does not carry the decision sequence, weighting model, or rights-collision record; they stay in this file and in the Chapter Three definitions it names.
-- **The pointer field:** the [Charter Pointer](subcore_03.075_band_continuity.md#charter-pointer) is required by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+- **The pointer field:** the [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) is required by **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
 
 <a id="6-related-rules-elsewhere"></a>
 

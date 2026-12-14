@@ -232,7 +232,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 **Illustrative matters.** This family includes contests over:
 - institutional mandate, permitted action, or charged function;
 - supervised-scope boundaries and classification under adopted documents;
-- [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
+- [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
 - institutional-duty compliance and performance under **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Institutional design, separation of powers, and authority custody*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Classification-linked institutional obligations*), and cognate layers;
 - local enforcement of shared cross-jurisdiction or cross-institution standards;
 - the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority and not by the other adopter ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
@@ -731,8 +731,8 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
   - [Materiality](subcore_03.085_band_oversight.md#materiality);
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways);
-  - [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency).
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways);
+  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
 - Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
@@ -741,8 +741,8 @@ This subsection sets out how Chapter Ten designation relates to independent revi
 
 - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
 - [Materiality](subcore_03.085_band_oversight.md#materiality) · [O](subcore_03.085_band_oversight.md#materiality) · [M](subcore_03.085_band_oversight.md#materiality-determination-a) · [A](subcore_03.085_band_oversight.md#materiality-determination-a) · [C](subcore_03.085_band_oversight.md#materiality-determination-c)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-c)
-- [Constitutional Efficiency](subcore_03.075_band_continuity.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity.md#constitutional-efficiency-c)
+- [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-c)
+- [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [O](subcore_03.075_band_continuity_2.md#constitutional-efficiency) · [M](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [A](subcore_03.075_band_continuity_2.md#constitutional-efficiency-a) · [C](subcore_03.075_band_continuity_2.md#constitutional-efficiency-c)
 
 </details>
 
@@ -878,7 +878,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
   - treating allegations as verified standing inputs to buy time ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
-  - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
+  - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;
   - efficiency claims contrary to Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
     - skip fact-checking;

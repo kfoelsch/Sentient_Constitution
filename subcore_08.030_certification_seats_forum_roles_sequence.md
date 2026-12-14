@@ -87,7 +87,7 @@ For the certification act, the seats are held as follows:
 **Where the seats are placed:**
 
 - **Who places which seat:**
-  - The system's [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) places the initiating, record, and contest seats for a certification. For each, it lists the eligible offices, the stewards now authorized to hold them, and the substitute.
+  - The system's [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) places the initiating, record, and contest seats for a certification. For each, it lists the eligible offices, the stewards now authorized to hold them, and the substitute.
   - The record seat and the contest seat it names sit outside the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line) of the operator and proponent.
   - The map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and Chapter Sixteen, so the operator cannot choose its own verifying authority.
 - **Record and gaps:**
@@ -190,7 +190,7 @@ Where an institution is involved, Institutional Forums:
     - **Article III-F** (*Safe Products and Health Information*);
   - **Reliability:**
     - **Article XVII** (*Right to Reliable and Trustworthy Systems*); and
-    - **Article XVII-A** (*Reliability and Trustworthiness Baseline*), with [**Safe Conditions**](subcore_03.075_band_continuity.md#safe-conditions).
+    - **Article XVII-A** (*Reliability and Trustworthiness Baseline*), with [**Safe Conditions**](subcore_03.075_band_continuity_4.md#safe-conditions).
 
   For the two product floors, Technical Forums supply the factual findings under [§4.1 Technical Forums](#41-technical-forums), and Institutional Forums decide, on those findings, whether the floor holds.
 
@@ -223,7 +223,7 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
 2. **Component findings:** Technical, Environment, Institutional, Sentient, Constitutional, and other assigned forum families each produce bounded component findings within their lawful jurisdiction:
    - **Technical and environmental:**
      - **Technical Forums** supply specifications, methods, tests, and technical adequacy findings. That includes [Sentience Status Adjudication](subcore_03.090_band_participation.md#sentience-status-adjudication) component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns that stake;
-     - **Environment Forums** supply required environmental-alignment component findings where there is material ecological exposure. That includes [Ecological Footprint](subcore_03.075_band_continuity.md#ecological-footprint) evaluation under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material;
+     - **Environment Forums** supply required environmental-alignment component findings where there is material ecological exposure. That includes [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) evaluation under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material;
    - **Institutional and community:**
      - **Institutional Forums** supply required institutional-mandate and Rights Floor component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns those stakes;
      - **Sentient Forums** supply community-governance findings where the system materially affects how a community governs itself, and the Rights Floor component for community-level stakes, with Institutional Forums having the final say where the two conflict ([§4.2 Sentient Forums](#42-sentient-forums)); and

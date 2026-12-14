@@ -334,8 +334,8 @@ That response is performance of duty, not abandonment of the act. The act procee
   - [Auditability](subcore_03.085_band_oversight.md#auditability).
 - Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*); [CI-20.205 §5](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
 - Read with:
-  - [System Charter](subcore_03.075_band_continuity.md#system-charter),
-  - [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter);
+  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
+  - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6); and
   - [Chapter Twenty §7](core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (20.000 §7)
 </details>
@@ -347,7 +347,7 @@ That response is performance of duty, not abandonment of the act. The act procee
 <a id="61-what-the-map-must-say"></a>
 #### 6.1 What the Map Must Say
 
-Every adopter of Class L or higher that takes materially binding acts must maintain a published, auditable, and contestable [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) that identifies:
+Every adopter of Class L or higher that takes materially binding acts must maintain a published, auditable, and contestable [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) that identifies:
 
 - which lane, office, role, or process hosts each seat;
 - the acts and scope for which that seat placement applies;
@@ -359,7 +359,7 @@ Every adopter of Class L or higher that takes materially binding acts must maint
 <a id="62-where-the-map-is-kept"></a>
 #### 6.2 Where the Map Is Kept
 
-The map is kept in or with the adopter's [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter).
+The map is kept in or with the adopter's [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter).
 
 A member of a group that publishes a shared map for the seats it hosts may adopt that map by reference ([§7.3 Seats Held in Common](#73-seats-held-in-common)), and still names its own substitute and independent route.
 
@@ -378,7 +378,7 @@ An unplaced seat, or a holder who is absent, excluded, captured, or conflicted, 
 <a id="64-delegation"></a>
 #### 6.4 Delegation
 
-A seat holder may delegate the seat only to a deputy or substitute that the [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) names. A delegation to anyone else leaves the seat unplaced, and [§6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve) applies. Naming a new deputy or substitute changes the map ([Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders)). A delegation cannot do it.
+A seat holder may delegate the seat only to a deputy or substitute that the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names. A delegation to anyone else leaves the seat unplaced, and [§6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve) applies. Naming a new deputy or substitute changes the map ([Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders)). A delegation cannot do it.
 
 A delegation keeps the same seat boundary, evidence duties, record, and clock, and the delegate stays subject to the [Material Control Line](subcore_03.070_band_accountability.md#material-control-line). It does not create a new seat, merge seats, or allow a delegate to do what the delegating seat could not do. A delegate who holds a second seat on the same act is a merger, and only the merged-hosting arrangements the map lists under [§7 Proportional Scaling and Merged Hosting](#7-proportional-scaling-and-merged-hosting) allow one.
 
@@ -408,7 +408,7 @@ A holder may use staff or tools to help with the seat's work, such as gathering 
   - [Necessity](subcore_03.070_band_accountability.md#necessity);
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 - Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-24.110 §4](corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md#cjs-24110-4-class-scaled-lane-staffing-and-competency-redundancy) (*Class-Scaled Lane Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*).
-- Read with: [Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden) and Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
+- Read with: [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
 </details>
 
 <br>
@@ -440,7 +440,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
 **Independence of the group:**
 
 - **Independent of the business:** The holder is [independent](subcore_03.070_band_accountability.md#independence) of the initiating business. It is outside the business's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
-- **One map for the group:** The group publishes one [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
+- **One map for the group:** The group publishes one [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
 - **Serving one another:** Members may serve one another's seats on different acts. Two members may not check each other's acts as a closed pair, and a rotation may not route an act to a holder inside its initiator's control line.
 - **The group's own acts:** Admitting or removing a member, assigning a seat, and ruling on a member's act are materially binding acts of the group. For these acts the group:
   - takes the four seats;
@@ -464,7 +464,7 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
 
 **Cost, leaving, and data:**
 
-- **No trap:** A group's terms may not make the seat a cost the business cannot bear ([Avoidable Burden](subcore_03.075_band_continuity.md#avoidable-burden)).
+- **No trap:** A group's terms may not make the seat a cost the business cannot bear ([Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)).
 - **Leaving:** A member that leaves takes its official records with it. The group may not hold them back or make leaving depend on leaving them behind. The group:
   - gives the member a full export of its Act Records and the data in them, in a form the member or a new host can use ([Subcore 4-A §11.2 Continuity-critical collection and exportability](subcore_04.070_data_types.md#112-continuity-critical-collection-and-exportability)), and discloses up front any lawful limit on the export;
   - hands the record seat for those acts to the holder the member names, and stays the record seat holder until the member names one, so the Act Records stay reconstructable while a challenge, correction, or remedy is open ([§9 Act Records and Attributable Handoffs](#9-act-records-and-attributable-handoffs)); and

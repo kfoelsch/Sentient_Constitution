@@ -523,7 +523,7 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - **Fairness and capture:**
     - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and
-    - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 - Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls and adopted **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls where materially relevant.
 
 </details>
@@ -536,7 +536,7 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
 - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) · [O](subcore_03.080_band_integrative.md#incentive-alignment) · [M](subcore_03.080_band_integrative.md#incentive-alignment-a) · [A](subcore_03.080_band_integrative.md#incentive-alignment-a) · [C](subcore_03.080_band_integrative.md#incentive-alignment-c)
 - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>
 
@@ -918,7 +918,7 @@ The three subsections below apply the same sequence to conduct in which the acco
     - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
     - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference),
   - **Capture and truth:**
-    - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
   - **Misaligned rewards:**
     - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), subject to
@@ -933,7 +933,7 @@ The three subsections below apply the same sequence to conduct in which the acco
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) · [O](subcore_03.080_band_integrative.md#incentive-alignment) · [M](subcore_03.080_band_integrative.md#incentive-alignment-a) · [A](subcore_03.080_band_integrative.md#incentive-alignment-a) · [C](subcore_03.080_band_integrative.md#incentive-alignment-c)
 - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [O](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [M](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
 
 </details>
@@ -1131,7 +1131,7 @@ Evaluators assess these patterns as follows:
     - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing),
     - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference), and
   - **Capture:**
-    - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 </details>
 
@@ -1145,7 +1145,7 @@ Evaluators assess these patterns as follows:
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
 - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
 - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [O](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [M](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>
 
@@ -1362,7 +1362,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 - Read with:
   - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [System Capture](subcore_03.075_band_continuity.md#system-capture), and
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
   - [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional).
 
 </details>
@@ -1372,7 +1372,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 - [Forum Family, Constitutional](subcore_03.070_band_accountability.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability.md#forum-family-constitutional-c)
 
 </details>
@@ -1540,27 +1540,27 @@ Three limits apply to this finding:
 - **Reading:**
   - Read with:
     - **Dependency and cascade:**
-      - [Dependency](subcore_03.075_band_continuity.md#dependency),
-      - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure),
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
+      - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure),
     - **Safety and reversibility:**
-      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint),
-      - [Reversibility](subcore_03.075_band_continuity.md#reversibility),
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
     - **Harm, materiality, and capture:**
       - [Harm](subcore_03.070_band_accountability.md#harm),
       - [Materiality](subcore_03.085_band_oversight.md#materiality), and
-      - [System Capture](subcore_03.075_band_continuity.md#system-capture).
+      - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Dependency](subcore_03.075_band_continuity.md#dependency) · [O](subcore_03.075_band_continuity.md#dependency) · [M](subcore_03.075_band_continuity.md#dependency-a) · [A](subcore_03.075_band_continuity.md#dependency-a) · [C](subcore_03.075_band_continuity.md#dependency-c)
-- [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure) · [O](subcore_03.075_band_continuity.md#cascading-failure) · [M](subcore_03.075_band_continuity.md#cascading-failure-a) · [A](subcore_03.075_band_continuity.md#cascading-failure-a) · [C](subcore_03.075_band_continuity.md#cascading-failure-c)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity.md#safety-constraint-a) · [A](subcore_03.075_band_continuity.md#safety-constraint-a) · [C](subcore_03.075_band_continuity.md#safety-constraint-c)
-- [Reversibility](subcore_03.075_band_continuity.md#reversibility) · [O](subcore_03.075_band_continuity.md#reversibility) · [M](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity.md#reversibility-constitutional-c)
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) · [O](subcore_03.075_band_continuity_2.md#cascading-failure) · [M](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [A](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [C](subcore_03.075_band_continuity_2.md#cascading-failure-c)
+- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [A](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [C](subcore_03.075_band_continuity_2.md#safety-constraint-c)
+- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
 - [Harm](subcore_03.070_band_accountability.md#harm) · [O](subcore_03.070_band_accountability.md#harm) · [M](subcore_03.070_band_accountability.md#harm-a) · [A](subcore_03.070_band_accountability.md#harm-a) · [C](subcore_03.070_band_accountability.md#harm-c)
-- [System Capture](subcore_03.075_band_continuity.md#system-capture) · [O](subcore_03.075_band_continuity.md#system-capture) · [M](subcore_03.075_band_continuity.md#system-capture-a) · [A](subcore_03.075_band_continuity.md#system-capture-a) · [C](subcore_03.075_band_continuity.md#system-capture-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
 
 </details>
 
@@ -1772,7 +1772,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
     - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
     - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - **Capture and audit:**
-    - [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways),
+    - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
     - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - **Evidence and timeliness:**
     - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and
@@ -1785,7 +1785,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
 - [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity.md#capture-of-resolution-pathways-c)
+- [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-c)
 - [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
 - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
 - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
@@ -1796,7 +1796,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 *In plain terms: attacking the machinery that makes answerability real — evidence, verification, forums, Standing Records, remedy windows, or contest paths — is not a seventh designation criterion. When the verified impact already sits in a top slot, evaluators still run the same six checks. Ordinary obstruction below those slots stays in the ordinary standing pipeline.*
 
-**Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](subcore_03.075_band_continuity.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
+**Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
 
 **Silence is not obstruction:** a sentient's use of the right of silence under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never obstruction of accountability. Destroying, hiding, or falsifying records and evidence is.
 

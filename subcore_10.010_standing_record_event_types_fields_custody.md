@@ -305,7 +305,7 @@ Separation of duties scales with material stake, not with formality, as [Subcore
 On such a Standing Record:
 
 - **Who may ask:**
-  - a sentient acting alone needs no group, institution, [System Charter](subcore_03.075_band_continuity.md#system-charter), or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) to seek a record of their own contribution. In that case:
+  - a sentient acting alone needs no group, institution, [System Charter](subcore_03.075_band_continuity_3.md#system-charter), or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) to seek a record of their own contribution. In that case:
     - **Seats:**
       - **Who asks:** They hold the initiating seat on their own request, as subject and claimant.
       - **Their own materials:** Their own account, logs, and photos are inputs and never verification.
@@ -333,7 +333,7 @@ On such a Standing Record:
     - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
 - **Groups and violations:**
   - a group's own status does not condition a member's claim:
-    - **Informal groups:** A group with no [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), or one that is not an Institution at all, does not block its members.
+    - **Informal groups:** A group with no [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), or one that is not an Institution at all, does not block its members.
     - **Each participant:** May seek recognition as an individual claimant for work done in the group or outside it.
     - **What the Standing Record covers:** It concerns the participant's contribution and not the group's standing.
     - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees is the pattern: each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.

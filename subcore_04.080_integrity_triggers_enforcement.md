@@ -48,7 +48,7 @@ Each institution's control map, named owners, and escalation routes stay in the 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
-- Read with: [Anti-Capture](subcore_03.075_band_continuity.md#anti-capture).
+- Read with: [Anti-Capture](subcore_03.075_band_continuity_3.md#anti-capture).
 
 </details>
 

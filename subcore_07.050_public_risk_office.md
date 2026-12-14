@@ -147,7 +147,7 @@ The office watches these risks:
 Each assessment follows these rules:
 
 - **One measure of risk:** the office assesses each risk the same way:
-  - **What counts:** it assesses risk as [Risk](subcore_03.075_band_continuity.md#risk) defines it;
+  - **What counts:** it assesses risk as [Risk](subcore_03.075_band_continuity_2.md#risk) defines it;
   - **Who bears it:** it names who would bear the risk and whether they accepted it; and
   - **How large:** wherever the shared standards allow, it states the size of the risk in Lifespan Equivalent Units, as [Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk) measures it.
 - **Shared standards:** it applies the standards Technical Forum Domains keep. Where no suitable standard exists, it says so, states its own method, and may ask a Technical Forum Domain for one under §6 (*Referral*).
@@ -191,7 +191,7 @@ The office's information comes from three sources:
 
 **The register:** the office keeps a public **Public Risk Register** of the material risks to others it is watching. Each entry states the risk, who would bear it, the body or bodies that carry it, its likelihood, speed, severity, and reversibility, its confidence rung, what has been done about it, and its history. The register is updated as findings change, and an entry is closed with reasons when the risk is answered or found not material.
 
-**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity.md#existential-risk) and may arrive before ordinary review could act. Each warning:
+**Warnings:** the office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](subcore_03.070_band_accountability.md#irreversible-harm) or [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) and may arrive before ordinary review could act. Each warning:
 
 - **States the finding:** the risk, the evidence, its confidence rung, the risks of restricting as well as of acting, and the lightest measure the office knows of that would answer the risk;
 - **Names what carries it:** the systems, Institutions, Operating Parties, and public bodies that carry the risk:

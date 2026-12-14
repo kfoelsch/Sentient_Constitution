@@ -131,7 +131,7 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - The [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) applies. Near-term metrics, local compliance, and short-horizon efficiency are not enough where foreseeable medium- or long-horizon damage to Safety, Truth, or wellbeing remains unaddressed, and a reward structure that pays for short-horizon results at that cost is a finding.
    - The institutional duties on incentive integrity stay with **CI-4.215** (*Resource stewardship and incentive integrity*) and are cited, not restated.
 5. **Role Map and custody:**
-   - The [Charter Role Map](subcore_03.075_band_continuity.md#charter-role-map) names offices that exist, are filled or substituted as it says, and are [independent](subcore_03.070_band_accountability.md#independence) of the Institution for any Institutional Certification Record in which the Institution is the subject.
+   - The [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) names offices that exist, are filled or substituted as it says, and are [independent](subcore_03.070_band_accountability.md#independence) of the Institution for any Institutional Certification Record in which the Institution is the subject.
    - The independent route can be used in fact.
    - A seat left unplaced, a dead office, or a record custodian inside the Institution's own line is a finding.
 6. **Currency of each cited System certification:**

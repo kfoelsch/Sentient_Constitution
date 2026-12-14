@@ -107,7 +107,7 @@ Do not score yourself pass/fail. Do not invent an AI-only morals overlay. If the
 
 **Ask:** Do heavy users of shared foundations have to contribute back, rather than extracting without proportionate support?
 
-**Named homes (start here):** [Proportionate Cross-System Support](../../subcore_03.075_band_continuity.md#proportionate-cross-system-support); Continuity measurement family (dependency and resource flows).
+**Named homes (start here):** [Proportionate Cross-System Support](../../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support); Continuity measurement family (dependency and resource flows).
 
 ---
 

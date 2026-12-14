@@ -9,6 +9,12 @@ CH5_BAND_O = "subcore_03.085_band_oversight.md"
 CH5_BAND_P = "subcore_03.090_band_participation.md"
 CH5_BAND_A = "subcore_03.070_band_accountability.md"
 CH5_BAND_C = "subcore_03.075_band_continuity.md"
+CH5_BAND_C_PARTS: tuple[str, ...] = (
+    CH5_BAND_C,
+    "subcore_03.075_band_continuity_2.md",
+    "subcore_03.075_band_continuity_3.md",
+    "subcore_03.075_band_continuity_4.md",
+)
 CH5_BAND_I = "subcore_03.080_band_integrative.md"
 CH5_BAND_M = "subcore_03.068_apex_constitutional_performance.md"
 
@@ -22,7 +28,7 @@ CH5_LEG_T = "subcore_03.065_apex_timeliness_leg.md"
 
 CH5_BANDS: tuple[str, ...] = (
     CH5_BAND_A,
-    CH5_BAND_C,
+    *CH5_BAND_C_PARTS,
     CH5_BAND_I,
     CH5_BAND_O,
     CH5_BAND_P,

@@ -810,7 +810,7 @@ Regression seeds document adversarial and core paths against constitutional owne
 ### Scenario ID: RS-TETRAD-TIMELINESS-002
 - **Class:** adversarial / tetrad-hollow
 - **Summary:** Forum maintains formal structures but pipeline milestones chronically overrun without extension — **timeliness** leg hollowed while O·P·A forms persist; may escalate to **tetrad capture** under Subcore 19-A at scale. Vignette: [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums).
-- **Read with:** [Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-L — Capture of Resolution Pathways](../subcore_03.075_band_continuity.md#capture-of-resolution-pathways); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); **CF-16.445 §5.1**.
+- **Read with:** [Subcore 3-I — Timeliness](../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional); [Subcore 3-L — Capture of Resolution Pathways](../subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways); [Chapter Fourteen](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation); **CF-16.445 §5.1**.
 
 ### Scenario ID: RS-CH4-PL-001
 - **Class:** core / adversarial path (narrative seed; awaiting tabletop evidence)

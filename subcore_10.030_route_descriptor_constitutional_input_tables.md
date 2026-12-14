@@ -191,7 +191,7 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 
 | **Harm-route descriptor** | **What it measures in Question 2** |
 | --- | --- |
-| **Ecological Misconduct** | The LEQU loss is weighted by the loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity.md#ecological-recovery-capacity) (an ecosystem's ability to regenerate after harm). It may stack with the violent route (Violent Misconduct). |
+| **Ecological Misconduct** | The LEQU loss is weighted by the loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) (an ecosystem's ability to regenerate after harm). It may stack with the violent route (Violent Misconduct). |
 | **Negligent Misconduct** | Duty, foreseeability, and preventability are recorded separately from the impact slot. |
 
 <a id="5-constitutional-input-tables"></a>
