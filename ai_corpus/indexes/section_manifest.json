@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T14:20:35+00:00",
+  "generated_at": "2026-12-14T14:25:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3375,13 +3375,13 @@
       ]
     },
     "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md": {
-      "total_lines": 220,
+      "total_lines": 217,
       "sections": [
-        {"header":"CI-4.205: Transparency, Participation, and Accessible Challenge and Service Pathways","level":1,"line_start":1,"line_end":220,"anchor":null},
-        {"header":"CI-4.205 §1: Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity","level":2,"line_start":109,"line_end":142,"anchor":null},
-        {"header":"CI-4.205 §2: Anti-Concentration and Participation-Legitimacy Safeguards","level":2,"line_start":143,"line_end":177,"anchor":null},
-        {"header":"CI-4.205 §3: Digital Self-Service Pathway Integrity","level":2,"line_start":178,"line_end":209,"anchor":null},
-        {"header":"CI-4.205 §4: Governance Disclosure Schema","level":2,"line_start":210,"line_end":220,"anchor":null}
+        {"header":"CI-4.205: Transparency, Participation, and Accessible Challenge and Service Pathways","level":1,"line_start":1,"line_end":217,"anchor":null},
+        {"header":"CI-4.205 §1: Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity","level":2,"line_start":106,"line_end":139,"anchor":null},
+        {"header":"CI-4.205 §2: Anti-Concentration and Participation-Legitimacy Safeguards","level":2,"line_start":140,"line_end":174,"anchor":null},
+        {"header":"CI-4.205 §3: Digital Self-Service Pathway Integrity","level":2,"line_start":175,"line_end":206,"anchor":null},
+        {"header":"CI-4.205 §4: Governance Disclosure Schema","level":2,"line_start":207,"line_end":217,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md": {

@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1647:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1647_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1647_ARCHIVED_2026-12-14.md) (base commit `3c90280`). Entries retain their original wording.
-
-**One thousand six hundred and forty-eighth move (CJS-0.105 consistency check; cleanup; 2026-12-14; committed).** [CJS-0.105](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-registry-and-reading-rules) (*Registry and Reading Rules*) was compared with Chapters Five, Seventeen, Twenty-Two, and Twenty-Four, Subcore 8-F, and the other corpora. No change of meaning. Cleanup, 11 items: 4 long lists grouped, two references to the old Chapter Ten certification sections now name Subcore 8-F §4.3 and §4.3.4, two Chapter Five references now give §8 (*When a Holder Fails the Formation Check*) instead of §7, and spacing fixed in five code references. One migration candidate (the reading rule for "promptly" in §4) is held for the custodian.
+**Historical moves 1527–1648:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1648_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1648_ARCHIVED_2026-12-14.md) (base commit `3abadaf`). Entries retain their original wording.
 
 **One thousand six hundred and forty-ninth move (Subcore 3-L3 pre-deliberation definition cleanup; 2026-12-14; cleanup only; uncommitted).** Grouped the Trace links by authorization and emergency safeguards, moved the Chapter Twenty §6.3 owner floor into Trace, and laid out the existing scope as Covers, Rule, and Not a defense. The focused count remains 75 long lists and 25 inline-list flags; no duty, authority, threshold, clock, or scope changed.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand six hundred and ninety-seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-0.210 checked: 4 cleanup items. Chapter Fourteen carries its full title; the Subcore 10-F trace link gains its anchor; a spacing slip and a grammar slip are fixed. No migration candidates. No rule changes.
 
 **One thousand six hundred and ninety-eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-0.215 checked: 1 cleanup item, applied across the corpus. Citations of **CJS-0.105 §1** now give its heading title (*Cross-File Routing*) instead of the old label (*Topic router*), in 110 places across 45 corpus files and the Forum Foundation Kit. The compliance map was checked against the CI folder and lists every file. No migration candidates. No rule changes.
+
+**One thousand six hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.205 checked: 4 cleanup items. Three self-references are dropped from the file-level Read with list, since Downstream already lists them; two body lines that cited this file by number now say "this file"; the §4 orientation line now reads as a pointer to Subcore 20-A §3. No migration candidates: the file keeps only local publication, office, record and escalation duties. No rule changes.
 
 **Next file:** [README.md](README.md)
