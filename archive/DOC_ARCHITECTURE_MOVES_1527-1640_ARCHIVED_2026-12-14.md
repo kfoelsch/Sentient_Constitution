@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1638
+# Archived doc_architecture move history: moves 1527–1640
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -288,3 +288,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and thirty-seventh move (Subcore 3-L2 entry template pass; 2026-12-14; cleanup only; uncommitted).** Applied the approved Covers label to Shared-System Capacity, Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty. Added Rule and Not a defense labels by moving or restating existing requirements, exclusions, and failures; no new duty, authority, threshold, clock, or scope was added. All 18 In scope entries in 3-L2 now have a Covers line; the focused list review remains underway.
 
 **One thousand six hundred and thirty-eighth move (Subcore 3-L2 list grouping; 2026-12-14; layout only; uncommitted).** Grouped the topic lists for certification records, resilience and safety, and constitutional efficiency and burden into semantic categories. The groupings preserve each listed definition and its description without changing scope or force. The focused long-list audit decreased from 53 to 50 flagged lists; the remaining flags still require review.
+
+**One thousand six hundred and thirty-ninth move (Subcore 3-L3 implementation pointer; 2026-12-14; wiring cleanup; uncommitted).** In [Proportionate Cross-System Support](../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support), kept Article V-B under Owner floor and moved the CS-4.335 reference to a dedicated Implementation owner line. This clarifies the distinction between the constitutional owner and implementation routing without changing the rule.
+
+**One thousand six hundred and fortieth move (Subcore 3-L3 owner and anchor routing; 2026-12-14; cleanup only; uncommitted).** Added Article I-C to the owner-floor list for the [Ecological Integrity, Footprint, and Sustainability](../subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent) cluster, whose members include Intergenerational Responsibility. Moved the cluster's existing stable anchors from the 3-L2 footer to its heading in 3-L3 and routed all English links there. Core Article I-C and the cluster members support both corrections; no duty or scope changed.

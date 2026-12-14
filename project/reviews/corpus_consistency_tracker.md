@@ -48,7 +48,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 28 | [cs_04.350_adoption_transition_constitution_migration_governance.md](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md) | Done |  |
 | 29 | [cs_04.355_subversion_response_replacement_reconstitution.md](../../corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md) | Done |  |
 | 30 | [cs_08.305_system_classification_machinery.md](../../corpus_systems/cs_08.305_system_classification_machinery.md) | Done |  |
-| 31 | [cs_08.315_system_alignment_certification_run_sheet.md](../../corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md) | Not checked |  |
+| 31 | [cs_08.315_system_alignment_certification_run_sheet.md](../../corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md) | Done |  |
 | 32 | [cs_08.320_system_alignment_certification_illustrations.md](../../corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) | Not checked |  |
 | 33 | [cs_20.305_critical_system_stewardship.md](../../corpus_systems/cs_20.305_critical_system_stewardship.md) | Not checked |  |
 | 34 | [corpus_institutions.md](../../corpus_institutions.md) | Done |  |

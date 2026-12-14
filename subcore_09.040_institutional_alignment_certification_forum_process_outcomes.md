@@ -55,7 +55,7 @@ The file leaves:
 
 - evaluation to Subcore 9-B;
 - the Institutional Certification Record, recertification, challenge, and standing bridge to Subcore 9-F; and
-- every System-level decision to [Subcore 8-B — Chapters Eight through Ten](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- every System-level decision to [Subcore 8-B — System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 
 
 <a id="2-why-forum-review-of-institutional-certification-exists"></a>
