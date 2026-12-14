@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T16:34:08+00:00",
+  "generated_at": "2026-12-14T16:37:03+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1298,33 +1298,33 @@
       ]
     },
     "subcore_03.075_band_continuity_2.md": {
-      "total_lines": 1525,
+      "total_lines": 1526,
       "sections": [
-        {"header":"SUBCORE 3-L2: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 1","level":1,"line_start":2,"line_end":1525,"anchor":"#subcore-3-l2-continuity-definitions"},
+        {"header":"SUBCORE 3-L2: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 1","level":1,"line_start":2,"line_end":1526,"anchor":"#subcore-3-l2-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":36,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":37,"line_end":54,"anchor":null},
-        {"header":"Continuity: Semi-Independent Terms","level":3,"line_start":55,"line_end":1525,"anchor":"#continuity-semi-independent-terms"},
+        {"header":"Continuity: Semi-Independent Terms","level":3,"line_start":55,"line_end":1526,"anchor":"#continuity-semi-independent-terms"},
         {"header":"System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":4,"line_start":59,"line_end":90,"anchor":null},
         {"header":"System Alignment Certification","level":4,"line_start":91,"line_end":219,"anchor":"#system-alignment-certification-constitutional"},
         {"header":"System Certification Record","level":4,"line_start":220,"line_end":321,"anchor":"#system-certification-record-constitutional"},
-        {"header":"System Classification Record","level":4,"line_start":322,"line_end":399,"anchor":"#system-classification-record-constitutional"},
-        {"header":"System Data Types Record","level":4,"line_start":400,"line_end":486,"anchor":"#system-data-types-record-constitutional"},
-        {"header":"Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":4,"line_start":487,"line_end":513,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
-        {"header":"Safety (Constitutional Constraint)","level":4,"line_start":514,"line_end":585,"anchor":"#safety-constraint"},
-        {"header":"Risk","level":4,"line_start":586,"line_end":645,"anchor":"#risk"},
-        {"header":"Risk Evaluation","level":4,"line_start":646,"line_end":695,"anchor":"#risk-evaluation"},
-        {"header":"Wellbeing","level":4,"line_start":696,"line_end":780,"anchor":"#wellbeing"},
-        {"header":"Environmental Preconditions","level":4,"line_start":781,"line_end":841,"anchor":"#environmental-preconditions-constitutional"},
-        {"header":"Reversibility","level":4,"line_start":842,"line_end":906,"anchor":"#reversibility-constitutional"},
-        {"header":"Self-Healing","level":4,"line_start":907,"line_end":992,"anchor":"#self-healing-constitutional"},
-        {"header":"Cascading Failure","level":4,"line_start":993,"line_end":1044,"anchor":"#cascading-failure"},
-        {"header":"Existential Risk","level":4,"line_start":1045,"line_end":1098,"anchor":"#existential-risk"},
-        {"header":"Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":4,"line_start":1099,"line_end":1132,"anchor":"#existential-risk-c"},
-        {"header":"Shared-System Capacity","level":4,"line_start":1133,"line_end":1197,"anchor":"#shared-system-capacity-constitutional"},
-        {"header":"Constitutional Efficiency","level":4,"line_start":1198,"line_end":1286,"anchor":"#constitutional-efficiency"},
-        {"header":"Productive Capacity","level":4,"line_start":1287,"line_end":1364,"anchor":"#productive-capacity-constitutional"},
-        {"header":"Avoidable Burden","level":4,"line_start":1365,"line_end":1451,"anchor":"#avoidable-burden"},
-        {"header":"Burden-Reduction Duty","level":4,"line_start":1452,"line_end":1525,"anchor":"#burden-reduction-duty-constitutional"}
+        {"header":"System Classification Record","level":4,"line_start":322,"line_end":400,"anchor":"#system-classification-record-constitutional"},
+        {"header":"System Data Types Record","level":4,"line_start":401,"line_end":487,"anchor":"#system-data-types-record-constitutional"},
+        {"header":"Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":4,"line_start":488,"line_end":514,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
+        {"header":"Safety (Constitutional Constraint)","level":4,"line_start":515,"line_end":586,"anchor":"#safety-constraint"},
+        {"header":"Risk","level":4,"line_start":587,"line_end":646,"anchor":"#risk"},
+        {"header":"Risk Evaluation","level":4,"line_start":647,"line_end":696,"anchor":"#risk-evaluation"},
+        {"header":"Wellbeing","level":4,"line_start":697,"line_end":781,"anchor":"#wellbeing"},
+        {"header":"Environmental Preconditions","level":4,"line_start":782,"line_end":842,"anchor":"#environmental-preconditions-constitutional"},
+        {"header":"Reversibility","level":4,"line_start":843,"line_end":907,"anchor":"#reversibility-constitutional"},
+        {"header":"Self-Healing","level":4,"line_start":908,"line_end":993,"anchor":"#self-healing-constitutional"},
+        {"header":"Cascading Failure","level":4,"line_start":994,"line_end":1045,"anchor":"#cascading-failure"},
+        {"header":"Existential Risk","level":4,"line_start":1046,"line_end":1099,"anchor":"#existential-risk"},
+        {"header":"Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":4,"line_start":1100,"line_end":1133,"anchor":"#existential-risk-c"},
+        {"header":"Shared-System Capacity","level":4,"line_start":1134,"line_end":1198,"anchor":"#shared-system-capacity-constitutional"},
+        {"header":"Constitutional Efficiency","level":4,"line_start":1199,"line_end":1287,"anchor":"#constitutional-efficiency"},
+        {"header":"Productive Capacity","level":4,"line_start":1288,"line_end":1365,"anchor":"#productive-capacity-constitutional"},
+        {"header":"Avoidable Burden","level":4,"line_start":1366,"line_end":1452,"anchor":"#avoidable-burden"},
+        {"header":"Burden-Reduction Duty","level":4,"line_start":1453,"line_end":1526,"anchor":"#burden-reduction-duty-constitutional"}
       ]
     },
     "subcore_03.075_band_continuity_3.md": {
