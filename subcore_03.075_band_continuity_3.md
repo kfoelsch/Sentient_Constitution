@@ -133,19 +133,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Reach:** direct effects, indirect effects, and effects that cross systems; and
     - **Time and recovery:** delayed effects, cumulative effects, and recovery-capacity effects under [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
   - **Secondary measure:** co-measures that can defeat integrity claims even when local compliance appears satisfied:
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability);
-    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint);
-    - [Harm](subcore_03.070_band_accountability_3.md#harm);
-    - [Risk](subcore_03.075_band_continuity_2.md#risk); and
-    - [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **Condition and continuity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint).
+    - **Harm and governance scale:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Materiality](subcore_03.085_band_oversight.md#materiality).
 
     **Secondary assessment:** Formal compliance, local mitigation, or offset accounting is not sufficient where aggregate effect materially degrades:
-    - ecological function;
-    - resilience;
-    - biodiversity;
-    - regeneration; or
-    - intergenerational continuity.
+    - **System condition:** ecological function, resilience, or biodiversity; or
+    - **Renewal and future continuity:** regeneration or intergenerational continuity.
 <a id="ecological-integrity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** material ecological degradation, including:
