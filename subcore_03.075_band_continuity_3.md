@@ -171,14 +171,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Owner floor: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk),
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
-  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), and
-  - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+  - **Conditions and integrity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
+  - **Risk and continuity:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+  - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
 
 </details>
 
@@ -207,13 +202,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate causal pathways to irreversible loss of ecological recovery capacity, including:
-    - threshold crossings;
-    - extinction cascades;
-    - regenerative-capacity depletion;
-    - climate or biogeochemical disruption;
-    - habitat fragmentation;
-    - dependency concentration in life-supporting systems; and
-    - cumulative effects that foreclose restoration within intergenerationally relevant horizons.
+    - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeochemical disruption;
+    - **Ecological capacity and connection:** regenerative-capacity depletion and habitat fragmentation; and
+    - **Cross-system reliance and time:** dependency concentration in life-supporting systems and cumulative effects that foreclose restoration within intergenerationally relevant horizons.
 
     **Level of assessment:** Assess at the level of affected ecosystems and life-supporting systems — whether they can sustain and regenerate themselves under prevailing habitat conditions through:
     - functional continuity;
@@ -224,14 +215,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - read with [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) where civilization-scale pathways are credible; and
     - distinguish temporary disturbance with viable ecological recovery from locked-in ecological collapse.
   - **Secondary measure:** co-measures that can defeat recovery-capacity claims even when local restoration or systems-layer recovery appears satisfied:
-    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk);
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
-    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability);
-    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility); and
-    - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+    - **Ecological conditions:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
+    - **Long-horizon and system exposure:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
 
     **Secondary assessment:** When evaluating the primary trace:
     - do not treat systems-layer [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) or [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) as substitutes for ecological recovery capacity where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) applies;
