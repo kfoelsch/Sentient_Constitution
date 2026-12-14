@@ -509,11 +509,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: systems must prevent, limit, and contain harm to sentients and the living conditions they depend on — including under stress or attack — not trade away hard protections just because the average case looks fine.*
 
 - **What it is**
-  - **In scope:** The obligation to prevent, limit, and contain harm to:
-    - sentients;
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) on which sentients depend; and
-    - dependent systems —
-    applied under normal, degraded, and adversarial conditions.
+  - **In scope:**
+    - **Covers:** the obligation to prevent, limit, and contain harm to sentients, to the [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions) on which they depend, and to dependent systems, under normal, degraded, and adversarial conditions.
+    - **Rule:** systems must prevent, limit, and contain that harm.
   - **Depends on:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) — paired non-negotiable constraint under [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth). The following must remain honest and auditable:
     - safety claims;
     - risk communication under [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure); and
@@ -584,10 +582,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: how likely harm is, how fast it can arrive, and how bad it would be — including effects that build up over time.*
 
 - **What it is**
-  - **In scope:** Likelihood, speed, and severity of [Harm](subcore_03.070_band_accountability_3.md#harm), including:
-    - likelihood of harm;
-    - speed of onset or escalation; and
-    - severity of harm if realized.
+  - **In scope:**
+    - **Covers:** the likelihood, speed, and severity of [Harm](subcore_03.070_band_accountability_3.md#harm), including:
+      - likelihood of harm;
+      - speed of onset or escalation; and
+      - severity of harm if realized.
   - **Out of scope:**
     - speculative worry without assessed likelihood, speed, and severity of harm;
     - harm already realized (assess under [Harm](subcore_03.070_band_accountability_3.md#harm), not as open risk).
@@ -645,7 +644,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: actually evaluate systemic risk — a checklist in a drawer does not count.*
 
 - **What it is**
-  - **In scope:** Evaluating systemic [Risk](subcore_03.075_band_continuity_2.md#risk) — whether operators actually assess likelihood, speed, severity, and systemic risk pathways under the conditions that matter.
+  - **In scope:**
+    - **Covers:** evaluating systemic [Risk](subcore_03.075_band_continuity_2.md#risk) — whether operators actually assess likelihood, speed, severity, and systemic risk pathways under the conditions that matter.
+    - **Rule:** operators must actually assess systemic Risk under the conditions that matter.
   - **Out of scope:** the separate duty to communicate evaluated risk to those who need it ([Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure)) — a sibling duty, not this evaluation itself.
 <a id="risk-evaluation-a"></a>
 - **How to measure and assess**
