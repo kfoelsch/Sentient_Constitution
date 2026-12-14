@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:13:31+00:00",
+  "generated_at": "2026-12-14T13:19:45+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3103,12 +3103,12 @@
       ]
     },
     "corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md": {
-      "total_lines": 122,
+      "total_lines": 125,
       "sections": [
-        {"header":"CS-4.315: Comprehensibility and Complexity Stewardship","level":1,"line_start":1,"line_end":122,"anchor":null},
-        {"header":"CS-4.315 §2 Classification-Scaled Application","level":2,"line_start":68,"line_end":74,"anchor":"#cs-4315-1-purpose-role-and-scope"},
-        {"header":"CS-4.315 §3 Systems-Specific Checks","level":2,"line_start":75,"line_end":111,"anchor":null},
-        {"header":"CS-4.315 §4 Gaps and Silence","level":2,"line_start":112,"line_end":122,"anchor":null}
+        {"header":"CS-4.315: Comprehensibility and Complexity Stewardship","level":1,"line_start":1,"line_end":125,"anchor":null},
+        {"header":"CS-4.315 §2 Classification-Scaled Application","level":2,"line_start":71,"line_end":77,"anchor":"#cs-4315-1-purpose-role-and-scope"},
+        {"header":"CS-4.315 §3 Systems-Specific Checks","level":2,"line_start":78,"line_end":114,"anchor":null},
+        {"header":"CS-4.315 §4 Gaps and Silence","level":2,"line_start":115,"line_end":125,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md": {
