@@ -15,6 +15,15 @@
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+
+</details>
+
+<br>
 
 *In plain terms: when a public institution cannot do its work in time, the work does not stop. It moves, along a line published in advance, to someone who can do it. The case files go with it, the sentients waiting keep every protection they had, the institution whose work it is pays, and the work comes back once the cause is fixed.*
 
@@ -22,11 +31,11 @@
 
 **Role:** Subcore 20-G is the constitutional owner of the **handover line**, the **standing handover agreement**, the **handover package**, and the rules on cost, independence, and return when a public function is handed over. Where it sits:
 
-- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This Subcore says how that work moves, automatically and without an order.
-- [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This Subcore governs the case files, costs, and return around that succession.
+- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This file says how that work moves, automatically and without an order.
+- [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
-**Subcore scope:** This Subcore covers:
+**Scope:** This file covers:
 
 - **Before a handover:** the handover line every public institution publishes and the standing agreements behind it (§3 *The Handover Line*);
 - **Starting a handover:** when a handover starts, who receives the work, and what happens on overflow (§4 *Starting a Handover*);
@@ -40,17 +49,26 @@
   - how handover patterns are watched, and when they are chronic (§10 *Watching Handover Patterns*); and
   - the public record (§11 *Records and Publication*).
 
-**Out of scope:** this Subcore does not govern:
+**Out of scope:** this file does not govern:
 
 - standing arrangements in which adopters share an Independent Body or use another adopter's body, which follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*);
 - merged hosting and delegation inside one party, which follow [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting);
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets.
 
-**Funding cycle:** every clock in this Subcore counted in funding cycles uses the one-year [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- Read with: [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+
+</details>
+
+<br>
 
 *In plain terms: a body that falls behind, is captured, or shuts down must not take the public's work down with it. If no one has planned where the work goes, it goes nowhere, or it goes to whoever is friendliest to the party that wants it.*
 
@@ -72,6 +90,15 @@ This Constitution gives many institutions windows to act and says that a missed 
 
 <a id="3-the-handover-line"></a>
 ### 3. The Handover Line
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster).
+
+</details>
+
+<br>
 
 *In plain terms: every public institution says in advance, in public, who takes its work if it cannot do it, in what order, and on what terms. The plan is tested before it is needed.*
 
@@ -91,12 +118,21 @@ Each public institution publishes a **handover line** for each function it holds
 
 **Kept ready:**
 
-- **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of **CF-16.450 §10** (*Exercises and Testing*).
+- **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of [CF-16.450 §10 Exercises and Testing](corpus_forum/cf_16.450_forum_continuity.md#cf-16450-10-exercises-and-testing).
 - **Kept current:** a line that names a body that no longer exists, has no capacity, or has not been tested is a breakdown to be repaired within the institution's class repair window.
 - **Small adopters:** an adopter too small to have a second body of the same kind meets step 2 through step 3 or step 4.
 
 <a id="4-starting-a-handover"></a>
 ### 4. Starting a Handover
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- Read with: [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
+
+</details>
+
+<br>
 
 *In plain terms: a handover starts on its own when an institution misses a window, is overwhelmed, cannot act fairly, or stops existing. No one has to order it. The work goes down the published line to the first receiver that can take it, and no one gets to pick a friendlier one. The overflow rules first written for forums apply to every institution: capacity is measured and checked, a full receiver is skipped, and if everyone is full an emergency starts on its own and allows only urgent, temporary steps.*
 
@@ -132,6 +168,15 @@ Each public institution publishes a **handover line** for each function it holds
 
 <a id="5-the-handover-package"></a>
 ### 5. The Handover Package
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Read with: [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*).
+
+</details>
+
+<br>
 
 *In plain terms: the work arrives with everything needed to do it: the files, the evidence, the deadlines, and someone to answer questions. Private data stays as protected as it was.*
 
@@ -148,10 +193,19 @@ Each public institution publishes a **handover line** for each function it holds
 
 - **Same protections:** each data type keeps the handling that [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
-- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md) allow for that kind of data, and stays under the protections of the adopter it came from.
+- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
 
 <a id="6-sentients-and-clocks"></a>
 ### 6. Sentients and Clocks
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+- Read with: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+
+</details>
+
+<br>
 
 *In plain terms: a sentient whose matter moves loses nothing. The delay is never their fault, their deadlines are not cut, and they can still complain where they always could.*
 
@@ -164,6 +218,15 @@ A sentient whose matter is handed over keeps these protections:
 
 <a id="7-resources-follow-the-work"></a>
 ### 7. Resources Follow the Work
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
+- Read with: [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+
+</details>
+
+<br>
 
 *In plain terms: the institution whose work it is pays for it to be done elsewhere. The receiver is paid at a published rate, is never left out of pocket, and cannot be steered by the money.*
 
@@ -193,6 +256,15 @@ A sentient whose matter is handed over keeps these protections:
 
 <a id="8-the-receiving-body"></a>
 ### 8. The Receiving Body
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
+
+</details>
+
+<br>
 
 *In plain terms: the receiver does the work under the same rules the original body had to follow, takes orders from no one, and answers for what it does.*
 
@@ -205,6 +277,15 @@ The receiving body works on these terms:
 
 <a id="9-ending-a-handover"></a>
 ### 9. Ending a Handover
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [§5 The Handover Package](#5-the-handover-package).
+
+</details>
+
+<br>
 
 *In plain terms: the work goes back on its own once the original body can do it again, with its full history.*
 
@@ -218,6 +299,15 @@ The receiving body works on these terms:
 
 <a id="10-watching-handover-patterns"></a>
 ### 10. Watching Handover Patterns
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
+- Read with: [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*).
+
+</details>
+
+<br>
 
 *In plain terms: one handover is routine. To tell when handovers have become a habit, each public institution's handovers are tracked with measures that show, with statistical confidence, whether the way it works is steady and within tolerance. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay out of tolerance, keep coming back, or are left unexplained. Over time the tolerances tighten, toward six sigma.*
 
@@ -233,11 +323,13 @@ This section applies **statistical process control** to handovers. [Chapter Two 
 
 The Public Backup Office publishes key performance indicators for the handovers of each public institution and each function it hands over:
 
-- **What is measured:** at least how often handovers start, and how long they last.
-- **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register. Tolerances are reviewed by class: at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
-- **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
-- **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
-- **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
+- **What is measured and accepted:**
+  - **What is measured:** at least how often handovers start, and how long they last.
+  - **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register. Tolerances are reviewed by class: at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
+- **How it is read:**
+  - **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
+  - **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
+  - **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
 
 <a id="102-reading-the-measures"></a>
 #### 10.2 Reading the Measures
@@ -270,12 +362,21 @@ Handovers of a function are **chronic** when any of these holds:
 **What follows:** a forum looks at handovers only when they are chronic:
 
 - **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Sixteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_16.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with its findings. Any affected sentient may file one too.
-- **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Chapter Nineteen §5 Time Limits and Missed Deadlines](core_19.000_enforcement.md#5-time-limits-and-missed-deadlines) applies.
+- **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Subcore 19-A §6 Root-Cause Evaluation](subcore_19.010_special_enforcement.md#6-root-cause-evaluation) applies.
 - **System problems go to those who set the system:** where the process is in control but out of tolerance, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 - **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
 <a id="11-records-and-publication"></a>
 ### 11. Records and Publication
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+- Read with: [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*).
+
+</details>
+
+<br>
 
 *In plain terms: every handover is public: why it happened, who took the work, what it cost, and how it ended.*
 
