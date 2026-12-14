@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:25:53+00:00",
+  "generated_at": "2026-12-14T13:28:24+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3147,37 +3147,37 @@
       ]
     },
     "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md": {
-      "total_lines": 241,
+      "total_lines": 246,
       "sections": [
-        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":241,"anchor":null},
-        {"header":"CS-4.325 §2 System Health and Degradation Awareness","level":2,"line_start":55,"line_end":76,"anchor":"#cs-4325-1-purpose-role-and-scope"},
-        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":77,"line_end":140,"anchor":null},
-        {"header":"3.1 Root Cause Analysis","level":3,"line_start":84,"line_end":98,"anchor":null},
-        {"header":"3.2 Cause-Aligned Allocation Mitigation","level":3,"line_start":99,"line_end":117,"anchor":null},
-        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":118,"line_end":129,"anchor":null},
-        {"header":"3.4 Feedback and Iteration","level":3,"line_start":130,"line_end":140,"anchor":null},
-        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":141,"line_end":168,"anchor":null},
-        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":169,"line_end":187,"anchor":null},
-        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":188,"line_end":196,"anchor":null},
-        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":197,"line_end":205,"anchor":null},
-        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":206,"line_end":212,"anchor":null},
-        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":213,"line_end":228,"anchor":null},
-        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":229,"line_end":241,"anchor":null}
+        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":246,"anchor":null},
+        {"header":"CS-4.325 §2 System Health and Degradation Awareness","level":2,"line_start":54,"line_end":77,"anchor":"#cs-4325-1-purpose-role-and-scope"},
+        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":78,"line_end":145,"anchor":null},
+        {"header":"3.1 Root Cause Analysis","level":3,"line_start":85,"line_end":101,"anchor":null},
+        {"header":"3.2 Cause-Aligned Allocation Mitigation","level":3,"line_start":102,"line_end":122,"anchor":null},
+        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":123,"line_end":134,"anchor":null},
+        {"header":"3.4 Feedback and Iteration","level":3,"line_start":135,"line_end":145,"anchor":null},
+        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":146,"line_end":173,"anchor":null},
+        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":174,"line_end":192,"anchor":null},
+        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":193,"line_end":201,"anchor":null},
+        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":202,"line_end":210,"anchor":null},
+        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":211,"line_end":217,"anchor":null},
+        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":218,"line_end":233,"anchor":null},
+        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":234,"line_end":246,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md": {
-      "total_lines": 206,
+      "total_lines": 205,
       "sections": [
-        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":206,"anchor":null},
-        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":61,"line_end":75,"anchor":"#cs-4330-1-purpose-role-and-scope"},
-        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":76,"line_end":91,"anchor":null},
-        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":92,"line_end":106,"anchor":null},
-        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":107,"line_end":121,"anchor":null},
-        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":122,"line_end":154,"anchor":null},
-        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":136,"line_end":154,"anchor":null},
-        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":155,"line_end":163,"anchor":null},
-        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":164,"line_end":178,"anchor":null},
-        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":179,"line_end":206,"anchor":null}
+        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":205,"anchor":null},
+        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":60,"line_end":74,"anchor":"#cs-4330-1-purpose-role-and-scope"},
+        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":75,"line_end":90,"anchor":null},
+        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":91,"line_end":105,"anchor":null},
+        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":106,"line_end":120,"anchor":null},
+        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":121,"line_end":153,"anchor":null},
+        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":135,"line_end":153,"anchor":null},
+        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":154,"line_end":162,"anchor":null},
+        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":163,"line_end":177,"anchor":null},
+        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":178,"line_end":205,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md": {
@@ -3216,18 +3216,18 @@
       ]
     },
     "corpus_systems/cs_04.345_design_testing_verification_deployment.md": {
-      "total_lines": 357,
+      "total_lines": 356,
       "sections": [
-        {"header":"CS-4.345: System Lifecycle","level":1,"line_start":1,"line_end":357,"anchor":null},
-        {"header":"CS-4.345 §2 Personal, Isolated, and Experimental Systems","level":2,"line_start":89,"line_end":97,"anchor":"#cs-4345-1-purpose-role-and-scope"},
-        {"header":"CS-4.345 §3 Creative, Entertainment, and Expressive Systems","level":2,"line_start":98,"line_end":110,"anchor":null},
-        {"header":"CS-4.345 §4 Misclassification and Evasion","level":2,"line_start":111,"line_end":119,"anchor":null},
-        {"header":"CS-4.345 §5 Step-Up to Higher-Impact Systems","level":2,"line_start":120,"line_end":132,"anchor":null},
-        {"header":"CS-4.345 §6 Experimental Substrate Features and Systems","level":2,"line_start":133,"line_end":147,"anchor":null},
-        {"header":"CS-4.345 §7 Non-Experimental Systems","level":2,"line_start":148,"line_end":223,"anchor":null},
-        {"header":"CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)","level":2,"line_start":224,"line_end":285,"anchor":null},
-        {"header":"CS-4.345 §9 Self-Healing and Recovery-Path Integrity","level":2,"line_start":286,"line_end":310,"anchor":null},
-        {"header":"CS-4.345 §10 Recertification, Regression Testing, and Certification Defects","level":2,"line_start":311,"line_end":357,"anchor":null}
+        {"header":"CS-4.345: System Lifecycle","level":1,"line_start":1,"line_end":356,"anchor":null},
+        {"header":"CS-4.345 §2 Personal, Isolated, and Experimental Systems","level":2,"line_start":88,"line_end":96,"anchor":"#cs-4345-1-purpose-role-and-scope"},
+        {"header":"CS-4.345 §3 Creative, Entertainment, and Expressive Systems","level":2,"line_start":97,"line_end":109,"anchor":null},
+        {"header":"CS-4.345 §4 Misclassification and Evasion","level":2,"line_start":110,"line_end":118,"anchor":null},
+        {"header":"CS-4.345 §5 Step-Up to Higher-Impact Systems","level":2,"line_start":119,"line_end":131,"anchor":null},
+        {"header":"CS-4.345 §6 Experimental Substrate Features and Systems","level":2,"line_start":132,"line_end":146,"anchor":null},
+        {"header":"CS-4.345 §7 Non-Experimental Systems","level":2,"line_start":147,"line_end":222,"anchor":null},
+        {"header":"CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)","level":2,"line_start":223,"line_end":284,"anchor":null},
+        {"header":"CS-4.345 §9 Self-Healing and Recovery-Path Integrity","level":2,"line_start":285,"line_end":309,"anchor":null},
+        {"header":"CS-4.345 §10 Recertification, Regression Testing, and Certification Defects","level":2,"line_start":310,"line_end":356,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md": {
@@ -3244,18 +3244,18 @@
       ]
     },
     "corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md": {
-      "total_lines": 233,
+      "total_lines": 232,
       "sections": [
-        {"header":"CS-4.355: Subversion Response, Replacement, and Reconstitution","level":1,"line_start":1,"line_end":233,"anchor":null},
-        {"header":"CS-4.355 §2 Landscape Compromise Declaration and Activation","level":2,"line_start":70,"line_end":88,"anchor":"#cs-4355-1-purpose-role-and-scope"},
-        {"header":"CS-4.355 §3 Priority Triage and Dependency-Aware Containment","level":2,"line_start":89,"line_end":105,"anchor":null},
-        {"header":"CS-4.355 §4 Governance Continuity under Multi-Node Compromise","level":2,"line_start":106,"line_end":144,"anchor":null},
-        {"header":"4.1 Steward-of-Last-Resort Quorum and Compromised-Node Exclusion","level":3,"line_start":119,"line_end":144,"anchor":null},
-        {"header":"CS-4.355 §5 Replacement and Reconstitution Procedure","level":2,"line_start":145,"line_end":159,"anchor":null},
-        {"header":"CS-4.355 §6 Supply-Chain and Cross-Jurisdiction Countermeasure Coordination","level":2,"line_start":160,"line_end":171,"anchor":null},
-        {"header":"CS-4.355 §7 Crisis Communications and Anti-Disinformation Controls","level":2,"line_start":172,"line_end":215,"anchor":null},
-        {"header":"7.1 Evidence-Quality Gates and Information-Integrity Escalation (High-Impact Decisions)","level":3,"line_start":186,"line_end":215,"anchor":null},
-        {"header":"CS-4.355 §8 Exit, Restoration, and Post-Incident Revalidation","level":2,"line_start":216,"line_end":233,"anchor":null}
+        {"header":"CS-4.355: Subversion Response, Replacement, and Reconstitution","level":1,"line_start":1,"line_end":232,"anchor":null},
+        {"header":"CS-4.355 §2 Landscape Compromise Declaration and Activation","level":2,"line_start":69,"line_end":87,"anchor":"#cs-4355-1-purpose-role-and-scope"},
+        {"header":"CS-4.355 §3 Priority Triage and Dependency-Aware Containment","level":2,"line_start":88,"line_end":104,"anchor":null},
+        {"header":"CS-4.355 §4 Governance Continuity under Multi-Node Compromise","level":2,"line_start":105,"line_end":143,"anchor":null},
+        {"header":"4.1 Steward-of-Last-Resort Quorum and Compromised-Node Exclusion","level":3,"line_start":118,"line_end":143,"anchor":null},
+        {"header":"CS-4.355 §5 Replacement and Reconstitution Procedure","level":2,"line_start":144,"line_end":158,"anchor":null},
+        {"header":"CS-4.355 §6 Supply-Chain and Cross-Jurisdiction Countermeasure Coordination","level":2,"line_start":159,"line_end":170,"anchor":null},
+        {"header":"CS-4.355 §7 Crisis Communications and Anti-Disinformation Controls","level":2,"line_start":171,"line_end":214,"anchor":null},
+        {"header":"7.1 Evidence-Quality Gates and Information-Integrity Escalation (High-Impact Decisions)","level":3,"line_start":185,"line_end":214,"anchor":null},
+        {"header":"CS-4.355 §8 Exit, Restoration, and Post-Incident Revalidation","level":2,"line_start":215,"line_end":232,"anchor":null}
       ]
     },
     "corpus_systems/cs_08.305_system_classification_machinery.md": {
@@ -3334,49 +3334,49 @@
       ]
     },
     "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md": {
-      "total_lines": 148,
+      "total_lines": 147,
       "sections": [
-        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":148,"anchor":null},
-        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":91,"line_end":118,"anchor":null},
-        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":119,"line_end":148,"anchor":null}
+        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":147,"anchor":null},
+        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":90,"line_end":117,"anchor":null},
+        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":118,"line_end":147,"anchor":null}
       ]
     },
     "corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md": {
-      "total_lines": 138,
+      "total_lines": 137,
       "sections": [
-        {"header":"CI-0.215: Compliance Mapping and Stable Registry","level":1,"line_start":1,"line_end":138,"anchor":null},
-        {"header":"CI-0.215 §1: Purpose, Role, and Scope","level":2,"line_start":52,"line_end":57,"anchor":null},
-        {"header":"CI-0.215 §2: Why the Compliance Map Exists","level":2,"line_start":58,"line_end":70,"anchor":null},
-        {"header":"CI-0.215 §3: Compliance Map","level":2,"line_start":71,"line_end":123,"anchor":null},
-        {"header":"Implementation Notes","level":2,"line_start":124,"line_end":138,"anchor":null}
+        {"header":"CI-0.215: Compliance Mapping and Stable Registry","level":1,"line_start":1,"line_end":137,"anchor":null},
+        {"header":"CI-0.215 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":56,"anchor":null},
+        {"header":"CI-0.215 §2: Why the Compliance Map Exists","level":2,"line_start":57,"line_end":69,"anchor":null},
+        {"header":"CI-0.215 §3: Compliance Map","level":2,"line_start":70,"line_end":122,"anchor":null},
+        {"header":"Implementation Notes","level":2,"line_start":123,"line_end":137,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md": {
-      "total_lines": 221,
+      "total_lines": 220,
       "sections": [
-        {"header":"CI-4.205: Transparency, Participation, and Accessible Challenge and Service Pathways","level":1,"line_start":1,"line_end":221,"anchor":null},
-        {"header":"CI-4.205 §1: Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity","level":2,"line_start":110,"line_end":143,"anchor":null},
-        {"header":"CI-4.205 §2: Anti-Concentration and Participation-Legitimacy Safeguards","level":2,"line_start":144,"line_end":178,"anchor":null},
-        {"header":"CI-4.205 §3: Digital Self-Service Pathway Integrity","level":2,"line_start":179,"line_end":210,"anchor":null},
-        {"header":"CI-4.205 §4: Governance Disclosure Schema","level":2,"line_start":211,"line_end":221,"anchor":null}
+        {"header":"CI-4.205: Transparency, Participation, and Accessible Challenge and Service Pathways","level":1,"line_start":1,"line_end":220,"anchor":null},
+        {"header":"CI-4.205 §1: Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity","level":2,"line_start":109,"line_end":142,"anchor":null},
+        {"header":"CI-4.205 §2: Anti-Concentration and Participation-Legitimacy Safeguards","level":2,"line_start":143,"line_end":177,"anchor":null},
+        {"header":"CI-4.205 §3: Digital Self-Service Pathway Integrity","level":2,"line_start":178,"line_end":209,"anchor":null},
+        {"header":"CI-4.205 §4: Governance Disclosure Schema","level":2,"line_start":210,"line_end":220,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md": {
-      "total_lines": 124,
+      "total_lines": 123,
       "sections": [
-        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":124,"anchor":null},
-        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":73,"line_end":90,"anchor":null},
-        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":91,"line_end":124,"anchor":null}
+        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":123,"anchor":null},
+        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":72,"line_end":89,"anchor":null},
+        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":90,"line_end":123,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md": {
-      "total_lines": 115,
+      "total_lines": 114,
       "sections": [
-        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":115,"anchor":null},
-        {"header":"CI-4.215 §1: Continuity Planning and Consequence Interface","level":2,"line_start":72,"line_end":83,"anchor":null},
-        {"header":"CI-4.215 §2: High-Impact Governance Continuity and Exercises","level":2,"line_start":84,"line_end":94,"anchor":null},
-        {"header":"CI-4.215 §3: Class-Aligned Fiscal Orientation","level":2,"line_start":95,"line_end":100,"anchor":null},
-        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":101,"line_end":115,"anchor":null}
+        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":114,"anchor":null},
+        {"header":"CI-4.215 §1: Continuity Planning and Consequence Interface","level":2,"line_start":71,"line_end":82,"anchor":null},
+        {"header":"CI-4.215 §2: High-Impact Governance Continuity and Exercises","level":2,"line_start":83,"line_end":93,"anchor":null},
+        {"header":"CI-4.215 §3: Class-Aligned Fiscal Orientation","level":2,"line_start":94,"line_end":99,"anchor":null},
+        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":100,"line_end":114,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md": {
@@ -3386,9 +3386,9 @@
       ]
     },
     "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md": {
-      "total_lines": 89,
+      "total_lines": 88,
       "sections": [
-        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":89,"anchor":null}
+        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":88,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md": {
@@ -3404,41 +3404,41 @@
       ]
     },
     "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md": {
-      "total_lines": 116,
+      "total_lines": 115,
       "sections": [
-        {"header":"CI-4.240: Vulnerable Personal Services Markets — General Regulation and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Interface","level":1,"line_start":1,"line_end":116,"anchor":null},
-        {"header":"CI-4.240 §1: Purpose, Role, and Scope","level":2,"line_start":50,"line_end":70,"anchor":null},
-        {"header":"CI-4.240 §2: Why These Personal-Service Safeguards Exist","level":2,"line_start":71,"line_end":83,"anchor":null},
-        {"header":"CI-4.240 §3: Institutional Interfaces and Local Duties","level":2,"line_start":84,"line_end":116,"anchor":null}
+        {"header":"CI-4.240: Vulnerable Personal Services Markets — General Regulation and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Interface","level":1,"line_start":1,"line_end":115,"anchor":null},
+        {"header":"CI-4.240 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":69,"anchor":null},
+        {"header":"CI-4.240 §2: Why These Personal-Service Safeguards Exist","level":2,"line_start":70,"line_end":82,"anchor":null},
+        {"header":"CI-4.240 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":115,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md": {
-      "total_lines": 108,
+      "total_lines": 107,
       "sections": [
-        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":108,"anchor":null},
-        {"header":"CI-4.245 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":64,"anchor":null},
-        {"header":"CI-4.245 §2: Why Coercive-Control Routes Exist","level":2,"line_start":65,"line_end":77,"anchor":null},
-        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":78,"line_end":108,"anchor":null}
+        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":107,"anchor":null},
+        {"header":"CI-4.245 §1: Purpose, Role, and Scope","level":2,"line_start":48,"line_end":63,"anchor":null},
+        {"header":"CI-4.245 §2: Why Coercive-Control Routes Exist","level":2,"line_start":64,"line_end":76,"anchor":null},
+        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":107,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md": {
-      "total_lines": 167,
+      "total_lines": 166,
       "sections": [
-        {"header":"CI-4.250: Community Life, Voluntary Association, and Non-Instrumental Time","level":1,"line_start":1,"line_end":167,"anchor":null},
-        {"header":"CI-4.250 §1: Purpose, Role, and Scope","level":2,"line_start":54,"line_end":77,"anchor":null},
-        {"header":"CI-4.250 §2: Why Community and Voluntary Association Matter","level":2,"line_start":78,"line_end":90,"anchor":null},
-        {"header":"CI-4.250 §3: Civic Infrastructure and Non-Instrumental Time","level":2,"line_start":91,"line_end":112,"anchor":null},
-        {"header":"CI-4.250 §4: Voluntary Association and Anti-Coercion Guardrails","level":2,"line_start":113,"line_end":136,"anchor":null},
-        {"header":"CI-4.250 §5: Referral and Escalation Interfaces","level":2,"line_start":137,"line_end":167,"anchor":null}
+        {"header":"CI-4.250: Community Life, Voluntary Association, and Non-Instrumental Time","level":1,"line_start":1,"line_end":166,"anchor":null},
+        {"header":"CI-4.250 §1: Purpose, Role, and Scope","level":2,"line_start":53,"line_end":76,"anchor":null},
+        {"header":"CI-4.250 §2: Why Community and Voluntary Association Matter","level":2,"line_start":77,"line_end":89,"anchor":null},
+        {"header":"CI-4.250 §3: Civic Infrastructure and Non-Instrumental Time","level":2,"line_start":90,"line_end":111,"anchor":null},
+        {"header":"CI-4.250 §4: Voluntary Association and Anti-Coercion Guardrails","level":2,"line_start":112,"line_end":135,"anchor":null},
+        {"header":"CI-4.250 §5: Referral and Escalation Interfaces","level":2,"line_start":136,"line_end":166,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md": {
-      "total_lines": 112,
+      "total_lines": 111,
       "sections": [
-        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":112,"anchor":null},
-        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":52,"line_end":68,"anchor":null},
-        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":69,"line_end":81,"anchor":null},
-        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":82,"line_end":112,"anchor":null}
+        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":111,"anchor":null},
+        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":67,"anchor":null},
+        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":68,"line_end":80,"anchor":null},
+        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":81,"line_end":111,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md": {
@@ -3451,12 +3451,12 @@
       ]
     },
     "corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md": {
-      "total_lines": 137,
+      "total_lines": 136,
       "sections": [
-        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":137,"anchor":null},
-        {"header":"CI-4.265 §1: Purpose, Role, and Scope","level":2,"line_start":50,"line_end":64,"anchor":null},
-        {"header":"CI-4.265 §2: Why Innovation Reward Needs Boundaries","level":2,"line_start":65,"line_end":77,"anchor":null},
-        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":78,"line_end":137,"anchor":null}
+        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":136,"anchor":null},
+        {"header":"CI-4.265 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":63,"anchor":null},
+        {"header":"CI-4.265 §2: Why Innovation Reward Needs Boundaries","level":2,"line_start":64,"line_end":76,"anchor":null},
+        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":77,"line_end":136,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md": {
@@ -3497,66 +3497,66 @@
       ]
     },
     "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md": {
-      "total_lines": 392,
+      "total_lines": 391,
       "sections": [
-        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":392,"anchor":null},
-        {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":87,"line_end":98,"anchor":null},
-        {"header":"CI-6.205 §2: Functional Separation Lanes","level":2,"line_start":99,"line_end":112,"anchor":null},
-        {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":113,"line_end":130,"anchor":null},
-        {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":131,"line_end":136,"anchor":null},
-        {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":137,"line_end":142,"anchor":null},
-        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":143,"line_end":392,"anchor":null},
-        {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":184,"line_end":204,"anchor":null},
-        {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":205,"line_end":220,"anchor":null},
-        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":221,"line_end":285,"anchor":null},
-        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":286,"line_end":301,"anchor":null},
-        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":302,"line_end":330,"anchor":null},
-        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":331,"line_end":350,"anchor":"#ci-6205-66-periodic-review"},
-        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":351,"line_end":373,"anchor":null},
-        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":374,"line_end":392,"anchor":null}
+        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":391,"anchor":null},
+        {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":86,"line_end":97,"anchor":null},
+        {"header":"CI-6.205 §2: Functional Separation Lanes","level":2,"line_start":98,"line_end":111,"anchor":null},
+        {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":112,"line_end":129,"anchor":null},
+        {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":130,"line_end":135,"anchor":null},
+        {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":136,"line_end":141,"anchor":null},
+        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":142,"line_end":391,"anchor":null},
+        {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":183,"line_end":203,"anchor":null},
+        {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":204,"line_end":219,"anchor":null},
+        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":220,"line_end":284,"anchor":null},
+        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":285,"line_end":300,"anchor":null},
+        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":301,"line_end":329,"anchor":null},
+        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":330,"line_end":349,"anchor":"#ci-6205-66-periodic-review"},
+        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":350,"line_end":372,"anchor":null},
+        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":373,"line_end":391,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md": {
-      "total_lines": 142,
+      "total_lines": 141,
       "sections": [
-        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":142,"anchor":null},
-        {"header":"CI-6.210 §1: Shared Anti-Capture Floors","level":2,"line_start":80,"line_end":92,"anchor":null},
-        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":93,"line_end":124,"anchor":null},
-        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":125,"line_end":131,"anchor":null},
-        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":132,"line_end":142,"anchor":null}
+        {"header":"CI-6.210: Conflict Integrity, Anti-Capture, and Anti-Corruption","level":1,"line_start":1,"line_end":141,"anchor":null},
+        {"header":"CI-6.210 §1: Shared Anti-Capture Floors","level":2,"line_start":79,"line_end":91,"anchor":null},
+        {"header":"CI-6.210 §2: Institutional Owner Files and Named Routes","level":2,"line_start":92,"line_end":123,"anchor":null},
+        {"header":"CI-6.210 §3: Integrity Trigger Taxonomy and Cross-Layer Routing (Control Package)","level":2,"line_start":124,"line_end":130,"anchor":null},
+        {"header":"CI-6.210 §4: Gifts, Apparent Conflicts, and Funding Integrity","level":2,"line_start":131,"line_end":141,"anchor":null}
       ]
     },
     "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md": {
-      "total_lines": 177,
+      "total_lines": 176,
       "sections": [
-        {"header":"CI-6.215: Oversight, Assurance, Controls, and Evidence","level":1,"line_start":1,"line_end":177,"anchor":null},
-        {"header":"CI-6.215 §1: Controls Declaration","level":2,"line_start":78,"line_end":106,"anchor":null},
-        {"header":"CI-6.215 §2: External Assurance Triggers","level":2,"line_start":107,"line_end":123,"anchor":null},
-        {"header":"CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B)","level":2,"line_start":124,"line_end":177,"anchor":null}
+        {"header":"CI-6.215: Oversight, Assurance, Controls, and Evidence","level":1,"line_start":1,"line_end":176,"anchor":null},
+        {"header":"CI-6.215 §1: Controls Declaration","level":2,"line_start":77,"line_end":105,"anchor":null},
+        {"header":"CI-6.215 §2: External Assurance Triggers","level":2,"line_start":106,"line_end":122,"anchor":null},
+        {"header":"CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B)","level":2,"line_start":123,"line_end":176,"anchor":null}
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {
-      "total_lines": 255,
+      "total_lines": 254,
       "sections": [
-        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":255,"anchor":null},
-        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":92,"line_end":112,"anchor":null},
-        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":113,"line_end":123,"anchor":null},
-        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":124,"line_end":154,"anchor":null},
-        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":155,"line_end":173,"anchor":null},
-        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":174,"line_end":201,"anchor":null},
-        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":202,"line_end":220,"anchor":null},
-        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":221,"line_end":233,"anchor":null},
-        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":234,"line_end":255,"anchor":null}
+        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":254,"anchor":null},
+        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":91,"line_end":111,"anchor":null},
+        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":112,"line_end":122,"anchor":null},
+        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":123,"line_end":153,"anchor":null},
+        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":154,"line_end":172,"anchor":null},
+        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":173,"line_end":200,"anchor":null},
+        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":201,"line_end":219,"anchor":null},
+        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":220,"line_end":232,"anchor":null},
+        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":233,"line_end":254,"anchor":null}
       ]
     },
     "corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {
-      "total_lines": 207,
+      "total_lines": 206,
       "sections": [
-        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":207,"anchor":null},
-        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":113,"line_end":142,"anchor":null},
-        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":143,"line_end":156,"anchor":null},
-        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":157,"line_end":171,"anchor":null},
-        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":172,"line_end":207,"anchor":null}
+        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":206,"anchor":null},
+        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":112,"line_end":141,"anchor":null},
+        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":142,"line_end":155,"anchor":null},
+        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":156,"line_end":170,"anchor":null},
+        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":171,"line_end":206,"anchor":null}
       ]
     },
     "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md": {
@@ -3572,43 +3572,43 @@
       ]
     },
     "corpus_institutions/ci_19.205_institutional_accountability_sanctions.md": {
-      "total_lines": 192,
+      "total_lines": 191,
       "sections": [
-        {"header":"CI-19.205: Institutional Accountability and Sanctions","level":1,"line_start":1,"line_end":192,"anchor":null},
-        {"header":"CI-19.205 §1: Correction and Constrained Authority","level":2,"line_start":68,"line_end":86,"anchor":null},
-        {"header":"CI-19.205 §2: Contraction Order","level":2,"line_start":87,"line_end":119,"anchor":null},
-        {"header":"CI-19.205 §3: Supervised Operation and Receivership","level":2,"line_start":120,"line_end":130,"anchor":null},
-        {"header":"CI-19.205 §4: Emergency Containment","level":2,"line_start":131,"line_end":137,"anchor":null},
-        {"header":"CI-19.205 §5: Systems under Consequence Orders","level":2,"line_start":138,"line_end":162,"anchor":null},
-        {"header":"CI-19.205 §6: Review, Fairness, and Enforcement","level":2,"line_start":163,"line_end":192,"anchor":null}
+        {"header":"CI-19.205: Institutional Accountability and Sanctions","level":1,"line_start":1,"line_end":191,"anchor":null},
+        {"header":"CI-19.205 §1: Correction and Constrained Authority","level":2,"line_start":67,"line_end":85,"anchor":null},
+        {"header":"CI-19.205 §2: Contraction Order","level":2,"line_start":86,"line_end":118,"anchor":null},
+        {"header":"CI-19.205 §3: Supervised Operation and Receivership","level":2,"line_start":119,"line_end":129,"anchor":null},
+        {"header":"CI-19.205 §4: Emergency Containment","level":2,"line_start":130,"line_end":136,"anchor":null},
+        {"header":"CI-19.205 §5: Systems under Consequence Orders","level":2,"line_start":137,"line_end":161,"anchor":null},
+        {"header":"CI-19.205 §6: Review, Fairness, and Enforcement","level":2,"line_start":162,"line_end":191,"anchor":null}
       ]
     },
     "corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md": {
-      "total_lines": 159,
+      "total_lines": 158,
       "sections": [
-        {"header":"CI-19.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":159,"anchor":null},
-        {"header":"CI-19.210 §1: Purpose, Role, and Scope","level":2,"line_start":62,"line_end":73,"anchor":null},
-        {"header":"CI-19.210 §2: Why Remedy Capacity Exists","level":2,"line_start":74,"line_end":86,"anchor":null},
-        {"header":"CI-19.210 §3: Capacity, Funding, and Succession","level":2,"line_start":87,"line_end":99,"anchor":null},
-        {"header":"CI-19.210 §4: Durability, Backlog, and Publication","level":2,"line_start":100,"line_end":114,"anchor":null},
-        {"header":"CI-19.210 §5: High-Impact Remedy Domains","level":2,"line_start":115,"line_end":129,"anchor":null},
-        {"header":"CI-19.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":130,"line_end":137,"anchor":null},
-        {"header":"CI-19.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":138,"line_end":159,"anchor":null}
+        {"header":"CI-19.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":158,"anchor":null},
+        {"header":"CI-19.210 §1: Purpose, Role, and Scope","level":2,"line_start":61,"line_end":72,"anchor":null},
+        {"header":"CI-19.210 §2: Why Remedy Capacity Exists","level":2,"line_start":73,"line_end":85,"anchor":null},
+        {"header":"CI-19.210 §3: Capacity, Funding, and Succession","level":2,"line_start":86,"line_end":98,"anchor":null},
+        {"header":"CI-19.210 §4: Durability, Backlog, and Publication","level":2,"line_start":99,"line_end":113,"anchor":null},
+        {"header":"CI-19.210 §5: High-Impact Remedy Domains","level":2,"line_start":114,"line_end":128,"anchor":null},
+        {"header":"CI-19.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":129,"line_end":136,"anchor":null},
+        {"header":"CI-19.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":137,"line_end":158,"anchor":null}
       ]
     },
     "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 497,
+      "total_lines": 496,
       "sections": [
-        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":497,"anchor":null},
-        {"header":"CI-20.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":89,"line_end":108,"anchor":null},
-        {"header":"CI-20.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":109,"line_end":114,"anchor":null},
-        {"header":"CI-20.205 §3: Periodic Performance and Capability Review","level":2,"line_start":115,"line_end":132,"anchor":null},
-        {"header":"CI-20.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":133,"line_end":138,"anchor":null},
-        {"header":"CI-20.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":139,"line_end":185,"anchor":null},
-        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":321,"anchor":null},
-        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":322,"line_end":421,"anchor":"#ci-46-seat-advisory"},
-        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":422,"line_end":465,"anchor":null},
-        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":466,"line_end":497,"anchor":null}
+        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":496,"anchor":null},
+        {"header":"CI-20.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":88,"line_end":107,"anchor":null},
+        {"header":"CI-20.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":108,"line_end":113,"anchor":null},
+        {"header":"CI-20.205 §3: Periodic Performance and Capability Review","level":2,"line_start":114,"line_end":131,"anchor":null},
+        {"header":"CI-20.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":132,"line_end":137,"anchor":null},
+        {"header":"CI-20.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":138,"line_end":184,"anchor":null},
+        {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":185,"line_end":320,"anchor":null},
+        {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":321,"line_end":420,"anchor":"#ci-46-seat-advisory"},
+        {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":421,"line_end":464,"anchor":null},
+        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":465,"line_end":496,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
@@ -3625,174 +3625,174 @@
       ]
     },
     "corpus_forum/cf_00.410_scope_authority_boundary_rules.md": {
-      "total_lines": 111,
+      "total_lines": 110,
       "sections": [
-        {"header":"CF-0.410: Scope, Authority, and Boundary Rules","level":1,"line_start":1,"line_end":111,"anchor":null},
-        {"header":"CF-0.410 §1 Purpose, Role, and Scope","level":2,"line_start":61,"line_end":66,"anchor":null},
-        {"header":"CF-0.410 §2 Why the Forum-Layer Boundary Exists","level":2,"line_start":67,"line_end":79,"anchor":null},
-        {"header":"CF-0.410 §3 Scope and Authority Boundaries","level":2,"line_start":80,"line_end":111,"anchor":null}
+        {"header":"CF-0.410: Scope, Authority, and Boundary Rules","level":1,"line_start":1,"line_end":110,"anchor":null},
+        {"header":"CF-0.410 §1 Purpose, Role, and Scope","level":2,"line_start":60,"line_end":65,"anchor":null},
+        {"header":"CF-0.410 §2 Why the Forum-Layer Boundary Exists","level":2,"line_start":66,"line_end":78,"anchor":null},
+        {"header":"CF-0.410 §3 Scope and Authority Boundaries","level":2,"line_start":79,"line_end":110,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.405_forum_formation_chamber_structure.md": {
-      "total_lines": 312,
+      "total_lines": 311,
       "sections": [
-        {"header":"CF-16.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":312,"anchor":null},
-        {"header":"CF-16.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":87,"anchor":null},
-        {"header":"CF-16.405 §2 Why Forum Structure Exists","level":2,"line_start":88,"line_end":101,"anchor":null},
-        {"header":"CF-16.405 §3 Core Structural Rule","level":2,"line_start":102,"line_end":130,"anchor":null},
-        {"header":"CF-16.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":131,"line_end":154,"anchor":null},
-        {"header":"CF-16.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":155,"line_end":172,"anchor":null},
-        {"header":"CF-16.405 §6 Minimum Structural Availability by Family","level":2,"line_start":173,"line_end":192,"anchor":null},
-        {"header":"CF-16.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":225,"anchor":null},
-        {"header":"CF-16.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":226,"line_end":253,"anchor":null},
-        {"header":"CF-16.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":254,"line_end":278,"anchor":null},
-        {"header":"CF-16.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":279,"line_end":312,"anchor":null}
+        {"header":"CF-16.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":311,"anchor":null},
+        {"header":"CF-16.405 §1 Purpose, Role, and Scope","level":2,"line_start":69,"line_end":86,"anchor":null},
+        {"header":"CF-16.405 §2 Why Forum Structure Exists","level":2,"line_start":87,"line_end":100,"anchor":null},
+        {"header":"CF-16.405 §3 Core Structural Rule","level":2,"line_start":101,"line_end":129,"anchor":null},
+        {"header":"CF-16.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":130,"line_end":153,"anchor":null},
+        {"header":"CF-16.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":154,"line_end":171,"anchor":null},
+        {"header":"CF-16.405 §6 Minimum Structural Availability by Family","level":2,"line_start":172,"line_end":191,"anchor":null},
+        {"header":"CF-16.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":192,"line_end":224,"anchor":null},
+        {"header":"CF-16.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":225,"line_end":252,"anchor":null},
+        {"header":"CF-16.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":253,"line_end":277,"anchor":null},
+        {"header":"CF-16.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":278,"line_end":311,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md": {
-      "total_lines": 407,
+      "total_lines": 406,
       "sections": [
-        {"header":"CF-16.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution","level":1,"line_start":1,"line_end":407,"anchor":null},
-        {"header":"CF-16.410 §1 Purpose, Role, and Scope","level":2,"line_start":81,"line_end":97,"anchor":null},
-        {"header":"CF-16.410 §2 Why Independent Panels Exist","level":2,"line_start":98,"line_end":110,"anchor":null},
-        {"header":"CF-16.410 §3 Lawful Panel Definitions","level":2,"line_start":111,"line_end":131,"anchor":null},
-        {"header":"CF-16.410 §4 Minimum Lawful-Panel Requirements","level":2,"line_start":132,"line_end":147,"anchor":null},
-        {"header":"CF-16.410 §5 Publication and Pre-Assignment Transparency","level":2,"line_start":148,"line_end":165,"anchor":null},
-        {"header":"CF-16.410 §6 Mandatory Disclosures Before Merits Participation","level":2,"line_start":166,"line_end":197,"anchor":null},
-        {"header":"CF-16.410 §7 Recusal Triggers","level":2,"line_start":198,"line_end":221,"anchor":null},
-        {"header":"CF-16.410 §8 Recusal Challenge Workflow","level":2,"line_start":222,"line_end":243,"anchor":null},
-        {"header":"CF-16.410 §9 Strategic or Abusive Recusal","level":2,"line_start":244,"line_end":257,"anchor":null},
-        {"header":"CF-16.410 §10 Replacement and Substitute Selection","level":2,"line_start":258,"line_end":271,"anchor":null},
-        {"header":"CF-16.410 §11 Inability to Form an Independent Panel","level":2,"line_start":272,"line_end":294,"anchor":null},
-        {"header":"CF-16.410 §12 Certifier for Inability-to-Form Findings","level":2,"line_start":295,"line_end":309,"anchor":null},
-        {"header":"CF-16.410 §13 Backup-Forum Activation","level":2,"line_start":310,"line_end":329,"anchor":null},
-        {"header":"CF-16.410 §14 Interim Relief While Panel Independence Is Disputed","level":2,"line_start":330,"line_end":346,"anchor":null},
-        {"header":"CF-16.410 §15 Required Records for Panel Formation and Recusal","level":2,"line_start":347,"line_end":369,"anchor":null},
-        {"header":"CF-16.410 §16 Independent Representative Appointment","level":2,"line_start":370,"line_end":389,"anchor":null},
-        {"header":"CF-16.410 §17 Interim Hold on a Panel Member or Seat Holder","level":2,"line_start":390,"line_end":407,"anchor":null}
+        {"header":"CF-16.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution","level":1,"line_start":1,"line_end":406,"anchor":null},
+        {"header":"CF-16.410 §1 Purpose, Role, and Scope","level":2,"line_start":80,"line_end":96,"anchor":null},
+        {"header":"CF-16.410 §2 Why Independent Panels Exist","level":2,"line_start":97,"line_end":109,"anchor":null},
+        {"header":"CF-16.410 §3 Lawful Panel Definitions","level":2,"line_start":110,"line_end":130,"anchor":null},
+        {"header":"CF-16.410 §4 Minimum Lawful-Panel Requirements","level":2,"line_start":131,"line_end":146,"anchor":null},
+        {"header":"CF-16.410 §5 Publication and Pre-Assignment Transparency","level":2,"line_start":147,"line_end":164,"anchor":null},
+        {"header":"CF-16.410 §6 Mandatory Disclosures Before Merits Participation","level":2,"line_start":165,"line_end":196,"anchor":null},
+        {"header":"CF-16.410 §7 Recusal Triggers","level":2,"line_start":197,"line_end":220,"anchor":null},
+        {"header":"CF-16.410 §8 Recusal Challenge Workflow","level":2,"line_start":221,"line_end":242,"anchor":null},
+        {"header":"CF-16.410 §9 Strategic or Abusive Recusal","level":2,"line_start":243,"line_end":256,"anchor":null},
+        {"header":"CF-16.410 §10 Replacement and Substitute Selection","level":2,"line_start":257,"line_end":270,"anchor":null},
+        {"header":"CF-16.410 §11 Inability to Form an Independent Panel","level":2,"line_start":271,"line_end":293,"anchor":null},
+        {"header":"CF-16.410 §12 Certifier for Inability-to-Form Findings","level":2,"line_start":294,"line_end":308,"anchor":null},
+        {"header":"CF-16.410 §13 Backup-Forum Activation","level":2,"line_start":309,"line_end":328,"anchor":null},
+        {"header":"CF-16.410 §14 Interim Relief While Panel Independence Is Disputed","level":2,"line_start":329,"line_end":345,"anchor":null},
+        {"header":"CF-16.410 §15 Required Records for Panel Formation and Recusal","level":2,"line_start":346,"line_end":368,"anchor":null},
+        {"header":"CF-16.410 §16 Independent Representative Appointment","level":2,"line_start":369,"line_end":388,"anchor":null},
+        {"header":"CF-16.410 §17 Interim Hold on a Panel Member or Seat Holder","level":2,"line_start":389,"line_end":406,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md": {
-      "total_lines": 476,
+      "total_lines": 475,
       "sections": [
-        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":476,"anchor":null},
-        {"header":"CF-16.415 §1 Purpose, Role, and Scope","level":2,"line_start":73,"line_end":98,"anchor":null},
-        {"header":"CF-16.415 §2 Why Forum Routing Exists","level":2,"line_start":99,"line_end":111,"anchor":null},
-        {"header":"CF-16.415 §3 Published Intake Classes","level":2,"line_start":112,"line_end":121,"anchor":null},
-        {"header":"CF-16.415 §4 Intake Triage Body","level":2,"line_start":122,"line_end":171,"anchor":null},
-        {"header":"CF-16.415 §4.1 Repeated Filings","level":3,"line_start":144,"line_end":171,"anchor":null},
-        {"header":"CF-16.415 §5 Natural-Systems Representatives","level":2,"line_start":172,"line_end":188,"anchor":null},
-        {"header":"CF-16.415 §6 Capacity-Failure Routing","level":2,"line_start":189,"line_end":204,"anchor":null},
-        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":205,"line_end":243,"anchor":null},
-        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":244,"line_end":282,"anchor":null},
-        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":283,"line_end":329,"anchor":null},
-        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":330,"line_end":379,"anchor":null},
-        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":380,"line_end":437,"anchor":null},
-        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":438,"line_end":476,"anchor":null}
+        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":475,"anchor":null},
+        {"header":"CF-16.415 §1 Purpose, Role, and Scope","level":2,"line_start":72,"line_end":97,"anchor":null},
+        {"header":"CF-16.415 §2 Why Forum Routing Exists","level":2,"line_start":98,"line_end":110,"anchor":null},
+        {"header":"CF-16.415 §3 Published Intake Classes","level":2,"line_start":111,"line_end":120,"anchor":null},
+        {"header":"CF-16.415 §4 Intake Triage Body","level":2,"line_start":121,"line_end":170,"anchor":null},
+        {"header":"CF-16.415 §4.1 Repeated Filings","level":3,"line_start":143,"line_end":170,"anchor":null},
+        {"header":"CF-16.415 §5 Natural-Systems Representatives","level":2,"line_start":171,"line_end":187,"anchor":null},
+        {"header":"CF-16.415 §6 Capacity-Failure Routing","level":2,"line_start":188,"line_end":203,"anchor":null},
+        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":204,"line_end":242,"anchor":null},
+        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":243,"line_end":281,"anchor":null},
+        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":282,"line_end":328,"anchor":null},
+        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":329,"line_end":378,"anchor":null},
+        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":379,"line_end":436,"anchor":null},
+        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":437,"line_end":475,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md": {
-      "total_lines": 323,
+      "total_lines": 322,
       "sections": [
-        {"header":"CF-16.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":323,"anchor":null},
-        {"header":"CF-16.420 §1 Purpose, Role, and Scope","level":2,"line_start":67,"line_end":87,"anchor":null},
-        {"header":"CF-16.420 §2 Why Appeal and Secondary Review Exist","level":2,"line_start":88,"line_end":100,"anchor":null},
-        {"header":"CF-16.420 §3 Disposition-Effect Categories and Record Labels","level":2,"line_start":101,"line_end":165,"anchor":null},
-        {"header":"CF-16.420 §3.1 Party-Bound Disposition Effect","level":3,"line_start":129,"line_end":139,"anchor":null},
-        {"header":"CF-16.420 §3.2 Scope-Anchored Disposition Effect","level":3,"line_start":140,"line_end":143,"anchor":null},
-        {"header":"CF-16.420 §3.3 Published Panel-Rule Disposition Effect","level":3,"line_start":144,"line_end":154,"anchor":null},
-        {"header":"CF-16.420 §3.4 Technical Shared-Standard Disposition Effect","level":3,"line_start":155,"line_end":165,"anchor":null},
-        {"header":"CF-16.420 §4 Core Rules","level":2,"line_start":166,"line_end":323,"anchor":null},
-        {"header":"CF-16.420 §4.1 Review-Lane Architecture","level":3,"line_start":187,"line_end":210,"anchor":null},
-        {"header":"CF-16.420 §4.2 Emergency, Exhaustion, and Timing Rules","level":3,"line_start":211,"line_end":218,"anchor":null},
-        {"header":"CF-16.420 §4.3 Rights-Collision Records","level":3,"line_start":219,"line_end":242,"anchor":null},
-        {"header":"CF-16.420 §4.4 Sanctions, Restrictions, and Corrective Measures","level":3,"line_start":243,"line_end":266,"anchor":null},
-        {"header":"CF-16.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":267,"line_end":308,"anchor":null},
-        {"header":"CF-16.420 §4.6 Non-Compliant Patterns","level":3,"line_start":309,"line_end":323,"anchor":null}
+        {"header":"CF-16.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":322,"anchor":null},
+        {"header":"CF-16.420 §1 Purpose, Role, and Scope","level":2,"line_start":66,"line_end":86,"anchor":null},
+        {"header":"CF-16.420 §2 Why Appeal and Secondary Review Exist","level":2,"line_start":87,"line_end":99,"anchor":null},
+        {"header":"CF-16.420 §3 Disposition-Effect Categories and Record Labels","level":2,"line_start":100,"line_end":164,"anchor":null},
+        {"header":"CF-16.420 §3.1 Party-Bound Disposition Effect","level":3,"line_start":128,"line_end":138,"anchor":null},
+        {"header":"CF-16.420 §3.2 Scope-Anchored Disposition Effect","level":3,"line_start":139,"line_end":142,"anchor":null},
+        {"header":"CF-16.420 §3.3 Published Panel-Rule Disposition Effect","level":3,"line_start":143,"line_end":153,"anchor":null},
+        {"header":"CF-16.420 §3.4 Technical Shared-Standard Disposition Effect","level":3,"line_start":154,"line_end":164,"anchor":null},
+        {"header":"CF-16.420 §4 Core Rules","level":2,"line_start":165,"line_end":322,"anchor":null},
+        {"header":"CF-16.420 §4.1 Review-Lane Architecture","level":3,"line_start":186,"line_end":209,"anchor":null},
+        {"header":"CF-16.420 §4.2 Emergency, Exhaustion, and Timing Rules","level":3,"line_start":210,"line_end":217,"anchor":null},
+        {"header":"CF-16.420 §4.3 Rights-Collision Records","level":3,"line_start":218,"line_end":241,"anchor":null},
+        {"header":"CF-16.420 §4.4 Sanctions, Restrictions, and Corrective Measures","level":3,"line_start":242,"line_end":265,"anchor":null},
+        {"header":"CF-16.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":266,"line_end":307,"anchor":null},
+        {"header":"CF-16.420 §4.6 Non-Compliant Patterns","level":3,"line_start":308,"line_end":322,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md": {
-      "total_lines": 428,
+      "total_lines": 427,
       "sections": [
-        {"header":"CF-16.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support","level":1,"line_start":1,"line_end":428,"anchor":null},
-        {"header":"CF-16.425 §1 Purpose, Role, and Scope","level":2,"line_start":78,"line_end":89,"anchor":null},
-        {"header":"CF-16.425 §2 Why Integrity Safeguards Exist","level":2,"line_start":90,"line_end":103,"anchor":null},
-        {"header":"CF-16.425 §3 Alignment Rulings, Component Referral, and Supervisory Coordination","level":2,"line_start":104,"line_end":169,"anchor":null},
-        {"header":"CF-16.425 §3.1 Alignment Ruling Record","level":3,"line_start":124,"line_end":135,"anchor":null},
-        {"header":"CF-16.425 §3.2 Component Referral and Priority Publication","level":3,"line_start":136,"line_end":139,"anchor":null},
-        {"header":"CF-16.425 §3.3 Neutral Supervisory Coordination","level":3,"line_start":140,"line_end":150,"anchor":null},
-        {"header":"CF-16.425 §3.4 Merits Boundaries and Referred-Forum Authority","level":3,"line_start":151,"line_end":154,"anchor":null},
-        {"header":"CF-16.425 §3.5 Disposition-Effect Labeling","level":3,"line_start":155,"line_end":169,"anchor":null},
-        {"header":"CF-16.425 §4 Constitutional Alignment Certification and Review","level":2,"line_start":170,"line_end":258,"anchor":null},
-        {"header":"CF-16.425 §4.1 Technical-Specification and Environmental-Component Separation","level":3,"line_start":183,"line_end":195,"anchor":null},
-        {"header":"CF-16.425 §4.2 Triggering Events","level":3,"line_start":196,"line_end":206,"anchor":null},
-        {"header":"CF-16.425 §4.3 Minimum System Certification Record","level":3,"line_start":207,"line_end":236,"anchor":null},
-        {"header":"CF-16.425 §4.4 Permitted Dispositions","level":3,"line_start":237,"line_end":246,"anchor":null},
-        {"header":"CF-16.425 §4.5 Environmental Sign-Off Effect","level":3,"line_start":247,"line_end":250,"anchor":null},
-        {"header":"CF-16.425 §4.6 Component Referrals and Questions for Ruling","level":3,"line_start":251,"line_end":254,"anchor":null},
-        {"header":"CF-16.425 §4.7 No Permanent Certificate","level":3,"line_start":255,"line_end":258,"anchor":null},
-        {"header":"CF-16.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture","level":2,"line_start":259,"line_end":428,"anchor":null},
-        {"header":"CF-16.425 §5.1 Activation Threshold","level":3,"line_start":283,"line_end":301,"anchor":null},
-        {"header":"CF-16.425 §5.2 Anti-Self-Judging Activation Record","level":3,"line_start":302,"line_end":315,"anchor":null},
-        {"header":"CF-16.425 §5.3 Backup Family Map and Limits","level":3,"line_start":316,"line_end":326,"anchor":null},
-        {"header":"CF-16.425 §5.4 Capture-Sensitive System-Alignment Review","level":3,"line_start":327,"line_end":344,"anchor":null},
-        {"header":"CF-16.425 §5.5 Internal Integrity Process and Forum Access","level":3,"line_start":345,"line_end":356,"anchor":null},
-        {"header":"CF-16.425 §5.6 Contest-Integrity Interface","level":3,"line_start":357,"line_end":373,"anchor":null},
-        {"header":"CF-16.425 §5.7 Recusal-Abuse and Routing-Abuse Detection","level":3,"line_start":374,"line_end":392,"anchor":null},
-        {"header":"CF-16.425 §5.8 Family-Level Capture Activation","level":3,"line_start":393,"line_end":428,"anchor":null}
+        {"header":"CF-16.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support","level":1,"line_start":1,"line_end":427,"anchor":null},
+        {"header":"CF-16.425 §1 Purpose, Role, and Scope","level":2,"line_start":77,"line_end":88,"anchor":null},
+        {"header":"CF-16.425 §2 Why Integrity Safeguards Exist","level":2,"line_start":89,"line_end":102,"anchor":null},
+        {"header":"CF-16.425 §3 Alignment Rulings, Component Referral, and Supervisory Coordination","level":2,"line_start":103,"line_end":168,"anchor":null},
+        {"header":"CF-16.425 §3.1 Alignment Ruling Record","level":3,"line_start":123,"line_end":134,"anchor":null},
+        {"header":"CF-16.425 §3.2 Component Referral and Priority Publication","level":3,"line_start":135,"line_end":138,"anchor":null},
+        {"header":"CF-16.425 §3.3 Neutral Supervisory Coordination","level":3,"line_start":139,"line_end":149,"anchor":null},
+        {"header":"CF-16.425 §3.4 Merits Boundaries and Referred-Forum Authority","level":3,"line_start":150,"line_end":153,"anchor":null},
+        {"header":"CF-16.425 §3.5 Disposition-Effect Labeling","level":3,"line_start":154,"line_end":168,"anchor":null},
+        {"header":"CF-16.425 §4 Constitutional Alignment Certification and Review","level":2,"line_start":169,"line_end":257,"anchor":null},
+        {"header":"CF-16.425 §4.1 Technical-Specification and Environmental-Component Separation","level":3,"line_start":182,"line_end":194,"anchor":null},
+        {"header":"CF-16.425 §4.2 Triggering Events","level":3,"line_start":195,"line_end":205,"anchor":null},
+        {"header":"CF-16.425 §4.3 Minimum System Certification Record","level":3,"line_start":206,"line_end":235,"anchor":null},
+        {"header":"CF-16.425 §4.4 Permitted Dispositions","level":3,"line_start":236,"line_end":245,"anchor":null},
+        {"header":"CF-16.425 §4.5 Environmental Sign-Off Effect","level":3,"line_start":246,"line_end":249,"anchor":null},
+        {"header":"CF-16.425 §4.6 Component Referrals and Questions for Ruling","level":3,"line_start":250,"line_end":253,"anchor":null},
+        {"header":"CF-16.425 §4.7 No Permanent Certificate","level":3,"line_start":254,"line_end":257,"anchor":null},
+        {"header":"CF-16.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture","level":2,"line_start":258,"line_end":427,"anchor":null},
+        {"header":"CF-16.425 §5.1 Activation Threshold","level":3,"line_start":282,"line_end":300,"anchor":null},
+        {"header":"CF-16.425 §5.2 Anti-Self-Judging Activation Record","level":3,"line_start":301,"line_end":314,"anchor":null},
+        {"header":"CF-16.425 §5.3 Backup Family Map and Limits","level":3,"line_start":315,"line_end":325,"anchor":null},
+        {"header":"CF-16.425 §5.4 Capture-Sensitive System-Alignment Review","level":3,"line_start":326,"line_end":343,"anchor":null},
+        {"header":"CF-16.425 §5.5 Internal Integrity Process and Forum Access","level":3,"line_start":344,"line_end":355,"anchor":null},
+        {"header":"CF-16.425 §5.6 Contest-Integrity Interface","level":3,"line_start":356,"line_end":372,"anchor":null},
+        {"header":"CF-16.425 §5.7 Recusal-Abuse and Routing-Abuse Detection","level":3,"line_start":373,"line_end":391,"anchor":null},
+        {"header":"CF-16.425 §5.8 Family-Level Capture Activation","level":3,"line_start":392,"line_end":427,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.430_forum_forensic_analytical_support.md": {
-      "total_lines": 246,
+      "total_lines": 245,
       "sections": [
-        {"header":"CF-16.430: Forum Forensic and Analytical Support","level":1,"line_start":1,"line_end":246,"anchor":null},
-        {"header":"CF-16.430 §1 Purpose, Role, and Scope","level":2,"line_start":71,"line_end":80,"anchor":null},
-        {"header":"CF-16.430 §2 Why Forensic and Analytical Support Exists","level":2,"line_start":81,"line_end":93,"anchor":null},
-        {"header":"CF-16.430 §3 When Forensic or Analytical Support Is Required","level":2,"line_start":94,"line_end":119,"anchor":null},
-        {"header":"CF-16.430 §4 What Support Personnel May Do","level":2,"line_start":120,"line_end":147,"anchor":null},
-        {"header":"CF-16.430 §5 Independence, Conflicts, and Challenges","level":2,"line_start":148,"line_end":174,"anchor":null},
-        {"header":"CF-16.430 §6 Evidence Custody and Method Records","level":2,"line_start":175,"line_end":200,"anchor":null},
-        {"header":"CF-16.430 §7 Reports, Explanations, and Emergency Preservation","level":2,"line_start":201,"line_end":220,"anchor":null},
-        {"header":"CF-16.430 §8 Boundary with Contest-Integrity Monitoring","level":2,"line_start":221,"line_end":246,"anchor":null}
+        {"header":"CF-16.430: Forum Forensic and Analytical Support","level":1,"line_start":1,"line_end":245,"anchor":null},
+        {"header":"CF-16.430 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":79,"anchor":null},
+        {"header":"CF-16.430 §2 Why Forensic and Analytical Support Exists","level":2,"line_start":80,"line_end":92,"anchor":null},
+        {"header":"CF-16.430 §3 When Forensic or Analytical Support Is Required","level":2,"line_start":93,"line_end":118,"anchor":null},
+        {"header":"CF-16.430 §4 What Support Personnel May Do","level":2,"line_start":119,"line_end":146,"anchor":null},
+        {"header":"CF-16.430 §5 Independence, Conflicts, and Challenges","level":2,"line_start":147,"line_end":173,"anchor":null},
+        {"header":"CF-16.430 §6 Evidence Custody and Method Records","level":2,"line_start":174,"line_end":199,"anchor":null},
+        {"header":"CF-16.430 §7 Reports, Explanations, and Emergency Preservation","level":2,"line_start":200,"line_end":219,"anchor":null},
+        {"header":"CF-16.430 §8 Boundary with Contest-Integrity Monitoring","level":2,"line_start":220,"line_end":245,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md": {
-      "total_lines": 367,
+      "total_lines": 366,
       "sections": [
-        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":367,"anchor":null},
-        {"header":"CF-16.435 §1 Purpose, Role, and Scope","level":2,"line_start":81,"line_end":86,"anchor":null},
-        {"header":"CF-16.435 §2 Why Independence Matters","level":2,"line_start":87,"line_end":114,"anchor":null},
-        {"header":"CF-16.435 §3 Basic Rule","level":2,"line_start":115,"line_end":139,"anchor":null},
-        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":140,"line_end":174,"anchor":null},
-        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":175,"line_end":208,"anchor":null},
-        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":209,"line_end":279,"anchor":null},
-        {"header":"CF-16.435 §6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles","level":3,"line_start":237,"line_end":259,"anchor":null},
-        {"header":"CF-16.435 §6.2 Forum and Forum-Adjacent Roles","level":3,"line_start":260,"line_end":279,"anchor":null},
-        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":280,"line_end":303,"anchor":null},
-        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":304,"line_end":331,"anchor":null},
-        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":332,"line_end":367,"anchor":null}
+        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":366,"anchor":null},
+        {"header":"CF-16.435 §1 Purpose, Role, and Scope","level":2,"line_start":80,"line_end":85,"anchor":null},
+        {"header":"CF-16.435 §2 Why Independence Matters","level":2,"line_start":86,"line_end":113,"anchor":null},
+        {"header":"CF-16.435 §3 Basic Rule","level":2,"line_start":114,"line_end":138,"anchor":null},
+        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":139,"line_end":173,"anchor":null},
+        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":174,"line_end":207,"anchor":null},
+        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":208,"line_end":278,"anchor":null},
+        {"header":"CF-16.435 §6.1 Non-Forum Investigative, Security-Support, and Enforcement Roles","level":3,"line_start":236,"line_end":258,"anchor":null},
+        {"header":"CF-16.435 §6.2 Forum and Forum-Adjacent Roles","level":3,"line_start":259,"line_end":278,"anchor":null},
+        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":279,"line_end":302,"anchor":null},
+        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":303,"line_end":330,"anchor":null},
+        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":331,"line_end":366,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md": {
-      "total_lines": 293,
+      "total_lines": 292,
       "sections": [
-        {"header":"CF-16.440: Technical Specialist Forums and Specialist Chambers","level":1,"line_start":1,"line_end":293,"anchor":null},
-        {"header":"CF-16.440 §1 Purpose, Role, and Scope","level":2,"line_start":92,"line_end":97,"anchor":null},
-        {"header":"CF-16.440 §2 Why Technical Specialist Forums Exist","level":2,"line_start":98,"line_end":111,"anchor":null},
-        {"header":"CF-16.440 §3 Basic Rule","level":2,"line_start":112,"line_end":117,"anchor":null},
-        {"header":"CF-16.440 §4 Core Functions","level":2,"line_start":118,"line_end":144,"anchor":null},
-        {"header":"CF-16.440 §5 Required Chamber Coverage","level":2,"line_start":145,"line_end":163,"anchor":null},
-        {"header":"CF-16.440 §6 Optional Additional Chambers","level":2,"line_start":164,"line_end":176,"anchor":null},
-        {"header":"CF-16.440 §7 Routing and Limits","level":2,"line_start":177,"line_end":184,"anchor":null},
-        {"header":"CF-16.440 §8 Standard-Setting Constraints","level":2,"line_start":185,"line_end":192,"anchor":null},
-        {"header":"CF-16.440 §9 Shared Standards and Decentralized Enforcement","level":2,"line_start":193,"line_end":200,"anchor":null},
-        {"header":"CF-16.440 §10 Institutional-Forum Interface","level":2,"line_start":201,"line_end":208,"anchor":null},
-        {"header":"CF-16.440 §11 Departure and Variance","level":2,"line_start":209,"line_end":223,"anchor":null},
-        {"header":"CF-16.440 §12 Cross-Jurisdiction Recognition","level":2,"line_start":224,"line_end":243,"anchor":null},
-        {"header":"CF-16.440 §13 Educational Materials and Textbook Disputes","level":2,"line_start":244,"line_end":251,"anchor":null},
-        {"header":"CF-16.440 §14 Independence and Composition","level":2,"line_start":252,"line_end":259,"anchor":null},
-        {"header":"CF-16.440 §15 Research and Uncertainty-Reduction Authority","level":2,"line_start":260,"line_end":280,"anchor":null},
-        {"header":"CF-16.440 §16 Publication and Review Governance","level":2,"line_start":281,"line_end":293,"anchor":null}
+        {"header":"CF-16.440: Technical Specialist Forums and Specialist Chambers","level":1,"line_start":1,"line_end":292,"anchor":null},
+        {"header":"CF-16.440 §1 Purpose, Role, and Scope","level":2,"line_start":91,"line_end":96,"anchor":null},
+        {"header":"CF-16.440 §2 Why Technical Specialist Forums Exist","level":2,"line_start":97,"line_end":110,"anchor":null},
+        {"header":"CF-16.440 §3 Basic Rule","level":2,"line_start":111,"line_end":116,"anchor":null},
+        {"header":"CF-16.440 §4 Core Functions","level":2,"line_start":117,"line_end":143,"anchor":null},
+        {"header":"CF-16.440 §5 Required Chamber Coverage","level":2,"line_start":144,"line_end":162,"anchor":null},
+        {"header":"CF-16.440 §6 Optional Additional Chambers","level":2,"line_start":163,"line_end":175,"anchor":null},
+        {"header":"CF-16.440 §7 Routing and Limits","level":2,"line_start":176,"line_end":183,"anchor":null},
+        {"header":"CF-16.440 §8 Standard-Setting Constraints","level":2,"line_start":184,"line_end":191,"anchor":null},
+        {"header":"CF-16.440 §9 Shared Standards and Decentralized Enforcement","level":2,"line_start":192,"line_end":199,"anchor":null},
+        {"header":"CF-16.440 §10 Institutional-Forum Interface","level":2,"line_start":200,"line_end":207,"anchor":null},
+        {"header":"CF-16.440 §11 Departure and Variance","level":2,"line_start":208,"line_end":222,"anchor":null},
+        {"header":"CF-16.440 §12 Cross-Jurisdiction Recognition","level":2,"line_start":223,"line_end":242,"anchor":null},
+        {"header":"CF-16.440 §13 Educational Materials and Textbook Disputes","level":2,"line_start":243,"line_end":250,"anchor":null},
+        {"header":"CF-16.440 §14 Independence and Composition","level":2,"line_start":251,"line_end":258,"anchor":null},
+        {"header":"CF-16.440 §15 Research and Uncertainty-Reduction Authority","level":2,"line_start":259,"line_end":279,"anchor":null},
+        {"header":"CF-16.440 §16 Publication and Review Governance","level":2,"line_start":280,"line_end":292,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md": {
@@ -3822,76 +3822,76 @@
       ]
     },
     "corpus_forum/cf_16.450_forum_continuity.md": {
-      "total_lines": 232,
+      "total_lines": 231,
       "sections": [
-        {"header":"CF-16.450: Forum Continuity","level":1,"line_start":1,"line_end":232,"anchor":null},
-        {"header":"CF-16.450 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":88,"anchor":null},
-        {"header":"CF-16.450 §2 Why Forum Continuity Exists","level":2,"line_start":89,"line_end":101,"anchor":null},
-        {"header":"CF-16.450 §3 Rights-Floor Continuity Rule","level":2,"line_start":102,"line_end":115,"anchor":null},
-        {"header":"CF-16.450 §4 Continuity Modes","level":2,"line_start":116,"line_end":130,"anchor":null},
-        {"header":"CF-16.450 §5 Activation Triggers","level":2,"line_start":131,"line_end":154,"anchor":null},
-        {"header":"CF-16.450 §6 Continuity Minimum Functions","level":2,"line_start":155,"line_end":167,"anchor":null},
-        {"header":"CF-16.450 §7 Record Continuity and Custody","level":2,"line_start":168,"line_end":185,"anchor":null},
-        {"header":"CF-16.450 §8 Communication Duties","level":2,"line_start":186,"line_end":198,"anchor":null},
-        {"header":"CF-16.450 §9 Cross-System and Cross-Institution Coordination","level":2,"line_start":199,"line_end":211,"anchor":null},
-        {"header":"CF-16.450 §10 Exercises and Testing","level":2,"line_start":212,"line_end":232,"anchor":null}
+        {"header":"CF-16.450: Forum Continuity","level":1,"line_start":1,"line_end":231,"anchor":null},
+        {"header":"CF-16.450 §1 Purpose, Role, and Scope","level":2,"line_start":69,"line_end":87,"anchor":null},
+        {"header":"CF-16.450 §2 Why Forum Continuity Exists","level":2,"line_start":88,"line_end":100,"anchor":null},
+        {"header":"CF-16.450 §3 Rights-Floor Continuity Rule","level":2,"line_start":101,"line_end":114,"anchor":null},
+        {"header":"CF-16.450 §4 Continuity Modes","level":2,"line_start":115,"line_end":129,"anchor":null},
+        {"header":"CF-16.450 §5 Activation Triggers","level":2,"line_start":130,"line_end":153,"anchor":null},
+        {"header":"CF-16.450 §6 Continuity Minimum Functions","level":2,"line_start":154,"line_end":166,"anchor":null},
+        {"header":"CF-16.450 §7 Record Continuity and Custody","level":2,"line_start":167,"line_end":184,"anchor":null},
+        {"header":"CF-16.450 §8 Communication Duties","level":2,"line_start":185,"line_end":197,"anchor":null},
+        {"header":"CF-16.450 §9 Cross-System and Cross-Institution Coordination","level":2,"line_start":198,"line_end":210,"anchor":null},
+        {"header":"CF-16.450 §10 Exercises and Testing","level":2,"line_start":211,"line_end":231,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.455_fallback_operation.md": {
-      "total_lines": 156,
+      "total_lines": 155,
       "sections": [
-        {"header":"CF-16.455: Fallback Operation","level":1,"line_start":1,"line_end":156,"anchor":null},
-        {"header":"CF-16.455 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":73,"anchor":null},
-        {"header":"CF-16.455 §2 Why Forum Fallback Exists","level":2,"line_start":74,"line_end":87,"anchor":null},
-        {"header":"CF-16.455 §3 Temporary Quorum and Provisional Authority","level":2,"line_start":88,"line_end":102,"anchor":null},
-        {"header":"CF-16.455 §4 Fallback Venues and Backup Forums","level":2,"line_start":103,"line_end":114,"anchor":null},
-        {"header":"CF-16.455 §5 Capture-Sensitive Fallback Operation","level":2,"line_start":115,"line_end":125,"anchor":null},
-        {"header":"CF-16.455 §6 Family-Capture Fallback Operation","level":2,"line_start":126,"line_end":156,"anchor":null}
+        {"header":"CF-16.455: Fallback Operation","level":1,"line_start":1,"line_end":155,"anchor":null},
+        {"header":"CF-16.455 §1 Purpose, Role, and Scope","level":2,"line_start":61,"line_end":72,"anchor":null},
+        {"header":"CF-16.455 §2 Why Forum Fallback Exists","level":2,"line_start":73,"line_end":86,"anchor":null},
+        {"header":"CF-16.455 §3 Temporary Quorum and Provisional Authority","level":2,"line_start":87,"line_end":101,"anchor":null},
+        {"header":"CF-16.455 §4 Fallback Venues and Backup Forums","level":2,"line_start":102,"line_end":113,"anchor":null},
+        {"header":"CF-16.455 §5 Capture-Sensitive Fallback Operation","level":2,"line_start":114,"line_end":124,"anchor":null},
+        {"header":"CF-16.455 §6 Family-Capture Fallback Operation","level":2,"line_start":125,"line_end":155,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.460_emergency_adjudication.md": {
-      "total_lines": 163,
+      "total_lines": 162,
       "sections": [
-        {"header":"CF-16.460: Emergency Adjudication","level":1,"line_start":1,"line_end":163,"anchor":null},
-        {"header":"CF-16.460 §1 Purpose, Role, and Scope","level":2,"line_start":65,"line_end":76,"anchor":null},
-        {"header":"CF-16.460 §2 Why Emergency Adjudication Exists","level":2,"line_start":77,"line_end":89,"anchor":null},
-        {"header":"CF-16.460 §3 Emergency Triage Hierarchy","level":2,"line_start":90,"line_end":103,"anchor":null},
-        {"header":"CF-16.460 §4 Independent Review during Emergency Mode","level":2,"line_start":104,"line_end":118,"anchor":null},
-        {"header":"CF-16.460 §5 Restoration and Reconciliation","level":2,"line_start":119,"line_end":131,"anchor":null},
-        {"header":"CF-16.460 §6 Post-Incident Review","level":2,"line_start":132,"line_end":144,"anchor":null},
-        {"header":"CF-16.460 §7 Non-Compliant Emergency Patterns","level":2,"line_start":145,"line_end":163,"anchor":null}
+        {"header":"CF-16.460: Emergency Adjudication","level":1,"line_start":1,"line_end":162,"anchor":null},
+        {"header":"CF-16.460 §1 Purpose, Role, and Scope","level":2,"line_start":64,"line_end":75,"anchor":null},
+        {"header":"CF-16.460 §2 Why Emergency Adjudication Exists","level":2,"line_start":76,"line_end":88,"anchor":null},
+        {"header":"CF-16.460 §3 Emergency Triage Hierarchy","level":2,"line_start":89,"line_end":102,"anchor":null},
+        {"header":"CF-16.460 §4 Independent Review during Emergency Mode","level":2,"line_start":103,"line_end":117,"anchor":null},
+        {"header":"CF-16.460 §5 Restoration and Reconciliation","level":2,"line_start":118,"line_end":130,"anchor":null},
+        {"header":"CF-16.460 §6 Post-Incident Review","level":2,"line_start":131,"line_end":143,"anchor":null},
+        {"header":"CF-16.460 §7 Non-Compliant Emergency Patterns","level":2,"line_start":144,"line_end":162,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md": {
-      "total_lines": 268,
+      "total_lines": 267,
       "sections": [
-        {"header":"CF-16.465: Standard Records, Forms, and Evidence Artifacts","level":1,"line_start":1,"line_end":268,"anchor":null},
-        {"header":"CF-16.465 §1 Purpose, Role, and Scope","level":2,"line_start":66,"line_end":73,"anchor":null},
-        {"header":"CF-16.465 §2 Why Standard Forum Records Exist","level":2,"line_start":74,"line_end":87,"anchor":null},
-        {"header":"CF-16.465 §3 Minimum Record Set","level":2,"line_start":88,"line_end":132,"anchor":null},
-        {"header":"CF-16.465 §4 Required Fields","level":2,"line_start":133,"line_end":149,"anchor":null},
-        {"header":"CF-16.465 §5 Access Classes","level":2,"line_start":150,"line_end":164,"anchor":null},
-        {"header":"CF-16.465 §6 Evidence Artifact Handling","level":2,"line_start":165,"line_end":172,"anchor":null},
-        {"header":"CF-16.465 §7 Publication, Retention, and Reconciliation","level":2,"line_start":173,"line_end":247,"anchor":null},
-        {"header":"CF-16.465 §7.1 Retention Classes and Physical Backup","level":3,"line_start":195,"line_end":236,"anchor":null},
-        {"header":"CF-16.465 §7.2 Constitutional Library and Constitutional Archive","level":3,"line_start":237,"line_end":247,"anchor":null},
-        {"header":"CF-16.465 §8 Non-Compliant Record Patterns","level":2,"line_start":248,"line_end":268,"anchor":null}
+        {"header":"CF-16.465: Standard Records, Forms, and Evidence Artifacts","level":1,"line_start":1,"line_end":267,"anchor":null},
+        {"header":"CF-16.465 §1 Purpose, Role, and Scope","level":2,"line_start":65,"line_end":72,"anchor":null},
+        {"header":"CF-16.465 §2 Why Standard Forum Records Exist","level":2,"line_start":73,"line_end":86,"anchor":null},
+        {"header":"CF-16.465 §3 Minimum Record Set","level":2,"line_start":87,"line_end":131,"anchor":null},
+        {"header":"CF-16.465 §4 Required Fields","level":2,"line_start":132,"line_end":148,"anchor":null},
+        {"header":"CF-16.465 §5 Access Classes","level":2,"line_start":149,"line_end":163,"anchor":null},
+        {"header":"CF-16.465 §6 Evidence Artifact Handling","level":2,"line_start":164,"line_end":171,"anchor":null},
+        {"header":"CF-16.465 §7 Publication, Retention, and Reconciliation","level":2,"line_start":172,"line_end":246,"anchor":null},
+        {"header":"CF-16.465 §7.1 Retention Classes and Physical Backup","level":3,"line_start":194,"line_end":235,"anchor":null},
+        {"header":"CF-16.465 §7.2 Constitutional Library and Constitutional Archive","level":3,"line_start":236,"line_end":246,"anchor":null},
+        {"header":"CF-16.465 §8 Non-Compliant Record Patterns","level":2,"line_start":247,"line_end":267,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md": {
-      "total_lines": 400,
+      "total_lines": 399,
       "sections": [
-        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":400,"anchor":null},
-        {"header":"CF-16.470 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":86,"anchor":null},
-        {"header":"CF-16.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":87,"line_end":100,"anchor":null},
-        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":101,"line_end":209,"anchor":null},
-        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":148,"line_end":209,"anchor":null},
-        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":210,"line_end":243,"anchor":null},
-        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":244,"line_end":273,"anchor":null},
-        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":274,"line_end":302,"anchor":null},
-        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":303,"line_end":330,"anchor":null},
-        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":331,"line_end":366,"anchor":null},
-        {"header":"Relationship to Existing Files","level":2,"line_start":367,"line_end":400,"anchor":null}
+        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":399,"anchor":null},
+        {"header":"CF-16.470 §1 Purpose, Role, and Scope","level":2,"line_start":61,"line_end":85,"anchor":null},
+        {"header":"CF-16.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":86,"line_end":99,"anchor":null},
+        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":100,"line_end":208,"anchor":null},
+        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":147,"line_end":208,"anchor":null},
+        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":209,"line_end":242,"anchor":null},
+        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":243,"line_end":272,"anchor":null},
+        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":273,"line_end":301,"anchor":null},
+        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":302,"line_end":329,"anchor":null},
+        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":330,"line_end":365,"anchor":null},
+        {"header":"Relationship to Existing Files","level":2,"line_start":366,"line_end":399,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.475_sentience_status_record.md": {
