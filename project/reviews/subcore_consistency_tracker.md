@@ -82,7 +82,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Done |  |
 | 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 46 | 10-C | [subcore_10.030_route_descriptor_constitutional_input_tables.md](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | Done |  |
-| 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Not checked |  |
 | 49 | 10-F | [subcore_10.060_standing_integration.md](../../subcore_10.060_standing_integration.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Not checked |  |

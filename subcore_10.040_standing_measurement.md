@@ -9,27 +9,32 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*);
-  - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8](subcore_10.020_standing_assessment.md#8-handling-a-standing-record) (*Question 1 — verified facts, Standing Records, custody, and handling*);
-  - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*Chapters Eight through Sixteen chain*).
-- Subsections in this file:
-  - [§3](#3-question-2--how-good-or-bad-was-it) (*Question 2 — LEQU baseline, status bridge, limits, and scope*);
-  - [§4](#4-magnitude-and-severity-input-dimensions) (*measurement input dimensions for both axes*);
-  - [§5](#5-route-descriptor-catalogs-and-measurement-roles) (*route descriptor catalogs*);
-  - [§6](#6-slot-grammar-and-shared-scaling) (*slot grammar and shared scaling*);
-  - [§7](#7-constitutional-inputs-to-axis-assignment) (*constitutional-source routing*);
-  - [§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale for both axes*);
-  - [§9](#9-standard-contribution-measures) (*adopter-published standard contribution measures*);
-  - [§10](#10-measurement-illustrations) (*worked measurement examples*);
-  - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*hand-off to Question 3*).
-- Downstream:
-  - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects and integration*);
-  - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*designation only — does not reopen Question 2 measurement*).
-- Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
-- Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
-  - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) measures a verified contribution; and
-  - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) measures a verified violation.
+- **Upstream and subsections:**
+  - Upstream:
+    - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*);
+    - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8](subcore_10.020_standing_assessment.md#8-handling-a-standing-record) (*Question 1 — verified facts, Standing Records, custody, and handling*);
+    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (*Chapters Eight through Sixteen chain*).
+  - Subsections in this file:
+    - **Measurement rules:**
+      - [§3](#3-question-2--how-good-or-bad-was-it) (*Question 2 — LEQU baseline, status bridge, limits, and scope*);
+      - [§4](#4-magnitude-and-severity-input-dimensions) (*measurement input dimensions for both axes*);
+      - [§5](#5-route-descriptor-catalogs-and-measurement-roles) (*route descriptor catalogs*);
+      - [§6](#6-slot-grammar-and-shared-scaling) (*slot grammar and shared scaling*);
+    - **Inputs, scale, and measures:**
+      - [§7](#7-constitutional-inputs-to-axis-assignment) (*constitutional-source routing*);
+      - [§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*unified proportional LEQU scale for both axes*);
+      - [§9](#9-standard-contribution-measures) (*adopter-published standard contribution measures*);
+    - **Examples and hand-off:**
+      - [§10](#10-measurement-illustrations) (*worked measurement examples*);
+      - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*hand-off to Question 3*).
+- **Downstream and reading:**
+  - Downstream:
+    - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Question 3 effects and integration*);
+    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation only — does not reopen Question 2 measurement*).
+  - Read with: [*Standing State, Contribution, and Violation*](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation) (S3-J) (*canonical definition routing*).
+  - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations)):
+    - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) measures a verified contribution; and
+    - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) measures a verified violation.
 
 </details>
 
@@ -40,30 +45,43 @@ Subcore 10-D is the constitutional owner of **Question 2**, which measures the f
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Chapter Ten settles what happened and who holds the Standing Record. Question 2 measures those verified facts. It asks how good the contribution was or how bad the violation was. The Contribution Axis and the Violation Axis stay separate; they are not two sides of a net score. What follows from the measurement is Chapter Ten.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-**Purpose:** Chapter Ten answers Question 2: how good a verified contribution was, or how bad a verified violation was. It measures each on its own axis, on one common scale, the LEQU scale. For each applicable axis it writes a slot from 1 to 9, the route descriptors that apply, the inputs handed to Question 3, and one LEQU total (**section 4.1**).
+- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
+- Read with: [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md#subcore-10-c-route-descriptor-and-constitutional-input-tables) (*Route Descriptor and Constitutional Input Tables*).
 
-**Role:** The chapter sits in the middle of the standing pipeline:
+</details>
 
-- It takes the facts already verified under **Chapter Ten section 4** and written into the Standing Record under **Chapter Ten section 6** as fixed.
-- It hands the slot and descriptors to Chapter Ten, starting at **section 5** (*Descriptor Integration and Attachment Normalization*).
+<br>
+
+*In plain terms: Subcore 10-B settles what happened and who holds the Standing Record. Question 2 measures those verified facts. It asks how good the contribution was or how bad the violation was. The Contribution Axis and the Violation Axis stay separate; they are not two sides of a net score. What follows from the measurement is in Subcore 10-F.*
+
+**Purpose:** This file answers Question 2: how good a verified contribution was, or how bad a verified violation was. It measures each on its own axis, on one common scale, the LEQU scale. For each applicable axis it writes a slot from 1 to 9, the route descriptors that apply, the inputs handed to Question 3, and one LEQU total (**section 4.1**).
+
+**Role:** This file sits in the middle of the standing pipeline:
+
+- It takes the facts already verified under **Subcore 10-B section 4** and written into the Standing Record under **Subcore 10-B section 6** as fixed.
+- It hands the slot and descriptors to Subcore 10-F, starting at its **section 5** (*Descriptor Integration and Attachment Normalization*).
 - Subcore 10-D alone assigns the numeric slot. [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) adds an anti-constitutional-misconduct designation to a qualifying slot and does not move it.
 - The common scale compares magnitude, not moral worth, and never lets help cancel harm.
 
-**Chapter scope:** The chapter begins at [§3 Question 2 — How Good or Bad Was It?](#3-question-2--how-good-or-bad-was-it). It covers:
+**Scope:** This file begins at [§3 Question 2 — How Good or Bad Was It?](#3-question-2--how-good-or-bad-was-it). It covers:
 
-- Question 2, with the LEQU baseline and its limits (**section 3**), and its chapter scope and routing to the harm side and the benefit side (**section 3.3**);
-- the magnitude and severity input dimensions (**section 4**);
-- the route descriptor catalogs (**section 5**);
-- slot grammar and shared scaling (**section 6**);
-- the constitutional inputs to axis assignment (**section 7**);
-- the unified proportional LEQU scale (**section 8**);
-- standard contribution measures (**section 9**);
-- measurement illustrations (**section 10**); and
-- the hand-off to Question 3 (**section 11**).
+- **Question 2 and its inputs:**
+  - Question 2, with the LEQU baseline and its limits (**section 3**), and the scope of Question 2 and its routing to the harm side and the benefit side (**section 3.3**);
+  - the magnitude and severity input dimensions (**section 4**);
+  - the route descriptor catalogs (**section 5**);
+- **Slots, sources, and scale:**
+  - slot grammar and shared scaling (**section 6**);
+  - the constitutional inputs to axis assignment (**section 7**);
+  - the unified proportional LEQU scale (**section 8**);
+- **Measures, examples, and hand-off:**
+  - standard contribution measures (**section 9**);
+  - measurement illustrations (**section 10**); and
+  - the hand-off to Question 3 (**section 11**).
 
-The chapter leaves:
+This file leaves:
 
 - what happened, the three-question frame, and the Standing Record to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - what follows from a measurement to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
@@ -73,17 +91,27 @@ The chapter leaves:
 <a id="2-why-standing-measurement-exists"></a>
 ### 2. Why Standing Measurement Exists
 
-*In plain terms: once the facts are settled, how good or how harmful they were has to be measured the same way for everyone. This chapter exists so like cases get like measures.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Without a shared scale, the same harm could be called minor in one place and grave in another, and the same help ignored or celebrated depending on who gave it. This chapter measures verified contribution and verified violation on separate axes of one common scale, never netted into a single score. That keeps measurement consistent and stops a sentient's good work from being used to excuse harm, or their past harm from erasing their good work.
+- Upstream: **Article XXVIII** (*Standing and Participation Status*).
+- Read with: [Subcore 10-A](subcore_10.010_standing_record_event_types_fields_custody.md#subcore-10-a-standing-record-event-types-fields-and-custody-gaps) (*Standing Record Event Types, Fields, and Custody Gaps*).
+
+</details>
+
+<br>
+
+*In plain terms: once the facts are settled, how good or how harmful they were has to be measured the same way for everyone. This file exists so like cases get like measures.*
+
+Without a shared scale, the same harm could be called minor in one place and grave in another, and the same help ignored or celebrated depending on who gave it. This file measures verified contribution and verified violation on separate axes of one common scale, never netted into a single score. That keeps measurement consistent and stops a sentient's good work from being used to excuse harm, or their past harm from erasing their good work.
 
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): help and harm are measured the same way for everyone;
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): a shared scale lets anyone see whether a measure was applied fairly;
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): like cases get like measures, which is a basis of fair treatment;
     - [Continuity](core_00.000_preamble.md#continuity): a stable scale keeps measures comparable from year to year;
 - Chapter Two principles:
@@ -106,26 +134,19 @@ Without a shared scale, the same harm could be called minor in one place and gra
   - [Subcore 10-B §6](subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (*record requirements*);
   - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*).
 - Downstream:
-  - [§4](#4-magnitude-and-severity-input-dimensions) (*measurement input dimensions for both axes*);
-  - [§5](#5-route-descriptor-catalogs-and-measurement-roles) (*route descriptor catalogs*);
-  - [§6](#6-slot-grammar-and-shared-scaling) (*slot grammar and shared scaling*);
-  - [§7](#7-constitutional-inputs-to-axis-assignment) (*constitutional-source routing*);
-  - [§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (*Contribution and Violation Axis assignment*);
-  - [§9](#9-standard-contribution-measures) (*adopter-published standard contribution measures*);
-  - [§10](#10-measurement-illustrations) (*worked measurement examples*);
-  - [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*hand-off to Question 3*);
-  - [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (17.000 §3.2) (*contribution Question 3 — safe delegation*);
-  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*prevention locks*);
-  - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (18.000 §4) (*lock design and enforcement*).
+  - [§4](#4-magnitude-and-severity-input-dimensions) through [§11](#11-hand-off-to-question-3--cross-question-measurement-hooks) (*the rest of Question 2*);
+  - [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*contribution Question 3 — safe delegation*);
+  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*prevention locks*);
+  - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*).
 - Read with: [Subcore 10-B §6.1](subcore_10.020_standing_assessment.md#61-minimum-record-contents) (*verified Standing Record fields; no standing effects in Subcore 10-B*).
 
 </details>
 
 <br>
 
-*In plain terms: Question 2 measures the verified facts from Question 1. It asks **how good was the contribution?** or **how bad was the violation?** This is where the chapter first introduces the two formal measurement axes: the **Contribution Axis** for verified help and the **Violation Axis** for verified harm. The axes remain separate; they are not two sides of a net score.*
+*In plain terms: Question 2 measures the verified facts from Question 1. It asks **how good was the contribution?** or **how bad was the violation?** This is where this file first introduces the two formal measurement axes: the **Contribution Axis** for verified help and the **Violation Axis** for verified harm. The axes remain separate; they are not two sides of a net score.*
 
-To decide which slot someone's contribution or violation belongs in, this chapter measures impact using a **Lifespan Equivalent Unit (LEQU)**. One LEQU roughly equals saving or destroying one sentient's entire lifetime of wellbeing. This is not about counting bodies or dollars; it asks whether an action meaningfully changed the constitutional community's wellbeing. The same unit works for any sentient being, human or otherwise.
+To decide which slot someone's contribution or violation belongs in, this file measures impact using a **Lifespan Equivalent Unit (LEQU)**. One LEQU roughly equals saving or destroying one sentient's entire lifetime of wellbeing. This is not about counting bodies or dollars; it asks whether an action meaningfully changed the constitutional community's wellbeing. The same unit works for any sentient being, human or otherwise.
 
 #### 3.1 LEQU Baseline
 
@@ -140,34 +161,42 @@ A **full-life-equivalent constitutional benefit** means verified benefit compara
 
 The following limits apply whenever LEQU is used.
 
-- **Not a net-score rule:** You cannot "cancel out" violations with contributions or vice versa. Each axis stands alone.
-- **Not a mandatory human-life metric:** The LEQU is sentient-generic; it applies to any conscious being, not just humans.
-- **Not an accusation metric:** Allegations, intake tags, routing decisions, reputation, disfavored status, or moral dislike do not supply Contribution Axis benefit or Violation Axis severity without verified inputs under **Chapter Ten section 4.5** and calibration under **section 8**.
-- **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
-  - coercion;
-  - discriminatory burden shifting;
-  - ecological depletion;
-  - hidden unpaid work;
-  - avoidable opacity;
-  - Rights-Floor narrowing;
-  - capture;
-  - misleading proxies;
-  - loss of contestability; or
-  - unreviewable aggregation.
-- **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*). There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.
-  - The harm to those who must comply counts both the health risk of the measure and the loss of control over one's own body. Loss of bodily control is never counted as zero.
-  - The estimates are published and open to challenge, so the comparison is reviewable aggregation, not the unreviewable aggregation barred above.
-  - The comparison stays subject to every condition **Article VII-A** (*Self-Ownership of Body*) sets. It sets nothing on the Contribution Axis or the Violation Axis, and it does not loosen any other limit in this section.
+- **Not a score or a metric:**
+  - **Not a net-score rule:** You cannot "cancel out" violations with contributions or vice versa. Each axis stands alone.
+  - **Not a mandatory human-life metric:** The LEQU is sentient-generic; it applies to any conscious being, not just humans.
+  - **Not an accusation metric:** Allegations, intake tags, routing decisions, reputation, disfavored status, or moral dislike do not supply Contribution Axis benefit or Violation Axis severity without verified inputs under **Subcore 10-B section 4.5** and calibration under **section 8**.
+- **Not a trade, with one exception:**
+  - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
+    - **Coercion and burden:**
+      - coercion;
+      - discriminatory burden shifting;
+      - ecological depletion;
+    - **Hidden costs:**
+      - hidden unpaid work;
+      - avoidable opacity;
+      - Rights-Floor narrowing;
+    - **Capture and proxies:**
+      - capture;
+      - misleading proxies;
+    - **Lost review:**
+      - loss of contestability; or
+      - unreviewable aggregation.
+  - **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*). There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.
+    - The harm to those who must comply counts both the health risk of the measure and the loss of control over one's own body. Loss of bodily control is never counted as zero.
+    - The estimates are published and open to challenge, so the comparison is reviewable aggregation, not the unreviewable aggregation barred above.
+    - The comparison stays subject to every condition **Article VII-A** (*Self-Ownership of Body*) sets. It sets nothing on the Contribution Axis or the Violation Axis, and it does not loosen any other limit in this section.
 
 #### 3.3 Question 2 Only — Scope and Routing
 
 This part covers Question 2 only, the measuring step. It takes facts that are already verified (Question 1) and asks how good a contribution was or how bad a violation was.
 
-- Start from the facts already verified under **Chapter Ten section 4** and written into the Standing Record under **Chapter Ten section 6**, and measure them using the dimensions in **section 4**.
-- Then give each kind of help or harm its standard name from the catalogs: the **benefit-route** catalog for help (**section 5.1**) and the **harm-route** catalog for harm (**section 5.2**).
-- Each name also tells you how much that kind of help or harm counts toward *how good* or *how bad*.
-- The rules for what follows from a benefit are on the [benefit side](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), and the rules for what follows from a harm are on the [harm side](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
-- Question 3 decides what happens next. Start with [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+- **Measure:**
+  - Start from the facts already verified under **Subcore 10-B section 4** and written into the Standing Record under **Subcore 10-B section 6**, and measure them using the dimensions in **section 4**.
+  - Then give each kind of help or harm its standard name from the catalogs: the **benefit-route** catalog for help (**section 5.1**) and the **harm-route** catalog for harm (**section 5.2**).
+  - Each name also tells you how much that kind of help or harm counts toward *how good* or *how bad*.
+- **Then Question 3:**
+  - The rules for what follows from a benefit are on the [benefit side](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), and the rules for what follows from a harm are on the [harm side](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
+  - Question 3 decides what happens next. Start with [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
 
 #### 3.4 Sentience-Status Bridge
 
@@ -180,6 +209,16 @@ Measuring standing does **not** decide whether an entity is a **sentient**.
   - a wrongful exclusion must not be backdated to erase the entity's eligibility to be measured in the meantime, except through [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
 
 ### 4. Magnitude and Severity Input Dimensions
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§3 Question 2 — How Good or Bad Was It?](#3-question-2--how-good-or-bad-was-it).
+- Read with: [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records).
+
+</details>
+
+<br>
 
 *In plain terms: this section says what Question 2 produces (**section 4.1**), then lists what to examine when measuring a verified contribution or a verified violation (**section 4.2**). Each axis is measured on its own. The shared scaling rules are in **section 6.2**, and the slot comes from the scale in **section 8**.*
 
@@ -252,19 +291,22 @@ Check this before you pick a Contribution Axis slot:
 
 The size of a harm (its LEQU total, from part 2 above) sets the slot. How the harm was caused does not, so each kind of conduct below is recorded on its own.
 
-This subsection is where Chapter Ten states the rule once. **Do not raise or lower the slot merely because an event or course of conduct is characterized by any of the following:**
+This subsection is where this file states the rule once. **Do not raise or lower the slot merely because an event or course of conduct is characterized by any of the following:**
 
-- duty;
-- negligence;
-- intent;
-- concealment;
-- repetition;
-- aggravation;
-- coercion;
-- violence;
-- liberty danger;
-- correctability; or
-- a preferred consequence.
+- **Duty and fault:**
+  - duty;
+  - negligence;
+  - intent;
+  - concealment;
+- **Pattern and force:**
+  - repetition;
+  - aggravation;
+  - coercion;
+  - violence;
+- **Danger and outcome:**
+  - liberty danger;
+  - correctability; or
+  - a preferred consequence.
 
 Conduct-character facts are recorded as separately traceable descriptors. They may control attribution, review intensity, safeguards, remedy, or a Chapter Fourteen designation. They reach the slot only through verified consequences and [LEQU at risk](#lequ-at-risk): when the conduct adds loss, that loss is counted once in the LEQU total, and the slot follows the total.
 
@@ -290,8 +332,8 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | **What you find** | **How to record it** |
 | --- | --- |
 | Diffusion (how responsibility is spread out: who played which causal role, held which authority or control, could foresee the harm, benefited, concealed it, or could have prevented it) | It is not part of **sentient scope**, and it does not permit blaming anyone for belonging to a group. |
-| Going along with a harm or failing to resist it | May support a finding of duty-based, aggravated, or collective-accountability character only when the link to that specific actor required by **Chapter Ten sections 6.1 and 6.3** is verified. |
-| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXI** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Chapter Fourteen section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
+| Going along with a harm or failing to resist it | May support a finding of duty-based, aggravated, or collective-accountability character only when the link to that specific actor required by **Subcore 10-B sections 6.1 and 6.3** is verified. |
+| A mistake made without knowledge, intent, recklessness, or negligence (an honest error) | Opens no actor-specific violation record. The harm is still recorded as an event and remedy is still owed. The root cause is analyzed under **Article XXI** (*Root Cause Analysis and Adaptive Response*), and where the conditions an institution or system gave made the error likely, the violation record opens on that institution or system as structural enablement. See **Subcore 10-B section 6.3** and [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect). |
 
 **Misaligned rewards:**
 
@@ -299,20 +341,32 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 | --- | --- |
 | Knowingly accepting or keeping a significant reward that works against the Constitution, without timely protected reporting (reporting that is shielded from retaliation) | Recorded under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), subject to [Article XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*). Only the verified constitutional loss it causes affects the slot. |
 
-**Misaligned-reward boundary.** This chapter only measures how a verified misaligned reward (a reward that works against the Constitution) affects the Contribution Axis or the Violation Axis. [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) sets out the reporting duty, the exclusions, the consequences of giving up the reward (forfeiture), the correction duties, and the routing rules.
+**Misaligned-reward boundary.** This file only measures how a verified misaligned reward (a reward that works against the Constitution) affects the Contribution Axis or the Violation Axis. [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) sets out the reporting duty, the exclusions, the consequences of giving up the reward (forfeiture), the correction duties, and the routing rules.
 
 ### 5. Route Descriptor Catalogs and Measurement Roles
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§4 Magnitude and Severity Input Dimensions](#4-magnitude-and-severity-input-dimensions).
+- Read with: [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) and [Subcore 10-C §4 Violation Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors).
+
+</details>
+
+<br>
 
 *In plain terms: the two catalogs below name the kinds of verified help (**section 5.1**) and harm (**section 5.2**) a Standing Record can carry. A descriptor says how the benefit or harm occurred; descriptors are stackable and subordinate to the slot.*
 
 **Descriptor rule.** The two catalogs below, [§5.1 Contribution Route Descriptor Catalog and Measurement Roles](#51-contribution-route-descriptor-catalog-and-measurement-roles) and [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles), are the official list of descriptors for both axes. A descriptor says **how** the verified benefit or harm happened. These rules apply:
 
-- Descriptors stack, and no descriptor excludes another: one Standing Record may carry several where the verified facts warrant.
-- They rank below the slot: the slot says how big the benefit or harm was, and descriptors add detail about how it happened but never replace it.
-- The listed descriptors are a base, not the full set; the catalog does not rule out other kinds of benefit or harm.
-- Implementations may use stable identifiers (fixed IDs of their own) mapped to the catalog, but must not create a conflicting taxonomy whose categories are exclusive, so that a Standing Record can carry only one.
-- Before the facts are verified, an alleged descriptor may support lawful evidence preservation, sorting the case, or temporary safeguards.
-- Only a verified descriptor may be recorded as a Question 2 output or affect standing.
+- **How descriptors work:**
+  - Descriptors stack, and no descriptor excludes another: one Standing Record may carry several where the verified facts warrant.
+  - They rank below the slot: the slot says how big the benefit or harm was, and descriptors add detail about how it happened but never replace it.
+  - The listed descriptors are a base, not the full set; the catalog does not rule out other kinds of benefit or harm.
+- **Identifiers and verification:**
+  - Implementations may use stable identifiers (fixed IDs of their own) mapped to the catalog, but must not create a conflicting taxonomy whose categories are exclusive, so that a Standing Record can carry only one.
+  - Before the facts are verified, an alleged descriptor may support lawful evidence preservation, sorting the case, or temporary safeguards.
+  - Only a verified descriptor may be recorded as a Question 2 output or affect standing.
 
 #### 5.1 Contribution Route Descriptor Catalog and Measurement Roles
 
@@ -322,7 +376,7 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 
 These are the benefit-route descriptors and what each one measures in Question 2 (how good was it?). They are sorted into five domains, and the Violation catalog in [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles) uses the same five domains in the same order. Their Question 3 role, safe delegation, is in [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
 
-**Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in Chapter Ten.
+**Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 The descriptors, one table for each of the five domains (*Bodily Safety, Relationships, Care, and Agency*, *Repair, Property, and Resources*, *Knowledge, Education, Records, and Discovery*, *Systems and Constitutional Operation*, and *Ecology and Diligence*), are in [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors).
 
@@ -330,11 +384,21 @@ The descriptors, one table for each of the five domains (*Bodily Safety, Relatio
 
 These are the harm-route descriptors and what each one measures in Question 2 (how bad was it?). They are sorted into the same five domains in the same order as [§5.1 Contribution Route Descriptor Catalog and Measurement Roles](#51-contribution-route-descriptor-catalog-and-measurement-roles). For Question 3, the integration and attachment rules are in [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization), and prevention and lock design are in [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement).
 
-**Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in Chapter Ten.
+**Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 The descriptors, one table for each of the same five domains, are in [Subcore 10-C §4 Violation Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors).
 
 ### 6. Slot Grammar and Shared Scaling
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§4 Magnitude and Severity Input Dimensions](#4-magnitude-and-severity-input-dimensions).
+- Read with: [§8 Unified Proportional LEQU Scale — Contribution and Violation Axes](#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+
+</details>
+
+<br>
 
 <a id="651-what-the-slot-grammar-does"></a>
 <a id="661-what-the-slot-grammar-does"></a>
@@ -397,11 +461,13 @@ The dimensions are not a checklist requiring every form of scale. Explain which 
 
 If a danger has not actually happened yet, record each of these separately:
 
-- how likely it is;
-- how long sentients would be exposed to it;
-- how far it could reach;
-- how uncertain the estimate is; and
-- the worst outcome that is still believable.
+- **Likelihood and exposure:**
+  - how likely it is;
+  - how long sentients would be exposed to it;
+  - how far it could reach;
+- **Uncertainty and worst case:**
+  - how uncertain the estimate is; and
+  - the worst outcome that is still believable.
 
 Do not count that danger as harm that has already happened (LEQU loss). It counts as **LEQU at risk**, as stated next.
 
@@ -429,6 +495,16 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
 
 ### 7. Constitutional Inputs to Axis Assignment
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-C §5 Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables).
+- Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (*Foundational Rights*).
+
+</details>
+
+<br>
+
 *In plain terms: before choosing a slot, identify the constitutional sources that say what baseline, benefit, duty, harm, or violation is being measured. Use the links below to apply those sources at their canonical homes; do not turn this routing step into another score or a substitute definition.*
 
 Before assigning a slot under **section 8**, the Standing Record must identify:
@@ -455,12 +531,15 @@ The Chapter Four Rights Floor applies in full, with every Article the verified f
 **Application limits.** This step only points to the right sources.
 
 - It does not:
-  - reopen Question 1;
-  - let in facts that haven't been verified;
-  - add a new measure or score;
-  - count one fact twice through different sources;
-  - merge the two axes; or
-  - make every listed source apply to every Standing Record.
+  - **No new facts or questions:**
+    - reopen Question 1;
+    - let in facts that haven't been verified;
+  - **No new scores or merging:**
+    - add a new measure or score;
+    - count one fact twice through different sources;
+    - merge the two axes; or
+  - **No blanket application:**
+    - make every listed source apply to every Standing Record.
 - Contribution and violation are still measured separately.
 - **Article XXIX** (*Justice After Verified Violation*) consequences stay outside Question 2.
 - Chapter Fourteen designation review stays separate from the impact slot assigned here.
@@ -473,6 +552,14 @@ The Chapter Four Rights Floor applies in full, with every Article the verified f
 > The scale uses a five-times progression anchored at `s` = 7 = one LEQU. For either axis, the minimum magnitude for slot `s` is `5^(s−7)` LEQU for slots 2 through 9; slot 1 begins at zero. Adopted implementation may publish the resulting numeric thresholds and calibration examples. Slot 1 includes a verified constitutional baseline on the Contribution Axis and verified loss below the first positive threshold on the Violation Axis; absence of a contribution or absence of a violation is not itself an `s` = 1 record.
 >
 > **Human-readable anchor.** Using an 80-year human lifespan as a calibration example, read the middle column upward as full-life-equivalent benefit, usable time, or rights-consistent resources and capacity added; read it downward as equivalent loss, deprivation, waste, or foreclosure. Resource quantity does not count by itself—the constitutional outcome it produces or prevents controls.
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§6 Slot Grammar and Shared Scaling](#6-slot-grammar-and-shared-scaling).
+- Read with: [§7 Constitutional Inputs to Axis Assignment](#7-constitutional-inputs-to-axis-assignment).
 
 </details>
 
@@ -530,24 +617,29 @@ flowchart TB
 
 Apply **Proportionality** to estimate integrated LEQU impact from depth, sentient scope, vulnerability, duration, durability or irreversibility, reach, and constitutional criticality. These dimensions shape the LEQU estimate; they are not independent slot bonuses.
 
-- Use **Table 2** after Question 1 confirms what happened, Question 2 measures the verified benefit or loss, **sections 3–5 and 6.2** are applied, and the constitutional sources required by **section 7** are identified.
-- Assign one slot from the integrated LEQU estimate.
-  - Explain how each material scaling dimension affected the estimate and why omitted dimensions did not control.
-  - Every assignment must satisfy:
-    - traceability;
-    - auditability;
-    - contestability; and
-    - the applicable Rights Floor.
-  - Contribution must also satisfy non-externalization and constitutional alignment.
-- Record conduct-character facts as separately traceable descriptors, and never as slot changes (the rule is in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded)).
-- Fully assess the verified consequences of the action or course of conduct through the material scaling dimensions, including:
-  - physical injury;
-  - psychological trauma;
-  - coercive effects;
-  - deprivation or danger to liberty;
-  - cumulative harm; and
-  - other constitutionally cognizable benefit or loss.
-- Do not infer conduct character from magnitude or substitute conduct character for verified magnitude.
+- **Order and slot:**
+  - Use **Table 2** after Question 1 confirms what happened, Question 2 measures the verified benefit or loss, **sections 3–5 and 6.2** are applied, and the constitutional sources required by **section 7** are identified.
+  - Assign one slot from the integrated LEQU estimate.
+    - Explain how each material scaling dimension affected the estimate and why omitted dimensions did not control.
+    - Every assignment must satisfy:
+      - traceability;
+      - auditability;
+      - contestability; and
+      - the applicable Rights Floor.
+    - Contribution must also satisfy non-externalization and constitutional alignment.
+- **Character and consequences:**
+  - Record conduct-character facts as separately traceable descriptors, and never as slot changes (the rule is in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded)).
+  - Fully assess the verified consequences of the action or course of conduct through the material scaling dimensions, including:
+    - **Bodily and mental:**
+      - physical injury;
+      - psychological trauma;
+    - **Coercion and liberty:**
+      - coercive effects;
+      - deprivation or danger to liberty;
+    - **Cumulative and other:**
+      - cumulative harm; and
+      - other constitutionally cognizable benefit or loss.
+  - Do not infer conduct character from magnitude or substitute conduct character for verified magnitude.
 
 **Table 2** lists the nine slots in order. Each row gives the slot number `s`, how much benefit added or loss imposed reaches that slot (with an 80-year human lifespan as the calibration example), and the slot's name on each axis. The same thresholds apply on both axes, but the two names stay separate: a Contribution Axis slot and a Violation Axis slot are different records and never offset.
 
@@ -566,7 +658,7 @@ Apply **Proportionality** to estimate integrated LEQU impact from depth, sentien
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation interop note</span></strong></summary>
 
-> This widget contains implementation-facing interoperability material. It supports the chapter's operative categories; it does not create a parallel category system.
+> This widget contains implementation-facing interoperability material. It supports this file's operative categories; it does not create a parallel category system.
 
 Machine-readable fields for slot display (`sub_tier`, `sub_tier_display`, and related display fields) are defined in [CH06_NINE_SLOT_STANDING_SCALE.md](implementation/CH06_NINE_SLOT_STANDING_SCALE.md) and [ch06_nine_slot_constants.json](implementation/ch06_nine_slot_constants.json). The implementation four-band map remains an interoperability aid and does not add a primary-band column to operative **Table 2**.
 
@@ -578,36 +670,66 @@ Adopted implementation may publish LEQU estimates and keyed display labels. Thos
 
 ### 9. Standard Contribution Measures
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§8 Unified Proportional LEQU Scale — Contribution and Violation Axes](#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+- Read with: [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties).
+
+</details>
+
+<br>
+
 *In plain terms: for tasks sentients do again and again, such as a litter pickup or a creek-restoration work unit, an adopter may publish a default Question 2 measurement so each verified instance does not need its own estimate. The default is a floor, not a cap: work that verifiably does more is measured on what it did, and work that falls short is measured on what was verified. Defaults are updated on a published schedule, can be contested, and never create a duty to do the task.*
 
-Adopted implementation may publish **standard contribution measures**: a default Question 2 estimate — LEQU, scope, and benefit-route descriptors — for verified performance of a defined recurring task at a defined scope, such as a litter pickup along a stated segment, a waterway-restoration work unit, a land-recovery plot, or a maintenance rotation. Standards make routine stewardship legible and worth repeating under [Chapter Two §3.2](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (*Recognition, Reinforcement, and Aspiration*) without a bespoke estimate for every instance. A standard is a measurement helper under **Chapter Ten section 6.5**, and:
+Adopted implementation may publish **standard contribution measures**: a default Question 2 estimate — LEQU, scope, and benefit-route descriptors — for verified performance of a defined recurring task at a defined scope, such as a litter pickup along a stated segment, a waterway-restoration work unit, a land-recovery plot, or a maintenance rotation. Standards make routine stewardship legible and worth repeating under [Chapter Two §3.2](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (*Recognition, Reinforcement, and Aspiration*) without a bespoke estimate for every instance. A standard is a measurement helper under **Subcore 10-B section 6.5**, and:
 
 - **How a standard applies**
-  - It applies only to work verified under Question 1 through **Chapter Ten section 7**; a standard never substitutes for verification that the task was done, to the stated scope, by the named subject.
+  - It applies only to work verified under Question 1 through **Subcore 10-B section 7**; a standard never substitutes for verification that the task was done, to the stated scope, by the named subject.
   - It is a **floor for standard performance, not a cap**:
     - Work whose verified impact exceeds the standard's assumed impact — a better method, a more durable result, less externalized burden, a wider or deeper benefit — is measured on its actual verified impact under **section 6.2**, so the incentive to do the task better than the standard stays alive.
     - Work that verifiably falls short of the standard's assumed scope or durability is measured on what was verified, not on the label.
 - **How a standard is revised**
   - It is **revisited on a published cadence and re-baselined as efficiency improves**, so the standard tracks what the task now costs and produces rather than freezing yesterday's effort as today's credit.
-  - A revision applies going forward, and records already opened keep their measurement basis under **Chapter Ten section 6.4** unless that basis was wrong when recorded.
+  - A revision applies going forward, and records already opened keep their measurement basis under **Subcore 10-B section 6.4** unless that basis was wrong when recorded.
   - A revision must be evidence-based, published, and contestable.
   - A revision may not be used to suppress recognition of a class of work, a community, or a group, or to ratchet a standard down faster than the verified efficiency gain it rests on ([Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)).
 - **Safeguards against misuse and over-reach**
-  - A standard creates no quota, no duty to perform, and no competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); **Chapter Fourteen section 4.2** *Silence is the default* controls, and a sentient who never performs a standard task has no record for that reason.
-  - The office that sets or revises a standard holds the direction-and-policy seat under **Chapter Ten section 7.1** *Separation of duties*; it is not the office that verifies performance against the standard, and neither is a party whose recognition the standard measures.
+  - A standard creates no quota, no duty to perform, and no competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); **Subcore 10-B section 4.2** *Silence is the default* controls, and a sentient who never performs a standard task has no record for that reason.
+  - The office that sets or revises a standard holds the direction-and-policy seat under **Subcore 10-B section 7.1** *Separation of duties*; it is not the office that verifies performance against the standard, and neither is a party whose recognition the standard measures.
 
 Standards may not override **section 8**, **Chapter Two**, or the **Chapter Four** Rights Floor. A reference method and a worked schedule live in [LEQU_CALIBRATION_REFERENCE.md](implementation/LEQU_CALIBRATION_REFERENCE.md) (*process support; cannot assign a live record*).
 
 ### 10. Measurement Illustrations
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§8 Unified Proportional LEQU Scale — Contribution and Violation Axes](#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+- Read with: [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
+
+</details>
+
+<br>
+
 *In plain terms: two worked examples, **vignettes 8 and 9**, measure a verified contribution and a verified violation. They live with the other worked examples and add no rule.*
 
-The worked examples are in the [Chapters Ten – Sixteen application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes), which illustrate this chapter and own no rule:
+The worked examples are in the [CJS-14.105 application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes), which illustrate this file and own no rule:
 
 - [Vignette 8: Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement): a verified contribution measured from Question 1's facts to the Question 2 outputs.
 - [Vignette 9: Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement): a verified violation measured the same way, with a linked contribution that does not offset it.
 
 ### 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§5 Route Descriptor Catalogs and Measurement Roles](#5-route-descriptor-catalogs-and-measurement-roles).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
 
 **Cross-question guide.** Some verified facts are used for two different questions.
 
@@ -622,7 +744,7 @@ Verified features, grouped by how Question 2 treats them:
 
 **Facts that also bear on a contribution:**
 
-| **Verified feature** | **Question 2 owner in this chapter** | **Question 3 integration owner** |
+| **Verified feature** | **Question 2 owner in this file** | **Question 3 integration owner** |
 | --- | --- | --- |
 | **Externalized harm / concealed burden** | [§4.2.1 How the Way a Benefit Was Produced Affects What Counts](#421-how-the-way-a-benefit-was-produced-affects-what-counts) | [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — may block or narrow clearance until remedied |
 | **System / structural enablement** | [§4.2.1 How the Way a Benefit Was Produced Affects What Counts](#421-how-the-way-a-benefit-was-produced-affects-what-counts); [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded) and **System Misconduct** in [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles) | [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — delegation safeguards or locks on authority in an institution |
@@ -633,7 +755,7 @@ Verified features, grouped by how Question 2 treats them:
 
 For every row in this table, the Question 2 default owner is [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded). A cell that says *Default owner* has no other Question 2 owner; a cell that adds one names it after the default.
 
-| **Verified feature** | **Question 2 owner in this chapter** | **Question 3 integration owner** |
+| **Verified feature** | **Question 2 owner in this file** | **Question 3 integration owner** |
 | --- | --- | --- |
 | **Obstruction of accountability** | Default owner, plus **Accountability Obstruction Misconduct** in [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles) | [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [§4.4 Special Violation Rules](core_12.000_violation_consequences.md#44-special-violation-rules) — gated-pathway-scoped locks; [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (*no special lock for this fact family*); Chapter Fourteen designation only via the Anti-Constitutional Misconduct Review gateway under [Subcore 10-F §4.4 Processing Order](subcore_10.060_standing_integration.md#44-processing-order) |
 | **Forum-integrity injury** | Default owner | [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) — forum-integrity standing-lock effects |
@@ -646,7 +768,7 @@ For every row in this table, the Question 2 default owner is [§4.2.2 How the Wa
 
 **Kinds of harm with their own violation descriptor:**
 
-| **Verified feature** | **Question 2 owner in this chapter** | **Question 3 integration owner** |
+| **Verified feature** | **Question 2 owner in this file** | **Question 3 integration owner** |
 | --- | --- | --- |
 | **Accessibility defeat / participation-barrier injury** | **Accessibility and Participation-Barrier Misconduct** in [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles) | [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — named participation- and accessibility-pathway blocks |
 | **Privacy / self-ownership injury** | **Privacy and Self-Ownership Misconduct** in [§5.2 Violation Route Descriptor Catalog and Measurement Roles](#52-violation-route-descriptor-catalog-and-measurement-roles) | [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — data-, likeness-, publication-, or internal-state gated pathway blocks |
