@@ -129,13 +129,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate effects on ecosystems and dependent sentients that are:
-    - direct;
-    - indirect;
-    - delayed;
-    - cumulative;
-    - cross-system; or
-    - recovery-capacity effects under [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
+    **Primary assessment:** Evaluate effects on ecosystems and dependent sentients across:
+    - **Reach:** direct effects, indirect effects, and effects that cross systems; and
+    - **Time and recovery:** delayed effects, cumulative effects, and recovery-capacity effects under [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
   - **Secondary measure:** co-measures that can defeat integrity claims even when local compliance appears satisfied:
     - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
     - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability);
