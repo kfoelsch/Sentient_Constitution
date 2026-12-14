@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:54:35+00:00",
+  "generated_at": "2026-12-14T14:14:09+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3101,15 +3101,15 @@
       ]
     },
     "corpus_systems/cs_00.305_registry_and_reading_rules.md": {
-      "total_lines": 232,
+      "total_lines": 230,
       "sections": [
-        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":232,"anchor":null},
-        {"header":"Systems Identifier and Article-Reference Rules","level":2,"line_start":62,"line_end":96,"anchor":null},
-        {"header":"Systems Registry (Stable Section Families)","level":2,"line_start":97,"line_end":116,"anchor":null},
-        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":117,"line_end":232,"anchor":null},
-        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":154,"line_end":184,"anchor":null},
-        {"header":"Systems Overlap Discipline","level":3,"line_start":185,"line_end":208,"anchor":null},
-        {"header":"Systems Read-with Pointers","level":3,"line_start":209,"line_end":232,"anchor":null}
+        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":230,"anchor":null},
+        {"header":"Systems Identifier and Article-Reference Rules","level":2,"line_start":60,"line_end":94,"anchor":null},
+        {"header":"Systems Registry (Stable Section Families)","level":2,"line_start":95,"line_end":114,"anchor":null},
+        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":115,"line_end":230,"anchor":null},
+        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":152,"line_end":182,"anchor":null},
+        {"header":"Systems Overlap Discipline","level":3,"line_start":183,"line_end":206,"anchor":null},
+        {"header":"Systems Read-with Pointers","level":3,"line_start":207,"line_end":230,"anchor":null}
       ]
     },
     "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md": {
@@ -3328,14 +3328,14 @@
       ]
     },
     "corpus_institutions/ci_00.205_registry_and_reading_rules.md": {
-      "total_lines": 171,
+      "total_lines": 169,
       "sections": [
-        {"header":"CI-0.205: Institutions Registry and Identifier Rules","level":1,"line_start":1,"line_end":171,"anchor":null},
-        {"header":"Institutions Identifier and Article-Reference Rules","level":2,"line_start":49,"line_end":69,"anchor":null},
-        {"header":"Institutions Registry (Stable Section Families)","level":2,"line_start":70,"line_end":92,"anchor":null},
-        {"header":"Institutions Domain Routing (Integrator Annex)","level":2,"line_start":93,"line_end":171,"anchor":null},
-        {"header":"Institutions Overlap Discipline","level":3,"line_start":119,"line_end":147,"anchor":null},
-        {"header":"Institutions Read-with Pointers","level":3,"line_start":148,"line_end":171,"anchor":null}
+        {"header":"CI-0.205: Institutions Registry and Identifier Rules","level":1,"line_start":1,"line_end":169,"anchor":null},
+        {"header":"Institutions Identifier and Article-Reference Rules","level":2,"line_start":47,"line_end":67,"anchor":null},
+        {"header":"Institutions Registry (Stable Section Families)","level":2,"line_start":68,"line_end":90,"anchor":null},
+        {"header":"Institutions Domain Routing (Integrator Annex)","level":2,"line_start":91,"line_end":169,"anchor":null},
+        {"header":"Institutions Overlap Discipline","level":3,"line_start":117,"line_end":145,"anchor":null},
+        {"header":"Institutions Read-with Pointers","level":3,"line_start":146,"line_end":169,"anchor":null}
       ]
     },
     "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md": {
@@ -3617,16 +3617,16 @@
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
-      "total_lines": 209,
+      "total_lines": 207,
       "sections": [
-        {"header":"CF-0.405: Forums Registry and Identifier Rules","level":1,"line_start":1,"line_end":209,"anchor":null},
-        {"header":"CF-0.405 §1 Purpose, Role, and Scope","level":2,"line_start":52,"line_end":57,"anchor":null},
-        {"header":"CF-0.405 §2 Why the Forum Registry Exists","level":2,"line_start":58,"line_end":72,"anchor":null},
-        {"header":"Forums Identifier and Article-Reference Rules","level":2,"line_start":73,"line_end":94,"anchor":null},
-        {"header":"Forums Registry (Stable Section Families)","level":2,"line_start":95,"line_end":134,"anchor":null},
-        {"header":"Forums Domain Routing (Integrator Annex)","level":2,"line_start":135,"line_end":209,"anchor":null},
-        {"header":"Forums Overlap Discipline","level":3,"line_start":162,"line_end":185,"anchor":null},
-        {"header":"Forums Read-with Pointers","level":3,"line_start":186,"line_end":209,"anchor":null}
+        {"header":"CF-0.405: Forums Registry and Identifier Rules","level":1,"line_start":1,"line_end":207,"anchor":null},
+        {"header":"CF-0.405 §1 Purpose, Role, and Scope","level":2,"line_start":50,"line_end":55,"anchor":null},
+        {"header":"CF-0.405 §2 Why the Forum Registry Exists","level":2,"line_start":56,"line_end":70,"anchor":null},
+        {"header":"Forums Identifier and Article-Reference Rules","level":2,"line_start":71,"line_end":92,"anchor":null},
+        {"header":"Forums Registry (Stable Section Families)","level":2,"line_start":93,"line_end":132,"anchor":null},
+        {"header":"Forums Domain Routing (Integrator Annex)","level":2,"line_start":133,"line_end":207,"anchor":null},
+        {"header":"Forums Overlap Discipline","level":3,"line_start":160,"line_end":183,"anchor":null},
+        {"header":"Forums Read-with Pointers","level":3,"line_start":184,"line_end":207,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.410_scope_authority_boundary_rules.md": {
