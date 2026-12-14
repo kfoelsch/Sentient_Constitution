@@ -692,18 +692,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: whether sentients — and the systems they rely on — stay genuinely healthy and functioning, not just looking good on paper.*
 
 - **What it is**
-  - **In scope:** The condition in which sentients and the systems they depend on maintain the functional, environmental, and relational integrity required to support:
-    - continued existence;
-    - stable operation across physical, cognitive, emotional, social, and environmental domains — including:
-      - cognitive, emotional, and relational integrity under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
-      - freedom from patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions;
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation;
-    - sustained viability of supporting systems and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships.
-  - It includes conditions that materially affect these states:
-    - directly or indirectly;
-    - through system interactions;
-    - through dependencies; or
-    - through environments.
+  - **In scope:**
+    - **Covers:** the condition in which sentients and the systems they depend on maintain the functional, environmental, and relational integrity required to support:
+      - continued existence;
+      - stable operation across physical, cognitive, emotional, social, and environmental domains, including:
+        - cognitive, emotional, and relational integrity under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+        - freedom from patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions;
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation;
+      - sustained viability of supporting systems and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
+      - conditions that materially affect these states, directly or indirectly, through system interactions, dependencies, or environments.
   - **Out of scope:** ordinary mood, satisfaction, or engagement talk with no material continuity stake for sentients or the systems they depend on.
 <a id="wellbeing-measurements"></a>
 <a id="wellbeing-a"></a>
@@ -776,18 +773,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the living-system conditions sentients need to survive and stay well — climate, ecosystems, clean air and water, soil, habitat, and Earth's ability to regenerate.*
 
 - **What it is**
-  - **In scope:** The biophysical and living-system conditions on which sentient survival and [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) depend, including:
-    - stable climate;
-    - functioning ecosystems;
-    - clean air and water;
-    - healthy soil;
-    - biodiversity-supporting habitats; and
-    - the Earth's regenerative capacity.
-  - Protected under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and evaluated systemically with:
-    - [Harm](subcore_03.070_band_accountability_3.md#harm);
-    - [Risk](subcore_03.075_band_continuity_2.md#risk);
-    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk); and
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+  - **In scope:**
+    - **Covers:** the biophysical and living-system conditions on which sentient survival and [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) depend, including:
+      - stable climate;
+      - functioning ecosystems;
+      - clean air and water;
+      - healthy soil;
+      - biodiversity-supporting habitats; and
+      - the Earth's regenerative capacity.
+    - **Rule:** these conditions are protected under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and evaluated systemically with:
+      - [Harm](subcore_03.070_band_accountability_3.md#harm);
+      - [Risk](subcore_03.075_band_continuity_2.md#risk);
+      - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk); and
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
   - **Out of scope:** local amenity preferences unrelated to biophysical survival conditions.
 <a id="environmental-preconditions-constitutional-a"></a>
 - **How to measure and assess**
@@ -838,15 +836,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: whether a decision or change can still be rolled back, contained, or restored in time when things go wrong.*
 
 - **What it is**
-  - **In scope:** The capacity to roll back, bound, contain, or restore states and commitments within feasible limits. How much reversibility is required scales with:
-    - the risk of [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm);
-    - the depth of [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact).
-  - Applies across dimensions where relevant and consistent with [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), including:
-    - technical;
-    - organizational;
-    - social; and
-    - ecological.
+  - **In scope:**
+    - **Covers:** the capacity to roll back, bound, contain, or restore states and commitments within feasible limits.
+    - **Rule:** how much reversibility is required scales with:
+      - the risk of [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm);
+      - the depth of [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact).
+      This applies across relevant dimensions, consistent with [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint):
+      - technical;
+      - organizational;
+      - social; and
+      - ecological.
   - **Out of scope:** ordinary temporary changes that remain readily undoable with no material [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Material Impact](subcore_03.085_band_oversight.md#material-impact) stake.
 <a id="reversibility-constitutional-a"></a>
 - **How to measure and assess**
@@ -908,17 +908,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a system's ability to detect trouble, limit the damage, and restore normal constitutional operation after a fault — without hiding evidence, expanding its own authority, or quietly narrowing rights.*
 
 - **What it is**
-  - **In scope:** A property of constitutional compliance under disturbance — a system's capacity to detect, contain, and restore constitutional operation after:
-    - disturbance;
-    - fault;
-    - degradation; or
-    - constraint violation.
-  - Includes:
-    - early detection of fault or degradation;
-    - bounded containment of blast radius;
-    - intended and disclosed degradation paths;
-    - safe-failure preference under uncertainty; and
-    - proportionate restoration that preserves the Chapter Four Rights Floor.
+  - **In scope:**
+    - **Covers:** a property of constitutional compliance under disturbance — a system's capacity to detect, contain, and restore constitutional operation after:
+      - disturbance;
+      - fault;
+      - degradation; or
+      - constraint violation.
+      It includes:
+      - early detection of fault or degradation;
+      - bounded containment of blast radius;
+      - intended and disclosed degradation paths;
+      - safe-failure preference under uncertainty; and
+      - proportionate restoration that preserves the Chapter Four Rights Floor.
   - **Depends on** these constitutive bounds — recovery outside them is not Self-Healing within the meaning of this Constitution:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
@@ -981,10 +982,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a breakdown in one system that spreads through the systems it is connected to, ending up bigger than where it started.*
 
 - **What it is**
-  - **In scope:** A failure that amplifies impact beyond the originating system by propagating across [Dependency](subcore_03.075_band_continuity_3.md#dependency)-linked:
-    - systems;
-    - components; or
-    - institutions.
+  - **In scope:**
+    - **Covers:** a failure that amplifies impact beyond the originating system by propagating across [Dependency](subcore_03.075_band_continuity_3.md#dependency)-linked:
+      - systems;
+      - components; or
+      - institutions.
   - **Out of scope:** an isolated fault that is:
     - contained to one system;
     - without dependency-linked spread; and
@@ -1039,11 +1041,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: risk so large it could destroy civilization-scale or survival-critical layers — not ordinary local accidents.*
 
 - **What it is**
-  - **In scope:** Risk of large-scale, civilization-relevant, or survival-critical harm, including:
-    - irreversible loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) at a scale that threatens survival-critical layers (the loss of any natural ecosystem's recovery capacity, at any scale, is a separate highest-scrutiny trigger under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*));
-    - collapse of critical layers supporting sentient life;
-    - failures of coordination around [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
-    - rare paths that are unlikely to occur, but would cause catastrophic harm if they did.
+  - **In scope:**
+    - **Covers:** risk of large-scale, civilization-relevant, or survival-critical harm, including:
+      - irreversible loss of [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) at a scale that threatens survival-critical layers (the loss of any natural ecosystem's recovery capacity, at any scale, is a separate highest-scrutiny trigger under [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*));
+      - collapse of critical layers supporting sentient life;
+      - failures of coordination around [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
+      - rare paths that are unlikely to occur, but would cause catastrophic harm if they did.
   - **Out of scope:** harm that does not threaten civilization-scale or survival-critical layers, including:
     - ordinary localized harm;
     - reversible operational incidents; and
