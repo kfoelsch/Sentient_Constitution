@@ -85,7 +85,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Done |  |
 | 49 | 10-F | [subcore_10.060_standing_integration.md](../../subcore_10.060_standing_integration.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
-| 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Not checked |  |
+| 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Done |  |
 | 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Not checked |  |
 | 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Not checked |  |
 | 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Not checked |  |
