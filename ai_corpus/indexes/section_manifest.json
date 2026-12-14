@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:44:40+00:00",
+  "generated_at": "2026-12-14T15:47:58+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3638,16 +3638,16 @@
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
-      "total_lines": 207,
+      "total_lines": 206,
       "sections": [
-        {"header":"CF-0.405: Forums Registry and Identifier Rules","level":1,"line_start":1,"line_end":207,"anchor":null},
-        {"header":"CF-0.405 §1 Purpose, Role, and Scope","level":2,"line_start":50,"line_end":55,"anchor":null},
-        {"header":"CF-0.405 §2 Why the Forum Registry Exists","level":2,"line_start":56,"line_end":70,"anchor":null},
-        {"header":"Forums Identifier and Article-Reference Rules","level":2,"line_start":71,"line_end":92,"anchor":null},
-        {"header":"Forums Registry (Stable Section Families)","level":2,"line_start":93,"line_end":132,"anchor":null},
-        {"header":"Forums Domain Routing (Integrator Annex)","level":2,"line_start":133,"line_end":207,"anchor":null},
-        {"header":"Forums Overlap Discipline","level":3,"line_start":160,"line_end":183,"anchor":null},
-        {"header":"Forums Read-with Pointers","level":3,"line_start":184,"line_end":207,"anchor":null}
+        {"header":"CF-0.405: Forums Registry and Identifier Rules","level":1,"line_start":1,"line_end":206,"anchor":null},
+        {"header":"CF-0.405 §1 Purpose, Role, and Scope","level":2,"line_start":49,"line_end":54,"anchor":null},
+        {"header":"CF-0.405 §2 Why the Forum Registry Exists","level":2,"line_start":55,"line_end":69,"anchor":null},
+        {"header":"Forums Identifier and Article-Reference Rules","level":2,"line_start":70,"line_end":91,"anchor":null},
+        {"header":"Forums Registry (Stable Section Families)","level":2,"line_start":92,"line_end":131,"anchor":null},
+        {"header":"Forums Domain Routing (Integrator Annex)","level":2,"line_start":132,"line_end":206,"anchor":null},
+        {"header":"Forums Overlap Discipline","level":3,"line_start":159,"line_end":182,"anchor":null},
+        {"header":"Forums Read-with Pointers","level":3,"line_start":183,"line_end":206,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.410_scope_authority_boundary_rules.md": {

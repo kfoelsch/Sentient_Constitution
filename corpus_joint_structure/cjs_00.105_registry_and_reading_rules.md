@@ -128,7 +128,7 @@ Use the [non-binding support index: topic router reader index](../doc_architectu
 
 <a id="cjs-01-topic-router-stable-ids"></a>
 
-When implementation text intersects other implementation layers, apply the default reading stack in [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (*Combined Satisfaction of Jointly Applicable Incorporated Obligations*). Within that stack, read only what **CJS-0.105 §1** (*Topic router (stable IDs)*) routes for the topic.
+When implementation text intersects other implementation layers, apply the default reading stack in [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (*Combined Satisfaction of Jointly Applicable Incorporated Obligations*). Within that stack, read only what **CJS-0.105 §1** (*Cross-File Routing*) routes for the topic.
 
 Router rows are **indicative**, not exhaustive: if a matter triggers multiple rows, apply **all** triggered rows whose scope is materially true.
 

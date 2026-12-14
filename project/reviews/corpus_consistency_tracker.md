@@ -81,8 +81,8 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
 | 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Done | Migration candidates: §6 seat catalog (Subcore 6-A §1.3 says the seat types are fixed here), §7 issuer of last resort and joint practice, §9 private Primary Role registers |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
-| 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Not checked |  |
-| 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Not checked |  |
+| 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Done |  |
+| 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Done |  |
 | 66 | [cf_16.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Not checked |  |
 | 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Not checked |  |
 | 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Not checked |  |
