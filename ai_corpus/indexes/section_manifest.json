@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T04:23:46+00:00",
+  "generated_at": "2026-12-14T04:26:56+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2019,18 +2019,18 @@
       ]
     },
     "subcore_08.030_certification_seats_forum_roles_sequence.md": {
-      "total_lines": 171,
+      "total_lines": 243,
       "sections": [
-        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":171,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":45,"anchor":null},
-        {"header":"3. Four Seats in a Certification","level":3,"line_start":46,"line_end":81,"anchor":"#3-four-seats-in-a-certification"},
-        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":82,"line_end":142,"anchor":"#4-component-roles-of-the-forum-families"},
-        {"header":"4.1 Technical Forums","level":4,"line_start":90,"line_end":104,"anchor":"#41-technical-forums"},
-        {"header":"4.2 Sentient Forums","level":4,"line_start":105,"line_end":116,"anchor":"#42-sentient-forums"},
-        {"header":"4.3 Institutional Forums","level":4,"line_start":117,"line_end":133,"anchor":"#43-institutional-forums"},
-        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":134,"line_end":142,"anchor":"#44-constitutional-and-other-regular-forum-families"},
-        {"header":"5. Default Sequence","level":3,"line_start":143,"line_end":171,"anchor":"#5-default-sequence"}
+        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":243,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
+        {"header":"3. Four Seats in a Certification","level":3,"line_start":66,"line_end":113,"anchor":"#3-four-seats-in-a-certification"},
+        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":114,"line_end":201,"anchor":"#4-component-roles-of-the-forum-families"},
+        {"header":"4.1 Technical Forums","level":4,"line_start":132,"line_end":148,"anchor":"#41-technical-forums"},
+        {"header":"4.2 Sentient Forums","level":4,"line_start":149,"line_end":167,"anchor":"#42-sentient-forums"},
+        {"header":"4.3 Institutional Forums","level":4,"line_start":168,"line_end":192,"anchor":"#43-institutional-forums"},
+        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":193,"line_end":201,"anchor":"#44-constitutional-and-other-regular-forum-families"},
+        {"header":"5. Default Sequence","level":3,"line_start":202,"line_end":243,"anchor":"#5-default-sequence"}
       ]
     },
     "subcore_08.040_system_alignment_certification_forum_process_outcomes.md": {
