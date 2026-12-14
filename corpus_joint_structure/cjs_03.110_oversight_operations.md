@@ -15,7 +15,7 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with: [CJS-3.105 §1](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) (*Library: Constitutional Compass and Cluster Map*) constitutional compass.
 </details>
@@ -53,22 +53,25 @@ This family operationalizes the **Oversight** leg of the [Constitutional Tetrad]
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
-  - **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
-- Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
-- Read with: **CJS-3.125 §12 — Burden of Justification and Constraint**
-- Read with: **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
-- Read with: **CJS-3.125 §13 — Procedural Integrity and Adjudication**
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - **Constitution:**
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
+    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
+  - **Oversight and audit:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+    - **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
+  - **Participation and accountability:**
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
+    - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
+    - **CJS-3.125 §12 — Burden of Justification and Constraint**
+  - **Accountability and integrative:**
+    - **CJS-3.125 §13 — Procedural Integrity and Adjudication**
+    - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -257,19 +260,25 @@ Transparency, audit, and verification-integrity duties
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: this section's local auditability and reconstructability OP terms (**annex** to the **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)**).
-- Read with: **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
-- Read with: **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** — what / why / how / when; this section is the machine-facing annex only
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
-- Read with: **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
-- Read with: **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
-- Read with: **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
-- Read with: **Article VII-B** (*Self-Ownership of Mind*)
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
-- Read with: [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
-- Topic routing (mandatory read-with): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+- Read with:
+  - **Constitution:**
+    - **Article VII-B** (*Self-Ownership of Mind*)
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
+    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
+    - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
+  - **Oversight and audit:**
+    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
+    - **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** — what / why / how / when; this section is the machine-facing annex only
+  - **Participation:**
+    - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -385,24 +394,28 @@ Operational transparency and structured logging requirements
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
-  - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and
-  - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*).
-- Read with: **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) (*audit process home* — what / why / how / when in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); this cluster is the access-level and output-disclosure annex)
-- Read with: **CJS-3.110 §4 — Transparency Levels and Audit Access**
-- Read with: **CJS-3.110 §5 — Oversight: independent verification and claim-integrity terms**
-- Read with: **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
-- Read with: **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
-- Read with: [CF-16.450](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*) through [CF-16.460](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication) (*Emergency adjudication*) — forum continuity, fallback operation, and emergency adjudication.
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*)
-- Read with: **Article VII-B** (*Self-Ownership of Mind*)
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
-  - **Type O**, **Type G**, and access-posture bands;
-  - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.070_data_types.md#82-transparency-levels-and-audit-access); and
-  - [Subcore 4-A §10](../subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems).
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - **Constitution:**
+    - **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
+    - **Article VII-B** (*Self-Ownership of Mind*)
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*)
+    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, for:
+      - **Type O**, **Type G**, and access-posture bands;
+      - [Subcore 4-A §8.2 Transparency levels and audit access](../subcore_04.070_data_types.md#82-transparency-levels-and-audit-access); and
+      - [Subcore 4-A §10](../subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems).
+  - **Oversight:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) (*audit process home* — what / why / how / when in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); this cluster is the access-level and output-disclosure annex)
+    - **CJS-3.110 §4 — Transparency Levels and Audit Access**
+  - **Oversight and continuity:**
+    - **CJS-3.110 §5 — Oversight: independent verification and claim-integrity terms**
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*).
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
+  - **Other corpora:**
+    - [CF-16.450](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-forum-continuity) (*Forum continuity*) through [CF-16.460](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication) (*Emergency adjudication*) — forum continuity, fallback operation, and emergency adjudication.
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -605,13 +618,18 @@ Restriction scope and justification discipline
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
-- Read with: **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor, where material claims shape rights-relevant decisions
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Read with:
+  - **Constitution:**
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor, where material claims shape rights-relevant decisions
+    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
+  - **Joint Structure:**
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
+    - **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -759,20 +777,24 @@ Structured review and incentive-integrity minimum
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
-- Read with: Core definitions for auditability, verifiability, reversibility, dependency, cascading failure, adversarial conditions, and trustworthiness.
-- Constitutional frame: **Oversight** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Cross-leg note: integrative with **Accountability** where contest, correction, and assurance routing are implicated.
-- Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational resilience or protocol continuity.
-- Chapter Two basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (primary owner): **CJS-R19** (*integrity assurance and resilience operations*) in
-  - **CJS-0.105 §1** (*Topic router*). Mandatory read-with:
-  - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*),
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*),
-  - **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*),
-  - **CI-4.205** (*Transparency, Participation, and Accessible Challenge and Service Pathways*),
-  - **CI-16.210** (*Cross-Institution Coordination and Escalation*),
-  - **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+- Read with:
+  - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
+  - Core definitions for auditability, verifiability, reversibility, dependency, cascading failure, adversarial conditions, and trustworthiness.
+  - Topic routing (primary owner): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Topic router*). Mandatory read-with:
+    - **Joint Structure:**
+      - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*);
+      - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*);
+    - **Institutions:**
+      - **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*);
+      - **CI-4.205** (*Transparency, Participation, and Accessible Challenge and Service Pathways*);
+      - **CI-16.210** (*Cross-Institution Coordination and Escalation*);
+    - **Forum:**
+      - **CF-16.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Cross-leg note: integrative with **Accountability** where contest, correction, and assurance routing are implicated.
+  - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational resilience or protocol continuity.
+  - Chapter Two basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
