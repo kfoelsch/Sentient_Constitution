@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1659
+# Archived doc_architecture move history: moves 1527–1660
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -328,3 +328,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and fifty-eighth move (CJS-3.115 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.115](../corpus_joint_structure/cjs_03.115_audit_process.md) (*Audit Process Home*) was compared with Chapters Eight and Seventeen, the audit Articles, Subcores 4-A and 8-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: two long lists grouped, the Trace block regrouped, and one missing space restored.
 
 **One thousand six hundred and fifty-ninth move (CJS-3.120 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.120](../corpus_joint_structure/cjs_03.120_participation_operations.md) (*Participation Leg Operations*) was compared with Chapters Two and Twenty-Four, Articles III-F, X-B, XIV, XVII-C, and XVIII-A, Subcores 3 and 8-B, and the other corpora. No change of meaning and nothing to migrate to the subcore: the product health and ratings entries hold the working terms that Article III-F assigns to this corpus. Cleanup, 36 items: three Trace blocks regrouped; a stale "Chapter Four incentive-alignment constraints" pointer now names Chapter Two §19 Incentive Alignment and System Capture; one missing space restored; and 31 "Primary failure" lines across the corpora that lacked their verb now read "fails if".
+
+**One thousand six hundred and sixtieth move (Subcore 3-L3 Ecological Integrity failure grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing primary failure indicators as harm and degradation, misleading assurance, and irreplaceable loss. The focused long-list count fell from 70 to 69; 25 inline-list flags remain. No failure condition or scope changed.
