@@ -29,7 +29,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
+- Upstream: [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream:
   - [CJS-0.105 §1: Cross-File Routing](#cjs-0105-1-cross-file-routing);
   - [CJS-0.105 §2: Joint Structure Registry](#cjs-0105-2-joint-structure-registry);
@@ -81,16 +81,18 @@ Scope, boundary, and the shared implementation-corpus contract live in **CJS-0.1
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) combined satisfaction and default reading stack;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream: [CJS-0.105 §1 topic-router stable IDs](#cjs-01-topic-router-stable-ids).
 - Read with:
-  - **CJS-0.105 §1** (*Cross-File Routing*);
-  - **CJS-24.110** (*Specific joint interlocks and shared abstractions*);
-  - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - [CJS-0.105 §2](#cjs-0105-2-joint-structure-registry) (*Joint Structure Registry*);
-  - [CJS-0.105 §3](#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes) (*Stable Identifiers, Edition Alignment, and Drafting Notes*);
-  - [CJS-24.105 §8](cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*).
+  - **Routing and interlocks:**
+    - **CJS-0.105 §1** (*Cross-File Routing*);
+    - **CJS-24.110** (*Specific joint interlocks and shared abstractions*);
+    - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
+  - **Registry and contracts:**
+    - [CJS-0.105 §2](#cjs-0105-2-joint-structure-registry) (*Joint Structure Registry*);
+    - [CJS-0.105 §3](#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes) (*Stable Identifiers, Edition Alignment, and Drafting Notes*);
+    - [CJS-24.105 §8](cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*).
 </details>
 
 <br>
@@ -166,7 +168,7 @@ Joint abstractions and constitutional non-redefinition discipline: [CJS-0.110 §
 | **CJS-R21** | Capacity-failure routing | [**CF-16.415**](../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | [**CF-16.445**](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md); [**CI-19.210**](../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md); `core_16.000_forum.md` **Chapter Sixteen §6** capacity-failure routing; [Chapter Twelve §3.4](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (*Remedy Parity and Lock Preconditions*) |
 | **CJS-R22** | Standing-Record custody, opening authority, and separation of duties | [**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) (*CI-6.205 §2 published lane map; CI-6.205 §6 System Charter or Institutional Charter field — Standing-Record custody*) | [**Subcore 6-A**](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) (*Constitutional Lanes — lanes and separation of duties*); [**CF-16.435**](../corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md) (*CF-16.435 §7 / CF-16.435 §9 independent verifying authority when the operator is the subject*); **CS-20.305 — Critical system stewardship** (*§10 logging is not record entry*); `subcore_10.020_standing_assessment.md` **Subcore 10-B §7** (*Record Custody and Opening Authority*); `subcore_03.075_band_continuity.md` **Chapter Three** (*System Charter or Institutional Charter*) |
 | **CJS-R23** | Seat types, local role maps, and wrong-seat routing | [**CI-20.205**](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) (*CI-20.205 §6 seat catalog — the nine seat types, their operational boundaries, and the wrong-seat rule; CI-20.205 §5 role maps instantiate them*) | **CJS-3.105 §0** (*Cross-band: Role-definition preface*); [**Subcore 6-A**](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) (*Constitutional Lanes*); [**CI-6.205**](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) (*CI-6.205 §2 lane map places the seats; CI-6.205 §3 delegation keeps the boundary*); **CS-20.305 — Critical system stewardship** (*§10 the "who authorized" element names the seat*); [Chapter Six §3](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (*Four-Seat Constitutional Requirement*); [Chapter Twenty §7](../core_20.000_governance.md#7-authorized-roles-competency-development-and-contribution) (*Authorized Roles, Competency Development, and Contribution*) |
-| **CJS-R24** | Materiality tiers, tier windows, intake targets, and outer bounds | [**CF-16.445**](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) (*CF-16.445 §5.1 stage targets and outer bounds — the figures for each tier*) | `core_17.000_forum_families_escalation_timeliness_support.md` **Chapter Seventeen §5** (*the tiers, the prompt-review rule, and the anti-delay discipline — the one owner of tiers, classes as tiers, and windows*); `subcore_08.060_system_alignment_certification_records_recertification.md` **Chapter Ten §4.3.4** (*tier windows in a certification pass*); [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md) (*the class alphabet the tiers mirror*); `subcore_03.075_band_continuity.md` **Chapter Three** (*Materiality Tier*, *Intake Target*, *Tier Window*) |
+| **CJS-R24** | Materiality tiers, tier windows, intake targets, and outer bounds | [**CF-16.445**](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) (*CF-16.445 §5.1 stage targets and outer bounds — the figures for each tier*) | `core_17.000_forum_families_escalation_timeliness_support.md` **Chapter Seventeen §5** (*the tiers, the prompt-review rule, and the anti-delay discipline — the one owner of tiers, classes as tiers, and windows*); [**Subcore 8-F §4.3.4 Tier Windows**](../subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (*tier windows in a certification pass*); [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md) (*the class alphabet the tiers mirror*); `subcore_03.075_band_continuity.md` **Chapter Three** (*Materiality Tier*, *Intake Target*, *Tier Window*) |
 
 </details>
 
@@ -180,18 +182,20 @@ Joint abstractions and constitutional non-redefinition discipline: [CJS-0.110 §
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with:
-  - **CJS-0.105** (*Registry and reading rules*);
-  - **CJS-0.105 §2** (*Joint Structure Registry*);
-  - References:
-    - **CJS-0.110** (*Scope, purpose, and boundary interface*),
-    - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*),
-    - **CJS-3.140** (*oDef Parse Mechanics*), and
-    - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
-  - **CJS-24.110** (*Specific joint interlocks and shared abstractions*);
-  - [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+  - **Registry:**
+    - **CJS-0.105** (*Registry and reading rules*);
+    - **CJS-0.105 §2** (*Joint Structure Registry*);
+  - **Other CJS files:**
+    - References:
+      - **CJS-0.110** (*Scope, purpose, and boundary interface*),
+      - **CJS-24.105** (*Drafting contracts and owner-to-CJS seam*),
+      - **CJS-3.140** (*oDef Parse Mechanics*), and
+      - **CJS-6.105** (*Support roles, hosting independence, and classification alignment*);
+    - **CJS-24.110** (*Specific joint interlocks and shared abstractions*);
+    - [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 </details>
 
 <details>
@@ -228,14 +232,16 @@ For sequential reading, follow the previous and next links from the [Joint Struc
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with:
-  - **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*);
-  - [CJS-0.105 §1](#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
-  - **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
-  - [CJS-24.105 §8.1](cjs_24.105_drafting_contracts.md#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
-  - **CJS-24.110** (*Specific joint interlocks and shared abstractions*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+  - **Identifiers and routing:**
+    - **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*);
+    - [CJS-0.105 §1](#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
+  - **Seams and interlocks:**
+    - **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
+    - [CJS-24.105 §8.1](cjs_24.105_drafting_contracts.md#cjs-24105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
+    - **CJS-24.110** (*Specific joint interlocks and shared abstractions*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 </details>
 
 <details>
@@ -279,7 +285,7 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5)(*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) tier scale; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
+- Upstream: [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) tier scale; [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Read with:
   - **CJS-0.105 §4** (*Time-Window Names*);
   - [CJS-0.105 §2](#cjs-0105-2-joint-structure-registry) (*Joint Structure Registry*);
@@ -319,11 +325,13 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 
 **Five usage rules**
 
-- **Clock is not a name:** It describes how a window runs (when it starts, keeps running, or stalls) and appears in plain idiom such as "the applicable clock".
-- **Cadence is not a length:** *Review cadence* is the name of the [Chapter Seventeen rule](../core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) that sets the intervals below. It is not itself an interval.
-- **Promptly is not a length:** Where owner text says "promptly" and names no window, it states a duty of diligence. It implies no tier, setting, or window, and it does not excuse delay. Where the duty is review of a measure in force, intake, or notice, the owner text names the window instead (see *Windows with no length* below). Record duties that ask for an Act Record "at the time of the act" follow [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action), which is a design default for records and not a length.
-- **Declaration window means the NU-1 incident declaration only:** The enforceability declaration under [Article XXXIII-A](../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) is not a declaration window. It is bounded directly by the outer bound of a Tier, as [CI-4.275 §4.4](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-44-enforcement-readiness-declarations) (*Enforcement-readiness declarations*) states.
-- **Response window means the Chartered Party's window to answer:** It answers a request, a notice, a failed finding, or a classification challenge, and it takes the length of the matching tier's intake target. It is never the time for reviewing a hold or an order. The time to begin that review is the **prompt-review window**, and the time to finish a matter is the matching **tier window**.
+- **Words that are not lengths:**
+  - **Clock is not a name:** It describes how a window runs (when it starts, keeps running, or stalls) and appears in plain idiom such as "the applicable clock".
+  - **Cadence is not a length:** *Review cadence* is the name of the [Chapter Seventeen rule](../core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) that sets the intervals below. It is not itself an interval.
+  - **Promptly is not a length:** Where owner text says "promptly" and names no window, it states a duty of diligence. It implies no tier, setting, or window, and it does not excuse delay. Where the duty is review of a measure in force, intake, or notice, the owner text names the window instead (see *Windows with no length* below). Record duties that ask for an Act Record "at the time of the act" follow [Chapter Two §15.4 Document at Action](../core_02.040_stewardship_capacity_principles.md#154-document-at-action), which is a design default for records and not a length.
+- **Named windows:**
+  - **Declaration window means the NU-1 incident declaration only:** The enforceability declaration under [Article XXXIII-A](../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) is not a declaration window. It is bounded directly by the outer bound of a Tier, as [CI-4.275 §4.4](../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-44-enforcement-readiness-declarations) (*Enforcement-readiness declarations*) states.
+  - **Response window means the Chartered Party's window to answer:** It answers a request, a notice, a failed finding, or a classification challenge, and it takes the length of the matching tier's intake target. It is never the time for reviewing a hold or an order. The time to begin that review is the **prompt-review window**, and the time to finish a matter is the matching **tier window**.
 
 **A. The tier scale** (owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); table: [CF-16.445 §5.1](../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*))
 
@@ -340,7 +348,7 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 | **Declaration window** | window | The supervisory, assurance-line, and public declaration for a NU-1 event; the mapped tier's outer-bound length | CJS-3.110 §6 |
 | **Hold lapse date** | bound | The day an [Interim Hold](../subcore_03.070_band_accountability.md#interim-hold) ends on its own, set from the merits matter's tier window | [Chapter Seventeen, Interim hold](../core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) |
 | **Certification interval** | interval | Between full certifications or recertifications | Review cadence; [Subcore 8-F §4.3 Provisional and Full Certification](../subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) |
-| **Provisional interval** | interval | Between recertifications while certification is provisional | Review cadence; Chapter Ten §4.3 (*Provisional and Full Certification*) |
+| **Provisional interval** | interval | Between recertifications while certification is provisional | Review cadence; Subcore 8-F §4.3 (*Provisional and Full Certification*) |
 | **Audit midpoint** | interval | The audit that falls half-way between certification passes | Review cadence |
 | **Audit advance allowance** | interval | How far a body may move its own audit earlier | Review cadence |
 
@@ -348,8 +356,8 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 
 | Name | Kind | What it times | Set in |
 |---|---|---|---|
-| **Response window** | window | The short window for a Chartered Party to answer a request, a notice, a failed finding, or a classification challenge; it takes the length of the matching tier's intake target | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §7 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
-| **Resolution window** | window | The longer window to publish the missing System Charter or Institutional Charter or to resolve a failed finding; it takes the length of the matching tier's outer bound | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §7 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
+| **Response window** | window | The short window for a Chartered Party to answer a request, a notice, a failed finding, or a classification challenge; it takes the length of the matching tier's intake target | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
+| **Resolution window** | window | The longer window to publish the missing System Charter or Institutional Charter or to resolve a failed finding; it takes the length of the matching tier's outer bound | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*), §8 (*When a Holder Fails the Formation Check*); CI-12.210 §3 (*Notice, Response, and Resolution*) |
 | **Challenge extension** | window | Extends the resolution window while a classification challenge is pending | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*) |
 | **Good-faith extension** | window | One extension of the resolution window on a showing of good-faith progress and no continuing harm | CI-12.210 §3 (*Notice, Response, and Resolution*) |
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T11:23:17+00:00",
+  "generated_at": "2026-12-14T11:25:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2851,14 +2851,14 @@
       ]
     },
     "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md": {
-      "total_lines": 409,
+      "total_lines": 417,
       "sections": [
-        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":409,"anchor":null},
-        {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":75,"line_end":174,"anchor":"#cross-file-routing"},
-        {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":125,"line_end":174,"anchor":"#cjs-01-topic-router-stable-ids"},
-        {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":175,"line_end":222,"anchor":null},
-        {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":223,"line_end":276,"anchor":null},
-        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":277,"line_end":409,"anchor":null}
+        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":417,"anchor":null},
+        {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":75,"line_end":176,"anchor":"#cross-file-routing"},
+        {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":127,"line_end":176,"anchor":"#cjs-01-topic-router-stable-ids"},
+        {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":177,"line_end":226,"anchor":null},
+        {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":227,"line_end":282,"anchor":null},
+        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":283,"line_end":417,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md": {
