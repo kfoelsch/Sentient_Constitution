@@ -48,7 +48,7 @@ Use these clusters as shared operational terms within standalone implementation 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Chapter Two basis: §3.1, §5.2, §7.2, §13, §16 (see [cluster map](#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R23** (*Seat types, local role maps, and wrong-seat routing*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-20.205** (*Appointment, Competency, Rotation, and Removal*).
+- Topic routing (mandatory read-with): **CJS-R23** (*Seat types, local role maps, and wrong-seat routing*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-20.205** (*Appointment, Competency, Rotation, and Removal*).
 
 </details>
 
@@ -358,7 +358,7 @@ Use this compass before applying any **oDef** / [CJS-3.105 Operational Cluster L
 
 1. This compass and the constitutional bands below.
 2. The constitutional band file for the relevant Tetrad leg, **Continuity** band, or **Integrative** band.
-3. **CJS-0.105 §1** (*Topic router*) mandatory read-with when a topic-router row applies.
+3. **CJS-0.105 §1** (*Cross-File Routing*) mandatory read-with when a topic-router row applies.
 4. Individual **oDef** OP terms (pinned cluster minimum first, then sub-rules).
 5. Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
 

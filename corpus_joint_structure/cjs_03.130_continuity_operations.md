@@ -62,7 +62,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
     - **CI-4.215** (*Resource stewardship and incentive integrity*).
     - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
@@ -280,7 +280,7 @@ Substitutability, exit constraints, and mitigation duties
     - [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
     - [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
@@ -639,7 +639,7 @@ Right-to-exit pathway integrity
   - **Other corpora:**
     - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
@@ -868,7 +868,7 @@ Transparency disclosures and stakeholder legibility
   - **Other corpora:**
     - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
   - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
@@ -1101,7 +1101,7 @@ Signaling integrity and anti-silent-failure controls
   - **Other corpora:**
     - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.

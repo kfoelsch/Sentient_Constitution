@@ -102,8 +102,8 @@ The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_im
   - **CJS-24.110 §1.1** (*Composition minimum*);
   - **CJS-24.110 §1.2** (*Attachment publication*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
-- Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-- Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
+- Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
+- Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
 
 </details>
 
@@ -154,7 +154,7 @@ In everyday reading: publish how long rotating members serve, how home-member te
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4) (*combined satisfaction*);
   - [Chapter Two §14.4.3](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3) (*cross-file Fullest Protective Effect rule*);
   - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*).
-- Topic routing (primary owner): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*).; see that row for mandatory read-with.
+- Topic routing (primary owner): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*).; see that row for mandatory read-with.
 
 </details>
 
@@ -196,7 +196,7 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 - Upstream: [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) (2.040 §16.6) (*the principle this subsection carries out*).
 - Read with: **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
 - Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in
-  - **CJS-0.105 §1** (*Topic router*); primary owners
+  - **CJS-0.105 §1** (*Cross-File Routing*); primary owners
   - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
   - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
   - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
@@ -233,10 +233,10 @@ The constitutional requirements for authorized roles, competency, and succession
   - **Joint Structure:**
     - **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
   - **Topic router:**
-    - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
-    - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+    - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
+    - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
 </details>
 
