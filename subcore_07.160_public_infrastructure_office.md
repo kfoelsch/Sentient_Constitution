@@ -273,4 +273,4 @@ The office works with other bodies as follows:
 
 **Previous file:** [subcore_07.150_public_consular_and_treaty_office.md](subcore_07.150_public_consular_and_treaty_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.170_public_ecology_office.md](subcore_07.170_public_ecology_office.md)
