@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:17:54+00:00",
+  "generated_at": "2026-12-14T15:21:13+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3553,12 +3553,12 @@
       ]
     },
     "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md": {
-      "total_lines": 174,
+      "total_lines": 163,
       "sections": [
-        {"header":"CI-6.215: Oversight, Assurance, Controls, and Evidence","level":1,"line_start":1,"line_end":174,"anchor":null},
-        {"header":"CI-6.215 §1: Controls Declaration","level":2,"line_start":77,"line_end":104,"anchor":null},
-        {"header":"CI-6.215 §2: External Assurance Triggers","level":2,"line_start":105,"line_end":121,"anchor":null},
-        {"header":"CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B)","level":2,"line_start":122,"line_end":174,"anchor":null}
+        {"header":"CI-6.215: Oversight, Assurance, Controls, and Evidence","level":1,"line_start":1,"line_end":163,"anchor":null},
+        {"header":"CI-6.215 §1: Controls Declaration","level":2,"line_start":73,"line_end":100,"anchor":null},
+        {"header":"CI-6.215 §2: External Assurance Triggers","level":2,"line_start":101,"line_end":117,"anchor":null},
+        {"header":"CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B)","level":2,"line_start":118,"line_end":163,"anchor":null}
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {

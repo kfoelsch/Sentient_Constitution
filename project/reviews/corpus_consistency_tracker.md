@@ -72,7 +72,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Done | Attainment-ledger rules moved to Subcore 4-C §11 (custodian, 2026-12-14) |
 | 53 | [ci_06.205_institutional_design_separation_of_powers.md](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) | Not checked |  |
 | 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
-| 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Not checked |  |
+| 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |
 | 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Not checked |  |
 | 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Not checked |  |
 | 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Not checked |  |
