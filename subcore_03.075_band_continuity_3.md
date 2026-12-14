@@ -713,14 +713,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Cluster member: [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency), especially [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency).
 - Read with:
-  - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated,
-  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
-  - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1);
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
-  - [Necessity](subcore_03.070_band_accountability.md#necessity);
-  - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+  - **Authorization and binding choice:**
+    - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency) where authorization of governing authority is implicated;
+    - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice);
+    - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer); and
+    - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice).
+  - **Emergency safeguards:**
+    - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1);
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+- Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 
 </details>
@@ -728,10 +731,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Specialized [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) pathway for **temporary** action that may precede full deliberation in a binding stakeholder-choice pathway, limited to:
-    - cases where delay would cause **imminent material harm**;
-    - a narrow timing exception within an already-authorized system, institution, or bounded decision domain; and
-    - action that is not a general governance bypass.
+  - **In scope:**
+    - **Covers:** the specialized [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency) pathway for temporary action that may precede full deliberation in a binding stakeholder-choice pathway.
+    - **Rule:** This timing exception is limited to cases where delay would cause **imminent material harm**, within an already-authorized system, institution, or bounded decision domain, and may not serve as a general governance bypass.
+    - **Not a defense:** ordinary expedience or convenience does not qualify without the imminent-material-harm predicate for pre-deliberation action.
   - **Out of scope:** ordinary expedience or convenience with no imminent-material-harm predicate for pre-deliberation action.
 <a id="emergency-pre-deliberation-action-binding-collective-choice-a"></a>
 - **How to measure and assess**
@@ -752,7 +755,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - sustained or inadequately reviewed pre-deliberation power;
     - emergency action used to bypass [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) or the [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer); or
     - pre-deliberation action offered as final stakeholder authorization without the required restoration, review, and reopening pathway.
-  - Owner floor: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
