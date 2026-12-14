@@ -172,7 +172,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - reputation score; or
     - permanent permission slip —
     ordinary operator artifacts, not the forum-supervised Chapter Eight process.
-  - Canonical process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge are stated in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); this entry is the Chapter Three meaning only.
+  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is canonical for the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge. This entry provides the Chapter Three meaning only.
 <a id="system-alignment-certification-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
