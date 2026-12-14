@@ -506,7 +506,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - subject to [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) and independent review; and
   - reversible or restorable where feasible under [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 - **Owner floor:** implements [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- **Floor protection:** does not authorize pretextual, sustained, or indefinite invocation that bypasses:
+- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Seventeen §5.1](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (*Emergency Measures and Continuation Burden*):
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
   - [Contestability](subcore_03.070_band_accountability.md#contestability) and audit;
@@ -540,8 +540,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Force Majeure](subcore_03.070_band_accountability.md#force-majeure),
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), and
-  - [Contestability](subcore_03.070_band_accountability.md#contestability). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
+  - [Contestability](subcore_03.070_band_accountability.md#contestability).
+- Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
 
@@ -594,8 +594,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+- Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
 
@@ -650,8 +650,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice),
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility). Owner floor:
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1).
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+- Owner floor: [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1).
 
 </details>
 
@@ -702,7 +702,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice),
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (22.000 §5.1);
+  - [Chapter Seventeen §5.1: Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1);
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
   - [Necessity](subcore_03.070_band_accountability.md#necessity);
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
