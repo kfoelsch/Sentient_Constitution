@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1548
+# Archived doc_architecture move history: moves 1527–1549
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -47,3 +47,5 @@ Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand five hundred and forty-seventh move (The practical promise of constitutional alignment, 2026-12-12, explanatory text and layout, committed).** Custodian request in session. The [Preamble](../core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) now explains how preventing avoidable work could improve quality, cost, and speed together. The closing paragraph pairs the potential gains with the need to measure them. The consistency pass grouped the second question's examples and split packed sentences on oversight and accountability. No new duty, threshold, or guarantee.
 
 **One thousand five hundred and forty-eighth move (README motivation, 2026-12-12, explanatory wording only, committed).** Custodian request in session. After the four duties, [What Is This?](../README.md#what-is-this) explains why eliminating unnecessary obligations, burdens, and expenditures motivates the project. The opening sentence links to the [Preamble](../core_00.000_preamble.md#the-practical-promise-of-constitutional-alignment) so readers can see how those gains could arise and why they need measurement. No change to duties or scope.
+
+**One thousand five hundred and forty-ninth move (Deming and practical results, 2026-12-12, historical context only, committed).** Custodian suggestion in session. [What Is This?](../README.md#what-is-this) links Deming’s 1950 address and Marty Laurent’s account of improved output and quality at a General Motors plant. The example illustrates achievable gains in manufacturing while leaving the governance claim open to measurement. No change to duties or scope.

@@ -9,20 +9,30 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: the previous chapter;
-- Downstream: the next chapter.
+- Upstream: [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (*Forum Process and Outcomes*); [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*System Records, Recertification, Challenge, and Standing*).
+- Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
 
 </details>
 
 <br>
 
-Chapter Nine is the constitutional owner of **Institutional Certification Records, recertification, challenge, and standing consequences of institutional alignment certification**.
+Subcore 9-F is the constitutional owner of **Institutional Certification Records, recertification, challenge, and standing consequences of institutional alignment certification**.
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) (*System Records, Recertification, Challenge, and Standing*).
+- Read with: [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (*Forum Process and Outcomes*); [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) (*New Material Authority and Reopening the Institution's Systems*).
+
+</details>
+
+<br>
+
 *In plain terms: the outcome is kept on an Institutional Certification Record held by an office the institution does not control. The certification is re-checked on a schedule and when something material changes, and it can be challenged. It may feed standing, but it is a separate thing from standing.*
 
-**Purpose:** Chapter Nine states what happens after an institutional outcome:
+**Purpose:** This file states what happens after an institutional outcome:
 
 - what the Institutional Certification Record must contain, how open it is, and how it is audited (**section 3**);
 - monitoring and recertification with reopening triggers, provisional and full certification, non-evasion, the cascade from System certifications, and the reopening of the Institution's Systems (**section 4**);
@@ -31,7 +41,7 @@ Chapter Nine is the constitutional owner of **Institutional Certification Record
 
 If one of an Institution's Systems loses its certification, the Institution answers for what that says about the Institution, and no more. If the Institution is found to have governed badly, its Systems are looked at again.
 
-**Role:** The chapter is the Institution's counterpart to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
+**Role:** This file is the Institution's counterpart to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
 
 - It takes these as fixed:
   - the outcome from [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); and
@@ -40,48 +50,60 @@ If one of an Institution's Systems loses its certification, the Institution answ
   - [Subcore 9-B §2 Why Institutional Alignment Certification Exists](subcore_09.020_institutional_alignment_certification_evaluation.md#2-why-institutional-alignment-certification-exists) shows how an Institutional Certification Record links to the System Certification Records it cites; and
   - [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority) has the figure for the wait on new material authority.
 - It cites System Certification Records by link and does not copy or re-decide them.
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this chapter only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 
-**Chapter scope:** The chapter covers:
+**Scope:** This file covers:
 
 - the Institutional Certification Record (**section 3**);
 - recertification and reopening (**section 4**);
 - challenge (**section 5**); and
 - the standing bridge (**section 6**).
 
-The chapter leaves:
+It leaves:
 
-- evaluation to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to Chapter Twelve;
-- System Certification Records and recertification to Chapter Eight; and
-- standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and the later standing steps to [Subcore 10-F — Chapters Sixteen through Nineteen](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- evaluation to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes);
+- System Certification Records and recertification to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); and
+- what an institutional fact does to standing: it is measured under [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its effects follow under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 
 <a id="2-why-institutional-records-and-recertification-exist"></a>
 ### 2. Why Institutional Records and Recertification Exist
 
-*In plain terms: an institution's certification must stay true as the institution changes. This chapter exists so the Institutional Certification Record is held by someone else and re-checked on time.*
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-Institutions merge, split, change owners, and change leaders. A certification that does not follow those changes would let an institution keep a good result after the facts behind it are gone. This chapter keeps the outcome on an Institutional Certification Record held by an office the institution does not control, sets when the institution is checked again, including when something material changes, and keeps the certification apart from standing.
+- Upstream: [Subcore 8-F §2 Why Certification Records and Recertification Exist](subcore_08.060_system_alignment_certification_records_recertification.md#2-why-certification-records-and-recertification-exist).
+- Read with: [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+
+</details>
+
+<br>
+
+*In plain terms: an institution's certification must stay true as the institution changes. This file exists so the Institutional Certification Record is held by someone else and re-checked on time.*
+
+Institutions merge, split, change owners, and change leaders. A certification that does not follow those changes would let an institution keep a good result after the facts behind it are gone. This file keeps the outcome on an Institutional Certification Record held by an office the institution does not control, sets when the institution is checked again, including when something material changes, and keeps the certification apart from standing.
 
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): the Institutional Certification Record is held by someone the institution does not control;
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): an institution keeps its certification only by showing, again and again, that it still meets the standard;
     - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): recertification comes on time as the institution changes;
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep the protection the certification promised;
     - [Continuity](core_00.000_preamble.md#continuity): certification stays true through changes of leadership and structure;
 - Chapter Two principles:
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
-  - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
-  - [Article XIII-C](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
-  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
+  - **Formation and new authority:**
+    - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
+    - [Article XIII-C](core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*);
+  - **Oversight, timing, and adoption:**
+    - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+    - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
+    - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*).
 
 <a id="3-institutional-certification-record"></a>
 
@@ -116,22 +138,29 @@ An **Institutional Certification Record** is bounded and reviewable, and is abou
 
 The Institutional Certification Record must identify, at minimum:
 
-- **Institution identity, scope, and status:** the Institution, its governing authority, its Institutional Charter version (or the System Charter that serves as one), and its review status;
-- **Prior Institutional Certification Record:** the completed Institutional Certification Record this certification pass follows, if any;
-- **Institution classification:** the class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), with reasons;
-- **Portfolio and cited System records:** each System in the portfolio, its System Charter version, and the System Certification Record cited, with its version, status, expiry, and the regression-testing results it carries. A System with no System Certification Record in force is listed with the reason;
-- **Data types and handling:** for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification, which stands in the Institutional Certification Record in place of a System Data Types Record. It is re-evaluated on the schedule of [Subcore 8-B §4.4.4 Scheduled data-type re-evaluation](subcore_08.020_system_alignment_certification_evaluation.md#444-scheduled-data-type-re-evaluation). Data handled inside a System is found once, in that System's record, and cited;
-- **Institutional findings:** the findings on the eight items in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), on the two further parts of Chapter Eight §4 Whole-System Certification Evaluation that apply to the Institution (systemic risk, and data types and handling), and on any evaluation made under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), each with its evidence;
-- **Charter Role Map version in force** and the placement of each of the four seats for this certification pass, with the independent route;
-- **Forum supervision and functional-independence record:** the lead forum and each component authority, and how the seats were kept apart;
-- **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
-- **Concerns raised in review and decision;**
-- **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record;
-- **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System;
-- **Remediation readiness:** where misalignment was found, the findings and evidence required by [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents), stated for the Institution as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) provides;
-- **Outcome, status, and reliance limits** (in a one-System evaluation, a line for the System and a line for the Institution);
-- **Systems notified:** each System notified under [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) and the date of the notice; and
-- **Operating plan:** owners, clocks, monitoring and indicators, certification conditions, and verification criteria.
+- **Who and what is certified:**
+  - **Institution identity, scope, and status:** the Institution, its governing authority, its Institutional Charter version (or the System Charter that serves as one), and its review status;
+  - **Prior Institutional Certification Record:** the completed Institutional Certification Record this certification pass follows, if any;
+  - **Institution classification:** the class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), with reasons;
+  - **Portfolio and cited System records:** each System in the portfolio, its System Charter version, and the System Certification Record cited, with its version, status, expiry, and the regression-testing results it carries. A System with no System Certification Record in force is listed with the reason;
+- **Findings and seats:**
+  - **Data types and handling:** for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification, which stands in the Institutional Certification Record in place of a System Data Types Record. It is re-evaluated on the schedule of [Subcore 8-B §4.4.4 Scheduled data-type re-evaluation](subcore_08.020_system_alignment_certification_evaluation.md#444-scheduled-data-type-re-evaluation). Data handled inside a System is found once, in that System's record, and cited;
+  - **Institutional findings,** each with its evidence, on:
+    - the eight items in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
+    - the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) that apply to the Institution (systemic risk, and data types and handling); and
+    - any evaluation made under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
+  - **Charter Role Map version in force** and the placement of each of the four seats for this certification pass, with the independent route;
+  - **Forum supervision and functional-independence record:** the lead forum and each component authority, and how the seats were kept apart;
+- **Challenge, review, and cause:**
+  - **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
+  - **Concerns raised in review and decision;**
+  - **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record;
+  - **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System;
+- **Outcome and follow-up:**
+  - **Remediation readiness:** where misalignment was found, the findings and evidence required by [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents), stated for the Institution as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) provides;
+  - **Outcome, status, and reliance limits** (in a one-System evaluation, a line for the System and a line for the Institution);
+  - **Systems notified:** each System notified under [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) and the date of the notice; and
+  - **Operating plan:** owners, clocks, monitoring and indicators, certification conditions, and verification criteria.
 
 An Institutional Certification Record is incomplete if it omits the findings of any evaluation that applied, or any concern, objection, or dissent raised in review or in reaching the outcome, as [Subcore 8-F §3.1.10 Completeness](subcore_08.060_system_alignment_certification_records_recertification.md#3110-completeness) states.
 
@@ -153,13 +182,16 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4), including [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) and [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion);
-  - [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) and [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
-  - **CF-16.445 §5.1** (*Stage Targets and Outer Bounds*);
-  - [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment) (5.000 §9);
-  - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns);
-  - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §6);
-  - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6).
+  - **Subcore 8-F and Subcore 8-D:**
+    - [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4), including [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) and [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion);
+    - [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) and [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
+  - **Timing and charters:**
+    - **CF-16.445 §5.1** (*Stage Targets and Outer Bounds*);
+    - [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment) (5.000 §9);
+  - **Evasion and structure:**
+    - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns);
+    - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Subcore 16-A — §6 Lead-Default Limits](subcore_16.010_forum_intake_default_venue.md#6-lead-default-limits) (S16-A §6);
+    - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6).
 - Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with:
   - [Recertification](subcore_03.075_band_continuity.md#recertification);
@@ -193,43 +225,53 @@ The completed Institutional Certification Record is preserved as it stood and st
 
 Each Institution's class sets its recertification interval under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence). Conduct an audit midway through that interval. Review also reopens when any of the following is material:
 
-- **Chapter Ten triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
-  - verified non-compliance under Subcores 3-A to 3-C on the certified scope;
-  - material change in its activity or context;
-  - concealed behavior;
-  - dependency growth, including a significant fall in what it puts back into shared foundations;
-  - new risk;
-  - incident history;
-  - stakeholder evidence;
-  - an ecological objection;
-  - a credible challenge;
-  - misclassification or overdue reassessment of its class;
-  - data-type or handling misalignment, or an overdue or skipped re-evaluation of its data types; and
-  - misalignment or a defect found under any evaluation that applied;
-- **Institutional Charter events:**
-  - an Institutional Charter amendment;
-  - a mismatch between the Institutional Charter and observed operation;
-  - operation materially outside chartered scope; or
-  - an overdue scheduled Institutional Charter review;
-- **Portfolio change:**
-  - a System added, retired, merged, split, or transferred to or from the Institution; or
-  - a change in who controls one;
-- **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
-- **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
-- **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
-- **Role Map or custody defect:**
-  - a seat unplaced;
-  - an office vacant without substitution; or
-  - a custodian brought inside the Institution's control line;
-- **Office-holder events:**
-  - a change of holder in a covered office;
-  - a change in who controls one;
-  - a verified standing lock or an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) on a holder; or
-  - a finding that the formation check statement was false or incomplete;
-- **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
-  - a missed proof step or certification condition deadline; or
-  - false readiness evidence; and
-- **Cited System events:** a cited System Certification Record failed, withdrawn, or expired, which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications); or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems). A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
+- **System, Institutional Charter, and portfolio triggers:**
+  - **System triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
+    - **Change and reports:**
+      - **Change:**
+        - material change in its activity or context;
+        - dependency growth, including a significant fall in what it puts back into shared foundations;
+      - **Non-compliance and concealment:**
+        - verified non-compliance under Subcores 3-A to 3-C on the certified scope;
+        - concealed behavior;
+      - **Risk and history:**
+        - new risk;
+        - incident history;
+      - **Evidence and challenge:**
+        - stakeholder evidence;
+        - an ecological objection;
+        - a credible challenge;
+    - **Classification and evaluation:**
+      - misclassification or overdue reassessment of its class;
+      - data-type or handling misalignment, or an overdue or skipped re-evaluation of its data types; and
+      - misalignment or a defect found under any evaluation that applied;
+  - **Institutional Charter events:**
+    - an Institutional Charter amendment;
+    - a mismatch between the Institutional Charter and observed operation;
+    - operation materially outside chartered scope; or
+    - an overdue scheduled Institutional Charter review;
+  - **Portfolio change:**
+    - a System added, retired, merged, split, or transferred to or from the Institution; or
+    - a change in who controls one;
+- **Authority, control, and rewards:**
+  - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
+  - **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
+  - **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
+- **Offices and readiness:**
+  - **Role Map or custody defect:**
+    - a seat unplaced;
+    - an office vacant without substitution; or
+    - a custodian brought inside the Institution's control line;
+  - **Office-holder events:**
+    - a change of holder in a covered office;
+    - a change in who controls one;
+    - a verified standing lock or an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) on a holder; or
+    - a finding that the formation check statement was false or incomplete;
+  - **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
+    - a missed proof step or certification condition deadline; or
+    - false readiness evidence; and
+- **Cited Systems:**
+  - **Cited System events:** a cited System Certification Record failed, withdrawn, or expired, which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications); or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems). A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
 
 A material and timely trigger requires timely forum review and does not wait for the next scheduled pass. The tier windows and materiality tiers of [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) apply, with the tier presumptively matching the institution class.
 
@@ -257,11 +299,13 @@ An Institution that decides to take on new material authority must be recertifie
 
 **How the authority is cleared:**
 
-- **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
-- **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
-- **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect and the request goes to another forum; if that forum misses too, the authority is cleared for the time being with interim protection, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
-- **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a freeze or interim protection.
-- **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met.
+- **Who clears:**
+  - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
+  - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
+- **Delays, challenge, and first use:**
+  - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect and the request goes to another forum; if that forum misses too, the authority is cleared for the time being with interim protection, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate). [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
+  - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a freeze or interim protection.
+  - **Checked at first use:** the moment the authority is claimed or put into use, a verification at use confirms that its clearance is in force, covers what is claimed, and has its certification conditions met.
 
 **Refusal and acting early:**
 
@@ -274,11 +318,13 @@ An Institution that decides to take on new material authority must be recertifie
 
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
-- **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
-- **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
-- **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
-- **A hearing first:** the Institution is told the blocker and the evidence and may answer inside the tier window, and the decision states its reasons.
-- **Holds bind the holder:** an Interim Hold or standing lock bars the named sentient, not the Institution, so the authority can still be cleared for another holder.
+- **What can block:**
+  - **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
+  - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
+- **How a blocker is stated:**
+  - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
+  - **A hearing first:** the Institution is told the blocker and the evidence and may answer inside the tier window, and the decision states its reasons.
+  - **Holds bind the holder:** an Interim Hold or standing lock bars the named sentient, not the Institution, so the authority can still be cleared for another holder.
 
 <a id="424-risks-of-new-material-authority"></a>
 
@@ -364,16 +410,23 @@ Specific to an Institution, provisional certification never bars an Institution 
 
 #### 4.4 Non-Evasion
 
-*In plain terms: no one gets out of this Chapter by dividing, renaming, or reshaping an institution.*
+*In plain terms: no one gets out of this file by dividing, renaming, or reshaping an institution.*
 
-Evasion of this Chapter is governed by Subcore 3-B ([Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints), including scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns)) and by [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion). Without limiting those, these are evasions of this Chapter:
+Evasion of this file is governed by:
 
-- dividing an Institution, its portfolio, or its authority so that no part reaches the class that requires certification;
-- moving a System, an office, or a System Certification Record or Institutional Certification Record between Operating Parties under common control to avoid a finding or a trigger;
-- placing the record seat or the contest seat, or the independent route, inside the Institution's own control line;
-- placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes, including seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
-- choosing or paying a reviewer through a channel the Institution controls; and
-- using this Chapter, in either direction, as a license or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
+- [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints), including scope-and-boundary evasion under [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns); and
+- [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion).
+
+Without limiting those, these are evasions of this file:
+
+- **Splitting, moving, and seating:**
+  - dividing an Institution, its portfolio, or its authority so that no part reaches the class that requires certification;
+  - moving a System, an office, or a System Certification Record or Institutional Certification Record between Operating Parties under common control to avoid a finding or a trigger;
+  - placing the record seat or the contest seat, or the independent route, inside the Institution's own control line;
+- **Proxies, paid reviewers, and misuse:**
+  - placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes, including seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
+  - choosing or paying a reviewer through a channel the Institution controls; and
+  - using this file, in either direction, as a license or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
 
 <a id="45-cascade-from-system-certifications"></a>
 
@@ -384,7 +437,7 @@ Evasion of this Chapter is governed by Subcore 3-B ([Subcore 3-B §3 Definition 
 When a System Certification Record the Institution cites **fails** (a recertification, reopened review, or fresh review finds current misalignment), is **withdrawn**, or **expires**, the effect on the Institution is as follows.
 
 1. **Indicator, always:** The event is an indicator of impending misalignment of the Institution. An Institution holding provisional certification stays provisional and its count of clean recertifications does not advance. An Institution holding full certification steps down to provisional certification. The Institution is not otherwise penalized for the event alone.
-2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)) traces the misalignment to the Institution's own governance, incentives, resourcing, Institutional Charter, or portfolio, the cause is an **institutional cause**. The Institution then has current misalignment, and the certification pass is a failed one with the consequences of Chapter Nine §4 Certification Outcomes. The lead forum cites the System's cause finding. It does not make a new one about the System, and it decides only whether the cause lies in the Institution.
+2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)) traces the misalignment to the Institution's own governance, incentives, resourcing, Institutional Charter, or portfolio, the cause is an **institutional cause**. The Institution then has current misalignment, and the certification pass is a failed one with the consequences of [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). The lead forum cites the System's cause finding. It does not make a new one about the System, and it decides only whether the cause lies in the Institution.
 3. **Expiry without a reason:** A cited certification that has expired, with no recorded reason and no Adoption Transition window running, is an overdue check of the Institution under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 6), and counts as an indicator under rule 1.
 4. **No re-judging the System:** The cascade from System certifications runs one way. It never changes the System's outcome, status, certification conditions, or clocks, and a finding that the cause is not institutional leaves the Institution's status as rule 1 sets it. The reopening in [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) changes none of those either. It only opens the System's own review.
 5. **Record:** The Institutional Certification Record states the cited event, the System's cause finding by link, and the lead forum's finding on where the cause lies.
@@ -397,11 +450,13 @@ When a System Certification Record the Institution cites **fails** (a recertific
 
 When an Institution has a **governance violation**, review of each System in its portfolio reopens. What counts as one, and how each reopening runs, are set out in full in [Subcore 9-E §4 Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#4-reopening-the-institutions-systems). Its guarantees are:
 
-- **What reopens the Systems:** a material determination that the Institution's own governance failed, a denial or revocation that rests on such a failure or on the conduct of its governing authority, or an institutional cause found under rule 2 of [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications).
-- **Material only, and once:** only a material determination reopens, and each determination reopens each System once.
-- **Notice at once:** the Institution's governing authority gives notice at once to the lead forum of each System's certification pass; if it does not, the forum that made the determination gives it inside the matching intake target, and the failure is a defect of accountable authority.
-- **A review, not an outcome:** reopening changes no System's outcome, status, or certification condition; neither the Institution nor any System is stopped; and urgent protection of affected sentients does not wait.
-- **Written down:** the Institutional Certification Record names each System notified and the date of the notice.
+- **What reopens and when:**
+  - **What reopens the Systems:** a material determination that the Institution's own governance failed, a denial or revocation that rests on such a failure or on the conduct of its governing authority, or an institutional cause found under rule 2 of [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications).
+  - **Material only, and once:** only a material determination reopens, and each determination reopens each System once.
+- **Notice, effect, and record:**
+  - **Notice at once:** the Institution's governing authority gives notice at once to the lead forum of each System's certification pass; if it does not, the forum that made the determination gives it inside the matching intake target, and the failure is a defect of accountable authority.
+  - **A review, not an outcome:** reopening changes no System's outcome, status, or certification condition; neither the Institution nor any System is stopped; and urgent protection of affected sentients does not wait.
+  - **Written down:** the Institutional Certification Record names each System notified and the date of the notice.
 
 <a id="5-challenging-a-certification"></a>
 
@@ -428,7 +483,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 This section is **Phase VI, Operate** for an Institution. It covers how affected parties challenge an Institutional Certification Record. [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification), with its [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), applies to the Institutional Certification Record, reading Institution for system and the Institution's governing authority for operator. This section keeps what is specific to an Institution and summarizes the rest.
 
-In short, as Chapter Eight §5 Challenging a Certification states it:
+In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 - **Real ways to challenge:** the Institutional Certification Record must state the contestability paths of [§5.2 Contestability Paths](#52-contestability-paths), enough to contest its content, scope, classification assumptions, evidence reliance, supervisory integrity, outcome, and continued reliance. The paths must work and be easy to use, and not be ceremonial.
 - **What a challenge can do:** it must be able to reopen review, [freeze](subcore_03.070_band_accountability.md#freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
@@ -445,7 +500,7 @@ In short, as Chapter Eight §5 Challenging a Certification states it:
 - **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](subcore_03.075_band_continuity.md#certification-pass).
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, from the start. Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
-These two provisions replace the provisions of Chapter Eight §5.1 When the path opens that depend on a System's go-live. The rest is as Chapter Eight §5.1 When the path opens states it. Stakeholders are the sentients the Institution materially affects or who materially rely on it, as found in evaluation and not as the Institution identifies them. The path stays open while the Institution has stakeholders, and an Institution that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening). A claim that an Institution is aligned is unsupported while it has stakeholders but no open path for challenging the Institutional Certification Record.
+These two provisions replace the provisions of Subcore 8-F §5.1 When the Path Opens that depend on a System's go-live. The rest is as Subcore 8-F §5.1 When the Path Opens states it. Stakeholders are the sentients the Institution materially affects or who materially rely on it, as found in evaluation and not as the Institution identifies them. The path stays open while the Institution has stakeholders, and an Institution that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening). A claim that an Institution is aligned is unsupported while it has stakeholders but no open path for challenging the Institutional Certification Record.
 
 <a id="52-contestability-paths"></a>
 
@@ -475,7 +530,7 @@ Two points are specific to an Institution:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Subcore 9-D §3](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) through [§4](#4-recertification-and-reopening);
+  - [Subcore 9-D §3](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) through [Subcore 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - [Verified Inputs for Standing](subcore_03.070_band_accountability.md#verified-inputs-for-standing).
@@ -496,7 +551,7 @@ This section is **Phase VI, Operate** for an Institution. It is the standing bri
 
 #### 6.1 What May Pass to Standing
 
-For an Institution, verified standing input can come only from its [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) govern axis placement. Nothing counts until it clears Chapter Fourteen's verified-input gate ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), as [§6.3 Verified-Input Gate](#63-verified-input-gate) below sets out:
+For an Institution, verified standing input can come only from its [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) govern axis placement. Nothing counts until it clears the verified-input gate ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), as [§6.3 Verified-Input Gate](#63-verified-input-gate) below sets out:
 
 - An Institutional Certification Record showing that the Institution's own conduct really lines up with the Rights Floor can supply verified **Flourishing**-side input, for a **contribution Standing Record** ([§6.4 Contribution Standing Record](#64-contribution-standing-record)).
 - An Institutional Certification Record documenting that the Institution was misclassified, hid defects, or operated in ways that defeat the Rights Floor can supply verified **Accountability**-side input, for a **violation Standing Record** ([§6.5 Violation Standing Record](#65-violation-standing-record)).
@@ -537,15 +592,18 @@ On the terms of [Subcore 8-F §6.4 Contribution Standing Record](subcore_08.060_
 
 These items, in the Institutional Certification Record, may supply verified input for a **violation Standing Record** where the facts support adverse classification and attribution to the Institution as the actor:
 
-- withdrawal of certification;
-- concealed misclassification;
-- failed recertification;
-- failed or missing regression testing of a cited System on recertification, where required and where [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications), rule 2, places the cause in the Institution;
-- fraudulent certification evidence, including a formation check statement that hides who controls a covered office;
-- material violation of a certification condition;
-- verified operation outside certified scope;
-- infrastructure fragility inappropriate for the institution class; and
-- a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated), or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists: data handling, risk evaluation or risk disclosure where systemic risk was in scope, ecological-footprint misrepresentation where disclosure was required, nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
+- **Withdrawal, concealment, and failure:**
+  - withdrawal of certification;
+  - concealed misclassification;
+  - failed recertification;
+  - failed or missing regression testing of a cited System on recertification, where required and where [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications), rule 2, places the cause in the Institution;
+- **False evidence and broken conditions:**
+  - fraudulent certification evidence, including a formation check statement that hides who controls a covered office;
+  - material violation of a certification condition;
+- **Operating outside what was certified:**
+  - verified operation outside certified scope;
+  - infrastructure fragility inappropriate for the institution class; and
+  - a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated), or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists: data handling, risk evaluation or risk disclosure where systemic risk was in scope, ecological-footprint misrepresentation where disclosure was required, nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
 
 ---
 

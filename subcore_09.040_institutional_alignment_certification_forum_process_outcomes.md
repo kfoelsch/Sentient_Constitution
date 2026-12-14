@@ -9,8 +9,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: the previous chapter;
-- Downstream: the next chapter.
+- Upstream: [Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md#subcore-9-c-institutional-certification-seats-sequence-and-readiness) (*Institutional Certification Seats, Sequence, and Readiness*); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) (*System Forum Process and Outcomes*).
+- Downstream: [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) (*Institutional Records, Recertification, Challenge, and Standing*).
 
 </details>
 
