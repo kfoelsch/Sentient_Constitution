@@ -196,12 +196,7 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 
 - Upstream: [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) (2.040 §16.6) (*the principle this subsection carries out*).
 - Read with: **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
-- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in
-  - **CJS-0.105 §1** (*Cross-File Routing*); primary owners
-  - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
-  - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
-  - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
-  - **CI-16.210** (*Cross-Institution Coordination and Escalation*).
+- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*), **CI-20.205** (*Appointment, Competency, Rotation, and Removal*), **CI-4.215** (*Resource Stewardship and Incentive Integrity*), **CI-16.210** (*Cross-Institution Coordination and Escalation*).
 
 </details>
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:47:58+00:00",
+  "generated_at": "2026-12-14T15:51:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3104,16 +3104,16 @@
       ]
     },
     "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md": {
-      "total_lines": 278,
+      "total_lines": 273,
       "sections": [
-        {"header":"CJS-24.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":278,"anchor":null},
+        {"header":"CJS-24.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":273,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":68,"line_end":93,"anchor":null},
         {"header":"CJS-24.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)","level":2,"line_start":94,"line_end":147,"anchor":"#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies"},
         {"header":"CJS-24.110 §1.1 Composition Minimum","level":3,"line_start":120,"line_end":134,"anchor":null},
         {"header":"CJS-24.110 §1.2 Attachment Publication","level":3,"line_start":135,"line_end":147,"anchor":null},
         {"header":"CJS-24.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)","level":2,"line_start":148,"line_end":191,"anchor":null},
-        {"header":"CJS-24.110 §4 Class-Scaled Lane Staffing and Competency Redundancy","level":2,"line_start":192,"line_end":227,"anchor":null},
-        {"header":"CJS-24.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":228,"line_end":278,"anchor":null}
+        {"header":"CJS-24.110 §4 Class-Scaled Lane Staffing and Competency Redundancy","level":2,"line_start":192,"line_end":222,"anchor":null},
+        {"header":"CJS-24.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":223,"line_end":273,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_reader_guide.md": {
@@ -3562,17 +3562,17 @@
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {
-      "total_lines": 246,
+      "total_lines": 239,
       "sections": [
-        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":246,"anchor":null},
+        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":239,"anchor":null},
         {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":85,"line_end":105,"anchor":null},
         {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":106,"line_end":116,"anchor":null},
-        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":117,"line_end":146,"anchor":null},
-        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":147,"line_end":165,"anchor":null},
-        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":166,"line_end":192,"anchor":null},
-        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":193,"line_end":211,"anchor":null},
-        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":212,"line_end":224,"anchor":null},
-        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":225,"line_end":246,"anchor":null}
+        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":117,"line_end":139,"anchor":null},
+        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":140,"line_end":158,"anchor":null},
+        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":159,"line_end":185,"anchor":null},
+        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":186,"line_end":204,"anchor":null},
+        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":205,"line_end":217,"anchor":null},
+        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":218,"line_end":239,"anchor":null}
       ]
     },
     "corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {
@@ -3660,61 +3660,61 @@
       ]
     },
     "corpus_forum/cf_16.405_forum_formation_chamber_structure.md": {
-      "total_lines": 309,
+      "total_lines": 299,
       "sections": [
-        {"header":"CF-16.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":309,"anchor":null},
+        {"header":"CF-16.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":299,"anchor":null},
         {"header":"CF-16.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":87,"anchor":null},
         {"header":"CF-16.405 §2 Why Forum Structure Exists","level":2,"line_start":88,"line_end":101,"anchor":null},
         {"header":"CF-16.405 §3 Core Structural Rule","level":2,"line_start":102,"line_end":130,"anchor":null},
         {"header":"CF-16.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":131,"line_end":154,"anchor":null},
         {"header":"CF-16.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":155,"line_end":172,"anchor":null},
         {"header":"CF-16.405 §6 Minimum Structural Availability by Family","level":2,"line_start":173,"line_end":192,"anchor":null},
-        {"header":"CF-16.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":224,"anchor":null},
-        {"header":"CF-16.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":225,"line_end":251,"anchor":null},
-        {"header":"CF-16.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":252,"line_end":275,"anchor":null},
-        {"header":"CF-16.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":276,"line_end":309,"anchor":null}
+        {"header":"CF-16.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":219,"anchor":null},
+        {"header":"CF-16.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":220,"line_end":246,"anchor":null},
+        {"header":"CF-16.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":247,"line_end":270,"anchor":null},
+        {"header":"CF-16.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":271,"line_end":299,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md": {
-      "total_lines": 407,
+      "total_lines": 402,
       "sections": [
-        {"header":"CF-16.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution","level":1,"line_start":1,"line_end":407,"anchor":null},
-        {"header":"CF-16.410 §1 Purpose, Role, and Scope","level":2,"line_start":81,"line_end":97,"anchor":null},
-        {"header":"CF-16.410 §2 Why Independent Panels Exist","level":2,"line_start":98,"line_end":110,"anchor":null},
-        {"header":"CF-16.410 §3 Lawful Panel Definitions","level":2,"line_start":111,"line_end":131,"anchor":null},
-        {"header":"CF-16.410 §4 Minimum Lawful-Panel Requirements","level":2,"line_start":132,"line_end":147,"anchor":null},
-        {"header":"CF-16.410 §5 Publication and Pre-Assignment Transparency","level":2,"line_start":148,"line_end":165,"anchor":null},
-        {"header":"CF-16.410 §6 Mandatory Disclosures Before Merits Participation","level":2,"line_start":166,"line_end":197,"anchor":null},
-        {"header":"CF-16.410 §7 Recusal Triggers","level":2,"line_start":198,"line_end":221,"anchor":null},
-        {"header":"CF-16.410 §8 Recusal Challenge Workflow","level":2,"line_start":222,"line_end":243,"anchor":null},
-        {"header":"CF-16.410 §9 Strategic or Abusive Recusal","level":2,"line_start":244,"line_end":257,"anchor":null},
-        {"header":"CF-16.410 §10 Replacement and Substitute Selection","level":2,"line_start":258,"line_end":271,"anchor":null},
-        {"header":"CF-16.410 §11 Inability to Form an Independent Panel","level":2,"line_start":272,"line_end":294,"anchor":null},
-        {"header":"CF-16.410 §12 Certifier for Inability-to-Form Findings","level":2,"line_start":295,"line_end":309,"anchor":null},
-        {"header":"CF-16.410 §13 Backup-Forum Activation","level":2,"line_start":310,"line_end":329,"anchor":null},
-        {"header":"CF-16.410 §14 Interim Relief While Panel Independence Is Disputed","level":2,"line_start":330,"line_end":346,"anchor":null},
-        {"header":"CF-16.410 §15 Required Records for Panel Formation and Recusal","level":2,"line_start":347,"line_end":369,"anchor":null},
-        {"header":"CF-16.410 §16 Independent Representative Appointment","level":2,"line_start":370,"line_end":389,"anchor":null},
-        {"header":"CF-16.410 §17 Interim Hold on a Panel Member or Seat Holder","level":2,"line_start":390,"line_end":407,"anchor":null}
+        {"header":"CF-16.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution","level":1,"line_start":1,"line_end":402,"anchor":null},
+        {"header":"CF-16.410 §1 Purpose, Role, and Scope","level":2,"line_start":76,"line_end":92,"anchor":null},
+        {"header":"CF-16.410 §2 Why Independent Panels Exist","level":2,"line_start":93,"line_end":105,"anchor":null},
+        {"header":"CF-16.410 §3 Lawful Panel Definitions","level":2,"line_start":106,"line_end":126,"anchor":null},
+        {"header":"CF-16.410 §4 Minimum Lawful-Panel Requirements","level":2,"line_start":127,"line_end":142,"anchor":null},
+        {"header":"CF-16.410 §5 Publication and Pre-Assignment Transparency","level":2,"line_start":143,"line_end":160,"anchor":null},
+        {"header":"CF-16.410 §6 Mandatory Disclosures Before Merits Participation","level":2,"line_start":161,"line_end":192,"anchor":null},
+        {"header":"CF-16.410 §7 Recusal Triggers","level":2,"line_start":193,"line_end":216,"anchor":null},
+        {"header":"CF-16.410 §8 Recusal Challenge Workflow","level":2,"line_start":217,"line_end":238,"anchor":null},
+        {"header":"CF-16.410 §9 Strategic or Abusive Recusal","level":2,"line_start":239,"line_end":252,"anchor":null},
+        {"header":"CF-16.410 §10 Replacement and Substitute Selection","level":2,"line_start":253,"line_end":266,"anchor":null},
+        {"header":"CF-16.410 §11 Inability to Form an Independent Panel","level":2,"line_start":267,"line_end":289,"anchor":null},
+        {"header":"CF-16.410 §12 Certifier for Inability-to-Form Findings","level":2,"line_start":290,"line_end":304,"anchor":null},
+        {"header":"CF-16.410 §13 Backup-Forum Activation","level":2,"line_start":305,"line_end":324,"anchor":null},
+        {"header":"CF-16.410 §14 Interim Relief While Panel Independence Is Disputed","level":2,"line_start":325,"line_end":341,"anchor":null},
+        {"header":"CF-16.410 §15 Required Records for Panel Formation and Recusal","level":2,"line_start":342,"line_end":364,"anchor":null},
+        {"header":"CF-16.410 §16 Independent Representative Appointment","level":2,"line_start":365,"line_end":384,"anchor":null},
+        {"header":"CF-16.410 §17 Interim Hold on a Panel Member or Seat Holder","level":2,"line_start":385,"line_end":402,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md": {
-      "total_lines": 476,
+      "total_lines": 472,
       "sections": [
-        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":476,"anchor":null},
-        {"header":"CF-16.415 §1 Purpose, Role, and Scope","level":2,"line_start":73,"line_end":98,"anchor":null},
-        {"header":"CF-16.415 §2 Why Forum Routing Exists","level":2,"line_start":99,"line_end":111,"anchor":null},
-        {"header":"CF-16.415 §3 Published Intake Classes","level":2,"line_start":112,"line_end":121,"anchor":null},
-        {"header":"CF-16.415 §4 Intake Triage Body","level":2,"line_start":122,"line_end":171,"anchor":null},
-        {"header":"CF-16.415 §4.1 Repeated Filings","level":3,"line_start":144,"line_end":171,"anchor":null},
-        {"header":"CF-16.415 §5 Natural-Systems Representatives","level":2,"line_start":172,"line_end":188,"anchor":null},
-        {"header":"CF-16.415 §6 Capacity-Failure Routing","level":2,"line_start":189,"line_end":204,"anchor":null},
-        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":205,"line_end":243,"anchor":null},
-        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":244,"line_end":282,"anchor":null},
-        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":283,"line_end":329,"anchor":null},
-        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":330,"line_end":379,"anchor":null},
-        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":380,"line_end":437,"anchor":null},
-        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":438,"line_end":476,"anchor":null}
+        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":472,"anchor":null},
+        {"header":"CF-16.415 §1 Purpose, Role, and Scope","level":2,"line_start":69,"line_end":94,"anchor":null},
+        {"header":"CF-16.415 §2 Why Forum Routing Exists","level":2,"line_start":95,"line_end":107,"anchor":null},
+        {"header":"CF-16.415 §3 Published Intake Classes","level":2,"line_start":108,"line_end":117,"anchor":null},
+        {"header":"CF-16.415 §4 Intake Triage Body","level":2,"line_start":118,"line_end":167,"anchor":null},
+        {"header":"CF-16.415 §4.1 Repeated Filings","level":3,"line_start":140,"line_end":167,"anchor":null},
+        {"header":"CF-16.415 §5 Natural-Systems Representatives","level":2,"line_start":168,"line_end":184,"anchor":null},
+        {"header":"CF-16.415 §6 Capacity-Failure Routing","level":2,"line_start":185,"line_end":200,"anchor":null},
+        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":201,"line_end":239,"anchor":null},
+        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":240,"line_end":278,"anchor":null},
+        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":279,"line_end":325,"anchor":null},
+        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":326,"line_end":375,"anchor":null},
+        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":376,"line_end":433,"anchor":null},
+        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":434,"line_end":472,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md": {
@@ -3905,19 +3905,19 @@
       ]
     },
     "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md": {
-      "total_lines": 399,
+      "total_lines": 395,
       "sections": [
-        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":399,"anchor":null},
-        {"header":"CF-16.470 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":86,"anchor":null},
-        {"header":"CF-16.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":87,"line_end":100,"anchor":null},
-        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":101,"line_end":208,"anchor":null},
-        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":148,"line_end":208,"anchor":null},
-        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":209,"line_end":242,"anchor":null},
-        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":243,"line_end":272,"anchor":null},
-        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":273,"line_end":301,"anchor":null},
-        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":302,"line_end":329,"anchor":null},
-        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":330,"line_end":365,"anchor":null},
-        {"header":"Relationship to Existing Files","level":2,"line_start":366,"line_end":399,"anchor":null}
+        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":395,"anchor":null},
+        {"header":"CF-16.470 §1 Purpose, Role, and Scope","level":2,"line_start":58,"line_end":82,"anchor":null},
+        {"header":"CF-16.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":83,"line_end":96,"anchor":null},
+        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":97,"line_end":204,"anchor":null},
+        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":144,"line_end":204,"anchor":null},
+        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":205,"line_end":238,"anchor":null},
+        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":239,"line_end":268,"anchor":null},
+        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":269,"line_end":297,"anchor":null},
+        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":298,"line_end":325,"anchor":null},
+        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":326,"line_end":361,"anchor":null},
+        {"header":"Relationship to Existing Files","level":2,"line_start":362,"line_end":395,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.475_sentience_status_record.md": {
