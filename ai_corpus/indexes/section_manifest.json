@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:05:25+00:00",
+  "generated_at": "2026-12-14T05:12:02+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2186,22 +2186,22 @@
       ]
     },
     "subcore_09.050_new_material_authority_system_reopening.md": {
-      "total_lines": 366,
+      "total_lines": 426,
       "sections": [
-        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":366,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":23,"line_end":47,"anchor":null},
-        {"header":"3. New Material Authority","level":3,"line_start":48,"line_end":315,"anchor":"#3-new-material-authority"},
-        {"header":"3.1 What Counts as New Material Authority","level":4,"line_start":56,"line_end":80,"anchor":"#31-what-counts-as-new-material-authority"},
-        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":81,"line_end":165,"anchor":"#32-recertification-for-new-material-authority"},
-        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":166,"line_end":189,"anchor":"#33-blockers-to-clearing-new-material-authority"},
-        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":190,"line_end":252,"anchor":"#34-risks-of-new-material-authority"},
-        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":198,"line_end":210,"anchor":"#341-readiness-for-the-risks"},
-        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":211,"line_end":220,"anchor":"#342-when-silence-does-not-clear"},
-        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":221,"line_end":243,"anchor":"#343-unorthodox-risk-plans"},
-        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":244,"line_end":252,"anchor":"#344-checking-that-the-plan-works"},
-        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":253,"line_end":315,"anchor":"#35-readiness-before-an-institution-begins-operations"},
-        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":316,"line_end":366,"anchor":"#4-reopening-the-institutions-systems"}
+        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":426,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":33,"line_end":67,"anchor":null},
+        {"header":"3. New Material Authority","level":3,"line_start":68,"line_end":362,"anchor":"#3-new-material-authority"},
+        {"header":"3.1 What Counts as New Material Authority","level":4,"line_start":86,"line_end":112,"anchor":"#31-what-counts-as-new-material-authority"},
+        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":113,"line_end":203,"anchor":"#32-recertification-for-new-material-authority"},
+        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":204,"line_end":227,"anchor":"#33-blockers-to-clearing-new-material-authority"},
+        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":228,"line_end":290,"anchor":"#34-risks-of-new-material-authority"},
+        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":236,"line_end":248,"anchor":"#341-readiness-for-the-risks"},
+        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":249,"line_end":258,"anchor":"#342-when-silence-does-not-clear"},
+        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":259,"line_end":281,"anchor":"#343-unorthodox-risk-plans"},
+        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":282,"line_end":290,"anchor":"#344-checking-that-the-plan-works"},
+        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":291,"line_end":362,"anchor":"#35-readiness-before-an-institution-begins-operations"},
+        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":363,"line_end":426,"anchor":"#4-reopening-the-institutions-systems"}
       ]
     },
     "subcore_09.060_institutional_alignment_certification_records_recertification.md": {
