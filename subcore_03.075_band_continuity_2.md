@@ -681,7 +681,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - time horizons; and
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Secondary measure:** [Risk](subcore_03.075_band_continuity_2.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Material Risk](subcore_03.085_band_oversight.md#material-risk) — co-measures that can defeat evaluation when risk pathways or stakes are ignored.
+  - **Secondary measure:** co-measures:
+    - [Risk](subcore_03.075_band_continuity_2.md#risk);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Materiality](subcore_03.085_band_oversight.md#materiality); and
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    These co-measures can defeat evaluation when risk pathways or stakes are ignored.
 
     **Secondary assessment:** When checking the primary answer, ask whether evaluation depth matches material stake under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
 <a id="risk-evaluation-c"></a>
