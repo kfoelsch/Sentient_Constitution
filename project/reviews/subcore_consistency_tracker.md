@@ -80,7 +80,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 42 | 9-E | [subcore_09.050_new_material_authority_system_reopening.md](../../subcore_09.050_new_material_authority_system_reopening.md) | Done |  |
 | 43 | 9-F | [subcore_09.060_institutional_alignment_certification_records_recertification.md](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | Done | Compare with twin 8-F; former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 44 | 10-A | [subcore_10.010_standing_record_event_types_fields_custody.md](../../subcore_10.010_standing_record_event_types_fields_custody.md) | Done |  |
-| 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 45 | 10-B | [subcore_10.020_standing_assessment.md](../../subcore_10.020_standing_assessment.md) | Cleanup done; decision pending | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 46 | 10-C | [subcore_10.030_route_descriptor_constitutional_input_tables.md](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | Not checked |  |
 | 47 | 10-D | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 48 | 10-E | [subcore_10.050_integration_record_processing_order.md](../../subcore_10.050_integration_record_processing_order.md) | Not checked |  |

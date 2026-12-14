@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1550
+# Archived doc_architecture move history: moves 1527–1551
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -51,3 +51,24 @@ Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand five hundred and forty-ninth move (Deming and practical results, 2026-12-12, historical context only, committed).** Custodian suggestion in session. [What Is This?](../README.md#what-is-this) links Deming’s 1950 address and Marty Laurent’s account of improved output and quality at a General Motors plant. The example illustrates achievable gains in manufacturing while leaving the governance claim open to measurement. No change to duties or scope.
 
 **One thousand five hundred and fiftieth move (Nine mechanisms and observed gaps, 2026-12-12, draft analysis only, committed).** Custodian request in session. The [gap analysis](../project/analysis/faster_cheaper_better_gap_analysis_2026-12-12.md) compares expected gains in speed, cost, and quality with routing probes, ten merged pull requests, the Pages deployment gate, and the available trial records. It identifies what to verify next before claiming savings. No change to duties, tools, or audits.
+
+**One thousand five hundred and fifty-first move (Subcore 7-E consistency check, 2026-12-12, two meaning fixes plus wiring and layout, committed).** Custodian decisions in session, after the CONSISTENCY-CHECK-01 report on [Subcore 7-E](../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*). Two meaning changes the custodian approved:
+- **Naming a sentient:** §5 keeps the exception that lets a warning name a sentient who alone runs an activity carrying a material risk at scale to others. It now calls that a published lawful exception under Chapter Seven §3 (*Information handling and privacy*), and §7 (*Proportion*) allows it, so the two sections no longer conflict.
+- **Self-accepted risk:** the §4 "Not watched" exclusion now follows Chapter Two §4.1. Risk accepted by a Developing Sentient, or by a sentient without present capacity to accept it, stays watched.
+
+Wiring and cleanup:
+- **Missing links to other files:**
+  - §6 adds the Subcore 9-E §3.5 readiness referral;
+  - §8 adds the Public Research Evaluation Office (Subcore 7-J);
+  - §3 states the separation from the Public Safety Office that Chapter Seven §4 requires;
+  - §4 points to the Subcore 11-A §4.5 route for a missed review;
+  - §5 links Article XVIII-D for required responses.
+- **Ownership and grounding:** §1 Role names the practice-license risk finding (Article XIII-D). *Grounded in* adds Article XIII-D and the Timeliness leg, and quotes the Two Fundamental Questions in full ("unrewarded or is penalized").
+- **House style:**
+  - "Chapter scope" becomes "Subcore scope";
+  - fourteen cites to Chapter Seven §3, Chapter Two §§4.1 and 17.8, and Subcore 7-C §4 are linked;
+  - LEQU is spelled out;
+  - LONG-LIST-01 now passes;
+  - the heavy bullets, the inline list, and the practice-license paragraph are split into labeled sub-items.
+
+Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Separate money* now says what a funding floor is, links Chapter Seven §3 (*Protected funding*), and explains why neither office may touch the other's budget. At the custodian's request, §4 *Where it looks first* now notes that certification already plans for risk (Subcore 8-B §4.2.1 for systems; Subcore 9-B §4 and 9-E §3.4.1 for Institutions), and that the office adds an outside view and refers what it finds to the certifier. At the custodian's request, §4 is split into numbered subsections, each with a plain-terms line: §4.1 *What It Watches*, §4.2 *How It Assesses Risk*, §4.3 *Practice License and Clearance Findings*, and §4.4 *Where Its Information Comes From*. Article XIII-D's Trace and the practice-license regression scenarios (catalog and generated file) now cite §4.3. §4.2 *One measure of risk* is split into sub-items (what counts, who bears it, how large), wording only. No change to the office's powers, clocks, or thresholds. AI corpus indexes regenerated.
