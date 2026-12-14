@@ -92,15 +92,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity),
-  - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
-  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability),
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
-  - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing),
-  - [Harm](subcore_03.070_band_accountability_3.md#harm),
-  - [Risk](subcore_03.075_band_continuity_2.md#risk), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **Environmental substrate and recovery:**
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+    - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
+  - **Footprint and future continuity:**
+    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint);
+    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability); and
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility).
+  - **Standing and impact controls:**
+    - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing);
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Risk](subcore_03.075_band_continuity_2.md#risk); and
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 
 </details>
 
