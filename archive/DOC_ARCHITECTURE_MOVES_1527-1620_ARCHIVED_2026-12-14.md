@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1619
+# Archived doc_architecture move history: moves 1527–1620
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -250,3 +250,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and eighteenth move (Subcore 19-D consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md#subcore-19-d-safeguards-for-those-at-risk-of-violence-and-survivors) (*Safeguards for Those at Risk of Violence and Survivors*) was compared with Chapters Thirteen, Seventeen, and Nineteen, Articles III-A, VII-A, XXVIII-H, and XXIX-B, Subcores 4-A, 19-A, and 19-C, and the Institutions Corpus. No change of meaning. Cleanup, 6 items: the placement note gains Upstream and Downstream lines, and Trace blocks added to all five sections.
 
 **One thousand six hundred and nineteenth move (Subcore 20-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-A](../subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure*) was compared with Chapters Two and Twenty, Article XV-A, and the Institutions Corpus. No change of meaning. Cleanup, 5 items: 1 long list grouped, Trace blocks added to all three sections, and the section 1 plain-terms line moved to the top.
+
+**One thousand six hundred and twentieth move (Subcore 20-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-B](../subcore_20.020_selection_funding.md#subcore-20-b-selection-funding) (*Selection Funding*) was compared with Chapter Twenty, Articles XI-B, XV-A, and XXXII-A, Subcore 7-A, and the Institutions and Joint Structure Corpora. No change of meaning. Cleanup, 12 items: Trace blocks added to all eight sections, the section 1 plain-terms line moved to the top, the protected-identity sub-items re-indented, and the two downstream pointers linked.

@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1619:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1619_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1619_ARCHIVED_2026-12-14.md) (base commit `29bf624`). Entries retain their original wording.
-
-**One thousand six hundred and twentieth move (Subcore 20-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-B](subcore_20.020_selection_funding.md#subcore-20-b-selection-funding) (*Selection Funding*) was compared with Chapter Twenty, Articles XI-B, XV-A, and XXXII-A, Subcore 7-A, and the Institutions and Joint Structure Corpora. No change of meaning. Cleanup, 12 items: Trace blocks added to all eight sections, the section 1 plain-terms line moved to the top, the protected-identity sub-items re-indented, and the two downstream pointers linked.
+**Historical moves 1527–1620:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1620_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1620_ARCHIVED_2026-12-14.md) (base commit `90bc74a`). Entries retain their original wording.
 
 **One thousand six hundred and twenty-first move (Subcore 20-C consistency check; cleanup only; 2026-12-14; committed).** [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*) was compared with Chapters Twelve, Fourteen, Sixteen, and Twenty, Articles X-B and XXVIII, and Chapter Three. No change of meaning. Cleanup, 17 items: 4 long lists grouped, Trace blocks added to all eight sections, a stale reference to Chapter Twenty-One (the old forum chapter) in section 8 now names Chapter Sixteen, two broken bold cross-references repaired, the Chapter Sixteen link given its anchor, and a lower-case sentence start fixed.
 
@@ -1748,5 +1746,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand six hundred and sixty-ninth move (CJS-3.135 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.135](corpus_joint_structure/cjs_03.135_integrative_operations.md) (*Integrative Operations*) was compared with Chapters Seventeen and Twenty-Four and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: two Trace blocks regrouped.
 
 **One thousand six hundred and seventieth move (CJS-3.140 consistency check; cleanup only; 2026-12-14; committed).** [CJS-3.140](corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) (*oDef Parse Mechanics*) was compared with Chapters Two, Three, and Twenty-Four, Subcores 3-A and 3-B, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 2 items: the Trace of each of §13 and §14 no longer lists its own section under Read with.
+
+**One thousand six hundred and seventy-first move (CJS-6.105 consistency check; cleanup only; 2026-12-14; committed).** [CJS-6.105](corpus_joint_structure/cjs_06.105_support_hosting_classification.md) (*Support, Hosting, and Classification*) was compared with Chapters Six and Sixteen, Subcore 3, and the other corpora. No change of meaning and nothing to migrate to the subcore. Cleanup, 4 items: a self-reference removed from the §9 Trace; a bare §6 link given its chapter; and Adjudication and Dispute Resolution and Material Control Line linked to their definitions.
 
 **Next file:** [README.md](README.md)
