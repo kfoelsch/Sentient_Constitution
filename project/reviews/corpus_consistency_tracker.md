@@ -44,7 +44,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 24 | [cs_04.330_decentralized_continuity_partition_resilience.md](../../corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md) | Done |  |
 | 25 | [cs_04.335_resource_allocation_funding_stewardship.md](../../corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) | Done |  |
 | 26 | [cs_04.340_system_requirements.md](../../corpus_systems/cs_04.340_system_requirements.md) | Done |  |
-| 27 | [cs_04.345_design_testing_verification_deployment.md](../../corpus_systems/cs_04.345_design_testing_verification_deployment.md) | Not checked |  |
+| 27 | [cs_04.345_design_testing_verification_deployment.md](../../corpus_systems/cs_04.345_design_testing_verification_deployment.md) | Done |  |
 | 28 | [cs_04.350_adoption_transition_constitution_migration_governance.md](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md) | Not checked |  |
 | 29 | [cs_04.355_subversion_response_replacement_reconstitution.md](../../corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md) | Not checked |  |
 | 30 | [cs_08.305_system_classification_machinery.md](../../corpus_systems/cs_08.305_system_classification_machinery.md) | Not checked |  |
