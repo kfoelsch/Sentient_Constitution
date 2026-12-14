@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1612:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1612_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1612_ARCHIVED_2026-12-14.md) (base commit `318d2c08c`). Entries retain their original wording.
-
-**One thousand six hundred and thirteenth move (Subcore 16-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 16-B](subcore_16.020_forum_case_seats_contest_routing.md#subcore-16-b-forum-case-seats-and-contest-routing) (*Forum Case Seats and Contest Routing*) was compared with Chapters Six, Thirteen, Sixteen, and Seventeen, Subcores 8-F, 9-F, 10-B, and 16-A, and the Forum and Institutions Corpora. No change of meaning. Cleanup, 15 items: 6 long lists grouped, Trace blocks added to all seven sections, the section 1 plain-terms line moved to the top, and the placement note now says Chapter Sixteen keeps the one-line guarantees.
+**Historical moves 1527–1613:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1613_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1613_ARCHIVED_2026-12-14.md) (base commit `8e8354f2a`). Entries retain their original wording.
 
 **One thousand six hundred and fourteenth move (Subcore 18-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 18-A](subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) was compared with Chapters Two, Four, Eighteen, and Nineteen and the Institutions Corpus. No change of meaning. Cleanup, 21 items: 11 long lists grouped (the revenue-priority groups keep their order) and Trace blocks added to all ten sections.
 
@@ -1749,5 +1747,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand six hundred and sixty-second move (Subcore 3-L3 Ecological Recovery Capacity grouping; 2026-12-14; layout only; uncommitted).** Grouped the Trace links, causal pathways, and co-measures by ecological conditions, risk and continuity, recovery concepts, and effects on thresholds, capacity, and time. The focused long-list count fell from 69 to 66; 25 inline-list flags remain. No assessment item or scope changed.
 
 **One thousand six hundred and sixty-third move (Subcore 3-L3 Ecological Footprint Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as cluster and ecological conditions, environmental and intergenerational context, and evidence and evaluation. The focused long-list count fell from 66 to 65; 25 inline-list flags remain. No owner floor or scope changed.
+
+**One thousand six hundred and sixty-fourth move (Subcore 3-L3 Sustainability Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as ecological foundations and continuity, and capacity and stewardship. The focused long-list count fell from 65 to 64; 25 inline-list flags remain. No owner floor or scope changed.
 
 **Next file:** [README.md](README.md)

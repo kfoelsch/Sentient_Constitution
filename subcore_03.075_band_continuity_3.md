@@ -322,13 +322,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Principles: [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and **Article I-A** (*Environmental Preconditions and Ecological Integrity*) / I-B ecological disciplines.
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity),
-  - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint),
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions),
-  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency), and
-  - [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation).
+  - **Ecological foundations and continuity:**
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity);
+    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint);
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility).
+  - **Capacity and stewardship:**
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency); and
+    - [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation).
 
 </details>
 
