@@ -18,6 +18,16 @@ Subcore 8-A is the constitutional owner of **system classification**: the dimens
 
 ### 1. Classification Dimensions and Real-World Application
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity.md#dependency).
+
+</details>
+
+<br>
+
 *In plain terms: this is where the Constitution says how big a system's stakes are. Assess dependency, risk, and impact together, apply that assessment to real operating conditions, and escalate to the highest class those conditions require. Every system gets an impact class and a dependency type, and the class sets how much scrutiny and duty the system carries everywhere else in the Constitution.*
 
 <a id="11-classification-dimensions"></a>
@@ -30,11 +40,14 @@ Classify every material-impact system on these together under real-world and for
 - **Dependency** — how much others rely on the system, and whether workable alternatives exist
   - **dependency chains** upstream and downstream
 - **Risk** — harm from failure, misuse, or degradation, including:
-  - how **likely** it is
-  - how **fast** it arrives
-  - how **severe** it is
-  - whether it can be **undone**
-  - **immediate**, **delayed**, **cumulative**, and **irreversible** effects
+  - **How it arrives:**
+    - how **likely** it is
+    - how **fast** it arrives
+  - **How bad it is:**
+    - how **severe** it is
+    - whether it can be **undone**
+  - **When effects land:**
+    - **immediate**, **delayed**, **cumulative**, and **irreversible** effects
 - **Impact** — how wide, how large, and how severe the effects are on sentients, environments, and other systems
   - **interaction** effects that produce emergent outcomes
 - **Aggregate** effects at scale (actual and foreseeable), including when many similar systems produce cumulative effects that materially change conditions
@@ -53,6 +66,16 @@ Classification must match how the system actually operates — not a best-case l
 Use the **highest applicable** classification where credible risk touches **survival-critical** systems, **foundational** infrastructure, or **large-scale** sentient wellbeing. Reclassify when dependency, risk, impact, interaction, or scale changes conditions materially — including through aggregation, coupling, or adversarial dynamics.
 
 ### 2. Why Systems Are Classified
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
+
+</details>
+
+<br>
 
 *In plain terms: a water supply and a hobby website do not carry the same duties. Classifying systems puts the heaviest duties where failure would do the most harm.*
 
@@ -75,6 +98,16 @@ If every system carried the full weight of every duty, small and private systems
 
 ### 3. Criticality, Concentration, Temporal, and Adversarial Factors
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+
+</details>
+
+<br>
+
 *In plain terms: watch time-sensitive harm, concentration of control, delayed tipping points, and adversarial misuse — and reclassify when any of those change the picture.*
 
 <a id="31-concentration-thresholds-and-mitigation-triggers"></a>
@@ -82,15 +115,17 @@ If every system carried the full weight of every duty, small and private systems
 
 Operators must maintain **concentration monitoring** tied to class-scaled obligations, including the following:
 
-- For systems with **material external** impact (especially **Class A, B, and C**), define and maintain **concentration indicators** (e.g. control-share persistence, dependency concentration, interface gatekeeping, allocation-influence concentration)
-- Define **trigger thresholds** for escalation, independent review, and mitigation intervention
-- Define **mitigation playbooks** proportionate to severity, which may include:
-  - authority partitioning
-  - interoperability/portability expansion
-  - access non-discrimination controls
-  - structural separation where required
-- When triggers fire, **record and execute** a time-bound mitigation plan
-- Failure to define thresholds, disclose concentration status, or implement triggered mitigation is **classification-governance non-compliance** and may require **stricter** reclassification
+- **Setting up monitoring:**
+  - For systems with **material external** impact (especially **Class A, B, and C**), define and maintain **concentration indicators** (e.g. control-share persistence, dependency concentration, interface gatekeeping, allocation-influence concentration)
+  - Define **trigger thresholds** for escalation, independent review, and mitigation intervention
+  - Define **mitigation playbooks** proportionate to severity, which may include:
+    - authority partitioning
+    - interoperability/portability expansion
+    - access non-discrimination controls
+    - structural separation where required
+- **Acting on it:**
+  - When triggers fire, **record and execute** a time-bound mitigation plan
+  - Failure to define thresholds, disclose concentration status, or implement triggered mitigation is **classification-governance non-compliance** and may require **stricter** reclassification
 
 <a id="32-operational-criticality-threshold"></a>
 **3.2. Operational criticality threshold.**
@@ -130,13 +165,16 @@ For a system claimed to remain **Class P**, that evaluation becomes mandatory up
 
 **System classification** must be **reassessed** whenever material changes alter impact, dependency, or risk. Reclassification must reflect the **highest applicable** classification under updated conditions, including the following:
 
-- **Do** **not** retain a prior classification where underlying conditions no longer support it
-- **Reassess** where **scale, reach, or adoption** materially increases
-- **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
-- **Reassess** where **new couplings** introduce emergent or cross-domain effects
-- **Reassess** where **adversarial** dynamics, misuse potential, or threat exposure changes materially
-- **Reassess** where **resilience, redundancy, or fallback** is degraded or removed
-- **Reassess** where **failure modes** (including delayed or cascading effects) are newly identified or materially revised
+- **Keep it current:**
+  - **Do** **not** retain a prior classification where underlying conditions no longer support it
+- **Reassess for growth:**
+  - **Reassess** where **scale, reach, or adoption** materially increases
+  - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
+  - **Reassess** where **new couplings** introduce emergent or cross-domain effects
+- **Reassess for new risk:**
+  - **Reassess** where **adversarial** dynamics, misuse potential, or threat exposure changes materially
+  - **Reassess** where **resilience, redundancy, or fallback** is degraded or removed
+  - **Reassess** where **failure modes** (including delayed or cascading effects) are newly identified or materially revised
 
 Classification reassessment under this subsection must be:
 
@@ -147,17 +185,29 @@ Governance timing for acting on these triggers — including reclassification in
 
 ### 4. Dependency Types (Dep-A–P)
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record).
+
+</details>
+
+<br>
+
 *In plain terms: separately record how hard it is to replace the system — Absolute, Operational, Coordination, Limited, or none meaningful — using Dep-A through Dep-P so the dependency axis stays distinct from impact Class A–P, even when the letter bands match.*
 
 **Dual-axis rule:** **Impact classes** use **Class A–P**. **Dependency types** use **Dep-A–P** (same letter band, `Dep-` prefix). This section owns **dependency types** (reliance categories). **[Subcore 8-A §§7–12](#7-system-impact-classifications)** owns **impact classes** (Survival-critical through Personal/private). A [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record) must state **both** the applicable **dependency type(s)** and the **impact class**. Matching letter bands **correlate often** but **do not** collapse the axes into one finding.
 
 **Dependency, interaction, and boundary classification overview:** System classification reflects combined impact, dependency, and risk. **Dependency classification** describes structure and strength of reliance, and must account for the following when they materially alter reliance:
 
-- dependency **chains**
-- **interaction** and **emergent** effects (reflect **combined** effects; **highest applicable** classification governs)
-- **aggregation**
-- **substitutability**
-- **adversarial** dynamics, including **intentional manipulation**, **coordinated attack**, and **strategic degradation** when they materially alter behavior or risk
+- **How dependence spreads:**
+  - dependency **chains**
+  - **interaction** and **emergent** effects (reflect **combined** effects; **highest applicable** classification governs)
+  - **aggregation**
+- **Replacement and attack:**
+  - **substitutability**
+  - **adversarial** dynamics, including **intentional manipulation**, **coordinated attack**, and **strategic degradation** when they materially alter behavior or risk
 
 All system classifications must:
 
@@ -171,13 +221,25 @@ All system classifications must:
 
 Standardized reliance categories:
 
-- <a id="41-class-a-absolute-dependency"></a><a id="41-dep-a-absolute-dependency"></a>**Dep-A — Absolute dependency** — no viable fallback, redundancy, or substitution within **survival-relevant** timeframes; loss of continuity yields immediate or near-immediate loss of survival conditions
-- <a id="42-class-b-operational-dependency"></a><a id="42-dep-b-operational-dependency"></a>**Dep-B — Operational dependency** — required for **normal** functioning of dependents; fallback, redundancy, or substitution exists within survival-relevant timeframes
-- <a id="43-class-c-coordination-dependency"></a><a id="43-dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** — materially shapes coordination, interaction, or outcomes across participants or systems, but is **not** required for core functional operation
-- <a id="44-class-l-limited-dependency"></a><a id="44-dep-l-limited-dependency"></a>**Dep-L — Limited dependency** — confined to **bounded** contexts; replaceable within reasonable time and effort without systemic impact
-- **Dep-P — No meaningful external dependency** — contained within a private unit or among voluntary participants; no reliance beyond that boundary
+- **Required dependencies:**
+  - <a id="41-class-a-absolute-dependency"></a><a id="41-dep-a-absolute-dependency"></a>**Dep-A — Absolute dependency** — no viable fallback, redundancy, or substitution within **survival-relevant** timeframes; loss of continuity yields immediate or near-immediate loss of survival conditions
+  - <a id="42-class-b-operational-dependency"></a><a id="42-dep-b-operational-dependency"></a>**Dep-B — Operational dependency** — required for **normal** functioning of dependents; fallback, redundancy, or substitution exists within survival-relevant timeframes
+- **Lighter dependencies:**
+  - <a id="43-class-c-coordination-dependency"></a><a id="43-dep-c-coordination-dependency"></a>**Dep-C — Coordination dependency** — materially shapes coordination, interaction, or outcomes across participants or systems, but is **not** required for core functional operation
+  - <a id="44-class-l-limited-dependency"></a><a id="44-dep-l-limited-dependency"></a>**Dep-L — Limited dependency** — confined to **bounded** contexts; replaceable within reasonable time and effort without systemic impact
+  - **Dep-P — No meaningful external dependency** — contained within a private unit or among voluntary participants; no reliance beyond that boundary
 
 ### 5. Boundaries, Timeframes, and Resilience
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure).
+
+</details>
+
+<br>
 
 *In plain terms: decide what counts as “the system” by what it actually affects, say out loud how much time sentients have when it fails, make it tough enough to take a hit, and able to keep going or recover in time.*
 
@@ -192,18 +254,31 @@ This subsection sets out how system boundaries, timeframes, and resilience are a
   - Use a published, shared, checkable way to define how much time matters for survival when this system fails
   - State those time assumptions in the classification — including any environmental, technological, or local conditions they depend on
 - <a id="53-resilience-and-continuity-requirements"></a>**Resilience**
-  - Build toughness that matches the class under stress, disruption, partial failure, or attack
-  - Match the measures to how bad failure would be
-  - Keep the system working well enough under stress and partial failure
-  - Stop failure from cascading through systems that depend on it
-  - Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
-  - Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
+  - **Matching the class:**
+    - Build toughness that matches the class under stress, disruption, partial failure, or attack
+    - Match the measures to how bad failure would be
+  - **Holding up under stress:**
+    - Keep the system working well enough under stress and partial failure
+    - Stop failure from cascading through systems that depend on it
+  - **Backups and limits:**
+    - Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
+    - Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
 - <a id="54-continuity"></a>**Continuity**
   - Keep running, degrade safely, or shut down safely — whichever fits the class and the situation
   - Recover in timeframes that match the class
   - Scale continuity with how much sentients, environments, and the info-sphere are affected; how much others depend on it; and whether harm could cascade or become permanent
 
 ### 6. Domain Taxonomy, Ordinary Examples, and Scarce-Capacity Handling
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (*System Alignment Certification Evaluation*).
+- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+
+</details>
+
+<br>
 
 *In plain terms: publish a map of real-world domains so sentients can find what is governed, apply ordinary market and intermediary examples honestly, and when capacity is scarce put survival-critical traffic first.*
 
@@ -213,17 +288,21 @@ This subsection sets out how system boundaries, timeframes, and resilience are a
 Adopters and governed institutions should keep a published crosswalk that places major industries and regulatory domains against **this Subcore** and **CS-20.305 — Critical system stewardship**. The map helps sentients locate governed scope and compare similar domains — it does **not** replace class, stewardship level, or impact analysis.
 
 At minimum, publish entries for:
-- **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
-- **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
-- **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
-- **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
-- **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
-- **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
-- **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
-- **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
-- **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
-- **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
-- **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
+- **Land, resources, and building:**
+  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
+  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
+  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
+- **Energy, transport, and industry:**
+  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
+  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
+  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
+- **Health, information, and money:**
+  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
+  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
+  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
+- **Learning and services:**
+  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
+  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
 
 Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real impact, dependency, or risk is higher than that domain’s usual pattern.
 
@@ -268,17 +347,21 @@ When a system offers scarce capacity — network access, compute, model inferenc
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification dimensions and real-world application* — Chapter Three owns meanings; this Subcore applies them).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — dual axis with this catalog).
-- Read with: [Material Impact](subcore_03.085_band_oversight.md#material-impact); [Materiality](subcore_03.085_band_oversight.md#materiality); [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
-- Read with:
-  - [Dependency](subcore_03.075_band_continuity.md#dependency);
-  - [Risk](subcore_03.075_band_continuity.md#risk);
-  - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure);
-  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
-- Read with: [Systemic](subcore_03.075_band_continuity.md#systemic); [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality); [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record).
-- Read with: [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*forum materiality tiers A/B/C/L/P — alphabet mirror only*).
-- Read with: [§13 classification as steward](#13-classification-as-steward) (*Classification as steward* — CSS follows impact class and Dep-A / Dep-B; Class C gated).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification dimensions and real-world application* — Chapter Three owns meanings; this Subcore applies them).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — dual axis with this catalog).
+- **Read with:**
+  - **Definitions:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact); [Materiality](subcore_03.085_band_oversight.md#materiality); [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+    - **Implementation terms:**
+      - [Dependency](subcore_03.075_band_continuity.md#dependency);
+      - [Risk](subcore_03.075_band_continuity.md#risk);
+      - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure);
+      - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk).
+    - [Systemic](subcore_03.075_band_continuity.md#systemic); [Systemic Materiality](subcore_03.075_band_continuity.md#systemic-materiality); [System Classification Record](subcore_03.075_band_continuity.md#system-classification-record).
+  - **Related sections:**
+    - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*forum materiality tiers A/B/C/L/P — alphabet mirror only*).
+    - [§13 classification as steward](#13-classification-as-steward) (*Classification as steward* — CSS follows impact class and Dep-A / Dep-B; Class C gated).
 
 </details>
 
@@ -315,19 +398,24 @@ Duty intensity is scaled by [Materiality](subcore_03.085_band_oversight.md#mater
 | **P** | Personal, private-use, isolated, and experimental | Private use, or ordinary community activity below every domain-materiality line, without material externalization |
 
 **Aspect-comparative reading (primary):**
-- [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)
-- [§7.2 Neighbor Boundaries and Dependency-Axis Correlation](#72-neighbor-boundaries-and-dependency-axis-correlation)
-- [§7.3 Boundaries, Failures, and Substrate Ladder](#73-boundaries-failures-and-substrate-ladder)
-- [§7.4 Operational Interpretation Posture](#74-operational-interpretation-posture)
-- [§7.5 Reclassification Edges](#75-reclassification-edges)
-- [§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity)
+- **Who belongs in a class:**
+  - [§7.1 Eligibility and Threshold Differentials](#71-eligibility-and-threshold-differentials)
+  - [§7.2 Neighbor Boundaries and Dependency-Axis Correlation](#72-neighbor-boundaries-and-dependency-axis-correlation)
+- **How a class behaves:**
+  - [§7.3 Boundaries, Failures, and Substrate Ladder](#73-boundaries-failures-and-substrate-ladder)
+  - [§7.4 Operational Interpretation Posture](#74-operational-interpretation-posture)
+- **How it changes and what it owes:**
+  - [§7.5 Reclassification Edges](#75-reclassification-edges)
+  - [§7.6 Scaled-Duties Intensity](#76-scaled-duties-intensity)
 
 **Per-class cards (citation / known-class lookup):**
-- [§8 Class A](#8-class-a-survival-critical-foundational-and-irreplaceable-systems) — Survival-critical, foundational, and irreplaceable systems
-- [§9 Class B](#9-class-b-critical-high-dependency-systemically-significant-systems) — Critical, high-dependency, systemically significant systems
-- [§10 Class C](#10-class-c-coordinated-high-dependency-non-critical-systems) — Coordinated, high-dependency, non-critical systems
-- [§11 Class L](#11-class-l-local-limited-impact-and-non-critical-systems) — Local, limited-impact, and non-critical systems
-- [§12 Class P](#12-class-p-personal-private-use-isolated-and-experimental-systems) — Personal, private-use, isolated, and experimental systems
+- **Critical classes:**
+  - [§8 Class A](#8-class-a-survival-critical-foundational-and-irreplaceable-systems) — Survival-critical, foundational, and irreplaceable systems
+  - [§9 Class B](#9-class-b-critical-high-dependency-systemically-significant-systems) — Critical, high-dependency, systemically significant systems
+  - [§10 Class C](#10-class-c-coordinated-high-dependency-non-critical-systems) — Coordinated, high-dependency, non-critical systems
+- **Local and private classes:**
+  - [§11 Class L](#11-class-l-local-limited-impact-and-non-critical-systems) — Local, limited-impact, and non-critical systems
+  - [§12 Class P](#12-class-p-personal-private-use-isolated-and-experimental-systems) — Personal, private-use, isolated, and experimental systems
 
 
 #### 7.1 Eligibility and Threshold Differentials
@@ -342,13 +430,15 @@ Duty intensity is scaled by [Materiality](subcore_03.085_band_oversight.md#mater
 - **Not Class A when:** a viable substitute exists in survival-relevant time **and** failure does not directly cause loss of survival conditions → evaluate **B** or below
 
 **Class B — threshold** (all must hold)
-- Operationally required for **normal** dependent functioning
-- Failure does **not** independently cause **immediate** loss of survival conditions
-- Mitigable, bypassable, or recoverable within survival-relevant timeframes
-- Dependents **cannot** maintain **core functionality** (even degraded) without it
-- **Not Class B when:**
-  - dependents can continue in degraded/alternative configurations → **C**
-  - survival-critical path with no substitute → **A**
+- **All of these hold:**
+  - Operationally required for **normal** dependent functioning
+  - Failure does **not** independently cause **immediate** loss of survival conditions
+  - Mitigable, bypassable, or recoverable within survival-relevant timeframes
+  - Dependents **cannot** maintain **core functionality** (even degraded) without it
+- **Exceptions:**
+  - **Not Class B when:**
+    - dependents can continue in degraded/alternative configurations → **C**
+    - survival-critical path with no substitute → **A**
 
 **Class C — threshold**
 - At least Class C if it **materially shapes coordination outcomes** across populations or institutions (any geography), **or**
@@ -358,7 +448,9 @@ Duty intensity is scaled by [Materiality](subcore_03.085_band_oversight.md#mater
   - effects stay bounded/local without material coordination shaping → **L**
 
 **Class L — threshold**
-- External effects extend beyond a single private unit (as [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit) defines it) and are material: the Operating Party's own activity crosses a line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), or its effects are a material externalization of harm, risk, dependency, or constitutional burden (ordinary community activity below every line stays Class P)
+- External effects extend beyond a single private unit (as [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
+  - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); or
+  - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
 - Effects remain localized, bounded, non-systemic, and reasonably containable
 - No high-dependency reliance for large populations, critical functions, or foundational systems
 - **Not Class L when:**
@@ -378,59 +470,70 @@ Duty intensity is scaled by [Materiality](subcore_03.085_band_oversight.md#mater
 
 **Binding eligibility detail (normative):**
 
-- **Class A**
-  - A system is Class A if:
-    - its failure would, within **sentient survival-relevant timeframes**, **directly** cause **loss of survival conditions**; and
-    - **no viable** fallback, redundancy, or substitution exists within those timeframes
-  - Class A also **includes** systems that:
-    - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
-    - fail in ways that **result in immediate** loss of sentient life or survival conditions
-    - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
-    - **present credible** [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics
-  - **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
+- **Critical classes:**
+  - **Class A**
+    - A system is Class A if:
+      - its failure would, within **sentient survival-relevant timeframes**, **directly** cause **loss of survival conditions**; and
+      - **no viable** fallback, redundancy, or substitution exists within those timeframes
+    - Class A also **includes** systems that:
+      - **directly provide, control, or sustain** substrate-level systems required for sentient survival (e.g. food, water, energy, healthcare, environmental stability)
+      - fail in ways that **result in immediate** loss of sentient life or survival conditions
+      - **produce irreversible** loss of survival conditions or critical system integrity within relevant timeframes
+      - **present credible** [Existential Risk](subcore_03.075_band_continuity.md#existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics
+    - **Critical-path dependency:** reclassify as Class A where the system **lies on a dependency path** whose failure would cause loss of survival conditions within **sentient survival-relevant timeframes** and has **no viable** fallback, redundancy, or substitution within those timeframes
 
-- **Class B typical patterns**
-  - do **not** directly determine survival
-  - enable, mediate, or support survival-critical or other infrastructure-level systems without constituting a time-critical path whose failure independently causes immediate loss of sentient life
-  - are **operationally required** under normal conditions for effective operation, coordination, or accessibility of critical systems
-  - remain **recoverable, bypassable, or substitutable** within survival-relevant timeframes under contingency (even at significant disruption, degradation, or cost)
-  - viable fallback/redundancy/substitution exists so failure does **not** independently produce **immediate survival-critical** outcomes
-  - failures **propagate indirectly** through dependency chains
+  - **Class B typical patterns**
+    - **Its role:**
+      - do **not** directly determine survival
+      - enable, mediate, or support survival-critical or other infrastructure-level systems without constituting a time-critical path whose failure independently causes immediate loss of sentient life
+      - are **operationally required** under normal conditions for effective operation, coordination, or accessibility of critical systems
+    - **Its failure:**
+      - remain **recoverable, bypassable, or substitutable** within survival-relevant timeframes under contingency (even at significant disruption, degradation, or cost)
+      - viable fallback/redundancy/substitution exists so failure does **not** independently produce **immediate survival-critical** outcomes
+      - failures **propagate indirectly** through dependency chains
 
-- **Class C characteristics**
-  - **influence** coordination, interaction, or outcomes at scale
-  - are **not** an **operational dependency** required for **Class A or Class B** functioning
-  - serve as a **coordination or interaction layer**
-  - **organize, mediate, or shape** collective coordination, information visibility, exchange, or institutional behavior at scale
-  - **Failure behavior:**
-    - disrupts coordination at scale **without** preventing critical systems from operating
-    - remains **locally containable or sector-limited**
-    - does **not** produce system-wide operational collapse or cross-domain disruption beyond bounded contexts
+  - **Class C characteristics**
+    - **Its role:**
+      - **influence** coordination, interaction, or outcomes at scale
+      - are **not** an **operational dependency** required for **Class A or Class B** functioning
+      - serve as a **coordination or interaction layer**
+      - **organize, mediate, or shape** collective coordination, information visibility, exchange, or institutional behavior at scale
+    - **How it fails:**
+      - **Failure behavior:**
+        - disrupts coordination at scale **without** preventing critical systems from operating
+        - remains **locally containable or sector-limited**
+        - does **not** produce system-wide operational collapse or cross-domain disruption beyond bounded contexts
 
-- **Class L includes** systems that:
-  - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
-  - generate external effects **limited** in scope, scale, severity, and cumulative impact
-  - are material in one or more domains of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) beyond the private unit (for example, may take [Materially Binding Acts](subcore_03.070_band_accountability.md#materially-binding-act) that bind others), with effects that stay limited in scope, scale, and severity
-  - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
-  - involve participants who can **opt out, disengage, or transition** without disproportionate harm or loss
-  - **“Bounded”** covers:
-    - **immediate scope**
-    - **cumulative** scale and dependency intensity over time
-  - **Re-evaluation triggers:**
-    - incremental expansion in reliance, user base, or functional necessity that makes disengagement **materially difficult** requires **re-evaluation**
-    - sufficient scale for **cumulative or systemic** effects requires **reclassification**
+- **Local and private classes:**
+  - **Class L includes** systems that:
+    - **What it covers:**
+      - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+      - generate external effects **limited** in scope, scale, severity, and cumulative impact
+      - are material in one or more domains of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) beyond the private unit (for example, may take [Materially Binding Acts](subcore_03.070_band_accountability.md#materially-binding-act) that bind others), with effects that stay limited in scope, scale, and severity
+    - **What it is not:**
+      - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
+      - involve participants who can **opt out, disengage, or transition** without disproportionate harm or loss
+    - **Bounds and growth:**
+      - **“Bounded”** covers:
+        - **immediate scope**
+        - **cumulative** scale and dependency intensity over time
+      - **Re-evaluation triggers:**
+        - incremental expansion in reliance, user base, or functional necessity that makes disengagement **materially difficult** requires **re-evaluation**
+        - sufficient scale for **cumulative or systemic** effects requires **reclassification**
 
-- **Class P typical patterns** (two patterns: a private unit, and ordinary community activity)
-  - **Private-unit pattern:**
-    - operated **by and for** a single sentient, household, or tightly bounded unit
-    - participants are **aware** and **consent** at a level appropriate to impact
-    - contexts are **controlled, private, isolated, sandboxed**, or bounded
-    - **no meaningful dependency** for outside sentients or systems
-    - **Shared infrastructure use** (networks, platforms, utilities) does not by itself disqualify Class P if:
-      - use remains ordinary and non-disruptive
-      - it introduces no nontrivial external risk/burden/dependency
-      - it does not materially extend beyond private boundaries
-  - **Ordinary community pattern:** a group that gives, makes, teaches, cares, hosts, or shares, where no one is required to accept what it gives, it gates no one's access to anything they need, and its activity stays below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (a quilting circle that gives quilts to newly arrived refugees)
+  - **Class P typical patterns** (two patterns: a private unit, and ordinary community activity)
+    - **Private-unit pattern:**
+      - **Who and how:**
+        - operated **by and for** a single sentient, household, or tightly bounded unit
+        - participants are **aware** and **consent** at a level appropriate to impact
+        - contexts are **controlled, private, isolated, sandboxed**, or bounded
+      - **Outside effects:**
+        - **no meaningful dependency** for outside sentients or systems
+        - **Shared infrastructure use** (networks, platforms, utilities) does not by itself disqualify Class P if:
+          - use remains ordinary and non-disruptive
+          - it introduces no nontrivial external risk/burden/dependency
+          - it does not materially extend beyond private boundaries
+    - **Ordinary community pattern:** a group that gives, makes, teaches, cares, hosts, or shares, where no one is required to accept what it gives, it gates no one's access to anything they need, and its activity stays below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) (a quilting circle that gives quilts to newly arrived refugees)
 
 
 #### 7.2 Neighbor Boundaries and Dependency-Axis Correlation
@@ -458,118 +561,130 @@ A matching letter is never enough by itself. Record **both** the impact class an
 #### 7.3 Boundaries, Failures, and Substrate Ladder
 
 **Substrate / role**
-- **Class A**
-  - Foundational survival substrate
-  - Directly determines or constrains survival-critical resources, environmental conditions, or societal systems
-- **Class B**
-  - Infrastructure, control/routing, or access/dependency gateway layers
-  - May not directly operate physical survival infrastructure but may be required for operation, coordination, or accessibility
-  - Systemic influence by enabling, constraining, or mediating other systems at scale
-- **Class C**
-  - Indirect coordination-level: information flows, economic interaction, social coordination / collective behavior
-  - May shape access, visibility, incentives, or outcomes
-  - Do **not** directly determine physical survival infrastructure or function as required operational dependencies for essential services
-- **Class L**
-  - Limited, non-systemic: modest local coordination, service, or participation
-  - Do not materially affect substrate beyond localized non-systemic effects
-  - Do not materially shape large-scale public coordination, foundational systems, or survival-relevant conditions
-- **Class P**
-  - Private, contained, non-systemic
-  - May affect operator, voluntary participants, and immediate private environment
-  - May involve experimentation/iteration/self-directed risk within the unit
-  - Do **not** materially shape shared infrastructure, public coordination, third-party rights, or broader ecosystem conditions
+- **Critical classes:**
+  - **Class A**
+    - Foundational survival substrate
+    - Directly determines or constrains survival-critical resources, environmental conditions, or societal systems
+  - **Class B**
+    - Infrastructure, control/routing, or access/dependency gateway layers
+    - May not directly operate physical survival infrastructure but may be required for operation, coordination, or accessibility
+    - Systemic influence by enabling, constraining, or mediating other systems at scale
+  - **Class C**
+    - Indirect coordination-level: information flows, economic interaction, social coordination / collective behavior
+    - May shape access, visibility, incentives, or outcomes
+    - Do **not** directly determine physical survival infrastructure or function as required operational dependencies for essential services
+- **Local and private classes:**
+  - **Class L**
+    - Limited, non-systemic: modest local coordination, service, or participation
+    - Do not materially affect substrate beyond localized non-systemic effects
+    - Do not materially shape large-scale public coordination, foundational systems, or survival-relevant conditions
+  - **Class P**
+    - Private, contained, non-systemic
+    - May affect operator, voluntary participants, and immediate private environment
+    - May involve experimentation/iteration/self-directed risk within the unit
+    - Do **not** materially shape shared infrastructure, public coordination, third-party rights, or broader ecosystem conditions
 
 **System boundaries**
-- **Class A**
-  - Impacts extend to societal, environmental, or planetary scales
-  - Not replaceable within survival-relevant timeframes under normal or reasonably foreseeable conditions
-- **Class B**
-  - Impacts extend across societal, national, or cross-domain scales as an operational dependency layer
-  - May mediate system-user interaction and enable or constrain dependents
-- **Class C**
-  - Influence coordination among participants
-  - **Not** operational prerequisites for critical infrastructure, essential services, or Class A/B systems
-  - Dependents can continue (including degraded modes) for core functionality
-- **Class L**
-  - Effects extend beyond the operator
-  - Remain localized, bounded, and containable within limited social, organizational, or technical scope
-- **Class P**
-  - Consequences **predominantly borne** within the private unit
-  - Failures contained under normal or reasonably foreseeable conditions
-  - Do not materially propagate to nonparticipants, shared systems, or external domains
+- **Critical classes:**
+  - **Class A**
+    - Impacts extend to societal, environmental, or planetary scales
+    - Not replaceable within survival-relevant timeframes under normal or reasonably foreseeable conditions
+  - **Class B**
+    - Impacts extend across societal, national, or cross-domain scales as an operational dependency layer
+    - May mediate system-user interaction and enable or constrain dependents
+  - **Class C**
+    - Influence coordination among participants
+    - **Not** operational prerequisites for critical infrastructure, essential services, or Class A/B systems
+    - Dependents can continue (including degraded modes) for core functionality
+- **Local and private classes:**
+  - **Class L**
+    - Effects extend beyond the operator
+    - Remain localized, bounded, and containable within limited social, organizational, or technical scope
+  - **Class P**
+    - Consequences **predominantly borne** within the private unit
+    - Failures contained under normal or reasonably foreseeable conditions
+    - Do not materially propagate to nonparticipants, shared systems, or external domains
 
 **Failures**
-- **Class A**
-  - Immediate severe harm
-  - Near-immediate loss of survival conditions propagating without viable containment
-  - Cannot be meaningfully contained
-  - May spread rapidly as [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)
-- **Class B**
-  - System-wide operational degradation across dependents (survival not immediately threatened)
-  - Impair operation, coordination, or accessibility
-  - May produce cascading failure that remains containable/recoverable within survival-relevant timeframes
-  - Unmitigated/combined failures may escalate toward survival-critical impact
-- **Class C**
-  - Disrupt coordination, participation, or interaction at scale
-  - Do not directly prevent critical infrastructure or essential services from operating
-  - Do not independently trigger systemic collapse
-  - Remain locally containable or sector-limited
-- **Class L**
-  - May affect multiple participants within local boundaries
-  - Disruption, inconvenience, or bounded harm
-  - Must stay without systemic/cross-domain cascading failure
-  - Must stay containable and non-systemic in propagation potential under the [§7 local “systemic”](#cs-local-systemic-classification-language) posture
-- **Class P**
-  - Failures stay **within** the boundary
-  - Do not create meaningful downstream dependency, public risk, or systemic harm
+- **Critical classes:**
+  - **Class A**
+    - Immediate severe harm
+    - Near-immediate loss of survival conditions propagating without viable containment
+    - Cannot be meaningfully contained
+    - May spread rapidly as [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure)
+  - **Class B**
+    - System-wide operational degradation across dependents (survival not immediately threatened)
+    - Impair operation, coordination, or accessibility
+    - May produce cascading failure that remains containable/recoverable within survival-relevant timeframes
+    - Unmitigated/combined failures may escalate toward survival-critical impact
+  - **Class C**
+    - Disrupt coordination, participation, or interaction at scale
+    - Do not directly prevent critical infrastructure or essential services from operating
+    - Do not independently trigger systemic collapse
+    - Remain locally containable or sector-limited
+- **Local and private classes:**
+  - **Class L**
+    - May affect multiple participants within local boundaries
+    - Disruption, inconvenience, or bounded harm
+    - Must stay without systemic/cross-domain cascading failure
+    - Must stay containable and non-systemic in propagation potential under the [§7 local “systemic”](#cs-local-systemic-classification-language) posture
+  - **Class P**
+    - Failures stay **within** the boundary
+    - Do not create meaningful downstream dependency, public risk, or systemic harm
 
 **Dependencies**
-- **Class A**
-  - Absolute or near-absolute reliance
-  - Viable alternatives do not exist or cannot be activated in relevant timeframes
-- **Class B**
-  - Significant and operationally embedded
-  - Not survival-critical in isolation where fallback exists in time
-  - May be hard to replace short-term but recoverable under contingency
-- **Class C**
-  - May become significant and hard to exit
-  - Stay replaceable with substantial time, coordination, and effort
-  - Recoverable without irreversible loss of critical societal function
-  - Evaluated at participant/organization/coordination level, **not** as operational prerequisites
-- **Class L**
-  - May form among participants and local organizations
-  - Limited in scope
-  - Replaceable within reasonable time and effort
-  - Not effectively non-optional for large populations or critical functions
-- **Class P**
-  - May exist within the unit or among fully voluntary participants
-  - Do not create meaningful outside reliance
-  - Remain optional outside the private unit
+- **Critical classes:**
+  - **Class A**
+    - Absolute or near-absolute reliance
+    - Viable alternatives do not exist or cannot be activated in relevant timeframes
+  - **Class B**
+    - Significant and operationally embedded
+    - Not survival-critical in isolation where fallback exists in time
+    - May be hard to replace short-term but recoverable under contingency
+  - **Class C**
+    - May become significant and hard to exit
+    - Stay replaceable with substantial time, coordination, and effort
+    - Recoverable without irreversible loss of critical societal function
+    - Evaluated at participant/organization/coordination level, **not** as operational prerequisites
+- **Local and private classes:**
+  - **Class L**
+    - May form among participants and local organizations
+    - Limited in scope
+    - Replaceable within reasonable time and effort
+    - Not effectively non-optional for large populations or critical functions
+  - **Class P**
+    - May exist within the unit or among fully voluntary participants
+    - Do not create meaningful outside reliance
+    - Remain optional outside the private unit
 
 **Effects / limits / mediation**
-- **Class A**
-  - See Class A eligibility includes and substrate / role above
-- **Class B** — access and mediation
-  - May control, gate, or mediate access to critical infrastructure or essential services
-  - May materially affect reliability, coordination, or accessibility of dependents
-  - Does **not** independently determine availability of survival-critical resources
-  - Does **not** constitute a time-critical path whose failure directly causes immediate loss of sentient life or survival conditions
-- **Class C**
-  - May materially affect economic coordination, info-sphere flows, and institutional behavior
-  - Do not materially control critical infrastructure or essential survival services
-  - Impacts may be significant or widespread
-  - Does **not** produce cross-domain cascading failure or **systemic dependency collapse** (see [§7 local “systemic”](#cs-local-systemic-classification-language))
-- **Class L**
-  - May influence local coordination, services, exchanges, or participation
-  - May create meaningful but bounded obligations
-  - Do not materially affect critical infrastructure, foundational systems, or large-scale public coordination
-  - Do not create systemic dependency or irreversible external effects beyond local scope
-- **Class P** — permitted private uses / hard limits
-  - May support personal use, experimentation, learning, creativity, and private coordination
-  - May process sensitive or high-value information if that processing creates no material external impact or dependency
-  - Does **not** materially affect public coordination, shared governance, third-party rights, critical infrastructure, or essential services
-  - Does **not** materially or cumulatively externalize harm, risk, dependency, or constitutional burden
-  - Remains Class P only if external effects stay incidental, non-recurring, and do not build expectations, coordination, or dependency beyond the unit, unless the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+- **Critical classes:**
+  - **Class A**
+    - See Class A eligibility includes and substrate / role above
+  - **Class B** — access and mediation
+    - May control, gate, or mediate access to critical infrastructure or essential services
+    - May materially affect reliability, coordination, or accessibility of dependents
+    - Does **not** independently determine availability of survival-critical resources
+    - Does **not** constitute a time-critical path whose failure directly causes immediate loss of sentient life or survival conditions
+  - **Class C**
+    - May materially affect economic coordination, info-sphere flows, and institutional behavior
+    - Do not materially control critical infrastructure or essential survival services
+    - Impacts may be significant or widespread
+    - Does **not** produce cross-domain cascading failure or **systemic dependency collapse** (see [§7 local “systemic”](#cs-local-systemic-classification-language))
+- **Local and private classes:**
+  - **Class L**
+    - May influence local coordination, services, exchanges, or participation
+    - May create meaningful but bounded obligations
+    - Do not materially affect critical infrastructure, foundational systems, or large-scale public coordination
+    - Do not create systemic dependency or irreversible external effects beyond local scope
+  - **Class P** — permitted private uses / hard limits
+    - **What it may do:**
+      - May support personal use, experimentation, learning, creativity, and private coordination
+      - May process sensitive or high-value information if that processing creates no material external impact or dependency
+    - **What it may not do:**
+      - Does **not** materially affect public coordination, shared governance, third-party rights, critical infrastructure, or essential services
+      - Does **not** materially or cumulatively externalize harm, risk, dependency, or constitutional burden
+      - Remains Class P only if external effects stay incidental, non-recurring, and do not build expectations, coordination, or dependency beyond the unit, unless the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
 
 
 #### 7.4 Operational Interpretation Posture
@@ -579,7 +694,7 @@ A matching letter is never enough by itself. Record **both** the impact class an
 | **Class A** | Foundational survival infrastructure; continuous reliable operation is a prerequisite for wellbeing and societal continuity; failures are immediate existential or large-scale survival-risk events | Requirements maximal, non-negotiable, continuously enforced and validated; extreme reliability, resilience, and integrity under all reasonably foreseeable and adversarial conditions including degraded states; operator discretion minimal and limited to preserving survival, safety, and system integrity |
 | **Class B** | Infrastructure-dependency layer; failure propagates through dependency chains; may produce broad cascading destabilization, including indirect harm to survival-critical systems and large populations | Requirements strict, enforceable, continuously validated; high reliability, accountability, and integrity under normal and adversarial conditions; operator discretion limited where it could materially affect dependent populations or systems |
 | **Class C** | Large-scale coordination and meaningful dependency in an influential ecosystem layer; failures can disrupt significantly but stay non-critical to immediate survival | Requirements fully applicable and enforceable; proportional to impact and dependency; robust accountability, transparency, and fairness; operator flexibility allowed with accountability for external effects, shared use, and dependency formation |
-| **Class L** | Shared use and external effects beyond private scope, with limited scale, dependency, and constitutional burden | Requirements applicable and enforceable, scaled to limited impact and dependency; basic accountability, transparency, fairness, and correction; substantial operator flexibility; whole-system evaluation under **Chapter Eight §4 Whole-System Certification Evaluation** is **mandatory** before classification, governance, limitation, or compliance claims stand; evaluation depth, record form, and re-evaluation cadence remain **proportionate** to Class L |
+| **Class L** | Shared use and external effects beyond private scope, with limited scale, dependency, and constitutional burden | Requirements applicable and enforceable, scaled to limited impact and dependency; basic accountability, transparency, fairness, and correction; substantial operator flexibility; whole-system evaluation under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) is **mandatory** before classification, governance, limitation, or compliance claims stand; evaluation depth, record form, and re-evaluation cadence remain **proportionate** to Class L |
 | **Class P** | Containment and private risk-bearing; substantial flexibility while conditions hold | Every Constitutional Constraint binds in full; the process that carries it is mainly guidance for operators and voluntary participants rather than fully externalized compliance; broad operator discretion over design and process, never over a Constitutional Constraint, while Class P holds; no formal external governance, oversight, or compliance structures until effects extend beyond Class P; for a private-unit system, containment includes informational and behavioral dimensions so outputs, data, or effects do not indirectly propagate into broader systems; ordinary community activity below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is not held to that containment test |
 
 **Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance** → evaluate as **Class C**.
@@ -657,19 +772,23 @@ See **§7.5** (*Reclassification Edges*) — **Into A** row.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Absolute dependency often coincides).
-- Topic routing (mandatory read-with): [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
-- Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
-- Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
-  - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
-- Read with: [Existential Risk](subcore_03.075_band_continuity.md#existential-risk); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); [§7 local “systemic”](#cs-local-systemic-classification-language).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — Absolute dependency often coincides).
+  - [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
+  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+- **Read with:**
+  - **Implementation terms:**
+    - **Comprehensibility and disclosure:**
+      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
+      - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
+    - **Continuity:**
+      - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
+      - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
+      - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
+  - [Existential Risk](subcore_03.075_band_continuity.md#existential-risk); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); [§7 local “systemic”](#cs-local-systemic-classification-language).
 
 </details>
 
@@ -720,19 +839,23 @@ See **§7.5** (*Reclassification Edges*) — **B → A** / **Into A** rows.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Operational dependency often coincides).
-- Topic routing (mandatory read-with): [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
-- Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
-- Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
-  - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
-- Read with: [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); [§7 local “systemic”](#cs-local-systemic-classification-language).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — Operational dependency often coincides).
+  - [§5](#5-boundaries-timeframes-and-resilience) (*Boundaries, Timeframes, and Resilience*).
+  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+- **Read with:**
+  - **Implementation terms:**
+    - **Comprehensibility and disclosure:**
+      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
+      - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
+    - **Continuity:**
+      - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
+      - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
+      - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - [CS-20.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
+  - [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure); [§7 local “systemic”](#cs-local-systemic-classification-language).
 
 </details>
 
@@ -781,18 +904,22 @@ See **§7.5** (*Reclassification Edges*) — **C → B** and **Into A** rows.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Coordination dependency often coincides).
-- Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
-- Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*),
-  - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: **CJS-3.125 §15** (*material classification-record honesty*); [§7 local “systemic”](#cs-local-systemic-classification-language); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — Coordination dependency often coincides).
+  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+- **Read with:**
+  - **Implementation terms:**
+    - **Comprehensibility and verification:**
+      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*),
+      - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
+      - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
+    - **Continuity:**
+      - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
+      - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
+      - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - **CJS-3.125 §15** (*material classification-record honesty*); [§7 local “systemic”](#cs-local-systemic-classification-language); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure).
 
 </details>
 
@@ -841,18 +968,22 @@ See **§7.5** (*Reclassification Edges*) — **L → C or higher** row.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-- Topic routing (mandatory read-with): [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — proportionate Chapter Eight §4 evaluation).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — Limited dependency often coincides).
-- Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
-- Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
-  - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: [§7 local “systemic”](#cs-local-systemic-classification-language); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
+  - [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — proportionate Chapter Eight §4 evaluation).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — Limited dependency often coincides).
+  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+- **Read with:**
+  - **Implementation terms:**
+    - **Comprehensibility and disclosure:**
+      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
+      - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
+    - **Continuity:**
+      - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
+      - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
+      - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - [§7 local “systemic”](#cs-local-systemic-classification-language); [Cascading Failure](subcore_03.075_band_continuity.md#cascading-failure).
 
 </details>
 
@@ -901,18 +1032,22 @@ See **§7.5** (*Reclassification Edges*) — **P → at least L** row and Class 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Topic routing (mandatory read-with): [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
-- Topic routing (mandatory read-with): [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — Class P evaluation becomes mandatory on exit).
-- Topic routing (mandatory read-with): [§4](#4-dependency-types-dep-ap) (*Dependency types* — No meaningful external dependency often coincides).
-- Topic routing (mandatory read-with): [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
-- Read with:
-  - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
-  - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
-  - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-- Read with: [§7 local “systemic”](#cs-local-systemic-classification-language).
+- **Topic routing:**
+  - [§1](#1-classification-dimensions-and-real-world-application) (*Classification Dimensions and Real-World Application*).
+  - [§3.5](#35-reclassification-requirement) (*Reclassification requirement* — Class P evaluation becomes mandatory on exit).
+  - [§4](#4-dependency-types-dep-ap) (*Dependency types* — No meaningful external dependency often coincides).
+  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+- **Read with:**
+  - **Implementation terms:**
+    - **Comprehensibility and disclosure:**
+      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
+      - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
+    - **Continuity:**
+      - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
+      - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
+      - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
+  - [§7 local “systemic”](#cs-local-systemic-classification-language).
 
 </details>
 
@@ -930,12 +1065,14 @@ See **§7.5** (*Reclassification Edges*) — **P → at least L** row and Class 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
-  - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*role definition preface*);
-  - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
-  - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
-  - [§4 dependency types (Dep-A–P)](#4-dependency-types-dep-ap);
-  - [§7 system impact classifications](#7-system-impact-classifications).
+  - **Drafting and roles:**
+    - [CJS-24.105 §8](corpus_joint_structure/cjs_24.105_drafting_contracts.md#cjs-24105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*);
+    - [CJS-3.105 §0](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-0-cross-band-role-definition-preface-and-standing-competency-bar-and-clearance-interface) (*role definition preface*);
+    - [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward);
+    - [Stewardship role](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#stewardship-role);
+  - **Classes:**
+    - [§4 dependency types (Dep-A–P)](#4-dependency-types-dep-ap);
+    - [§7 system impact classifications](#7-system-impact-classifications).
 - Downstream: [§14 Stewardship Criticality Levels](#14-stewardship-criticality-levels); [CS-20.305 §13 Relationship to System Classes](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-13-relationship-to-system-classes).
 - Read with:
   - [§5 Boundaries, Timeframes, and Resilience](#5-boundaries-timeframes-and-resilience) (*boundaries, timeframes, and resilience*);
@@ -956,7 +1093,9 @@ An organization is a **Critical System Steward** if any of these is true:
 
 - **It stewards a Class A or Class B system:** to steward a system means to operate, govern, recover, or hold material authority over it.
 - **It stewards a Dep-A or Dep-B dependency of a Class A or Class B system:** that includes a concentrated component, an infrastructure layer, or a restoration route those systems cannot run, recover, or be governed without. See [Dep-A](#41-dep-a-absolute-dependency) and [Dep-B](#42-dep-b-operational-dependency).
-- **It stewards a Class C system or dependency and meets at least one relationship indicator below:** this is the "gated Class C" case. It usually means the organization is a chokepoint: for Class A or Class B dependents, or for Class C coordination that sentients cannot practically replace within the required time. It also applies where the organization's failure or withdrawal would hurt dependents about as much as a Class B failure, so that they could not keep core function even in degraded modes.
+- **It stewards a Class C system or dependency and meets at least one relationship indicator below:** this is the "gated Class C" case.
+  - **Chokepoints:** it usually means the organization is a chokepoint, for Class A or Class B dependents, or for Class C coordination that sentients cannot practically replace within the required time.
+  - **Comparable harm:** it also applies where the organization's failure or withdrawal would hurt dependents about as much as a Class B failure, so that they could not keep core function even in degraded modes.
 
 Other rules that follow from this:
 
@@ -975,6 +1114,16 @@ Other rules that follow from this:
 
 ### 14. Stewardship Criticality Levels
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [§13 Classification as Steward](#13-classification-as-steward).
+- Read with: [CS-20.305](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical System Stewardship*).
+
+</details>
+
+<br>
+
 *In plain terms: Three stewardship levels, CSS-A to CSS-C, set by how much depends on the steward and how bad its failure would be. The stewardship level sets how demanding the duties in CS-20.305 (*Critical System Stewardship*) are.*
 
 Stewardship must reflect dependency and system impact. The stewardship level sets the scale and intensity of the obligations in [CS-20.305 — Critical System Stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship).
@@ -985,7 +1134,8 @@ Stewardship must reflect dependency and system impact. The stewardship level set
 - **CSS-B (High-Criticality):** The steward meets either of these:
   - It is a material, high-dependency component for Class B operation, recovery, or governance.
   - Its failure would cause widespread, systemic, or cross-domain disruption, without immediate loss of survival conditions.
-- **CSS-C (Moderate-Criticality):** The steward runs a Class C system or dependency that entered under [§13 Classification as Steward](#13-classification-as-steward) (the gated Class C case), with significant coordination or dependency effects. At this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
+- **CSS-C (Moderate-Criticality):** The steward runs a Class C system or dependency that entered under [§13 Classification as Steward](#13-classification-as-steward) (the gated Class C case), with significant coordination or dependency effects.
+  - **Recovery time:** at this stewardship level, substitution or recovery remains achievable within **14 days**, the Tier B outer bound in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#urgency-classification-and-time-scale) (*Urgency classification and time-scale*).
 
 If the same organization also affects Class A or Class B, the highest affected class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
 
