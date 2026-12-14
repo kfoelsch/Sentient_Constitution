@@ -26,7 +26,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 6 | [cjs_03.115_audit_process.md](../../corpus_joint_structure/cjs_03.115_audit_process.md) | Done |  |
 | 7 | [cjs_03.120_participation_operations.md](../../corpus_joint_structure/cjs_03.120_participation_operations.md) | Done |  |
 | 8 | [cjs_03.125_accountability_operations.md](../../corpus_joint_structure/cjs_03.125_accountability_operations.md) | Done |  |
-| 9 | [cjs_03.130_continuity_operations.md](../../corpus_joint_structure/cjs_03.130_continuity_operations.md) | Not checked |  |
+| 9 | [cjs_03.130_continuity_operations.md](../../corpus_joint_structure/cjs_03.130_continuity_operations.md) | Done |  |
 | 10 | [cjs_03.135_integrative_operations.md](../../corpus_joint_structure/cjs_03.135_integrative_operations.md) | Not checked |  |
 | 11 | [cjs_03.140_odef_parse_mechanics.md](../../corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md) | Not checked |  |
 | 12 | [cjs_06.105_support_hosting_classification.md](../../corpus_joint_structure/cjs_06.105_support_hosting_classification.md) | Not checked |  |

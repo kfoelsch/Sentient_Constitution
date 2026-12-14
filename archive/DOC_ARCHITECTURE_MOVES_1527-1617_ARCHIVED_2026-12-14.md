@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1615
+# Archived doc_architecture move history: moves 1527–1617
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -242,3 +242,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and fourteenth move (Subcore 18-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 18-A](../subcore_18.010_taxation.md#subcore-18-a-taxation) (*Taxation*) was compared with Chapters Two, Four, Eighteen, and Nineteen and the Institutions Corpus. No change of meaning. Cleanup, 21 items: 11 long lists grouped (the revenue-priority groups keep their order) and Trace blocks added to all ten sections.
 
 **One thousand six hundred and fifteenth move (Subcore 19-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-A](../subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement) (*Special Enforcement*) was compared with Chapters Six, Twelve, Thirteen, Nineteen, and Twenty-One, Article XXIX, Subcore 19-B, and the Institutions Corpus. No change of meaning. Cleanup, 24 items: 15 uses of "this chapter" changed to "this file", the placement note now names the subcore and gains Upstream and Downstream lines, 2 long lists grouped, and Trace blocks added to all six sections.
+
+**One thousand six hundred and sixteenth move (Subcore 19-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-B](../subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (*Special Enforcement Procedure*) was compared with Chapters Thirteen, Nineteen, and Twenty-Two, Article XXIX, Subcore 19-A, and the Institutions Corpus. No change of meaning. Cleanup, 14 items: 5 long lists grouped, Trace blocks added to all five sections, the file anchor corrected from 20-A to 19-B, the placement note now says Subcore 19-A keeps the one-line guarantees, and the Chapter Twenty-Two link names its anchor.
+
+**One thousand six hundred and seventeenth move (Subcore 19-C consistency check; cleanup only; 2026-12-14; committed).** [Subcore 19-C](../subcore_19.030_domestic_violence_and_coercive_control.md#subcore-19-c-domestic-violence-and-coercive-control) (*Domestic Violence and Coercive Control*) was compared with Chapters Twelve, Thirteen, Seventeen, and Nineteen, Articles VIII, X-A, XXVIII-H, and XXIX-B, Subcores 4-A, 19-A, and 19-D, and the Institutions Corpus. No change of meaning. Cleanup, 10 items: the placement note gains Upstream and Downstream lines, 3 uses of "this subcore" changed to "this file", 1 long list grouped, and Trace blocks added to all five sections.

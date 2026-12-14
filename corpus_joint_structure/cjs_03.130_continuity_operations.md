@@ -52,17 +52,21 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
-  - **CI-4.215** (*Resource stewardship and incentive integrity*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
-- Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+  - **Joint Structure:**
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
+  - **Other corpora:**
+    - **CI-4.215** (*Resource stewardship and incentive integrity*).
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
+  - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -262,20 +266,25 @@ Substitutability, exit constraints, and mitigation duties
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*).
-- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)
-- Read with: [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
-- Read with: [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
-- Read with: [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
-- Read with: [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
-- Read with: [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
-- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
-- Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)
+    - [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*)
+    - [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
+    - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*)
+  - **Joint Structure:**
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+  - **Other corpora:**
+    - **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*).
+    - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)
+    - [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)
+    - [**CS-20.305**](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship) (*Critical system stewardship*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
+  - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -495,9 +504,12 @@ Innovation-reward duration and reclassification controls
 *In plain terms: copyright-like claims over fixed expressive works carry an outer exclusivity term capped at the lesser of 100 years from publication or 70 years after the creator's death, and claims over inventions and other functional works use a disclosure-based two-phase term with LEQU-based open-licensing fees.*
 
 - **What it is**
-  - **In scope:** Copyright-like claims over fixed expressive works follow the outer exclusivity term of [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*). Publication means the creator's or lawful right-holder's intentional release to the public, commercial market, or a materially open audience; private circulation, confidential review, limited collaboration, archival deposit without public access, or non-commercial draft sharing does not by itself constitute publication. Published works carry an outer exclusivity term of no more than the lesser of `publication+100` years or `creator's death+70` years (capped at `publication+100` where no natural-life death applies). Non-commercial drafts or unpublished expressive works that have made an initial non-confidential public appearance carry an exclusivity term of no more than the lesser of `initial appearance+100` years or `creator's death+70` years, and if later published, the exclusivity term is capped by the earliest of `initial appearance+100`, `publication+100`, or `creator's death+70`.
+  - **In scope:** Exclusivity terms for innovation-reward claims, and their review as a claim's dependency profile changes. The terms are set in the core, and this entry does not restate them:
+    - expressive works, including what counts as publication and initial appearance: [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*);
+    - inventions, processes, and other functional works, with their exclusive and open-licensing phases: [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); and
+    - fees in the open-licensing phase: [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 
-    Claims over inventions, processes, and other functional works should use an exclusivity term with `disclosure+15` years as the outer limit of exclusion, followed by an open-licensing phase ending no later than `disclosure+30` years ([Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*)). During the open-licensing phase, use may not be refused for a published, non-discriminatory, and reviewable fee set in proportion to the invention's verified constitutional benefit measured in LEQU and valued as sentient time saved or added at a fair wage, not market power, and taking no more than half of the verified gain, falling with the number of beneficiaries to a lower limit of 1% (unless the inventor voluntarily chooses a lower fee or waives it) without reducing total reward as use widens ([Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*)). Shorter terms, compulsory-license conversion, levy-funded reward, or immediate public-access treatment should apply where works are publicly funded, dependency-critical, educationally foundational, safety-relevant, standards-like, or function primarily as cultural memory, civic knowledge, or shared informational infrastructure.
+    Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in innovation-reward duration and reclassification.
 <a id="innovation-reward-duration-and-reclassification-controls-a"></a>
 - **How to measure and assess**
@@ -617,17 +629,21 @@ Right-to-exit pathway integrity
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
-  - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
-- Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Oversight, accountability and continuity:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
+  - **Support roles:**
+    - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+  - **Other corpora:**
+    - [**CS-4.305**](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
+  - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -844,18 +860,19 @@ Transparency disclosures and stakeholder legibility
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*) and
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and
-  - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
-  - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and
-  - **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
-- Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Joint Structure:**
+    - **CJS-3.120 §9** (*Participation: Salience Integrity and Attention-Allocation Terms*) and **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
+  - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -1072,17 +1089,23 @@ Signaling integrity and anti-silent-failure controls
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XIX](../core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
-- Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
-- Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+  - **Constitution:**
+    - [Article XIX](../core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecycle, Environments, and Reversibility*) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*)
+  - **Oversight and continuity:**
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+    - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+  - **Continuity:**
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
+  - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -1197,20 +1220,26 @@ Rollback and containment capability
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-  - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-  - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
-- Read with: **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
-- Read with: **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) — Evolution, Revalidation, and Non-Entrenchment
-- Read with: **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) for distributed authority and participation legitimacy
-- Read with: **CJS-3.125 §12 — Burden of Justification and Constraint**
-- Read with: **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
-- Read with: [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
-- Read with: [Article XVII](../core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
-- Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
-- Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - **Constitution:**
+    - [Article XVII](../core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*)
+  - **Oversight, participation and accountability:**
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
+    - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) — Evolution, Revalidation, and Non-Entrenchment
+    - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) for distributed authority and participation legitimacy
+  - **Accountability and continuity:**
+    - **CJS-3.125 §12 — Burden of Justification and Constraint**
+    - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
+  - **Integrative:**
+    - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
+  - **Other corpora:**
+    - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
+- Constitutional basis:
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
+  - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>

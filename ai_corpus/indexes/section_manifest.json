@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:37:06+00:00",
+  "generated_at": "2026-12-14T12:39:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2935,16 +2935,16 @@
       ]
     },
     "corpus_joint_structure/cjs_03.130_continuity_operations.md": {
-      "total_lines": 1460,
+      "total_lines": 1489,
       "sections": [
-        {"header":"CJS-3.130: Continuity Aim Operations (oDef.16–oDef.21)","level":1,"line_start":1,"line_end":1460,"anchor":null},
+        {"header":"CJS-3.130: Continuity Aim Operations (oDef.16–oDef.21)","level":1,"line_start":1,"line_end":1489,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":49,"anchor":null},
-        {"header":"CJS-3.130 §16 Continuity: Dependency Integrity and Disclosure Terms","level":2,"line_start":50,"line_end":259,"anchor":null},
-        {"header":"CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms","level":2,"line_start":260,"line_end":614,"anchor":"#substitutability-exit-constraints-and-mitigation-duties-c"},
-        {"header":"CJS-3.130 §18 Continuity: Data-Retention and Lifecycle-Integrity Terms","level":2,"line_start":615,"line_end":841,"anchor":"#right-to-exit-pathway-integrity-c"},
-        {"header":"CJS-3.130 §19 Continuity: Graceful Degradation and Failure-Mode Integrity Terms","level":2,"line_start":842,"line_end":1069,"anchor":"#transparency-disclosures-and-stakeholder-legibility-c"},
-        {"header":"CJS-3.130 §20 Continuity: Reversibility and Containment Terms","level":2,"line_start":1070,"line_end":1194,"anchor":"#signaling-integrity-and-anti-silent-failure-controls-c"},
-        {"header":"CJS-3.130 §21 Continuity: Adversarial Robustness and Abuse-Resistance Terms","level":2,"line_start":1195,"line_end":1460,"anchor":"#rollback-and-containment-capability-c"}
+        {"header":"CJS-3.130 §16 Continuity: Dependency Integrity and Disclosure Terms","level":2,"line_start":50,"line_end":263,"anchor":null},
+        {"header":"CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms","level":2,"line_start":264,"line_end":626,"anchor":"#substitutability-exit-constraints-and-mitigation-duties-c"},
+        {"header":"CJS-3.130 §18 Continuity: Data-Retention and Lifecycle-Integrity Terms","level":2,"line_start":627,"line_end":857,"anchor":"#right-to-exit-pathway-integrity-c"},
+        {"header":"CJS-3.130 §19 Continuity: Graceful Degradation and Failure-Mode Integrity Terms","level":2,"line_start":858,"line_end":1086,"anchor":"#transparency-disclosures-and-stakeholder-legibility-c"},
+        {"header":"CJS-3.130 §20 Continuity: Reversibility and Containment Terms","level":2,"line_start":1087,"line_end":1217,"anchor":"#signaling-integrity-and-anti-silent-failure-controls-c"},
+        {"header":"CJS-3.130 §21 Continuity: Adversarial Robustness and Abuse-Resistance Terms","level":2,"line_start":1218,"line_end":1489,"anchor":"#rollback-and-containment-capability-c"}
       ]
     },
     "corpus_joint_structure/cjs_03.135_integrative_operations.md": {
