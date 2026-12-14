@@ -74,7 +74,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
 | 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |
 | 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Done |  |
-| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Not checked |  |
+| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Checked | Migration candidate: consequence and dissolution procedure (with CI-19.205), card to follow |
 | 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Not checked |  |
 | 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Not checked |  |
 | 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Not checked |  |

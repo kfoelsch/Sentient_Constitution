@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:28:25+00:00",
+  "generated_at": "2026-12-14T15:29:44+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3576,13 +3576,13 @@
       ]
     },
     "corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {
-      "total_lines": 206,
+      "total_lines": 202,
       "sections": [
-        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":206,"anchor":null},
-        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":112,"line_end":141,"anchor":null},
-        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":142,"line_end":155,"anchor":null},
-        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":156,"line_end":170,"anchor":null},
-        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":171,"line_end":206,"anchor":null}
+        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":202,"anchor":null},
+        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":111,"line_end":139,"anchor":null},
+        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":140,"line_end":152,"anchor":null},
+        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":153,"line_end":166,"anchor":null},
+        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":167,"line_end":202,"anchor":null}
       ]
     },
     "corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md": {
