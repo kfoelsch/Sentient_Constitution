@@ -17,6 +17,15 @@
 <a id="1-purpose-role-and-scope"></a>
 
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) (*Non-Regression and Substantive Amendment Validity*).
+- Read with: [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability).
+
+</details>
+
+<br>
 
 *In plain terms: this file holds the working rules behind Chapter Twenty-One: how a forum decides whether a change weakens a protection, and what does and does not count.*
 
@@ -29,6 +38,15 @@
 <a id="2-why-non-regression-is-decided-in-public"></a>
 
 ### 2. Why Non-Regression Is Decided in Public
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXI-A](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*).
+- Read with: [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
+
+</details>
+
+<br>
 
 *In plain terms: a protection is only as safe as the rule for deciding whether it was weakened, so that question goes to an independent forum and never to the side that gains.*
 
@@ -51,10 +69,20 @@ Protections are lost as easily through who decides as through what is written. I
 <a id="3-trade-offs-between-classes"></a>
 
 ### 3. Trade-Offs Between Classes
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
+- Read with: [Minority](subcore_03.090_band_participation.md#minority).
+
+</details>
+
+<br>
 
 *In plain terms: where a change helps one group and costs another, the minority is favored by default, and no group may be pushed below the minimum.*
 
 A change that strengthens a protection for one covered class while weakening it for another is judged class by class:
+
 - **Minimums first:** A change may never take any class below the minimum that a protection in [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor) guarantees to every sentient. That is a material weakening for that class, whatever the change does for another class.
 - **Minority favored by default:** Above those minimums, the change fails if it weakens the protection of the minority class in order to strengthen it for another class. It does not fail under this rule if it weakens the protection of a class that is not the minority in order to strengthen it for the minority.
 - **Who the minority is:** [Minority](subcore_03.090_band_participation.md#minority) defines it: the class with less market or institutional power, presumed to include dependency-affected and high-risk groups and groups defined by a Protected Characteristic and exposed to disadvantage in the matter, and otherwise the smaller class, judged by real effects and not by labels.
@@ -63,10 +91,20 @@ A change that strengthens a protection for one covered class while weakening it 
 <a id="4-who-decides"></a>
 
 ### 4. Who Decides
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXI-A](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*).
+- Read with: [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
+
+</details>
+
+<br>
 
 *In plain terms: the Constitutional Forum decides whether a change weakens a protection, in public, with reasons, after everyone has had time to respond.*
 
 Whether a change fails Substantive Test 1 is decided in public, by a forum, and not by the proposer:
+
 - **Decider:** Whether a proposed amendment fails Substantive Test 1 is decided by the **Constitutional Forum**, in a published determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*);
 - **Timing:** The determination follows the amendment comment window in **Chapter Twenty-Two §3.2** (*Proposal, Hearing, and Comment Window*);
 - **Review:** The determination is open to independent review under **Article XXXI-B** (*Challenge Rights and Independent Review*); and
@@ -75,6 +113,15 @@ Whether a change fails Substantive Test 1 is decided in public, by a forum, and 
 <a id="5-replacing-a-mechanism"></a>
 
 ### 5. Replacing a Mechanism
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
+- Read with: [Article XXXI-A](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons) (*Bounded Interpretive Mandate and Public Reasons*).
+
+</details>
+
+<br>
 
 *In plain terms: replacing an office or body is not a weakening if the protection it served stays at least as strong.*
 
@@ -83,25 +130,47 @@ Replacing a mechanism, office, or body is not a weakening where the protection i
 <a id="6-corrections"></a>
 
 ### 6. Corrections
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty-One §3 Non-Regression Floor](core_21.000_non_regression.md#3-non-regression-floor).
+- Read with: [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny).
+
+</details>
+
+<br>
 
 *In plain terms: a change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening.*
 
 A change that narrows a Chapter Four protection is not a weakening where the **Constitutional Forum** finds it to be a correction. The forum may make that finding only where its published determination finds all of the following:
-- **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone;
-- **Independent review:** The error was reviewed under [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) by reviewers independent of the proposers;
-- **Narrowest change:** No narrower change would remove the error;
-- **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
-- **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](subcore_03.090_band_participation.md#minority) is not made worse off.
+
+- **Error and review:**
+  - **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone;
+  - **Independent review:** The error was reviewed under [Heightened Scrutiny](subcore_03.085_band_oversight.md#heightened-scrutiny) by reviewers independent of the proposers;
+- **Limits on the change:**
+  - **Narrowest change:** No narrower change would remove the error;
+  - **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
+  - **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](subcore_03.090_band_participation.md#minority) is not made worse off.
 
 A change that is not found to be a correction is judged as any other change. A proposer's label of a change as a correction is an input to the determination, not the determination.
 
 <a id="7-protective-steps-while-a-change-is-in-doubt"></a>
 
 ### 7. Protective Steps While a Change Is in Doubt
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Twenty-One §6 Protective Steps While a Change Is in Doubt](core_21.000_non_regression.md#6-protective-steps-while-a-change-is-in-doubt).
+- Read with: [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*).
+
+</details>
+
+<br>
 
 *In plain terms: while it is in doubt whether a change is valid, the forum can order extra review, keep the evidence safe, pause the change where that is truly needed, and require the fix to be published.*
 
 While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000_non_regression.md#chapter-twenty-one-non-regression-and-substantive-amendment-validity) may impose immediate validity-protection controls. Those controls include:
+
 - heightened review;
 - provisional suspension where materially necessary;
 - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation); and
@@ -110,21 +179,34 @@ While it is in doubt whether a change is valid, [Chapter Twenty-One](core_21.000
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>
 
 ### 8. Work Chapter Twenty-One Leaves to Other Chapters
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-*In plain terms: Chapter Twenty-One does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the Subcore 10-D §8 (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
+- Upstream: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation).
+- Read with: [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+
+</details>
+
+<br>
+
+*In plain terms: Chapter Twenty-One does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the unified scale in Subcore 10-D §8 Unified Proportional LEQU Scale, and Chapter Fourteen only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
 
 Under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation), Chapter Twenty-One and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
-- **Final offense classification:**
-  - Chapter Ten for the Violation Axis slot; and
-  - Chapter Fourteen for the anti-constitutional-misconduct designation;
-- **Sanction taxonomy:** Chapters Ten to Thirteen;
-- **Standing measurement:** Chapter Ten;
-- **Adjudicative workflow:** Chapter Sixteen; and
-- **Procedural amendment validity:** Chapter Twenty-Two.
+
+- **Classification and sanctions:**
+  - **Final offense classification:**
+    - Chapter Ten for the Violation Axis slot; and
+    - Chapter Fourteen for the anti-constitutional-misconduct designation;
+  - **Sanction taxonomy:** Chapters Ten to Thirteen;
+- **Measurement, workflow, and procedure:**
+  - **Standing measurement:** Chapter Ten;
+  - **Adjudicative workflow:** Chapter Sixteen; and
+  - **Procedural amendment validity:** Chapter Twenty-Two.
 
 Slot-flavored or classification-flavored language in Chapter Twenty-One, in this file, or in **Chapter Twenty-Two** operates only as a **trigger or referral heuristic** for routing to canonical owners and is **non-canonical** for final offense classification.
 
 Cross-layer drift is **non-compliant** under this section:
+
 - **What cross-layer drift is:** importing adjudicative workflow, sanction mechanics, or classification substance from another owner layer into **Chapter Twenty-One**, this file, or **Chapter Twenty-Two**;
 - **Forms it takes:**
   - direct text;
@@ -143,7 +225,7 @@ Future additions that touch offense-flavored, sanction-flavored, or classificati
 > - **procedural and custody validity** for amendment, ratification, and adoption — **Chapter Twenty-Two** in [`core_22.000_amendment_ratification.md`](core_22.000_amendment_ratification.md#chapter-twenty-two-amendment-ratification-and-procedural-validity); and
 > - **detailed institutional procedure, staffing mechanics, and cross-implementation joint structural integration** for review execution — designated implementation text and owner chapters named in the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 >
-> Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty-One and Twenty-Two**, Contribution Axis / Violation Axis measurement authority out of the **Chapter Ten §8 unified scale**, or ACMD authority out of **Chapter Fourteen**. Chapter Fourteen does not assign the numeric slot. For a non-operative architecture walkthrough, see [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).
+> Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty-One and Twenty-Two**, Contribution Axis / Violation Axis measurement authority out of the unified scale in **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*), or ACMD authority out of **Chapter Fourteen**. Chapter Fourteen does not assign the numeric slot. For a non-operative architecture walkthrough, see [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).
 
 </details>
 

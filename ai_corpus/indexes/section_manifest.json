@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T08:05:05+00:00",
+  "generated_at": "2026-12-14T08:27:02+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2777,17 +2777,17 @@
       ]
     },
     "subcore_21.010_non_regression_determinations.md": {
-      "total_lines": 154,
+      "total_lines": 236,
       "sections": [
-        {"header":"SUBCORE 21-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":154,"anchor":"#subcore-21-a-non-regression-determinations"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":30,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":31,"line_end":52,"anchor":"#2-why-non-regression-is-decided-in-public"},
-        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":53,"line_end":64,"anchor":"#3-trade-offs-between-classes"},
-        {"header":"4. Who Decides","level":3,"line_start":65,"line_end":76,"anchor":"#4-who-decides"},
-        {"header":"5. Replacing a Mechanism","level":3,"line_start":77,"line_end":84,"anchor":"#5-replacing-a-mechanism"},
-        {"header":"6. Corrections","level":3,"line_start":85,"line_end":99,"anchor":"#6-corrections"},
-        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":100,"line_end":111,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
-        {"header":"8. Work Chapter Twenty-One Leaves to Other Chapters","level":3,"line_start":112,"line_end":154,"anchor":"#8-work-chapter-twenty-one-leaves-to-other-chapters"}
+        {"header":"SUBCORE 21-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":236,"anchor":"#subcore-21-a-non-regression-determinations"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":40,"line_end":70,"anchor":"#2-why-non-regression-is-decided-in-public"},
+        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":71,"line_end":92,"anchor":"#3-trade-offs-between-classes"},
+        {"header":"4. Who Decides","level":3,"line_start":93,"line_end":114,"anchor":"#4-who-decides"},
+        {"header":"5. Replacing a Mechanism","level":3,"line_start":115,"line_end":131,"anchor":"#5-replacing-a-mechanism"},
+        {"header":"6. Corrections","level":3,"line_start":132,"line_end":158,"anchor":"#6-corrections"},
+        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":159,"line_end":180,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
+        {"header":"8. Work Chapter Twenty-One Leaves to Other Chapters","level":3,"line_start":181,"line_end":236,"anchor":"#8-work-chapter-twenty-one-leaves-to-other-chapters"}
       ]
     },
     "corpus_systems.md": {

@@ -104,7 +104,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 66 | 20-E | [subcore_20.050_role_holders_interpretive_bodies.md](../../subcore_20.050_role_holders_interpretive_bodies.md) | Done |  |
 | 67 | 20-F | [subcore_20.060_binding_collective_choice.md](../../subcore_20.060_binding_collective_choice.md) | Done |  |
 | 67a | 20-G | [subcore_20.070_public_function_handover.md](../../subcore_20.070_public_function_handover.md) | Done | New 2026-12-12 (move 1553) |
-| 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Not checked |  |
+| 68 | 21-A | [subcore_21.010_non_regression_determinations.md](../../subcore_21.010_non_regression_determinations.md) | Done |  |
 
 ## Phase 2 (optional): implementation corpora
 
