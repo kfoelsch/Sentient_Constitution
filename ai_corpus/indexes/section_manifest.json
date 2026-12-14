@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T13:37:11+00:00",
+  "generated_at": "2026-12-14T13:43:17+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3231,16 +3231,16 @@
       ]
     },
     "corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md": {
-      "total_lines": 175,
+      "total_lines": 183,
       "sections": [
-        {"header":"CS-4.350: Adoption Transition Constitution and Migration Governance","level":1,"line_start":1,"line_end":175,"anchor":null},
+        {"header":"CS-4.350: Adoption Transition Constitution and Migration Governance","level":1,"line_start":1,"line_end":183,"anchor":null},
         {"header":"CS-4.350 §2 Phased Adoption Transition Structure","level":2,"line_start":53,"line_end":68,"anchor":"#cs-4350-1-purpose-role-and-scope"},
         {"header":"CS-4.350 §3 Gate Criteria and Advancement Rules","level":2,"line_start":69,"line_end":88,"anchor":null},
         {"header":"CS-4.350 §4 Adoption Transition Authority Constraints","level":2,"line_start":89,"line_end":97,"anchor":null},
         {"header":"CS-4.350 §5 Failure Handling, Off-Ramps, and Re-Baselining","level":2,"line_start":98,"line_end":112,"anchor":null},
         {"header":"CS-4.350 §6 Adoption Transition Audit, Disclosure, and Challenge","level":2,"line_start":113,"line_end":125,"anchor":null},
-        {"header":"CS-4.350 §7 Prioritizing System Adoption Transition Targets","level":2,"line_start":126,"line_end":156,"anchor":null},
-        {"header":"CS-4.350 §8 Preservation during Adoption Transition","level":2,"line_start":157,"line_end":175,"anchor":null}
+        {"header":"CS-4.350 §7 Prioritizing System Adoption Transition Targets","level":2,"line_start":126,"line_end":162,"anchor":null},
+        {"header":"CS-4.350 §8 Preservation during Adoption Transition","level":2,"line_start":163,"line_end":183,"anchor":null}
       ]
     },
     "corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md": {
