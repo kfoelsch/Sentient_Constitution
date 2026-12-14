@@ -65,13 +65,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **Joint invocation:** where ecological integrity, recovery capacity, footprint, sustainability, or intergenerational responsibility is material.
 - **Scope:** where joint invocation is met, environmental stewardship and intergenerational duty.
 - **Owner floor:** implements [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*), [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*), [Article I-C](core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*), and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- **Additional owner floor:** [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*) applies to verification access for ecological-footprint disclosure.
 
 **Topic group members.** This group comprises:
-- [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) — the condition and resilience of natural systems required for sentient survival;
-- [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) — the capacity of ecosystems and life-supporting systems to regenerate after severe harm;
-- [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) — attributable environmental flows across lifecycles;
-- [Sustainability](subcore_03.075_band_continuity_3.md#sustainability) — capacity to maintain environmental preconditions without burden-shifting to other communities, systems, or future sentients;
-- [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility) — duty to account for foreseeable effects of present decisions on future sentients and ecological systems.
+- **Living-system condition and recovery:**
+  - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) — the condition and resilience of natural systems required for sentient survival; and
+  - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity) — the capacity of ecosystems and life-supporting systems to regenerate after severe harm.
+- **Environmental burden and durability:**
+  - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) — attributable environmental flows across lifecycles; and
+  - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability) — capacity to maintain environmental preconditions without burden-shifting to other communities, systems, or future sentients.
+- **Future effects:**
+  - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility) — duty to account for foreseeable effects of present decisions on future sentients and ecological systems.
 
 *Measurements (family routing):* Measured under the Continuity measurement family. Find the concrete measures on the member definitions below.
 
@@ -281,16 +285,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** Attributable environmental burdens arising from a sentient, [System](#system), product, or service across its lifecycle and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships, including flows of:
-    - energy;
-    - materials;
-    - emissions;
-    - land use; and
-    - related environmental burdens of comparable kind.
-  - **In scope — uses:** Supports, under **Article I-B** (*Ecological Footprint and Transparency*), **Article XVIII-C** (*Verification Accessibility*) verification-accessibility provisions, and related implementation file rules:
-    - disclosure;
-    - comparison; and
-    - reduction.
+  - **In scope:**
+    - **Covers:** Attributable environmental burdens arising from a sentient, [System](#system), product, or service across its lifecycle and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships, including:
+      - energy, materials, and land use; and
+      - emissions and related environmental burdens of comparable kind.
+    - **Rule:** The footprint supports:
+      - disclosure and comparison under **Article I-B** (*Ecological Footprint and Transparency*);
+      - verification accessibility under **Article XVIII-C** (*Verification Accessibility*); and
+      - a reduction only where another constitutional rule, implementation file, or adoption document requires it. Footprint accounting alone does not require anyone to cut their footprint.
+    - **Not a defense:** local or nominal compliance, footprint branding, or single-metric reporting does not excuse obscuring material lifecycle or whole-system environmental burden.
   - **Read with:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
   - **Out of scope:**
     - ordinary local amenity metrics with no attributable lifecycle or [Dependency](subcore_03.075_band_continuity_3.md#dependency) burden; or
