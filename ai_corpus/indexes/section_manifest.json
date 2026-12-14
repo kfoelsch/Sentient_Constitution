@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T06:30:56+00:00",
+  "generated_at": "2026-12-14T06:32:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2694,15 +2694,15 @@
       ]
     },
     "subcore_20.060_binding_collective_choice.md": {
-      "total_lines": 146,
+      "total_lines": 202,
       "sections": [
-        {"header":"SUBCORE 20-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":146,"anchor":"#subcore-20-f-binding-collective-choice"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":29,"anchor":null},
-        {"header":"2. Why Binding Collective Choice Is the Same for Every Adopter","level":3,"line_start":30,"line_end":51,"anchor":null},
-        {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":52,"line_end":85,"anchor":"#3-records-gates-and-method-neutrality"},
-        {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":86,"line_end":102,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
-        {"header":"5. Charter Pointer Rule","level":3,"line_start":103,"line_end":124,"anchor":"#5-charter-pointer-rule"},
-        {"header":"6. Related Rules Elsewhere","level":3,"line_start":125,"line_end":146,"anchor":"#6-related-rules-elsewhere"}
+        {"header":"SUBCORE 20-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":202,"anchor":"#subcore-20-f-binding-collective-choice"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":38,"anchor":null},
+        {"header":"2. Why Binding Collective Choice Is the Same for Every Adopter","level":3,"line_start":39,"line_end":69,"anchor":null},
+        {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":70,"line_end":115,"anchor":"#3-records-gates-and-method-neutrality"},
+        {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":116,"line_end":141,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
+        {"header":"5. Charter Pointer Rule","level":3,"line_start":142,"line_end":171,"anchor":"#5-charter-pointer-rule"},
+        {"header":"6. Related Rules Elsewhere","level":3,"line_start":172,"line_end":202,"anchor":"#6-related-rules-elsewhere"}
       ]
     },
     "subcore_20.070_public_function_handover.md": {
