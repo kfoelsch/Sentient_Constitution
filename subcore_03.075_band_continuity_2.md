@@ -232,16 +232,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream: [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision and reopening*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record),
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
-  - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication), and
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
-  - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - Certification process:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - Record and system scope:
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record); and
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter).
+  - Assurance and challenge:
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - Standing and sentience status:
+    - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing);
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record); and
+    - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
 
 </details>
 
@@ -333,17 +337,21 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification);
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-  - [Risk](subcore_03.075_band_continuity_2.md#risk);
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
-  - [Auditability](subcore_03.085_band_oversight.md#auditability);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - The System Certification Record and related files:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record).
+  - Classification basis:
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Risk](subcore_03.075_band_continuity_2.md#risk).
+  - System boundaries and representation:
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries); and
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter).
+  - Review and accountability:
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
@@ -412,16 +420,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification);
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
-  - [Auditability](subcore_03.085_band_oversight.md#auditability);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
-  - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
-  - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - Certification and classification:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record).
+  - Oversight and challenge:
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure).
+  - Attribution:
+    - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action); and
+    - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity).
+  - System scope and standing:
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries); and
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
