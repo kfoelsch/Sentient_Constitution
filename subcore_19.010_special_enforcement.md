@@ -2,10 +2,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 19-A** — the added rules for carrying out an outcome when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement), which routes those steps here under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore, read as one text. It contains **Subcore 19-A** — the added rules for carrying out an outcome when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement), which routes those steps here under [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** the added safeguards for money and seizure, for any use or threat of force, and for root-cause evaluation of enforcement failure.
-> - **Anti-relocation rule:** this chapter adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and never lowers it. It does not restate how outcomes are reached, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
+> - **Anti-relocation rule:** this file adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) and never lowers it. It does not restate how outcomes are reached, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
+>
+> **Upstream:** [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
+> **Downstream:** [Subcore 19-B](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure) (*Special Enforcement Procedure*).
 
 </details>
 
@@ -13,11 +16,11 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (19.000) (*general enforcement, and §8 routing to this chapter*);
+  - [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) (19.000) (*general enforcement, and §8 routing to this file*);
   - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) (*remediation capacity, funding, and look-through authority*);
   - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*).
 - This file: purpose, role, and scope (§1); why special enforcement exists (§2); shared floors (§3); money, assets, and seizure (§4); potential violence and force (§5); root-cause evaluation (§6). The full procedure for §§4–6 is in [Subcore 19-B](subcore_19.020_special_enforcement_procedure.md#subcore-19-b-special-enforcement-procedure).
-- Downstream: [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5) (*the anti-evasion clause, which this chapter must not narrow*).
+- Downstream: [Chapter Twenty-One §5](core_21.000_non_regression.md#5-anti-evasion-clause) (21.000 §5) (*the anti-evasion clause, which this file must not narrow*).
 - Read with:
   - [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*including the restriction floors*);
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the separation between those who judge and those who carry out*);
@@ -30,17 +33,30 @@ Subcore 19-A is the constitutional owner of **special enforcement**: the added s
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-*In plain terms: taking someone's money or property, or using force, can do lasting harm even when the outcome behind it is right. This chapter holds the extra rules for those steps, and for finding out why enforcement keeps failing so that the cause can be fixed. The aim is that enforcement leaves as little trauma behind as the outcome allows.*
+- Upstream: [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
+- Read with: [Subcore 19-B §1 Purpose, Role, and Scope](subcore_19.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
+
+</details>
+
+<br>
+
+*In plain terms: taking someone's money or property, or using force, can do lasting harm even when the outcome behind it is right. This file holds the extra rules for those steps, and for finding out why enforcement keeps failing so that the cause can be fixed. The aim is that enforcement leaves as little trauma behind as the outcome allows.*
 
 **Purpose:** Subcore 19-A states the added rules for the steps of enforcement that carry the greatest risk of lasting harm, so that outcomes are delivered in a way that supports a sustainable, healthy society rather than wearing it down.
 
-**Role:** Where this chapter sits:
+**Role:** Where this file sits:
 
 - It receives the steps that [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of each outcome stays under Chapter Twenty-Four.
 - It adds to [Chapter Nineteen](core_19.000_enforcement.md#chapter-nineteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any outcome.
-- Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this chapter becomes revenge, cruelty, or a second punishment.
-- Every step under this chapter applies the Chapter Two principles of [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity), [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality), and the [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). This chapter says how those principles apply when money, assets, or force are involved; it does not restate them.
+- Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this file becomes revenge, cruelty, or a second punishment.
+- Every step under this file applies these Chapter Two principles:
+  - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity);
+  - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality); and
+  - the [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- This file says how those principles apply when money, assets, or force are involved; it does not restate them.
 
 **Chapter scope:** The chapter covers:
 
@@ -51,23 +67,32 @@ Subcore 19-A is the constitutional owner of **special enforcement**: the added s
 
 <a id="2-why-special-enforcement-exists"></a>
 ### 2. Why Special Enforcement Exists
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-*In plain terms: some outcomes can only be delivered by freezing or seizing money or property, or by using force. These steps keep sentients safe from someone who is still dangerous, protect the wellbeing of those who depend on an outcome, and recover what is owed so harm can be repaired. Because they are so strong, this chapter makes sure they are used with the most care, and that enforcement failures are fixed at their source.*
+- Upstream: [Chapter Nineteen §2 Why Enforcement Exists](core_19.000_enforcement.md#2-why-enforcement-exists).
+- Read with: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
+
+</details>
+
+<br>
+
+*In plain terms: some outcomes can only be delivered by freezing or seizing money or property, or by using force. These steps keep sentients safe from someone who is still dangerous, protect the wellbeing of those who depend on an outcome, and recover what is owed so harm can be repaired. Because they are so strong, this file makes sure they are used with the most care, and that enforcement failures are fixed at their source.*
 
 Special enforcement exists because some outcomes cannot be delivered any other way. A sentient who keeps threatening others has to be stopped for everyone's **safety**. Sentients harmed by a violation need what they are owed, and assets that are about to vanish have to be frozen before they do, or **remediation** never comes. Communities need to know that a verified outcome will actually be carried out, because their **wellbeing** depends on rules that hold. Without these powers, the most dangerous and most determined actors would be the ones the Constitution could not reach.
 
-The same powers can do lasting harm if they are used carelessly, so this chapter sets how they are used: freeze or seize no more than the outcome needs, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the outcome allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
+The same powers can do lasting harm if they are used carelessly, so this file sets how they are used: freeze or seize no more than the outcome needs, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the outcome allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
 
 The same logic applies to failure. When the same kind of outcome keeps going undelivered, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXI** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
 
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
     - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
     - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are kept safe from someone still dangerous;
     - [Continuity](core_00.000_preamble.md#continuity): recovering what is owed lets harm be repaired;
 - Chapter Two principles:
@@ -82,22 +107,34 @@ The same logic applies to failure. When the same kind of outcome keeps going und
 
 <a id="3-shared-floors"></a>
 ### 3. Shared Floors
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3 What Must Be Carried Out, and From When](core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when).
+- Read with: [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (*Functional Independence and Separation of Duties*).
+
+</details>
+
+<br>
 
 *In plain terms: before anyone freezes or seizes money or property, or uses force, a forum must issue an Enforcement Record that says what may be done and the facts it rests on. The enforcement body must say why and choose the gentlest step that will work, and someone independent must be able to check it quickly. The sentients around the target are protected too, and harm done along the way is cared for.*
 
-This section sets the floors that every step routed to this chapter must meet. They add to [Chapter Nineteen §3 to §7](core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) and never lower them.
+This section sets the floors that every step routed to this file must meet. They add to [Chapter Nineteen §3 to §7](core_19.000_enforcement.md#3-what-must-be-carried-out-and-from-when) and never lower them.
 
 <a id="31-whether-to-act"></a>
 #### 3.1 Whether to Act
 
 No step is taken without an Enforcement Record, a named body, and a reason why nothing gentler would work.
 
-- <a id="enforcement-record"></a>**Enforcement Record:** every step under this chapter starts from an Enforcement Record.
-  - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
-  - **What it names:** the outcome being carried out, the Standing Record on which that outcome rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
-  - **Acting on it:** while those facts hold, the enforcement body acts on the Enforcement Record without going back to the forum.
-  - **Pausing or abandoning:** unless the outcome is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
-  - **Immediate danger:** where a life is in immediate danger, a step may be taken first and the Enforcement Record issued as soon after as safety allows.
+- <a id="enforcement-record"></a>**Enforcement Record:** every step under this file starts from an Enforcement Record.
+  - **Issuing it:**
+    - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
+    - **What it names:** the outcome being carried out, the Standing Record on which that outcome rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
+  - **Acting and pausing:**
+    - **Acting on it:** while those facts hold, the enforcement body acts on the Enforcement Record without going back to the forum.
+    - **Pausing or abandoning:** unless the outcome is carried out, the sentient surrenders, or a forum hearing a contest of that Standing Record pauses or ends reliance on it, a step is paused or abandoned only when a material fact it names changes materially: that is, in a way that would have led the forum to issue a different Enforcement Record or none. The enforcement body then pauses and returns the matter to the forum, which confirms, amends, or withdraws the Enforcement Record.
+  - **Danger:**
+    - **Immediate danger:** where a life is in immediate danger, a step may be taken first and the Enforcement Record issued as soon after as safety allows.
 - **Authority and reasons:**
   - **Named body:** a step is taken only by an enforcement body that the Enforcement Record names, acting within its authority under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
   - **Written reasons:** before the step, or as soon after it as safety allows, the enforcement body records in writing what it will do, the outcome it carries out, and why a less intrusive step would not work.
@@ -116,7 +153,7 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
   - **Protecting them:** the step is planned so that harm to them is as low as the outcome allows.
 - <a id="negotiation-within-normal-limits"></a>**Negotiation within normal limits:** the enforcement body may negotiate with the sentient or party about how the outcome is carried out, without going back to the forum.
   - **What may be agreed:** the time, place, and manner of surrender or payment; a payment schedule inside the outcome's time limits; who accompanies the sentient; the care of dependents, animals, and property; and a pause in escalation of no more than one prompt-review window at a time while talks go on in good faith.
-  - **What may not:** a change to the outcome, a finding, or the Enforcement Record; giving up the protected minimum or any floor in this chapter; or a promise of anything the outcome does not allow. An agreement that would need any of those goes to the forum.
+  - **What may not:** a change to the outcome, a finding, or the Enforcement Record; giving up the protected minimum or any floor in this file; or a promise of anything the outcome does not allow. An agreement that would need any of those goes to the forum.
   - **Recording:** the talks and any agreement are entered on the Forum Case Record.
 - **Minimal trauma:**
   - **Least lasting harm:** every step is designed, carried out, and reviewed so that it leaves the least lasting harm to every sentient involved that still carries the outcome out.
@@ -131,7 +168,7 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
   - **Notice:** the sentient or body affected gets notice of the step, of the Standing Record on which its Enforcement Record rests, and of how to contest that Standing Record. Notice may be delayed only where giving it first would defeat the step or put someone in danger, and is then given as soon as that reason ends.
   - **Where a challenge goes:** a challenge goes to that Standing Record under [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step, and gets prompt independent review under [Chapter Seventeen §5 Prompt review](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review).
   - **Enforcement meanwhile:** enforcement continues while the contest is open unless the forum hearing it pauses reliance on the Standing Record.
-  - **Broken floors:** a report that the enforcement body broke a floor in this chapter goes to the issuing forum, which reviews it inside the prompt-review window of the matter's tier.
+  - **Broken floors:** a report that the enforcement body broke a floor in this file goes to the issuing forum, which reviews it inside the prompt-review window of the matter's tier.
 - **Record and review:**
   - **Recording:** each step is recorded on the Forum Case Record of the matter.
   - **Review:** the issuing forum may review any step on its own motion, and must review every use of force under [§5 Potential Violence and Force](#5-potential-violence-and-force).
@@ -139,20 +176,41 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
 
 <a id="4-money-assets-and-seizure"></a>
 ### 4. Money, Assets, and Seizure
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
+- Read with: [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure).
+
+</details>
+
+<br>
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
 Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](subcore_03.070_band_accountability.md#redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
 
-- **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier ([Subcore 19-B §3.1 Freezes](subcore_19.020_special_enforcement_procedure.md#31-freezes)).
-- **The protected minimum:** what a sentient needs to meet survival essentials, for themselves and their dependents, and a published floor amount of money are never frozen or seized. The only exception is a standoff with a sentient that is an active safety threat, and even then what dependents and other occupants need stays protected ([Subcore 19-B §3.2 The Protected Minimum](subcore_19.020_special_enforcement_procedure.md#32-the-protected-minimum)).
-- **Assets used for harm:** an asset being used for violence or active harm may be taken at once, claims to it are heard as soon as the harm stops, it is returned to anyone not involved, and it is never returned to the sentient that used it ([Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)).
-- **Third parties and dependents:** anyone with a claim is heard before a seizure, and no seizure leaves dependents without survival essentials.
-- **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the outcome requires is returned.
-- **Hidden assets and institutions:** look-through, anti-evasion, and institutional sanctions follow the rules named in [Subcore 19-B §3.4 Hidden Assets and Institutions](subcore_19.020_special_enforcement_procedure.md#34-hidden-assets-and-institutions).
+- **Freezes and limits:**
+  - **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier ([Subcore 19-B §3.1 Freezes](subcore_19.020_special_enforcement_procedure.md#31-freezes)).
+  - **The protected minimum:** what a sentient needs to meet survival essentials, for themselves and their dependents, and a published floor amount of money are never frozen or seized. The only exception is a standoff with a sentient that is an active safety threat, and even then what dependents and other occupants need stays protected ([Subcore 19-B §3.2 The Protected Minimum](subcore_19.020_special_enforcement_procedure.md#32-the-protected-minimum)).
+- **Assets and claims:**
+  - **Assets used for harm:** an asset being used for violence or active harm may be taken at once, claims to it are heard as soon as the harm stops, it is returned to anyone not involved, and it is never returned to the sentient that used it ([Subcore 19-B §3.3 Seizure, Third Parties, and Return](subcore_19.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)).
+  - **Third parties and dependents:** anyone with a claim is heard before a seizure, and no seizure leaves dependents without survival essentials.
+- **Profit and hidden assets:**
+  - **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the outcome requires is returned.
+  - **Hidden assets and institutions:** look-through, anti-evasion, and institutional sanctions follow the rules named in [Subcore 19-B §3.4 Hidden Assets and Institutions](subcore_19.020_special_enforcement_procedure.md#34-hidden-assets-and-institutions).
 
 <a id="5-potential-violence-and-force"></a>
 ### 5. Potential Violence and Force
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
+- Read with: [Subcore 19-B §4 Potential Violence and Force](subcore_19.020_special_enforcement_procedure.md#4-potential-violence-and-force).
+
+</details>
+
+<br>
 
 *In plain terms: where enforcement could turn violent, the risk is checked first and talking comes first. Force is a last resort, used only by trained enforcement bodies that are allowed to use it, and only as much as it takes. Force is never used to collect money, and no one is ever killed to carry out an outcome. Every use of force is recorded and independently reviewed, and anyone hurt is cared for.*
 
@@ -160,7 +218,7 @@ This section governs any use or threat of physical force, and any carrying out o
 
 **Before force:**
 
-- **Who may use force:** only enforcement bodies authorized and trained for it, all bound by this chapter's floors ([Subcore 19-B §4.1 Who May Use Force](subcore_19.020_special_enforcement_procedure.md#41-who-may-use-force)).
+- **Who may use force:** only enforcement bodies authorized and trained for it, all bound by this file's floors ([Subcore 19-B §4.1 Who May Use Force](subcore_19.020_special_enforcement_procedure.md#41-who-may-use-force)).
 - **Risk check and talking first:** the risk is assessed and de-escalation is tried first. Force is a last resort, no more than the need requires, and stops when the need ends ([Subcore 19-B §4.2 Before Force](subcore_19.020_special_enforcement_procedure.md#42-before-force)).
 - **Trusted voices:** family, friends, or others the sentient trusts may help persuade them to surrender, by their own free choice, screened and guided by a trained negotiator, and never used as leverage or put in danger ([Subcore 19-B §4.2 Before Force](subcore_19.020_special_enforcement_procedure.md#trusted-voices)).
 
@@ -183,6 +241,15 @@ This section governs any use or threat of physical force, and any carrying out o
 
 <a id="6-root-cause-evaluation"></a>
 ### 6. Root-Cause Evaluation
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement).
+- Read with: [Subcore 19-B §5 Root-Cause Evaluation](subcore_19.020_special_enforcement_procedure.md#5-root-cause-evaluation).
+
+</details>
+
+<br>
 
 *In plain terms: when enforcement keeps failing in the same way, someone independent finds out why. They look at design, incentives, and capacity, not just at the individuals involved. What they find is published, and a plan to fix it gets deadlines.*
 

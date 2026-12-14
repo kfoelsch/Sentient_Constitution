@@ -93,7 +93,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Done |  |
 | 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Done |  |
 | 57 | 18-A | [subcore_18.010_taxation.md](../../subcore_18.010_taxation.md) | Done |  |
-| 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Not checked | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
+| 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Not checked |  |
 | 60 | 19-C | [subcore_19.030_domestic_violence_and_coercive_control.md](../../subcore_19.030_domestic_violence_and_coercive_control.md) | Not checked | placement block lacks Upstream/Downstream lines |
 | 61 | 19-D | [subcore_19.040_violence_risk_and_survivor_safeguards.md](../../subcore_19.040_violence_risk_and_survivor_safeguards.md) | Not checked | placement block lacks Upstream/Downstream lines |
