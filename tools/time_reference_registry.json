@@ -295,6 +295,10 @@
     {
       "pattern": "[“\"](?:as soon as feasible|promptly|reasonable)[”\"]",
       "reason": "the phrase is quoted as a mention in a rule that retires it, not used as a time reference"
+    },
+    {
+      "pattern": "^\\[?Promptly\\]?$",
+      "reason": "the name of the Chapter Three definition Promptly (a duty of diligence, not a length), listed in the definition directory"
     }
   ],
   "qualitative_on_purpose": [

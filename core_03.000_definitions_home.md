@@ -487,6 +487,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
 - [Process](subcore_03.075_band_continuity_3.md#process)
 - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity)
+- [Promptly](subcore_03.075_band_continuity.md#promptly)
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
 - [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support)
 - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)

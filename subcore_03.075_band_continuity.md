@@ -1566,6 +1566,50 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 ---
 
+<a id="promptly"></a>
+
+#### Promptly
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*).
+- Cluster component: none.
+- Read with:
+  - [Tier Window](subcore_03.075_band_continuity.md#tier-window), and
+  - [Intake Target](subcore_03.075_band_continuity.md#intake-target).
+
+</details>
+
+<br>
+
+*In plain terms: where this Constitution says to do something "promptly" and names no time limit, it means act with care and without needless delay. It is not a length of time, and it never excuses delay.*
+
+- **What it is**
+  - **In scope:** The word "promptly", where owner text uses it without naming a window. There it states a duty of diligence: act as soon as the matter reasonably allows, without needless delay.
+  - **Out of scope:**
+    - any window, tier, or setting, which the word does not imply;
+    - review of a measure in force, intake, and notice, where the owner text names the window instead; or
+    - record duties that ask for an Act Record "at the time of the act", which follow [Chapter Two §15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action) as a design default for records and not a length —
+    those sit under their own homes, not under this entry.
+  - **Depends on:** none.
+  - The tiers, windows, and the anti-delay discipline are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+<a id="promptly-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. a duty to act "promptly" was met with diligence, judged on what the matter reasonably allowed; and
+    2. no one read the word as granting a length of time or as excusing delay.
+<a id="promptly-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - treating "promptly" as a fixed length, a tier, or a setting;
+    - citing "promptly" to excuse or extend delay; or
+    - using "promptly" where owner text must name a window, such as for review of a measure in force, intake, or notice.
+
+---
+
 <a id="recertification"></a>
 
 #### Recertification
@@ -1775,7 +1819,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (22.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
+- Canonical owner: [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); read with [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) (S8-F §4.3.4) (*tier windows in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass),
@@ -1794,7 +1838,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Out of scope:**
     - the notice interval before go-live, which scales to class and to what affected sentients need;
     - the certification interval, which sets how often a certification is renewed; or
-    - the targets and bounds themselves, which Chapter Twenty-Two owns —
+    - the targets and bounds themselves, which Chapter Seventeen owns —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Interim Protection](subcore_03.075_band_continuity.md#interim-protection).
   - The use of tier windows in a certification pass is stated in [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows); the tiers, targets, and bounds are stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
@@ -1804,12 +1848,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Primary assessment:** Evaluate whether:
     1. a certification matter is placed in the tier that matches the class; and
-    2. an overrun is reviewed as Chapter Twenty-Two requires.
+    2. an overrun is reviewed as Chapter Seventeen requires.
 <a id="tier-window-c"></a>
 - **What must hold**
   - **Primary failure:**
     - automation or a screen that extends a tier window or an intake target; or
-    - an overrun that is not reviewed as Chapter Twenty-Two requires.
+    - an overrun that is not reviewed as Chapter Seventeen requires.
 
 ---
 
