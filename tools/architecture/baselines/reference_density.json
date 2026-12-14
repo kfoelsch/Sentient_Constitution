@@ -1455,10 +1455,6 @@
       "snippet": "- [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](../subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::a370441ab6cf",
-      "snippet": "- **Binding text stays in Chapter Eight:** system class scaling, including participation and proportionality ([Subcore 8-B §3.2 How System Class Scales Every Ev"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::c112995cb1bd",
       "snippet": "A **Class C** scheduling platform must not evade cross-system review while it quietly becomes the payments, identity, or staffing chokepoint for institutions th"
     },
@@ -1485,6 +1481,10 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ec5a3b2d2bed",
       "snippet": "- pointers to domain evaluations in [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data"
+    },
+    {
+      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ef68adb4e338",
+      "snippet": "- **Binding text stays in Subcore 8-B:** system class scaling, including participation and proportionality ([Subcore 8-B §3.2 How System Class Scales Every Eval"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::fb2925d23367",
