@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1642
+# Archived doc_architecture move history: moves 1527–1643
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -296,3 +296,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and forty-first move (Subcore 3-L3 ecological scope and list cleanup; 2026-12-14; cleanup only; uncommitted).** Grouped the ecological cluster's five member definitions into three semantic categories, recorded Article XVIII-C's verification-accessibility floor for Ecological Footprint, and laid out the footprint entry with Covers, Rule, and Not a defense. The Rule preserves Article I-B's limit: footprint accounting does not itself require cuts. The focused long-list count fell from 83 to 82; 25 inline-list flags remain for review.
 
 **One thousand six hundred and forty-second move (Subcore 3-L3 definition template cleanup; 2026-12-14; cleanup only; uncommitted).** Laid out the Ecological Integrity and Ecological Recovery Capacity scope text under Covers and Not a defense labels, grouped their real topic lists, and stated the Article I-A and I-D requirements already reflected in the definitions. No duty, authority, threshold, clock, or scope changed. The focused long-list count fell from 82 to 80; 25 inline-list flags remain.
+
+**One thousand six hundred and forty-third move (Subcore 3-L3 ecological continuity template cleanup; 2026-12-14; cleanup only; uncommitted).** Applied Covers, Rule, and Not a defense structure to Sustainability and Intergenerational Responsibility, grouped their topic and Trace lists by ecological, community, and review themes, and preserved the existing future-effects and no-burden-shifting requirements. The focused long-list count fell from 80 to 78; 25 inline-list flags remain.
