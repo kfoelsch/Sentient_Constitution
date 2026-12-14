@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:19:10+00:00",
+  "generated_at": "2026-12-14T05:21:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2242,20 +2242,20 @@
       ]
     },
     "subcore_10.010_standing_record_event_types_fields_custody.md": {
-      "total_lines": 265,
+      "total_lines": 351,
       "sections": [
-        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":265,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":23,"line_end":44,"anchor":null},
-        {"header":"3. Event-Type Tables","level":3,"line_start":45,"line_end":95,"anchor":"#3-event-type-tables"},
-        {"header":"3.1 Contribution Event Types","level":4,"line_start":53,"line_end":74,"anchor":"#31-contribution-event-types"},
-        {"header":"3.2 Violation Event Types","level":4,"line_start":75,"line_end":95,"anchor":"#32-violation-event-types"},
-        {"header":"4. Standing Record Fields","level":3,"line_start":96,"line_end":181,"anchor":"#4-standing-record-fields"},
-        {"header":"4.1 Fields Every Standing Record Must Carry","level":4,"line_start":104,"line_end":126,"anchor":"#41-fields-every-standing-record-must-carry"},
-        {"header":"4.2 Additional Fields for Contribution Standing Records","level":4,"line_start":127,"line_end":147,"anchor":"#42-additional-fields-for-contribution-standing-records"},
-        {"header":"4.3 Additional Fields for Violation Standing Records","level":4,"line_start":148,"line_end":181,"anchor":"#43-additional-fields-for-violation-standing-records"},
-        {"header":"5. Unnamed Seats in a System Charter or Institutional Charter","level":3,"line_start":182,"line_end":210,"anchor":"#5-unnamed-seats-in-a-system-charter-or-institutional-charter"},
-        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":211,"line_end":265,"anchor":"#6-informal-and-small-scope-records"}
+        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":351,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
+        {"header":"3. Event-Type Tables","level":3,"line_start":65,"line_end":125,"anchor":"#3-event-type-tables"},
+        {"header":"3.1 Contribution Event Types","level":4,"line_start":83,"line_end":104,"anchor":"#31-contribution-event-types"},
+        {"header":"3.2 Violation Event Types","level":4,"line_start":105,"line_end":125,"anchor":"#32-violation-event-types"},
+        {"header":"4. Standing Record Fields","level":3,"line_start":126,"line_end":238,"anchor":"#4-standing-record-fields"},
+        {"header":"4.1 Fields Every Standing Record Must Carry","level":4,"line_start":144,"line_end":170,"anchor":"#41-fields-every-standing-record-must-carry"},
+        {"header":"4.2 Additional Fields for Contribution Standing Records","level":4,"line_start":171,"line_end":195,"anchor":"#42-additional-fields-for-contribution-standing-records"},
+        {"header":"4.3 Additional Fields for Violation Standing Records","level":4,"line_start":196,"line_end":238,"anchor":"#43-additional-fields-for-violation-standing-records"},
+        {"header":"5. Unnamed Seats in a System Charter or Institutional Charter","level":3,"line_start":239,"line_end":277,"anchor":"#5-unnamed-seats-in-a-system-charter-or-institutional-charter"},
+        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":278,"line_end":351,"anchor":"#6-informal-and-small-scope-records"}
       ]
     },
     "subcore_10.020_standing_assessment.md": {

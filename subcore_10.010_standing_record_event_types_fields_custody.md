@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in Chapter Fourteen: the event-type tables of §§5.1–5.2, the field lists of §§6.1.1, 6.1.4, and 6.1.5, the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*), and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Chapter Fourteen keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in the former Chapter Fourteen, now Subcore 10-B: the event-type tables of §§5.1–5.2, the field lists of §§6.1.1, 6.1.4, and 6.1.5, the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*), and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Subcore 10-B keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
 >
 > **Upstream:** [Subcore 10-B §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened) and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records).
 > **Downstream:** [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), which measures what these Standing Records hold; [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which draws effects on standing from them.
@@ -16,15 +16,35 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (*Standing Records*).
+- Read with: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+
+</details>
+
+<br>
+
 Subcore 10-A is the constitutional owner of four pieces of Standing Record detail: the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, the **fields** each Standing Record must carry, where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 *In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
 
 ### 2. Why the Detail Is the Same for Every Adopter
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*Standing Integration*).
+
+</details>
+
+<br>
+
 *In plain terms: a Standing Record follows a sentient wherever they go, so it has to mean the same thing everywhere.*
 
-Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in Chapter Sixteen. If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands. One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
+Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands. One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
 
 **Grounded in:**
 
@@ -43,6 +63,16 @@ Standing Records move between adopters, forums, and systems, and effects on stan
 
 <a id="3-event-type-tables"></a>
 ### 3. Event-Type Tables
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §5 Question 1 Event-Type Guide — What Kind of Help or Harm Occurred?](subcore_10.020_standing_assessment.md#5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred).
+- Read with: [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it).
+
+</details>
+
+<br>
 
 *In plain terms: tables to help describe what happened once the facts are verified. They do not decide how good or bad it was.*
 
@@ -95,6 +125,16 @@ Each row in the table below names a common route of verified loss, danger, or du
 <a id="4-standing-record-fields"></a>
 ### 4. Standing Record Fields
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
+- Read with: [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling).
+
+</details>
+
+<br>
+
 *In plain terms: what every Standing Record must contain, and what each kind adds.*
 
 The verified-input gate, the stage boundary, and the rules on attributable action and privacy that bear on these fields are in [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
@@ -105,22 +145,26 @@ The verified-input gate, the stage boundary, and the rules on attributable actio
 
 Every Standing Record must include, at minimum:
 
-- the Standing Record type — **contribution Standing Record** or **violation Standing Record**;
-- who or what is being assessed and the scope of the assessment, including relevant system boundaries, role boundaries, affected communities, and dependency relationships;
-- what conduct or finding is being assessed, including the acts, omissions, duties, impacts, bounded event, pattern within scope, contribution record, or violation finding the Standing Record relies on;
-- the record span and current review status — for example, provisional, final for a stated purpose, under challenge, superseded, or due for scheduled re-evaluation;
-- any related Standing Records cross-referenced as required under [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references);
-- the official records, witnesses, measurements, audits, forum decisions, or other verification materials that make the Standing Record demonstrable, reviewable, and contestable under Subcores 3-A to 3-C;
-- the **record-opening authority** that verified the factual basis and authorized entry, and the separate **record custodian** that entered and holds the Standing Record, each named under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority);
-- how to challenge the Standing Record, including:
-  - which forum or authority reviews it;
-  - any disclosure limits; and
-  - the conditions for:
-    - correction;
-    - restoration;
-    - expiration; or
-    - scheduled review;
-- the axis-specific Question 2 measurement fields required below, once measurement occurs.
+- **What and who:**
+  - the Standing Record type — **contribution Standing Record** or **violation Standing Record**;
+  - who or what is being assessed and the scope of the assessment, including relevant system boundaries, role boundaries, affected communities, and dependency relationships;
+  - what conduct or finding is being assessed, including the acts, omissions, duties, impacts, bounded event, pattern within scope, contribution record, or violation finding the Standing Record relies on;
+- **Status and links:**
+  - the record span and current review status — for example, provisional, final for a stated purpose, under challenge, superseded, or due for scheduled re-evaluation;
+  - any related Standing Records cross-referenced as required under [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references);
+- **Evidence and seats:**
+  - the official records, witnesses, measurements, audits, forum decisions, or other verification materials that make the Standing Record demonstrable, reviewable, and contestable under Subcores 3-A to 3-C;
+  - the **record-opening authority** that verified the factual basis and authorized entry, and the separate **record custodian** that entered and holds the Standing Record, each named under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority);
+- **Challenge and measurement:**
+  - how to challenge the Standing Record, including:
+    - which forum or authority reviews it;
+    - any disclosure limits; and
+    - the conditions for:
+      - correction;
+      - restoration;
+      - expiration; or
+      - scheduled review;
+  - the axis-specific Question 2 measurement fields required below, once measurement occurs.
 
 <a id="42-additional-fields-for-contribution-standing-records"></a>
 
@@ -129,18 +173,22 @@ Every Standing Record must include, at minimum:
 **Contribution Standing Records** must also state:
 
 - the Question 2 contribution measurement, including:
-  - the primary band;
-  - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
-  - evidence basis;
-  - materiality reasoning; and
-  - any adopted LEQU or comparable calibration used for transparent support;
+  - **Band and slot:**
+    - the primary band;
+    - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
+  - **Basis:**
+    - evidence basis;
+    - materiality reasoning; and
+    - any adopted LEQU or comparable calibration used for transparent support;
 - where contribution is shared, how credit was allocated, including consideration of:
-  - time;
-  - effort;
-  - coordination;
-  - maintenance;
-  - causal contribution; and
-  - less-visible support work;
+  - **Time, effort, and coordination:**
+    - time;
+    - effort;
+    - coordination;
+  - **Upkeep, cause, and hidden support:**
+    - maintenance;
+    - causal contribution; and
+    - less-visible support work;
 - the contribution measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
 
 <a id="43-additional-fields-for-violation-standing-records"></a>
@@ -150,36 +198,55 @@ Every Standing Record must include, at minimum:
 **Violation Standing Records** must also state:
 
 - the Question 2 violation measurement, including:
-  - the finding authority or record basis;
-  - LEQU impact;
-  - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
-  - process / response character where applicable; and
-  - any Chapter Fourteen designation status;
+  - **Basis and size:**
+    - the finding authority or record basis;
+    - LEQU impact;
+    - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
+  - **Process character and misconduct designation:**
+    - process / response character where applicable; and
+    - any [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) misconduct designation status;
 - where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
-  - causal role;
-  - duty;
-  - authority;
-  - control;
-  - foreseeability;
-  - benefit;
-  - concealment; or
-  - feasible prevention capacity;
+  - **Role and duty:**
+    - causal role;
+    - duty;
+  - **Authority and control:**
+    - authority;
+    - control;
+  - **Foresight and benefit:**
+    - foreseeability;
+    - benefit;
+  - **Concealment and prevention:**
+    - concealment; or
+    - feasible prevention capacity;
 - where the violation finding involves a forum disclosure omission or intentional recusal-process failure (read [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) for measurement discipline):
   - the verified basis for the omission or failure;
   - the unmet disclosure or recusal duty;
   - the actor's knowledge, recklessness, or intent where found; and
   - whether the conduct materially affected:
-    - panel lawfulness;
-    - independence;
-    - recusal challenge;
-    - evidence integrity;
-    - remedy timing;
-    - backup routing; or
-    - practical contestability;
+    - **The panel:**
+      - panel lawfulness;
+      - independence;
+      - recusal challenge;
+    - **Evidence and remedy:**
+      - evidence integrity;
+      - remedy timing;
+    - **Routing and contest:**
+      - backup routing; or
+      - practical contestability;
 - the violation measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
 
 <a id="5-unnamed-seats-in-a-system-charter-or-institutional-charter"></a>
 ### 5. Unnamed Seats in a System Charter or Institutional Charter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records).
+- Read with: [Subcore 10-B §7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed).
+
+</details>
+
+<br>
 
 *In plain terms: when a System Charter or Institutional Charter leaves a seat empty, it is invalid until it is fixed, and no one fills the seat on the side. The Standing Record goes to the backup offices or a forum.*
 
@@ -210,6 +277,16 @@ For Standing Records, this section adds:
 <a id="6-informal-and-small-scope-records"></a>
 ### 6. Informal and Small-Scope Records
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-B §7.9 Informal and Small-Scope Records](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records).
+- Read with: [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences); **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*).
+
+</details>
+
+<br>
+
 *In plain terms: who verifies and who holds a Standing Record of unpaid, informal, or neighborly work, with worked examples.*
 
 Separation of duties scales with material stake, not with formality, as [Subcore 10-B §7.9 Informal and Small-Scope Records](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) states.
@@ -222,41 +299,50 @@ Separation of duties scales with material stake, not with formality, as [Subcore
 
 On such a Standing Record:
 
-- a sentient acting alone needs no group, institution, [System Charter](subcore_03.075_band_continuity.md#system-charter), or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) to seek a record of their own contribution. In that case:
-  - **Who asks:** They hold the initiating seat on their own request, as subject and claimant.
-  - **Their own materials:** Their own account, logs, and photos are inputs and never verification.
-  - **Verify seat:** Any independent body with published authority to rely on the Standing Record (the verifying authority).
-  - **Entry and custody:** A separate record custodian enters and holds the Standing Record.
-  - **If someone contests it:** The contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
-  - **No relying body available:** Where no such relying body is available, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
-  - **Example, a retired plumber:** A retired plumber who has repaired neighbors' pipes unpaid for years, with no group behind them, can ask a **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority to open a Standing Record:
-    - **Requests and claims:** The plumber.
-    - **Verifies:** The authority, working from the work logs and the neighbors' attestations.
-    - **Enters and holds:** A separate record custodian.
-    - **If someone contests it:** The contest goes to a forum, not back to the verifying authority.
-- the participants are subjects and, where they seek recognition, claimants. In a collective record under [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records):
-  - **Co-participants:** Each is a claimant.
-  - **A member's statement about another member's share:** It is an input, never verification.
-- the materials that support the Standing Record come from two places:
-  - **Non-participants:** Beneficiaries, neighbors, and other non-participants supply attestations as verification materials under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
-  - **The group's own log:** The sentient who kept it is the recorder and a witness under [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
-- the relying body's record custodian enters and holds what a separate verifying authority has verified:
-  - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
-  - **One body, two seats:** The same relying body may host both seats under a published lane map with auditable, contestable independence safeguards.
-  - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
-- a group's own status does not condition a member's claim:
-  - **Informal groups:** A group with no [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), or one that is not an Institution at all, does not block its members.
-  - **Each participant:** May seek recognition as an individual claimant for work done in the group or outside it.
-  - **What the Standing Record covers:** It concerns the participant's contribution and not the group's standing.
-  - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees is the pattern: each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.
-- a violation Standing Record can arise in the same informal settings, and the seats stay separate there too:
-  - **Example, a bar incident:** Someone films another sentient in a bar who becomes drunk, disorderly, and violent, though no one is physically harmed.
-    - **No injury needed:** A verified credible threat of violence can support a violation Standing Record even when no one is hurt ([§3.2 Violation Event Types](#32-violation-event-types), coercive agency loss).
-    - **The video is an input:** The sentient who filmed is a witness. The footage is an input and never verification by itself, and its existence opens nothing on its own ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
-    - **The sentient on the video:** They are the subject. They are told when a Standing Record opens, and they may not fill any seat ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
-    - **Verify seat:** An independent body with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
-    - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
-- a bar or process that requires verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) arbitrary-gatekeeping pattern, not separation of duties.
+- **Who may ask:**
+  - a sentient acting alone needs no group, institution, [System Charter](subcore_03.075_band_continuity.md#system-charter), or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter) to seek a record of their own contribution. In that case:
+    - **Seats:**
+      - **Who asks:** They hold the initiating seat on their own request, as subject and claimant.
+      - **Their own materials:** Their own account, logs, and photos are inputs and never verification.
+      - **Verify seat:** Any independent body with published authority to rely on the Standing Record (the verifying authority).
+      - **Entry and custody:** A separate record custodian enters and holds the Standing Record.
+    - **Contest and fallback:**
+      - **If someone contests it:** The contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
+      - **No relying body available:** Where no such relying body is available, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
+    - **Example:**
+      - **Example, a retired plumber:** A retired plumber who has repaired neighbors' pipes unpaid for years, with no group behind them, can ask a **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority to open a Standing Record:
+        - **Requests and claims:** The plumber.
+        - **Verifies:** The authority, working from the work logs and the neighbors' attestations.
+        - **Enters and holds:** A separate record custodian.
+        - **If someone contests it:** The contest goes to a forum, not back to the verifying authority.
+  - the participants are subjects and, where they seek recognition, claimants. In a collective record under [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records):
+    - **Co-participants:** Each is a claimant.
+    - **A member's statement about another member's share:** It is an input, never verification.
+- **Materials and seats:**
+  - the materials that support the Standing Record come from two places:
+    - **Non-participants:** Beneficiaries, neighbors, and other non-participants supply attestations as verification materials under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
+    - **The group's own log:** The sentient who kept it is the recorder and a witness under [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
+  - the relying body's record custodian enters and holds what a separate verifying authority has verified:
+    - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+    - **One body, two seats:** The same relying body may host both seats under a published lane map with auditable, contestable independence safeguards.
+    - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
+- **Groups and violations:**
+  - a group's own status does not condition a member's claim:
+    - **Informal groups:** A group with no [System Charter](subcore_03.075_band_continuity.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity.md#institutional-charter), or one that is not an Institution at all, does not block its members.
+    - **Each participant:** May seek recognition as an individual claimant for work done in the group or outside it.
+    - **What the Standing Record covers:** It concerns the participant's contribution and not the group's standing.
+    - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees is the pattern: each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.
+  - a violation Standing Record can arise in the same informal settings, and the seats stay separate there too:
+    - **Example, a bar incident:** Someone films another sentient in a bar who becomes drunk, disorderly, and violent, though no one is physically harmed.
+      - **The facts:**
+        - **No injury needed:** A verified credible threat of violence can support a violation Standing Record even when no one is hurt ([§3.2 Violation Event Types](#32-violation-event-types), coercive agency loss).
+        - **The video is an input:** The sentient who filmed is a witness. The footage is an input and never verification by itself, and its existence opens nothing on its own ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
+        - **The sentient on the video:** They are the subject. They are told when a Standing Record opens, and they may not fill any seat ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
+      - **The seats:**
+        - **Verify seat:** An independent body with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](subcore_03.070_band_accountability.md#material-control-line).
+        - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the challenge lane or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
+- **Gatekeeping:**
+  - a bar or process that requires verification by a formal institution an informal group cannot reach, where an independent relying body is available, is the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) arbitrary-gatekeeping pattern, not separation of duties.
 
 ---
 
