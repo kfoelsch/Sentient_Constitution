@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T12:00:28+00:00",
+  "generated_at": "2026-12-14T12:03:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2893,16 +2893,16 @@
       ]
     },
     "corpus_joint_structure/cjs_03.115_audit_process.md": {
-      "total_lines": 175,
+      "total_lines": 185,
       "sections": [
-        {"header":"CJS-3.115: Audit Process Home (oDef.3)","level":1,"line_start":2,"line_end":175,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":57,"line_end":68,"anchor":null},
-        {"header":"CJS-3.115 §3 Audit Process Home (oDef.3)","level":2,"line_start":69,"line_end":175,"anchor":null},
-        {"header":"What Auditing Is","level":3,"line_start":71,"line_end":93,"anchor":null},
-        {"header":"Why We Audit","level":3,"line_start":94,"line_end":108,"anchor":null},
-        {"header":"How We Audit","level":3,"line_start":109,"line_end":128,"anchor":null},
-        {"header":"When We Audit","level":3,"line_start":129,"line_end":145,"anchor":null},
-        {"header":"Sibling Audit Modes (Owner Map)","level":3,"line_start":146,"line_end":175,"anchor":null}
+        {"header":"CJS-3.115: Audit Process Home (oDef.3)","level":1,"line_start":2,"line_end":185,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":61,"line_end":72,"anchor":null},
+        {"header":"CJS-3.115 §3 Audit Process Home (oDef.3)","level":2,"line_start":73,"line_end":185,"anchor":null},
+        {"header":"What Auditing Is","level":3,"line_start":75,"line_end":100,"anchor":null},
+        {"header":"Why We Audit","level":3,"line_start":101,"line_end":115,"anchor":null},
+        {"header":"How We Audit","level":3,"line_start":116,"line_end":135,"anchor":null},
+        {"header":"When We Audit","level":3,"line_start":136,"line_end":155,"anchor":null},
+        {"header":"Sibling Audit Modes (Owner Map)","level":3,"line_start":156,"line_end":185,"anchor":null}
       ]
     },
     "corpus_joint_structure/cjs_03.120_participation_operations.md": {

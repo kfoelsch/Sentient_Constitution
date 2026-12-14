@@ -23,7 +23,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 3 | [cjs_00.110_scope_purpose_boundary_interface.md](../../corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md) | Done |  |
 | 4 | [cjs_03.105_cross_implementation_operational_terms.md](../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md) | Done |  |
 | 5 | [cjs_03.110_oversight_operations.md](../../corpus_joint_structure/cjs_03.110_oversight_operations.md) | Done |  |
-| 6 | [cjs_03.115_audit_process.md](../../corpus_joint_structure/cjs_03.115_audit_process.md) | Not checked |  |
+| 6 | [cjs_03.115_audit_process.md](../../corpus_joint_structure/cjs_03.115_audit_process.md) | Done |  |
 | 7 | [cjs_03.120_participation_operations.md](../../corpus_joint_structure/cjs_03.120_participation_operations.md) | Not checked |  |
 | 8 | [cjs_03.125_accountability_operations.md](../../corpus_joint_structure/cjs_03.125_accountability_operations.md) | Not checked |  |
 | 9 | [cjs_03.130_continuity_operations.md](../../corpus_joint_structure/cjs_03.130_continuity_operations.md) | Not checked |  |

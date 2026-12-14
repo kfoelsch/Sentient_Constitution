@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-14T12:00:31+00:00",
+  "generated_at": "2026-12-14T12:03:15+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -387,7 +387,7 @@
     "CJS-3.110 §5": {"file":"corpus_joint_structure/cjs_03.110_oversight_operations.md","anchor":"#cjs-3110-5-oversight-independent-verification-and-claim-integrity-terms","heading":"CJS-3.110 §5 Oversight: Independent Verification and Claim-Integrity Terms","line":617,"kind":"section"},
     "CJS-3.110 §6": {"file":"corpus_joint_structure/cjs_03.110_oversight_operations.md","anchor":"#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations","heading":"CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations","line":776,"kind":"section","gloss":"An integrity claim is only as good as the weakest link behind it — records, access controls, classification, and staffing all count, not just the part being advertised."},
     "CJS-3.115": {"file":"corpus_joint_structure/cjs_03.115_audit_process.md","anchor":"#cjs-3115-audit-process-home-odef3","heading":"CJS-3.115: Audit Process Home (oDef.3)","line":2,"kind":"family"},
-    "CJS-3.115 §3": {"file":"corpus_joint_structure/cjs_03.115_audit_process.md","anchor":"#cjs-3115-3-audit-process-home-odef3","heading":"CJS-3.115 §3 Audit Process Home (oDef.3)","line":69,"kind":"section"},
+    "CJS-3.115 §3": {"file":"corpus_joint_structure/cjs_03.115_audit_process.md","anchor":"#cjs-3115-3-audit-process-home-odef3","heading":"CJS-3.115 §3 Audit Process Home (oDef.3)","line":73,"kind":"section"},
     "CJS-3.120": {"file":"corpus_joint_structure/cjs_03.120_participation_operations.md","anchor":"#cjs-3120-participation-leg-operations-odef7odef10","heading":"CJS-3.120: Participation Leg Operations (oDef.7–oDef.10)","line":1,"kind":"family","gloss":"These clusters carry the **Participation** leg into working terms: who must be in the room for a decision to count, whether what is disclosed can actually be understood, whether important information is buried under trivia, and whether enough is visible to contest an outcome at all."},
     "CJS-3.120 §10": {"file":"corpus_joint_structure/cjs_03.120_participation_operations.md","anchor":"#cjs-3120-10-participation-disclosure-sufficiency-and-observability-terms","heading":"CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms","line":726,"kind":"section","gloss":"Enough must be visible for someone outside to verify a claim and attribute a decision. Partial disclosure that cannot be checked is closer to marketing than accountability."},
     "CJS-3.120 §7": {"file":"corpus_joint_structure/cjs_03.120_participation_operations.md","anchor":"#cjs-3120-7-participation-quorum-and-participatory-legitimacy-terms","heading":"CJS-3.120 §7 Participation: Quorum and Participatory Legitimacy Terms","line":48,"kind":"section","gloss":"Who must take part for a binding decision to count, and what makes that participation real rather than a formality with a predetermined outcome."},

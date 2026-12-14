@@ -17,19 +17,23 @@
 - Upstream:
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract;
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
-  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000)incorporation discipline and
+  - [Chapter Twenty-Four](../core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
 - Downstream: this file's **audit process home** (what / why / how / when / sibling modes); machine-facing OP annexes in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md) (**CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) auditability terms, **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*), **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)).
-- Read with: **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor; this file owns cross-implementation *how* / *when*
-- Read with: **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)** (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
-- Read with: **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
-- Read with: **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
-- Read with: **Article VII-B** (*Self-Ownership of Mind*)
-- Read with: **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
-- Read with: [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
-- Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+- Read with:
+  - **Constitution:**
+    - **Article VII-B** (*Self-Ownership of Mind*)
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor; this file owns cross-implementation *how* / *when*
+    - **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
+    - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
+  - **Joint Structure:**
+    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
+    - **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)** (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
+    - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
+- Constitutional basis:
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -83,11 +87,14 @@ Auditing **is**:
 
 Auditing **is not**:
 
-- a rubber stamp, marketing packet, or forever pass
-- the same thing as [System Alignment Certification](../subcore_03.075_band_continuity_2.md#system-alignment-certification) alone — SAC is one large sibling mode
-- a single auditor, operator, or gatekeeper monopolizing review (**Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*))
-- a substitute for challenge and remedy under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*)
-- satisfied by saying "audit happened" when outputs are missing, unreachable, or typed more restrictively than justified
+- **Not a formality or a certification:**
+  - a rubber stamp, marketing packet, or forever pass
+  - the same thing as [System Alignment Certification](../subcore_03.075_band_continuity_2.md#system-alignment-certification) alone — SAC is one large sibling mode
+- **Not a monopoly or a substitute:**
+  - a single auditor, operator, or gatekeeper monopolizing review (**Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*))
+  - a substitute for challenge and remedy under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*)
+- **Not satisfied by assertion:**
+  - satisfied by saying "audit happened" when outputs are missing, unreachable, or typed more restrictively than justified
 
 
 
@@ -132,12 +139,15 @@ Privacy and internal-state protections (**Article VII-B** (*Self-Ownership of Mi
 
 Audit when any of the following applies (often more than one):
 
-- **Class, impact, or dependency requires it** — including **Class A**, **Class B**, and **Class C** systems, and institution or forum functions that materially affect sentients
-- **Material change** — capability, scope, behavior, dependency, risk, incentive structure, or governance changes enough that prior checks no longer describe reality
-- **Scheduled audit** — for a system or Institution, at the audit midpoint of its class's certification interval ([Chapter Seventeen §5 Review cadence](../core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)); for any other subject, on a schedule scaled to its impact
-- **Incident, dispute, or credible risk** — including escalation to forensic depth when reconstruction is needed
-- **Continuous or automated monitoring** — where impact or criticality (including system class where assigned) requires ongoing detection (including systems-layer monitoring profiles such as CS-4.345 (*System lifecycle*) ACA), without treating monitoring alone as a complete audit
-- **Certification or recertification cycles** — including System Alignment Certification, which is one trigger among others, not the only time auditing happens
+- **Class and change:**
+  - **Class, impact, or dependency requires it** — including **Class A**, **Class B**, and **Class C** systems, and institution or forum functions that materially affect sentients
+  - **Material change** — capability, scope, behavior, dependency, risk, incentive structure, or governance changes enough that prior checks no longer describe reality
+- **Schedule and incidents:**
+  - **Scheduled audit** — for a system or Institution, at the audit midpoint of its class's certification interval ([Chapter Seventeen §5 Review cadence](../core_17.000_forum_families_escalation_timeliness_support.md#review-cadence)); for any other subject, on a schedule scaled to its impact
+  - **Incident, dispute, or credible risk** — including escalation to forensic depth when reconstruction is needed
+- **Monitoring and certification:**
+  - **Continuous or automated monitoring** — where impact or criticality (including system class where assigned) requires ongoing detection (including systems-layer monitoring profiles such as CS-4.345 (*System lifecycle*) ACA), without treating monitoring alone as a complete audit
+  - **Certification or recertification cycles** — including System Alignment Certification, which is one trigger among others, not the only time auditing happens
 
 "Where feasible" does **not** make required independent audit paths soft-optional for high-impact subjects. Eligibility rules for qualified independent or third-party paths must stay public and non-exclusive (**CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*)).
 
