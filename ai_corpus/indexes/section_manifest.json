@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T15:10:51+00:00",
+  "generated_at": "2026-12-14T15:14:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3526,12 +3526,12 @@
       "total_lines": 390,
       "sections": [
         {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":390,"anchor":null},
-        {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":86,"line_end":97,"anchor":null},
-        {"header":"CI-6.205 §2: Functional Separation Lanes","level":2,"line_start":98,"line_end":111,"anchor":null},
-        {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":112,"line_end":129,"anchor":null},
-        {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":130,"line_end":135,"anchor":null},
-        {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":136,"line_end":141,"anchor":null},
-        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":142,"line_end":390,"anchor":null},
+        {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":83,"line_end":95,"anchor":null},
+        {"header":"CI-6.205 §2: Functional Separation Lanes","level":2,"line_start":96,"line_end":109,"anchor":null},
+        {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":110,"line_end":128,"anchor":null},
+        {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":129,"line_end":134,"anchor":null},
+        {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":135,"line_end":140,"anchor":null},
+        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":141,"line_end":390,"anchor":null},
         {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":182,"line_end":202,"anchor":null},
         {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":203,"line_end":218,"anchor":null},
         {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":219,"line_end":283,"anchor":null},

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1663
+# Archived doc_architecture move history: moves 1527–1664
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -336,3 +336,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and sixty-second move (Subcore 3-L3 Ecological Recovery Capacity grouping; 2026-12-14; layout only; uncommitted).** Grouped the Trace links, causal pathways, and co-measures by ecological conditions, risk and continuity, recovery concepts, and effects on thresholds, capacity, and time. The focused long-list count fell from 69 to 66; 25 inline-list flags remain. No assessment item or scope changed.
 
 **One thousand six hundred and sixty-third move (Subcore 3-L3 Ecological Footprint Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as cluster and ecological conditions, environmental and intergenerational context, and evidence and evaluation. The focused long-list count fell from 66 to 65; 25 inline-list flags remain. No owner floor or scope changed.
+
+**One thousand six hundred and sixty-fourth move (Subcore 3-L3 Sustainability Trace grouping; 2026-12-14; layout only; uncommitted).** Grouped the existing Trace references as ecological foundations and continuity, and capacity and stewardship. The focused long-list count fell from 65 to 64; 25 inline-list flags remain. No owner floor or scope changed.
