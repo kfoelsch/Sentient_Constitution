@@ -142,12 +142,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="ecological-integrity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** material ecological degradation, including:
-    - externalized ecological harm;
-    - irreversible or avoidably hard-to-reverse ecosystem damage;
-    - aggregate deterioration of resilience, diversity, or regeneration capacity;
-    - cosmetic green labels or footprint / sustainability branding that obscures ecological deterioration;
-    - single-metric compliance while ecosystem resilience, diversity, or regeneration capacity deteriorates; or
-    - extinction of species, or comparable irreversible biodiversity loss, offered as offsettable, substitutable, or otherwise compensable.
+    - **Harm and degradation:**
+      - externalized ecological harm;
+      - irreversible or avoidably hard-to-reverse ecosystem damage; and
+      - aggregate deterioration of resilience, diversity, or regeneration capacity.
+    - **Misleading assurance:**
+      - cosmetic green labels or footprint / sustainability branding that obscures ecological deterioration; and
+      - single-metric compliance while ecosystem resilience, diversity, or regeneration capacity deteriorates.
+    - **Irreplaceable loss:** extinction of species, or comparable irreversible biodiversity loss, offered as offsettable, substitutable, or otherwise compensable.
   - **Secondary failure:** footprint, sustainability, or compliance claims that obscure deterioration of ecological integrity while:
     - local or paper compliance appears satisfied; or
     - offsets and single-metric reporting stand in for whole-system condition.

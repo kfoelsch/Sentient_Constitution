@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1608
+# Archived doc_architecture move history: moves 1527–1609
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -228,3 +228,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand six hundred and seventh move (Subcore 11-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 11-A](../subcore_11.010_recency_competency_clearance.md#subcore-11-a-recency-and-competency-clearance) (*Recency and Competency Clearance*) was compared with Chapter Eleven, Subcores 7-E, 10-B, 10-E, and 10-F, and Article XIII-D. No change of meaning was needed. Sixteen cleanup items were applied: three stale "Chapter Seventeen" and "the chapter's" references renamed to Chapter Eleven (the core Chapter Seventeen §3.2 Technical Forum Domains references kept); the Chapter Twenty-Four link given its anchor; eight long lists grouped; and Trace blocks added to §§1–4.
 
 **One thousand six hundred and eighth move (Subcore 12-A consistency check; cleanup only; 2026-12-14; committed).** [Subcore 12-A](../subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail) (*Special Locks in Detail*) was compared with Chapters Twelve and Thirteen and Subcore 10-F. No change of meaning was needed. Twenty-three cleanup items were applied: three stale "Chapter Eighteen" references renamed to Chapter Twelve (the core Chapter Fourteen and Seventeen references kept); seventeen long lists grouped; and Trace blocks added to §§1–3.
+
+**One thousand six hundred and ninth move (Subcore 12-B consistency check; cleanup only; 2026-12-14; committed).** [Subcore 12-B](../subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis) (*Protective Containment, Adjudication Sandboxes, and Long-Term Stasis*) was compared with Chapters Twelve and Thirteen, Subcore 12-A, and Articles VII-B and XXIX-D to XXIX-F. No change of meaning was needed. Twelve cleanup items were applied: three "this subcore" references renamed to "this file"; two bold section cites to Chapters Twelve and Thirteen turned into links; and Trace blocks added to §§1–7.
