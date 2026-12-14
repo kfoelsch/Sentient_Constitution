@@ -84,33 +84,37 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, **participation**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (primary) and **Continuity**; scales with [material stake](core_00.000_preamble.md#material-stake).
-- Canonical owner: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*process, record contents, supervisory sequence, and Standing-Record bridge*); read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+- Constitutional frame:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): **oversight**, **accountability**, **participation**, and **timeliness**.
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): **Flourishing** (primary) and **Continuity**.
+  - Review scales with [material stake](core_00.000_preamble.md#material-stake).
+- Canonical owner: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) owns the process, record contents, supervisory sequence, and Standing-Record bridge. Read it with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Implementation owner: [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*), including the sibling audit modes owner map.
 - Downstream:
-  - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
-  - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
-  - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) and
-  - [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
+  - **Process and records:**
+    - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
+    - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision*).
+  - **Rights and shared-resource floors:**
+    - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
+    - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*); and
+    - [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
 - Read with:
-  - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
-  - [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
-  - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness),
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
-  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
-  - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - **Certification Records and oversight:**
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - **Forum, contestability, and standing:**
+    - [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
+    - [Contestability](subcore_03.070_band_accountability.md#contestability) and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
+    - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) and [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - **Continuity and system structure:**
+    - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness);
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+  - **Classification implementation and continuing review:**
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**;
+    - [Recertification](subcore_03.075_band_continuity.md#recertification).
 
 </details>
 
