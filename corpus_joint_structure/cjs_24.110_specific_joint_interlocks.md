@@ -223,7 +223,7 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 
 This rule covers roles with materially binding effect where [**CS-8.305**](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-20.305 — Critical system stewardship** scales the burden. Router topic: **CJS-R18** in **CJS-0.105 §1** (*Cross-File Routing*).
 
-Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*), [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*), and any controlling standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [§4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
+Before using role, role-holder, stewardship, operator, accountable-role, or lane terms in this subsection, apply **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*), [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (*Competency Bars and Clearances*), and any controlling standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
 
 For **constitutional lane** and functional-separation meaning, apply [Subcore 6-A](../subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) (*Constitutional Lanes*) with **CI-6.205** (*Institutional design, separation of powers, and authority custody*).
 
@@ -246,11 +246,14 @@ The constitutional requirements for authorized roles, competency, and succession
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
-- Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-- Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
-- Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
-- Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+- Read with:
+  - **Joint Structure:**
+    - **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
+  - **Topic router:**
+    - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Topic router*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Sixteen fa…*) in **CJS-0.105 §1** (*Topic router*); primary owners **CF-16.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-16.405 §10** (*Specialist and Technical Chamber Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
+    - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Topic router*); primary owner **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
 </details>
 

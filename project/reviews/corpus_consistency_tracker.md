@@ -32,7 +32,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 12 | [cjs_06.105_support_hosting_classification.md](../../corpus_joint_structure/cjs_06.105_support_hosting_classification.md) | Done |  |
 | 13 | [cjs_14.105_application_vignettes.md](../../corpus_joint_structure/cjs_14.105_application_vignettes.md) | Done |  |
 | 14 | [cjs_24.105_drafting_contracts.md](../../corpus_joint_structure/cjs_24.105_drafting_contracts.md) | Done |  |
-| 15 | [cjs_24.110_specific_joint_interlocks.md](../../corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md) | Not checked |  |
+| 15 | [cjs_24.110_specific_joint_interlocks.md](../../corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md) | Done |  |
 | 16 | [cjs_reader_guide.md](../../corpus_joint_structure/cjs_reader_guide.md) | Done |  |
 | 17 | [corpus_systems.md](../../corpus_systems.md) | Done |  |
 | 18 | [cs_00.305_registry_and_reading_rules.md](../../corpus_systems/cs_00.305_registry_and_reading_rules.md) | Not checked |  |
