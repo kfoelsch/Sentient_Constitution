@@ -891,7 +891,11 @@
       "snippet": "- cross-implementation topic routing and domain-specific joint rules (**CJS-0.105 §1** (*Cross-File Routing*), **CJS-24.105 §7** (*Intentional Overlap (Non-Dupl"
     },
     {
-      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::4390c794919c",
+      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::1f7ff4c4453b",
+      "snippet": "It does not replace the role rules in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-r"
+    },
+    {
+      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::6ed01017863d",
       "snippet": "- **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold a"
     },
     {
@@ -901,10 +905,6 @@
     {
       "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::e1e93755c78e",
       "snippet": "[CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.13"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::e5369622501b",
-      "snippet": "It does not replace the role rules in [Chapter Twenty §7 Authorized Roles, Competency Development, and Contribution](../core_20.000_governance.md#7-authorized-r"
     },
     {
       "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::63fdddaa466c",
