@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-14T05:38:32+00:00",
+  "generated_at": "2026-12-14T05:40:01+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2310,27 +2310,27 @@
       ]
     },
     "subcore_10.030_route_descriptor_constitutional_input_tables.md": {
-      "total_lines": 207,
+      "total_lines": 257,
       "sections": [
-        {"header":"SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES","level":1,"line_start":2,"line_end":207,"anchor":"#subcore-10-c-route-descriptor-and-constitutional-input-tables"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":22,"anchor":null},
-        {"header":"2. Why the Tables Are the Same for Every Adopter","level":3,"line_start":23,"line_end":43,"anchor":null},
-        {"header":"3. Contribution Route Descriptors","level":3,"line_start":44,"line_end":98,"anchor":"#3-contribution-route-descriptors"},
-        {"header":"3.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":52,"line_end":62,"anchor":"#31-bodily-safety-relationships-care-and-agency"},
-        {"header":"3.2 Repair, Property, and Resources","level":4,"line_start":63,"line_end":71,"anchor":"#32-repair-property-and-resources"},
-        {"header":"3.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":72,"line_end":81,"anchor":"#33-knowledge-education-records-and-discovery"},
-        {"header":"3.4 Systems and Constitutional Operation","level":4,"line_start":82,"line_end":90,"anchor":"#34-systems-and-constitutional-operation"},
-        {"header":"3.5 Ecology and Diligence","level":4,"line_start":91,"line_end":98,"anchor":"#35-ecology-and-diligence"},
-        {"header":"4. Violation Route Descriptors","level":3,"line_start":99,"line_end":157,"anchor":"#4-violation-route-descriptors"},
-        {"header":"4.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":107,"line_end":118,"anchor":"#41-bodily-safety-relationships-care-and-agency"},
-        {"header":"4.2 Repair, Property, and Resources","level":4,"line_start":119,"line_end":127,"anchor":"#42-repair-property-and-resources"},
-        {"header":"4.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":128,"line_end":137,"anchor":"#43-knowledge-education-records-and-discovery"},
-        {"header":"4.4 Systems and Constitutional Operation","level":4,"line_start":138,"line_end":149,"anchor":"#44-systems-and-constitutional-operation"},
-        {"header":"4.5 Ecology and Diligence","level":4,"line_start":150,"line_end":157,"anchor":"#45-ecology-and-diligence"},
-        {"header":"5. Constitutional Input Tables","level":3,"line_start":158,"line_end":207,"anchor":"#5-constitutional-input-tables"},
-        {"header":"5.1 Definition Inputs","level":4,"line_start":166,"line_end":180,"anchor":"#51-definition-inputs"},
-        {"header":"5.2 Principle Inputs","level":4,"line_start":181,"line_end":192,"anchor":"#52-principle-inputs"},
-        {"header":"5.3 Rights-Floor and Article Inputs","level":4,"line_start":193,"line_end":207,"anchor":"#53-rights-floor-and-article-inputs"}
+        {"header":"SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES","level":1,"line_start":2,"line_end":257,"anchor":"#subcore-10-c-route-descriptor-and-constitutional-input-tables"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
+        {"header":"2. Why the Tables Are the Same for Every Adopter","level":3,"line_start":33,"line_end":63,"anchor":null},
+        {"header":"3. Contribution Route Descriptors","level":3,"line_start":64,"line_end":128,"anchor":"#3-contribution-route-descriptors"},
+        {"header":"3.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":82,"line_end":92,"anchor":"#31-bodily-safety-relationships-care-and-agency"},
+        {"header":"3.2 Repair, Property, and Resources","level":4,"line_start":93,"line_end":101,"anchor":"#32-repair-property-and-resources"},
+        {"header":"3.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":102,"line_end":111,"anchor":"#33-knowledge-education-records-and-discovery"},
+        {"header":"3.4 Systems and Constitutional Operation","level":4,"line_start":112,"line_end":120,"anchor":"#34-systems-and-constitutional-operation"},
+        {"header":"3.5 Ecology and Diligence","level":4,"line_start":121,"line_end":128,"anchor":"#35-ecology-and-diligence"},
+        {"header":"4. Violation Route Descriptors","level":3,"line_start":129,"line_end":197,"anchor":"#4-violation-route-descriptors"},
+        {"header":"4.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":147,"line_end":158,"anchor":"#41-bodily-safety-relationships-care-and-agency"},
+        {"header":"4.2 Repair, Property, and Resources","level":4,"line_start":159,"line_end":167,"anchor":"#42-repair-property-and-resources"},
+        {"header":"4.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":168,"line_end":177,"anchor":"#43-knowledge-education-records-and-discovery"},
+        {"header":"4.4 Systems and Constitutional Operation","level":4,"line_start":178,"line_end":189,"anchor":"#44-systems-and-constitutional-operation"},
+        {"header":"4.5 Ecology and Diligence","level":4,"line_start":190,"line_end":197,"anchor":"#45-ecology-and-diligence"},
+        {"header":"5. Constitutional Input Tables","level":3,"line_start":198,"line_end":257,"anchor":"#5-constitutional-input-tables"},
+        {"header":"5.1 Definition Inputs","level":4,"line_start":216,"line_end":230,"anchor":"#51-definition-inputs"},
+        {"header":"5.2 Principle Inputs","level":4,"line_start":231,"line_end":242,"anchor":"#52-principle-inputs"},
+        {"header":"5.3 Rights-Floor and Article Inputs","level":4,"line_start":243,"line_end":257,"anchor":"#53-rights-floor-and-article-inputs"}
       ]
     },
     "subcore_10.040_standing_measurement.md": {

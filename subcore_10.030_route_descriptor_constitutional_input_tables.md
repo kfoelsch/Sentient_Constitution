@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
 >
 > **Upstream:** [Subcore 10-D §5 Route Descriptor Catalogs and Measurement Roles](subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) and [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment).
 > **Downstream:** [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization), which attaches standing effects to these descriptors.
@@ -16,11 +16,31 @@
 
 ### 1. Purpose, Role, and Scope
 
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (*Standing Measurement*).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
+
 Subcore 10-C is the constitutional owner of the **tables** Question 2 works from: the catalog of benefit-route descriptors and the catalog of harm-route descriptors, each in five domains, with what each descriptor measures; and the tables that route a measurement to the definitions, principles, and Chapter Four Articles that bear on it. [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using them: descriptors stack and rank below the slot, the catalogs are a base and not the full set, every applicable source must be identified, and none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
-*In plain terms: Chapter Ten says how to measure how good or bad something was. This file holds the reference tables used along the way: the named kinds of help and harm, and the constitutional sources to check.*
+*In plain terms: Subcore 10-D says how to measure how good or bad something was. This file holds the reference tables used along the way: the named kinds of help and harm, and the constitutional sources to check.*
 
 ### 2. Why the Tables Are the Same for Every Adopter
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: **Article XXVIII** (*Standing and Participation Status*).
+- Read with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization).
+
+</details>
+
+<br>
 
 *In plain terms: if each adopter named kinds of help and harm differently, the same act would be measured differently from place to place.*
 
@@ -42,6 +62,16 @@ Standing Records move between adopters, and effects on standing are drawn from t
 
 <a id="3-contribution-route-descriptors"></a>
 ### 3. Contribution Route Descriptors
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles).
+- Read with: [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling).
+
+</details>
+
+<br>
 
 *In plain terms: the named kinds of verified help, in five domains, and what each one measures in Question 2.*
 
@@ -97,6 +127,16 @@ These tables are used under [Subcore 10-D §5.1 Contribution Route Descriptor Ca
 
 <a id="4-violation-route-descriptors"></a>
 ### 4. Violation Route Descriptors
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §5.2 Violation Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles).
+- Read with: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*).
+
+</details>
+
+<br>
 
 *In plain terms: the named kinds of verified harm, in the same five domains, and what each one measures in Question 2.*
 
@@ -156,6 +196,16 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 
 <a id="5-constitutional-input-tables"></a>
 ### 5. Constitutional Input Tables
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment).
+- Read with: [Standing State, Contribution, and Violation](subcore_03.070_band_accountability.md#defa3-standing-state-contribution-and-violation).
+
+</details>
+
+<br>
 
 *In plain terms: the definitions, principles, and Articles to check before a slot is chosen, and what each does on each axis.*
 
