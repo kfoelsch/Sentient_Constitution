@@ -746,6 +746,14 @@
         "CF-16.445"
       ],
       "why": "Subcore files have no Core home of their own; the reporting schedule and backlog publication that parity tripwires follow are set in the forum performance file."
+    },
+    {
+      "file": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md",
+      "heading": "3. Forum Process",
+      "owners": [
+        "CS-8.315"
+      ],
+      "why": "Subcore files have no Core home of their own; the step-by-step certification run sheet is in the systems corpus."
     }
   ]
 }
