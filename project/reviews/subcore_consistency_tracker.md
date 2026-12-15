@@ -202,3 +202,7 @@ Move 1795 applies the definition template to adoption, certification, and timing
 ### Subcore 3 packed-list cleanup (2026-12-14)
 
 Move 1797 separates 17 packed dependency-reference lists in 3-K1, 3-K2, and 3-L1 and splits two adoption failure lists into individual items. Remaining long-list flags include already structured lists and linked citations that need individual review.
+
+### 3-L3 and 3-K3 definition follow-up (2026-12-14)
+
+Move 1800 applies the definition template to the remaining general 3-L3 entries and two general incident entries in 3-K3. Specialized 3-K3 entries remain for custodian review. Long-list and plain-wording advisories remain.

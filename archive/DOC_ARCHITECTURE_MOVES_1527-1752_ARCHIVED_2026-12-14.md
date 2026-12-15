@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1749
+# Archived doc_architecture move history: moves 1527–1752
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -482,3 +482,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and forty-eighth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-14; committed).** The seat catalog (purpose and binding effect, the nine shared seat rules, and the nine seat types) moved verbatim from CI-20.205 §6 to a new Subcore 6-A §5 (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*), because adopted text cannot move a seat boundary. The old ci-46 anchors are kept, so seat links still resolve. CI-20.205 §6 keeps a pointer. Cites repointed in Chapters Five, Six and Twenty, Subcores 3-K, 3-L3, 6-A §1.3, 9-B and 10-B, CI-6.205, CJS-3.105, CS-20.305, the evaluation packs, STEWARD_ENTRY_DOORS, the inspectable-action-log schema and validator, and the regression scenarios. Subcore 9-B also had an advisory-seat link labelled "CI-20.205 §7"; it now reads "Subcore 6-A §5 advisory seat". No rule changes in substance.
 
 **One thousand seven hundred and forty-ninth move (Subcore 3-L2 consistency check; Trace grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the System Certification Record, System Classification Record, and System Data Types Record “Read with” pointers by process, record scope, assurance, attribution, and standing roles. All ten, eleven, and ten references remain present with their original targets. No duty, authority, threshold, clock, or scope changed. The focused list review had 45 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-second move (Subcore 3-L2 consistency check; measurement and failure-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Risk Evaluation’s read-with pointers and the Wellbeing definition’s read-with references, secondary co-measures, and secondary failure conditions by topic. All items and links remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 40 long lists and 0 inline lists remaining in 3-L2.

@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1749:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1749_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1749_ARCHIVED_2026-12-14.md) (base commit `249ecfdeb`). Entries retain their original wording.
+**Historical moves 1527–1752:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1752_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1752_ARCHIVED_2026-12-14.md) (base commit `9e0ed2098`). Entries retain their original wording.
 
 **Historical moves 1714–1751:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1751_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1751_ARCHIVED_2026-12-15.md) (base commit `1f1c737`). Entries retain their original wording.
-
-**One thousand seven hundred and fifty-second move (Subcore 3-L2 consistency check; measurement and failure-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Risk Evaluation’s read-with pointers and the Wellbeing definition’s read-with references, secondary co-measures, and secondary failure conditions by topic. All items and links remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 40 long lists and 0 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and fifty-third move (Subcore 3-L2 consistency check; rule grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped System Alignment Certification’s Rule statements under audit role, separate audit custody and System Certification Record contents, and constitutional aims. The sibling audit modes and all existing duties remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 39 long lists and 0 inline lists remaining in 3-L2.
 
@@ -1754,5 +1752,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and ninety-eighth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-C *Forum Continuity* (subcore_17.030_forum_continuity.md), attached to Chapter Seventeen §5.2. Its §3 to §5 are CF-16.450 §3 *Rights-Floor Continuity Rule*, §5 *Activation Triggers* and §6 *Continuity Minimum Functions*, moved verbatim because adopters cannot lower them; §1 and §2 are new. CF-16.450 keeps stubs with pointers. The cite in CJS-24.110 now points to the subcore. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. The CF section glosses for the moved sections were removed. No rule changes.
 
 **One thousand seven hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.450 checked: 1 cleanup item (a split CS-4.345 §8 cite in §10 is now one named link). The migration candidates were carried out in the previous move. No rule changes.
+
+**One thousand eight hundredth move (Subcore 3-L3 and 3-K3 definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the remaining dependency, System, System Charter, Institutional Charter, and continuity definitions in 3-L3 and the two general incident definitions in 3-K3. Preserved existing source conditions and exclusions. No duty, authority, threshold, clock, or scope changed.
 
 **Next file:** [README.md](README.md)

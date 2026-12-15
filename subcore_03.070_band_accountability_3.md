@@ -2257,8 +2257,11 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Fourteen may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
-    - This includes loss or suspension of operative constitutional authority; material, population-scale loss of contestability or Rights-Floor continuity; or comparable harm relevant to survival or system continuity.
+    - **Covers:**
+      - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Fourteen may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
+      - This includes loss or suspension of operative constitutional authority; material, population-scale loss of contestability or Rights-Floor continuity; or comparable harm relevant to survival or system continuity.
+    - **Rule:** Assess the unified incident as a whole against the Grave or Catastrophic Constitutional Impact criteria. Chapter Fourteen may assign the matching anti-constitutional-misconduct designation without moving the numeric slot.
+    - **Not a defense:** Unrelated serious events do not establish one connected catastrophic incident.
   - **Out of scope:**
     - serious but non-catastrophic violations; and
     - multiple unrelated serious events without one connected catastrophic episode.
@@ -2303,9 +2306,12 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A unified incident made up of continuing, repeated, or systematically reinforced conduct whose combined verified impact reaches Subcore 10-D slot 7, 8, or 9.
-    - It may then undergo Chapter Fourteen designation review.
-    - Material rollback, blocked or chilled challenge rights, Rights-Floor degradation, correction delayed beyond practical remedy, an equivalent structural workaround, institutional scale, capture, and durability may describe the pattern and support designation analysis.
+    - **Covers:**
+      - A unified incident made up of continuing, repeated, or systematically reinforced conduct whose combined verified impact reaches Subcore 10-D slot 7, 8, or 9.
+      - It may then undergo Chapter Fourteen designation review.
+      - Material rollback, blocked or chilled challenge rights, Rights-Floor degradation, correction delayed beyond practical remedy, an equivalent structural workaround, institutional scale, capture, and durability may describe the pattern and support designation analysis.
+    - **Rule:** Assess the combined verified impact of continuing, repeated, or systematically reinforced conduct against the qualifying slots before Anti-Constitutional Misconduct Review.
+    - **Not a defense:** Repeated defects without the required combined impact do not establish a sustained high-gravity pattern.
   - **Out of scope:**
     - ordinary repeated defects without combined constitutional harm reaching Subcore 10-D slot 7, 8, or 9; and
     - isolated one-off events without continuity or systematic reinforcement.
