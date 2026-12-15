@@ -1651,11 +1651,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1724:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1724_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1724_ARCHIVED_2026-12-14.md) (base commit `2cb7c68fd`). Entries retain their original wording.
+**Historical moves 1527–1725:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1725_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1725_ARCHIVED_2026-12-14.md) (base commit `2f1d6a691`). Entries retain their original wording.
 
 **Historical moves 1714–1722:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md) (base commit `7620bdf`). Entries retain their original wording.
-
-**One thousand seven hundred and twenty-fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-0.405 and CF-0.410 checked: 11 cleanup items (four missing spaces after section tags; the old "Topic router (stable IDs)" title for CJS-0.105 §1 now reads "Cross-File Routing" in CF-0.405, CJS-0.105 and CS-0.305; a duplicate landing line and a stray "adopted implementation text" phrase dropped in CF-0.405; CF-0.410 now says forum families are defined in Chapter Seventeen, and that the system classes are in Subcore 8-A while CS holds the operations). No migration candidates. No rule changes.
 
 **One thousand seven hundred and twenty-sixth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-16.405 checked: 6 cleanup items (two topic-routing lines rejoined; a doubled "and" in §1; the §4 map now links Chapter Sixteen §4 instead of a bare file name; §5 now names Chapter Seventeen with Chapter Sixteen as the home of the forum families). Sweeps: 32 missing spaces after section tags in 14 CF files, and five more broken topic-routing lines rejoined in CF-16.410, CF-16.415, CF-16.470, CI-8.210 and CJS-24.110. The §8 Class C floor for forum chambers and the one-year attachment maximum are a migration candidate together with CI-8.210 §3.3. No rule changes.
 
@@ -1753,5 +1751,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; committed).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and seventy-fourth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. Retained the existing requirements, exceptions, links, and assessment limits; moved the existing statements on insufficient compliance into Not a defense. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and seventy-fifth move (Chapter Eight and Chapter Nine §3 diagrams: keep Constitutional track single-column; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, added invisible vertical alignment links (`C4 ~~~ C5`, and `C5 ~~~ C6` in Chapter Eight) inside the Constitutional track of [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) so the later oversight boxes stack directly beneath `D` instead of drifting into a separate column to the right.
 
 **Next file:** [README.md](README.md)

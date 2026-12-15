@@ -48,6 +48,8 @@ flowchart TB
     C4["D. Issue disposition and<br/>certification conditions"]
     C5["E. Verify prerequisites and<br/>publish Certification Record"]
     C6["F. Hear challenges,<br/>recertify, or reopen"]
+    C4 ~~~ C5
+    C5 ~~~ C6
   end
   ST[["Chapter Ten: Standing Records<br/>(verified inputs only)"]]
 

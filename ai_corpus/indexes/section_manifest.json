@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T01:02:28+00:00",
+  "generated_at": "2026-12-15T01:08:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -591,25 +591,25 @@
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
-      "total_lines": 75,
+      "total_lines": 77,
       "sections": [
-        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":75,"anchor":"#chapter-eight-system-alignment-certification"},
+        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":77,"anchor":"#chapter-eight-system-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Certification Uses Independent, Scaled Review","level":3,"line_start":23,"line_end":31,"anchor":null},
-        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":62,"anchor":null},
-        {"header":"4. Records and Continuing Review","level":3,"line_start":63,"line_end":66,"anchor":null},
-        {"header":"5. Relationship to Standing","level":3,"line_start":67,"line_end":75,"anchor":null}
+        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":64,"anchor":null},
+        {"header":"4. Records and Continuing Review","level":3,"line_start":65,"line_end":68,"anchor":null},
+        {"header":"5. Relationship to Standing","level":3,"line_start":69,"line_end":77,"anchor":null}
       ]
     },
     "core_09.000_institutional_alignment_certification_evaluation.md": {
-      "total_lines": 72,
+      "total_lines": 73,
       "sections": [
-        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":72,"anchor":"#chapter-nine-institutional-alignment-certification"},
+        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":73,"anchor":"#chapter-nine-institutional-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Institutional Review Has Its Own Tests and Limits","level":3,"line_start":23,"line_end":31,"anchor":null},
-        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":59,"anchor":null},
-        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":60,"line_end":63,"anchor":null},
-        {"header":"5. Relationship to System Certification","level":3,"line_start":64,"line_end":72,"anchor":null}
+        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":60,"anchor":null},
+        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":61,"line_end":64,"anchor":null},
+        {"header":"5. Relationship to System Certification","level":3,"line_start":65,"line_end":73,"anchor":null}
       ]
     },
     "core_10.000_standing_assessment.md": {

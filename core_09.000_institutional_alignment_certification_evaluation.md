@@ -47,6 +47,7 @@ flowchart TB
     C4["D. Record outcome and publish<br/>Institutional Certification Record"]
     C5["E. Review new authority<br/>or material changes"]
     C6["F. Reopen affected system<br/>certification when required"]
+    C4 ~~~ C5
   end
 
   I1 --> I2 --> C1 --> C2 --> C3 --> C4
