@@ -5,8 +5,8 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 0/66 files (0.0%), 0/10,197 lines (0.0%)
-- **Pending review:** 66/66 files (100.0%), 10,197/10,197 lines (100.0%)
+- **Signed off:** 0/66 files (0.0%), 0/10,243 lines (0.0%)
+- **Pending review:** 66/66 files (100.0%), 10,243/10,243 lines (100.0%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Guides and Overviews | 0 | 4 | 1,841 |
 | Adoption Kits | 0 | 9 | 2,653 |
 | Easy-Entry Guides | 0 | 27 | 2,300 |
-| Implementation Guides and References | 0 | 17 | 2,268 |
+| Implementation Guides and References | 0 | 17 | 2,314 |
 | AI Corpus Guides | 0 | 4 | 376 |
 
 ## Front Doors (5)
@@ -94,7 +94,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [implementation/CHAPTER_06_SPEC.md](../../implementation/CHAPTER_06_SPEC.md) | Chapter Fourteen — specification (retired) | 15 |
 | Pending | [implementation/CONTINUITY_RESILIENCE_DASHBOARD.md](../../implementation/CONTINUITY_RESILIENCE_DASHBOARD.md) | Continuity and resilience evidence dashboard (living stub) | 30 |
 | Pending | [implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md](../../implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md) | Edition assurance and change-control packet (template) | 49 |
-| Pending | [implementation/FAQ.md](../../implementation/FAQ.md) | Everyday questions | 76 |
+| Pending | [implementation/FAQ.md](../../implementation/FAQ.md) | Everyday questions | 122 |
 | Pending | [implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md](../../implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md) | Governance disclosure template | 29 |
 | Pending | [implementation/LEQU_CALIBRATION_REFERENCE.md](../../implementation/LEQU_CALIBRATION_REFERENCE.md) | LEQU calibration reference (including non-biological sentients) | 326 |
 | Pending | [implementation/PRE_PUBLICATION_SPEC.md](../../implementation/PRE_PUBLICATION_SPEC.md) | Pre-Publication Spec — Sentient Constitution | 287 |

@@ -45,10 +45,6 @@
 Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
 
 - [ ] Add a five-minute reading path and time it with a new reader.
-- [ ] Explain which rights nobody has to earn, linking to [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
-- [ ] Expand the [FAQ](implementation/FAQ.md) on social credit and on living without a Standing Record. Answer each question separately.
-- [ ] Explain in the FAQ how someone can oppose the Constitution and seek peaceful replacement, and who reviews the overseers.
-- [ ] Answer the FAQ question about bureaucracy with the existing safeguards, actual costs where known, and what remains untested.
 
 ### Process, system, and institution — potential follow-ups
 
