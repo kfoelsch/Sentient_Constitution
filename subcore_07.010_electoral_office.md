@@ -193,7 +193,7 @@ Every sentient can inspect its own roll entry, ask for corrections, and contest 
 Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:
 
 - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
-- **Privacy:** the roll is personal data under *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes counts by tier, area, and kind of sentient, never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
+- **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications) and *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
 - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
 
 <a id="5-running-and-counting-votes"></a>
