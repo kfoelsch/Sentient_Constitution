@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1720
+# Archived doc_architecture move history: moves 1527–1723
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -448,3 +448,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
 
 **One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.
+
+**One thousand seven hundred and twenty-third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.210 checked: 2 cleanup items (the file-level Read with list flattened from malformed part groupings into one list with the two topic-routing lines beside it; §7 now names Subcore 13-A §4 as the home of the full remedy-parity funding rules). The §7 parity rules already sit in Chapter Twelve §3.4, Chapter Thirteen §5.2 and Subcore 13-A §4, so nothing moves. No rule changes.

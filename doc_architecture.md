@@ -1651,11 +1651,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1720:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md) (base commit `00f3912d0`). Entries retain their original wording.
+**Historical moves 1527–1723:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1723_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1723_ARCHIVED_2026-12-14.md) (base commit `3a51b8202`). Entries retain their original wording.
 
 **Historical moves 1714–1722:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md) (base commit `7620bdf`). Entries retain their original wording.
-
-**One thousand seven hundred and twenty-third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.210 checked: 2 cleanup items (the file-level Read with list flattened from malformed part groupings into one list with the two topic-routing lines beside it; §7 now names Subcore 13-A §4 as the home of the full remedy-parity funding rules). The §7 parity rules already sit in Chapter Twelve §3.4, Chapter Thirteen §5.2 and Subcore 13-A §4, so nothing moves. No rule changes.
 
 **One thousand seven hundred and twenty-fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-20.205 checked: 20 cleanup items (six missing spaces after section tags; the file-level Upstream and Read with lists repaired, with Chapter Eleven named; the Quick orientation lines for §2 and §4 no longer repeat the Subcore 20-E link; the stale "Chapter Ten §7 Record custody and opening authority" now cites Subcore 10-B §7; nine blank lines before lists). The §6 seat catalog, the §7 issuer-of-last-resort and joint-practice rules, and the §9 private Primary Role registers are migration candidates and go to the custodian as decisions. No rule changes.
 
@@ -1753,5 +1751,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and seventy-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 checked: 3 cleanup items (the §3 and §3.3 Read with lists no longer list the file itself; the §4 Read with list ends with a full stop). The §4.5 review-body assignment and Constitutional Review Panel are a migration candidate and go to the custodian as a decision. No rule changes.
 
 **One thousand seven hundred and seventy-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 §4: the previous move put a full stop on the wrong Read with item; it is a semicolon again, since the list continues. No rule changes.
+
+**One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
 
 **Next file:** [README.md](README.md)

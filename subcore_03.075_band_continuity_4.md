@@ -51,8 +51,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 ---
 
-### Continuity: Dependent Clusters
-
 <a id="continuity-dependent-clusters"></a>
 ### Continuity: Dependent Clusters
 
@@ -64,11 +62,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — survival-floor and economic continuity.
 - Flourishing measurement: serves Flourishing measurement family **survival-floor access** family under the [Constitutional Aim Decomposition](subcore_03.050_apex_flourishing_aim.md#constitutional-aim-decomposition); **Continuity** aim remains primary for long-horizon economic and survival-floor continuity.
 - Chapter Two basis: Chapter Two §14.1, Chapter Two §14.1, Chapter Two §14.1, §19.1 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Collective Organization](subcore_03.090_band_participation.md#collective-organization),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Privacy (Informational) — peer-level cluster head](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head),
@@ -652,11 +650,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: integrative with **Accountability** where review and correction duties apply.
 - Continuity disambiguation: Constitutional **Continuity** aim — durable governance discipline.
 - Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
@@ -1292,7 +1290,7 @@ See **Anti-Segmentation Principle**.
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*likeness, experiential data, and publication rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*agency and freedom from manipulation*);
   - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
-- Read with: Apply
+- Read with:
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
@@ -1304,7 +1302,7 @@ See **Anti-Segmentation Principle**.
   - [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary), and **
   - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where Type H, Type I, Type N, Type S, Type Y, or comparable handling is implicated.
 
-- Constitutional frame: **Continuity** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: integrative with **Participation** and **Oversight**.
 - Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
@@ -1526,9 +1524,9 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §7, §19.1, §14 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
