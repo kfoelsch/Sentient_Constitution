@@ -989,9 +989,9 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** effects that count for [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and constitutional evaluation, measured by:
-      - how far they reach;
-      - how large they are; and
-      - how severe they are.
+      - **reach (how far they spread):** how many sentients, communities, institutions, or ecosystems are affected, including downstream and indirect effects;
+      - **scale (how large they are):** the total volume, frequency, or duration of the effects — including many small effects that add up over time; and
+      - **severity (how deep they cut):** how serious the harm or benefit is to those affected, including whether it touches survival, rights, or cannot be undone.
     - **Rule:** Assess Material Impact by actual reach, size, and severity. Material impacts must trigger the applicable classification, oversight, and transparency constraints.
   - **Out of scope:** this entry does not govern:
     - attention, visibility, or paperwork significance with no stake in reach, size, or severity; or
