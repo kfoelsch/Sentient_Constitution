@@ -710,7 +710,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-survival"></a>
 
-| Domain 1 | Survival and Essential Access |
+| Domain: | Survival and Essential Access |
 | :--- | :--- |
 | **Core Question** | Could others lose something they need to live if the Operating Party stopped? |
 | **Material When** | Supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage without a timely substitute. |
@@ -719,7 +719,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-safety"></a>
 
-| Domain 2 | Safety |
+| Domain: | Safety |
 | :--- | :--- |
 | **Core Question** | Could the activity hurt someone who did not choose that risk and cannot walk away? |
 | **Material When** | Creates a credible causal pathway to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for someone who has not knowingly accepted the risk and cannot freely leave (e.g., care of dependents, medical or psychological care, directed working conditions, hazardous products or materials). |
@@ -728,7 +728,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-authority"></a>
 
-| Domain 3 | Authority Over Others |
+| Domain: | Authority Over Others |
 | :--- | :--- |
 | **Core Question** | Does it make decisions others must follow or treat as final that change what they can get or do? |
 | **Material When** | Takes an official act affecting survival essentials, education, safety, livelihood, rights, or standing (making it a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act)), or excludes, disciplines, or removes a member in a way that materially affects any of those. |
@@ -737,7 +737,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-livelihood"></a>
 
-| Domain 4 | Livelihood and Economic Terms |
+| Domain: | Livelihood and Economic Terms |
 | :--- | :--- |
 | **Core Question** | Do others depend on it for income, or on its prices and terms for something they need? |
 | **Material When** | Major source of others' income (employer, payer, buyer, platform), sets terms for something needed and not easily replaced, or holds market power under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure). |
@@ -746,7 +746,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-custody"></a>
 
-| Domain 5 | Custody |
+| Domain: | Custody |
 | :--- | :--- |
 | **Core Question** | Does it hold things that matter to others who depend on it to keep them safe? |
 | **Material When** | Holds funds, assets, credentials, keys, or personal/sensitive records about non-members beyond members' own contributions; holds [Standing Records](subcore_03.070_band_accountability_3.md#standing-record); or serves as a forum, certifier, or record office. |
@@ -755,7 +755,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-information"></a>
 
-| Domain 6 | Information and Truth |
+| Domain: | Information and Truth |
 | :--- | :--- |
 | **Core Question** | Will others rely on what it says as true when deciding about safety, money, health, rights, or standing? |
 | **Material When** | States, publishes, rates, or certifies claims others foreseeably rely on for those decisions beyond those who know the source; or runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure (platform, index, rating). |
@@ -764,7 +764,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-dependence"></a>
 
-| Domain 7 | Dependence and Exit |
+| Domain: | Dependence and Exit |
 | :--- | :--- |
 | **Core Question** | Would others lose something real if they left, replaced it, or it failed? |
 | **Material When** | Declining, replacing, or leaving it would cost others materially (access, data, income, community, or time not easily recovered); or failure would spread ([Dependency](subcore_03.075_band_continuity_3.md#dependency), [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure)). |
@@ -773,7 +773,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-ecology"></a>
 
-| Domain 8 | Ecology |
+| Domain: | Ecology |
 | :--- | :--- |
 | **Core Question** | If the activity stopped today, would the ecosystem recover on its own? |
 | **Material When** | Impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity): ecosystem would not recover unaided in its period; moves biodiversity, soil, water, climate stability, or habitat measurably closer to a tipping point; draws down a regenerating stock faster than it regenerates; or creates any credible causal pathway to irreversible loss (**Article I-D** (*Existential Risk and Ecological Recovery Capacity*)). |
@@ -782,7 +782,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <a id="domain-specific-materiality-systemic"></a>
 
-| Domain 9 | Systemic and Irreversible Effects |
+| Domain: | Systemic and Irreversible Effects |
 | :--- | :--- |
 | **Core Question** | Could it, alone or with others, concentrate power, capture something shared, spread failure, or lock in irreversible states? |
 | **Material When** | Alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, lock in an irreversible state, or create a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk). |
