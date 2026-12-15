@@ -17,7 +17,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *平易に言えば、この章は言葉遊びを防ぐ。システムの行為や結果が適用される定義に違反する場合、または適用時に定義が弱められる場合、書類上問題がなく見えても不遵守となる。この章は何が失敗に当たるかを定めるが、誰が立証するかは定めない。*
 
-**目的：** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) は各定義の構成方法を定める。Subcore 3-B は定義の回避を防ぎ、表示や文書ではなくシステムの実際の行為から違反を判断する。
+**目的：** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)は各定義の構成方法を定める。 Subcore 3-B は定義の回避を防ぐ。表示や文書ではなくシステムが実際に何をするかを見て、定義に実際に違反したかを判断する。定義を満たす代わりにねじ曲げて合格することを防ぐ。
 
 **役割：** Subcore 3-B は定義の構築方法と遵守の立証方法の間に位置する。
 
@@ -40,8 +40,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- 前文:
+  - [憲法の四本柱](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [説明責任](../../../../subcore_03.040_apex_accountability_leg.md#accountability): システムは弱められた版ではなく定義の全意味について責任を負う;
+    - [監督](../../../../subcore_03.055_apex_oversight_leg.md#oversight): 審査者は数えられないほど小さく分割された害を確認できる;
+  - [憲法の二つの目的](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [繁栄](../../../../core_00.000_preamble.md#flourishing): 定義は書面上だけでなく実際に有感主体を保護する;
+    - [継続性](../../../../core_00.000_preamble.md#continuity): 閉じた抜け穴を時間がたっても閉じたままにする;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 分割による回避の禁止原則](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -156,11 +162,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 縮減の各形態を含め、次の回避は禁止される。
 
 - **測定値と書類の偽装** — 定義が要求する結果ではなく、測定、報告、記録の内容をもって遵守を主張する：
-  - 定義の対象と食い違う測定値、指標、説明にすり替えながら合格を主張する；
-  - 必要な現実世界の結果を、代理、部分的、中間的な結果に置き換える（*結果の縮減*）；
-  - 定義が要求する現実世界の結果を悪化させる方法で点数や測定値を最適化する；
-  - システムの実際の行動または遵守状況を実質的に誤って示す記録、成果物、証拠を提示する；
-  - 名称、構造、手続き上は要件を満たしても、定義が要求する現実世界の効果を生じさせない。現実の結果にかかわらず手続きの実施だけで十分と扱うこと（*手続き上の縮減*）、または機能上の効果なしに文書、構造、表現だけで十分と扱うこと（*形式上の縮減*）を含む（[§4.1.1 形式的なラベル付けと表現の操作](#411-formal-label-and-representation-gaming)も参照）。
+  - 結果に代わる測定 :
+    - 定義の対象と食い違う測定値、指標、説明にすり替えながら合格を主張する；
+    - 必要な現実世界の結果を、代理、部分的、中間的な結果に置き換える（*結果の縮減*）；
+    - 定義が要求する現実世界の結果を悪化させる方法で点数や測定値を最適化する；
+  - 効果のない記録と形式 :
+    - システムの実際の行動または遵守状況を実質的に誤って示す記録、成果物、証拠を提示する；
+    - 名称、構造、手続き上は要件を満たしても、定義が要求する現実世界の効果を生じさせない。現実の結果にかかわらず手続きの実施だけで十分と扱うこと（*手続き上の縮減*）、または機能上の効果なしに文書、構造、表現だけで十分と扱うこと（*形式上の縮減*）を含む（[§4.1.1 形式的なラベル付けと表現の操作](#411-formal-label-and-representation-gaming)も参照）。
 - **範囲と境界の操作** — 数える対象や時点を調整し、困難な部分を検査から外す：
   - 重要なシステム要素、影響、条件を除外するよう評価または適用の対象を狭める（*範囲の縮減*）；
   - 選択的な適用によって、実務上必要な評価条件を弱める（*評価の縮減*）；
@@ -186,6 +194,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 構成要素横断の範囲完全性制約
+
+*定義の四つの部分は、同じシステムで、同じ条件の下、同じ時に満たさなければならない。各部分を別々の範囲で満たしても足りない。*
+
+[§14.1.1 分割による回避の禁止原則](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) この制約はこの原則を定義の各部分に適用する。
 
 [Subcore 3-A §4.1 中核完全性条件](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)は、すべての定義構成要素（存在論的（O）、測定（M）、評価（A）、遵守（C））を、同じシステム、同じ条件下で同時に満たすことを求める。また、同じ時間枠内で満たさなければならない。
 

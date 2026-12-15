@@ -17,7 +17,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *Простыми словами, эта глава пресекает игры со словами. Если действия или результаты системы нарушали бы применимое определение либо при применении оно ослабляется, это несоответствие, даже если документы выглядят правильно. Глава определяет, что считается нарушением, но не кто должен его доказывать.*
 
-**Цель:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) устанавливает построение определений. Subcore 3-B предотвращает обход, оценивая фактические действия системы, а не ее название или документацию.
+**Цель:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)устанавливает построение определений. Подраздел 3-B не позволяет обходить определения. Он устанавливает, действительно ли система нарушила определение, исходя из ее фактических действий, а не названий или документации. Это не дает пройти проверку путем искажения определения вместо его выполнения.
 
 **Роль:** Subcore 3-B связывает построение определений с доказательством соблюдения.
 
@@ -40,8 +40,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- Преамбула:
+  - [Конституционная тетрада](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [Подотчетность](../../../../subcore_03.040_apex_accountability_leg.md#accountability): система отвечает за полный смысл определения, а не за его ослабленную версию;
+    - [Надзор](../../../../subcore_03.055_apex_oversight_leg.md#oversight): проверяющие видят вред, раздробленный на части, слишком малые для учета;
+  - [Две конституционные цели](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [Процветание](../../../../core_00.000_preamble.md#flourishing): определения защищают чувствующих существ на практике, помимо бумаги;
+    - [Преемственность](../../../../core_00.000_preamble.md#continuity): закрытые лазейки остаются закрытыми со временем;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 Принцип противодействия дроблению](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -159,11 +165,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 Запрещены следующие формы уклонения, включая каждую форму редукции:
 
 - **Фальшивые показатели и документация** — заявление о соответствии на основании измеренного, отчетного или записанного показателя вместо требуемого определением результата:
-  - замена показателей, индикаторов или описаний на расходящиеся с предметом определения при одновременном заявлении о прохождении;
-  - подмена требуемых реальных результатов прокси-показателями, частичными или промежуточными результатами (*редукция результата*);
-  - оптимизация показателя или оценки таким образом, что требуемый определением реальный результат ухудшается;
-  - представление записей, артефактов или доказательств, существенно искажающих фактическую работу системы или ее соответствие;
-  - выполнение требований только по названию, структуре или процессу без требуемого реального эффекта, в том числе признание самого проведения процесса достаточным независимо от реальных результатов (*процедурная редукция*) либо признание документации, структуры или представления достаточными без функционального эффекта (*формальная редукция*) (см. также [§4.1.1 Игры с формальными ярлыками и представлением](#411-formal-label-and-representation-gaming));
+  - Измерения вместо результата :
+    - замена показателей, индикаторов или описаний на расходящиеся с предметом определения при одновременном заявлении о прохождении;
+    - подмена требуемых реальных результатов прокси-показателями, частичными или промежуточными результатами (*редукция результата*);
+    - оптимизация показателя или оценки таким образом, что требуемый определением реальный результат ухудшается;
+  - Записи и форма без эффекта :
+    - представление записей, артефактов или доказательств, существенно искажающих фактическую работу системы или ее соответствие;
+    - выполнение требований только по названию, структуре или процессу без требуемого реального эффекта, в том числе признание самого проведения процесса достаточным независимо от реальных результатов (*процедурная редукция*) либо признание документации, структуры или представления достаточными без функционального эффекта (*формальная редукция*) (см. также [§4.1.1 Игры с формальными ярлыками и представлением](#411-formal-label-and-representation-gaming));
 - **Уловки с охватом и границами** — организация того, что и когда учитывается, так, чтобы сложные аспекты никогда не проверялись:
   - сужение оценки или применения с исключением важных элементов системы, последствий или условий (*редукция охвата*);
   - практическое ослабление требуемых условий оценки путем выборочного применения (*редукция оценки*);
@@ -191,6 +199,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <a id="42-cross-component-scope-integrity-constraint"></a>
 
 #### 4.2 Ограничение целостности охвата между компонентами
+
+*Все четыре части определения должны выполняться на одной системе, при одних условиях и одновременно. Прохождения каждой части на разных участках недостаточно.*
+
+[§14.1.1 Принцип противодействия дроблению](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) Это ограничение применяет данный принцип к частям определения.
 
 [Subcore 3-A §4.1 Основные условия целостности](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) требует совместного выполнения всех компонентов определения — онтологического (O), измерительного (M), оценочного (A) и комплаенс-компонента (C) — на одной и той же системе и при одних и тех же условиях. Они также должны выполняться в одних и тех же временных рамках.
 

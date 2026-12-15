@@ -7,7 +7,8 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. All passes are paused as of 2026-12-15 at the custodian's request.
+process. Chapter Three draft passes resumed on 2026-12-15 after the custodian
+asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 ## Required evaluation for each source
 
@@ -25,7 +26,7 @@ each file. Record the choice and reason here before starting the pass. Use
 measured input and output token usage when available and label estimates as
 estimates. Missing source pins or uncertain alignment favor a fresh draft.
 Reevaluate when the English source changes materially. The two-source limit
-and the pause on drafting remain in effect.
+remains in effect.
 
 ## Checkpoint
 
@@ -78,16 +79,38 @@ tokens. For the Definitions Home directory and stable prose, preserve verified
 material and use deterministic link routing where possible. A small controlled
 pilot with recorded input/output usage would establish actual savings.
 
-The checkpoint choices below are provisional until the current source and
-locale coverage are checked again.
+## Method review, 2026-12-15
 
-| English source | Preferred approach | Reason |
+Subagents checked the five sources at `291c0d3aa`. The first four comparisons
+use `da1576d8d` at the same path. Standing measurement uses
+`067ac0cdbd0178e154ee55a1d1c908818f4555dd:core_12.000_standing_measurement.md`.
+Percentages count whole changed normalized lines. They do not measure tokens
+used or establish that an unchanged line has a usable translation.
+
+| English source | Changed | Preferred approach and reason |
+| --- | ---: | --- |
+| `core_03.000_definitions_home.md` | 17% | Selective reuse and directory/link remapping. The source hash is now `2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc`. Check the renamed Gate entries and Article destinations. |
+| `subcore_03.010_definition_structure.md` | 33% | Selective reuse and new drafting. Six partial drafts exist. Check remaining definitions, widgets, Trace and navigation. |
+| `subcore_03.020_definition_integrity.md` | 48% | Selective reuse and new drafting. Six partial drafts exist. Check nested measures, conditions, Trace and navigation. |
+| `subcore_03.030_burden_traceability_verification.md` | 42% | Selective reuse and new drafting. Six passage drafts exist, with two partial assemblies. Compare the remaining sections and links. |
+| `subcore_10.040_standing_measurement.md` | 65% | Fresh drafting by default. Carry over verified §3.4 and selected §4.2.2 passages where useful. Nineteen historical partials and the missing backup make alignment expensive. |
+
+## Resumed draft passes
+
+The following bounded passes cover Group B only. They remain partial and
+unreviewed. The other 13 supported locales still need current-source assessment
+and updates. Historical drafts may exist for those locales.
+
+| English source | Draft evidence | Remaining work |
 | --- | --- | --- |
-| `core_03.000_definitions_home.md` | Selective reuse and link repair | Low changed-line share at the comparison snapshot. The source changed again afterward. |
-| `subcore_03.010_definition_structure.md` | Selective reuse and new drafting | Partial aligned drafts exist; check remaining sections and links. |
-| `subcore_03.020_definition_integrity.md` | Selective reuse and new drafting | Substantial changes make passage-level checks important. |
-| `subcore_03.030_burden_traceability_verification.md` | Selective reuse and new drafting | Passage drafts exist, with only two partial assemblies. |
-| `subcore_10.040_standing_measurement.md` | Evaluate a fresh draft first | High changed-line share and incomplete historical coverage increase alignment cost. |
+| `subcore_03.010_definition_structure.md` | [Six integrations](2026-12-15/structure_integration/README.md) update component scope, failure layers, proxy constraints, §5 consistency conditions and references. | Compare retained prose, localize Trace and navigation, review meaning and links. |
+| `subcore_03.020_definition_integrity.md` | [Six integrations](2026-12-15/integrity_integration/README.md) update grounding, nested categories and §4.2. | Check retained prose, Trace, placement, navigation and terminology. |
+| `subcore_03.030_burden_traceability_verification.md` | [Six partial assemblies](2026-12-15/burden_integration/README.md) now include §4 and §6 updates. | Compare remaining historical passages, localize widgets and verify links. |
+| `core_03.000_definitions_home.md` | [Six directory and prose drafts](2026-12-15/home_integration/README.md) use current targets and partially localize examples. | Finish example localization and check retained prose, terminology and anchors. |
+| `subcore_10.040_standing_measurement.md` | [Fresh drafts](2026-12-15/standing_fresh/README.md) cover §2, §§3–3.3, §4 prose, §4.1–4.2 tables, §4.2.1 and parts of §4.2.2. | Complete §4.2.2 and later sections, Trace and navigation. Compare older partials before reuse. |
+
+No fluent review or publication is recorded for these passes. Link and
+structure checks cannot establish semantic fidelity.
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

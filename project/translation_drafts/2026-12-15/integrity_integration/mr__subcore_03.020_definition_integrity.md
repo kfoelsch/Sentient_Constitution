@@ -17,7 +17,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *सोप्या भाषेत, हा अध्याय शब्दांचे खेळ रोखतो. प्रणालीचे वर्तन किंवा परिणाम लागू व्याख्येचे उल्लंघन करत असतील, किंवा लागू करताना व्याख्या कमकुवत होत असेल, तर कागदपत्रे योग्य दिसली तरी तो अनुपालनभंग आहे. काय अपयश ठरते हे अध्याय सांगतो; कोण सिद्ध करेल हे नाही.*
 
-**उद्देश:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) प्रत्येक व्याख्येची रचना ठरवते. Subcore 3-B लेबल किंवा दस्तऐवजाऐवजी प्रणालीच्या प्रत्यक्ष वर्तनावरून निर्णय घेऊन व्याख्या चुकवणे रोखते.
+**उद्देश:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)प्रत्येक व्याख्येची रचना ठरवते. Subcore 3-B व्याख्या चुकवता येऊ नयेत याची खात्री करते. प्रणाली काय म्हणते किंवा नोंदवते याऐवजी ती प्रत्यक्ष काय करते हे पाहून तिने व्याख्येचे खरोखर उल्लंघन केले का हे ठरवते. व्याख्या पूर्ण करण्याऐवजी तिचा अर्थ वाकवून उत्तीर्ण होण्यास ते प्रतिबंध करते.
 
 **भूमिका:** Subcore 3-B व्याख्या कशा बांधल्या जातात आणि अनुपालन कसे सिद्ध केले जाते यांच्या दरम्यान आहे.
 
@@ -40,8 +40,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- प्रस्तावना:
+  - [संवैधानिक चतुष्टय](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [उत्तरदायित्व](../../../../subcore_03.040_apex_accountability_leg.md#accountability): प्रणाली पूर्ण व्याख्येच्या अर्थासाठी जबाबदार असते, दुर्बल आवृत्तीसाठी नव्हे;
+    - [देखरेख](../../../../subcore_03.055_apex_oversight_leg.md#oversight): मोजता येऊ नये इतक्या लहान भागांत विभागलेली हानी परीक्षकांना दिसते;
+  - [दोन संवैधानिक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [समृद्धी](../../../../core_00.000_preamble.md#flourishing): व्याख्या कागदावरच नव्हे तर प्रत्यक्षात संवेदनाक्षम जीवांचे संरक्षण करतात;
+    - [सातत्य](../../../../core_00.000_preamble.md#continuity): बंद केलेल्या पळवाटा कालांतरानेही बंद राहतात;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 विभाजनविरोधी तत्त्व](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 
@@ -160,11 +166,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 प्रत्येक reduction प्रकारासह पुढील टाळाटाळीची रूपे निषिद्ध आहेत:
 
 - **बनावट मापन आणि कागदपत्रे** — व्याख्येला आवश्यक परिणामाऐवजी काय मोजले, नोंदवले किंवा कळवले यावरून अनुपालनाचा दावा करणे:
-  - व्याख्या कशाबद्दल आहे त्यापासून वेगळी मापने, निर्देशक किंवा वर्णने वापरूनही उत्तीर्ण परिणामाचा दावा करणे;
-  - आवश्यक प्रत्यक्ष परिणामाऐवजी proxy, अंशतः किंवा मध्यवर्ती परिणाम वापरणे (*परिणाम-कपात*);
-  - गुण किंवा मापनासाठी अशी सुधारणा करणे की आवश्यक प्रत्यक्ष परिणाम बिघडतो;
-  - प्रणाली प्रत्यक्ष काय करते किंवा ती अनुपालन करते का याचे लक्षणीय चुकीचे चित्र देणारे अभिलेख, कलाकृती किंवा पुरावे मांडणे;
-  - आवश्यक प्रत्यक्ष परिणाम न घडवता केवळ नाव, रचना किंवा प्रक्रिया पूर्ण करून घेणे; यात प्रत्यक्ष परिणाम काहीही असो प्रक्रिया चालवणे पुरेसे मानणे (*प्रक्रियात्मक कपात*) किंवा कार्यात्मक परिणामाशिवाय कागदपत्रे, रचना किंवा प्रतिनिधित्व पुरेसे मानणे (*औपचारिक कपात*) समाविष्ट आहे ( [§4.1.1 औपचारिक लेबल आणि प्रतिनिधित्वाची हाताळणी](#411-formal-label-and-representation-gaming) हेही पहा);
+  - परिणामाऐवजी वापरलेली मापने :
+    - व्याख्या कशाबद्दल आहे त्यापासून वेगळी मापने, निर्देशक किंवा वर्णने वापरूनही उत्तीर्ण परिणामाचा दावा करणे;
+    - आवश्यक प्रत्यक्ष परिणामाऐवजी proxy, अंशतः किंवा मध्यवर्ती परिणाम वापरणे (*परिणाम-कपात*);
+    - गुण किंवा मापनासाठी अशी सुधारणा करणे की आवश्यक प्रत्यक्ष परिणाम बिघडतो;
+  - परिणाम नसलेले अभिलेख आणि स्वरूप :
+    - प्रणाली प्रत्यक्ष काय करते किंवा ती अनुपालन करते का याचे लक्षणीय चुकीचे चित्र देणारे अभिलेख, कलाकृती किंवा पुरावे मांडणे;
+    - आवश्यक प्रत्यक्ष परिणाम न घडवता केवळ नाव, रचना किंवा प्रक्रिया पूर्ण करून घेणे; यात प्रत्यक्ष परिणाम काहीही असो प्रक्रिया चालवणे पुरेसे मानणे (*प्रक्रियात्मक कपात*) किंवा कार्यात्मक परिणामाशिवाय कागदपत्रे, रचना किंवा प्रतिनिधित्व पुरेसे मानणे (*औपचारिक कपात*) समाविष्ट आहे ( [§4.1.1 औपचारिक लेबल आणि प्रतिनिधित्वाची हाताळणी](#411-formal-label-and-representation-gaming) हेही पहा);
 - **व्याप्ती आणि सीमा-युक्त्या** — काय मोजले जाते व केव्हा हे असे ठरवणे की कठीण बाबींची चाचणीच होणार नाही:
   - महत्त्वाचे प्रणाली-घटक, परिणाम किंवा परिस्थिती वगळण्यासाठी मूल्यांकन किंवा वापराची व्याप्ती संकुचित करणे (*व्याप्ती-कपात*);
   - निवडक वापरातून आवश्यक मूल्यांकन-स्थिती प्रत्यक्षात दुर्बल करणे (*मूल्यांकन-कपात*);
@@ -190,6 +198,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 आंतर-घटक व्याप्ती सचोटीची अट
+
+*व्याख्येचे चारही भाग त्याच प्रणालीवर, त्याच परिस्थितीत, त्याच वेळी पूर्ण झाले पाहिजेत. प्रत्येक भाग वेगळ्या तुकड्यावर उत्तीर्ण होणे पुरेसे नाही.*
+
+[§14.1.1 विभाजनविरोधी तत्त्व](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) हे बंधन हे तत्त्व व्याख्येच्या भागांना लागू करते.
 
 [Subcore 3-A §4.1 मुख्य सचोटीच्या अटी](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) सर्व व्याख्या घटक (अस्तित्वशास्त्रीय (O), मापन (M), मूल्यांकन (A), आणि अनुपालन (C)) एकाच प्रणालीवर आणि समान परिस्थितीत एकत्र पूर्ण करण्याची मागणी करते. ते एकाच कालिक चौकटीतही पूर्ण झाले पाहिजेत.
 

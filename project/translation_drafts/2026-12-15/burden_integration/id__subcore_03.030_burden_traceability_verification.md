@@ -1,7 +1,7 @@
 <!-- AI-assisted current-source integration. Partial, unreviewed, not ready for synchronization.
 Source: subcore_03.030_burden_traceability_verification.md SHA-256 045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1
 Historical input: project/translation_drafts/2026-12-15/group_b_extracted/id__subcore_03.030_burden_traceability_verification.md
-Current English navigation and Trace widgets await localization. -->
+Navigation and Trace widgets retain English material and require localization and comparison. -->
 
 <!-- English source navigation; localization pending. -->
 <a id="subcore-3-c-burden-of-proof-traceability-and-verification"></a>
@@ -63,7 +63,6 @@ Makhluk sadar yang terdampak biasanya paling sedikit mengetahui cara kerja siste
 
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 
-<a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 Penegakan Eksklusif dan Alokasi Beban Pembuktian
 
 *Dalam bahasa sederhana: jika Anda mengklaim kepatuhan, Anda harus membuktikannya melalui satu pemeriksaan lima langkah. Jika satu langkah pun terlewat, klaim itu gagal.*
@@ -87,7 +86,7 @@ Baca secara berurutan. Setiap langkah dibangun di atas langkah sebelumnya; janga
 | **4 — Batas keamanan** | Batas keamanan yang nyata diperbolehkan; pemblokiran dengan dalih tidak | [§6 Aturan Observabilitas dan Verifikasi Berbatas-Keamanan](#6-security-constrained-observability-and-verification-rule) |
 | **5 — Apa yang diperhitungkan** | Bukti harus nyata, lengkap, independen, dan berkelanjutan | [§7 Standar Bukti Kepatuhan](#7-compliance-evidence-standard) |
 
-**Akses dalam bahasa sederhana.** [Bab Dua §5.2 — Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) berlaku pada bahan tata kelola, adjudikatif, dan operasional yang digunakan makhluk sadar untuk:
+**Akses dalam bahasa sederhana.** [Bab Dua §5.2 — Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)](../../../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) berlaku pada bahan tata kelola, adjudikatif, dan operasional yang digunakan makhluk sadar untuk:
 
 - menjalankan hak;
 - menggugat keputusan; atau
@@ -97,13 +96,12 @@ Tiga aturan berlaku:
 
 - bahasa sederhana **tidak** mengubah atau mengurangi tuntutan Subcore 3-A sampai 3-C;
 - jika versi bahasa sederhana berbeda dari aturan definisi atau verifikasi dalam Subcore 3-A sampai 3-C, aturan subcore tersebut yang berlaku, bukan versi bahasa sederhananya; dan
-- penggunaan jargon, kompleksitas bertumpuk, atau ketertutupan untuk menghalangi akses [Contestability](../../subcore_03.070_band_accountability.md#contestability) atau [Pasal XVII: Audit, Transparansi, dan Verifikasi Independen](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) merupakan ketidakpatuhan menurut subcore ini dan **Bab Dua §5.2 Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)**.
+- penggunaan jargon, kompleksitas bertumpuk, atau ketertutupan untuk menghalangi akses [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) atau [Pasal XVII: Audit, Transparansi, dan Verifikasi Independen](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) merupakan ketidakpatuhan menurut subcore ini dan **Bab Dua §5.2 Aksesibilitas Bahasa Sederhana (Kewajiban Partisipasi dan Pengelolaan)**.
 
 
 
 <a id="4-definition-traceability-requirement"></a>
 
-<a id="4-definition-traceability-requirement"></a>
 #### §4 Persyaratan Ketertelusuran Definisi
 
 <details>
@@ -126,9 +124,9 @@ Tiga aturan berlaku:
 
 <br>
 
-*Dalam bahasa sederhana: tunjukkan peta yang dapat diperiksa dari setiap bagian definisi yang berlaku—O, M, A, dan C—ke hal yang benar-benar dilakukan sistem, sebelum **§§5–6** menilai apakah peta itu dapat diverifikasi dan apakah buktinya memadai.*
+*Tunjukkan peta yang dapat diperiksa dari setiap komponen definisi yang berlaku—O, M, A, dan C—ke tindakan nyata sistem. §§5–7 kemudian menilai apakah peta dapat diverifikasi dan apakah buktinya memadai.*
 
-Bagian ini mewajibkan **peta jejak terstruktur**. Untuk setiap definisi yang secara material berlaku pada perilaku sistem—termasuk setiap definisi Bab Tiga yang secara material diwajibkan—peta tersebut harus menghubungkan setiap komponennya dengan perilaku yang dapat diamati dan dampak di dunia nyata:
+Bagian ini mewajibkan **peta jejak terstruktur**. Untuk setiap definisi yang secara material berlaku pada perilaku sistem, termasuk setiap definisi Bab Tiga yang diwajibkan secara material, peta harus menghubungkan tiap komponen dengan perilaku yang dapat diamati dan dampak di dunia nyata:
 
 - **apa itu (O)** — hal yang dimaksud oleh istilah tersebut;
 - **bagaimana diukur (M)** — ukuran yang berlaku pada tiap lapisan;
@@ -139,7 +137,7 @@ Peta jejak juga harus:
 
 - **dipelihara** sepanjang pembaruan sistem, perubahan versi, dan konteks penerapan; kegagalan menjaga penelusuran dari waktu ke waktu merupakan ketidakpatuhan;
 - **diverifikasi** menurut kondisi operasional dan penilaian yang diwajibkan Subcore 3-A dan 3-B;
-- dinyatakan dengan cara yang dapat diamati dan diperiksa secara independen — standar **§§5–6** berlaku saat menentukan apakah sistem cukup terbuka untuk diverifikasi dengan batas keamanan dan apakah buktinya memadai;
+- dinyatakan dengan cara yang dapat diamati dan diperiksa secara independen — standar **§§5–7** berlaku saat menentukan apakah sistem cukup terbuka untuk diverifikasi dengan batas keamanan dan apakah buktinya memadai;
 - dua arah, sehingga:
   - setiap komponen definisi (O/M/A/C) dipetakan ke perilaku serta dampak sistem yang dapat diamati, termasuk dampak langsung, tidak langsung, tertunda, dan agregat jika material; dan
   - semua perilaku sistem yang material dipetakan secara lengkap dan mewakili, tanpa menghilangkan perilaku atau kondisi yang material.
@@ -149,7 +147,6 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 <a id="5-observability-of-traceability-requirement"></a>
 
-<a id="5-observability-of-traceability-requirement"></a>
 #### §5 Persyaratan Keteramatan Ketertelusuran
 
 <details>
@@ -214,7 +211,10 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 **Sistem harus:**
 - menerapkan batas **paling sedikit membatasi** yang tetap menangani risiko yang dapat diperkirakan, termasuk eksploitasi, pengelakan, atau bahaya sistemik, dengan metode yang sebanding dengan dampak, ketergantungan, dan risiko sistem;
 - mempertahankan **hak audit, verifikasi, dan gugatan independen semaksimal mungkin**;
-- memastikan setiap batas **diperlukan secara material**, **proporsional**, **cakupannya sempit**, **dapat diaudit**, dan **bukan dalih**; alasan dan cakupannya harus **dapat diverifikasi secara independen**, dan jika memungkinkan dibatasi waktu; dan
+- memastikan setiap batas memenuhi semua syarat berikut:
+  - batas itu **diperlukan secara material**, **proporsional**, **cakupannya sempit**, **dapat diaudit**, dan **bukan dalih**;
+  - alasan dan cakupannya **dapat diverifikasi secara independen**;
+  - jika memungkinkan, batas itu **dibatasi waktu**;
 - menjaga agar **validasi independen** tetap bebas dari pengaruh sistem atau pelaku yang menyatakan kepatuhan.
 
 **Sistem tidak boleh:**
@@ -235,7 +235,6 @@ Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan 
 <a id="7-compliance-evidence-standard"></a>
 <a id="staging-7-compliance-evidence-standard-id"></a>
 
-<a id="7-compliance-evidence-standard"></a>
 #### §7 Standar Bukti Kepatuhan
 
 <details>

@@ -18,7 +18,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *Em termos simples, este capítulo impede jogos de palavras. Se a conduta ou o resultado de um sistema violaria uma definição aplicável, ou se ela é enfraquecida ao ser aplicada, há não conformidade mesmo que os documentos pareçam corretos. O capítulo define a falha, não quem deve prová-la.*
 
-**Propósito:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) estabelece como cada definição é construída. O Subcore 3-B impede evasões ao avaliar o que o sistema realmente faz, e não seu rótulo ou documentação.
+**Propósito:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)estabelece como cada definição é construída. O Subcore 3-B impede que uma definição seja burlada. Determina se um sistema realmente deixou de cumprir uma definição observando o que ele faz, em vez de como é rotulado ou documentado, para que ninguém possa passar distorcendo a definição em vez de cumpri-la.
 
 **Papel:** O Subcore 3-B situa-se entre a construção das definições e a demonstração da conformidade.
 
@@ -41,8 +41,14 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- Preâmbulo:
+  - [Tétrade Constitucional](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [Responsabilização](../../../../subcore_03.040_apex_accountability_leg.md#accountability): o sistema responde pelo significado integral da definição, não por uma versão enfraquecida;
+    - [Supervisão](../../../../subcore_03.055_apex_oversight_leg.md#oversight): os revisores podem ver danos divididos em partes pequenas demais para contar;
+  - [Dois Objetivos Constitucionais](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [Florescimento](../../../../core_00.000_preamble.md#flourishing): as definições protegem seres sencientes na prática, além do papel;
+    - [Continuidade](../../../../core_00.000_preamble.md#continuity): as brechas fechadas permanecem fechadas ao longo do tempo;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 Princípio Antissegmentação](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -160,11 +166,13 @@ Há redução quando a aplicação de uma definição produz resultados que não
 São proibidas as seguintes formas de evasão, inclusive cada forma de redução:
 
 - **Medidas e documentação falsas** — alegar conformidade pelo que é medido, informado ou registrado, em vez do resultado exigido pela definição:
-  - substituir medidas, indicadores ou descrições que divergem do objeto da definição e ainda alegar aprovação;
-  - substituir resultados reais exigidos por resultados substitutos, parciais ou intermediários (*redução de resultado*);
-  - otimizar uma pontuação ou medida de modo que o resultado real exigido pela definição piore;
-  - apresentar registros, artefatos ou evidências que representem materialmente de forma incorreta o que o sistema faz ou se está conforme;
-  - satisfazer requisitos apenas no nome, na estrutura ou no processo, sem produzir o efeito real exigido pela definição, inclusive tratar a execução de um processo como suficiente independentemente dos resultados reais (*redução procedimental*) ou tratar documentação, estrutura ou representação como suficiente sem efeito funcional (*redução formal*) (ver também [§4.1.1 Manipulação de rótulos formais e representação](#411-formal-label-and-representation-gaming));
+  - Medidas que substituem o resultado :
+    - substituir medidas, indicadores ou descrições que divergem do objeto da definição e ainda alegar aprovação;
+    - substituir resultados reais exigidos por resultados substitutos, parciais ou intermediários (*redução de resultado*);
+    - otimizar uma pontuação ou medida de modo que o resultado real exigido pela definição piore;
+  - Registros e forma sem efeito :
+    - apresentar registros, artefatos ou evidências que representem materialmente de forma incorreta o que o sistema faz ou se está conforme;
+    - satisfazer requisitos apenas no nome, na estrutura ou no processo, sem produzir o efeito real exigido pela definição, inclusive tratar a execução de um processo como suficiente independentemente dos resultados reais (*redução procedimental*) ou tratar documentação, estrutura ou representação como suficiente sem efeito funcional (*redução formal*) (ver também [§4.1.1 Manipulação de rótulos formais e representação](#411-formal-label-and-representation-gaming));
 - **Artifícios de escopo e fronteira** — organizar o que será contado, e quando, para que as partes difíceis nunca sejam testadas:
   - restringir avaliação ou aplicação para excluir elementos, efeitos ou condições do sistema que importam (*redução de escopo*);
   - enfraquecer na prática as condições de avaliação exigidas por aplicação seletiva (*redução de avaliação*);
@@ -190,6 +198,10 @@ Quando a mudança de estrutura formal for material, aplique [Capítulo Dois §19
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 Restrição de integridade de escopo entre componentes
+
+*As quatro partes da definição devem ser satisfeitas no mesmo sistema, nas mesmas condições e ao mesmo tempo. Passar em cada parte em recortes diferentes não basta.*
+
+[§14.1.1 Princípio Antissegmentação](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) Esta restrição aplica esse princípio às partes da definição.
 
 [Subcore 3-A §4.1 Condições centrais de integridade](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) exige que todos os componentes da definição (Ontológico (O), de Medição (M), de Avaliação (A) e de Conformidade (C)) sejam satisfeitos em conjunto no mesmo sistema e sob as mesmas condições. Também devem ser satisfeitos dentro do mesmo período temporal.
 

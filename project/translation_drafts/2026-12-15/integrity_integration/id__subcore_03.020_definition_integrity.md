@@ -18,7 +18,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *Secara sederhana: bab ini menutup permainan kata. Sistem gagal memenuhi definisi yang berlaku bila tindakan atau hasilnya melanggar definisi itu, atau definisi dilemahkan saat diterapkan; ini ketidakpatuhan meskipun dokumen tampak baik. Bab ini menetapkan apa yang dianggap gagal, bukan siapa yang harus membuktikannya.*
 
-**Tujuan:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) menetapkan cara setiap definisi dibangun. Subcore 3-B mencegah pengelakan dengan menilai tindakan nyata sistem, bukan label atau dokumentasinya.
+**Tujuan:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)menetapkan cara setiap definisi dibangun. Subcore 3-B memastikan definisi tidak dapat dielakkan. Subcore ini menentukan apakah sistem benar-benar gagal memenuhi definisi dengan melihat tindakan nyata sistem, bukan label atau dokumentasinya, sehingga tidak seorang pun dapat lulus dengan membengkokkan definisi alih-alih memenuhinya.
 
 **Peran:** Subcore 3-B berada di antara cara definisi dibangun dan cara kepatuhan dibuktikan.
 
@@ -41,8 +41,14 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- Pembukaan:
+  - [Tetrad Konstitusional](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [Akuntabilitas](../../../../subcore_03.040_apex_accountability_leg.md#accountability): sistem bertanggung jawab atas makna penuh definisi, bukan versi yang dilemahkan;
+    - [Pengawasan](../../../../subcore_03.055_apex_oversight_leg.md#oversight): penelaah dapat melihat kerugian yang dipecah terlalu kecil untuk dihitung;
+  - [Dua Tujuan Konstitusional](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [Berkembang Baik](../../../../core_00.000_preamble.md#flourishing): definisi tetap melindungi makhluk sadar dalam praktik, bukan hanya di atas kertas;
+    - [Kesinambungan](../../../../core_00.000_preamble.md#continuity): celah yang telah ditutup tetap tertutup seiring waktu;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 Prinsip Anti-Segmentasi](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 
@@ -161,11 +167,13 @@ Reduksi terjadi ketika penerapan definisi menghasilkan sesuatu yang tidak memenu
 Bentuk pengelakan berikut—termasuk setiap bentuk reduksi—dilarang:
 
 - **Ukuran dan dokumen palsu** — mengklaim patuh berdasarkan apa yang diukur, dilaporkan, atau dicatat, bukan berdasarkan hasil yang diwajibkan definisi:
-  - mengganti ukuran, indikator, atau uraian dengan hal yang menyimpang dari pokok definisi tetapi tetap mengklaim hasil lulus;
-  - mengganti hasil nyata yang diwajibkan dengan hasil proksi, sebagian, atau perantara (*reduksi hasil*);
-  - mengoptimalkan skor atau ukuran dengan cara yang memperburuk hasil nyata yang diwajibkan definisi;
-  - menyajikan catatan, artefak, atau bukti yang secara material keliru menggambarkan tindakan sistem atau kepatuhannya;
-  - memenuhi persyaratan hanya dalam nama, struktur, atau proses tanpa menghasilkan dampak nyata yang diwajibkan definisi, termasuk menganggap pelaksanaan proses sudah cukup apa pun hasil nyatanya (*reduksi prosedural*) atau menganggap dokumentasi, struktur, maupun representasi sudah cukup tanpa dampak fungsional (*reduksi formal*) (lihat juga [§4.1.1 Permainan Label Formal dan Representasi](#411-formal-label-and-representation-gaming));
+  - Ukuran pengganti hasil :
+    - mengganti ukuran, indikator, atau uraian dengan hal yang menyimpang dari pokok definisi tetapi tetap mengklaim hasil lulus;
+    - mengganti hasil nyata yang diwajibkan dengan hasil proksi, sebagian, atau perantara (*reduksi hasil*);
+    - mengoptimalkan skor atau ukuran dengan cara yang memperburuk hasil nyata yang diwajibkan definisi;
+  - Catatan dan bentuk tanpa dampak :
+    - menyajikan catatan, artefak, atau bukti yang secara material keliru menggambarkan tindakan sistem atau kepatuhannya;
+    - memenuhi persyaratan hanya dalam nama, struktur, atau proses tanpa menghasilkan dampak nyata yang diwajibkan definisi, termasuk menganggap pelaksanaan proses sudah cukup apa pun hasil nyatanya (*reduksi prosedural*) atau menganggap dokumentasi, struktur, maupun representasi sudah cukup tanpa dampak fungsional (*reduksi formal*) (lihat juga [§4.1.1 Permainan Label Formal dan Representasi](#411-formal-label-and-representation-gaming));
 - **Trik cakupan dan batas** — mengatur apa yang dihitung dan kapan, agar bagian sulit tidak pernah diuji:
   - mempersempit penilaian atau penerapan agar unsur, dampak, atau kondisi sistem yang penting dikecualikan (*reduksi cakupan*);
   - melemahkan kondisi penilaian yang diwajibkan melalui penerapan selektif (*reduksi penilaian*);
@@ -191,6 +199,10 @@ Jika perubahan struktur formal bersifat material, terapkan [Bab Dua §19.6 Mempe
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 Batasan Integritas Cakupan Lintas-Komponen
+
+*Keempat bagian definisi harus dipenuhi pada sistem yang sama, dalam kondisi yang sama, pada waktu yang sama. Lulus setiap bagian pada potongan yang berbeda tidak cukup.*
+
+[§14.1.1 Prinsip Anti-Segmentasi](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) Batasan ini menerapkan prinsip tersebut pada bagian definisi.
 
 [Subcore 3-A §4.1 Kondisi Inti Integritas](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) mensyaratkan semua komponen definisi (Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)) dipenuhi bersama pada sistem dan kondisi yang sama. Semuanya juga harus dipenuhi dalam kerangka waktu yang sama.
 

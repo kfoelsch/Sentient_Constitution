@@ -31,7 +31,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-A (ही फाइल)** — O/M/A/C व्याख्या-संरचना आणि घटक-सुसंगती: प्रत्येक व्याख्या **Ontological (O)** (ते काय आहे), **Measurement (M)** नोंद आणि त्यात गुंफलेले **Assessment (A)** कर्तव्य (कसे मोजायचे व तपासायचे), आणि **Compliance (C)** (काय प्रत्यक्षात असले पाहिजे) जोडते ([§3 व्याख्येचे घटक आणि संयुक्त पूर्तता](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 व्याख्या-अखंडतेची आवश्यकता](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)).
 > - **Subcore 3-B** — व्याख्या-अखंडता, चुकवणे आणि अनुपालनाचा अभाव ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — पुराव्याचा भार, व्याख्या-शोधक्षमता, निरीक्षणयोग्यता, सुरक्षा मर्यादांतील पडताळणी आणि पडताळणीची सुलभता ([पुराव्याचा भार, शोधक्षमता आणि पडताळणी](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
-> - **Chapter Three** — मोजमाप, मूल्यमापन आणि अनुपालनासाठी सामायिक शब्दसंग्रह (Tetrad band आणि घटनात्मक उद्दिष्टांच्या फाइल्समधील विभाग 1–3 मध्ये स्वतंत्र, गटबद्ध आणि पॅकेज व्याख्या: [Flourishing उद्दिष्ट](../../../../subcore_03.050_apex_flourishing_aim.md), [Oversight](../../../../subcore_03.085_band_oversight.md), [Participation](../../../../subcore_03.090_band_participation.md), [Accountability](../../../../subcore_03.070_band_accountability.md), [Continuity](../../../../subcore_03.075_band_continuity.md), [Integrative](../../../../subcore_03.080_band_integrative.md)); वाचनक्रम आणि नकाशा [Chapter Three Part A](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) मध्ये.
+> - **प्रकरण तीन आणि उपकोर 3-D ते 3-O** — मापन, मूल्यमापन आणि अनुपालन यांची सामायिक शब्दावली. प्रत्येक ध्येय व अंगासाठी एक शिखर फाइल ([उपकोर 3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) ते 3-I) आणि प्रत्येक पट्ट्यासाठी एक फाइल ([उपकोर 3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) ते 3-J); वाचनक्रम आणि नकाशा [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — विविध अंमलबजावण्यांना लागू होणाऱ्या संज्ञांसाठी कार्यकारी व्याख्या ([CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) कार्यकारी क्लस्टर लायब्ररी); Chapter Three ची प्रमाणभूत घरे लागू करा — त्यांची नव्याने व्याख्या करू नका. **CS**, **CI**, आणि **CF** मधील विषय-श्रेणी व प्रोटोकॉलही हाच नियम पाळतात.
 >
 > अतिरिक्त नेव्हिगेशन:
@@ -94,9 +94,10 @@ Subcore 3-A ही **व्याख्या संरचना आणि घ�
 - Chapter Two ची तत्त्वे:
   - [§5 सत्य (ज्ञाननिष्ठ अखंडतेची मर्यादा)](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 घटनात्मक No-Bypass तत्त्व](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - [§14.2 व्याख्या स्तर आणि आवश्यक शिस्ती](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
 - Chapter Four चे Articles:
-  - [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी*);
-  - [Article XXIV-A](../../../../core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*प्रमाणबद्ध आकलनीयतेचा हक्क*).
+  - [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी*);
+  - [Article XX-A](../../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*प्रमाणबद्ध आकलनीयतेचा हक्क*).
 
 <a id="3-definition-components-and-joint-satisfaction"></a>
 ### 3. व्याख्येचे घटक आणि संयुक्त पूर्तता
@@ -132,7 +133,7 @@ Ontological घटक (O) संज्ञा कशाबद्दल आहे 
 - संज्ञेचे मोजमाप किंवा मूल्यांकन कसे करायचे — ते M आणि A मध्ये येते;
 - संज्ञा पूर्ण किंवा उल्लंघित कधी मानायची — ते C मध्ये येते, त्यात वास्तविक परिणामांशिवाय पूर्ततेचा दावा करणारी लेबले किंवा कागदपत्रेही समाविष्ट आहेत.
 
-Chapter Three च्या leaf definitions ने या विभागात नमूद केलेल्या Ontological घटकाच्या नमुन्यात O च्या अटी समाविष्ट केल्या पाहिजेत.
+उपकोर 3-D ते 3-O मधील प्रत्येक व्याख्या नोंदीने या विभागात दिलेल्या Ontological घटकाच्या नमुन्यात O च्या अटी समाविष्ट केल्या पाहिजेत.
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -156,7 +157,7 @@ Chapter Three च्या leaf definitions मध्ये M हा वाच�
 - संज्ञा कशाबद्दल आहे — ते O मध्ये येते;
 - संपूर्ण मूल्यांकन-कर्तव्य स्वतः — ते A मध्ये येते (मात्र प्रत्येक मोजमाप त्याच्या मूल्यांकनाशी पुढील ओळीत जोडलेले असते).
 
-Chapter Three च्या leaf definitions ने या विभागात नमूद केलेल्या Measurement घटकाच्या नमुन्यात M च्या अटी समाविष्ट केल्या पाहिजेत.
+उपकोर 3-D ते 3-O मधील प्रत्येक व्याख्या नोंदीने या विभागात दिलेल्या Measurement घटकाच्या नमुन्यात M च्या अटी समाविष्ट केल्या पाहिजेत.
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
@@ -200,7 +201,7 @@ Chapter Three मधील वैयक्तिक संज्ञांच्�
 - संज्ञा कशाबद्दल आहे — ते O मध्ये येते;
 - प्रत्येक स्तरावर कोणते मोजमाप लागू आहे — ते M मध्ये येते (मात्र प्रत्येक मोजमाप त्याच्या मूल्यांकनाशी पुढील ओळीत जोडलेले असते).
 
-Chapter Three च्या leaf definitions ने या विभागात नमूद केलेल्या Assessment घटकाच्या नमुन्यात A च्या अटी समाविष्ट केल्या पाहिजेत.
+उपकोर 3-D ते 3-O मधील प्रत्येक व्याख्या नोंदीने या विभागात दिलेल्या Assessment घटकाच्या नमुन्यात A च्या अटी समाविष्ट केल्या पाहिजेत.
 
 या मूल्यांकन-नियमांची चाचणी होताना निर्णय पुरेशा वास्तविक पुराव्यावर आधारित असावा — केवळ दावे किंवा कागदपत्रांवर नव्हे — आणि संज्ञा जिथे लागू होते तिथे समान नियम लागू असले पाहिजेत.
 
@@ -232,7 +233,7 @@ Chapter Three मधील वैयक्तिक संज्ञांच्�
 - संज्ञा कशाबद्दल आहे — ते O मध्ये येते;
 - कोणती मोजमापे लागू आहेत किंवा मूल्यांकन कसे चालावे — ते M आणि A मध्ये येते.
 
-Chapter Three च्या leaf definitions ने या विभागात नमूद केलेल्या Compliance घटकाच्या नमुन्यात C च्या अटी समाविष्ट केल्या पाहिजेत.
+उपकोर 3-D ते 3-O मधील प्रत्येक व्याख्या नोंदीने या विभागात दिलेल्या Compliance घटकाच्या नमुन्यात C च्या अटी समाविष्ट केल्या पाहिजेत.
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. व्याख्या-अखंडतेची आवश्यकता
@@ -282,7 +283,9 @@ Chapter Three च्या leaf definitions ने या विभागात 
 व्याख्या अशा लिहिल्या पाहिजेत की:
 - सर्व घटक (O, M, A, C) केवळ प्रणालीचे वास्तविक वर्तन व परिणाम प्रतिबिंबित करणाऱ्या परिस्थितींमध्ये एकत्र पूर्ण होऊ शकतील;
 - सामान्यीकरण, तुकडे करणे, मूल्यांकनाची व्याप्ती संकुचित करणे किंवा महत्त्वाचे प्रणाली-घटक, परस्परक्रिया किंवा परिणाम वगळणारे वर्णन यांद्वारे कोणताही घटक पूर्ण करता येणार नाही;
-- मापन हे त्याला पकडायच्या परिणामाची जागा घेऊ शकत नाही. प्रत्यक्ष परिणामापासून दूर जाणारे मापन ([प्रतिनिधी मापनातील विचलन](../../../../subcore_03.085_band_oversight.md#proxy-divergence) पहा) व्याख्या पूर्ण करू शकत नाही. मापनाची निवड करून मूल्यमापनाची किंवा प्रत्यक्ष पूर्ण व्हावयाच्या बाबींची व्याप्ती कमी करता येत नाही.
+- कोणतेही मोजमाप त्याला अपेक्षित असलेल्या परिणामाची जागा घेत नाही:
+  - प्रत्यक्ष परिणामापासून विचलित होणारे मोजमाप व्याख्या पूर्ण करू शकत नाही ([प्रतिनिधी मापनातील विचलन](../../../../subcore_03.085_band_oversight.md#proxy-divergence) पाहा)
+  - मोजमापांची निवड मूल्यमापनाची किंवा प्रत्यक्ष पूर्ततेची व्याप्ती कमी करू शकत नाही
 - न सांगितलेली गृहीतके, लपवलेली अवलंबिता किंवा वगळलेल्या अटींमुळे मूल्यांकन करायचे किंवा प्रत्यक्ष आवश्यक असलेले काही बदलणार अथवा कमकुवत होणार नाही.
 
 
@@ -299,8 +302,32 @@ Chapter Three च्या leaf definitions ने या विभागात 
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. व्याख्या-स्तरभर सुसंगती
+<!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><!-- Historical definition widget and trace above require link review. -->
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - Principles:
+    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
+    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
+- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+
+</details>
+
+
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*सोप्या शब्दांत, व्याख्येचे भाग केवळ कागदावर नव्हे तर प्रत्यक्ष व्याख्या-व्यवस्थेतही सुसंगत असावेत. सामान्य व अवनत कार्य, प्रतिकूल दबाव, काळानुसार बदल, इतर प्रणालींशी परस्परक्रिया, वाजवीपणे पूर्वानुमान करता येणारी प्रत्येक परिस्थिती आणि शब्दांचे प्रत्येक वाजवी वाचन यांत हे भाग सारखेच जुळले पाहिजेत.*
 
 उपसंविधाने 3-A ते 3-C मध्ये कुठेही “वाजवीपणे पूर्वानुमान करता येण्याजोगे” आल्यास त्याचा अर्थ उपसंविधान 3-N मधील [पूर्वानुमानक्षमता आणि वाजवीपणे पूर्वानुमान करता येण्याजोगे](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) या व्याख्यांप्रमाणेच आहे (Def.O2 सत्य आणि ज्ञानविषयक अखंडतेचा भाग). प्रत्येक वापराने त्या व्याख्यांकडे स्पष्ट निर्देश करावा.
-व्याख्येचे भाग सर्व महत्त्वाच्या कार्यस्थितींमध्ये, सामान्य व अवनत कार्य, प्रतिकूल दबाव, काळानुसार बदल आणि इतर प्रणालींशी परस्परक्रिया यांसह, प्रत्येक [वाजवीपणे पूर्वानुमान करता येण्याजोग्या](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) स्थितीत आणि शब्दरचना व रचना अनुमत करतात त्या प्रत्येक वाजवी अर्थानुसार सुसंगत राहिले पाहिजेत.
+व्याख्येचे भाग पुढील सर्व बाबींमध्ये सुसंगत राहिले पाहिजेत.
+- महत्त्वाच्या सर्व कार्यस्थिती, सामान्य व अवनत कार्य, प्रतिकूल दबाव, काळानुसार बदल आणि इतर प्रणालींशी परस्परक्रिया यांसह;
+- प्रत्येक [वाजवीपणे पूर्वानुमान करता येणारी](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) स्थिती;
+- व्याख्येची शब्दरचना व रचना अनुमत करतात ते प्रत्येक वाजवी वाचन.
+
+---
+
+**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+
+**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

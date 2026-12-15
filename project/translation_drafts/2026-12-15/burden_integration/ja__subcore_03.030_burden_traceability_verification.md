@@ -1,7 +1,7 @@
 <!-- AI-assisted current-source integration. Partial, unreviewed, not ready for synchronization.
 Source: subcore_03.030_burden_traceability_verification.md SHA-256 045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1
 Historical input: project/translation_drafts/2026-12-15/group_b_extracted/ja__subcore_03.030_burden_traceability_verification.md
-Current English navigation and Trace widgets await localization. -->
+Navigation and Trace widgets retain English material and require localization and comparison. -->
 
 <!-- English source navigation; localization pending. -->
 <a id="subcore-3-c-burden-of-proof-traceability-and-verification"></a>
@@ -63,7 +63,6 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 
-<a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 排他的執行と立証責任の配分
 
 *平易に言えば：遵守を主張するなら、一つの五段階の確認を通じてそれを立証しなければならない。どれか一段階でも欠ければ、その主張は失敗する。*
@@ -87,7 +86,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 | **4 — セキュリティ上の制限** | 実際のセキュリティ上の制限は認められるが、口実による遮断は認められない | [§6 セキュリティ制約下の観測可能性および検証の規則](#6-security-constrained-observability-and-verification-rule) |
 | **5 — 何が証拠となるか** | 証拠は実在し、完全で、独立しており、継続していなければならない | [§7 遵守証拠の基準](#7-compliance-evidence-standard) |
 
-**平易な言葉へのアクセス。** [第二章 §5.2 — 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)は、感知者が次の目的で使う統治、裁定、運用上の資料に適用される。
+**平易な言葉へのアクセス。** [第二章 §5.2 — 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）](../../../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)は、感知者が次の目的で使う統治、裁定、運用上の資料に適用される。
 
 - 権利を行使すること。
 - 決定に異議を申し立てること。
@@ -97,13 +96,12 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - 平易な言葉は、Subcore 3-Aから3-Cが求める内容を**変更も縮減もしない**。
 - 平易な言葉の版がSubcore 3-Aから3-Cの定義または検証の規則と異なる内容を述べる場合は、平易な言葉の版ではなく、当該サブコアの規則が適用される。
-- 専門用語、複雑さの積み重ね、または不透明さを使って[争訟可能性](../../subcore_03.070_band_accountability.md#contestability)または[第XVII条：監査、透明性、独立検証](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)へのアクセスを妨げることは、本サブコアおよび**第二章 §5.2 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）**に基づく不遵守である。
+- 専門用語、複雑さの積み重ね、または不透明さを使って[争訟可能性](../../../../subcore_03.070_band_accountability.md#contestability)または[第XVII条：監査、透明性、独立検証](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)へのアクセスを妨げることは、本サブコアおよび**第二章 §5.2 平易な言葉でのアクセシビリティ（参加および責任ある管理の義務）**に基づく不遵守である。
 
 
 
 <a id="4-definition-traceability-requirement"></a>
 
-<a id="4-definition-traceability-requirement"></a>
 #### §4 定義の追跡可能性要件
 
 <details>
@@ -126,9 +124,9 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <br>
 
-*平易に言えば：適用される各定義の構成要素—O、M、A、C—からシステムが実際に行うことまで、検証可能な地図を示す。そのうえで**§§5–6**が、誰かが検証できるか、証拠が十分かを判断する。*
+*適用される各定義の構成要素（O、M、A、C）をシステムが実際に行うことに結び付けた、確認可能な地図を示す。その後、§§5–7 が検証可能性と証拠の十分性を判断する。*
 
-本節は**構造化されたトレース・マップ**を要求する。システムの行動に実質的に適用されるすべての定義（実質的に必要な第三章の定義をすべて含む）について、その各構成要素を観察可能な行動および現実世界の影響に結び付けなければならない。
+この節は**構造化されたトレースマップ**を求める。システム行動に実質的に適用される各定義（実質的に必要な第三章の各定義を含む）について、各構成要素を**観察可能な**行動と現実世界の影響に結び付けなければならない。
 
 - **それが何か（O）** — 用語が何を指すか。
 - **どう測定するか（M）** — 各層でどの測定方法が適用されるか。
@@ -139,7 +137,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - システムの更新、バージョン変更、および配備状況を通じて**維持**されること。時間の経過に伴うトレースの維持に失敗すれば不遵守となる。
 - Subcore 3-Aおよび3-Bが求める運用条件と評価条件の下で**検証**されること。
-- 観察でき、独立に確認できる形で示されること。セキュリティ上の制約がある場合に、システムが検証に十分開かれているか、証拠が十分かを判断する際には**§§5–6**の基準を適用する。
+- 観察でき、独立に確認できる形で示されること。セキュリティ上の制約がある場合に、システムが検証に十分開かれているか、証拠が十分かを判断する際には**§§5–7**の基準を適用する。
 - 双方向であること。すなわち、
   - 定義の各構成要素（O/M/A/C）が、実質的に関係する場合には直接的、間接的、遅延した、集計された影響を含め、観察可能なシステムの行動と影響に対応付けられること。
   - 実質的に関係するシステムの行動がすべて、重要な行動や条件を省くことなく、完全かつ代表的にマップされること。
@@ -149,7 +147,6 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <a id="5-observability-of-traceability-requirement"></a>
 
-<a id="5-observability-of-traceability-requirement"></a>
 #### §5 トレース可能性の可観測性要件
 
 <details>
@@ -235,7 +232,6 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="7-compliance-evidence-standard"></a>
 <a id="staging-7-compliance-evidence-standard-ja"></a>
 
-<a id="7-compliance-evidence-standard"></a>
 #### §7 遵守証拠基準
 
 <details>

@@ -1,0 +1,51 @@
+# Definitions Home directory restoration
+
+English source: `core_03.000_definitions_home.md`, SHA-256
+`2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc`.
+Historical comparison: `da1576d8d`, approximately 17% changed normalized
+lines by character count. Selective reuse is preferred for stable prose;
+directory routing follows the current English source.
+
+The six Group B locales have partial drafts of the §6 directory and compass
+tables and §2 Article references. The directory uses current source targets,
+including Adoption Transition Gate, Adoption Transition Gate Criteria and
+Gated Pathway. Prior labels are reused where the anchor matches; labels without
+a reliable prior translation remain English. Table names and some explanatory
+prose remain English. The earlier [recovery](../home_recovery/README.md) and
+[continuation](../home_continuation/README.md) remain intact.
+
+The two canonical examples changed since the historical extract, including
+Trace references and the chapter number in the owner floor. The shared
+[English reference](canonical_examples_english.md) copies the current examples
+with link destinations rebased for this directory. Localized example text and
+semantic fidelity require reconciliation before use. Review remaining prose in
+§§2–5, link destinations and anchor meanings, and all terminology. File-target
+checks passed. All work is unreviewed and unsuitable for synchronization.
+Published translations are unchanged.
+
+## Prose and example pass
+
+The six `*__sections_2_5_7.md` files reuse historical translations for
+§§2–5 and §7 framing. The English comparison against `da1576d8d` found
+the substantive prose correction in §3.1's count, now five in all six drafts.
+The §2 Article targets and labels were corrected, and the omitted §2 grounding
+references were restored from current English with their text flagged for
+localization. Sections 3–5 retain historical prose for review.
+
+Both §7 example bodies now use the current English canonical text with links
+rebased for the draft location. Their Trace changes and owner-floor chapter
+reference differ from the historical copy. These bodies remain English pending
+localization and fidelity review. Link labels and terminology, including
+unmatched historical labels, require review. File-target checks passed.
+
+## Example localization pass
+
+The six prose drafts now localize the §2 grounding labels and explanations,
+the No-Bypass substantive fields, and portions of the Binding Stakeholder Choice
+example, including its admission scope, decision requirements and selected
+assessment checks. Structural labels have been localized in both examples.
+The remaining English sentences, linked titles, trace details, nested member
+requirements and measurement explanations still need translation. Treat both
+examples as partial adaptations and compare every field against the canonical
+source before use. Terminology and semantic links require independent review.
+The separate English reference remains available for that comparison.

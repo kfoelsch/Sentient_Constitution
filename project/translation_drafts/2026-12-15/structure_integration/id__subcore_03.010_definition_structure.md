@@ -31,7 +31,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-A (berkas ini)** — struktur definisi O/M/A/C dan keselarasan komponen: setiap definisi menghubungkan **Ontologis (O)** (apa itu), daftar **Pengukuran (M)** yang terjalin dengan kewajiban **Penilaian (A)** (bagaimana harus diukur dan dinilai), serta **Kepatuhan (C)** (apa yang harus berlaku) ([§3 Komponen Definisi dan Pemenuhan Bersama](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)).
 > - **Subcore 3-B** — integritas definisi, pengelakan, dan ketidakpatuhan ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — beban pembuktian, keterlacakan definisi, keteramatan, verifikasi di bawah batas keamanan, dan aksesibilitas verifikasi ([Beban Pembuktian, Keterlacakan, dan Verifikasi](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
-> - **Chapter Three** — kosakata bersama untuk pengukuran, evaluasi, dan kepatuhan (definisi mandiri, berkelompok, dan paket pada bagian 1–3 di lima berkas pita Tetrad dan berkas tujuan konstitusional: [tujuan Flourishing](../../../../subcore_03.050_apex_flourishing_aim.md), [Oversight](../../../../subcore_03.085_band_oversight.md), [Participation](../../../../subcore_03.090_band_participation.md), [Accountability](../../../../subcore_03.070_band_accountability.md), [Continuity](../../../../subcore_03.075_band_continuity.md), [Integrative](../../../../subcore_03.080_band_integrative.md)); urutan baca dan peta ada di [Chapter Three Part A](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+> - **Bab Tiga dan Subcore 3-D sampai 3-O** — kosakata bersama untuk pengukuran, evaluasi, dan kepatuhan: satu berkas puncak untuk tiap tujuan dan kaki ([Subcore 3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) sampai 3-I) dan satu berkas pita untuk tiap pita ([Subcore 3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) sampai 3-J); urutan baca dan peta ada di [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — definisi operasional untuk istilah lintas implementasi ([CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef), pustaka klaster operasional); terapkan rumah kanonis Chapter Three — jangan definisikan ulang. Taksonomi domain dan protokol dalam **CS**, **CI**, dan **CF** mengikuti aturan yang sama.
 >
 > Navigasi tambahan:
@@ -94,9 +94,10 @@ Aturan hanya sekuat kata-kata yang digunakannya. Jika istilah seperti *keselamat
 - Prinsip Chapter Two:
   - [§5 Kebenaran (Batasan Integritas Epistemik)](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Prinsip Konstitusional Tanpa Jalan Pintas](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - [§14.2 Lapisan Definisi dan Disiplin yang Diwajibkan](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
 - Pasal Chapter Four:
-  - [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*);
-  - [Article XXIV-A](../../../../core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Hak atas Keterpahaman Proporsional*).
+  - [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*);
+  - [Article XX-A](../../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Hak atas Keterpahaman Proporsional*).
 
 <a id="3-definition-components-and-joint-satisfaction"></a>
 ### 3. Komponen Definisi dan Pemenuhan Bersama
@@ -132,7 +133,7 @@ Beberapa hal memang **tidak** dimasukkan ke bagian O:
 - cara istilah diukur atau dinilai — itu termasuk dalam M dan A;
 - hal yang dianggap memenuhi atau melanggar istilah — itu termasuk dalam C, termasuk label atau dokumen yang mengklaim pemenuhan tanpa dampak nyata.
 
-Definisi daun Chapter Three wajib memuat persyaratan O tersebut dengan bentuk komponen Ontologis yang dinyatakan dalam bagian ini.
+Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan O dengan bentuk komponen Ontologis yang dinyatakan dalam bagian ini.
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -156,7 +157,7 @@ Beberapa hal memang **tidak** dimasukkan ke bagian M:
 - hal yang dibahas oleh istilah — itu termasuk dalam O;
 - kewajiban penilaian secara lengkap — itu termasuk dalam A (meskipun setiap ukuran dipasangkan dengan penilaiannya pada baris di bawah).
 
-Definisi daun Chapter Three wajib memuat persyaratan M dengan bentuk komponen Pengukuran yang dinyatakan dalam bagian ini.
+Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan M dengan bentuk komponen Pengukuran yang dinyatakan dalam bagian ini.
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
@@ -200,7 +201,7 @@ Beberapa hal memang **tidak** dimasukkan ke bagian A:
 - hal yang dibahas oleh istilah — itu termasuk dalam O;
 - ukuran yang berlaku pada setiap lapisan secara tersendiri — itu termasuk dalam M (meskipun setiap ukuran dipasangkan dengan penilaiannya pada baris di bawahnya).
 
-Definisi daun Chapter Three wajib memuat persyaratan A dengan bentuk komponen Penilaian yang dinyatakan dalam bagian ini.
+Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan A dengan bentuk komponen Penilaian yang dinyatakan dalam bagian ini.
 
 Ketika aturan penilaian ini diuji, putusan harus berlandaskan bukti nyata yang cukup — bukan hanya klaim atau dokumen — dan aturan yang sama harus berlaku di mana pun istilah itu berlaku.
 
@@ -232,7 +233,7 @@ Beberapa hal memang **tidak** dimasukkan ke bagian C:
 - hal yang dibahas oleh istilah — itu termasuk dalam O;
 - ukuran yang berlaku atau cara penilaian harus berlangsung — itu termasuk dalam M dan A.
 
-Definisi daun Chapter Three wajib memuat persyaratan C dengan bentuk komponen Kepatuhan yang dinyatakan dalam bagian ini.
+Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan C dengan bentuk komponen Kepatuhan yang dinyatakan dalam bagian ini.
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. Persyaratan Integritas Definisi
@@ -282,7 +283,9 @@ Definisi tidak terpenuhi jika cara definisi itu dibangun, dibaca, atau diterapka
 Definisi harus ditulis agar:
 - semua bagian (O, M, A, C) hanya dapat dipenuhi bersama dalam kondisi yang mencerminkan perilaku dan hasil sistem yang sebenarnya;
 - tidak ada bagian yang dapat dipenuhi dengan menggeneralisasi, memecah-mecah, mempersempit lingkup evaluasi, atau mendeskripsikan sesuatu dengan menghilangkan unsur, interaksi, atau dampak sistem yang benar-benar penting;
-- Tidak ada ukuran yang menggantikan hasil yang hendak ditangkapnya. Ukuran yang menyimpang dari hasil nyata yang diwakilinya (lihat [Penyimpangan Proksi](../../../../subcore_03.085_band_oversight.md#proxy-divergence)) tidak dapat memenuhi definisi. Pilihan ukuran tidak boleh mempersempit apa yang harus dinilai atau dipenuhi dalam praktik.
+- Tidak ada ukuran yang menggantikan hasil yang hendak ditangkapnya:
+  - ukuran yang menyimpang dari hasil nyata yang diwakilinya (lihat [Penyimpangan Proksi](../../../../subcore_03.085_band_oversight.md#proxy-divergence)) tidak dapat memenuhi definisi
+  - pilihan ukuran tidak boleh mempersempit apa yang harus dinilai atau dipenuhi dalam praktik
 - tidak ada asumsi yang tak dinyatakan, ketergantungan tersembunyi, atau kondisi yang dihilangkan yang mengubah atau melemahkan hal yang harus dinilai atau berlaku dalam praktik.
 
 
@@ -299,8 +302,32 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. Konsistensi di Seluruh Tumpukan Definisi
+<!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><!-- Historical definition widget and trace above require link review. -->
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - Principles:
+    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
+    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
+- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+
+</details>
+
+
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Dalam istilah sederhana: definisi harus tetap utuh di seluruh tumpukan definisi dalam dunia nyata. Bagian-bagiannya harus tetap selaras dalam operasi normal, terdegradasi, dan di bawah tekanan adversarial, sepanjang waktu, dalam interaksi dengan sistem lain, pada setiap situasi yang dapat diperkirakan secara wajar, dan menurut setiap pembacaan wajar atas kata-katanya.*
 
 Di mana pun “dapat diperkirakan secara wajar” muncul dalam Subcore 3-A sampai 3-C, artinya tepat seperti definisi [Dapat Diperkirakan dan Dapat Diperkirakan Secara Wajar](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) dalam Subcore 3-N (bagian dari Def.O2 Kebenaran dan Integritas Epistemik), tanpa pelonggaran. Setiap penggunaan harus menunjuk jelas ke definisi itu.
-Bagian-bagian definisi harus tetap konsisten di seluruh kondisi operasi sistem yang relevan, termasuk operasi normal, terdegradasi, tekanan adversarial, perubahan waktu, dan interaksi dengan sistem lain; setiap kondisi yang [dapat diperkirakan secara wajar](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable); serta setiap pembacaan wajar yang diizinkan oleh rumusan dan strukturnya.
+Bagian-bagian definisi harus tetap konsisten di seluruh:
+- rentang kondisi operasi sistem, termasuk operasi normal, terdegradasi, tekanan adversarial, perubahan dari waktu ke waktu, dan interaksi dengan sistem lain, jika relevan;
+- setiap kondisi yang [dapat diperkirakan secara wajar](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable);
+- setiap pembacaan wajar yang diizinkan oleh rumusan dan struktur definisi.
+
+---
+
+**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+
+**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

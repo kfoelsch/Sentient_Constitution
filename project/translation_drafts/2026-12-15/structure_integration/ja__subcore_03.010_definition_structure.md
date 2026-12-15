@@ -31,7 +31,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-A（このファイル）** — O/M/A/C の定義構造と構成要素の整合：すべての定義は、**存在論（O）**（それが何であるか）、**評価義務に織り込まれた測定（M）登録簿**（どのように測定・評価すべきか）、および**遵守（C）**（何が満たされるべきか）を結びつけます（[§3 定義の構成要素と同時充足](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 定義の完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)）。
 > - **Subcore 3-B** — 定義の完全性、回避、非遵守（[Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)）。
 > - **Subcore 3-C** — 立証責任、定義の追跡可能性、観察可能性、セキュリティ制約下の検証、検証へのアクセス可能性（[立証責任、追跡可能性、検証](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)）。
-> - **Chapter Three** — 測定、評価、遵守に共通する語彙（独立定義、グループ定義、パッケージ定義は、五つの Tetrad band ファイルと憲法上の目的ファイルの各 §§1–3 にあります：[Flourishing aim](../../../../subcore_03.050_apex_flourishing_aim.md)、[Oversight](../../../../subcore_03.085_band_oversight.md)、[Participation](../../../../subcore_03.090_band_participation.md)、[Accountability](../../../../subcore_03.070_band_accountability.md)、[Continuity](../../../../subcore_03.075_band_continuity.md)、[Integrative](../../../../subcore_03.080_band_integrative.md)。読み順と地図は [Chapter Three Part A](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) にあります。
+> - **第3章とサブコア3-Dから3-O** — 測定、評価、遵守に共通する語彙。各目的と脚に一つの頂点ファイル（[サブコア3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)から3-I）、各帯域に一つのファイル（[サブコア3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions)から3-J）がある。読み順と地図は [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — 実装横断の用語に関する運用上の定義（[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 運用クラスターライブラリー）。Chapter Three の正規の定義の所在を適用し、再定義してはなりません。**CS**、**CI**、**CF** の領域別分類体系とプロトコルにも同じ規則が適用されます。
 >
 > 追加の案内：
@@ -94,9 +94,10 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 - Chapter Two の原則：
   - [§5 Truth (Epistemic Integrity Constraint)](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - [§14.2 定義の層と必要な規律](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
 - Chapter Four の条項：
-  - [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXIV-A](../../../../core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*)。
+  - [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX-A](../../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*)。
 
 <a id="3-definition-components-and-joint-satisfaction"></a>
 ### 3. 定義の構成要素と同時充足
@@ -133,7 +134,7 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 - 用語の測定・評価方法。これは M と A に記載します。
 - 用語を満たす、または違反する条件。これは C に記載し、実際の効果がないのに充足を主張するラベルや書類も含みます。
 
-Chapter Three の末端定義は、この節で示す存在論的構成要素の形式を用いて、O の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す存在論的構成要素の形式でOの要件を満たさなければなりません。
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -157,7 +158,7 @@ Chapter Three の末端定義では、M は読者向け見出し **How to measur
 - 用語が何を対象とするか。これは O に記載します。
 - 単独での評価義務の全体。これは A に記載します（ただし各測定は直下の行で対応する評価と対になります）。
 
-Chapter Three の末端定義は、この節で示す測定構成要素の形式を用いて、M の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す測定構成要素の形式でMの要件を満たさなければなりません。
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
@@ -201,7 +202,7 @@ Chapter Three の個別用語定義では、測定（M）と評価（A）を **H
 - 用語が何を対象とするか。これは O に記載します。
 - 各層に適用する測定だけを単独で示すこと。これは M に記載します（ただし各測定は直下の行で評価と対になります）。
 
-Chapter Three の末端定義は、この節で示す評価構成要素の形式を用いて、A の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す評価構成要素の形式でAの要件を満たさなければなりません。
 
 評価規則を適用するとき、判断は主張や書類だけではなく、十分な実証的証拠に基づかなければなりません。また、用語が適用されるあらゆる場面で同じ規則を適用しなければなりません。
 
@@ -233,7 +234,7 @@ Chapter Three の個別用語定義では、C は **What must hold** という�
 - 用語が何を対象とするか。これは O に記載します。
 - 適用する測定や評価の進め方。これは M と A に記載します。
 
-Chapter Three の末端定義は、この節で示す遵守構成要素の形式を用いて、C の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す遵守構成要素の形式でCの要件を満たさなければなりません。
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. 定義の完全性要件
@@ -285,7 +286,9 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 
 - すべての部分（O、M、A、C）が、システムの実際の行動と実際の成果を反映する条件下でのみ同時に満たされること。
 - 一般化、分割、評価範囲の縮小、または重要なシステム要素・相互作用・効果を除外する記述によって、一つの部分だけを満たせないこと。
-- 測定指標は、捉えるべき成果の代わりにはならない。実世界の成果から乖離した指標（[代理指標の乖離](../../../../subcore_03.085_band_oversight.md#proxy-divergence)参照）は定義を満たせない。指標の選択によって、評価すべき事項や実際に成立すべき事項を狭めてはならない。
+- 測定は、それが捉えるべき結果に代わるものではない。
+  - 実世界の結果から乖離する測定（[代理指標の乖離](../../../../subcore_03.085_band_oversight.md#proxy-divergence)参照）では定義を満たせない
+  - 測定の選択によって、評価すべきことや実際に満たすべきことを狭めてはならない
 - 明示されていない前提、隠れた依存関係、除外された条件によって、評価すべきことや実際に満たすべきことが変わったり弱められたりしないこと。
 
 
@@ -302,8 +305,32 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. 定義スタック全体の整合性
+<!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><!-- Historical definition widget and trace above require link review. -->
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - Principles:
+    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
+    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
+- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
+- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+
+</details>
+
+
+<strong><span style="color: #2563eb;">定義:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*平たく言えば、定義は紙の上だけでなく、現実の定義体系全体で整合していなければなりません。通常時、機能が低下した時、敵対的な圧力がある時、時間の経過、他のシステムとの相互作用、合理的に予見できるすべての状況、文言のあらゆる合理的な解釈にわたり、各部分は同じように整合する必要があります。*
 
 サブコア3-Aから3-Cのどこに「合理的に予見可能」とあっても、サブコア3-Nの[予見可能性と合理的に予見可能](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable)の定義（Def.O2 真実と認識上の整合性の一部）と同じ意味であり、緩めてはならない。各用例はその定義を明示的に参照する。
-定義の各部分は、重要な場合には通常運用、劣化した運用、敵対的圧力、時間的変化、他システムとの相互作用を含む全運用条件、すべての[合理的に予見可能な](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable)条件、及び文言と構造が許すあらゆる合理的な読み方にわたり、一貫していなければならない。
+定義の各部分は、次のすべてにわたり一貫していなければなりません。
+- 重要な場合に、通常運用、劣化した運用、敵対的圧力、時間による変化、他システムとの相互作用を含む全運用条件;
+- すべての [合理的に予見可能な](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) 条件;
+- 定義の文言と構造が許すあらゆる合理的な読み方.
+
+---
+
+**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+
+**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
