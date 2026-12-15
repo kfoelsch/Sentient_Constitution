@@ -212,7 +212,13 @@ Before each vote, the office applies three roll safeguards — fair registration
 
 *In plain terms: the office runs every public vote by rules set before it starts, counts in public, compares a sample of ballots with the count by hand after every vote, and publishes everything anyone needs to check the result.*
 
-The office runs every election, recall vote, and community referendum under [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-referendums) and [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession), using the method published in advance under [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality):
+The office runs every election, recall vote, and community referendum under these governing rules:
+
+- **Community referendums:** [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-referendums);
+- **Elections and recalls:** [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); and
+- **Pre-published voting methods:** [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality).
+
+How each vote is run:
 
 - **Before and during the vote:**
   - **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Accuracy, and Challenge).

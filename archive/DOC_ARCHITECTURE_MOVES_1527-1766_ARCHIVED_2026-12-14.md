@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1765
+# Archived doc_architecture move history: moves 1527–1766
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -508,3 +508,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and sixty-fourth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** CI-20.205 §9 (*Private Primary Roles: Registers, Thresholds, and Vacating a Seat*) moved verbatim to a new Subcore 20-E §5: the seat register, the rivals default of a ten percent combined share, material dependence, caps, the auditor and auditor-of-last-resort check, choosing a seat, and vacating a seat. Subcore 20-E §1 now names §5 among what it owns, and also names Subcore 6-A §5 and Subcore 11-A §4.6 for the seat catalog and practice licenses, which it still placed in CI-20.205. CI-20.205 §9 keeps a pointer. Cites repointed in Chapter Two §17.9 and the regression scenarios. No rule changes in substance.
 
 **One thousand seven hundred and sixty-fifth move (Subcore 3-L2 consistency check; chapter label and move number cleanup; custodian asked to continue; 2026-12-14; committed).** Corrected the Burden-Reduction Duty owner-floor label from the former 27.000 to 20.000 §5, matching Chapter Twenty and the chapter numbering register. The link and owner remain unchanged. Corrected the duplicate number on the preceding CI-20.205 move to 1764, retaining both shared log entries. No duty, authority, threshold, clock, or scope changed. The focused scan remains at 31 long lists and 0 inline lists.
+
+**One thousand seven hundred and sixty-sixth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 6-A §3.5 (*Bounds Every Adopter Keeps*) holds, moved verbatim, the Class C floor for every forum chamber and its one-year ordinary maximum for a rotating spell (from CF-16.405 §8), and the Class A one-year expected maximum with its external-assurance condition (from CI-8.210 §3.3). The Class B and Class C guidance stays in CI-8.210 §3.3, which §3.5 names. CF-16.405 §8 and CI-8.210 §3.3 keep pointers. Time-reference baseline refreshed. No rule changes in substance.

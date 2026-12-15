@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1765:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1765_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1765_ARCHIVED_2026-12-14.md) (base commit `4e6a133d6`). Entries retain their original wording.
+**Historical moves 1527–1766:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1766_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1766_ARCHIVED_2026-12-14.md) (base commit `1e38f1ae5`). Entries retain their original wording.
 
 **Historical moves 1714–1762:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md) (base commit `1285042`). Entries retain their original wording.
-
-**One thousand seven hundred and sixty-sixth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 6-A §3.5 (*Bounds Every Adopter Keeps*) holds, moved verbatim, the Class C floor for every forum chamber and its one-year ordinary maximum for a rotating spell (from CF-16.405 §8), and the Class A one-year expected maximum with its external-assurance condition (from CI-8.210 §3.3). The Class B and Class C guidance stays in CI-8.210 §3.3, which §3.5 names. CF-16.405 §8 and CI-8.210 §3.3 keep pointers. Time-reference baseline refreshed. No rule changes in substance.
 
 **One thousand seven hundred and sixty-seventh move (Subcore 3-L3 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; committed).** Corrected three Chapter Twenty labels from 27.000 to 20.000 and one Chapter Twenty-Two label from 29.000 to 22.000, matching the chapter numbering register. Links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and eleventh move (Subcore 7-A §4.4 lead-in sentence rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the lead-in sentence of [Subcore 7-A §4.4](subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Voting and Safeguards*) into natural plain English ("Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:"). No change of meaning.
 
 **One thousand eight hundred and twelfth move (Subcore 7-A §4.4 Privacy data types; custodian decision; 2026-12-14; committed).** At the custodian's request, named the explicit [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications) data types in [Subcore 7-A §4.4](subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*): **Type I** (*Personal Data*) for the electorate roll and **Type O** (*Open Public Oversight Baseline Disclosure Data*) for published aggregate counts, and refreshed AI corpus indexes.
+
+**One thousand eight hundred and thirteenth move (Subcore 7-A §5 opening reference list and REF-DENSITY-01 baseline shrink; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke the three-link opening sentence of [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) into a bulleted list and shrunk `tools/architecture/baselines/reference_density.json` by dropping its grandfathered `REF-DENSITY-01` entry. Layout only; no change of meaning.
 
 **Next file:** [README.md](README.md)
