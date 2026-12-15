@@ -194,5 +194,25 @@ All candidates remain unreviewed. English routing supplements provide targets
 for unresolved labels and do not certify translations. Independent fluent and
 semantic review is still required before any authorized synchronization.
 
+## Assembly pilots, 2026-12-15
+
+The [Home index](2026-12-15/home_assembly/README.md) and
+[standing index](2026-12-15/standing_assembly/README.md) map existing candidate
+excerpts and gaps by locale and source section. The builders assemble
+source-ordered working drafts for all 19 locales with explicit English fallbacks and review warnings.
+
+| English source | Pilot | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | [Home drafts](2026-12-15/home_assembly/README.md) use staged candidates and English scaffolding. | Reconcile mixed fields, labels, Trace and meaning. §1 and framing remain English. |
+| `subcore_10.040_standing_measurement.md` | [Standing drafts](2026-12-15/standing_assembly/README.md) assemble available §§2–11 excerpts. | §1 and full Trace remain outside the assembly. Review mixed text, tables, links and terminology. |
+
+The [standing assembly builder](2026-12-15/standing_assembly/assemble_all.py)
+now produces working drafts for all 19 locales. Six Group B drafts cover more
+headings. The other 13 lack §3.4 and §§4–6 and retain partial §3.2. These gaps
+remain recorded in the index and the draft markers.
+
+These pilots remain unreviewed and unsuitable for publication. The builders
+check source pins and link destinations. They do not verify translated meaning.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

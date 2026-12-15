@@ -1674,9 +1674,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1789:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1789_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1789_ARCHIVED_2026-12-14.md) (base commit `6bd832a3e`). Entries retain their original wording.
 
-**Historical moves 1714–1815:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1815_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1815_ARCHIVED_2026-12-15.md) (base commit `4c1aeeb50`). Entries retain their original wording.
-
-**One thousand eight hundred and sixteenth move (Subcore 3-A and 3-C citation and wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Corrected the short labels on Subcore 3-N citations in Subcores 3-A and 3-C. Split the measure and proxy divergence requirements in Subcore 3-A into separate items. No duties or their scope changed.
+**Historical moves 1714–1816:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1816_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1816_ARCHIVED_2026-12-15.md) (base commit `a72b20ca2`). Entries retain their original wording.
 
 **One thousand eight hundred and seventeenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.465 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §4). The migration candidates were carried out in the previous move. No rule changes.
 
@@ -1775,5 +1773,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and sixty-fourth move (Translation detail passes; custodian asked in session; 2026-12-15; uncommitted).** Continued the five source passes in isolated subagent worktrees. Added provisional Trace and navigation text, nested rules and examples, transition labels, and standing-measurement table and chart drafts across the 19 locales. The [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) records methods, coverage and remaining review. Drafts remain unreviewed and published translations are unchanged. No constitutional duties or audits changed.
 
 **One thousand eight hundred and sixty-fifth move (Subcore 3-N Material Impact reach/scale/severity clarification; wording only; custodian decision; 2026-12-15; committed).** At the custodian's request, clarified the three measurement dimensions under [Subcore 3-N](subcore_03.085_band_oversight.md#material-impact) (*Material Impact*) — spelling out **reach** (how many sentients, communities, institutions, or ecosystems are affected), **scale** (total volume, frequency, or duration, including cumulative small effects), and **severity** (how serious the harm or benefit is, including survival, rights, and irreversibility). No change of meaning.
+
+**One thousand eight hundred and sixty-sixth move (Home and standing assembly pilots; custodian asked in session; 2026-12-15; uncommitted).** Added source-section assembly indexes for all 19 locales, working drafts for all 19 locales for Definitions Home and standing measurement. The builders preserve provenance and mark English fallbacks and gaps. The [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) records the scope. Drafts remain unreviewed and published translations are unchanged. No constitutional duties or audits changed.
 
 **Next file:** [README.md](README.md)

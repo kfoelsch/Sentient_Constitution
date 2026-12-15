@@ -1,0 +1,308 @@
+# bn working draft — Standing Measurement
+
+Unreviewed partial assembly. English source headings, labels and technical identifiers remain. Missing material is marked below. The canonical English source controls. §1, framing and full Trace remain outside this draft.
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md)
+
+### [2. Why Standing Measurement Exists](../../../../subcore_10.040_standing_measurement.md#2-why-standing-measurement-exists) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_2_plain.md; unreviewed. -->
+
+*তথ্য স্থির হওয়ার পর সেগুলো কতটা ভালো বা ক্ষতিকর ছিল, তা সবার জন্য একইভাবে মাপতে হবে। এই ফাইলের উদ্দেশ্য হলো একই ধরনের ক্ষেত্রে একই পরিমাপ প্রয়োগ করা।*
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_2_explanation_grounding.md; unreviewed. -->
+
+একটি অভিন্ন মাপকাঠি ছাড়া একই ক্ষতিকে এক স্থানে সামান্য আর অন্য স্থানে গুরুতর বলা হতে পারে, এবং একই সহায়তা কে দিয়েছে তার ওপর নির্ভর করে উপেক্ষিত বা প্রশংসিত হতে পারে। এই ফাইল যাচাইকৃত অবদান ও লঙ্ঘনকে একটি অভিন্ন মাপকাঠির পৃথক অক্ষে মাপে, একক স্কোরে মেশায় না। এতে পরিমাপ সামঞ্জস্যপূর্ণ থাকে এবং কোনো সংবেদনশীল সত্তার ভালো কাজ দিয়ে ক্ষতি оправিত করা বা তার অতীতের ক্ষতি দিয়ে ভালো কাজ মুছে দেওয়া রোধ হয়।
+
+**Grounded in:**
+
+- [সাংবিধানিক চতুষ্টয়](../../../../core_00.000_preamble.md#constitutional-tetrad)
+  - [জবাবদিহি](../../../../subcore_03.040_apex_accountability_leg.md#accountability): help and harm are measured the same way for everyone
+  - [তদারকি](../../../../subcore_03.055_apex_oversight_leg.md#oversight): a shared scale lets anyone see whether a measure was applied fairly
+- [দুটি সাংবিধানিক লক্ষ্য](../../../../core_00.000_preamble.md#two-constitutional-aims)
+  - [সমৃদ্ধি](../../../../core_00.000_preamble.md#flourishing): like cases get like measures, which is a basis of fair treatment
+  - [ধারাবাহিকতা](../../../../core_00.000_preamble.md#continuity): a stable scale keeps measures comparable from year to year
+- [§3.2 Recognition, Reinforcement, and Aspiration](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration)
+- [§4 Safety (Harm Constraint)](../../../../core_02.000_values_principles.md#4-safety-harm-constraint)
+- [§12.1 Core Tradeoff Principles](../../../../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)
+- [§19.2 Convenient Proxies and Proxy Divergence](../../../../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence)
+- [Article XXI — Root Cause Analysis and Adaptive Response](../../../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response)
+- [Article XXVIII-A — Standing Distinction](../../../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)
+- [Article XXIX — Justice After Verified Violation](../../../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
+
+> **Gap / review needed (§2):** Trace and exact grounding labels need review.
+
+### [3. Question 2 — How Good or Bad Was It?](../../../../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_3_1.md; unreviewed. -->
+
+প্রশ্ন ২ প্রশ্ন ১-এর যাচাইকৃত তথ্য মাপে। অবদান কতটা ভালো বা লঙ্ঘন কতটা খারাপ তা জিজ্ঞাসা করে। যাচাইকৃত সাহায্যের অবদান অক্ষ ও ক্ষতির লঙ্ঘন অক্ষ পৃথক থাকে।
+
+স্থান নির্ধারণে প্রভাবকে জীবনকাল সমতুল্য একক (LEQU) দিয়ে মাপা হয়। এক LEQU প্রায় একটি অনুভূতিসম্পন্ন সত্তার পুরো জীবনের কল্যাণ রক্ষা বা ধ্বংসের সমান। এটি দেহ বা ডলার গোনার বদলে সাংবিধানিক সম্প্রদায়ের কল্যাণে অর্থপূর্ণ পরিবর্তন দেখায়। মানব বা অন্য যেকোনো অনুভূতিসম্পন্ন সত্তার জন্য একই একক প্রযোজ্য।
+
+#### 3.1 LEQU Baseline
+
+জীবনকাল সমতুল্য একক (LEQU) হলো পূর্ণ জীবনসমতুল্য সাংবিধানিক উপকার বা ক্ষতির সংক্ষিপ্ত একক, যখন গৃহীত বাস্তবায়নে সংখ্যাগত ক্রমাঙ্কন দরকার হয়।
+
+- এককটি ভৌত ভিত্তি নির্বিশেষে প্রযোজ্য।
+- বর্তমান গ্রহণকারী জৈব মানব প্রসঙ্গে সাধারণ মানব আয়ুকে ক্রমাঙ্কনের উদাহরণ হিসেবে নিতে পারে, তবে বাধ্যতামূলক ভিত্তি অনুভূতিসম্পন্ন সত্তা ও সংবিধানভিত্তিক, কোনো প্রজাতিতে সীমাবদ্ধ নয়।
+
+পূর্ণ জীবনসমতুল্য সাংবিধানিক উপকার হলো একটি অনুভূতিসম্পন্ন সত্তার পুরো জীবনের তুচ্ছ নয় এমন অধিকারসম্মত কল্যাণ রক্ষা, পুনরুদ্ধার বা উন্মুক্ত করার তুলনীয় যাচাইকৃত উপকার। সমতুল্য ক্ষতি হলো সেই উপকার ধ্বংস, অন্যায়ভাবে ভোগ বা প্রতিরোধের তুলনীয় যাচাইকৃত ক্ষতি, অপচয়, ধ্বংস, সুযোগরোধ, বঞ্চনা বা ঝুঁকি বাস্তবায়ন।
+
+### [3.2 Limits on Using LEQU](../../../../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_3_2_limits_partial.md; unreviewed. -->
+
+LEQU ব্যবহারের সময় নিম্নলিখিত সীমা প্রযোজ্য। এটি নিট স্কোরের নিয়ম নয়। অবদান দিয়ে লঙ্ঘন বা উল্টোটি বাতিল করা যায় না, প্রতিটি অক্ষ পৃথক। এটি বাধ্যতামূলক মানবজীবনের মাপকাঠি নয়, সব সচেতন সত্তার জন্য প্রযোজ্য। অভিযোগ, গ্রহণের ট্যাগ, রাউটিং সিদ্ধান্ত, সুনাম, অপছন্দনীয় অবস্থা বা নৈতিক অপছন্দ 10-B §4.5 অনুযায়ী যাচাইকৃত তথ্য ও §8 অনুযায়ী ক্রমাঙ্কন ছাড়া উপকার বা তীব্রতা দেয় না।
+
+[Subcore 10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§3.2):** Other locales lack the remaining rights-trade limits and public-health exception; list structure needs review.
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_3_3.md; unreviewed. -->
+
+এই অংশ শুধু প্রশ্ন 2-এর পরিমাপ নিয়ে। প্রশ্ন 1-এ যাচাইকৃত তথ্য থেকে অবদান কত ভালো বা লঙ্ঘন কত খারাপ তা জিজ্ঞাসা করে। 10-B-এর 4 ধারায় যাচাইকৃত এবং 6 ধারায় নথিভুক্ত তথ্যকে 4 ধারার মাত্রা দিয়ে মাপে। তারপর সাহায্যের ধরন 5.1 এবং ক্ষতির ধরন 5.2-এর তালিকা থেকে নাম দেয়। প্রতিটি নাম ভালো বা খারাপের পরিমাপে তার অবদান জানায়। প্রশ্ন 3 পরবর্তী ফল নির্ধারণ করে, উপকার ও ক্ষতির পৃথক পথে 10-F-এর 5 ধারা থেকে শুরু করে।
+
+[Benefit side](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
+
+[Harm side](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
+
+[Subcore 10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)
+
+### [3.4 Sentience-Status Bridge](../../../../subcore_10.040_standing_measurement.md#34-sentience-status-bridge) (English source heading)
+
+> **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
+
+### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+
+### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
+
+> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+
+### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
+
+> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_7_opening.md; unreviewed. -->
+
+### 7. Constitutional Inputs to Axis Assignment
+
+<details>
+<summary>Trace</summary>
+
+- [Subcore 10-C §5](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables)
+- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)
+
+</details>
+
+*স্লট বাছার আগে মাপা ভিত্তি, সুবিধা, কর্তব্য, ক্ষতি বা লঙ্ঘন কী তা বলে যে সাংবিধানিক উৎস, তা চিহ্নিত করুন। নিচের লিংক দিয়ে মূল উৎসে সেগুলো প্রয়োগ করুন। এই ধাপকে আরেকটি স্কোর বা বিকল্প সংজ্ঞা করবেন না।*
+
+§8 অনুযায়ী স্লট দেওয়ার আগে অবস্থান নথিতে প্রযোজ্য ভিত্তি, কর্তব্য, বাধা বা সুরক্ষিত স্বার্থ চিহ্নিত করতে হবে। যাচাইকৃত সুবিধা, প্রতিকূল ফল, ক্ষতি বা লঙ্ঘন প্রতিষ্ঠাকারী বিধান এবং মাত্রা বা আচরণের প্রকৃতিতে গুরুত্বপূর্ণ প্রভাব ফেলা সংজ্ঞা, নীতি ও অধিকারসীমার অনুচ্ছেদও চিহ্নিত করতে হবে। প্রতিটি উৎস কেন প্রযোজ্য ও অক্ষ নির্ধারণে কীভাবে প্রভাব ফেলে তা জানাতে হবে।
+
+নিচের সারণি পূর্ণাঙ্গ নয়। যাচাইকৃত তথ্যের কারণে প্রযোজ্য প্রতিটি অতিরিক্ত সংজ্ঞা, নীতি বা অনুচ্ছেদ প্রযোজ্য থাকে এবং নথিতে চিহ্নিত করতে হয়। সংযুক্ত মূল উৎসই নিয়ন্ত্রণ করে। সারণি তা পুনর্বিবৃত বা সংকুচিত করে না।
+
+<!-- Existing draft excerpt: standing_other_locales/bn__sections_7_1_7_3_limits.md; unreviewed. -->
+
+#### 7.1 Definition Inputs
+
+চিহ্নিত করার সংজ্ঞা এবং অবদান ও লঙ্ঘন অক্ষে প্রতিটির ভূমিকা [Subcore 10-C §5.1](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#51-definition-inputs)-এর সারণিতে আছে।
+
+#### 7.2 Principle Inputs
+
+চিহ্নিত করার নীতি এবং অক্ষ নির্ধারণে প্রতিটির ভূমিকা [Subcore 10-C §5.2](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#52-principle-inputs)-এর সারণিতে আছে।
+
+#### 7.3 Rights-Floor and Article Inputs
+
+চতুর্থ অধ্যায়ের অধিকারসীমা সম্পূর্ণ প্রযোজ্য, যাচাই করা তথ্যের সঙ্গে গুরুত্বপূর্ণভাবে যুক্ত প্রতিটি অনুচ্ছেদসহ, সারণিতে না থাকলেও। অক্ষ নির্ধারণে সবচেয়ে প্রাসঙ্গিক অনুচ্ছেদ এবং তাদের ভূমিকা বা সীমা [Subcore 10-C §5.3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#53-rights-floor-and-article-inputs)-এ আছে।
+
+**Application limits**
+
+এই ধাপ শুধু সঠিক উৎস দেখায়। প্রশ্ন 1 আবার খুলবেন না বা অযাচাইকৃত তথ্য যোগ করবেন না।
+
+- নতুন মাপ বা স্কোর যোগ করবেন না, ভিন্ন উৎসে একই তথ্য দুবার গুনবেন না, দুই অক্ষ মেলাবেন না বা সব উৎস প্রতিটি নথিতে প্রয়োগ করবেন না।
+- অবদান ও লঙ্ঘন আলাদাভাবে মাপা হবে। অনুচ্ছেদ XXIX-এর পরিণাম প্রশ্ন 2-এর বাইরে। চতুর্দশ অধ্যায়ের মনোনয়ন পর্যালোচনা এখানকার প্রভাব স্লট থেকে পৃথক।
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_8_rules_partial.md; unreviewed. -->
+
+### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes
+
+**Reader guidance (non-operative)**
+
+স্কেলটি s = 7 = এক LEQU ভিত্তিতে পাঁচ গুণ করে বাড়ে। উভয় অক্ষে 2–9 স্লটের জন্য s-এর সর্বনিম্ন 5^(s−7) LEQU, আর স্লট 1 শূন্য থেকে শুরু। গৃহীত বাস্তবায়ন সংখ্যাগত সীমা ও মানাঙ্কনের উদাহরণ প্রকাশ করতে পারে। স্লট 1-এ অবদান অক্ষের যাচাইকৃত সাংবিধানিক ভিত্তি এবং লঙ্ঘন অক্ষে প্রথম ধনাত্মক সীমার নিচের যাচাইকৃত ক্ষতি অন্তর্ভুক্ত। অবদান বা লঙ্ঘনের অনুপস্থিতি নিজে s = 1 নথি নয়।
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_8_chart.md; unreviewed. -->
+
+```mermaid
+flowchart TB
+    subgraph PRE["তিনটি শেষ হলেই সারণি 2 ব্যবহার করুন"]
+        direction LR
+        P1["প্রশ্ন 1: যা ঘটেছে নিশ্চিত করুন"]
+        P2["§3–§5, §6.2 প্রশ্ন 2: যাচাইকৃত সুবিধা বা ক্ষতি মাপুন"]
+        P3["§7 সাংবিধানিক উৎস: প্রয়োজনীয় উৎস চিহ্নিত করুন"]
+        P1 ~~~ P2 ~~~ P3
+    end
+    Dm["মাত্রা: গভীরতা, সংবেদনশীল সত্তার পরিসর, দুর্বলতা, সময়কাল,<br/>স্থায়িত্ব বা অপরিবর্তনীয়তা, বিস্তার ও সাংবিধানিক গুরুত্ব"]
+    K["মাত্রা দিয়ে যাচাইকৃত ফল সম্পূর্ণ মূল্যায়ন করুন। শারীরিক<br/>আঘাত, মানসিক আঘাত, জবরদস্তি, স্বাধীনতা হরণ বা বিপদ, সঞ্চিত<br/>ক্ষতি ও অন্য স্বীকৃত সুবিধা বা ক্ষতি"]
+    E["আনুপাতিকতায় সমন্বিত LEQU প্রভাব অনুমান করুন। মাত্রা<br/>অনুমান গড়ে, আলাদা স্লট বোনাস নয়"]
+    A["সারণি 2 দিয়ে সমন্বিত অনুমান থেকে এক স্লট দিন।<br/>গুরুত্বপূর্ণ প্রতিটি মাত্রার প্রভাব ও বাদ দেওয়া মাত্রা<br/>কেন নির্ধারক নয় ব্যাখ্যা করুন"]
+    M["প্রতিটি নির্ধারণ অনুসরণ, নিরীক্ষা ও চ্যালেঞ্জযোগ্য এবং<br/>অধিকারসীমা মেনে চলবে। অবদান বাইরের ওপর বোঝা চাপাবে না ও<br/>সংবিধানসম্মত হবে"]
+    D["আচরণের প্রকৃতি আলাদা অনুসরণযোগ্য বর্ণনায় লিখুন। আরোপ,<br/>পর্যালোচনার তীব্রতা, সুরক্ষা, প্রতিকার বা অধ্যায় 13-এর<br/>মনোনয়ন তা নিয়ন্ত্রণ করতে পারে"]
+    G["কর্তব্য, অবহেলা, উদ্দেশ্য, গোপন, পুনরাবৃত্তি, গুরুতরতা,<br/>জবরদস্তি, সহিংসতা, স্বাধীনতার বিপদ, সংশোধনযোগ্যতা বা<br/>পছন্দের ফলের জন্যই স্লট বদলাবেন না। মাত্রা থেকে প্রকৃতি<br/>অনুমান বা যাচাইকৃত মাত্রার বদলে প্রকৃতি বসাবেন না"]
+    Q{"যাচাইকৃত ফল কি সমন্বিত LEQU প্রভাব বদলায়?"}
+    Y(["অনুমান যতটা বদলায় স্লট ততটাই বদলায়"])
+    N(["আচরণের প্রকৃতি স্লট বদলায় না"])
+    PRE --> Dm
+    PRE --> K
+    Dm --> E
+    K --> E
+    E --> A --> M
+    M --> D
+    M --> G
+    D --> Q
+    G --> Q
+    Q -->|হ্যাঁ| Y
+    Q -->|না| N
+    style PRE fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Dm fill:#1e293b,stroke:#64748b,color:#ffffff
+    style K fill:#1e293b,stroke:#64748b,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
+```
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_8_rules_partial (rules).md; unreviewed. -->
+
+**Assignment rule**
+
+প্রশ্ন 1 ঘটনা নিশ্চিত করার পর, প্রশ্ন 2 §§3–5 ও 6.2 দিয়ে যাচাইকৃত সুবিধা বা ক্ষতি মাপার পর এবং §7-এর উৎস চিহ্নিত হলে সারণি 2 ব্যবহার করুন। সমন্বিত LEQU অনুমান থেকে একটি স্লট দিন। প্রতিটি গুরুত্বপূর্ণ মাত্রার প্রভাব এবং বাদ দেওয়া মাত্রাগুলো কেন নির্ধারক ছিল না তা ব্যাখ্যা করুন।
+
+প্রতিটি নির্ধারণ অনুসরণযোগ্য, নিরীক্ষাযোগ্য ও চ্যালেঞ্জযোগ্য হতে হবে এবং প্রযোজ্য অধিকারসীমা মানতে হবে। অবদানকে বাইরের ওপর বোঝা না চাপানো ও সাংবিধানিক সামঞ্জস্যের শর্তও মানতে হবে।
+
+**Proportionality and conduct character**
+
+গভীরতা, অনুভূতিশীল সত্তার পরিসর, দুর্বলতা, সময়কাল, স্থায়িত্ব বা অপরিবর্তনীয়তা, বিস্তার এবং সাংবিধানিক গুরুত্বে আনুপাতিকতা প্রয়োগ করুন। মাত্রাগুলো অনুমান গড়ে, আলাদা স্লট বোনাস নয়। শারীরিক আঘাত, মানসিক আঘাত, জবরদস্তি, স্বাধীনতা হরণ বা বিপদ, সঞ্চিত ক্ষতি ও অন্য সাংবিধানিকভাবে স্বীকৃত সুবিধা বা ক্ষতিসহ যাচাইকৃত পরিণাম সম্পূর্ণ মূল্যায়ন করুন। আচরণের প্রকৃতি আলাদা অনুসরণযোগ্য বর্ণনায় লিখুন, স্লট বদলাবেন না। মাত্রা থেকে প্রকৃতি অনুমান বা প্রকৃতি দিয়ে যাচাইকৃত মাত্রা প্রতিস্থাপন করবেন না।
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§8 and Table 2](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_8_table_labels.md; unreviewed. -->
+
+**Human-readable anchor**
+
+মানুষের 80 বছরের জীবনকে মানাঙ্কনের উদাহরণ ধরে মাঝের কলাম ওপরে পূর্ণজীবনসম সুবিধা, ব্যবহারযোগ্য সময় বা অধিকারসঙ্গত সম্পদ ও সক্ষমতা যোগ হিসেবে পড়ুন। নিচে সমতুল্য ক্ষতি, বঞ্চনা, অপচয় বা পথ বন্ধ হিসেবে পড়ুন। সম্পদের পরিমাণ একা নয়, তা যে সাংবিধানিক ফল ঘটায় বা রোধ করে সেটিই নির্ধারক।
+
+**Table 2**
+
+| `s` | 80 বছরের জীবন মানাঙ্কন — যোগ সুবিধা / আরোপিত ক্ষতি | অবদান অক্ষ | লঙ্ঘন অক্ষ |
+| ---: | --- | --- | --- |
+| 1 | প্রায় এর কম **9 দিন** | **নগণ্য ভিত্তিগত অবদান** — মূল্যায়িত পরিসরে সাংবিধানিক ন্যূনতম পূরণের যাচাই, পরিমাপযোগ্য উন্নতি s = 2 এর নিচে. | **নগণ্য সাংবিধানিক প্রভাব** — s = 2 এর নিচে যাচাইকৃত ক্ষতি বা কার্যগত বাধা, প্রমাণিত মৌলিক ক্ষতি ছাড়া আনুষ্ঠানিক ত্রুটিসহ. |
+| 2 | প্রায় **9–47 দিন** | **ছোট ভিত্তিগত অবদান** — এই স্তরে ন্যূনতমের ওপরে নির্ভরযোগ্য সীমিত কাজ. | **ছোট সাংবিধানিক প্রভাব** — এই স্তরে যাচাইকৃত সীমিত ক্ষতি. |
+| 3 | প্রায় **47 দিন–8 মাস** | **যথেষ্ট ইতিবাচক অবদান** — এই স্তরে ভিত্তির ওপরে প্রদর্শনযোগ্য সুবিধা. | **যথেষ্ট সাংবিধানিক প্রভাব** — এই স্তরে যাচাইকৃত উল্লেখযোগ্য ক্ষতি. |
+| 4 | প্রায় **8 মাস–3.2 বছর** | **উল্লেখযোগ্য ইতিবাচক অবদান** — আরও গভীর, স্থায়ী, পুনরাবৃত্ত, দুর্বলতার প্রতি সাড়া দেওয়া বা বিস্তৃত যাচাইকৃত সুবিধা. | **উল্লেখযোগ্য সাংবিধানিক প্রভাব** — যাচাইকৃত উল্লেখযোগ্য সাংবিধানিক ক্ষতি. |
+| 5 | প্রায় **3.2–16 বছর** | **গুরুতর তত্ত্বাবধানমূলক ইতিবাচক অবদান** — টেকসই তত্ত্বাবধান, সমন্বয়, রক্ষণাবেক্ষণ, মেরামত বা তুলনীয় স্থায়ী সুবিধা. | **গুরুতর সাংবিধানিক প্রভাব** — যাচাইকৃত গুরুতর সাংবিধানিক ক্ষতি. |
+| 6 | প্রায় **16–80 বছর** | **বড় তত্ত্বাবধানমূলক ইতিবাচক অবদান** — এক LEQU-এর কাছাকাছি বড় যাচাইকৃত সুবিধা. | **বড় সাংবিধানিক প্রভাব** — এক LEQU-এর কাছাকাছি বড় যাচাইকৃত ক্ষতি. |
+| 7 | প্রায় **1–5 জীবনকাল** (**80–400 বছর**) | **স্বীকৃত চ্যাম্পিয়ন** — অন্তত এক LEQU যাচাইকৃত সংবিধানসম্মত সুবিধা. | **ভয়াবহ সাংবিধানিক প্রভাব** — অন্তত এক LEQU যাচাইকৃত সাংবিধানিক ক্ষতি. |
+| 8 | প্রায় **5–25 জীবনকাল** (**400–2,000 বছর**) | **বিশিষ্ট চ্যাম্পিয়ন** — s = 7 এর চেয়ে বস্তুত বেশি যাচাইকৃত সুবিধা. | **গভীর সাংবিধানিক প্রভাব** — s = 7 এর চেয়ে বস্তুত বেশি যাচাইকৃত ক্ষতি. |
+| 9 | অন্তত **25 জীবনকাল** (**2,000+ বছর**) | **আদর্শ চ্যাম্পিয়ন** — s = 8 এর চেয়ে বস্তুত বেশি যাচাইকৃত সুবিধা. | **বিপর্যয়কর সাংবিধানিক প্রভাব** — s = 8 এর চেয়ে বস্তুত বেশি যাচাইকৃত ক্ষতি. |
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_8_implementation.md; unreviewed. -->
+
+**Implementation interop note**
+
+এই অংশ বাস্তবায়নের আন্তঃকার্যক্ষমতা ও এ ফাইলের কার্যকর শ্রেণি সমর্থন করে, সমান্তরাল শ্রেণি তৈরি করে না।
+
+স্লট প্রদর্শনের যন্ত্রপাঠ্য ক্ষেত্র (sub_tier, sub_tier_display ও সংশ্লিষ্ট ক্ষেত্র) CH06_NINE_SLOT_STANDING_SCALE.md ও ch06_nine_slot_constants.json-এ সংজ্ঞায়িত। চার ব্যান্ডের মানচিত্র আন্তঃকার্যক্ষমতা সহায়ক, সারণি 2-এ প্রধান ব্যান্ডের কলাম যোগ করে না।
+
+LEQU_CALIBRATION_REFERENCE.md-এ রেফারেন্স পদ্ধতি ও স্লট নির্ধারণের উদাহরণ আছে, ওজনযুক্ত সংবেদনশীল সত্তা, সংরক্ষিত অবস্থার চেকপয়েন্ট ও নির্দিষ্ট মৃত্যুহার না থাকার ক্ষেত্রসহ। এগুলো §8-এর সাধারণ সীমা ও আনুপাতিক নিয়ম প্রতিস্থাপন, চলতি রেকর্ড নির্ধারণ বা কে গণ্য হবে তা স্থির করতে পারে না।
+
+গৃহীত বাস্তবায়ন LEQU অনুমান ও কীযুক্ত প্রদর্শন লেবেল প্রকাশ করতে পারে। সামঞ্জস্যপূর্ণ নথি পরিবর্তন ছাড়া এগুলো §8-এর সাধারণ সীমা ও আনুপাতিক নিয়ম বা অধ্যায় চৌদ্দের মনোনয়ন সুরক্ষা প্রতিস্থাপন করবে না।
+
+[CH06_NINE_SLOT_STANDING_SCALE.md](../../../../implementation/CH06_NINE_SLOT_STANDING_SCALE.md) · [ch06_nine_slot_constants.json](../../../../implementation/ch06_nine_slot_constants.json) · [LEQU_CALIBRATION_REFERENCE.md](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+> **Gap / review needed (§8):** Mixed English headings and units; reconcile rules, table, chart and implementation note in source order. Chart is a draft.
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_9.md; unreviewed. -->
+
+### 9. Standard Contribution Measures
+
+গৃহীত বাস্তবায়ন নির্ধারিত পরিসরে পুনরাবৃত্ত কাজের যাচাইকৃত সম্পাদনের জন্য প্রশ্ন 2-এর মানক অনুমান প্রকাশ করতে পারে, যাতে LEQU, পরিসর ও সুবিধার পথের বর্ণনা থাকে। নির্দিষ্ট অংশে আবর্জনা তোলা, জলপথ পুনরুদ্ধার, জমি পুনরুদ্ধার বা রক্ষণাবেক্ষণ পালা উদাহরণ। প্রতিবার আলাদা অনুমান ছাড়াই নিয়মিত পরিচর্যার মূল্য বোঝা যায়।
+
+প্রশ্ন 1 কাজ, পরিসর ও নামকৃত ব্যক্তি যাচাই করার পরেই মান প্রযোজ্য। এটি যাচাইয়ের বিকল্প নয়। মানক কাজের জন্য এটি নিম্নসীমা, ঊর্ধ্বসীমা নয়। উন্নত পদ্ধতি, স্থায়ী ফল, কম বাইরের বোঝা বা বিস্তৃত সুবিধা §6.2 অনুযায়ী প্রকৃত যাচাইকৃত প্রভাবে মাপা হয়। কম পরিসর বা স্থায়িত্বও লেবেলের বদলে যাচাইকৃত বিষয় অনুযায়ী মাপতে হয়।
+
+প্রকাশিত সময়সূচিতে পর্যালোচনা ও দক্ষতা বাড়লে ভিত্তি হালনাগাদ করুন। সংশোধন ভবিষ্যতে প্রযোজ্য, আগের রেকর্ড 10-B §6.4 অনুযায়ী মূল ভিত্তি রাখে, যদি তখন ভুল না থাকে। সংশোধন প্রমাণভিত্তিক, প্রকাশিত ও চ্যালেঞ্জযোগ্য হতে হবে। কোনো কাজ, সম্প্রদায় বা গোষ্ঠীর স্বীকৃতি দমন বা যাচাইকৃত দক্ষতা বৃদ্ধির চেয়ে দ্রুত মান নামানো যাবে না।
+
+মান কোনো কোটা, কাজের দায় বা অধ্যায় 11 §3.2-এর দক্ষতা বাধা তৈরি করে না। 10-B §4.2-এর নীরবতা প্রযোজ্য এবং কাজ না করলে সে কারণে রেকর্ড নেই। মান নির্ধারক দপ্তর 10-B §7.1-এর নীতি আসনে থাকে, যাচাইকারী বা স্বীকৃতি মাপা পক্ষ থেকে পৃথক।
+
+মান §8, অধ্যায় দুই বা অধ্যায় চার অধিকারসীমাকে অতিক্রম করতে পারে না। LEQU_CALIBRATION_REFERENCE.md-এর পদ্ধতি ও সময়সূচি প্রক্রিয়ার সহায়ক, চলতি রেকর্ড নির্ধারণ করে না।
+
+[10-B §6.5](../../../../subcore_10.020_standing_assessment.md#65-implementation-tools) · [10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [10-B §6.4](../../../../subcore_10.020_standing_assessment.md#64-versioning) · [10-B §4.2](../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) · [10-B §7.1](../../../../subcore_10.020_standing_assessment.md#71-separation-of-duties) · [Chapter Eleven §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Two §3.2](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) · [Chapter Two §19](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [LEQU reference](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_10.md; unreviewed. -->
+
+### 10. Measurement Illustrations
+
+উদাহরণ 8 প্রশ্ন 1-এর তথ্য থেকে প্রশ্ন 2-এর ফল পর্যন্ত নদীতীরের যৌথ পুনরুদ্ধারের যাচাইকৃত অবদান মাপে। উদাহরণ 9 গোপন পরীক্ষার ফলসহ জলাধার তত্ত্বাবধায়কের অবহেলার যাচাইকৃত লঙ্ঘন মাপে, সংযুক্ত অবদান তা পূরণ করে না। CJS-14.105-এর উদাহরণ নিয়ম যোগ করে না।
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+
+<!-- Existing draft excerpt: standing_other_locales/bn__section_11_guide_partial.md; unreviewed. -->
+
+### 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks
+
+এক তথ্য দুই প্রশ্নে বা কেবল এক অক্ষে প্রাসঙ্গিক হতে পারে। প্রশ্ন 2 ও 3-এ ব্যবহার আলাদা লিখুন, যোগ বা দুবার গণনা নয়। অবদান ও লঙ্ঘন আলাদা মাপুন, সমন্বয় নয়। §11.1 মূল সমস্যায় সাড়া দেওয়ার বিলম্ব ও প্রতিকারের বিলম্ব, এবং প্রভাবিত সংখ্যা ও দায় বা নিয়ন্ত্রণের বণ্টন আলাদা করে।
+
+**যাচাইকৃত বৈশিষ্ট্য / এই ফাইলে প্রশ্ন 2-এর উৎস / প্রশ্ন 3 সমন্বয়ের উৎস**
+
+**অবদানেও প্রাসঙ্গিক তথ্য**
+
+| যাচাইকৃত বৈশিষ্ট্য | এই ফাইলে প্রশ্ন 2-এর উৎস | প্রশ্ন 3 সমন্বয়ের উৎস |
+| --- | --- | --- |
+| **বাইরে ঠেলে দেওয়া ক্ষতি / গোপন বোঝা** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — প্রতিকার না হওয়া পর্যন্ত অনুমোদন আটকাতে বা সংকুচিত করতে পারে |
+| **ব্যবস্থা / কাঠামোগত সহায়তা** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **ব্যবস্থার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — প্রতিনিধিত্বের সুরক্ষা বা প্রতিষ্ঠানে কর্তৃত্বের লক |
+| **প্রস্থান / আটকে পড়ার ঝুঁকি বা বন্ধ** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · **প্রস্থান ও আটকে রাখার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — প্রতিনিধিত্বের সুরক্ষা বা প্রস্থানের পথ বন্ধ |
+| **প্রবেশগম্যতা / অংশগ্রহণ বাধা মেরামত** | **প্রবেশ ও অন্তর্ভুক্তি** [§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — অন্তর্ভুক্তিমূলক অভিজ্ঞতা বা সীমিত পথের বাধা |
+
+**ক্ষতি যেভাবে ঘটেছে**
+
+প্রতি সারিতে প্রশ্ন 2-এর ডিফল্ট উৎস §4.2.2। অতিরিক্ত উৎস তার পরে লেখা হয়। [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+
+| যাচাইকৃত বৈশিষ্ট্য | এই ফাইলে প্রশ্ন 2-এর উৎস | প্রশ্ন 3 সমন্বয়ের উৎস |
+| --- | --- | --- |
+| **জবাবদিহিতে বাধা** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **জবাবদিহি বাধার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [§4.4](../../../../core_12.000_violation_consequences.md#44-special-violation-rules) · [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) · [10-F §4.4](../../../../subcore_10.060_standing_integration.md#44-processing-order) — সীমিত পথের পরিসরের লক; এই তথ্য শ্রেণিতে বিশেষ লক নেই; অধ্যায় চৌদ্দের মনোনয়ন শুধু 10-F §4.4 পর্যালোচনা দিয়ে |
+| **বিচারমঞ্চের সততার ক্ষতি** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) — মঞ্চের সততার অবস্থান লকের প্রভাব |
+| **প্রতারণা / গোপন / এড়ানো** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — গোপন বা এড়ানোর বর্ধিত লক |
+| **নোটিশের পর স্থায়িত্ব / ধরন / পুনরাবৃত্তি** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — পুনরাবৃত্তি ও স্থায়িত্ব লক |
+| **সহিংসতা / জবরদস্তি / স্বাধীনতার বিপদ** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **সহিংস অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — সুরক্ষা ও নিরাপত্তা লক |
+| **নিষ্ঠুরতা** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [নিষ্ঠুরতা](../../../../subcore_03.070_band_accountability_3.md#cruelty) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [12 §3.3](../../../../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) — সুরক্ষা লক, ব্যবহৃত হলে অমর্যাদাহীন পুনরুদ্ধারমূলক প্রকাশ |
+| **দায় বা নিয়ন্ত্রণের বিস্তার** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · কর্তা-নির্দিষ্ট যোগ [10-B §6.1](../../../../subcore_10.020_standing_assessment.md#61-minimum-record-contents) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — বিস্তৃত সীমিত পথ বা প্রতিষ্ঠানের অপব্যবহার বিবেচনা |
+| **সম্মতিসূচক অংশগ্রহণ / প্রতিরোধ না করা** | ডিফল্ট মালিক [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — সীমিত পথের পরিসর ও পুনরাবৃত্তির প্রভাব |
+
+**নিজস্ব লঙ্ঘন বর্ণনাযুক্ত ক্ষতি**
+
+| যাচাইকৃত বৈশিষ্ট্য | এই ফাইলে প্রশ্ন 2-এর উৎস | প্রশ্ন 3 সমন্বয়ের উৎস |
+| --- | --- | --- |
+| **প্রবেশ ব্যর্থতা / অংশগ্রহণ বাধার ক্ষতি** | **প্রবেশগম্যতা ও অংশগ্রহণ বাধার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — নামকৃত অংশগ্রহণ ও প্রবেশ পথ বন্ধ |
+| **গোপনীয়তা / স্বমালিকানার ক্ষতি** | **গোপনীয়তা ও স্বমালিকানার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — তথ্য, প্রতিচ্ছবি, প্রকাশনা বা অভ্যন্তরীণ অবস্থার পথ বন্ধ |
+| **জীবনচক্র / অপরিবর্তনীয়তা গোপন** | **জীবনচক্র ও অপরিবর্তনীয়তার অসদাচরণ** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — মোতায়েন ও জীবনচক্র কর্তৃত্ব বন্ধ |
+
+[10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) · [10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [10-F continuation](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+#### 11.1 Similar-Looking Facts That Must Stay Separate
+
+- মূল সমস্যায় সাড়া বা তা ঊর্ধ্বে পাঠাতে বিলম্ব §4.2 অনুযায়ী প্রশ্ন 2 মাপতে সাহায্য করে। প্রতিকার শুরু বা সম্পাদনে বিলম্ব অধ্যায় 13 §5.5 অনুযায়ী পরের প্রশ্ন 3-এর তথ্য।
+- প্রভাবিত সংবেদনশীল সত্তার সংখ্যা §4.2 অনুযায়ী সুবিধা বা ক্ষতির মাত্রা মাপে। দায় বা নিয়ন্ত্রণের বণ্টন নির্দিষ্ট কর্তার দায়, তার বিস্তার ও প্রশ্ন 3-এর সম্ভাব্য সীমিত পথের সঙ্গে সম্পর্কিত।
+
+[§4.2](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) · [Chapter Thirteen §5.5](../../../../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation)
+
+> **Gap / review needed (§11):** Compact owner/effect tables; check every row and source link. Headings retain English.
+
+> **Review needed:** Check all excerpts, labels, tables, chart, links and omitted Trace against the canonical source.

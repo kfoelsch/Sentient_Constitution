@@ -1,0 +1,308 @@
+# tr working draft — Standing Measurement
+
+Unreviewed partial assembly. English source headings, labels and technical identifiers remain. Missing material is marked below. The canonical English source controls. §1, framing and full Trace remain outside this draft.
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md)
+
+### [2. Why Standing Measurement Exists](../../../../subcore_10.040_standing_measurement.md#2-why-standing-measurement-exists) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_2_plain.md; unreviewed. -->
+
+*Olgular kesinleştikten sonra ne kadar iyi ya da zararlı oldukları herkes için aynı biçimde ölçülmelidir. Bu dosya, benzer durumlara benzer ölçüler uygulanması içindir.*
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_2_explanation_grounding.md; unreviewed. -->
+
+Ortak bir ölçek olmadan aynı zarar bir yerde küçük, başka bir yerde ağır sayılabilir ve aynı yardım kimin yaptığına göre göz ardı edilebilir ya da kutlanabilir. Bu dosya doğrulanmış katkıyı ve doğrulanmış ihlali ortak bir ölçeğin ayrı eksenlerinde ölçer, tek puanda birleştirmez. Böylece ölçüm tutarlı kalır ve hissedebilir bir varlığın iyi işinin zararı mazur göstermesi veya geçmiş zararının iyi işini silmesi önlenir.
+
+**Grounded in:**
+
+- [Anayasal Dörtlü](../../../../core_00.000_preamble.md#constitutional-tetrad)
+  - [Hesap verebilirlik](../../../../subcore_03.040_apex_accountability_leg.md#accountability): help and harm are measured the same way for everyone
+  - [Gözetim](../../../../subcore_03.055_apex_oversight_leg.md#oversight): a shared scale lets anyone see whether a measure was applied fairly
+- [İki Anayasal Amaç](../../../../core_00.000_preamble.md#two-constitutional-aims)
+  - [Serpilip gelişme](../../../../core_00.000_preamble.md#flourishing): like cases get like measures, which is a basis of fair treatment
+  - [Süreklilik](../../../../core_00.000_preamble.md#continuity): a stable scale keeps measures comparable from year to year
+- [§3.2 Recognition, Reinforcement, and Aspiration](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration)
+- [§4 Safety (Harm Constraint)](../../../../core_02.000_values_principles.md#4-safety-harm-constraint)
+- [§12.1 Core Tradeoff Principles](../../../../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)
+- [§19.2 Convenient Proxies and Proxy Divergence](../../../../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence)
+- [Article XXI — Root Cause Analysis and Adaptive Response](../../../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response)
+- [Article XXVIII-A — Standing Distinction](../../../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)
+- [Article XXIX — Justice After Verified Violation](../../../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
+
+> **Gap / review needed (§2):** Trace and exact grounding labels need review.
+
+### [3. Question 2 — How Good or Bad Was It?](../../../../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_3_1.md; unreviewed. -->
+
+Soru 2, Soru 1’in doğruladığı olguları ölçer. Katkının ne kadar iyi veya ihlalin ne kadar kötü olduğunu sorar. Katkı ve İhlal Eksenleri ayrı kalır.
+
+Konumu belirlemek için etki Yaşam Süresi Eşdeğeri Birimi (LEQU) ile ölçülür. Bir LEQU, hissedebilir bir varlığın tüm yaşamı boyunca esenliğini kurtarmaya veya yok etmeye yaklaşık eşittir. Bedenleri veya dolarları saymak yerine anayasal topluluğun esenliğindeki anlamlı değişime bakılır. Aynı birim insan olsun veya olmasın her hissedebilir varlık için geçerlidir.
+
+#### 3.1 LEQU Baseline
+
+Yaşam Süresi Eşdeğeri Birimi (LEQU), benimsenen uygulama sayısal kalibrasyon gerektirdiğinde tam bir yaşama eşdeğer anayasal yarar veya kaybın kısa birimidir.
+
+- Birim fiziksel taşıyıcıdan bağımsızdır.
+- Güncel bir benimseyen, biyolojik insan bağlamlarında olağan insan ömrünü kalibrasyon örneği olarak kullanabilir, ancak bağlayıcı temel hissedebilir varlıklara ve anayasaya dayanır, bir türle sınırlı değildir.
+
+Tam yaşam eşdeğeri anayasal yarar, hissedebilir bir varlığın tam ömründeki önemsiz olmayan ve haklarla uyumlu esenliğin korunması, onarılması veya önünün açılmasıyla karşılaştırılabilir doğrulanmış yarardır. Eşdeğer kayıp, bu yararın yok edilmesi, haksız tüketilmesi veya engellenmesiyle karşılaştırılabilir doğrulanmış zarar, israf, yıkım, seçeneklerin kapatılması, yoksunluk veya riskin gerçekleşmesidir.
+
+### [3.2 Limits on Using LEQU](../../../../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_3_2_limits_partial.md; unreviewed. -->
+
+LEQU kullanıldığında bu sınırlar geçerlidir. Bu bir net puan kuralı değildir. Katkılar ihlalleri veya tersi yönde ihlaller katkıları sıfırlayamaz; her eksen bağımsızdır. Zorunlu insan yaşamı ölçüsü değildir, her bilinçli varlığa uygulanır. İddialar, giriş etiketleri, yönlendirme kararları, itibar, hoş görülmeyen statü veya ahlaki hoşnutsuzluk, 10-B §4.5 uyarınca doğrulanmış girdiler ve §8 kalibrasyonu olmadan yarar ya da şiddet sağlamaz.
+
+[Subcore 10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§3.2):** Other locales lack the remaining rights-trade limits and public-health exception; list structure needs review.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_3_3.md; unreviewed. -->
+
+Bu bölüm yalnızca Soru 2 ölçümünü kapsar. Soru 1’de doğrulanan olgulardan katkının ne kadar iyi veya ihlalin ne kadar kötü olduğunu sorar. 10-B bölüm 4’te doğrulanıp bölüm 6’da kaydedilen olguları bölüm 4 boyutlarıyla ölçer. Yardım ve zarar türlerini 5.1 ve 5.2 kataloglarından adlandırır. Her ad ölçüme ne kadar katkı yaptığını gösterir. Soru 3, yarar ve zarar yollarında 10-F bölüm 5’ten başlayarak sonrasını belirler.
+
+[Benefit side](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
+
+[Harm side](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
+
+[Subcore 10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)
+
+### [3.4 Sentience-Status Bridge](../../../../subcore_10.040_standing_measurement.md#34-sentience-status-bridge) (English source heading)
+
+> **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
+
+### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+
+### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
+
+> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+
+### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
+
+> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_7_opening.md; unreviewed. -->
+
+### 7. Constitutional Inputs to Axis Assignment
+
+<details>
+<summary>Trace</summary>
+
+- [Subcore 10-C §5](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables)
+- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)
+
+</details>
+
+*Düzey seçmeden önce ölçülen temeli, yararı, görevi, zararı veya ihlali belirleyen anayasal kaynakları saptayın. Aşağıdaki bağlantılarla kaynakları kendi asıl metinlerinde uygulayın. Bu adım yeni bir puan veya ikame tanım değildir.*
+
+§8 uyarınca düzey atamadan önce Statü Kaydı uygulanabilir temeli, görevi, kısıtı veya korunan menfaati, doğrulanmış yararı, olumsuz sonucu, zararı veya ihlali belirleyen hükümleri, büyüklüğü veya davranışın niteliğini maddi olarak etkileyen tanımları, ilkeleri ve Hak Tabanı Maddelerini, her kaynağın neden uygulandığını ve eksen atamasını nasıl etkilediğini belirtmelidir.
+
+Aşağıdaki tablolar kapsamlı değildir. Doğrulanmış olguların gündeme getirdiği her ek tanım, ilke veya Madde uygulanır ve kayıtta belirtilmelidir. Bağlantılı asıl metin belirleyicidir. Tablolar onu tekrarlamaz veya daraltmaz.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__sections_7_1_7_3_limits.md; unreviewed. -->
+
+#### 7.1 Definition Inputs
+
+Belirlenecek tanımlar ve her birinin Katkı ve İhlal Eksenlerindeki rolü [Subcore 10-C §5.1](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#51-definition-inputs) tablosunda yer alır.
+
+#### 7.2 Principle Inputs
+
+Belirlenecek ilkeler ve her birinin eksen atamasındaki rolü [Subcore 10-C §5.2](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#52-principle-inputs) tablosunda yer alır.
+
+#### 7.3 Rights-Floor and Article Inputs
+
+Dördüncü Bölümün Hak Tabanı bütünüyle uygulanır. Tabloda yer almasa da doğrulanmış olgularla maddi olarak ilgili her Madde buna dahildir. Eksen atamasıyla en sık ilgili Maddeler ve rolleri veya sınırları [Subcore 10-C §5.3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#53-rights-floor-and-article-inputs) içinde yer alır.
+
+**Application limits**
+
+Bu adım yalnızca doğru kaynakları gösterir. Soru 1’i yeniden açmayın veya doğrulanmamış olguları eklemeyin.
+
+- Yeni ölçü veya puan eklemeyin, bir olguyu farklı kaynaklarla iki kez saymayın, eksenleri birleştirmeyin veya tüm kaynakları her kayda uygulamayın.
+- Katkı ve ihlal ayrı ölçülmeye devam eder. XXIX. Maddenin sonuçları Soru 2 dışındadır. On Dördüncü Bölümün belirleme incelemesi buradaki etki slotundan ayrı kalır.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_8_rules_partial.md; unreviewed. -->
+
+### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes
+
+**Reader guidance (non-operative)**
+
+Ölçek s = 7 = bir LEQU temelinden beş kat ilerler. Her iki eksende 2–9 düzeyleri için s asgarisi 5^(s−7) LEQU, düzey 1 ise sıfırdan başlar. Kabul edilmiş uygulama sayısal eşikleri ve kalibrasyon örneklerini yayımlayabilir. Düzey 1, Katkı Ekseninde doğrulanmış anayasal temeli ve İhlal Ekseninde ilk pozitif eşiğin altındaki doğrulanmış kaybı içerir. Katkı veya ihlal yokluğu tek başına s = 1 kaydı değildir.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_8_chart.md; unreviewed. -->
+
+```mermaid
+flowchart TB
+    subgraph PRE["Tablo 2'yi yalnız üçü tamamlandıktan sonra kullanın"]
+        direction LR
+        P1["Soru 1: olanı doğrula"]
+        P2["§3–§5, §6.2 Soru 2: doğrulanmış yarar veya kaybı ölç"]
+        P3["§7 Anayasal kaynaklar: gerekenleri belirle"]
+        P1 ~~~ P2 ~~~ P3
+    end
+    Dm["Boyutlar: derinlik, duyarlı varlık kapsamı, kırılganlık,<br/>süre, kalıcılık veya geri döndürülemezlik, erişim ve<br/>anayasal önem"]
+    K["Doğrulanmış sonuçları boyutlarla tam değerlendirin.<br/>Bedensel yaralanma, psikolojik travma, zorlama,<br/>özgürlükten yoksunluk veya tehlike, birikimli zarar ve<br/>diğer tanınan yarar veya kayıp"]
+    E["Orantılılıkla bütünleşik LEQU etkisini tahmin edin.<br/>Boyutlar tahmini biçimlendirir, bağımsız düzey bonusu<br/>değildir"]
+    A["Tablo 2 ile bütünleşik tahminden tek düzey atayın. Her<br/>önemli boyutun etkisini ve atlananların neden belirleyici<br/>olmadığını açıklayın"]
+    M["Her atama izlenebilir, denetlenebilir, itiraza açık olmalı<br/>ve Hak Tabanını karşılamalı. Katkı yükü dışsallaştırmamalı<br/>ve Anayasayla uyumlu olmalı"]
+    D["Davranış niteliğini ayrı izlenebilir tanımlayıcılarla<br/>kaydedin. Atıf, inceleme yoğunluğu, koruma, giderim veya<br/>Bölüm On Üç belirlemesini yönetebilirler"]
+    G["Yalnız görev, ihmal, niyet, gizleme, tekrar, ağırlaştırma,<br/>zorlama, şiddet, özgürlük tehlikesi, düzeltilebilirlik<br/>veya tercih edilen sonuç nedeniyle düzeyi değiştirmeyin.<br/>Büyüklükten nitelik çıkarmayın veya doğrulanmış büyüklüğün<br/>yerine koymayın"]
+    Q{"Doğrulanmış sonuçlar bütünleşik LEQU etkisini değiştiriyor<br/>mu?"}
+    Y(["Düzey yalnız tahmin değiştiği ölçüde değişir"])
+    N(["Davranış niteliği düzeyi değiştirmez"])
+    PRE --> Dm
+    PRE --> K
+    Dm --> E
+    K --> E
+    E --> A --> M
+    M --> D
+    M --> G
+    D --> Q
+    G --> Q
+    Q -->|Evet| Y
+    Q -->|Hayır| N
+    style PRE fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Dm fill:#1e293b,stroke:#64748b,color:#ffffff
+    style K fill:#1e293b,stroke:#64748b,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
+```
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_8_rules_partial (rules).md; unreviewed. -->
+
+**Assignment rule**
+
+Soru 1 olayı doğruladıktan, Soru 2 §§3–5 ve 6.2 ile doğrulanmış yarar veya kaybı ölçtükten ve §7 kaynakları belirlendikten sonra Tablo 2’yi kullanın. Bütünleşik LEQU tahmininden tek düzey atayın. Her önemli boyutun etkisini ve dışarıda kalanların neden belirleyici olmadığını açıklayın.
+
+Her atama izlenebilir, denetlenebilir, itiraza açık olmalı ve geçerli Hak Tabanına uymalıdır. Katkı ayrıca yükü başkalarına aktarmamalı ve Anayasayla uyumlu olmalıdır.
+
+**Proportionality and conduct character**
+
+Derinlik, duyarlı varlıkların kapsamı, kırılganlık, süre, kalıcılık veya geri döndürülemezlik, erişim ve anayasal önem için orantılılığı uygulayın. Boyutlar tahmini biçimlendirir, bağımsız ek puan değildir. Fiziksel yaralanma, psikolojik travma, zorlama, özgürlükten yoksunluk veya tehlike, birikimli zarar ve anayasal olarak tanınan diğer yarar veya kayıp dahil doğrulanmış sonuçları tam değerlendirin. Davranış niteliğini ayrı izlenebilir betimleyicilere kaydedin, düzeyi değiştirmeyin. Nitelik büyüklükten çıkarılmamalı ve doğrulanmış büyüklüğün yerine geçirilmemelidir.
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§8 and Table 2](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_8_table_labels.md; unreviewed. -->
+
+**Human-readable anchor**
+
+80 yıllık insan ömrü kalibrasyon örneğiyle orta sütunu yukarı doğru tam ömür eşdeğeri yarar, kullanılabilir zaman veya haklarla uyumlu kaynak ve kapasite eklenmesi olarak okuyun. Aşağı doğru eşdeğer kayıp, yoksunluk, israf veya engel olarak okuyun. Kaynak miktarı tek başına değil, ürettiği veya önlediği anayasal sonuç belirleyicidir.
+
+**Table 2**
+
+| `s` | 80 yıllık insan kalibrasyonu — eklenen yarar / yüklenen kayıp | Katkı Ekseni | İhlal Ekseni |
+| ---: | --- | --- | --- |
+| 1 | yaklaşık altında **9 gün** | **Küçük Temel Katkı** — Değerlendirilen kapsamda anayasal tabanın doğrulanmış karşılanması, ölçülebilir artış s = 2 altında. | **Küçük Anayasal Etki** — s = 2 altında doğrulanmış kayıp veya işleyiş bozukluğu, kanıtlanmış esaslı zarar olmaksızın biçimsel kusur dahil. |
+| 2 | yaklaşık **9–47 gün** | **Az Temel Katkı** — Bu düzeyde asgari tabanın üzerinde güvenilir ve sınırlı performans. | **Az Anayasal Etki** — Bu düzeyde doğrulanmış sınırlı kayıp. |
+| 3 | yaklaşık **47 gün–8 ay** | **Kayda Değer Olumlu Katkı** — Bu düzeyde temel ötesinde gösterilebilir yarar. | **Kayda Değer Anayasal Etki** — Bu düzeyde doğrulanmış kayda değer kayıp. |
+| 4 | yaklaşık **8 ay–3.2 yıl** | **Önemli Olumlu Katkı** — Daha derin, kalıcı, tekrarlanan, kırılganlığa yanıt veren veya daha geniş doğrulanmış yarar. | **Önemli Anayasal Etki** — Doğrulanmış önemli anayasal kayıp. |
+| 5 | yaklaşık **3.2–16 yıl** | **Ciddi Bakım-Olumlu Katkı** — Kalıcı gözetim, koordinasyon, bakım, onarım veya benzer sürekli yarar. | **Ciddi Anayasal Etki** — Doğrulanmış ciddi anayasal kayıp. |
+| 6 | yaklaşık **16–80 yıl** | **Büyük Bakım-Olumlu Katkı** — Bir LEQU'ya yaklaşan büyük doğrulanmış yarar. | **Büyük Anayasal Etki** — Bir LEQU'ya yaklaşan büyük doğrulanmış kayıp. |
+| 7 | yaklaşık **1–5 ömür** (**80–400 yıl**) | **Tanınan Şampiyon** — En az bir LEQU doğrulanmış anayasal uyumlu yarar. | **Ağır Anayasal Etki** — En az bir LEQU doğrulanmış anayasal kayıp. |
+| 8 | yaklaşık **5–25 ömür** (**400–2,000 yıl**) | **Seçkin Şampiyon** — s = 7'yi maddi olarak aşan doğrulanmış yarar. | **Çok Ağır Anayasal Etki** — s = 7'yi maddi olarak aşan doğrulanmış kayıp. |
+| 9 | en az **25 ömür** (**2,000+ yıl**) | **Örnek Şampiyon** — s = 8'i maddi olarak aşan doğrulanmış yarar. | **Felaket Düzeyinde Anayasal Etki** — s = 8'i maddi olarak aşan doğrulanmış kayıp. |
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_8_implementation.md; unreviewed. -->
+
+**Implementation interop note**
+
+Bu bileşen uygulama birlikte işlerliğini ve dosyanın işleyen kategorilerini destekler, paralel kategori sistemi oluşturmaz.
+
+Düzey gösterimi için makinece okunabilir alanlar (sub_tier, sub_tier_display ve ilgili alanlar) CH06_NINE_SLOT_STANDING_SCALE.md ve ch06_nine_slot_constants.json içinde tanımlıdır. Dört bant haritası birlikte işlerlik yardımcısıdır, Tablo 2'ye birincil bant sütunu eklemez.
+
+LEQU_CALIBRATION_REFERENCE.md ağırlıklı duyarlı varlıklar, kayıtlı durum kontrol noktaları ve sabit ölüm oranı olmayan durumlar dahil referans yöntem ve düzey örnekleri içerir. Bunlar §8'in ortak eşik ve orantılı atama kuralının yerini alamaz, canlı kayıt atayamaz veya kimin sayılacağını belirleyemez.
+
+Kabul edilmiş uygulama LEQU tahminleri ve anahtarlı gösterim etiketleri yayımlayabilir. Uygun belge değişikliği dışında §8 ortak eşikleri ve kuralı ya da On Dördüncü Bölüm belirleme güvencelerinin yerini alamazlar.
+
+[CH06_NINE_SLOT_STANDING_SCALE.md](../../../../implementation/CH06_NINE_SLOT_STANDING_SCALE.md) · [ch06_nine_slot_constants.json](../../../../implementation/ch06_nine_slot_constants.json) · [LEQU_CALIBRATION_REFERENCE.md](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+> **Gap / review needed (§8):** Mixed English headings and units; reconcile rules, table, chart and implementation note in source order. Chart is a draft.
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_9.md; unreviewed. -->
+
+### 9. Standard Contribution Measures
+
+Kabul edilmiş uygulama, belirli kapsamda doğrulanmış tekrarlanan görev için LEQU, kapsam ve yarar yolu tanımlayıcılarını içeren Soru 2 varsayılan ölçülerini yayımlayabilir. Belirli bir kesimde çöp toplama, su yolu veya arazi onarımı ve bakım turu örnektir. Böylece rutin bakım her seferinde ayrı tahmin olmadan görünür olur.
+
+Ölçüyü ancak Soru 1 görevi, kapsamı ve adı geçen özneyi doğrulayınca uygulayın. Doğrulamanın yerini almaz. Standart performans için tabandır, tavan değildir. Daha iyi yöntem, kalıcı sonuç, az dış yük veya geniş yarar §6.2 ile gerçek doğrulanmış etkiye göre ölçülür. Eksik kapsam veya kalıcılık da etikete göre değil doğrulanana göre ölçülür.
+
+Yayımlanan takvimde gözden geçirin, verim arttıkça temeli yenileyin. Değişiklik ileriye işler, açık kayıtlar 10-B §6.4 uyarınca kaydedildiğinde yanlış değilse temelini korur. Değişiklik kanıta dayanmalı, yayımlanmalı ve itiraza açık olmalı. İş sınıfı, topluluk veya grubun tanınmasını bastıramaz, standardı doğrulanmış verim artışından hızlı düşüremez.
+
+Standart kota, görev yükümlülüğü veya Bölüm On Bir §3.2 yeterlik engeli yaratmaz. 10-B §4.2 varsayılan sessizliği geçerlidir, işi yapmayanın bu yüzden kaydı olmaz. Standardı belirleyen veya değiştiren ofis 10-B §7.1 politika görevindedir, doğrulayıcıdan ve tanınması ölçülen taraftan ayrıdır.
+
+Standartlar §8, Bölüm İki veya Bölüm Dört Hak Tabanını geçersiz kılamaz. LEQU_CALIBRATION_REFERENCE.md yöntemi ve takvimi süreci destekler, canlı kayda atama yapmaz.
+
+[10-B §6.5](../../../../subcore_10.020_standing_assessment.md#65-implementation-tools) · [10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [10-B §6.4](../../../../subcore_10.020_standing_assessment.md#64-versioning) · [10-B §4.2](../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) · [10-B §7.1](../../../../subcore_10.020_standing_assessment.md#71-separation-of-duties) · [Chapter Eleven §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Two §3.2](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) · [Chapter Two §19](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [LEQU reference](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_10.md; unreviewed. -->
+
+### 10. Measurement Illustrations
+
+Örnek 8 kıyı ortak onarımının doğrulanmış katkısını Soru 1 olgularından Soru 2 sonuçlarına kadar ölçer. Örnek 9 gizlenen test sonuçlarıyla havza sorumlusunun doğrulanmış ihlalini ölçer, bağlantılı katkı bunu dengelemez. CJS-14.105 örnekleri kural eklemez.
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+
+<!-- Existing draft excerpt: standing_other_locales/tr__section_11_guide_partial.md; unreviewed. -->
+
+### 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks
+
+Bir olgu iki soruya veya yalnız bir eksene ilişkin olabilir. Soru 2 ve 3 kullanımlarını ayrı kaydedin, toplamayın veya iki kez saymayın. Katkı ve ihlal ayrı ölçülür ve birbirini dengelemez. §11.1 ilk yanıt gecikmesini giderim gecikmesinden, etkilenen sayısını sorumluluk veya kontrol dağılımından ayırır.
+
+**Doğrulanmış özellik / Dosyada Soru 2 kaynağı / Soru 3 bütünleştirme kaynağı**
+
+**Katkıyı da etkileyen olgular**
+
+| Doğrulanmış özellik | Dosyada Soru 2 kaynağı | Soru 3 bütünleştirme kaynağı |
+| --- | --- | --- |
+| **Dışsallaştırılan zarar / gizli yük** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — Giderilene kadar izni engelleyebilir veya daraltabilir |
+| **Sistemsel / yapısal olanak sağlama** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **Sistem Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Yetki devri güvenceleri veya kurum yetki kilitleri |
+| **Çıkış / kilitlenme riski veya engel** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · **Çıkış ve Kilitleme Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Yetki devri güvenceleri veya çıkış yolu engelleri |
+| **Erişilebilirlik / katılım engeli onarımı** | **Erişim ve Kapsayıcılık** [§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — Kapsayıcı deneyim veya sınırlı yol engeli |
+
+**Zararın oluşma biçimi**
+
+Her satırda Soru 2 varsayılan kaynağı §4.2.2'dir. Ek kaynak bundan sonra belirtilir. [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+
+| Doğrulanmış özellik | Dosyada Soru 2 kaynağı | Soru 3 bütünleştirme kaynağı |
+| --- | --- | --- |
+| **Hesap verebilirliği engelleme** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **Hesap Verebilirliği Engelleme Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [§4.4](../../../../core_12.000_violation_consequences.md#44-special-violation-rules) · [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) · [10-F §4.4](../../../../subcore_10.060_standing_integration.md#44-processing-order) — Sınırlı yol kapsam kilitleri, bu olgu ailesine özel kilit yok; Bölüm On Dört belirlemesi yalnız 10-F §4.4 inceleme kapısından |
+| **Forum bütünlüğüne zarar** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) — Forum bütünlüğü statü kilidi etkileri |
+| **Aldatma / gizleme / kaçınma** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Gizleme veya kaçınma ağırlaştırılmış kilidi |
+| **Bildirim sonrası sürme / örüntü / tekrar** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Tekrar ve süreklilik kilidi |
+| **Şiddet / zorlama / özgürlüğe tehlike** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **Şiddet Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Koruma ve güvence kilitleri |
+| **Zalimlik** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [Zalimlik](../../../../subcore_03.070_band_accountability_3.md#cruelty) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [12 §3.3](../../../../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) — Koruma kilitleri ve kullanılırsa aşağılamayan onarıcı ifade |
+| **Sorumluluk veya kontrolün dağılması** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · aktöre özgü bağ [10-B §6.1](../../../../subcore_10.020_standing_assessment.md#61-minimum-record-contents) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Daha geniş sınırlı yol veya kurumun kötüye kullanımını değerlendirme |
+| **Boyun eğen katılım / karşı koymama** | varsayılan sahip [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Sınırlı yol kapsamı ve tekrar etkileri |
+
+**Kendi ihlal tanımlayıcısı olan zararlar**
+
+| Doğrulanmış özellik | Dosyada Soru 2 kaynağı | Soru 3 bütünleştirme kaynağı |
+| --- | --- | --- |
+| **Erişim reddi / katılım engeli zararı** | **Erişilebilirlik ve Katılım Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Adlandırılmış katılım ve erişim yollarının engeli |
+| **Mahremiyet / öz sahiplik zararı** | **Mahremiyet ve Öz Sahiplik Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Veri, görüntü, yayın veya iç durum yollarının engeli |
+| **Yaşam döngüsü / geri döndürülemezlik gizleme** | **Yaşam Döngüsü ve Geri Döndürülemezlik Kusuru** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — Dağıtım ve yaşam döngüsü yetkisi engeli |
+
+[10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) · [10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [10-F continuation](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+#### 11.1 Similar-Looking Facts That Must Stay Separate
+
+- Asıl soruna yanıt veya üst mercie iletme gecikmesi §4.2 altında Soru 2 ölçümüne yardım eder. Giderimi başlatma veya uygulama gecikmesi Bölüm On Üç §5.5 altında sonraki Soru 3 olgusudur.
+- Etkilenen duyarlı varlıkların sayısı §4.2 altında yarar veya zarar büyüklüğünü ölçer. Sorumluluk veya kontrolün dağılımı aktöre özgü sorumluluk, yayılma ve Soru 3 sınırlı yol kapsamıyla ilgilidir.
+
+[§4.2](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) · [Chapter Thirteen §5.5](../../../../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation)
+
+> **Gap / review needed (§11):** Compact owner/effect tables; check every row and source link. Headings retain English.
+
+> **Review needed:** Check all excerpts, labels, tables, chart, links and omitted Trace against the canonical source.

@@ -1,0 +1,920 @@
+{
+  "id": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/id__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN canonical-source fallback. No complete staged Indonesian section.",
+      "§2: unreviewed candidate; English terms and text may remain.",
+      "§3: unreviewed candidate; English terms and text may remain.",
+      "§4: unreviewed candidate; English terms and text may remain.",
+      "§5: unreviewed candidate; English terms and text may remain.",
+      "§6: unreviewed candidate; English terms and text may remain.",
+      "§7: unreviewed candidate; English terms and text may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/id__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/id__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/id__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/id__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/id__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/id__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "ja": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ja__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: unreviewed candidate; English text and terms may remain.",
+      "§3: unreviewed candidate; English text and terms may remain.",
+      "§4: unreviewed candidate; English text and terms may remain.",
+      "§5: unreviewed candidate; English text and terms may remain.",
+      "§6: unreviewed candidate; English text and terms may remain.",
+      "§7: unreviewed candidate; English text and terms may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/ja__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/ja__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ja__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ja__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/ja__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "ko": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ko__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: unreviewed candidate; English text and terms may remain.",
+      "§3: unreviewed candidate; English text and terms may remain.",
+      "§4: unreviewed candidate; English text and terms may remain.",
+      "§5: unreviewed candidate; English text and terms may remain.",
+      "§6: unreviewed candidate; English text and terms may remain.",
+      "§7: unreviewed candidate; English text and terms may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/ko__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/ko__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ko__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ko__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/ko__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "mr": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/mr__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: unreviewed candidate; English text and terms may remain.",
+      "§3: unreviewed candidate; English text and terms may remain.",
+      "§4: unreviewed candidate; English text and terms may remain.",
+      "§5: unreviewed candidate; English text and terms may remain.",
+      "§6: unreviewed candidate; English text and terms may remain.",
+      "§7: unreviewed candidate; English text and terms may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/mr__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/mr__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/mr__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/mr__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/mr__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "pt": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/pt__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: unreviewed candidate; English text and terms may remain.",
+      "§3: unreviewed candidate; English text and terms may remain.",
+      "§4: unreviewed candidate; English text and terms may remain.",
+      "§5: unreviewed candidate; English text and terms may remain.",
+      "§6: unreviewed candidate; English text and terms may remain.",
+      "§7: unreviewed candidate; English text and terms may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/pt__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/pt__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/pt__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/pt__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/pt__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "ru": {
+    "group": "B",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ru__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: unreviewed candidate; English text and terms may remain.",
+      "§3: unreviewed candidate; English text and terms may remain.",
+      "§4: unreviewed candidate; English text and terms may remain.",
+      "§5: unreviewed candidate; English text and terms may remain.",
+      "§6: unreviewed candidate; English text and terms may remain.",
+      "§7: unreviewed candidate; English text and terms may remain."
+    ],
+    "candidate_inputs": {
+      "1": [
+        "project/translation_drafts/2026-12-15/home_continuation/ru__sections_1_3.md"
+      ],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+        "project/translation_drafts/2026-12-15/home_integration/ru__article_references.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__compass_tables.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ru__measurement_family.md",
+        "project/translation_drafts/2026-12-15/home_continuation/ru__sections_1_3.md",
+        "project/translation_drafts/2026-12-15/home_integration/ru__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
+      ]
+    },
+    "gaps": {
+      "1": "Check opening widgets, links and scope against current source.",
+      "2": "Check historical wording and mixed Article titles.",
+      "3": "Check staged prose, full list structure and linked titles.",
+      "4": "Check joint-scope wording and link labels.",
+      "5": "Check all three guarantee statements and terminology.",
+      "6": "Tables and many directory labels remain English or historical candidates.",
+      "7": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+    }
+  },
+  "ar": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ar__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "bn": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/bn__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "es": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/es__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/es__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/es__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_binding_plain.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate. Spanish §7.1 plain line remains open."
+    }
+  },
+  "fa": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/fa__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "fr": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/fr__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "hi": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/hi__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "ta": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ta__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "te": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/te__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/te__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/te__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "th": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/th__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/th__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/th__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "tr": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/tr__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "ur": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/ur__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "vi": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/vi__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  },
+  "zh": {
+    "group": "other",
+    "draft": "project/translation_drafts/2026-12-15/home_assembly/zh__definitions_home_working.md",
+    "section_notes": [
+      "§1: EN source fallback; no complete staged section.",
+      "§2: EN source scaffold with selected unreviewed candidates and labels.",
+      "§3: EN source scaffold with selected unreviewed candidates and labels.",
+      "§4: EN source scaffold with selected unreviewed candidates and labels.",
+      "§5: EN source scaffold with selected unreviewed candidates and labels.",
+      "§6: EN source scaffold with selected unreviewed candidates and labels.",
+      "§7: EN source scaffold with selected unreviewed candidates and labels."
+    ],
+    "candidate_inputs": {
+      "1": [],
+      "2": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_2_local_labels.md"
+      ],
+      "3": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__canonical_home_and_opening.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__invocation_and_cluster_rules.md"
+      ],
+      "4": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__invocation_and_cluster_rules.md"
+      ],
+      "5": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_5_proof.md"
+      ],
+      "6": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_6_compass_prose.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__directory.md"
+      ],
+      "7": [
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_plain_new.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_example_details.md",
+        "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_no_bypass_condition.md"
+      ]
+    },
+    "gaps": {
+      "1": "No dedicated current §1 draft identified in this input group.",
+      "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
+      "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
+      "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
+      "5": "Check full source framing, titles and links.",
+      "6": "No localized compass tables identified; many directory labels remain English.",
+      "7": "Most formal fields, Trace and links remain missing; plain lines are separate."
+    }
+  }
+}

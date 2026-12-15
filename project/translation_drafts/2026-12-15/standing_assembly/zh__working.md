@@ -1,0 +1,308 @@
+# zh working draft — Standing Measurement
+
+Unreviewed partial assembly. English source headings, labels and technical identifiers remain. Missing material is marked below. The canonical English source controls. §1, framing and full Trace remain outside this draft.
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md)
+
+### [2. Why Standing Measurement Exists](../../../../subcore_10.040_standing_measurement.md#2-why-standing-measurement-exists) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_2_plain.md; unreviewed. -->
+
+*事实确定后，应以同样的方式衡量其好坏或危害程度。本文件旨在让相似的情况得到相似的衡量。*
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_2_explanation_grounding.md; unreviewed. -->
+
+如果没有共同尺度，同样的伤害可能在一处被称为轻微，在另一处被称为严重，同样的帮助也可能因提供者不同而被忽视或赞扬。本文件在共同尺度的独立轴上衡量经核实的贡献和违规行为，绝不合并为单一分数。这保持衡量的一致性，防止用有感知能力者的善行来开脱伤害，或用其过去的伤害抹去善行。
+
+**Grounded in:**
+
+- [宪法四元体系](../../../../core_00.000_preamble.md#constitutional-tetrad)
+  - [问责](../../../../subcore_03.040_apex_accountability_leg.md#accountability): help and harm are measured the same way for everyone
+  - [监督](../../../../subcore_03.055_apex_oversight_leg.md#oversight): a shared scale lets anyone see whether a measure was applied fairly
+- [两项宪法目标](../../../../core_00.000_preamble.md#two-constitutional-aims)
+  - [繁荣](../../../../core_00.000_preamble.md#flourishing): like cases get like measures, which is a basis of fair treatment
+  - [延续性](../../../../core_00.000_preamble.md#continuity): a stable scale keeps measures comparable from year to year
+- [§3.2 Recognition, Reinforcement, and Aspiration](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration)
+- [§4 Safety (Harm Constraint)](../../../../core_02.000_values_principles.md#4-safety-harm-constraint)
+- [§12.1 Core Tradeoff Principles](../../../../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)
+- [§19.2 Convenient Proxies and Proxy Divergence](../../../../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence)
+- [Article XXI — Root Cause Analysis and Adaptive Response](../../../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response)
+- [Article XXVIII-A — Standing Distinction](../../../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)
+- [Article XXIX — Justice After Verified Violation](../../../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
+
+> **Gap / review needed (§2):** Trace and exact grounding labels need review.
+
+### [3. Question 2 — How Good or Bad Was It?](../../../../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_3_1.md; unreviewed. -->
+
+问题2衡量问题1已核实的事实，询问贡献有多好或违规有多严重。贡献轴与违规轴保持分离。
+
+为确定位置，本文件以寿命等值单位（LEQU）衡量影响。一个LEQU约等于拯救或毁灭一个有感知能力者的整个生命历程的福祉。衡量关注行动是否切实改变宪制共同体的福祉，不是清点身体或美元。同一单位适用于所有有感知能力者，无论人类与否。
+
+#### 3.1 LEQU Baseline
+
+当采纳的实施方案需要数值校准时，寿命等值单位（LEQU）是完整寿命等值宪制利益或损失的简写单位。
+
+- 该单位不依赖物质载体。
+- 当前采纳者可在生物人类情境中以普通人类寿命作为校准示例，但具有约束力的基准面向有感知能力者和宪制，不限于任何物种。
+
+完整寿命等值宪制利益是经核实的利益，相当于保存、恢复或释放一个有感知能力者完整寿命中非微不足道且符合权利的福祉。相应损失是经核实的伤害、浪费、毁灭、封闭机会、剥夺或风险实现，相当于毁灭、不当耗用或阻止该利益。
+
+### [3.2 Limits on Using LEQU](../../../../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_3_2_limits_partial.md; unreviewed. -->
+
+每次使用LEQU均须遵守这些限制。它不采用净分规则，贡献不能抵消违规，反之亦然，各轴独立。它不强制采用人类寿命尺度，适用于一切有意识者。未经10-B第4.5节核实的输入和第8节校准，指控、受理标签、路由决定、名誉、不受偏好的身份或道德厌恶均不能提供贡献利益或违规严重程度。
+
+[Subcore 10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§3.2):** Other locales lack the remaining rights-trade limits and public-health exception; list structure needs review.
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_3_3.md; unreviewed. -->
+
+本部分仅涵盖问题2的衡量。它从问题1核实的事实出发，询问贡献有多好或违规有多严重。使用10-B第4节核实、在第6节记录的事实，按第4节的维度衡量。随后按5.1和5.2目录为各类帮助和伤害命名。每个名称也表明该类帮助或伤害对衡量的贡献。问题3从10-F第5节开始，分别沿利益和伤害路径决定后续事项。
+
+[Benefit side](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
+
+[Harm side](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
+
+[Subcore 10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)
+
+### [3.4 Sentience-Status Bridge](../../../../subcore_10.040_standing_measurement.md#34-sentience-status-bridge) (English source heading)
+
+> **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
+
+### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+
+### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
+
+> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+
+### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
+
+> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_7_opening.md; unreviewed. -->
+
+### 7. Constitutional Inputs to Axis Assignment
+
+<details>
+<summary>Trace</summary>
+
+- [Subcore 10-C §5](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables)
+- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)
+
+</details>
+
+*选择档位前，应识别规定所衡量基准、利益、义务、伤害或违反的宪制来源。通过下列链接在其正式文本中适用这些来源。此步骤不构成另一项评分或替代定义。*
+
+依据§8分配档位前，地位记录必须识别适用的基准、义务、约束或受保护利益；确立经核实的利益、不利结果、伤害或违反的条文；实质影响幅度或行为性质的定义、原则和权利底线条款；以及每一来源为何适用及如何影响轴的分配。
+
+下列表格并非穷尽。经核实事实所涉及的每项其他定义、原则或条款仍然适用，并须在记录中识别。所链接的正式文本具有决定作用，表格不复述或缩小其范围。
+
+<!-- Existing draft excerpt: standing_other_locales/zh__sections_7_1_7_3_limits.md; unreviewed. -->
+
+#### 7.1 Definition Inputs
+
+应识别的定义及其在贡献轴和违反轴上的作用列于 [Subcore 10-C §5.1](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#51-definition-inputs) 的表中。
+
+#### 7.2 Principle Inputs
+
+应识别的原则及其在轴分配中的作用列于 [Subcore 10-C §5.2](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#52-principle-inputs) 的表中。
+
+#### 7.3 Rights-Floor and Article Inputs
+
+第四章的权利底线完整适用，包括已核实事实实质涉及的每一条，即使表中未列出。最常影响轴分配的条款及其作用或边界列于 [Subcore 10-C §5.3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#53-rights-floor-and-article-inputs)。
+
+**Application limits**
+
+此步骤仅指向正确来源。不得重新开启问题1或纳入未经核实的事实。
+
+- 不得增加新的衡量指标或分数，不得通过不同来源重复计算同一事实，不得合并两轴或将所有来源应用于每份记录。
+- 贡献与违反仍须分别衡量。第二十九条的后果不属于问题2。第十四章的指定审查与此处的影响档位保持分离。
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_8_rules_partial.md; unreviewed. -->
+
+### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes
+
+**Reader guidance (non-operative)**
+
+尺度以 s = 7 = 一 LEQU 为锚点，按五倍递进。两轴的第2至9档最小值均为 5^(s−7) LEQU，第1档从零开始。经采纳的实施方案可公布数值阈值和校准示例。第1档包括贡献轴上经核实的宪制基准，以及违反轴上低于首个正阈值的经核实损失。没有贡献或违反本身不构成 s = 1 记录。
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_8_chart.md; unreviewed. -->
+
+```mermaid
+flowchart TB
+    subgraph PRE["仅在三项都完成后使用表2"]
+        direction LR
+        P1["问题1：确认发生事项"]
+        P2["§3–§5、§6.2 问题2：衡量经核实的利益或损失"]
+        P3["§7 宪制来源：识别所需来源"]
+        P1 ~~~ P2 ~~~ P3
+    end
+    Dm["尺度维度：深度、有感知能力者范围、脆弱性、时长、持久性或不可逆性、波及范围、宪制关键性"]
+    K["通过维度充分评估经核实的后果。身体伤害、心理创伤、强制影响、自由被剥夺或受到威胁、累积伤害及其他可认知利益或损失"]
+    E["应用比例原则估计综合LEQU影响。维度塑造估计，不是独立档位加分"]
+    A["用表2依据综合估计分配一个档位。说明每个实质维度的影响及省略维度为何未起决定作用"]
+    M["每次分配须可追溯、可审计、可质疑并满足权利底线。贡献还须不向外转嫁负担且符合宪制"]
+    D["将行为性质记作单独可追溯的描述项。它们可控制归属、审查强度、保障、补救或第十三章指定"]
+    G["不得仅因义务、过失、意图、隐瞒、重复、加重、强制、暴力、自由危险、可纠正性或偏好后果而改变档位。不得从幅度推断性质或<br/>以性质替代经核实的幅度"]
+    Q{"经核实的后果是否改变综合LEQU影响？"}
+    Y(["档位仅随估计改变的程度移动"])
+    N(["行为性质不改变档位"])
+    PRE --> Dm
+    PRE --> K
+    Dm --> E
+    K --> E
+    E --> A --> M
+    M --> D
+    M --> G
+    D --> Q
+    G --> Q
+    Q -->|是| Y
+    Q -->|否| N
+    style PRE fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Dm fill:#1e293b,stroke:#64748b,color:#ffffff
+    style K fill:#1e293b,stroke:#64748b,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
+```
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_8_rules_partial (rules).md; unreviewed. -->
+
+**Assignment rule**
+
+在问题1确认发生的事实、问题2依§§3–5和6.2衡量经核实的利益或损失，并识别§7要求的来源后，使用表2。依据综合LEQU估计分配一个档位。说明每个实质维度如何影响估计，以及省略的维度为何未起决定作用。
+
+每次分配均须可追溯、可审计、可质疑，并符合适用的权利底线。贡献还须满足不向外转嫁负担和宪制一致性。
+
+**Proportionality and conduct character**
+
+对深度、有感知能力者的范围、脆弱性、持续时间、持久性或不可逆性、波及范围和宪制关键性应用比例原则。各维度塑造估计，不是独立的档位加分。充分评估经核实的后果，包括身体伤害、心理创伤、强制影响、自由被剥夺或受到威胁、累积伤害和其他宪制可认知的利益或损失。将行为性质记录为可单独追溯的描述项，不改变档位。不得从幅度推断行为性质，也不得以性质替代经核实的幅度。
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§8 and Table 2](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_8_table_labels.md; unreviewed. -->
+
+**Human-readable anchor**
+
+以80年人类寿命为校准示例，向上将中列读作完整生命等值利益、可用时间或增加的权利相容资源与能力。向下读作等值损失、剥夺、浪费或封闭。资源数量本身不决定，决定因素是其产生或防止的宪制结果。
+
+**Table 2**
+
+| `s` | 80年人类校准 — 增加利益 / 施加损失 | 贡献轴 | 违反轴 |
+| ---: | --- | --- | --- |
+| 1 | 少于约 **9 天** | **轻微基准贡献** — 经核实在评估范围内满足宪制底线，可测提升低于 s = 2. | **轻微宪制影响** — 低于 s = 2 的经核实损失或运行障碍，包括未证明实质伤害的形式缺陷. |
+| 2 | 约 **9–47 天** | **小幅基准贡献** — 本影响级别高于最低底线的可靠有限表现. | **小幅宪制影响** — 本级别经核实的有限损失. |
+| 3 | 约 **47 天–8 月** | **实质积极贡献** — 本级别可证明超出基准的利益. | **实质宪制影响** — 本级别经核实的实质损失. |
+| 4 | 约 **8 月–3.2 年** | **显著积极贡献** — 经核实更深、持久、重复、回应脆弱性或更广泛的利益. | **显著宪制影响** — 经核实的显著宪制损失. |
+| 5 | 约 **3.2–16 年** | **严重管理积极贡献** — 持久的管理、协调、维护、修复或可比的持续利益. | **严重宪制影响** — 经核实的严重宪制损失. |
+| 6 | 约 **16–80 年** | **重大管理积极贡献** — 接近一 LEQU 的经核实重大利益. | **重大宪制影响** — 接近一 LEQU 的经核实重大损失. |
+| 7 | 约 **1–5 寿命** (**80–400 年**) | **认可的典范者** — 至少一 LEQU 经核实且符合宪制的利益. | **严峻宪制影响** — 至少一 LEQU 经核实的宪制损失. |
+| 8 | 约 **5–25 寿命** (**400–2,000 年**) | **杰出典范者** — 实质超出 s = 7 的经核实利益. | **极重宪制影响** — 实质超出 s = 7 的经核实损失. |
+| 9 | 至少 **25 寿命** (**2,000+ 年**) | **模范典范者** — 实质超出 s = 8 的经核实利益. | **灾难性宪制影响** — 实质超出 s = 8 的经核实损失. |
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_8_implementation.md; unreviewed. -->
+
+**Implementation interop note**
+
+此组件支持实施互操作及本文件的运作类别，不建立平行类别体系。
+
+档位显示的机器可读字段（sub_tier、sub_tier_display等）定义于CH06_NINE_SLOT_STANDING_SCALE.md和ch06_nine_slot_constants.json。四带映射仅辅助互操作，不给表2增加主带列。
+
+LEQU_CALIBRATION_REFERENCE.md提供参考方法和档位分配示例，包括有权重的有感知能力者、保存状态检查点及无固定死亡率的情况。这些不能替代表8的共同阈值和比例分配规则，不能分配实际记录或决定谁计入。
+
+经采纳的实施可公布LEQU估计和带键显示标签。除经符合要求的文档变更外，不得替代§8共同阈值和比例规则或第十四章指定保障。
+
+[CH06_NINE_SLOT_STANDING_SCALE.md](../../../../implementation/CH06_NINE_SLOT_STANDING_SCALE.md) · [ch06_nine_slot_constants.json](../../../../implementation/ch06_nine_slot_constants.json) · [LEQU_CALIBRATION_REFERENCE.md](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+> **Gap / review needed (§8):** Mixed English headings and units; reconcile rules, table, chart and implementation note in source order. Chart is a draft.
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_9.md; unreviewed. -->
+
+### 9. Standard Contribution Measures
+
+经采纳的实施方案可公布标准贡献衡量，即在确定范围内对已核实的重复任务提供含LEQU、范围和利益路径描述项的问题2默认估计。例如指定路段拾捡垃圾、水道修复、土地恢复地块或维护轮班。标准使日常照护无需逐次估计即可显现其价值。
+
+仅在问题1核实任务、范围和指定主体后适用标准。标准不得替代核实。标准是常规表现的底线，无上限效力。更佳方法、更持久结果、更少外部负担或更广更深利益应依§6.2按实际核实影响衡量。范围或持久性不足也依核实事实衡量，不依标签。
+
+按公布的周期复审，随效率提高更新基准。修订适用于未来，已开启记录依10-B §6.4保留原基准，除非记录时已错。修订须有证据、公开且可质疑。不得压低对某类工作、社区或群体的认可，也不得比核实的效率增益更快降低标准。
+
+标准不产生配额、履行义务或第十一章§3.2的能力限制。适用10-B §4.2的默认沉默规则，从未履行任务者不因此有记录。制定或修订标准的机构承担10-B §7.1的政策职能，与核实机构及其认可被衡量的一方分离。
+
+标准不得凌驾于§8、第二章或第四章权利底线。LEQU_CALIBRATION_REFERENCE.md中的方法和示例表支持流程，不能分配实际记录。
+
+[10-B §6.5](../../../../subcore_10.020_standing_assessment.md#65-implementation-tools) · [10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [10-B §6.4](../../../../subcore_10.020_standing_assessment.md#64-versioning) · [10-B §4.2](../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) · [10-B §7.1](../../../../subcore_10.020_standing_assessment.md#71-separation-of-duties) · [Chapter Eleven §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Two §3.2](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) · [Chapter Two §19](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [LEQU reference](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_10.md; unreviewed. -->
+
+### 10. Measurement Illustrations
+
+示例8从问题1事实到问题2输出衡量经核实的河岸合作修复贡献。示例9衡量流域管理者隐瞒测试结果的经核实过失违反，关联贡献不能抵消它。CJS-14.105示例不增加规则。
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+
+<!-- Existing draft excerpt: standing_other_locales/zh__section_11_guide_partial.md; unreviewed. -->
+
+### 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks
+
+同一事实可关系两个问题或仅一条轴。分别记录其在问题2和3的用途，不相加或重复计数。贡献与违反分别衡量，不得抵消。§11.1区分最初响应延迟与补救延迟，以及受影响人数与责任或控制的分散。
+
+**经核实特征 / 本文件问题2归属来源 / 问题3整合来源**
+
+**也涉及贡献的事实**
+
+| 经核实特征 | 本文件问题2归属来源 | 问题3整合来源 |
+| --- | --- | --- |
+| **外部化伤害 / 隐藏负担** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — 可阻止或缩小许可直至补救 |
+| **系统 / 结构性促成** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **系统不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 授权保障或机构内权限锁定 |
+| **退出 / 锁定风险或封闭** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · **退出与锁定不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 授权保障或退出路径阻断 |
+| **无障碍 / 参与障碍修复** | **访问与包容** [§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — 包容体验或受限路径障碍 |
+
+**伤害如何造成**
+
+每行问题2默认来源为§4.2.2。单元格如有其他来源则列于其后。 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+
+| 经核实特征 | 本文件问题2归属来源 | 问题3整合来源 |
+| --- | --- | --- |
+| **阻挠问责** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **阻挠问责不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [§4.4](../../../../core_12.000_violation_consequences.md#44-special-violation-rules) · [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) · [10-F §4.4](../../../../subcore_10.060_standing_integration.md#44-processing-order) — 受限路径范围锁定，此类事实无特别锁定；第十四章指定仅经10-F §4.4审查入口 |
+| **审理完整性受损** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) — 审理完整性地位锁定效果 |
+| **欺骗 / 隐瞒 / 规避** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 隐瞒或规避升级锁定 |
+| **通知后持续 / 模式 / 复发** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 复发持续锁定 |
+| **暴力 / 胁迫 / 自由危险** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **暴力不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 保护及保障锁定 |
+| **残酷** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [残酷](../../../../subcore_03.070_band_accountability_3.md#cruelty) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [12 §3.3](../../../../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) — 保护锁定，使用时可有不贬损的恢复性表达 |
+| **责任或控制分散** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · 行为者特定关联 [10-B §6.1](../../../../subcore_10.020_standing_assessment.md#61-minimum-record-contents) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 扩大受限路径范围或考虑机构滥用 |
+| **默许参与 / 未抵抗** | 默认归属 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 受限路径范围及复发效果 |
+
+**有自身违反描述项的伤害类型**
+
+| 经核实特征 | 本文件问题2归属来源 | 问题3整合来源 |
+| --- | --- | --- |
+| **拒绝无障碍 / 参与障碍伤害** | **无障碍与参与不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 阻断指定参与及无障碍路径 |
+| **隐私 / 自我所有权伤害** | **隐私与自我所有权不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 阻断数据、肖像、出版或内部状态路径 |
+| **生命周期 / 不可逆性隐瞒** | **生命周期与不可逆不当行为** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — 阻断部署及生命周期权限 |
+
+[10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) · [10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [10-F continuation](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+#### 11.1 Similar-Looking Facts That Must Stay Separate
+
+- 对原问题的响应或上报延迟依§4.2帮助衡量问题2。开始或执行补救的延迟是第十三章§5.5下较晚的问题3事实。
+- 受影响的有感知能力者数量依§4.2帮助衡量利益或伤害幅度。责任或控制的分散涉及特定行为者责任、分散及问题3可能的受限路径范围。
+
+[§4.2](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) · [Chapter Thirteen §5.5](../../../../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation)
+
+> **Gap / review needed (§11):** Compact owner/effect tables; check every row and source link. Headings retain English.
+
+> **Review needed:** Check all excerpts, labels, tables, chart, links and omitted Trace against the canonical source.

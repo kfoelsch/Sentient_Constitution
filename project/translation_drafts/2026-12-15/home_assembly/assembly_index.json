@@ -1,0 +1,1896 @@
+{
+  "source": "core_03.000_definitions_home.md",
+  "source_sha256": "2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc",
+  "status": "Assembly index only. Inputs are unreviewed candidates, not complete translations.",
+  "path_base": "repository root",
+  "fallbacks": [
+    {
+      "path": "project/translation_drafts/2026-12-15/home_integration/canonical_examples_english.md",
+      "candidate_scope": "English §7 examples only; canonical source controls"
+    },
+    {
+      "path": "project/translation_drafts/2026-12-15/home_other_locales/section_7_source_reference.md",
+      "candidate_scope": "English §7 reference only"
+    },
+    {
+      "path": "project/translation_drafts/2026-12-15/home_integration/directory_routing_english.json",
+      "candidate_scope": "English §6 routing only; not localized labels"
+    }
+  ],
+  "locales": {
+    "id": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/id__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/id__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/id__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "ja": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ja__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ja__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ja__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "ko": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ko__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ko__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ko__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "mr": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/mr__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/mr__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/mr__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "pt": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/pt__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/pt__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/pt__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "ru": {
+      "group": "B",
+      "sections": {
+        "1": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ru__sections_1_3.md",
+              "candidate_scope": "staged §1, partial"
+            }
+          ],
+          "gaps": "Check opening widgets, links and scope against current source."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+              "candidate_scope": "staged §2 prose and grounding"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__article_references.md",
+              "candidate_scope": "§2 Article labels and links"
+            }
+          ],
+          "gaps": "Check historical wording and mixed Article titles."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+              "candidate_scope": "staged §§3–3.1.5"
+            }
+          ],
+          "gaps": "Check staged prose, full list structure and linked titles."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+              "candidate_scope": "staged §§4–4.2"
+            }
+          ],
+          "gaps": "Check joint-scope wording and link labels."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+              "candidate_scope": "staged §5"
+            }
+          ],
+          "gaps": "Check all three guarantee statements and terminology."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__compass_tables.md",
+              "candidate_scope": "apex and band tables; measurement family"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ru__measurement_family.md",
+              "candidate_scope": "earlier §6 measurement-family draft"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_continuation/ru__sections_1_3.md",
+              "candidate_scope": "staged §6 prose and directory guidance"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "Tables and many directory labels remain English or historical candidates."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md",
+              "candidate_scope": "§7 framing and partial localized examples"
+            }
+          ],
+          "gaps": "Examples contain English or mixed fields, Trace and link titles; compare each canonical home."
+        }
+      }
+    },
+    "ar": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "bn": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "es": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_binding_plain.md",
+              "candidate_scope": "§7.2 plain line only"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate. Spanish §7.1 plain line remains open."
+        }
+      }
+    },
+    "fa": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "fr": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "hi": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "ta": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "te": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "th": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "tr": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "ur": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "vi": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    },
+    "zh": {
+      "group": "other",
+      "sections": {
+        "1": {
+          "status": "missing",
+          "inputs": [],
+          "gaps": "No dedicated current §1 draft identified in this input group."
+        },
+        "2": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__canonical_home_and_opening.md",
+              "candidate_scope": "§2 plain line and canonical-home rules"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_2_local_labels.md",
+              "candidate_scope": "local-label amendment condition"
+            }
+          ],
+          "gaps": "Opening rationale, grounding and full paragraph alignment need comparison."
+        },
+        "3": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__canonical_home_and_opening.md",
+              "candidate_scope": "§3 opening paragraph"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §3.1.5 passage only"
+            }
+          ],
+          "gaps": "Most §§3.1–3.1.5, headings and links remain to assemble."
+        },
+        "4": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__invocation_and_cluster_rules.md",
+              "candidate_scope": "selected §§4.1–4.2 passages"
+            }
+          ],
+          "gaps": "Joint-cluster explanation, lists, headings and links remain to assemble."
+        },
+        "5": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_5_proof.md",
+              "candidate_scope": "plain-language and three proof guarantees"
+            }
+          ],
+          "gaps": "Check full source framing, titles and links."
+        },
+        "6": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_6_compass_prose.md",
+              "candidate_scope": "compass prose and measurement-family note"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__directory.md",
+              "candidate_scope": "current-target directory; some English labels"
+            }
+          ],
+          "gaps": "No localized compass tables identified; many directory labels remain English."
+        },
+        "7": {
+          "status": "partial-unreviewed",
+          "inputs": [
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_plain_new.md",
+              "candidate_scope": "new §7.1–7.2 plain lines"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_example_details.md",
+              "candidate_scope": "selected §7.1 conditions and §7.2 owner floor/anti-bypass"
+            },
+            {
+              "path": "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_no_bypass_condition.md",
+              "candidate_scope": "selected No-Bypass condition"
+            }
+          ],
+          "gaps": "Most formal fields, Trace and links remain missing; plain lines are separate."
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "project/translation_drafts/2026-12-15/home_continuation/id__measurement_family.md": "dcced845c5a0e934b294340471f540819f7c69886b33a7ba5f5e0dc0c6bf2fb2",
+    "project/translation_drafts/2026-12-15/home_continuation/id__sections_1_3.md": "ba6f926efe43464d5d9cf3abd364e377d246bf6c2efd576f25d21ef827da23d4",
+    "project/translation_drafts/2026-12-15/home_continuation/ja__measurement_family.md": "0ecf9af3979e4df47bbde5230a0821d4032fd27c6d12ac8d77006d2f9d5c6dc4",
+    "project/translation_drafts/2026-12-15/home_continuation/ja__sections_1_3.md": "3641b9b8941aeecaf9eadd1f5f06b203f0acf4a1cb2fc354977ce23479c193a3",
+    "project/translation_drafts/2026-12-15/home_continuation/ko__measurement_family.md": "cbf62832485624d1b9b8af212c5fb7098014ac0e07321a963fe24fc4b7fe7cd1",
+    "project/translation_drafts/2026-12-15/home_continuation/ko__sections_1_3.md": "ab75846171d1e0b1c317a3dd6b477f8fba7f395d81b7a9e1212e0056f9f08b62",
+    "project/translation_drafts/2026-12-15/home_continuation/mr__measurement_family.md": "8a29de63c63aec03ec5fcc2c9d99c331c26d7fdfd9fbcb674b9ce6a34099c63f",
+    "project/translation_drafts/2026-12-15/home_continuation/mr__sections_1_3.md": "2db22c705518e72d46e8d457d5fa685d22a4a30ab44ab2272d15444bdf976836",
+    "project/translation_drafts/2026-12-15/home_continuation/pt__measurement_family.md": "9655a6b7ee8fad1e14fe120105f1df0f2bd4a283e8580fd13336f79d683db1c2",
+    "project/translation_drafts/2026-12-15/home_continuation/pt__sections_1_3.md": "93158bd4f47c9bcd9b8603f5926921f47d5decaab0ac627d55df98d0eb97fb5a",
+    "project/translation_drafts/2026-12-15/home_continuation/ru__measurement_family.md": "535b5d3893eeb5ee7c8d5e6ac60ce6aebc81515276b700333fdfc130bfce325c",
+    "project/translation_drafts/2026-12-15/home_continuation/ru__sections_1_3.md": "aa0c2eaf8f88c17d1375e525e8b91a00a7cb5137a53df78d581f343630eeb4fe",
+    "project/translation_drafts/2026-12-15/home_integration/canonical_examples_english.md": "0f22783ae9d060f88a7d39e57ea2005044517b97e90c75908209cbd9c60addad",
+    "project/translation_drafts/2026-12-15/home_integration/directory_routing_english.json": "7c8388e8b1d180318e1df78007ed440c70abec1e58aa70c5c3288b99d7303e36",
+    "project/translation_drafts/2026-12-15/home_integration/id__article_references.md": "1b08e8a50a59f972c5cf2aa0e68bc98a620933c6bfa6c2ec9ec896b23c7a5f54",
+    "project/translation_drafts/2026-12-15/home_integration/id__compass_tables.md": "4d858ccde73f59d85a04a36495e27a758b3c56c930828ed92ddee28575326aa8",
+    "project/translation_drafts/2026-12-15/home_integration/id__directory.md": "57c7ced0ac02e2f55bea32312498f55cbc4d3c22968ec272448be8703b75d9f1",
+    "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md": "5e3534d666dd57e83518370de75d4f1253a00d46e15857518d2b9fab883c42db",
+    "project/translation_drafts/2026-12-15/home_integration/ja__article_references.md": "9d262385fd97c00100f4370129cb40b522bfaf40a79c0b98f4523682c9592ecd",
+    "project/translation_drafts/2026-12-15/home_integration/ja__compass_tables.md": "792592924f71190188aa0318aa3b27adedb730bbbbbcddeafa556f8488afadb3",
+    "project/translation_drafts/2026-12-15/home_integration/ja__directory.md": "8f14801eeedc033d0f0a2e91e5976a05ceba6fa605a2c070a2c42dd25979e7b8",
+    "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md": "f06b6a7c95ea48cbb2a2d3b99e38e094ac23a06c24af36695047c5061366083e",
+    "project/translation_drafts/2026-12-15/home_integration/ko__article_references.md": "5a0a600a38ceaa7d0693a5b6522668092d14d85fd55274bc9251c40f120bb03e",
+    "project/translation_drafts/2026-12-15/home_integration/ko__compass_tables.md": "ba02876ec076e7ac1219dce5e9106231eda11a1e915295b2be2247779bf7c6fc",
+    "project/translation_drafts/2026-12-15/home_integration/ko__directory.md": "656edc15da4a669f1b75e9ccf04433c70430ea141110bd1aabea604b5b0cf6fa",
+    "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md": "abae317f5f4ed03c09f43bc7e00e039ba1f392de9610fc282bb0bc7c7f51740f",
+    "project/translation_drafts/2026-12-15/home_integration/mr__article_references.md": "751955fd9c5f4a5ee4d01508d5e4d5cbb692d764a0788c319842a7060ea6e88d",
+    "project/translation_drafts/2026-12-15/home_integration/mr__compass_tables.md": "1a44485ed58f5a6713b614c7720580bf6a81fef438db576feac9bfb6e20e857e",
+    "project/translation_drafts/2026-12-15/home_integration/mr__directory.md": "2c6438f2d34155a9d9959e5097268870e20aabd6592c3490f4c59d644d4df0ce",
+    "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md": "92fc99edbabb59672f038d81a735c02061dd0bd68120c2e4ee1d037de28670c0",
+    "project/translation_drafts/2026-12-15/home_integration/pt__article_references.md": "6fd15739a60ea9ac6c3d868cd6e77d4f25921ee5a346e362e691977b75eb35c7",
+    "project/translation_drafts/2026-12-15/home_integration/pt__compass_tables.md": "d320ba06e7457fa50e38c9571b48b8088eb183ad2c48adf3fe9711faa15ed982",
+    "project/translation_drafts/2026-12-15/home_integration/pt__directory.md": "247384fa740278fb29b66644224fdb3b84f31a63fd08e84b4d215aa5ec9a65c0",
+    "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md": "670f1a272ac88a9e7ba3d9c64a8db927802f5ef2a2779b0bef8ca2181cf2d681",
+    "project/translation_drafts/2026-12-15/home_integration/ru__article_references.md": "278721dd0e647de07f5c6bde3a29d767f9e2b2194fd96225bb3240fa6ef5aac3",
+    "project/translation_drafts/2026-12-15/home_integration/ru__compass_tables.md": "63e900cb9282a3b0080656709762b06764fb9033a363e6d4fa70cae22a46ab37",
+    "project/translation_drafts/2026-12-15/home_integration/ru__directory.md": "27814b1ec9cfdd6783d38e8d0441824d72e41f3f0f093016e8359a4079e49f09",
+    "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md": "28262c4c85293c67947316c5347604bed186bc6eed1fbaa31847eef6fc38317c",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__canonical_home_and_opening.md": "37d23d6a1b779e190e65db49ddf1f7a0f0d6e4f59400ffa3e8f49452f33f3092",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__directory.md": "df005754abf957b334f0df88a757b845d1c18da4a1e929a9f4c1b6591e9147e9",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__invocation_and_cluster_rules.md": "845842c9df2a28c88128f9cff14a75a9fec963e3ce49798655131452ae7a34c2",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_2_local_labels.md": "d834c6e3992aacf3579849d35844ea29d2488b7cf2fd1194f4143c3e31d4cb55",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_5_proof.md": "af2ce24343e72692f0f843808545ec6b83b9d103f21d1f47c83bf378b272d061",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_6_compass_prose.md": "5c223ea52c26a6850efa25a0f8170a04c57cabbf43955b4d31d21eae480a470c",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_example_details.md": "f47c82bbebfb22dbbc82fb99e1e1cd283e8a2c15cdf3d259c739beed33406151",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_no_bypass_condition.md": "294eef860dcc651a13dd8c760529fb95bd52dae211ea4ccd1dde080eafe80f75",
+    "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_plain_new.md": "fe718b2d4fab90d45acbc56c7dd3025176d92ff9a8e320a89fb869c302471548",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__canonical_home_and_opening.md": "c327bf8064cb2cc8c0bad7caedbecf8fd7f0b3b652de4da401a111ab515a0f34",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__directory.md": "fd61e21ebfbb9d178759c31a2514e8f215b8643d2197fc58f44495a8460b7114",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__invocation_and_cluster_rules.md": "71be59307adea1712465a4d87f44fa238dffba3f102d30ab1c8b885b5ca8cbfe",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_2_local_labels.md": "bac80d6536cdc5ca2751a724780b13927941f57e8e5e0b82668e93912e3791cc",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_5_proof.md": "f52f59981dd5eff63d316b4748c69a65f286d5c726e3b0df85812287faafadbf",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_6_compass_prose.md": "eb6659b368b792fb626f033ca425f94eb90644db5adc45a694c69fb56c6b494f",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_example_details.md": "1aa74f73eb1499203a0fdb23ea87adf7cb6a9168cc8fc37abf37ae0854045bbe",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_no_bypass_condition.md": "ca87a44f555bdc8dc3a4a272609b6f27f9c9a025bdd29df45882e84cf0fbc648",
+    "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_plain_new.md": "259221613371194e2b7f01968a9d1e5cfc8674263fc506442d1eaf6694e35122",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__canonical_home_and_opening.md": "edc5b460c02940c5e79f3ebc423156f035814026eb0ce471f15bf2bcfab6d5de",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__directory.md": "56bdee2b6f754835f1bb339578d06d535d07a5e75461743233679a4830343469",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__invocation_and_cluster_rules.md": "0e4e322e991e2cf2e535e2d681797c48a777ea44d16d69caa171c17487bcc3dd",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_2_local_labels.md": "7476acae9cac1044226f36dc92c770b7ebd4ab7e80c6a299f81c040a9ba3bc6e",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_5_proof.md": "2d0cb78e4e3e153fa6e0ba4f2c7c2387b90a105a2d51e62c5dd653393dab12ff",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_6_compass_prose.md": "e157d25edd25e8704062b54694dc3cf719e92f7226b2ba441b05df3d199a709e",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_binding_plain.md": "388178a1734d57c4578de1abfca0efce3ee41df491c6219bcf229ef571ca18a1",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_example_details.md": "bfdb1f90549de59f8c8fd989ecbb123dbeaf1b2933c1534b0ab62fca27624551",
+    "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_no_bypass_condition.md": "a8d798c738605405ae1fb3c83895ba248d48f76a5a4a6d4abde6add3c94c02b0",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__canonical_home_and_opening.md": "476ef457449bf3bcfbe644174da9a61bb254bc7306713b1974dd7984d5cb8eb4",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__directory.md": "6b0dfb5a4b7fac47ca6d773ca8a9ca8af608addecd022ad748810d9e081facfb",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__invocation_and_cluster_rules.md": "2a65cfb8d6759bb8e307b772f4c2bd9a22b1e7626ce31a8996f40808529f33ae",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_2_local_labels.md": "356c24e63144ca9933c330e292fe30e95c58cd7687f7c25299f461991788b43b",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_5_proof.md": "209175436fe069136ab61137f2eebd50c841bf42dba994be29d242d13104cc0f",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_6_compass_prose.md": "480aa7f0adf4a62198537829f871208121b55f159f25851bf5b97b74920e2ccc",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_example_details.md": "ef4e7a07542ef0b40de691f1ae7ee103164b262f5a0b85c1ba1663dd61b56371",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_no_bypass_condition.md": "a074c3516b3dc2953c8ae10f5ff05478dac501d8eebf472d2a4afa9856ea154a",
+    "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_plain_new.md": "6938319a8ce764347dcce7bcb393f511deca93bc75953176574d75c34e0b4e55",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__canonical_home_and_opening.md": "3fbeab2e3a43ffe9526aed187de93aeb3ddb0d6a8682ee04a9152b99d55ca5e8",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__directory.md": "074c0dc404fb049285177fc2cf672c063ba272c3ac3bfde99e815c2462c46f92",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__invocation_and_cluster_rules.md": "0ae36c7fdd4e9e56b5ba4dbe87a9666af5d4cc5603e944452aefeb3f5465531e",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_2_local_labels.md": "265fcf32edaef88ae9dcd08d26a567655c9861cdfaea521946040aa54308b4cf",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_5_proof.md": "78ebab484a088e32fd4c714b132b613ee47c55dfa97e8ceec3d110c2aa3c9d3c",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_6_compass_prose.md": "248f4cadc22b4537a8694bebf53ed16ccf605026e2e68a93496ef9e45b875a91",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_example_details.md": "9281b80c3d5e50bd4789fec58e4975a414ae998a8e40c223a7e7e643d4184c93",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_no_bypass_condition.md": "837cc4c6d17b818325b4797344fc22a99466c6a118365c5b11707485b87626be",
+    "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_plain_new.md": "446bed62a3cfc3e6ac63af897a73b93668d6a571409ceb6e11a9f7f984669c36",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__canonical_home_and_opening.md": "51f5f5a759f735a02b1343b48719f989761278a042b1c2a2b1478abd634997bf",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__directory.md": "688461df136ce02c096ac80c2da81a287ff3788a3360ccc540f92b80da113c00",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__invocation_and_cluster_rules.md": "f1fb1eda2e97336c4185ce917a641b6904f68374d7578e37eff423a225a708c6",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_2_local_labels.md": "aaf608799e972b470de18b2fc250866daa63439141884d3a2da3ce261574e747",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_5_proof.md": "211aed210ccb8bb18f7c2a306a584f986799c67bc858883e87cc8b0b56268868",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_6_compass_prose.md": "637357601e5ec8edd28d01bcf13adb24f1bf6130122ca4f71f43f3b5f8436517",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_example_details.md": "2b79712e78b4f901ddc3c4cfb3ec33e76f52f0180e3427c609fc1d348d5b269a",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_no_bypass_condition.md": "64f25472bc4a5d0507ba061ee55770ea357a35a1a86a727b7172f5aed3d20b31",
+    "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_plain_new.md": "307ba50d99d54809481aaca931365a014f57140d81bc55f900ee8befcfaa7885",
+    "project/translation_drafts/2026-12-15/home_other_locales/section_7_source_reference.md": "fa24762b994c5a30152c8b2b196b038dd775c6af8dedab75767f74f69de5043c",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__canonical_home_and_opening.md": "5f1863fea94c2b042ae5bc4b6e119407d39d4aa769484529a41c1fc03ed73540",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__directory.md": "8864ddfbe4efa946b8d53103863a7a85f8246217ac7379bcc03bf597970f06e2",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__invocation_and_cluster_rules.md": "a250ad2e49b917bd8c0e383a5a0268918442a2cb950dbd1d1e54cb3ccf9d92f1",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_2_local_labels.md": "a2bbe0b8c7ebc05bd838b758938c497ea9c1b22696e88b598e352f294de92f08",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_5_proof.md": "e4d7250625593b374ecf2e511556926dc37f56af2751a23f5c04eb32a8a08b17",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_6_compass_prose.md": "7cd7dc16cafc8f9ac6505aa80c294b5d22c9128abcd8b5fe2c875a0bfb641116",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_example_details.md": "e653436795b275c3e854cbf64f7a5bc72f474f9e85c82bdeb152b7ba52294ba2",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_no_bypass_condition.md": "614ed4c62abbe18448901b81b35c8a7f6052f404713d36607605740f26d078e1",
+    "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_plain_new.md": "b7aa7ccce2429fdacd53b9d9d3fab091d5683ce2a5d13b54e30a85fe61bfa554",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__canonical_home_and_opening.md": "a21f491f4c356f31d852769966d20bde3fb71782fa6e0fe733cfda3fc6758e19",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__directory.md": "8b92ad4ff7d9e5d9b65fec8e3ee0a0fc4b0c7699bf4da43b760939236feb3c3e",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__invocation_and_cluster_rules.md": "5e19faaeb30b8beb18ca71fc758c40557dca17adbaba9356aedcc30cc74798a2",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_2_local_labels.md": "0a11da664ab7293b7560824688bc927e13b175fd345906556bf27fa81ff192a7",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_5_proof.md": "077059796b110bb2b9c9137ae8d4ac6f8022013de504c7e464a94b4e64581552",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_6_compass_prose.md": "1f425e3fd140c16bd26a176479ad81bc9508c2fdf56483257f8e7c16bc239d25",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_example_details.md": "f3f778f4c938260e7a009cdb42e6fdefdda4dd0e906d793d21059742f2e9b915",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_no_bypass_condition.md": "e3b7fd562115e63e9125425982731f9faf3be89a0ebc1e0230764caa86c527b5",
+    "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_plain_new.md": "e70e91269cdf74f40a476869b70e765cb39ff73bc1ae201f7cf43d0604c1aa0a",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__canonical_home_and_opening.md": "3cbf50a83be144285ceceda09ab7a6243cb6273e9d0874cbb5f6e8b7c69f6e75",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__directory.md": "a3e6fcec2b27af7b09972e3ddbd3b418aa609d1c390b28a078840cfbe23fddd8",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__invocation_and_cluster_rules.md": "be6d0b04e2e4bfe74d78464eb12fb039824ee5da2905142b90843d6d57c3edf3",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_2_local_labels.md": "e4d5291c7f073f7bbdbf01f03c13c0a122265c298d77503e5813ae11d80e34ae",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_5_proof.md": "c8ffb476788ae3e678972a531538965d7cc17540c20fd282a83ddbe6a4b7d46e",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_6_compass_prose.md": "f3333941cb7722c32c3ac40615139bac9c05e966d774444a801a8632876742ff",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_example_details.md": "2d14c17b4ac671f9569cae358957c98fb3adc9dd4d75e3c904e4347845b20aff",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_no_bypass_condition.md": "50b875382ed06464a173c1b549489b5470e88f1c4978aa7ff6db46ae09fe376f",
+    "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_plain_new.md": "6d96da2a11b8671d1d334dc54e6bb975ee01a4b34409d58ee187691e837eb53c",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__canonical_home_and_opening.md": "bbcfe531f8654b1934260e141741d355599f62414b201c2f142c838ab7636185",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__directory.md": "f27e59360cd9b3b93930a0da50ff04d876ca727db5b438543d87ea39f3faa69f",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__invocation_and_cluster_rules.md": "aee4bc43a37804af0e53bc039a81295c23c7864dc82bd7564deea6e5e4df111d",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_2_local_labels.md": "1e601afc16ef740517a9bde5f5e8ce6fb7604606ed66ad5a271175add335cf87",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_5_proof.md": "26954eb9e8cffe4405aa43d8bbd2f8b693ac7ec66f5458807ee73c37663a6006",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_6_compass_prose.md": "c2ae8604277b455802bbf6906aff5a96364abb911820669acfdd15d2c0186046",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_example_details.md": "9e946d0734739f19fbb3e659ba0024263a72f8ff8f28906591f51e4677e8b6aa",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_no_bypass_condition.md": "422ce44100596d309fa58f3ebb1e8884b85c9e9e37ad1aabf98c41daf5192e5a",
+    "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_plain_new.md": "fa876dd488b38af0aa31555d3209fecf151052ad19cdc45fc2d61b0203d9a9b2",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__canonical_home_and_opening.md": "46720882a9fffd5542c844faf9240d2ed0482d6abef43f00b9a4175669b6181e",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__directory.md": "47b5dd472d54ec649deaccdcbd58c84e538cf25957760a292b8436f19e26a37e",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__invocation_and_cluster_rules.md": "59e1cd1eb21212f10e58a0192cf008bc87b21b489fe2b0ff4cbc99d85bec3d42",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_2_local_labels.md": "86f0cf1d74495ff99168479bd707609a119d35a1cd857efcc8c5863751ca385a",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_5_proof.md": "17ab5d59731237da6bd76c5fb85eaf482a0a16b08640bc89d08eb0dccde01405",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_6_compass_prose.md": "e871f00f0044eb30c97ef3ee04230025c4fc578f68283c948e95b264a43e40b7",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_example_details.md": "fc55a6e2976b764f4a6af9592570f98b170a71de352485e13f3ced34bafc9e53",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_no_bypass_condition.md": "cbe7043cd77f167cf40d4bc392c7c254b30ae18ac70c903fa30f1d4a62ceae44",
+    "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_plain_new.md": "3ec69dd748e4ecfbe224d324b8910a07d282e79daf53dfab0652a9dab23a9247",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__canonical_home_and_opening.md": "45146d9e89e3f040464a19b285aaf2261f970523a9fc22952a357ec5ad4dd779",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__directory.md": "61b3f3f109ef2c786f9650551b7d33cc74946d1479bc714a8db02bb90cab61bd",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__invocation_and_cluster_rules.md": "8b4743cccc31f3164f52bfcdd6fd1bce12b6bceda9a2504e93fc61dbd9d132ee",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_2_local_labels.md": "bc5c7a71140cca9575446eef2391668e3f81e9820776f2a52e2b5da5fc39525e",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_5_proof.md": "b4b822dc6195f3790af22795a26101012347c79bdd221fdb1826ae4bde92025a",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_6_compass_prose.md": "fd9dc44b0a6f349f6e101bc088877a3d89f8d19233609b280d921d62a1760d00",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_example_details.md": "351281d4ebd5dc16bc70f6cfd87a8ee3c31a9a5d4573837cc074d4ed895cc581",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_no_bypass_condition.md": "c5edfac077810bb16cce2c591db5f61c87a39dcf79af773b37e3882427426ab7",
+    "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_plain_new.md": "645279828b86e7b306331cb54cd5b5519b39d3276855be939aedcb2993451e1f",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__canonical_home_and_opening.md": "4c3602b940bb277de57f3d476d9a5052c22f880f35693dcd1d1e1d16d9ec160f",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__directory.md": "1d9494e5e531e4382c26e94f18f7187690ec6682281a4acb6dcc4681760c2a08",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__invocation_and_cluster_rules.md": "0db4ba7dda06ece952cc01c46ae3659a26b570a8df6adc5314c2c501a32a14a6",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_2_local_labels.md": "b850aa2a71e85c652bca9fc487ec55ba728539d8d22ec64d0cb2c509b1ecd732",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_5_proof.md": "5e1341e92661c1d2ae77971c9e47a7a648ea91ac3bd60d35c119020406a8cc50",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_6_compass_prose.md": "442047118935af33c382fe8665e17da12ca901e4dad4b54206c7990a3e5c6301",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_example_details.md": "605fe81c90e1b84e28fe870a6698861d6f33089ca1e49a0304b3183fba599e53",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_no_bypass_condition.md": "6d339c8bd736ed3efefe7a59462fc8133e35960e8a894edd672e61ca65b0879e",
+    "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_plain_new.md": "4015c5dd40b5d6afbefe07767c5b029f151cedcac3da24d1ba199f38a44ed674"
+  }
+}

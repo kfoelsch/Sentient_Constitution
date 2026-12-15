@@ -1,0 +1,308 @@
+# ar working draft — Standing Measurement
+
+Unreviewed partial assembly. English source headings, labels and technical identifiers remain. Missing material is marked below. The canonical English source controls. §1, framing and full Trace remain outside this draft.
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md)
+
+### [2. Why Standing Measurement Exists](../../../../subcore_10.040_standing_measurement.md#2-why-standing-measurement-exists) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_2_plain.md; unreviewed. -->
+
+*بعد تثبيت الوقائع، يجب قياس مدى نفعها أو ضررها بالطريقة نفسها للجميع. ويهدف هذا الملف إلى أن تُقاس الحالات المتشابهة بمقاييس متشابهة.*
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_2_explanation_grounding.md; unreviewed. -->
+
+من دون مقياس مشترك، قد يوصف الضرر نفسه بأنه طفيف في مكان وخطير في آخر، وقد تُهمل المساعدة نفسها أو يُحتفى بها بحسب مقدمها. يقيس هذا الملف المساهمة والمخالفة المثبتتين على محورين منفصلين ضمن مقياس مشترك، ولا يدمجهما في درجة واحدة. يضمن ذلك اتساق القياس ويمنع استخدام العمل الجيد لكائن ذي إحساس لتبرير الضرر، أو استخدام ضرره السابق لمحو عمله الجيد.
+
+**Grounded in:**
+
+- [الرباعية الدستورية](../../../../core_00.000_preamble.md#constitutional-tetrad)
+  - [المساءلة](../../../../subcore_03.040_apex_accountability_leg.md#accountability): help and harm are measured the same way for everyone
+  - [الرقابة](../../../../subcore_03.055_apex_oversight_leg.md#oversight): a shared scale lets anyone see whether a measure was applied fairly
+- [الهدفان الدستوريان](../../../../core_00.000_preamble.md#two-constitutional-aims)
+  - [الازدهار](../../../../core_00.000_preamble.md#flourishing): like cases get like measures, which is a basis of fair treatment
+  - [الاستمرارية](../../../../core_00.000_preamble.md#continuity): a stable scale keeps measures comparable from year to year
+- [§3.2 Recognition, Reinforcement, and Aspiration](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration)
+- [§4 Safety (Harm Constraint)](../../../../core_02.000_values_principles.md#4-safety-harm-constraint)
+- [§12.1 Core Tradeoff Principles](../../../../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)
+- [§19.2 Convenient Proxies and Proxy Divergence](../../../../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence)
+- [Article XXI — Root Cause Analysis and Adaptive Response](../../../../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response)
+- [Article XXVIII-A — Standing Distinction](../../../../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction)
+- [Article XXIX — Justice After Verified Violation](../../../../core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)
+
+> **Gap / review needed (§2):** Trace and exact grounding labels need review.
+
+### [3. Question 2 — How Good or Bad Was It?](../../../../subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_3_1.md; unreviewed. -->
+
+يقيس السؤال 2 الوقائع التي تحقق منها السؤال 1. يسأل عن مدى جودة المساهمة أو سوء المخالفة. محور المساهمة للمساعدة المثبتة ومحور المخالفة للضرر المثبت، ويبقيان منفصلين.
+
+لتحديد الخانة، يقيس الملف الأثر بوحدة مكافئ العمر (LEQU). تعادل الوحدة تقريباً إنقاذ أو تدمير عمر كامل من الرفاه لكائن ذي إحساس. المقصود أثر الفعل الفعلي في رفاه المجتمع الدستوري، وليس عدد الأجساد أو الدولارات. تنطبق الوحدة على كل كائن ذي إحساس، بشرياً كان أو غير بشري.
+
+#### 3.1 LEQU Baseline
+
+وحدة مكافئ العمر هي وحدة مختصرة للمنفعة أو الخسارة الدستورية المكافئة لعمر كامل حين يحتاج التطبيق المعتمد إلى معايرة رقمية.
+
+- الوحدة مستقلة عن نوع الركيزة.
+- يجوز للمُعتمد الحالي استخدام عمر بشري عادي مثالاً للمعايرة في السياقات البشرية البيولوجية، لكن الأساس الملزم يخص الكائنات ذات الإحساس والدستور ولا يقتصر على نوع بعينه.
+
+المنفعة الدستورية المكافئة لعمر كامل هي منفعة مثبتة تقارن بصون أو استعادة أو إتاحة رفاه غير تافه ومتسق مع الحقوق لعمر كامل لكائن ذي إحساس. والخسارة المقابلة هي ضرر أو هدر أو تدمير أو إغلاق خيارات أو حرمان أو تحقق خطر مثبت يقارن بتدمير تلك المنفعة أو استهلاكها بغير حق أو منعها.
+
+### [3.2 Limits on Using LEQU](../../../../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (English source heading)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_3_2_limits_partial.md; unreviewed. -->
+
+تنطبق الحدود التالية كلما استُخدمت LEQU. ليست قاعدة لدرجة صافية، فلا تلغي المساهمات المخالفات أو العكس، ولكل محور استقلاله. ليست مقياساً إلزامياً لحياة الإنسان، فهي تنطبق على كل كائن واع. وليست مقياساً للاتهام، فلا توفر الادعاءات أو وسوم الاستقبال أو قرارات التوجيه أو السمعة أو الوضع غير المرغوب أو النفور الأخلاقي منفعة أو شدة دون مدخلات مثبتة وفق 10-B §4.5 ومعايرة وفق §8.
+
+[Subcore 10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§3.2):** Other locales lack the remaining rights-trade limits and public-health exception; list structure needs review.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_3_3.md; unreviewed. -->
+
+يغطي هذا الجزء السؤال 2 وحده، أي القياس. يبدأ بوقائع تحقق منها السؤال 1 ويسأل عن جودة المساهمة أو سوء المخالفة. يبدأ القياس بالوقائع المثبتة وفق القسم 4 من القسم الفرعي 10-B والمسجلة وفق قسمه 6، ويستخدم أبعاد القسم 4. ثم تسمى أنواع المساعدة والضرر وفق دليل المسارات في 5.1 و5.2. يبين كل اسم مقدار إسهام ذلك النوع في الجودة أو السوء. يقرر السؤال 3 ما يلي على جانبي المنفعة والضرر، بدءاً من القسم 5 في 10-F.
+
+[Benefit side](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
+
+[Harm side](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks)
+
+[Subcore 10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)
+
+### [3.4 Sentience-Status Bridge](../../../../subcore_10.040_standing_measurement.md#34-sentience-status-bridge) (English source heading)
+
+> **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
+
+### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+
+### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
+
+> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+
+### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
+
+> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_7_opening.md; unreviewed. -->
+
+### 7. Constitutional Inputs to Axis Assignment
+
+<details>
+<summary>Trace</summary>
+
+- [Subcore 10-C §5](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables)
+- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)
+
+</details>
+
+*قبل اختيار خانة، حدد المصادر الدستورية التي تبين خط الأساس أو المنفعة أو الواجب أو الضرر أو الانتهاك المقاس. استخدم الروابط أدناه لتطبيق المصادر في مواضعها المعتمدة، دون تحويل هذه الخطوة إلى درجة أخرى أو تعريف بديل.*
+
+قبل تعيين خانة بموجب §8، يجب أن يحدد سجل المكانة خط الأساس أو الواجب أو القيد أو المصلحة المحمية المنطبقة؛ والأحكام التي تثبت المنفعة أو النتيجة السلبية أو الضرر أو الانتهاك المتحقق منه؛ والتعريفات والمبادئ ومواد الحد الأدنى للحقوق التي تؤثر جوهرياً في المقدار أو طبيعة السلوك؛ ولماذا ينطبق كل مصدر وكيف يؤثر في تعيين المحور.
+
+الجداول التالية غير حصرية. يظل كل تعريف أو مبدأ أو مادة إضافية تستدعيها الوقائع المتحقق منها واجبة التطبيق ويجب تحديدها في السجل. يحكم كل مصدر معتمد مرتبط تطبيقه؛ والجداول لا تعيد صياغته أو تضيق نطاقه.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__sections_7_1_7_3_limits.md; unreviewed. -->
+
+#### 7.1 Definition Inputs
+
+ترد التعريفات الواجب تحديدها ودور كل منها في محوري المساهمة والانتهاك في جدول [Subcore 10-C §5.1](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#51-definition-inputs).
+
+#### 7.2 Principle Inputs
+
+ترد المبادئ الواجب تحديدها ودور كل منها في تعيين المحور في جدول [Subcore 10-C §5.2](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#52-principle-inputs).
+
+#### 7.3 Rights-Floor and Article Inputs
+
+ينطبق الحد الأدنى للحقوق في الفصل الرابع بالكامل، بما في ذلك كل مادة تتصل جوهرياً بالوقائع المتحقق منها ولو لم يذكرها الجدول. وترد المواد الأكثر صلة بتعيين المحور وأدوارها أو حدودها في [Subcore 10-C §5.3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#53-rights-floor-and-article-inputs).
+
+**Application limits**
+
+تشير هذه الخطوة إلى المصادر الصحيحة فقط. لا تعد فتح السؤال 1 ولا تدخل وقائع لم يتحقق منها.
+
+- لا تضف مقياساً أو درجة، ولا تحسب الواقعة مرتين عبر مصادر مختلفة، ولا تدمج المحورين أو تطبق جميع المصادر على كل سجل.
+- تظل المساهمة والانتهاك مقاسين على نحو منفصل. تقع عواقب المادة XXIX خارج السؤال 2. وتظل مراجعة التعيين في الفصل الرابع عشر منفصلة عن خانة الأثر هنا.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_8_rules_partial.md; unreviewed. -->
+
+### 8. Unified Proportional LEQU Scale — Contribution and Violation Axes
+
+**Reader guidance (non-operative)**
+
+يتدرج المقياس بخمسة أضعاف عند مرجع s = 7 = وحدة LEQU واحدة. الحد الأدنى للخانة s في كلا المحورين هو 5^(s−7) LEQU للخانات 2–9، وتبدأ الخانة 1 من الصفر. يجوز للتنفيذ المعتمد نشر العتبات الرقمية وأمثلة المعايرة. تشمل الخانة 1 خط أساس دستوريًا متحققًا منه على محور المساهمة وخسارة متحققًا منها دون أول عتبة موجبة على محور الانتهاك. غياب المساهمة أو الانتهاك لا يشكل بحد ذاته سجل s = 1.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_8_chart.md; unreviewed. -->
+
+```mermaid
+flowchart TB
+    subgraph PRE["استخدم الجدول 2 بعد اكتمال الثلاثة فقط"]
+        direction LR
+        P1["السؤال 1: تأكيد ما حدث"]
+        P2["§3–§5، §6.2 السؤال 2: قياس المنفعة أو الخسارة المتحقق منها"]
+        P3["§7 المصادر الدستورية: تحديد المصادر المطلوبة"]
+        P1 ~~~ P2 ~~~ P3
+    end
+    Dm["أبعاد القياس: العمق ونطاق الكائنات ذات الإحساس والهشاشة<br/>والمدة والدوام أو عدم القابلية للعكس والمدى والأهمية<br/>الدستورية"]
+    K["تقييم النتائج المتحقق منها بالكامل عبر الأبعاد: الإصابة<br/>البدنية والصدمة النفسية والإكراه والحرمان من الحرية أو<br/>تعريضها للخطر والضرر التراكمي وسائر المنفعة أو الخسارة<br/>المعترف بها"]
+    E["تطبيق التناسب لتقدير أثر LEQU المتكامل. تشكل الأبعاد<br/>التقدير ولا تمنح زيادات مستقلة للخانة"]
+    A["تعيين خانة واحدة من التقدير المتكامل باستخدام الجدول 2.<br/>شرح أثر كل بعد جوهري ولماذا لم تتحكم الأبعاد المستبعدة"]
+    M["كل تعيين قابل للتتبع والتدقيق والطعن ويلتزم الحد الأدنى<br/>للحقوق. المساهمة لا تنقل الأعباء إلى الغير وتتسق مع<br/>الدستور"]
+    D["تسجيل طبيعة السلوك في أوصاف مستقلة قابلة للتتبع. قد تحكم<br/>الإسناد وشدة المراجعة والضمانات والعلاج أو تعيين الفصل<br/>الثالث عشر"]
+    G["لا تغير الخانة لمجرد الواجب أو الإهمال أو القصد أو الإخفاء<br/>أو التكرار أو التفـاقم أو الإكراه أو العنف أو خطر الحرية<br/>أو قابلية التصحيح أو النتيجة المفضلة. لا تستنتج الطبيعة من<br/>المقدار ولا تستبدل بها المقدار المتحقق منه"]
+    Q{"هل تغير النتائج المتحقق منها أثر LEQU المتكامل؟"}
+    Y(["تتحرك الخانة بقدر تغير التقدير فقط"])
+    N(["طبيعة السلوك لا تغير الخانة"])
+    PRE --> Dm
+    PRE --> K
+    Dm --> E
+    K --> E
+    E --> A --> M
+    M --> D
+    M --> G
+    D --> Q
+    G --> Q
+    Q -->|نعم| Y
+    Q -->|لا| N
+    style PRE fill:#0f172a,stroke:#64748b,color:#ffffff,stroke-dasharray: 5 5
+    style P1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style P3 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style Dm fill:#1e293b,stroke:#64748b,color:#ffffff
+    style K fill:#1e293b,stroke:#64748b,color:#ffffff
+    style E fill:#1e293b,stroke:#db2777,color:#ffffff
+    style A fill:#1e293b,stroke:#db2777,color:#ffffff
+    style M fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style D fill:#1e293b,stroke:#db2777,color:#ffffff
+    style G fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Q fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Y fill:#1e293b,stroke:#64748b,color:#ffffff
+    style N fill:#1e293b,stroke:#64748b,color:#ffffff
+```
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_8_rules_partial (rules).md; unreviewed. -->
+
+**Assignment rule**
+
+استخدم الجدول 2 بعد أن يؤكد السؤال 1 ما حدث، ويقيس السؤال 2 المنفعة أو الخسارة المتحقق منها بتطبيق §§3–5 و6.2، وتحدد مصادر §7. عيّن خانة واحدة من تقدير LEQU المتكامل. اشرح أثر كل بُعد جوهري ولماذا لم تتحكم الأبعاد المستبعدة.
+
+يجب أن يستوفي كل تعيين قابلية التتبع والتدقيق والاعتراض والحد الأدنى للحقوق المنطبق. ويجب أن تستوفي المساهمة أيضًا عدم نقل الأعباء إلى الغير والاتساق الدستوري.
+
+**Proportionality and conduct character**
+
+طبّق التناسب على العمق ونطاق الكائنات ذات الإحساس والهشاشة والمدة والدوام أو عدم القابلية للعكس والمدى والأهمية الدستورية. تشكل الأبعاد التقدير ولا تمنح زيادات مستقلة للخانة. قيّم كامل النتائج المتحقق منها، ومنها الإصابة البدنية والصدمة النفسية والإكراه والحرمان من الحرية أو تعريضها للخطر والضرر التراكمي وأي منفعة أو خسارة أخرى يعترف بها الدستور. سجّل طبيعة السلوك في أوصاف منفصلة قابلة للتتبع دون تغيير الخانة. لا تستنتج الطبيعة من المقدار ولا تستبدل بها المقدار المتحقق منه.
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§8 and Table 2](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_8_table_labels.md; unreviewed. -->
+
+**Human-readable anchor**
+
+باستخدام عمر بشري من 80 عاماً مثالاً للمعايرة، يُقرأ العمود الأوسط صعوداً كمنفعة تعادل حياة كاملة أو وقت قابل للاستخدام أو موارد وقدرات متوافقة مع الحقوق مضافة. ونزولاً يُقرأ كخسارة أو حرمان أو هدر أو إغلاق مكافئ. لا تُحسب كمية الموارد وحدها، فالنتيجة الدستورية التي تحققها أو تمنعها هي الحاكمة.
+
+**Table 2**
+
+| `s` | معايرة عمر بشري 80 عاماً — منفعة مضافة / خسارة مفروضة | محور المساهمة | محور الانتهاك |
+| ---: | --- | --- | --- |
+| 1 | أقل من نحو **9 أيام** | **مساهمة أساسية طفيفة** — استيفاء متحقق منه للحد الدستوري في النطاق المقيم، وأي تحسين قابل للقياس دون s = 2. | **أثر دستوري طفيف** — خسارة أو إعاقة تشغيلية متحققة دون s = 2، تشمل عيباً شكلياً دون ضرر جوهري مثبت. |
+| 2 | نحو **9–47 أيام** | **مساهمة أساسية صغيرة** — أداء موثوق ومحدود فوق الحد الأدنى في هذا المستوى. | **أثر دستوري صغير** — خسارة محدودة متحققة في هذا المستوى. |
+| 3 | نحو **47 أيام–8 أشهر** | **مساهمة إيجابية جوهرية** — منفعة قابلة للإثبات فوق الأساس في هذا المستوى. | **أثر دستوري جوهري** — خسارة جوهرية متحققة في هذا المستوى. |
+| 4 | نحو **8 أشهر–3.2 سنوات** | **مساهمة إيجابية كبيرة** — منفعة متحققة أعمق أو دائمة أو متكررة أو تستجيب للهشاشة أو أوسع. | **أثر دستوري كبير** — خسارة دستورية كبيرة متحققة. |
+| 5 | نحو **3.2–16 سنوات** | **مساهمة رعاية إيجابية جسيمة** — رعاية دائمة أو تنسيق أو صيانة أو إصلاح أو منفعة مستدامة مماثلة. | **أثر دستوري جسيم** — خسارة دستورية جسيمة متحققة. |
+| 6 | نحو **16–80 سنوات** | **مساهمة رعاية إيجابية كبرى** — منفعة كبيرة متحققة تقترب من LEQU واحد. | **أثر دستوري كبير جداً** — خسارة كبيرة متحققة تقترب من LEQU واحد. |
+| 7 | نحو **1–5 أعمار** (**80–400 سنوات**) | **بطل معترف به** — وحدة LEQU واحدة على الأقل من منفعة متحققة متسقة دستورياً. | **أثر دستوري شديد** — وحدة LEQU واحدة على الأقل من خسارة دستورية متحققة. |
+| 8 | نحو **5–25 أعمار** (**400–2,000 سنوات**) | **بطل متميز** — منفعة متحققة تتجاوز s = 7 مادياً. | **أثر دستوري بالغ** — خسارة متحققة تتجاوز s = 7 مادياً. |
+| 9 | على الأقل **25 أعمار** (**2,000+ سنوات**) | **بطل نموذجي** — منفعة متحققة تتجاوز s = 8 مادياً. | **أثر دستوري كارثي** — خسارة متحققة تتجاوز s = 8 مادياً. |
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_8_implementation.md; unreviewed. -->
+
+**Implementation interop note**
+
+تدعم هذه الأداة التشغيل البيني وفئات هذا الملف العملية ولا تنشئ نظام فئات موازياً.
+
+تحدد حقول عرض الخانة المقروءة آلياً (sub_tier وsub_tier_display والحقول ذات الصلة) في CH06_NINE_SLOT_STANDING_SCALE.md وch06_nine_slot_constants.json. خريطة النطاقات الأربعة أداة للتشغيل البيني ولا تضيف عمود نطاق أولي إلى الجدول 2.
+
+يتضمن LEQU_CALIBRATION_REFERENCE.md طريقة مرجعية وأمثلة تعيين خانات، بما فيها الكائنات ذات الإحساس بأوزان ونقاط الحالة المحفوظة وغياب معدل وفاة ثابت. لا تحل محل العتبات المشتركة وقاعدة التعيين النسبي في §8 ولا تعين سجلاً حياً أو تقرر من يحسب.
+
+يجوز للتنفيذ المعتمد نشر تقديرات LEQU وتسميات عرض بمفاتيح. لا تستبدل العتبات المشتركة وقاعدة التناسب في §8 أو ضمانات التعيين في الفصل الرابع عشر إلا بتغيير وثيقة مطابق.
+
+[CH06_NINE_SLOT_STANDING_SCALE.md](../../../../implementation/CH06_NINE_SLOT_STANDING_SCALE.md) · [ch06_nine_slot_constants.json](../../../../implementation/ch06_nine_slot_constants.json) · [LEQU_CALIBRATION_REFERENCE.md](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+> **Gap / review needed (§8):** Mixed English headings and units; reconcile rules, table, chart and implementation note in source order. Chart is a draft.
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_9.md; unreviewed. -->
+
+### 9. Standard Contribution Measures
+
+يجوز للتنفيذ المعتمد نشر مقاييس مساهمة معيارية، وهي تقدير افتراضي للسؤال 2 يتضمن LEQU والنطاق وأوصاف مسار المنفعة لأداء متكرر متحقق منه في نطاق محدد. منها جمع النفايات في مقطع محدد أو استعادة مجرى مائي أو قطعة أرض أو دورة صيانة. توضح هذه المقاييس قيمة الرعاية الروتينية دون تقدير خاص لكل حالة.
+
+لا يطبق المعيار إلا بعد تحقق السؤال 1 من المهمة ونطاقها والجهة المسماة. لا يحل محل التحقق. هو حد أدنى للأداء المعتاد وليس سقفاً. تقاس الطريقة الأفضل أو النتيجة الأطول أو العبء الخارجي الأقل أو المنفعة الأوسع بالأثر الفعلي المتحقق منه وفق §6.2. ويقاس الأداء الناقص في النطاق أو الدوام بما تحقق منه لا بالتسمية.
+
+تراجع المعايير وفق جدول منشور وتحدث أسسها مع تحسن الكفاءة. يسري التعديل مستقبلاً وتحتفظ السجلات المفتوحة بأساسها وفق 10-B §6.4 إلا إذا كان خاطئاً عند التسجيل. يجب أن يستند التعديل إلى الأدلة وينشر ويقبل الطعن. لا يجوز قمع الاعتراف بفئة عمل أو مجتمع أو مجموعة أو خفض المعيار أسرع من مكسب الكفاءة المتحقق منه.
+
+لا ينشئ المعيار حصة أو واجب أداء أو حاجز كفاءة بموجب الفصل الحادي عشر §3.2. تحكم قاعدة الصمت الافتراضي 10-B §4.2 ولا ينشأ سجل لمن لم يؤد المهمة. مكتب وضع المعيار أو مراجعته يتولى السياسة بموجب 10-B §7.1 وهو منفصل عن مكتب التحقق وعن الطرف الذي يقاس الاعتراف به.
+
+لا تتجاوز المعايير §8 أو الفصل الثاني أو الحد الأدنى للحقوق في الفصل الرابع. الطريقة والجدول في LEQU_CALIBRATION_REFERENCE.md يدعمان العملية ولا يحددان سجلاً حياً.
+
+[10-B §6.5](../../../../subcore_10.020_standing_assessment.md#65-implementation-tools) · [10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [10-B §6.4](../../../../subcore_10.020_standing_assessment.md#64-versioning) · [10-B §4.2](../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) · [10-B §7.1](../../../../subcore_10.020_standing_assessment.md#71-separation-of-duties) · [Chapter Eleven §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Two §3.2](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) · [Chapter Two §19](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [LEQU reference](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_10.md; unreviewed. -->
+
+### 10. Measurement Illustrations
+
+يقيس المثال 8 مساهمة استعادة ضفة النهر التعاونية من وقائع السؤال 1 إلى مخرجات السؤال 2. ويقيس المثال 9 انتهاكاً متحققاً من إهمال مسؤول حوض المياه مع إخفاء نتائج الاختبار، ولا تعوضه مساهمة مرتبطة به. أمثلة CJS-14.105 لا تضيف قاعدة.
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+
+<!-- Existing draft excerpt: standing_other_locales/ar__section_11_guide_partial.md; unreviewed. -->
+
+### 11. Hand-Off to Question 3 — Cross-Question Measurement Hooks
+
+قد تهم الواقعة السؤالين أو محوراً واحداً فقط. سجل استخدامها في السؤالين 2 و3 منفصلاً دون جمع أو عد مزدوج. تقاس المساهمة والانتهاك منفصلين دون مقاصة. يفصل §11.1 بين تأخر الاستجابة للمشكلة وتأخر العلاج، وبين عدد المتأثرين وتوزيع المسؤولية أو التحكم.
+
+**الخاصية المتحقق منها / المرجع للسؤال 2 في الملف / مرجع تكامل السؤال 3**
+
+**وقائع تتصل بالمساهمة أيضاً**
+
+| الخاصية المتحقق منها | المرجع للسؤال 2 في الملف | مرجع تكامل السؤال 3 |
+| --- | --- | --- |
+| **ضرر محوّل إلى الغير / عبء مخفي** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — قد يحجب التصريح أو يضيقه حتى الإصلاح |
+| **تمكين نظامي / هيكلي** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **سوء سلوك النظام** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — ضمانات التفويض أو أقفال السلطة في المؤسسة |
+| **خطر الخروج / الاحتجاز أو الإغلاق** | [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) · **سوء سلوك الخروج والإغلاق** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — ضمانات التفويض أو حجب مسار الخروج |
+| **إصلاح إمكانية الوصول / عوائق المشاركة** | **الوصول والشمول** [§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) | [11 §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) — حاجز التجربة الشاملة أو المسار المقيد |
+
+**كيفية حدوث الضرر**
+
+المرجع الافتراضي للسؤال 2 في كل صف هو §4.2.2. يذكر أي مرجع إضافي بعده. [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+
+| الخاصية المتحقق منها | المرجع للسؤال 2 في الملف | مرجع تكامل السؤال 3 |
+| --- | --- | --- |
+| **عرقلة المساءلة** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **سوء سلوك عرقلة المساءلة** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [§4.4](../../../../core_12.000_violation_consequences.md#44-special-violation-rules) · [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) · [10-F §4.4](../../../../subcore_10.060_standing_integration.md#44-processing-order) — أقفال نطاق المسار المقيد؛ لا قفل خاص لهذه الفئة؛ تعيين الفصل الرابع عشر فقط عبر مراجعة سوء السلوك غير الدستوري وفق 10-F §4.4 |
+| **إضرار بنزاهة المنتدى** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §4.5](../../../../core_12.000_violation_consequences.md#45-special-locks) — آثار قفل نزاهة المنتدى |
+| **خداع / إخفاء / مراوغة** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — قفل مشدد للإخفاء أو المراوغة |
+| **استمرار / نمط / تكرار بعد الإخطار** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — قفل التكرار والاستمرار |
+| **عنف / إكراه / خطر الحرية** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · **سوء السلوك العنيف** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — أقفال الحماية والضمان |
+| **قسوة** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [القسوة](../../../../subcore_03.070_band_accountability_3.md#cruelty) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) · [12 §3.3](../../../../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) — أقفال الحماية وتعبير ترميمي غير مهين عند استخدامه |
+| **تشتت المسؤولية أو التحكم** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · الربط الخاص بالفاعل [10-B §6.1](../../../../subcore_10.020_standing_assessment.md#61-minimum-record-contents) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — توسيع نطاق المسار المقيد أو النظر في إساءة استخدام المؤسسة |
+| **مشاركة مذعنة / عدم المقاومة** | المرجع الافتراضي [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — نطاق المسار المقيد وآثار التكرار |
+
+**أنواع ضرر لها وصف انتهاك خاص**
+
+| الخاصية المتحقق منها | المرجع للسؤال 2 في الملف | مرجع تكامل السؤال 3 |
+| --- | --- | --- |
+| **منع الوصول / ضرر عائق المشاركة** | **سوء سلوك الوصول والمشاركة** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — حجب مسارات المشاركة وإمكانية الوصول المسماة |
+| **ضرر الخصوصية / ملكية الذات** | **سوء سلوك الخصوصية وملكية الذات** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — حجب مسارات البيانات أو الصورة أو النشر أو الحالة الداخلية |
+| **إخفاء دورة الحياة / عدم القابلية للعكس** | **سوء سلوك دورة الحياة وعدم القابلية للعكس** [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) | [12 §3.2](../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) — حجب النشر وسلطة دورة الحياة |
+
+[10-F §5](../../../../subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) · [10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge) · [10-F continuation](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+#### 11.1 Similar-Looking Facts That Must Stay Separate
+
+- يساعد تأخر الاستجابة للمشكلة الأصلية أو تصعيدها في قياس السؤال 2 وفق §4.2. أما تأخر بدء العلاج أو تنفيذه فهو واقعة لاحقة للسؤال 3 وفق الفصل الثالث عشر §5.5.
+- يساعد عدد الكائنات ذات الإحساس المتأثرة في قياس حجم المنفعة أو الضرر وفق §4.2. توزيع المسؤولية أو التحكم يتعلق بالمسؤولية الخاصة بالفاعل وتشتتها والنطاق المحتمل للمسار المقيد في السؤال 3.
+
+[§4.2](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) · [Chapter Thirteen §5.5](../../../../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation)
+
+> **Gap / review needed (§11):** Compact owner/effect tables; check every row and source link. Headings retain English.
+
+> **Review needed:** Check all excerpts, labels, tables, chart, links and omitted Trace against the canonical source.
