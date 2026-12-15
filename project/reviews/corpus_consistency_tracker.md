@@ -79,7 +79,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Done |  |
 | 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
 | 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
-| 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Done | Migration candidates: §6 seat catalog (Subcore 6-A §1.3 says the seat types are fixed here), §7 issuer of last resort and joint practice, §9 private Primary Role registers |
+| 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Done | Moved: §6 to Subcore 6-A §5, §7 to Subcore 11-A §4.6. Candidate left: §9 private Primary Role registers |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
 | 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Done |  |
 | 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Done |  |

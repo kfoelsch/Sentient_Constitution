@@ -803,10 +803,6 @@
       "snippet": "This subsection implements, and must not narrow, [Chapter Twelve §3.4](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (*Remed"
     },
     {
-      "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::2d1589b12dd8",
-      "snippet": "- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical foru"
-    },
-    {
       "key": "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md::c2e41e346c63",
       "snippet": "Granted [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) clearance cannot ope"
     },
@@ -2033,6 +2029,10 @@
     {
       "key": "subcore_10.060_standing_integration.md::82e099668fb3",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::98369b31450e",
+      "snippet": "- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical foru"
     },
     {
       "key": "subcore_12.010_special_locks.md::026a700c9146",

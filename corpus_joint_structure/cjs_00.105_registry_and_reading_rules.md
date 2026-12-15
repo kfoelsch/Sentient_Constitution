@@ -371,7 +371,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 |---|---|---|---|
 | **Watch period** | period | Keeping a matter open after a verified resolution to see whether it holds | [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) |
 | **Order term** | term | The life of a contraction order | [Subcore 12-C §7 Contraction Order](../subcore_12.030_consequence_orders_dissolution.md#7-contraction-order) |
-| **Host replacement window** | window | Time for members to adopt another host after a host fails | [CI-20.205 §7](../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-7-practice-license-practice-clearance-and-joint-professional-practice) (*Practice License, Practice Clearance, and Joint Professional Practice*) |
+| **Host replacement window** | window | Time for members to adopt another host after a host fails | [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) |
 | **Cooling-off period** | period | The gap before a former member, panelist, or staff member may take an influence role | [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) |
 
 **D. Records and phasing**

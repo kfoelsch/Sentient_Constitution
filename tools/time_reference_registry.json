@@ -48,15 +48,15 @@
     },
     {
       "name": "watch period",
-      "owner": "CI-12.210 §3"
+      "owner": "Subcore 12-C §5"
     },
     {
       "name": "order term",
-      "owner": "CI-19.205 §2"
+      "owner": "Subcore 12-C §7"
     },
     {
       "name": "host replacement window",
-      "owner": "CI-20.205 §7"
+      "owner": "Subcore 11-A §4.6"
     },
     {
       "name": "cooling-off period",
@@ -274,12 +274,12 @@
   "scaled_windows": [
     {
       "name": "response window",
-      "owner": "Chapter Five §3.6 and §8; CI-12.210 §3",
+      "owner": "Chapter Five §3.6 and §8; Subcore 12-C §5",
       "takes": "the intake target of the Tier that matches the Chartered Party's class"
     },
     {
       "name": "resolution window",
-      "owner": "Chapter Five §3.6 and §8; CI-12.210 §3",
+      "owner": "Chapter Five §3.6 and §8; Subcore 12-C §5",
       "takes": "the outer bound of the Tier that matches the Chartered Party's class"
     }
   ],

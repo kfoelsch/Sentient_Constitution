@@ -1050,7 +1050,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
   - [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (17.000 §3.2) for the competence and the practice level; and
   - [Subcore 7-E §4.3 Practice License and Clearance Findings](subcore_07.050_public_risk_office.md#43-practice-license-and-clearance-findings) (S7-E §4.3) for the risk finding.
-- Downstream: **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*).
+- Downstream: [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
 </details>
 
 <details>
@@ -1063,7 +1063,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Practice License, Practice Clearance, and Joint Professional Practice](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-7-practice-license-practice-clearance-and-joint-professional-practice).
+<br>
 
 *In plain terms: a sentient may need a practice license or clearance before doing certain risky work for others, such as surgery or food handling, but only where nothing lighter would protect those at risk. Neither can stop anyone from starting or running an institution or business.*
 

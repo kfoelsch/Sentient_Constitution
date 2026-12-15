@@ -764,7 +764,7 @@ Implication can exist without misalignment. Misalignment always implies material
     Apply all domain questions together under these rules:
     - **One yes is enough:** An Operating Party is covered when any one question gets a yes. A no in one domain does not cancel a yes in another.
     - **A practice license settles Safety:**
-      - **a license makes the act material:** a technical forum finding that names a practice license for an act (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)) is also a finding that the act is material under Safety. An Operating Party that performs a licensed act for others is therefore at least Class L;
+      - **a license makes the act material:** a technical forum finding that names a practice license for an act ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) is also a finding that the act is material under Safety. An Operating Party that performs a licensed act for others is therefore at least Class L;
       - **a clearance does not:** a practice clearance does not by itself make an Operating Party Class L. Its class is decided here, as for any Operating Party; and
       - **no license needed:** being Class L never requires a license or clearance.
     - **Count related Operating Parties together:** Add up the activity of Operating Parties that are really one operation. This applies in two cases:
@@ -778,7 +778,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - funding alone;
         - shared premises or vendors;
         - overlapping membership; and
-        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice (**CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*)).
+        - adopting the same host's System Charter or Institutional Charter and Charter Role Map in a joint professional practice ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)).
 
         A funder is part of the operation only if its funding gives it power to direct or override the activity.
       - **Operating Parties pressing on a stressed shared system:** where many Operating Parties draw on or load the same river, market, or network and it is already under strain, each is judged by the part it adds to the total strain, not in isolation:
