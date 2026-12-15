@@ -93,11 +93,39 @@ LEQU के हर उपयोग पर ये सीमाएँ लागू
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.
 
-### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: hi__section_4_2.md; unreviewed. -->
 
-> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
+#### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+योगदान या उल्लंघन का स्लॉट (1–9) और लागू लाभ या हानि मार्ग-विवरण तय करने के लिए तीन भागों पर काम करें। कई विवरण साथ लागू हो सकते हैं। §4.1 के अनुसार परिणाम प्रत्येक अक्ष के स्थिति अभिलेख में लिखें। §8 दूसरे भाग में लाभ और हानि के लिए एक ही पैमाना देता है। कुल को LEQU में मापता है, जो लगभग एक पूरे जीवन के कल्याण के बराबर है। योगदान स्लॉट चार बैंड में हैं।
+
+देखें कि परिणाम कैसे हुआ। योगदान में आचरण की गुणवत्ता लाभ को बढ़ा या सीमित कर सकती है। पता लगने की क्षमता, सावधानी, दूसरों पर लागत न डालना और संवैधानिक अनुरूपता जाँचें। पाँच जाँचें §4.2.1 में हैं। उल्लंघन में आचरण का चरित्र प्रभाव के आकार से अलग दर्ज होता है। कर्तव्य, लापरवाही, छल, छिपाना, जवाबदेही में बाधा, दबाव, हिंसा, मंशा, क्रूरता और संरचनात्मक सहायता जिम्मेदारी, सुरक्षा और प्रतिक्रिया को आकार देते हैं। इनमें से कोई स्लॉट नहीं बदलता। दर्ज करने के नियम §4.2.2 में हैं।
+
+आकार स्लॉट तय करता है। मुख्य माप योगदान के लिए LEQU में कुल सत्यापित भलाई या उल्लंघन के लिए कुल सत्यापित संवैधानिक हानि है। अध्याय चौदह का दुराचार निर्धारण अलग है।
+
+- प्रभावित संवेदनशील प्राणियों की संख्या, प्रभाव की गहराई और उनकी असुरक्षा LEQU अनुमान तथा लाभ या हानि के महत्व को समायोजित करते हैं।
+- अवधि अनुमान बदलती है। टिकाऊ देखरेख, पीढ़ियों तक लाभ या स्थायी संस्थागत मरम्मत उच्च योगदान स्लॉट की ओर संकेत करते हैं। स्थायी आघात, अपरिवर्तनीय हानि और स्वयं कार्य करने की क्षमता की स्थायी क्षति कुल हानि का अनुमान बढ़ाते हैं।
+- समुदायों, संस्थाओं या सभ्यता के स्तर तक पहुँच संबंधित अक्ष पर लाभ या हानि का अनुमान बढ़ा सकती है। §6.2 और भौतिक महत्व के नियम लागू हैं।
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+सत्यापित लाभ या हानि के मार्ग नाम दें। कई साथ लागू हो सकते हैं और §5.1 तथा §5.2 की सूचियों के अनुसार जुड़ते हैं।
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+##### [4.2.1 How the Way a Benefit Was Produced Affects What Counts](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) (English source heading)
+
+- सूचना के बाद शीघ्र सत्यापित मरम्मत वास्तविक प्रदर्शनीय लाभ दे तो उसे परिश्रम माना जा सकता है।
+- दूसरों पर डाली गई हानि या छिपा बोझ विवादित मार्ग के लाभ को सीमित करता है या हटा देता है।
+- संकीर्ण हितों द्वारा कब्जे का सत्यापित जोखिम, संरचनात्मक निर्भरता या निकास और फँसाव का डिजाइन अच्छी देखरेख का श्रेय सीमित करता है।
+- पहुँच या भागीदारी की बाधा की सत्यापित मरम्मत लाभ का महत्व बढ़ा सकती है और §5.1 के पहुँच और समावेशन विवरण का समर्थन कर सकती है।
+- संविधान-विरोधी प्रोत्साहन, असंवैधानिक आचरण या गंभीर रूप से दोषपूर्ण प्रक्रिया से मिला महत्वपूर्ण पुरस्कार सामान्यतः लाभ नहीं गिना जाता। अध्याय बारह §4.4.2 और अनुच्छेद XXXIII-A की अंगीकरण संक्रमण सीमा लागू करें।
+
+[§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)
+
+> **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

@@ -103,6 +103,9 @@ def build():
     for locale in LOCALES:
         for section, group_b, other, gap in ROWS:
             names = group_b if locale in GROUP_B else other
+            if locale in SECTION4_LOCALES and section in ("4.2", "4.2.1"):
+                names = ["assembly:section_4_2"]
+                gap = "Prose or list draft; compare the source table, labels, links and conditions."
             if locale in SECTION4_LOCALES and section in ("4", "4.1"):
                 names = ["assembly:section_4_4_1"]
                 gap = ("Prose draft only. Check Trace and table structure against the source."

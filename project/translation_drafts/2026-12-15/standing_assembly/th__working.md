@@ -93,11 +93,39 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.
 
-### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: th__section_4_2.md; unreviewed. -->
 
-> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
+#### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+ในการกำหนดระดับของการมีส่วนร่วมหรือการละเมิด (1–9) และคำอธิบายเส้นทางประโยชน์หรือความเสียหายที่ใช้ได้ ให้พิจารณาสามส่วน คำอธิบายหลายรายการอาจใช้ร่วมกัน บันทึกผลในบันทึกสถานะของแต่ละแกนตาม §4.1 §8 ให้มาตราเดียวกันสำหรับประโยชน์และความเสียหายในส่วนที่สอง โดยวัดยอดรวมเป็น LEQU ซึ่งใกล้เคียงกับความเป็นอยู่ที่ดีตลอดหนึ่งชีวิต ระดับการมีส่วนร่วมแบ่งเป็นสี่ช่วง
+
+ตรวจว่าผลเกิดขึ้นอย่างไร สำหรับการมีส่วนร่วม คุณภาพความประพฤติอาจเพิ่มหรือจำกัดประโยชน์ที่นับ โดยพิจารณาการสืบย้อน ความรอบคอบ การไม่ผลักต้นทุนให้ผู้อื่น และความสอดคล้องตามรัฐธรรมนูญ การตรวจห้าข้ออยู่ใน §4.2.1 สำหรับการละเมิด ให้บันทึกลักษณะความประพฤติแยกจากขนาดผลกระทบ หน้าที่ ความประมาท การหลอกลวง การปกปิด การขัดขวางความรับผิด การบังคับ ความรุนแรง เจตนา ความโหดร้าย และการเอื้อเชิงโครงสร้างมีผลต่อการระบุความรับผิด มาตรการคุ้มครอง และการตอบสนอง สิ่งเหล่านี้ไม่เปลี่ยนระดับ กฎการบันทึกอยู่ใน §4.2.2
+
+ขนาดเป็นตัวกำหนดระดับ มาตราหลักคือความดีที่ตรวจสอบแล้วทั้งหมดใน LEQU สำหรับการมีส่วนร่วม หรือความสูญเสียตามรัฐธรรมนูญที่ตรวจสอบแล้วทั้งหมดสำหรับการละเมิด การกำหนดความประพฤติมิชอบในบทที่ 14 แยกต่างหาก
+
+- จำนวนสิ่งมีความรู้สึกที่ได้รับผล ความลึก และความเปราะบางของพวกเขาปรับประมาณการ LEQU และความสำคัญของประโยชน์หรือความเสียหาย
+- ระยะเวลาปรับประมาณการ การดูแลที่ยั่งยืน ประโยชน์ข้ามรุ่น หรือการซ่อมแซมสถาบันที่ยั่งยืนชี้ไปยังระดับการมีส่วนร่วมที่สูงขึ้น บาดแผลทางใจที่คงอยู่ ความสูญเสียที่ย้อนคืนไม่ได้ และความเสียหายถาวรต่อความสามารถในการลงมือทำเพิ่มประมาณการความสูญเสีย
+- การแผ่ไปข้ามชุมชน สถาบัน หรือระดับอารยธรรมอาจเพิ่มประมาณการประโยชน์หรือความเสียหายในแกนนั้น ใช้ §6.2 และหลักความสำคัญ
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+ระบุเส้นทางประโยชน์หรือความเสียหายที่ตรวจสอบแล้ว หลายเส้นทางอาจใช้ร่วมกันและบันทึกสะสมตามรายการ §5.1 และ §5.2
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+##### [4.2.1 How the Way a Benefit Was Produced Affects What Counts](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) (English source heading)
+
+- การแก้ไขอย่างรวดเร็วและตรวจสอบแล้วหลังได้รับแจ้งอาจนับเป็นความใส่ใจรับผิดชอบ หากให้ประโยชน์จริงที่พิสูจน์ได้
+- ความเสียหายที่ผลักให้ผู้อื่นหรือภาระที่ซ่อนอยู่จำกัดหรือตัดประโยชน์ที่ให้แก่เส้นทางที่โต้แย้ง
+- ความเสี่ยงที่ตรวจสอบแล้วว่าจะถูกผลประโยชน์เฉพาะกลุ่มครอบงำ การพึ่งพาเชิงโครงสร้าง หรือการออกแบบให้ติดล็อกจำกัดเครดิตการดูแลที่ดี
+- การแก้สิ่งกีดขวางการเข้าถึงหรือการมีส่วนร่วมที่ตรวจสอบแล้วอาจเพิ่มความสำคัญของประโยชน์และสนับสนุนคำอธิบายการเข้าถึงและการมีส่วนรวมใน §5.1
+- รางวัลสำคัญจากแรงจูงใจที่ขัดรัฐธรรมนูญ ความประพฤติที่ขัดรัฐธรรมนูญ หรือกระบวนการบกพร่องอย่างมีสาระสำคัญ โดยปกติไม่นับเป็นประโยชน์ ใช้บทที่สิบสอง §4.4.2 และข้อจำกัดการเปลี่ยนผ่านสู่การยอมรับในมาตรา XXXIII-A
+
+[§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)
+
+> **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

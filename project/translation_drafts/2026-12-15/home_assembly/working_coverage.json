@@ -161,7 +161,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/mr__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English text and terms may remain.",
       "§3: unreviewed candidate; English text and terms may remain.",
       "§4: unreviewed candidate; English text and terms may remain.",
@@ -196,9 +196,11 @@
         "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
       ]
     },
-    "additional_candidates": [],
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/mr__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",
@@ -263,7 +265,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/ru__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English text and terms may remain.",
       "§3: unreviewed candidate; English text and terms may remain.",
       "§4: unreviewed candidate; English text and terms may remain.",
@@ -298,9 +300,11 @@
         "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
       ]
     },
-    "additional_candidates": [],
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/ru__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",

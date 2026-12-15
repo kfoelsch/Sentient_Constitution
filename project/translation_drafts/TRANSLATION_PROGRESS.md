@@ -218,10 +218,26 @@ check source pins and link destinations. They do not verify translated meaning.
 
 | English source | Method and new coverage | Remaining |
 | --- | --- | --- |
-| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds opening and §1 candidates plus selected §7 fields for Indonesian, Japanese, Korean and Portuguese. | Other locales, mixed fields and semantic review remain open. |
-| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §4 opening and §4.1 prose for all 13 non-Group-B locales. | Table and Trace comparison, §§4.2–4.2.1, other locales and semantic review remain open. |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds opening and §1 candidates plus selected §7 fields for Indonesian, Japanese, Korean, Portuguese, Russian and Marathi. | Other locales, mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §4 opening and §4.1 prose for all 13 non-Group-B locales, with §§4.2–4.2.1 now drafted. | Table and Trace comparison, §4.2.2, §§5–6, other gaps and semantic review remain open. |
 
 These percentages are source comparisons, not measured token costs. Candidates remain unreviewed and unpublished.
+
+## Checkpoint cost decision, 2026-12-15
+
+The estimator compares historical English lines, not actual model usage. At
+four English characters per token, the approximate break-even headroom for
+reuse is as follows.
+
+| English source | Changed versus full per locale | Decision |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | 1,880 versus 11,241 English-equivalent tokens. About 9,361 tokens remain for alignment and repair before fresh drafting becomes cheaper. | Prefer selective reuse of cheaply aligned directory labels and prose. Six Group B locales now have opening and §1 candidates. Draft missing passages from current English where no reliable translation exists. |
+| `subcore_10.040_standing_measurement.md` | 10,290 versus 15,858 English-equivalent tokens. About 5,568 tokens remain for alignment and repair. | Prefer fresh drafting for changed or missing sections. Retain aligned current-source excerpts. Partial historical drafts reduce the practical reuse benefit. |
+
+These are optimistic source-only comparisons. Old translation reads, target
+language expansion, prompts, tools, link repair, integration and semantic
+review can change the result. Record measured input and output usage if a
+controlled pilot becomes available. All candidates remain unreviewed.
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

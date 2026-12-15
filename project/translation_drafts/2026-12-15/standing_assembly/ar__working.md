@@ -93,11 +93,39 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.
 
-### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: ar__section_4_2.md; unreviewed. -->
 
-> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
+#### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+لتحديد خانة المساهمة على محور المساهمة أو خانة المخالفة على محور المخالفة (من 1 إلى 9)، وتحديد أوصاف المنفعة أو الضرر المنطبقة، اتبع الأجزاء الثلاثة. قد تنطبق عدة أوصاف معاً. سجل النتائج في سجل المكانة لكل محور وفق §4.1. يوضح §8 المقياس الموحد للمنفعة والضرر في الجزء الثاني، ويقدر الإجمالي بوحدات LEQU، أي ما يقارب رفاه حياة كاملة. تنقسم خانات المساهمة إلى أربع فئات.
+
+افحص كيف تحققت النتيجة. قد تزيد جودة السلوك في المساهمة مقدار المنفعة المحتسبة أو تحده، بحسب قابلية التتبع وعدم نقل التكاليف للغير والعناية والاتساق الدستوري. الفحوص الخمسة في §4.2.1. أما في المخالفة فيسجل طابع السلوك منفصلاً عن حجم الأثر. الواجب والإهمال والخداع والإخفاء وعرقلة المساءلة والإكراه والعنف والقصد والقسوة والتمكين البنيوي تحدد المسؤولية والضمانات والاستجابة. لا يغير أي منها الخانة؛ قواعد تسجيلها في §4.2.2.
+
+الحجم هو ما يحدد الخانة. المقياس الرئيسي هو إجمالي الخير المثبت للمساهمة بوحدات LEQU أو إجمالي الخسارة الدستورية المثبتة للمخالفة. يقرر الفصل الرابع عشر توصيف سوء السلوك بصورة منفصلة.
+
+- عدد الكائنات المعنية وعمق الأثر وهشاشتها تعدل تقدير LEQU ومدى أهمية المنفعة أو الضرر.
+- تعدل المدة التقدير. الرعاية الدائمة والمنفعة عبر الأجيال والإصلاح المؤسسي الدائم تشير نحو خانات المساهمة العليا. الصدمة المستمرة والخسارة غير القابلة للعكس والضرر الدائم بقدرة الكائنات على التصرف تزيد تقدير الخسارة.
+- قد يرفع الامتداد عبر المجتمعات أو المؤسسات أو على نطاق حضارة تقدير المنفعة أو الضرر، وفق المحور المعني. تنطبق قواعد §6.2 ومفهوم الأهمية المادية.
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+سمّ مسارات المنفعة أو الضرر المثبتة. قد ينطبق أكثر من مسار وتُجمع أوصافها وفق كتالوجي §5.1 و§5.2.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+##### [4.2.1 How the Way a Benefit Was Produced Affects What Counts](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) (English source heading)
+
+- قد يُحتسب الإصلاح السريع والمثبت بعد التنبيه اجتهاداً إذا أنتج منفعة حقيقية يمكن إثباتها.
+- الضرر المنقول إلى الآخرين أو العبء المخفي يحد المنفعة المنسوبة للمسار المتنازع عليه أو يستبعدها.
+- خطر الاستيلاء المثبت من مصالح ضيقة، والاعتماد البنيوي، وتصميم الخروج والاحتجاز تحد من رصيد الرعاية الجيدة.
+- قد يزيد الإصلاح المثبت لعائق الوصول أو المشاركة أهمية المنفعة ويدعم وصف الوصول والإدماج في §5.1.
+- المكافأة الكبيرة الناشئة عن حوافز مناقضة للدستور أو سلوك مضاد للدستور أو إجراء معيب مادياً لا تُحسب منفعة افتراضياً. طبق الفصل الثاني عشر §4.4.2 وحد الانتقال في المادة XXXIII-A.
+
+[§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)
+
+> **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

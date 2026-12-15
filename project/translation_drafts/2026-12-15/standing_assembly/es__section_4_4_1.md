@@ -18,4 +18,4 @@ La Pregunta 2 escribe las mediciones de cada eje en su Registro de Situación. L
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.

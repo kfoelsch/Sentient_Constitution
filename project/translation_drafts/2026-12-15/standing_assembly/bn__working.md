@@ -93,11 +93,39 @@ LEQU ব্যবহারের সময় নিম্নলিখিত স
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.
 
-### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: bn__section_4_2.md; unreviewed. -->
 
-> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
+#### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+অবদান অক্ষে বা লঙ্ঘন অক্ষে অবস্থান (১–৯) এবং প্রযোজ্য উপকার বা ক্ষতির পথ নির্ধারণে তিনটি অংশ অনুসরণ করুন। একাধিক বর্ণনা একসঙ্গে প্রযোজ্য হতে পারে। §4.1 অনুযায়ী প্রতিটি অক্ষের অবস্থান নথিতে ফল লিখুন। §8 দ্বিতীয় অংশের জন্য উপকার ও ক্ষতির অভিন্ন স্কেল দেয় এবং পূর্ণ জীবনের কল্যাণের আনুমানিক LEQU এককে মোট হিসাব ও অবস্থান নির্ধারণ করে। অবদান অক্ষে চারটি ব্যান্ড আছে।
+
+ফল কীভাবে ঘটেছে দেখুন। অবদানে আচরণের মান উপকার বাড়াতে বা সীমিত করতে পারে। তা কি অনুসরণযোগ্য, অন্যের ওপর খরচ না চাপিয়ে যত্নসহকারে এবং সংবিধানসম্মতভাবে হয়েছে? পাঁচটি পরীক্ষা §4.2.1-এ। লঙ্ঘনে আচরণের চরিত্র প্রভাবের আকার থেকে আলাদা। কর্তব্য, অবহেলা, প্রতারণা, গোপন, জবাবদিহি বাধা, জবরদস্তি, সহিংসতা, উদ্দেশ্য, নিষ্ঠুরতা ও কাঠামোগত সহায়তা দায়, সুরক্ষা ও প্রতিক্রিয়া নির্ধারণে ভূমিকা রাখে। এগুলি স্লট বদলায় না; নথির নিয়ম §4.2.2-এ।
+
+আকারই স্লট নির্ধারণ করে। মূল মাপ হলো অবদানের মোট যাচাইকৃত মঙ্গল LEQU-তে, অথবা লঙ্ঘনের মোট যাচাইকৃত সাংবিধানিক ক্ষতি। অধ্যায় ১৪-এর অসদাচরণ নির্ধারণ আলাদা।
+
+- কতজন সচেতন সত্তা কত গভীরভাবে প্রভাবিত এবং কতটা ঝুঁকিপূর্ণ তা LEQU অনুমান ও প্রভাবের গুরুত্ব বদলায়।
+- সময়কাল অনুমান বদলায়। স্থায়ী তত্ত্বাবধান, প্রজন্মজুড়ে উপকার বা প্রতিষ্ঠানের স্থায়ী মেরামত উচ্চ অবদান স্লটের দিকে নির্দেশ করে। দীর্ঘস্থায়ী আঘাত, অপরিবর্তনীয় ক্ষতি ও নিজে কাজ করার ক্ষমতার স্থায়ী ক্ষতি মোট ক্ষতির অনুমান বাড়ায়।
+- সম্প্রদায়, প্রতিষ্ঠান বা সভ্যতা জুড়ে বিস্তার সংশ্লিষ্ট অক্ষে উপকার বা ক্ষতির অনুমান বাড়াতে পারে। §6.2-এর নিয়ম ও গুরুত্বের ধারণা প্রযোজ্য।
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+যাচাইকৃত উপকার বা ক্ষতির পথগুলি নাম দিন। একাধিক প্রযোজ্য হলে §5.1 ও §5.2-এর তালিকা অনুযায়ী সবগুলি একত্রে লিখুন।
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+##### [4.2.1 How the Way a Benefit Was Produced Affects What Counts](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) (English source heading)
+
+- জানানোর পর দ্রুত যাচাইকৃত মেরামত বাস্তব প্রমাণযোগ্য উপকার দিলে তা যত্নশীলতা হিসেবে গণ্য হতে পারে।
+- অন্যের ওপর চাপানো ক্ষতি বা গোপন বোঝা বিতর্কিত পথের উপকার সীমিত করে বা বাদ দেয়।
+- সংকীর্ণ স্বার্থের দখলের যাচাইকৃত ঝুঁকি, কাঠামোগত নির্ভরতা বা বের হওয়া কঠিন করে এমন নকশা সুশাসনের কৃতিত্ব সীমিত করে।
+- প্রবেশ বা অংশগ্রহণের বাধার যাচাইকৃত মেরামত উপকারের গুরুত্ব বাড়াতে এবং §5.1-এর প্রবেশ ও অন্তর্ভুক্তির বর্ণনাকে সমর্থন করতে পারে।
+- সংবিধানবিরোধী প্রণোদনা, অসাংবিধানিক আচরণ বা গুরুত্বপূর্ণভাবে ত্রুটিপূর্ণ প্রক্রিয়া থেকে পাওয়া বড় পুরস্কার সাধারণত উপকার নয়। অধ্যায় ১২ §4.4.2 এবং অনুচ্ছেদ XXXIII-A-এর গ্রহণান্তর সীমা প্রয়োগ করুন।
+
+[§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)
+
+> **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

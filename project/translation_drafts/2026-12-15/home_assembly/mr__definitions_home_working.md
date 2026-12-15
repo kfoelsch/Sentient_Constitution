@@ -2,58 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# प्रकरण तीन: मूलभूत व्याख्या
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">संग्रहातील स्थान (नियम लागू करणारे नाही): फाइलची रचना आणि वाचनाचे नियम</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> ही फाइल **संवेदनक्षम जीवांच्या संविधानाचा भाग** आहे आणि उर्वरित मुख्य मजकुरासोबत एकच मजकूर म्हणून वाचल्यावरच **एकत्रितपणे बंधनकारक** आहे. यात **प्रकरण तीनचा भाग A** आहे — वाचकांसाठी मार्गदर्शन, स्वतंत्र व्याख्या आणि अवलंबित समूहांचे नियम, वर्णक्रमानुसार निर्देशिकेसह घटनात्मक होकायंत्र आणि उदाहरणांदाखल दोन संपूर्ण व्याख्या.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">वाचक मार्गदर्शन (नियम लागू करणारे नाही): वाचनक्रम आणि सोप्या भाषेतील नोंद</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> सोप्या भाषेतील वाचन नोंद. उच्चस्तरीय मूल्ये आणि दिशा यांसाठी **प्रकरण दोन**, व्याख्यांची रचना, अखंडता आणि पडताळणीच्या पद्धतींसाठी **उपमुख्य विभाग 3-A ते 3-C**, आणि मूलभूत **हक्कांच्या** किमान मर्यादेसाठी **प्रकरण चार** वाचा. मग अर्थनिर्णय, लेखापरीक्षण आणि न्यायनिर्णय यांमध्ये संज्ञांची अचूकता तपासण्यासाठी या प्रकरणाकडे परत या. (**प्रकरण चौदा** मधील *गैरवर्तन* आणि **प्रकरण दहा** मधील *दाद मागण्याचा अधिकार* यांसह इतर प्रकरणे त्यांच्या स्वतःच्या वाचनमार्गांनुसार लागू होतात. ती प्रकरण चारमधील हक्कांची किमान मर्यादा किंवा 3-A ते 3-C मधील व्याख्यांच्या पद्धतींची जागा घेत नाहीत.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+**मूलभूत व्याख्यांचे**, त्यात **अधिकारांची स्तररचना आणि अंतर्गत श्रेणीक्रम** तसेच **संग्रह** यांचेही, प्रकरण तीन हे घटनात्मक अधिकृत स्थान आहे.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. उद्देश, भूमिका आणि व्याप्ती
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*सोप्या भाषेत हे प्रकरण शब्दकोश आहे. प्रत्येक परिभाषित संज्ञेचे एकच अधिकृत स्थान आहे. पुढील प्रकरणे त्या संज्ञा लागू करतात आणि नकळत त्यांची पुनर्व्याख्या करत नाहीत.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**उद्देश:** अधिकारांची स्तररचना आणि अंतर्गत श्रेणीक्रम तसेच संग्रह यांसह प्रत्येक मूलभूत संज्ञेचा अर्थ काय आहे आणि तिचे एकमेव अधिकृत स्थान कुठे आहे, हे प्रकरण तीन सांगते (**विभाग 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**भूमिका:** हे प्रकरण व्याख्यांच्या रचनेतील नामकरणाचा स्तर आहे आणि इतर स्तर ज्या संज्ञांवर काम करतात त्या यात आहेत.
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- या प्रकरणाचा उपमुख्य विभाग कार्यपद्धती पुरवतो आणि हे प्रकरण ती निश्चित मानते.
+  - [उपमुख्य विभाग 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) प्रत्येक व्याखना कशी बांधली जाते ते सांगतो.
+  - [उपमुख्य विभाग 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) लागू व्याख्येचे पालन न करणे म्हणजे काय ते सांगतो.
+  - [उपमुख्य विभाग 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) पालन सिद्ध करण्याची जबाबदारी कोणाची आणि ती कशी पार पाडायची ते सांगतो.
+- उपमुख्य विभाग 3-D ते 3-O मध्ये प्रत्येक व्याख्येचा संपूर्ण मजकूर आहे. प्रत्येक उद्दिष्ट आणि अंगासाठी एक शीर्ष फाइल (3-D ते 3-I), घटनात्मक कामगिरीच्या मापन-कुटुंबासाठी एक शीर्ष फाइल (3-J) आणि प्रत्येक पट्ट्यासाठी एक फाइल (3-K ते 3-O) आहे. त्या [होकायंत्रात](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) सूचीबद्ध आहेत. हे प्रकरण त्यांचा आढावा देते.
+- पुढील प्रकरणे आणि अंमलबजावणीचे मजकूर **विभाग 2** मधील नियमानुसार प्रकरण तीनमधील संज्ञा लागू करतात.
+- [प्रकरण चार](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) हक्कांची किमान मर्यादा देते. हक्क स्वतः समजून घेण्यासाठी ते वाचा आणि मग अर्थनिर्णय, लेखापरीक्षण आणि न्यायनिर्णय यांतील संज्ञांची अचूकता तपासण्यासाठी येथे परत या.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+दुसरे प्रकरण प्रकरण तीनमधील व्याख्या वापरते तेव्हा ती कशी पूर्ण करायची याबाबत दोन नियम आहेत.
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- स्वतंत्र व्याख्या वापरल्यावर तिचे अस्तित्वविषयक, मापन, मूल्यमापन आणि पालन हे सर्व भाग पूर्ण करावे लागतात (**विभाग 3**).
+- अवलंबित समूहाचे घटक एकत्र पूर्ण करावे लागतात आणि कोणताही घटक इतरांना वगळण्याचा मार्ग ठरत नाही (**विभाग 4**).
 
-**Chapter scope:** The chapter covers:
+**प्रकरणाची व्याप्ती:** यात पुढील बाबी येतात.
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
+- अधिकृत स्थान आणि पुनरावृत्ती न करण्याचा नियम (**विभाग 2**).
+- स्वतंत्र व्याख्यांचे (**विभाग 3**) आणि अवलंबित समूहांचे (**विभाग 4**) नियम.
+- व्याख्या आणि पुरावा कसे कार्य करतात याचे प्रत्येक हमीसाठी एका ओळीत वर्णन, तसेच या प्रकरणाच्या उपमुख्य फाइलमधील संपूर्ण नियम (**विभाग 5**).
+- प्रत्येक व्याख्या कुठे आहे हे सांगणाऱ्या वर्णक्रमानुसार निर्देशिकेसह होकायंत्र आणि व्याख्यांचा नकाशा (**विभाग 6**).
+- प्रत्येक व्याख्येची रचना दाखवण्यासाठी संपूर्ण दिलेल्या दोन व्याख्या, एक स्वतंत्र व्याख्या आणि एक अवलंबित समूह (**विभाग 7**, प्रकरणाचा शेवट).
 
 <a id="2-canonical-home-and-non-duplication-rule"></a>
 <a id="2-why-definitions-have-one-home"></a>

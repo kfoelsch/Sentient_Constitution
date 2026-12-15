@@ -93,11 +93,39 @@ LEQU ఉపయోగించిన ప్రతిసారీ ఈ పరిమ
 
 [Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
 
-> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+> **Gap / review needed:** The source table and Trace need comparison.
 
-### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: te__section_4_2.md; unreviewed. -->
 
-> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
+#### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+సహకారం లేదా ఉల్లంఘన స్థానం (1–9), వర్తించే ప్రయోజన లేదా హాని మార్గ వివరణలను నిర్ణయించడానికి మూడు భాగాలను పరిశీలించండి. అనేక వివరణలు వర్తించవచ్చు. §4.1 ప్రకారం ఫలితాలను ప్రతి అక్షం స్థితి రికార్డులో రాయండి. §8 రెండవ భాగంలో ప్రయోజనం, హానికి ఒకే ప్రమాణాన్ని ఇస్తుంది. మొత్తం ఒక పూర్తి జీవిత సంక్షేమానికి సుమారు సమానమైన LEQUలో కొలుస్తుంది. సహకార స్థానాలు నాలుగు బ్యాండ్లలో ఉన్నాయి.
+
+ఫలితం ఎలా ఏర్పడిందో పరిశీలించండి. సహకారంలో ప్రవర్తన నాణ్యత లెక్కించే ప్రయోజనాన్ని పెంచవచ్చు లేదా పరిమితం చేయవచ్చు. గుర్తించగలగడం, శ్రద్ధ, ఇతరులపై ఖర్చులు మోపకపోవడం, రాజ్యాంగ అనుగుణతను పరిశీలించండి. ఐదు పరీక్షలు §4.2.1లో ఉన్నాయి. ఉల్లంఘనలో ప్రవర్తన స్వభావం ప్రభావ పరిమాణం నుంచి వేరుగా నమోదవుతుంది. కర్తవ్యం, నిర్లక్ష్యం, మోసం, దాచడం, జవాబుదారీతనానికి అడ్డుపడటం, బలవంతం, హింస, ఉద్దేశం, క్రూరత్వం, నిర్మాణాత్మక సహకారం బాధ్యత, రక్షణలు, ప్రతిస్పందనను నిర్ణయించడంలో పాత్ర వహిస్తాయి. ఇవేవీ స్థానాన్ని మార్చవు; నమోదు నియమాలు §4.2.2లో ఉన్నాయి.
+
+పరిమాణమే స్థానాన్ని నిర్ణయిస్తుంది. ప్రధాన కొలత సహకారానికి LEQUలో మొత్తం ధృవీకరించిన మేలు లేదా ఉల్లంఘనకు మొత్తం ధృవీకరించిన రాజ్యాంగ నష్టం. అధ్యాయం పద్నాలుగులో దుష్ప్రవర్తన నిర్ధారణ వేరుగా జరుగుతుంది.
+
+- ప్రభావిత సంవేదన గల జీవుల సంఖ్య, ప్రభావపు లోతు, వారి బలహీనత LEQU అంచనాను, ప్రయోజన లేదా హాని ప్రాముఖ్యతను సవరిస్తాయి.
+- వ్యవధి అంచనాను మారుస్తుంది. దీర్ఘకాల సంరక్షణ, తరాల ప్రయోజనం లేదా శాశ్వత సంస్థాగత మరమ్మత్తు ఉన్నత సహకార స్థానాలను సూచిస్తాయి. నిలిచే మానసిక గాయం, తిరిగిరాని నష్టం, పనిచేసే సామర్థ్యానికి శాశ్వత హాని నష్టం అంచనాను పెంచుతాయి.
+- సమాజాలు, సంస్థలు లేదా నాగరికత స్థాయి వ్యాప్తి సంబంధిత అక్షంలో ప్రయోజనం లేదా హాని అంచనాను పెంచవచ్చు. §6.2 మరియు ప్రాముఖ్యత నియమాలు వర్తిస్తాయి.
+
+[§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+ధృవీకరించిన ప్రయోజన లేదా హాని మార్గాలకు పేర్లు ఇవ్వండి. అనేక మార్గాలు వర్తించవచ్చు; §5.1, §5.2 జాబితాల ప్రకారం వాటిని కలిపి నమోదు చేయండి.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+##### [4.2.1 How the Way a Benefit Was Produced Affects What Counts](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) (English source heading)
+
+- తెలియజేసిన తరువాత త్వరగా ధృవీకరించి చేసిన మరమ్మత్తు నిజమైన నిరూపించగల ప్రయోజనాన్ని ఇస్తే శ్రద్ధగా లెక్కించవచ్చు.
+- ఇతరులపై మోపిన హాని లేదా దాచిన భారం వివాదాస్పద మార్గానికి ఇచ్చే ప్రయోజనాన్ని పరిమితం చేస్తుంది లేదా తొలగిస్తుంది.
+- సంకుచిత ప్రయోజనాల స్వాధీన ప్రమాదం ధృవీకరించబడటం, నిర్మాణాత్మక ఆధారపడటం లేదా బయటపడటం కష్టంచేసే రూపకల్పన మంచి సంరక్షణకు ఇచ్చే గుర్తింపును పరిమితం చేస్తాయి.
+- ప్రవేశం లేదా భాగస్వామ్య అడ్డంకిని ధృవీకరించి సరిచేయడం ప్రయోజన ప్రాముఖ్యతను పెంచి §5.1లో ప్రవేశం మరియు చేర్పు వివరణకు మద్దతు ఇవ్వవచ్చు.
+- రాజ్యాంగ వ్యతిరేక ప్రోత్సాహకాలు, రాజ్యాంగ విరుద్ధ ప్రవర్తన లేదా గణనీయంగా లోపభూయిష్ట ప్రక్రియ నుంచి వచ్చిన ముఖ్యమైన బహుమతి సాధారణంగా ప్రయోజనం కాదు. అధ్యాయం పన్నెండు §4.4.2, అధికరణం XXXIII-Aలో స్వీకరణ పరివర్తన పరిమితిని వర్తింపజేయండి.
+
+[§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)
+
+> **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

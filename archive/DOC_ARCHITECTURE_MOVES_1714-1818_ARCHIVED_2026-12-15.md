@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1817
+# Archived doc_architecture move history: moves 1714–1818
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -107,3 +107,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and sixteenth move (Subcore 3-A and 3-C citation and wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Corrected the short labels on Subcore 3-N citations in Subcores 3-A and 3-C. Split the measure and proxy divergence requirements in Subcore 3-A into separate items. No duties or their scope changed.
 
 **One thousand eight hundred and seventeenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.465 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §4). The migration candidates were carried out in the previous move. No rule changes.
+
+**One thousand eight hundred and eighteenth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.470 §4 *Reserve, Substitute, and Surge Capacity* moved verbatim to Subcore 17-C §13, and CF-16.470 §5 *Shared Administration and Objective Assignment Safeguards* moved verbatim to Subcore 16-B §9, because adopters cannot change them. CF-16.470 keeps stubs with pointers. Subcore 17-C §1 and its placement note, the Subcore 16-B §1 owner sentence and placement note, and the Chapter Seventeen reader guidance now name the new sections. Cites in Chapter Seventeen §5.2, Subcore 3-N and the regression scenarios now point to the subcore. In the moved §13, a stale CF-16.420 §4.5 cite for the constitutional-review reserve roster now names Subcore 16-B §8. The CF section glosses for the moved sections were removed. No rule changes.

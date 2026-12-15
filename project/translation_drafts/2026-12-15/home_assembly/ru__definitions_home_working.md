@@ -2,58 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# ГЛАВА ТРЕТЬЯ: ОСНОВНЫЕ ОПРЕДЕЛЕНИЯ
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Место в корпусе (ненормативное): структура файла и правила чтения</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> Этот файл **является частью Конституции чувствующих субъектов** и имеет **обязательную силу только вместе** с остальным ядром, которое читается как единый текст. Он содержит **часть A главы третьей** — указания читателю, правила самостоятельных определений и зависимых кластеров, конституционный компас с алфавитным указателем и два полных определения в качестве примеров.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Указания читателю (ненормативные): порядок чтения и пояснение простым языком</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> Указание для чтения простым языком. Прочтите **главу вторую** об общих ценностях и направлении, **подъядерные разделы 3-A–3-C** о структуре, целостности и проверке определений и **главу четвертую** о минимуме основных **прав**. Затем вернитесь к этой главе для точного понимания терминов при толковании, аудите и разрешении споров. (Другие главы, включая **главу четырнадцатую** о *неправомерном поведении* и **главу десятую** о *праве на обращение*, применяются по своим путям чтения. Они не заменяют минимум прав главы четвертой или механизмы определений в разделах 3-A–3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+Глава третья — конституционное место **основных определений**, включая **Иерархию полномочий и внутренний порядок** и **Корпус**.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. Цель, роль и область
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*Простыми словами: эта глава служит словарем. У каждого определенного термина есть одно официальное место. Последующие главы применяют эти термины и не переопределяют их незаметно.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**Цель:** Глава третья отвечает на вопрос, что означает каждый основной термин, включая Иерархию полномочий и внутренний порядок и Корпус, и где находится его единственное официальное место (**раздел 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**Роль:** Эта глава представляет слой именования в системе определений и содержит термины, с которыми работают остальные слои.
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- Подъядерный раздел главы задает механизмы, которые эта глава принимает как установленные.
+  - [Подъядерный раздел 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) объясняет устройство каждого определения.
+  - [Подъядерный раздел 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) объясняет, что значит не выполнить применимое определение.
+  - [Подъядерный раздел 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) объясняет, кто и как должен доказать соблюдение.
+- Подъядерные разделы 3-D–3-O содержат каждое определение полностью. Для каждой цели и опоры предусмотрен один головной файл (3-D–3-I), для семейства измерений конституционной результативности — головной файл (3-J), для каждой полосы — отдельный файл (3-K–3-O). Они перечислены в [компасе](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). Эта глава дает общий обзор.
+- Последующие главы и тексты реализации применяют термины главы третьей по правилу **раздела 2**.
+- [Глава четвертая](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) содержит минимум прав. Читайте ее ради самих прав, затем возвращайтесь сюда для точности терминов при толковании, аудите и разрешении споров.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+Два правила определяют, как другая глава выполняет определение главы третьей после его вызова.
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- Вызванное самостоятельное определение должно быть выполнено полностью во всех его онтологической, измерительной, оценочной частях и части о соблюдении (**раздел 3**).
+- Члены зависимого кластера должны выполняться совместно, и ни один член не дает обойти остальные (**раздел 4**).
 
-**Chapter scope:** The chapter covers:
+**Область главы:** Глава охватывает следующее.
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
+- Правило единственного канонического места и запрета дублирования (**раздел 2**).
+- Правила самостоятельных определений (**раздел 3**) и зависимых кластеров (**раздел 4**).
+- Работу определений и доказательства, изложенную по одной строке на каждую гарантию, с полными правилами в подъядерных файлах главы (**раздел 5**).
+- Компас и карту определений с алфавитным указателем, показывающим местонахождение каждого определения (**раздел 6**).
+- Два полных определения, самостоятельное определение и зависимый кластер, приведенные целиком как примеры структуры каждого определения (**раздел 7**, завершающий главу).
 
 <a id="2-canonical-home-and-non-duplication-rule"></a>
 <a id="2-why-definitions-have-one-home"></a>
