@@ -3,7 +3,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/id__definitions_home_working.md",
     "section_notes": [
-      "§1: EN canonical-source fallback. No complete staged Indonesian section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English terms and text may remain.",
       "§3: unreviewed candidate; English terms and text may remain.",
       "§4: unreviewed candidate; English terms and text may remain.",
@@ -38,8 +38,12 @@
         "project/translation_drafts/2026-12-15/home_integration/id__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/id__opening_section_1_candidate.md",
+      "project/translation_drafts/2026-12-15/home_assembly/id__section_7_field_candidates.json"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",
@@ -52,7 +56,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/ja__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English text and terms may remain.",
       "§3: unreviewed candidate; English text and terms may remain.",
       "§4: unreviewed candidate; English text and terms may remain.",
@@ -87,8 +91,12 @@
         "project/translation_drafts/2026-12-15/home_integration/ja__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/ja__opening_section_1_candidate.md",
+      "project/translation_drafts/2026-12-15/home_assembly/ja__section_7_field_candidates.json"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",
@@ -101,7 +109,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/ko__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English text and terms may remain.",
       "§3: unreviewed candidate; English text and terms may remain.",
       "§4: unreviewed candidate; English text and terms may remain.",
@@ -136,8 +144,11 @@
         "project/translation_drafts/2026-12-15/home_integration/ko__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/ko__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",
@@ -185,6 +196,7 @@
         "project/translation_drafts/2026-12-15/home_integration/mr__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "Check opening widgets, links and scope against current source.",
       "2": "Check historical wording and mixed Article titles.",
@@ -199,7 +211,7 @@
     "group": "B",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/pt__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: unreviewed candidate; English text and terms may remain.",
       "§3: unreviewed candidate; English text and terms may remain.",
       "§4: unreviewed candidate; English text and terms may remain.",
@@ -234,8 +246,11 @@
         "project/translation_drafts/2026-12-15/home_integration/pt__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/pt__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "Check opening widgets, links and scope against current source.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Check historical wording and mixed Article titles.",
       "3": "Check staged prose, full list structure and linked titles.",
       "4": "Check joint-scope wording and link labels.",
@@ -283,6 +298,7 @@
         "project/translation_drafts/2026-12-15/home_integration/ru__sections_2_5_7.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "Check opening widgets, links and scope against current source.",
       "2": "Check historical wording and mixed Article titles.",
@@ -331,6 +347,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/ar__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -379,6 +396,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/bn__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -427,6 +445,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/es__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -475,6 +494,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/fa__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -523,6 +543,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/fr__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -571,6 +592,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -619,6 +641,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -667,6 +690,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/te__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -715,6 +739,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/th__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -763,6 +788,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/tr__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -811,6 +837,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/ur__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -859,6 +886,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/vi__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
@@ -907,6 +935,7 @@
         "project/translation_drafts/2026-12-15/home_other_locales/zh__section_7_no_bypass_condition.md"
       ]
     },
+    "additional_candidates": [],
     "gaps": {
       "1": "No dedicated current §1 draft identified in this input group.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",

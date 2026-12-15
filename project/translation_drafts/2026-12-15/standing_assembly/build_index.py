@@ -15,6 +15,7 @@ SOURCE = ROOT / "subcore_10.040_standing_measurement.md"
 SOURCE_SHA256 = "45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8"
 LOCALES = "ar bn es fa fr hi id ja ko mr pt ru ta te th tr ur vi zh".split()
 GROUP_B = set("id ja ko mr pt ru".split())
+SECTION4_LOCALES = set("ar bn es fa fr hi ta te th tr ur vi zh".split())
 
 # A shared file can span more than one section. Its text must be divided
 # at the source boundaries during assembly, never copied twice wholesale.
@@ -80,6 +81,8 @@ ROWS = [
 
 
 def path_for(locale, name):
+    if name.startswith("assembly:"):
+        return HERE / f"{locale}__{name.split(':', 1)[1]}.md"
     folder = "standing_fresh" if locale in GROUP_B else "standing_other_locales"
     if name.startswith("continuation:"):
         folder, name = "standing_continuation", name.split(":", 1)[1]
@@ -100,6 +103,10 @@ def build():
     for locale in LOCALES:
         for section, group_b, other, gap in ROWS:
             names = group_b if locale in GROUP_B else other
+            if locale in SECTION4_LOCALES and section in ("4", "4.1"):
+                names = ["assembly:section_4_4_1"]
+                gap = ("Prose draft only. Check Trace and table structure against the source."
+                       if section == "4" else "Check the result fields and no-offset reminder.")
             paths = [path_for(locale, name) for name in names]
             for path in paths:
                 if not path.is_file():

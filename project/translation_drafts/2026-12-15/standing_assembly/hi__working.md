@@ -73,9 +73,31 @@ LEQU के हर उपयोग पर ये सीमाएँ लागू
 
 > **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
 
-### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: hi__section_4_4_1.md; unreviewed. -->
 
-> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+### 4. परिमाण और गंभीरता के इनपुट आयाम
+
+*यह खंड बताता है कि प्रश्न 2 क्या उत्पन्न करता है (§4.1) और सत्यापित योगदान या उल्लंघन को मापते समय क्या जाँचना है (§4.2)। प्रत्येक अक्ष अलग मापा जाता है। साझा मापन नियम §6.2 में हैं और स्लॉट §8 के पैमाने से मिलता है।*
+
+[§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+स्लॉट पैमाना संवैधानिक परिणाम का आकार और प्रकार मापता है। केवल सत्यापित परिणाम गिने जाते हैं।
+
+- [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — दोनों अक्ष फलने-फूलने और निरंतरता पर प्रभाव मापते हैं। योगदान अक्ष दोनों को आगे बढ़ाता है और उल्लंघन अक्ष पीछे ले जाता है।
+- [Two Fundamental Questions](../../../../core_00.000_preamble.md#two-fundamental-questions) — हर अक्ष एक प्रश्न के सत्यापित तथ्य देता है। एक का उत्तर दूसरे का उत्तर नहीं है, इसलिए दोनों अक्षों का आपस में समायोजन नहीं होता। पहला प्रश्न है कि क्या व्यवस्था संवेदनशील प्राणियों को फलने-फूलने और टिके रहने में मदद करने, सच कहने और हानि सुधारने वाले आचरण को पुरस्कृत करती है। सत्यापित जोखिम घटाने सहित सत्यापित संवैधानिक लाभ गिना जाता है। कच्चा उत्पादन, प्रतिष्ठा, धन, उपयोग की मात्रा, गति या संस्था का आकार नहीं गिना जाता। दूसरा प्रश्न है कि क्या व्यवस्था अनुचित रूप से हानि पहुँचाने, भ्रमित करने, बाहर करने, विलंब करने, बर्बाद करने या लागत अथवा जोखिम दूसरों पर डालने वाले आचरण को पुरस्कृत करती है। सत्यापित संवैधानिक नुकसान, हानि, बर्बादी, खोए विकल्प, खतरा या बढ़ता जोखिम गिना जाता है। प्रतिकूल स्थिति, आरोप या नैतिक नापसंदगी अकेले नहीं गिने जाते।
+- [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — संवैधानिक चतुष्टय में निगरानी और जवाबदेही के लिए «सत्यापित» का अर्थ है कि नामित कर्ता निष्कर्ष के लिए जवाबदेह है और कोई अपने दावे को स्वयं सत्यापित नहीं करता। समयबद्धता में टाले जा सकने वाले विलंब को अलग तथ्य के रूप में दर्ज किया जाता है, हानि के आकार में नहीं मिलाया जाता।
+
+#### 4.1 प्रश्न 2 के परिणाम
+
+प्रश्न 2 हर अक्ष का मापन उसके स्थिति अभिलेख में लिखता है। स्थिति के प्रभाव प्रश्न 3 तय करता है। प्रत्येक अभिलेख में सर्वोच्च लागू स्लॉट (s = 1–9) और लागू लाभ या हानि मार्गों के सभी विवरण साथ दर्ज होते हैं। प्रश्न 3 को भेजे गए इनपुट अध्याय ग्यारह §3 के अनुसार योगदान की मान्यता का आरंभ बिंदु या अध्याय बारह §4 के अनुसार ताले का डिफ़ॉल्ट बैंड, उसकी कठोरता का आरंभ बिंदु, तय करते हैं। संबंधित पारिस्थितिक, प्रणाली या संसाधन लाभ अथवा पारिस्थितिक, प्रणाली हानि या संसाधन खोने को अलग मापकर पूरे योगदान या उल्लंघन का एक LEQU कुल दर्ज करें। इससे खुला उल्लंघन अभिलेख रद्द नहीं होता।
+
+[Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
+
+> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+
+### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

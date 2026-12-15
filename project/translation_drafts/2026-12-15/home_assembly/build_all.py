@@ -170,23 +170,25 @@ def render(locale):
         return b.build()
     record = INDEX["locales"][locale]
     parts = group(locale) if record["group"] == "B" else other(locale)
+    opening = b.opening_candidate(locale, PREFIX, SECTIONS[1])
     out = [f"<!-- {locale}: unreviewed working assembly. Canonical English controls.\n"
            "Historical and AI-assisted candidates require fluent review. English fallback,\n"
            "untranslated headings and mixed-language passages remain. Do not synchronize. -->",
-           "<!-- EN source fallback: opening placement and reading widgets. -->", b.rebase(PREFIX).strip()]
+           "<!-- Opening: unreviewed localized candidate. -->" if opening else "<!-- EN source fallback: opening placement and reading widgets. -->",
+           b.rebase(opening[0] if opening else PREFIX).strip()]
     for n in range(1, 8):
-        part = parts[n]
+        part = opening[1] if n == 1 and opening else parts[n]
         if b.targets(part) != b.targets(SECTIONS[n]):
             part = SECTIONS[n]
             note = f"§{n}: EN source fallback; candidate link sequence differs."
         elif n == 1:
-            note = "§1: EN source fallback; no complete staged section."
+            note = "§1: unreviewed localized candidate." if opening else "§1: EN source fallback; no complete staged section."
         elif record["group"] == "B":
             note = f"§{n}: unreviewed candidate; English text and terms may remain."
         else:
             note = f"§{n}: EN source scaffold with selected unreviewed candidates and labels."
         out += [f"<!-- {note} -->", b.rebase(part).strip()]
-    return "\n\n".join(out) + "\n"
+    return b.apply_field_candidates("\n\n".join(out) + "\n", locale)
 
 
 def main():
@@ -212,7 +214,12 @@ def main():
                               if re.match(r"<!-- §[1-7]:", line)],
             "candidate_inputs": {n: [i["path"] for i in s["inputs"]]
                                  for n, s in record["sections"].items()},
-            "gaps": {n: s["gaps"] for n, s in record["sections"].items()},
+            "additional_candidates": [p.relative_to(b.ROOT).as_posix() for p in
+                                      (HERE / f"{locale}__opening_section_1_candidate.md",
+                                       HERE / f"{locale}__section_7_field_candidates.json") if p.exists()],
+            "gaps": {n: ("New opening and §1 candidate; terminology and fidelity need review."
+                         if n == "1" and b.opening_candidate(locale, PREFIX, SECTIONS[1])
+                         else s["gaps"]) for n, s in record["sections"].items()},
         }
     manifest = json.dumps(coverage, ensure_ascii=False, indent=2) + "\n"
     path = HERE / "working_coverage.json"

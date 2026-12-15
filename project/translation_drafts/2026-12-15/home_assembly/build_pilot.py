@@ -2,6 +2,7 @@
 """Build an unreviewed Indonesian working draft from existing staged text."""
 import argparse
 import collections
+import json
 import os
 from pathlib import Path
 import re
@@ -44,6 +45,43 @@ def targets(text):
     return [target(m[2]) for m in LINK.finditer(text)]
 
 
+def opening_candidate(locale, prefix, section):
+    path = Path(__file__).with_name(f"{locale}__opening_section_1_candidate.md")
+    if not path.exists():
+        return None
+    content = re.sub(r"^<!--.*?-->\s*", "", path.read_text(), count=1, flags=re.S)
+    opening, body = content.split("### 1. ", 1)
+    body = "### 1. " + body
+    if targets(opening + body) != targets(prefix + section):
+        raise ValueError(f"{locale}: opening or §1 link targets differ")
+    return opening.strip(), body.strip()
+
+
+def apply_field_candidates(text, locale):
+    path = Path(__file__).with_name(f"{locale}__section_7_field_candidates.json")
+    if not path.exists():
+        return text
+    fields = json.loads(path.read_text())
+    opening, section = text.split("### 7. ", 1)
+    result = []
+    for line in section.splitlines():
+        stripped = line.lstrip()
+        indent = line[:len(line) - len(stripped)]
+        for prefix, replacement in fields["lines"].items():
+            if stripped.startswith(prefix):
+                links = [m.group() for m in LINK.finditer(stripped)]
+                if any("{" + str(i) + "}" not in replacement for i in range(len(links))):
+                    raise ValueError(f"{locale}: field replacement would drop a link: {prefix}")
+                stripped = replacement.format(*links)
+                break
+        for label, translation in fields["labels"].items():
+            stripped = stripped.replace(f"[{label}](", f"[{translation}](")
+            stripped = stripped.replace(f"**{label}**", f"**{translation}**")
+            stripped = stripped.replace(f"**{label}:**", f"**{translation}:**")
+        result.append(indent + stripped)
+    return opening + "### 7. " + "\n".join(result) + ("\n" if section.endswith("\n") else "")
+
+
 def build():
     source = (ROOT / SOURCE).read_text()
     prefix, sections = section_source(source)
@@ -60,14 +98,17 @@ def build():
     def localize_label(m):
         return f"[{labels.get(target(m[2]), m[1])}]({m[2]})"
     candidates[6] = LINK.sub(localize_label, sections[6])
+    opening = opening_candidate("id", prefix, sections[1])
     out = ["<!-- Indonesian working draft. AI-assisted, unreviewed. Canonical English controls.\n"
            "Historical candidate wording and terminology require fluent review. English fallback\n"
            "and mixed-language passages remain; do not publish or synchronize this draft. -->",
-           "<!-- EN source fallback: opening placement and reading widgets. -->", rebase(prefix).strip()]
+           "<!-- Opening: unreviewed localized candidate. -->" if opening else "<!-- EN source fallback: opening placement and reading widgets. -->",
+           rebase(opening[0] if opening else prefix).strip()]
     for n in range(1, 8):
         candidate = candidates[n]
         if n == 1:
-            out += ["<!-- §1: EN canonical-source fallback. No complete staged Indonesian section. -->", rebase(candidate).strip()]
+            out += ["<!-- §1: unreviewed localized candidate. -->" if opening else "<!-- §1: EN canonical-source fallback. No complete staged Indonesian section. -->",
+                    rebase(opening[1] if opening else candidate).strip()]
             continue
         # Check source link coverage before using candidate text. Preserve complete source
         # as a clearly marked fallback if staged link destinations differ.
@@ -77,7 +118,7 @@ def build():
         else:
             out += [f"<!-- §{n}: unreviewed candidate; English terms and text may remain. -->",
                     rebase(candidate).strip()]
-    return "\n\n".join(out) + "\n"
+    return apply_field_candidates("\n\n".join(out) + "\n", "id")
 
 
 def main():

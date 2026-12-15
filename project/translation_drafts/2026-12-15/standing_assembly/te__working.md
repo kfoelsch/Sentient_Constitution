@@ -73,9 +73,31 @@ LEQU ఉపయోగించిన ప్రతిసారీ ఈ పరిమ
 
 > **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
 
-### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: te__section_4_4_1.md; unreviewed. -->
 
-> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+### 4. పరిమాణం మరియు తీవ్రత ఇన్‌పుట్ పరిమాణాలు
+
+*ఈ విభాగం ప్రశ్న 2 ఏమి ఉత్పత్తి చేస్తుందో (§4.1), ధృవీకరించిన సహకారం లేదా ఉల్లంఘనను కొలిచేటప్పుడు ఏమి పరిశీలించాలో (§4.2) చెబుతుంది. ప్రతి అక్షాన్ని విడిగా కొలుస్తారు. ఉమ్మడి కొలత నియమాలు §6.2లో, స్థానాన్ని నిర్ణయించే ప్రమాణం §8లో ఉన్నాయి.*
+
+[§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+స్థాన ప్రమాణం రాజ్యాంగ ఫలితం ఎంత పెద్దదో, ఏ రకమైనదో కొలుస్తుంది. ధృవీకరించిన ఫలితాలనే లెక్కిస్తుంది.
+
+- [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — రెండు అక్షాలూ వికాసం, కొనసాగింపుపై ప్రభావాన్ని కొలుస్తాయి. సహకార అక్షం రెండింటినీ ముందుకు తీసుకెళ్తుంది, ఉల్లంఘన అక్షం రెండింటినీ వెనక్కి నెడుతుంది.
+- [Two Fundamental Questions](../../../../core_00.000_preamble.md#two-fundamental-questions) — ప్రతి అక్షం ఒక ప్రశ్నకు ధృవీకరించిన వాస్తవాలను అందిస్తుంది. ఒకదానికి సమాధానం మరొకదానికి సమాధానం కాదు, కాబట్టి రెండింటినీ పరస్పరం సర్దుబాటు చేయరు. సంవేదన గల జీవులు వికసించి కొనసాగడానికి సహాయపడే, నిజం చెప్పే, హానిని సరిచేసే ప్రవర్తనను వ్యవస్థ ప్రోత్సహిస్తుందా అన్నది మొదటి ప్రశ్న. ధృవీకరించిన ప్రమాద తగ్గింపుతో సహా ధృవీకరించిన రాజ్యాంగ ప్రయోజనం లెక్కలోకి వస్తుంది. ముడి ఉత్పత్తి, ప్రతిష్ఠ, సంపద, వినియోగ పరిమాణం, వేగం లేదా సంస్థ పరిమాణం లెక్కలోకి రావు. అన్యాయంగా హాని చేసే, తప్పుదారి పట్టించే, వెలివేసే, ఆలస్యం చేసే, వృథా చేసే లేదా ఖర్చులు, ప్రమాదాలను ఇతరులపై మోపే ప్రవర్తనను వ్యవస్థ ప్రోత్సహిస్తుందా అన్నది రెండో ప్రశ్న. ధృవీకరించిన రాజ్యాంగ నష్టం, హాని, వృథా, కోల్పోయిన అవకాశాలు, ప్రమాదం లేదా ప్రమాదం పెరగడం లెక్కలోకి వస్తాయి. ప్రతికూల స్థితి, ఆరోపణలు లేదా నైతిక అయిష్టత మాత్రమే సరిపోవు.
+- [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — రాజ్యాంగ చతుష్టయంలో పర్యవేక్షణ, జవాబుదారీతనానికి «ధృవీకరించబడింది» అంటే పేరుతో గుర్తించిన కర్త ఫలితానికి జవాబుదారీగా ఉంటాడు, ఎవరూ తమ వాదనను తామే ధృవీకరించరు. నివారించగల ఆలస్యాన్ని సమయపాలనకు సంబంధించిన ప్రత్యేక వాస్తవంగా నమోదు చేస్తారు, నష్టం పరిమాణంలో కలపరు.
+
+#### 4.1 ప్రశ్న 2 ఫలితాలు
+
+ప్రశ్న 2 ప్రతి అక్షం కొలతలను దాని స్థితి రికార్డులో రాస్తుంది. స్థితి ప్రభావాలను ప్రశ్న 3 నిర్ణయిస్తుంది. ప్రతి రికార్డులో వర్తించే అత్యున్నత స్థానం (s = 1–9), వర్తించే ప్రయోజన లేదా హాని మార్గాల వివరణలు అన్నీ కలిపి నమోదవుతాయి. ప్రశ్న 3కు పంపే ఇన్‌పుట్‌లు అధ్యాయం పదకొండు §3 ప్రకారం సహకార గుర్తింపుకు ప్రారంభాన్ని లేదా అధ్యాయం పన్నెండు §4 ప్రకారం తాళం కఠినతకు డిఫాల్ట్ బ్యాండ్‌ను నిర్ణయిస్తాయి. సంబంధిత పర్యావరణ, వ్యవస్థ లేదా వనరుల ప్రయోజనాలను, లేదా పర్యావరణ, వ్యవస్థ హాని లేదా వనరుల నష్టాన్ని విడిగా కొలిచి, మొత్తం సహకారం లేదా ఉల్లంఘనకు ఒక LEQU మొత్తాన్ని నమోదు చేయాలి. దీనివల్ల తెరిచి ఉన్న ఉల్లంఘన రికార్డు రద్దు కాదు.
+
+[Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
+
+> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+
+### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

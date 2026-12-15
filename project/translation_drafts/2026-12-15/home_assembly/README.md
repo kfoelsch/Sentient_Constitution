@@ -32,7 +32,8 @@ The Indonesian pilot also has a standalone `build_pilot.py`.
 These files are working drafts for review. Group B uses staged §§2–5 and 7,
 available directory labels and table candidates. The remaining locales retain
 the canonical English scaffold with selected mapped passages and directory
-labels. §1 and opening widgets remain English in all assemblies. Other English
+labels. Opening and §1 candidates are available for Indonesian, Japanese, Korean and
+Portuguese. The other locales retain English opening and §1 fallback. Other English
 headings, labels, paragraphs and example fields remain throughout. Section
 comments identify the fallback or candidate status. The coverage manifest
 records candidate input paths and known gaps, not verified translation coverage.
@@ -42,3 +43,7 @@ canonical source. That check does not establish translation fidelity, completene
 or fluent review. Compare every passage and embedded example with its canonical
 home before any separately authorized synchronization. These drafts must not
 be treated as published translations.
+
+The opening and §1 candidates are stored as `<locale>__opening_section_1_candidate.md`
+with links relative to this directory. The builder checks their ordered targets
+against the source before inclusion. Their wording remains unreviewed.

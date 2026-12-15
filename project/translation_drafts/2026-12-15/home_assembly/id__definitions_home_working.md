@@ -2,58 +2,58 @@
 Historical candidate wording and terminology require fluent review. English fallback
 and mixed-language passages remain; do not publish or synchronize this draft. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# BAB TIGA: DEFINISI DASAR
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Penempatan korpus (nonoperatif): struktur berkas dan aturan pembacaan</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> Berkas ini **bagian dari Konstitusi Sentien** dan **mengikat hanya bersama** bagian inti lainnya, yang dibaca sebagai satu teks. Berkas ini memuat **Bab Tiga, Bagian A** — panduan pembaca, aturan untuk definisi mandiri dan klaster dependen, kompas konstitusional beserta direktori alfabetisnya, dan dua definisi lengkap sebagai contoh.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Panduan pembaca (nonoperatif): urutan baca dan catatan bahasa sederhana</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> Catatan bahasa sederhana: Baca **Bab Dua** untuk nilai dan arah tingkat tinggi, **Subcore 3-A sampai 3-C** untuk mekanisme struktur, integritas, dan verifikasi definisi, serta **Bab Empat** untuk batas minimum hak dasar. Lalu kembali ke bab ini untuk ketepatan istilah dalam penafsiran, audit, dan ajudikasi. (Bab lain, termasuk **Bab Empat Belas** *Pelanggaran* dan **Bab Sepuluh** *Standing*, berlaku melalui jalur bacaan masing-masing. Bab-bab itu tidak menggantikan Lantai Hak dalam Bab Empat atau mekanisme definisi dalam Subcore 3-A sampai 3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+Bab Tiga adalah pemilik konstitusional **definisi dasar**, termasuk **Tumpukan Otoritas dan Hierarki Internal** serta **Korpus**.
 
-<!-- §1: EN canonical-source fallback. No complete staged Indonesian section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. Tujuan, Peran, dan Cakupan
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*Secara sederhana: bab ini adalah kamus. Setiap istilah terdefinisi memiliki satu tempat resmi. Bab-bab berikutnya menerapkan istilah itu dan tidak diam-diam mendefinisikannya ulang.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**Tujuan:** Bab Tiga menjawab apa arti setiap istilah dasar, termasuk Tumpukan Otoritas dan Hierarki Internal serta Korpus, dan di mana satu tempat resminya berada (**bagian 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**Peran:** Bab ini adalah lapisan penamaan dalam susunan definisi dan memuat istilah yang digunakan oleh lapisan lain:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- Subcore bab ini menyediakan mekanismenya, yang diterima sebagai tetap oleh bab ini:
+  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) menjelaskan bagaimana setiap definisi dibangun;
+  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) menjelaskan arti kegagalan memenuhi definisi yang berlaku; dan
+  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) menjelaskan siapa yang harus membuktikan kepatuhan dan bagaimana caranya.
+- Subcore 3-D sampai 3-O memuat setiap definisi secara lengkap. Ada satu berkas puncak untuk setiap tujuan dan kaki (3-D sampai 3-I), satu berkas puncak untuk keluarga pengukuran Kinerja Konstitusional (3-J), dan satu berkas pita untuk setiap pita (3-K sampai 3-O), sebagaimana tercantum dalam [kompas](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). Bab ini memberikan ikhtisarnya.
+- Bab-bab berikutnya dan teks pelaksanaan menerapkan istilah Bab Tiga menurut aturan dalam **bagian 2**.
+- [Bab Empat](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) memuat Lantai Hak. Bacalah untuk hak-hak itu sendiri, lalu kembali ke sini untuk ketepatan istilah dalam penafsiran, audit, dan ajudikasi.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+Dua aturan mengatur bagaimana bab lain memenuhi definisi Bab Tiga setelah memanggilnya:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- definisi mandiri, setelah dipanggil, harus dipenuhi sepenuhnya dalam bagian Ontologis, Pengukuran, Penilaian, dan Kepatuhan (**bagian 3**); dan
+- anggota klaster dependen harus dipenuhi bersama, dan tidak ada anggota yang dapat menjadi jalan pintas untuk menghindari sisanya (**bagian 4**).
 
-**Chapter scope:** The chapter covers:
+**Cakupan bab:** Bab ini mencakup:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
+- aturan tempat kanonis dan larangan duplikasi (**bagian 2**);
+- aturan definisi mandiri (**bagian 3**) dan klaster dependen (**bagian 4**);
+- cara kerja definisi dan pembuktian, dinyatakan dalam satu baris untuk setiap jaminan, dengan aturan lengkap dalam berkas subcore bab ini (**bagian 5**);
+- kompas dan peta definisi beserta direktori alfabetisnya yang menunjukkan tempat setiap definisi ditemukan (**bagian 6**); dan
+- dua definisi lengkap, satu definisi mandiri dan satu klaster dependen, yang ditampilkan secara lengkap sebagai contoh struktur setiap definisi (**bagian 7**, penutup bab).
 
 <a id="2-canonical-home-and-non-duplication-rule"></a>
 <a id="2-why-definitions-have-one-home"></a>
@@ -689,9 +689,9 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Baca bersama:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [Tumpukan Otoritas dan Hierarki Internal](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Akuntabilitas](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [Dapat Diaudit](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [Kemungkinan Digugat](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-pengelakan** rules apply this definition inside their own cluster.
 
 </details>
@@ -704,17 +704,17 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
   - **Dalam lingkup:**
     - **Mencakup:** setiap persyaratan konstitusional yang melekat pada tindakan substantif.
     - **Aturan:**
-      - **the requirement stays with the act:** persyaratan konstitusional melekat pada tindakan substantif;
-      - **judged on substance:** pemenuhan dinilai berdasarkan apa yang sebenarnya dilakukan tindakan itu, dengan bukti yang dapat diperiksa, bukan label, laporan diri, atau dokumen pelaku; dan
-      - **some requirements no framing may bypass:**
-        - **floors:** Batas minimum Lantai Hak dan aturan perubahan Konstitusi yang sah;
-        - **checks:**
+      - **persyaratan melekat pada tindakan:** persyaratan konstitusional melekat pada tindakan substantif;
+      - **dinilai berdasarkan substansi:** pemenuhan dinilai berdasarkan apa yang sebenarnya dilakukan tindakan itu, dengan bukti yang dapat diperiksa, bukan label, laporan diri, atau dokumen pelaku; dan
+      - **beberapa persyaratan tidak dapat dielakkan dengan cara apa pun:**
+        - **batas minimum:** Batas minimum Lantai Hak dan aturan perubahan Konstitusi yang sah;
+        - **pemeriksaan:**
           - [Kemungkinan Digugat](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** independensi fungsional dan pemisahan tugas.
+          - [Dapat Diaudit](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [Akuntabilitas](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **independensi:** independensi fungsional dan pemisahan tugas.
     - **Bukan pembelaan:**
-      - **repackaging:** mengubah label, jalur, pemilik (termasuk pemasok, mitra, atau sistem lain yang melakukan atau menanggung tindakan), forum, dokumen, atau waktu tindakan yang sama, atau mengemasnya sebagai proses khusus; atau
+      - **pengemasan ulang:**
       - **menyebut tindakan itu sebagai sesuatu yang khusus:** Menyebut tindakan dengan salah satu cara di bawah ini, atau cara serupa, tidak membebaskannya. Langkah itu hanya diperbolehkan jika langkah itu sendiri mengikuti Konstitusi ini.
         - **darurat atau transisi:** menyatakan keadaan darurat atau merencanakan Transisi Adopsi;
         - **label hukum atau administratif:** menyebut tindakan sebagai rincian implementasi, pemindahan penguasaan, sertifikasi, kontrak, konsekuensi status, atau restrukturisasi lembaga; atau
@@ -747,28 +747,28 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Batas minimum pemilik: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Batas minimum pemilik: [Bab Dua Puluh §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Baca bersama:
   - [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [Piagam Sistem](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [Piagam Lembaga](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [Status dan Bobot Pemangku Kepentingan](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Tata Kelola](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [Lapisan Kontrak Konstitusional](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Bobot Pemangku Kepentingan](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [Bab Dua §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Lapisan: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Kerangka konstitusional: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- Catatan lintas kaki: integrative with **Accountability** procedural integrity.
-- Dasar Bab Dua: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Kerangka konstitusional: **Partisipasi** leg; **Perkembangan Hidup** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- Catatan lintas kaki: integrative with **Akuntabilitas** procedural integrity.
+- Dasar Bab Dua: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Kompas Bab Tiga](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Publikasi implementasi: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [Piagam Sistem](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Piagam Lembaga](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -777,7 +777,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 
 *Dalam bahasa sederhana: jika sentien yang terdampak oleh suatu sistem tidak sepakat tentang keputusan yang akan mengikat, harus ada proses adil yang dipublikasikan. Proses itu menjelaskan siapa yang bersuara, seberapa besar pengaruhnya, bagaimana keputusan dibuat dan digugat, serta bagaimana konflik hak dicatat.*
 
-**Admission scope.** Klaster ini berlaku jika perselisihan nyata memerlukan pilihan pemangku kepentingan yang mengikat di dalam sistem, lembaga, atau ranah keputusan yang telah disahkan, khususnya bila yang dipersoalkan adalah:
+**Cakupan penerapan.**
 
 - siapa yang boleh berpartisipasi;
 - bagaimana mereka diwakili;
@@ -787,7 +787,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 
 Di luar cakupan klaster itu, bagian-bagian individual masih dapat memandu prosedur tanpa memberlakukan seluruh persyaratan gabungan.
 
-Jika cakupan penerapan terpenuhi, klaster ini menyatukan aturan tersebut di dalam **Stakeholder System Participation** layer. It covers:
+Jika cakupan penerapan terpenuhi, klaster ini menyatukan aturan tersebut di dalam **Partisipasi Sistem Pemangku Kepentingan** layer. It covers:
 
 - **bagaimana keputusan dibuat** — urutan yang dipublikasikan, transparan, dan dapat diaudit untuk partisipasi, representasi, keberatan, dan pengaruh proporsional apa pun;
 - **siapa yang memiliki suara sebesar apa** — bobot yang dipublikasikan dan dibatasi menurut dampak, ketergantungan, status, atau faktor serupa, terbuka bagi keberatan dan validasi ulang; dan
@@ -799,26 +799,26 @@ Ini tidak menggantikan:
 - equal-weight authorization rules under **[Bab Dua Puluh §6.1 Hak dan Kelayakan](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+Jika salah satu persoalan pilihan pemangku kepentingan itu muncul, baca semua anggota klaster bersama dan jangan menganggap satu anggota saja sudah cukup.
 
-**System Charter and Institutional Charter relationship:**
+**Hubungan Piagam Sistem dan Piagam Lembaga:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **Piagam Sistem atau Piagam Lembaga menunjuk pada aturan:** Piagam yang mengatur [Piagam Sistem](../../../../subcore_03.075_band_continuity_3.md#system-charter) atau [Piagam Lembaga](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) menyatakan cakupan yang dijalankan dan, bila cakupan penerapan klaster ini berlaku, **menunjuk pada** aturan proses terbit yang memenuhi klaster ini. Piagam itu sendiri tidak memuat:
+  - urutan keputusan;
+  - model pembobotan; atau
+  - catatan konflik hak.
+- **Tujuan penunjuk bagi lembaga:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) biasanya mengarah ke:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **Kegagalan:** Salah satu hal berikut melanggar kewajiban Piagam Sistem atau Piagam Lembaga sekaligus klaster ini:
+  - Penunjuk Piagam yang tidak berfungsi; atau
+  - teks Piagam Sistem atau Piagam Lembaga yang ditawarkan sebagai pengganti aturan tersebut.
 
-**Cluster members.** This cluster comprises:
+**Anggota klaster.** Klaster ini mencakup:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Pilihan Pemangku Kepentingan yang Mengikat — Persyaratan Penyelesaian Keputusan](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [Representasi dan Batas Bobot Pemangku Kepentingan (Pilihan yang Mengikat)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Catatan Konflik Hak Pemangku Kepentingan (Pilihan yang Mengikat)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Pencegahan pengelakan. Bagiannya meliputi deliberasi, perwakilan, pembobotan, catatan, dan benturan hak. Memeriksa satu bagian ketika bagian lain gagal merupakan ketidakpatuhan. Tidak satu pun contoh berikut cukup untuk menunjukkan kepatuhan**
@@ -829,7 +829,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 Lihat **Prinsip Antisegmentasi**.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*Pengukuran (rujukan keluarga):* Diukur dalam keluarga pengukuran Partisipasi. Ukuran konkret terdapat pada definisi anggota di bawah.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -837,7 +837,7 @@ Lihat **Prinsip Antisegmentasi**.
 
 - **Yang dibahas**
   - **Dalam lingkup:**
-    - **Mencakup:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **Mencakup:** A **Partisipasi Sistem Pemangku Kepentingan** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -933,7 +933,7 @@ Lihat **Prinsip Antisegmentasi**.
       - Lantai Hak konstitusional;
       - perlindungan; atau
       - kewajiban struktural —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **Partisipasi Sistem Pemangku Kepentingan** record discipline read together with:
       - [Bab Dua §12.1.5 Prosedur Konflik Hak](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Aturan:** Wajibkan unsur Catatan Konflik Hak Pemangku Kepentingan ketika pilihan mengikat bergantung pada konflik hak yang material.

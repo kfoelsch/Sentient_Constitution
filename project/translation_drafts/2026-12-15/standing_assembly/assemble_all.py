@@ -76,7 +76,17 @@ def other(locale):
     add("section_3_2_limits_partial", read("section_3_2_limits_partial"))
     gap("3.2")
     add("section_3_3", read("section_3_3"))
-    for section in ("3.4", "4", "5", "6"):
+    label("3.4")
+    gap("3.4")
+    if locale in build_index.SECTION4_LOCALES:
+        parts.append(f"<!-- Existing draft excerpt: {locale}__section_4_4_1.md; unreviewed. -->\n\n"
+                     + READ("section_4_4_1", HERE, locale))
+        label("4.2")
+        gap("4.2")
+    else:
+        label("4")
+        gap("4")
+    for section in ("5", "6"):
         label(section)
         gap(section)
     add("section_7_opening", read("section_7_opening"))

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1816
+# Archived doc_architecture move history: moves 1714–1817
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -105,3 +105,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and fifteenth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-D *Forum Record Retention and Custody* (subcore_17.040_forum_record_retention_custody.md), attached to Chapter Seventeen §6. Its §3 to §5 are CF-16.465 §5 *Access Classes*, §7.1 *Retention Classes and Physical Backup* and §7.2 *Constitutional Library and Constitutional Archive*, moved verbatim because adopters cannot change them; §1 and §2 are new. CF-16.465 keeps stubs with pointers. Cites in Subcores 3-K, 7-I and 10-B, in CF-16.450 and in the regression scenarios now point to the subcore. The Implementation line on Subcore 7-I §7 and its implementation_map entry were removed, since the rule it named is now in the subcore. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. The CF section glosses for the moved sections were removed. No rule changes.
 
 **One thousand eight hundred and sixteenth move (Subcore 3-A and 3-C citation and wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Corrected the short labels on Subcore 3-N citations in Subcores 3-A and 3-C. Split the measure and proxy divergence requirements in Subcore 3-A into separate items. No duties or their scope changed.
+
+**One thousand eight hundred and seventeenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.465 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §4). The migration candidates were carried out in the previous move. No rule changes.

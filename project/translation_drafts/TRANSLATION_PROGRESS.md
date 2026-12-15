@@ -38,7 +38,7 @@ and Russian.
 | --- | --- | --- | --- |
 | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | `82b22b97f8ea0c20b7be38249887a3ef2328c9f313fd7c13705f9028f918fc89` | Six partial [integrated drafts](2026-12-15/structure_integration/README.md) update §1 role/scope, §3 component range and §3.4 failure layers, §§4.2–4.4 and §5 prose. [Coverage](2026-12-15/structure_integration/coverage.jsonl) records carried-forward text. | Compare §2, §§3.1–3.3, parts of §§3.4, 4.1 and 4.3, and §5 widgets. English Trace text and semantic link review remain. |
 | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | `a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f` | Six partial [integrated drafts](2026-12-15/integrity_integration/README.md) update §1 role/scope, §4 opening, §§4.3–4.5 and 5.1–5.6. | Compare §1 plain/purpose wording, §§2–3 and 4.1–4.2. Trace, placement and navigation need localization and review. |
-| [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | `045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1` | Six-locale §3 and §§5–6 passages in [burden continuation](2026-12-15/burden_continuation/README.md). Only Indonesian and Japanese [integration assemblies](2026-12-15/burden_integration/README.md) were written before the pause. | Four assemblies remain. Compare §4, introductory §5, §7, Trace and navigation. |
+| [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | `045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1` | Six-locale §3 and §§5–6 passages in [burden continuation](2026-12-15/burden_continuation/README.md). Only Indonesian, Japanese, Korean and Portuguese [integration assemblies](2026-12-15/burden_integration/README.md) were written before the pause. | Four assemblies remain. Compare §4, introductory §5, §7, Trace and navigation. |
 | [core_03.000_definitions_home.md](../../core_03.000_definitions_home.md) | `2ee0278904ea3a3c6c8d0f2cd9af4e9f83ce2fb8f483606c2fc6761761516aed` | Six historical [extracts](2026-12-15/home_recovery/README.md) and §1, §2 Article references, §3.1 and §6 paragraph [updates](2026-12-15/home_continuation/README.md). | English changed at `c6b8b2bac` after the comparison pin. Recheck the source pin before resuming, then reconcile remaining prose, directory/table links and §7 examples. |
 | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | `45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8` | Six §3.4 and selected §4.2.2 [drafts](2026-12-15/standing_continuation/README.md). [Historical crosswalk](2026-12-15/standing_passage_recovery/README.md) covers current headings. | Other sections and §4.2.2 rows need comparison. The November 11 backup remains missing. |
 
@@ -213,6 +213,15 @@ remain recorded in the index and the draft markers.
 
 These pilots remain unreviewed and unsuitable for publication. The builders
 check source pins and link destinations. They do not verify translated meaning.
+
+## Section drafting continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds opening and §1 candidates plus selected §7 fields for Indonesian, Japanese, Korean and Portuguese. | Other locales, mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §4 opening and §4.1 prose for all 13 non-Group-B locales. | Table and Trace comparison, §§4.2–4.2.1, other locales and semantic review remain open. |
+
+These percentages are source comparisons, not measured token costs. Candidates remain unreviewed and unpublished.
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

@@ -2,58 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# 第三章 基礎的定義
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">コーパス内の位置づけ（非運用）：ファイル構造と読解規則</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> このファイルは**感覚主体憲法の一部**であり、他の中核部分と一つのテキストとして読まれる場合に**一体としてのみ拘束力を持つ**。ここには**第三章パートA**が含まれる。読者向けの指針、独立定義と依存クラスターの規則、アルファベット順の索引を伴う憲法上のコンパス、例としての二つの完全な定義を収める。
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">読者向け指針（非運用）：読書順序と平易な説明</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> 平易な説明を読むための指針として、価値と方向性の全体像には**第二章**を、定義の構造、完全性、検証の仕組みには**サブコア3-Aから3-C**を、基礎的な**権利**の最低保障には**第四章**を読み、その後、解釈、監査、裁定における用語の精確さを確認するために本章に戻ること。（**第十四章**の*不正行為*や**第十章**の*当事者適格*を含む他の章は、それぞれの読解経路に従って適用される。第四章の権利の最低保障や、サブコア3-Aから3-Cの定義の仕組みに代わるものではない。）
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+第三章は、**権限の積み重ねと内部階層**および**コーパス**を含む**基礎的定義**の憲法上の所管である。
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. 目的、役割、適用範囲
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*平易に言えば、本章は辞書である。定義された各用語には一つの公式な本拠がある。後続の章はその用語を適用し、ひそかに再定義することはない。*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**目的：** 第三章は、権限の積み重ねと内部階層およびコーパスを含め、各基礎用語が何を意味し、その唯一の公式な本拠がどこにあるかを示す（**第2節**）。
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**役割：** 本章は定義の階層における命名の層であり、他の層が扱う用語を収める。
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- 本章のサブコアは仕組みを定め、本章はそれを所与とする。
+  - [サブコア3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)は各定義の構成方法を示す。
+  - [サブコア3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)は適用される定義を満たさないことの意味を示す。
+  - [サブコア3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)は誰がどのように遵守を証明するかを示す。
+- サブコア3-Dから3-Oは各定義を全文で収める。各目的と脚に一つずつ頂点ファイル（3-Dから3-I）、憲法上の実績の測定ファミリーに一つの頂点ファイル（3-J）、各帯域に一つの帯域ファイル（3-Kから3-O）があり、[コンパス](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)に列挙されている。本章はその概要である。
+- 後続の章と実施文書は、**第2節**の規則に従って第三章の用語を適用する。
+- [第四章](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)は権利の最低保障を収める。権利そのものを読む際は第四章を参照し、その後、解釈、監査、裁定における用語の精確さを確認するために本章に戻ること。
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+他の章が第三章の定義を呼び出した後、その定義をどう満たすかについて二つの規則がある。
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- 独立定義は、呼び出された場合、存在論、測定、評価、遵守の全構成部分を満たさなければならない（**第3節**）。
+- 依存クラスターの各構成員は一緒に満たさなければならず、どの構成員も他を省く近道にはならない（**第4節**）。
 
-**Chapter scope:** The chapter covers:
+**章の範囲：** 本章は次を扱う。
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
+- 正規の本拠と重複禁止の規則（**第2節**）。
+- 独立定義の規則（**第3節**）と依存クラスターの規則（**第4節**）。
+- 定義と証明の仕組み。各保証を一行で示し、完全な規則は本章のサブコアファイルに収める（**第5節**）。
+- コンパスと定義マップ、および各定義の所在を示すアルファベット順の索引（**第6節**）。
+- すべての定義の構造を例示する二つの完全な定義、すなわち独立定義一つと依存クラスター一つの全文（章を締めくくる**第7節**）。
 
 <a id="2-canonical-home-and-non-duplication-rule"></a>
 <a id="2-why-definitions-have-one-home"></a>
@@ -689,9 +689,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - 併読:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [権限の積み重ねと内部階層](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [説明責任](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [監査可能性](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [異議申立て可能性](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **迂回防止** rules apply this definition inside their own cluster.
 
 </details>
@@ -704,17 +704,17 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **対象範囲:**
     - **含むもの:** 実質的な行為に付随するすべての憲法上の要件。
     - **規則:**
-      - **the requirement stays with the act:** 憲法上の要件は実質的な行為に付随する。
-      - **judged on substance:** 要件の充足は行為の実質と効果について検証できる証拠で判断し、行為者自身の名称、自己報告、文書には依拠しない。
-      - **some requirements no framing may bypass:**
-        - **floors:** 権利の最低保障と適法な憲法変更の規則。
-        - **checks:**
+      - **要件は行為に付随する:** 憲法上の要件は実質的な行為に付随する。
+      - **実質に基づき判断する:** 要件の充足は行為の実質と効果について検証できる証拠で判断し、行為者自身の名称、自己報告、文書には依拠しない。
+      - **どのような説明でも迂回できない要件:**
+        - **最低保障:** 権利の最低保障と適法な憲法変更の規則。
+        - **確認:**
           - [異議申立て可能性](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** 機能的独立と職務分離。
+          - [監査可能性](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [説明責任](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **独立性:** 機能的独立と職務分離。
     - **抗弁にならないもの:**
-      - **repackaging:** 同じ行為の名称、経路、所有者（行為を実施し又は担う供給者、パートナー、他のシステムを含む）、法廷、文書、時期を変えること、又は特別な手続として包装すること。
+      - **説明の変更：**
       - **行為を特別なものと呼ぶこと:** 以下のいずれか、または同様の呼び方で行為を説明しても免責にはならない。その措置自体がこの憲法に従う場合にのみ許される。
         - **緊急事態または移行:** 緊急事態の宣言又は採用移行の計画。
         - **法的または行政的な名称:** 行為を実施の詳細、保管移転、認証、契約、地位への影響、組織再編と呼ぶこと。
@@ -747,28 +747,28 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 所管の下限: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- 所管の下限: [第二十章§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 併読:
   - [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [システム憲章](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [機関憲章](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [利害関係者の地位と重み](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [統治](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [憲法契約層](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [利害関係者の重み](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [第二章§12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - 層: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- 憲法上の枠組み: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- 脚横断の注記: integrative with **Accountability** procedural integrity.
-- 第2章の根拠: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- 憲法上の枠組み: **参加** leg; **繁栄** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- 脚横断の注記: integrative with **説明責任** procedural integrity.
+- 第2章の根拠: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [第三章のコンパス](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - 実施公表物: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [システム憲章](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [機関憲章](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -777,7 +777,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 *平たく言えば、システムの影響を受ける感覚主体が拘束力ある決定について対立するとき、公開された公正な手続が必要です。誰が発言でき、どれほど影響を持ち、決定がどう作られ異議を申し立てられ、権利の衝突をどう記録するかを示します。*
 
-**Admission scope.** このクラスターは、すでに承認されたシステム、機関、決定領域の内部で、現実の意見対立により拘束力ある利害関係者の選択が必要な場合に適用されます。特に争点となるのは、
+**適用範囲。**
 
 - 誰が参加できるか、
 - どう代表されるか、
@@ -787,7 +787,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 クラスターの範囲外でも、個々の要素は複合要件全体を適用せずに手続の指針となり得ます。
 
-適用範囲を満たす場合、このクラスターは次の層でそれらの規則をまとめます。 **Stakeholder System Participation** layer. It covers:
+適用範囲を満たす場合、このクラスターは次の層でそれらの規則をまとめます。 **利害関係者のシステム参加** layer. It covers:
 
 - **決定の作り方** — 参加、代表、異議申立て、比例的影響力に関する公開され透明で監査可能な手順。
 - **誰がどれほど発言できるか** — 影響、依存、地位などに応じた公開され限定された重み付け。異議申立てと再検証が可能であること。
@@ -799,26 +799,26 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - equal-weight authorization rules under **[第二十章 §6.1 権利と適格性](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+これらの利害関係者の選択に関する問題が生じる場合、一つだけで十分とせず、クラスターの構成員を一緒に読む。
 
-**System Charter and Institutional Charter relationship:**
+**システム憲章と機関憲章の関係：**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **システム憲章または機関憲章は規則を指す：** 統治する[システム憲章](../../../../subcore_03.075_band_continuity_3.md#system-charter)または[機関憲章](../../../../subcore_03.075_band_continuity_3.md#institutional-charter)は運用範囲を定め、このクラスターの適用範囲では、要件を満たす公表済みの手続規則を**指す**。憲章自体には次を収めない。
+  - 決定の手順。
+  - 重み付けモデル。
+  - 権利衝突記録。
+- **機関の場合の参照先：** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer)は通常、次を指す。
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **不遵守：** 次のいずれも、システム憲章または機関憲章の義務と本クラスターの両方に違反する。
+  - 憲章の参照先が機能しないこと。
+  - システム憲章または機関憲章の文面をそれらの規則の代わりに示すこと。
 
-**Cluster members.** This cluster comprises:
+**クラスターの構成員。** 本クラスターは次を含む。
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [拘束力ある利害関係者の選択 — 決定解決要件](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [利害関係者の代表と重みの上限（拘束力ある選択）](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [利害関係者の権利衝突記録（拘束力ある選択）](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **迂回防止。構成区分は審議、代表、重み付け、記録、権利衝突である。他の区分が要件を満たさないまま一つだけを確認することは不遵守となる。以下のいずれも単独では遵守に当たらない**
@@ -829,7 +829,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 **分割防止原則**を参照。
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*測定（測定群の参照）：* 参加の測定ファミリーで測定する。具体的な測定は以下の各構成員の定義にある。
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -837,7 +837,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 - **何であるか**
   - **対象範囲:**
-    - **含むもの:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **含むもの:** A **利害関係者のシステム参加** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -933,7 +933,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - 憲法上の権利の下限
       - 保護措置、または
       - 構造的義務 —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **利害関係者のシステム参加** record discipline read together with:
       - [第二章 §12.1.5 権利衝突手続](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **規則:** 拘束力ある選択が権利間の実質的な衝突に左右される場合、利害関係者の権利衝突記録の要素を要求します。

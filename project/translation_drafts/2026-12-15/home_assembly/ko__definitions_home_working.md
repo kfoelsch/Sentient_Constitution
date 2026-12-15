@@ -2,58 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# 제3장: 기초 정의
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">코퍼스 내 위치(비규범적): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> 이 파일은 **감각 주체 헌법의 일부**이며 나머지 핵심 부분과 하나의 텍스트로 읽을 때에만 **함께 구속력을 갖는다**. 이 파일에는 **제3장 A부**가 들어 있다. 독자 안내, 독립 정의와 종속 군집의 규칙, 알파벳순 목록을 갖춘 헌법적 나침반, 그리고 예시로 제시하는 두 개의 완전한 정의를 담는다.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">독자 안내(비규범적): 읽기 순서와 쉬운 설명</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> 쉬운 설명에 따른 읽기 안내. 높은 수준의 가치와 방향은 **제2장**, 정의의 구조·무결성·검증 방식은 **하위 핵심 3-A부터 3-C**, 기초적인 **권리**의 최저선은 **제4장**을 읽은 뒤, 해석·감사·재판에서 용어의 정확성을 확인하기 위해 이 장으로 돌아오라. (다른 장은 **제14장**의 *위법 행위*와 **제10장**의 *당사자 적격*을 포함하여 각자의 읽기 경로에 따라 적용된다. 제4장의 권리 최저선이나 하위 핵심 3-A부터 3-C의 정의 방식에 갈음하지 않는다.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+제3장은 **권한의 적층과 내부 위계** 및 **코퍼스**를 포함한 **기초 정의**의 헌법상 소관이다.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. 목적, 역할 및 범위
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*쉽게 말해 이 장은 사전이다. 정의된 각 용어에는 하나의 공식 본거지가 있다. 이후의 장은 그 용어를 적용하며 조용히 재정의하지 않는다.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**목적:** 제3장은 권한의 적층과 내부 위계 및 코퍼스를 포함하여 각 기초 용어가 무엇을 뜻하며 그 하나의 공식 본거지가 어디에 있는지 밝힌다(**제2절**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**역할:** 이 장은 정의 체계의 명명 층이며 다른 층이 다루는 용어를 담는다.
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- 이 장의 하위 핵심은 작동 방식을 제공하며 이 장은 이를 고정된 것으로 받아들인다.
+  - [하위 핵심 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 모든 정의의 구성 방식을 설명한다.
+  - [하위 핵심 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)는 적용되는 정의를 충족하지 못한다는 것의 의미를 설명한다.
+  - [하위 핵심 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)는 누가 어떻게 준수를 입증해야 하는지 설명한다.
+- 하위 핵심 3-D부터 3-O는 모든 정의의 전문을 담는다. 각 목적과 다리에는 하나의 정점 파일(3-D부터 3-I), 헌법 성과 측정군에는 하나의 정점 파일(3-J), 각 대역에는 하나의 대역 파일(3-K부터 3-O)이 있으며 [나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)에 나열되어 있다. 이 장은 개요를 제공한다.
+- 이후의 장과 이행 문서는 **제2절**의 규칙에 따라 제3장의 용어를 적용한다.
+- [제4장](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)은 권리 최저선을 담는다. 권리 자체는 그 장에서 읽고, 해석·감사·재판에서 용어를 정확히 이해하려면 이 장으로 돌아오라.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+다른 장이 제3장의 정의를 호출한 뒤 어떻게 충족해야 하는지에 관해 두 규칙이 적용된다.
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- 독립 정의를 호출하면 존재론·측정·평가·준수의 모든 부분을 충족해야 한다(**제3절**).
+- 종속 군집의 구성원은 함께 충족해야 하며 어느 구성원도 나머지를 우회하는 지름길이 될 수 없다(**제4절**).
 
-**Chapter scope:** The chapter covers:
+**장 범위:** 이 장은 다음을 다룬다.
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
+- 정본 본거지와 중복 금지 규칙(**제2절**)
+- 독립 정의(**제3절**)와 종속 군집(**제4절**)의 규칙
+- 보장마다 한 줄로 설명하는 정의와 입증의 작동 방식과 이 장의 하위 핵심 파일에 수록된 전체 규칙(**제5절**)
+- 각 정의의 위치를 보여 주는 알파벳순 목록을 갖춘 나침반과 정의 지도(**제6절**)
+- 모든 정의의 구조를 보여 주는 예시로 전문을 제시한 두 개의 완전한 정의, 곧 독립 정의 하나와 종속 군집 하나(**제7절**, 장의 끝)
 
 <a id="2-canonical-home-and-non-duplication-rule"></a>
 <a id="2-why-definitions-have-one-home"></a>

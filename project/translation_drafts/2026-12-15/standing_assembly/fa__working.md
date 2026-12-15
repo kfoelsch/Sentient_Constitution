@@ -73,9 +73,31 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
 
-### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: fa__section_4_4_1.md; unreviewed. -->
 
-> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+### 4. ابعاد ورودی بزرگی و شدت
+
+*این بخش می‌گوید پرسش ۲ چه چیزی تولید می‌کند (§4.1) و هنگام سنجش مشارکت یا نقض تأییدشده چه باید بررسی شود (§4.2). هر محور جداگانه سنجیده می‌شود. قواعد مشترک مقیاس در §6.2 و مقیاس تعیین جایگاه در §8 است.*
+
+[§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+مقیاس جایگاه بزرگی و نوع پیامد قانون اساسی را می‌سنجد و فقط پیامدهای تأییدشده را حساب می‌کند.
+
+- [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — هر دو محور اثر بر شکوفایی و تداوم را می‌سنجند. محور مشارکت هر دو را پیش می‌برد و محور نقض هر دو را عقب می‌برد.
+- [Two Fundamental Questions](../../../../core_00.000_preamble.md#two-fundamental-questions) — هر محور واقعیت‌های تأییدشده یک پرسش را فراهم می‌کند. پاسخ یکی پاسخ دیگری نیست و دو محور هرگز با هم تهاتر نمی‌شوند. پرسش نخست این است که آیا نظام به رفتاری پاداش می‌دهد که به شکوفایی و دوام موجودات دارای احساس کمک می‌کند، حقیقت را می‌گوید و زیان را جبران می‌کند. منفعت تأییدشده قانون اساسی، از جمله کاهش تأییدشده خطر، حساب می‌شود. تولید خام، اعتبار، ثروت، میزان استفاده، سرعت یا اندازه نهاد حساب نمی‌شود. پرسش دوم این است که آیا نظام به رفتار زیان‌بار، گمراه‌کننده،طردکننده، تأخیرآفرین، هدر‌دهنده یا منتقل‌کننده هزینه یا خطر به دیگران بدون توجیه پاداش می‌دهد. زیان قانون اساسی، آسیب، اتلاف، از دست رفتن گزینه‌ها، خطر یا افزایش خطر در صورت تأیید حساب می‌شود. وضعیت نامطلوب، ادعا یا بیزاری اخلاقی به‌تنهایی حساب نمی‌شود.
+- [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — در چهارگانه قانون اساسی، «تأییدشده» در نظارت و پاسخگویی یعنی عامل مشخصی پاسخگوی یافته است و هیچ‌کس ادعای خود را تأیید نمی‌کند. در به‌موقع بودن، تأخیر قابل اجتناب واقعیتی جداگانه است و در اندازه زیان ادغام نمی‌شود.
+
+#### 4.1 خروجی پرسش ۲
+
+پرسش ۲ سنجش هر محور را در سابقه جایگاه آن ثبت می‌کند. آثار جایگاه را پرسش ۳ تعیین می‌کند. بالاترین جایگاه قابل اعمال (s = 1–9) و توصیفگرهای مسیرهای منفعت یا زیان که با هم انباشته می‌شوند ثبت می‌شوند. ورودی‌های پرسش ۳ نقطه آغاز شناسایی مشارکت طبق فصل یازدهم §3 یا بازه پیش‌فرض قفل، یعنی نقطه آغاز شدت آن، طبق فصل دوازدهم §4 را تعیین می‌کنند. هر نوع مرتبط منفعت بوم‌شناختی، سامانه‌ای یا منابع، یا آسیب بوم‌شناختی، سامانه‌ای یا از دست رفتن منابع جداگانه سنجیده و سپس یک مجموع LEQU برای کل مشارکت یا نقض ثبت می‌شود. سابقه نقض باز با این کار خنثی نمی‌شود.
+
+[Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
+
+> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+
+### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

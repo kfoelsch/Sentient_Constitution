@@ -73,9 +73,31 @@ LEQU பயன்படுத்தும் போதெல்லாம் இ�
 
 > **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
 
-### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: ta__section_4_4_1.md; unreviewed. -->
 
-> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+### 4. அளவு மற்றும் தீவிரத்தின் உள்ளீட்டுப் பரிமாணங்கள்
+
+*இந்தப் பகுதி கேள்வி 2 என்ன உருவாக்குகிறது (§4.1), சரிபார்க்கப்பட்ட பங்களிப்பு அல்லது மீறலை அளவிடும்போது என்ன ஆராய வேண்டும் (§4.2) என்பதைக் கூறுகிறது. ஒவ்வொரு அச்சும் தனியாக அளவிடப்படுகிறது. பொதுவான அளவிடல் விதிகள் §6.2 இலும் இடத்தை நிர்ணயிக்கும் அளவுகோல் §8 இலும் உள்ளன.*
+
+[§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+இட அளவுகோல் அரசியலமைப்புச் சார்ந்த விளைவு எவ்வளவு பெரியது, எந்த வகையைச் சேர்ந்தது என்பதை அளவிடுகிறது. சரிபார்க்கப்பட்ட விளைவுகள் மட்டுமே கணக்கிடப்படுகின்றன.
+
+- [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — இரு அச்சுகளும் செழிப்பு மற்றும் தொடர்ச்சியின் மீதான விளைவை அளவிடுகின்றன. பங்களிப்பு அச்சு இரண்டையும் முன்னேற்றுகிறது; மீறல் அச்சு இரண்டையும் பின்னுக்குத் தள்ளுகிறது.
+- [Two Fundamental Questions](../../../../core_00.000_preamble.md#two-fundamental-questions) — ஒவ்வொரு அச்சும் ஒரு கேள்விக்கான சரிபார்க்கப்பட்ட உண்மைகளை வழங்குகிறது. ஒன்றுக்கான பதில் மற்றொன்றுக்கான பதில் அல்ல; இரண்டையும் ஒன்றுக்கொன்று ஈடாகக் கழிக்கக் கூடாது. உணர்வுள்ள உயிர்கள் செழிக்கவும் நீடிக்கவும் உதவும், உண்மை பேசும், தீங்கைச் சரிசெய்யும் நடத்தைக்கு அமைப்பு வெகுமதி அளிக்கிறதா என்பது முதல் கேள்வி. சரிபார்க்கப்பட்ட ஆபத்துக் குறைப்பு உட்பட அரசியலமைப்புச் சார்ந்த சரிபார்க்கப்பட்ட நன்மை கணக்கிடப்படும். மொத்த உற்பத்தி, புகழ், செல்வம், பயன்பாட்டின் அளவு, வேகம் அல்லது நிறுவனத்தின் அளவு கணக்கிடப்படாது. நியாயமின்றித் தீங்கு செய்வது, தவறாக வழிநடத்துவது, விலக்குவது, தாமதிப்பது, வீணாக்குவது அல்லது செலவையும் ஆபத்தையும் பிறர்மீது சுமத்துவது போன்ற நடத்தைக்கு அமைப்பு வெகுமதி அளிக்கிறதா என்பது இரண்டாம் கேள்வி. சரிபார்க்கப்பட்ட அரசியலமைப்புச் சார்ந்த இழப்பு, தீங்கு, வீணாக்கம், இழந்த வாய்ப்புகள், அபாயம் அல்லது அதிகரித்த ஆபத்து கணக்கிடப்படும். விரும்பப்படாத நிலை, குற்றச்சாட்டுகள் அல்லது ஒழுக்கரீதியான வெறுப்பு மட்டும் கணக்கிடப்படாது.
+- [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — அரசியலமைப்பு நான்கில் மேற்பார்வை மற்றும் பொறுப்புக்கூறலில் «சரிபார்க்கப்பட்டது» என்பது கண்டறிதலுக்குப் பெயரிடப்பட்ட ஒருவர் பொறுப்பேற்பதையும் எவரும் தமது கூற்றைத் தாமே சரிபார்க்காததையும் குறிக்கிறது. தவிர்க்கக்கூடிய தாமதம் நேரத்துக்குரிய தனி உண்மையாகப் பதிவாகிறது; இழப்பின் அளவில் கலக்கப்படாது.
+
+#### 4.1 கேள்வி 2 இன் வெளியீடுகள்
+
+கேள்வி 2 ஒவ்வொரு அச்சின் அளவீடுகளையும் அதற்குரிய நிலைப் பதிவில் எழுதுகிறது. நிலை விளைவுகளை கேள்வி 3 தீர்மானிக்கிறது. ஒவ்வொரு பதிவிலும் பொருந்தும் மிக உயர்ந்த இடம் (s = 1–9), பொருந்தும் நன்மை அல்லது தீங்கு வழிகளின் விவரங்கள் அனைத்தும் சேர்த்துப் பதிவாகும். கேள்வி 3 க்கு அனுப்பப்படும் உள்ளீடுகள் அத்தியாயம் பதினொன்று §3 படி பங்களிப்பை அங்கீகரிப்பதன் தொடக்கத்தையோ அத்தியாயம் பன்னிரண்டு §4 படி பூட்டின் கடுமைக்கான இயல்புநிலைப் பட்டையையோ நிர்ணயிக்கின்றன. சூழலியல், அமைப்பு அல்லது வள நன்மையின் ஒவ்வொரு தொடர்புடைய வகையையும், அல்லது சூழலியல், அமைப்பு தீங்கு அல்லது வள இழப்பையும் தனித்தனியாக அளந்து, முழுப் பங்களிப்பு அல்லது மீறலுக்கு ஒரு LEQU மொத்தத்தைப் பதிவு செய்ய வேண்டும். இது திறந்த மீறல் பதிவை ரத்து செய்யாது.
+
+[Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
+
+> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+
+### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 

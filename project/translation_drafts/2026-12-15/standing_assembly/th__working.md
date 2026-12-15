@@ -73,9 +73,31 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§3.4):** Other locales have no current-source excerpt; Group B omits source links in some prose.
 
-### [4. Magnitude and Severity Input Dimensions](../../../../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) (English source heading)
+<!-- Existing draft excerpt: th__section_4_4_1.md; unreviewed. -->
 
-> **Gap / review needed (§4):** Other locales lack current-source prose for §§4–6.
+### 4. มิติข้อมูลนำเข้าด้านขนาดและความรุนแรง
+
+*ส่วนนี้ระบุว่าคำถาม 2 ให้ผลอะไร (§4.1) และควรตรวจอะไรเมื่อวัดการมีส่วนร่วมหรือการละเมิดที่ตรวจสอบแล้ว (§4.2) วัดแต่ละแกนแยกกัน กฎการปรับมาตราร่วมอยู่ใน §6.2 และมาตรากำหนดระดับอยู่ใน §8*
+
+[§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+มาตราระดับวัดขนาดและชนิดของผลตามรัฐธรรมนูญ นับเฉพาะผลที่ตรวจสอบแล้ว
+
+- [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — ทั้งสองแกนวัดผลต่อความเจริญงอกงามและความต่อเนื่อง แกนการมีส่วนร่วมส่งเสริมทั้งสอง ส่วนแกนการละเมิดทำให้ทั้งสองถอยหลัง
+- [Two Fundamental Questions](../../../../core_00.000_preamble.md#two-fundamental-questions) — แต่ละแกนให้ข้อเท็จจริงที่ตรวจสอบแล้วสำหรับคำถามหนึ่ง คำตอบหนึ่งไม่ใช่คำตอบของอีกคำถาม จึงห้ามนำสองแกนมาหักล้างกัน คำถามแรกคือระบบให้รางวัลแก่การกระทำที่ช่วยให้สิ่งมีความรู้สึกเจริญงอกงามและดำรงอยู่ พูดความจริง และซ่อมแซมความเสียหายหรือไม่ นับประโยชน์ตามรัฐธรรมนูญที่ตรวจสอบแล้ว รวมถึงการลดความเสี่ยงที่ตรวจสอบแล้ว ไม่นับผลผลิตดิบ ชื่อเสียง ความมั่งคั่ง ปริมาณการใช้ ความเร็ว หรือขนาดสถาบัน คำถามที่สองคือระบบให้รางวัลแก่การกระทำที่ทำร้าย ทำให้เข้าใจผิด กีดกัน ทำให้ล่าช้า สูญเปล่า หรือผลักต้นทุนหรือความเสี่ยงให้ผู้อื่นโดยไม่ชอบธรรมหรือไม่ นับความสูญเสียตามรัฐธรรมนูญ ความเสียหาย การสูญเปล่า ทางเลือกที่สูญไป อันตราย หรือความเสี่ยงที่เพิ่มขึ้นซึ่งตรวจสอบแล้ว สถานะที่ไม่เป็นที่ชื่นชอบ ข้อกล่าวหา หรือความไม่ชอบทางศีลธรรมเพียงอย่างเดียวไม่นับ
+- [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — ในองค์ประกอบสี่ประการตามรัฐธรรมนูญ «ตรวจสอบแล้ว» ในด้านการกำกับดูแลและความรับผิดหมายถึงมีผู้ที่ระบุชื่อรับผิดชอบข้อค้นพบ และไม่มีใครตรวจสอบคำกล่าวอ้างของตนเอง ในด้านความทันเวลา ให้บันทึกความล่าช้าที่หลีกเลี่ยงได้เป็นข้อเท็จจริงแยกจากขนาดความสูญเสีย
+
+#### 4.1 ผลของคำถาม 2
+
+คำถาม 2 บันทึกการวัดแต่ละแกนในบันทึกสถานะของแกนนั้น ผลต่อสถานะเป็นเรื่องที่คำถาม 3 ตัดสิน แต่ละบันทึกระบุระดับสูงสุดที่ใช้ได้ (s = 1–9) และรวมคำอธิบายเส้นทางประโยชน์หรือความเสียหายที่ใช้ได้ ข้อมูลส่งต่อไปคำถาม 3 กำหนดจุดเริ่มการยอมรับการมีส่วนร่วมตามบทที่ 11 §3 หรือแถบล็อกเริ่มต้นที่กำหนดความเข้มงวดตามบทที่ 12 §4 ให้วัดประโยชน์ด้านนิเวศ ระบบ หรือทรัพยากรแต่ละชนิดที่เกี่ยวข้อง หรือความเสียหายด้านนิเวศ ระบบ หรือการสูญเสียทรัพยากรแยกกัน แล้วบันทึกยอด LEQU เดียวสำหรับการมีส่วนร่วมหรือการละเมิดทั้งหมด สิ่งนี้ไม่หักล้างบันทึกการละเมิดที่ยังเปิดอยู่
+
+[Chapter Eleven §3](../../../../core_11.000_contribution_consequences.md#3-contribution-consequences) · [Chapter Twelve §4](../../../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) · [Subcore 10-B §4.4](../../../../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge)
+
+> **Gap / review needed:** The source table and Trace need comparison. §4.2–4.2.1 remain to be translated.
+
+### [4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](../../../../subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions) (English source heading)
+
+> **Gap / review needed (§4.2):** Split shared files at §4.2 and interleave the scaling table before item 3.
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
