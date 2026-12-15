@@ -1339,17 +1339,10 @@ See **Anti-Segmentation Principle**.
 ##### Privacy (Informational)
 
 - **What it is**
-  - **In scope:** The constitutional protection of information that is:
-    - personal;
-    - relational;
-    - experiential;
-    - behavioral;
-    - likeness;
-    - metadata;
-    - internal-state-adjacent; or
-    - comparable —
-
-    against collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access without adequate authority and safeguards.
+  - **In scope:**
+    - **Covers:** constitutional protection for personal, relational, experiential, behavioral, likeness, metadata, internal-state-adjacent, and comparable information.
+    - **Rule:** collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access requires adequate authority and safeguards.
+    - **Not a defense:** availability, observability, platform possession, or prior disclosure does not grant blanket permission. Indirect inference and aggregation do not remove privacy duties.
   - **Data types:** Each category above is typed under [Subcore 4-A §12](subcore_04.070_data_types.md#12-data-classifications) (*Data Classifications*). Where more than one type fits, the most protective governs ([Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)):
     - personal — **Type I** where it concerns an identified or reasonably identifiable sentient;
     - relational and metadata — **Type I** where personal; non-personal system history may be **Type H**;
@@ -1404,17 +1397,10 @@ See **Anti-Segmentation Principle**.
 ##### Protected Internal-State Boundary
 
 - **What it is**
-  - **In scope:** The boundary protecting a sentient's internal states that are:
-    - cognitive;
-    - emotional;
-    - motivational;
-    - memory;
-    - preference;
-    - identity;
-    - volitional; or
-    - comparable —
-
-    from extraction, compelled disclosure, inference, reconstruction, publication, coercive use, or operational bypass without the specific authority and safeguards required by the Constitution and incorporated handling rules.
+  - **In scope:**
+    - **Covers:** a sentient's cognitive, emotional, motivational, memory, preference, identity, volitional, and comparable internal states.
+    - **Rule:** extraction, compelled disclosure, inference, reconstruction, publication, coercive use, and operational bypass require the specific authority and safeguards set by the Constitution and incorporated handling rules.
+    - **Not a defense:** security framing or proxy inference does not authorize access to protected internal states without the required safeguards and contestability.
   - **Out of scope:**
     - ordinary external behavior observation that does not extract, compel, infer, or reconstruct protected internal states; and
     - voluntary self-expression without compelled extraction.
@@ -1450,8 +1436,10 @@ See **Anti-Segmentation Principle**.
 ##### Identity Data Protection
 
 - **What it is**
-  - **In scope:** The restriction on using personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) in a way that links it to an identity, to expose or reconstruct internal and cognitive data (**Type N**), including by inferring internal states from identity-linked signals.
-  - **Core constraint:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+  - **In scope:**
+    - **Covers:** use of personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) linked to an identity, to expose or reconstruct internal and cognitive data (**Type N**). This includes inference from identity-linked signals.
+    - **Rule:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+    - **Not a defense:** a claim of domain separation does not satisfy the rule while identity-linked signals still feed internal-state inference, scoring, or reconstruction.
   - **Out of scope:** ordinary identity or credential use that does not link to, infer, or reconstruct Type N internal states.
 <a id="identity-data-protection-a"></a>
 - **How to measure and assess**
@@ -1471,12 +1459,10 @@ See **Anti-Segmentation Principle**.
 ##### Surveillance Boundary
 
 - **What it is**
-  - **In scope:** The constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient:
-    - agency;
-    - association;
-    - privacy;
-    - internal state; or
-    - Rights-Floor access.
+  - **In scope:**
+    - **Covers:** the constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient agency, association, privacy, internal state, or Rights-Floor access.
+    - **Rule:** blanket, covert, indefinite, or dependency-backed monitoring that materially impairs privacy, internal-state protection, consent, expression, association, or meaningful agency must satisfy necessity, proportionality, minimization, and contestability requirements.
+    - **Not a defense:** security or productivity framing does not authorize reconstruction of protected internal states contrary to [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary).
   - **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where they concern an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history); monitoring that infers or reconstructs internal states is [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **I** or **N** type, and non-personal system history keeps its **H** type, when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
   - **Out of scope:**
     - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
@@ -1594,7 +1580,10 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** Reliance grounded exclusively in demonstrated trustworthiness.
+  - **In scope:**
+    - **Covers:** reliance grounded exclusively in demonstrated [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
+    - **Rule:** justified reliance requires the joint evidence and compliance assessment in Trustworthiness.
+    - **Not a defense:** reputation, history, scale, or endorsement alone does not establish justified reliance.
   - **Out of scope:** reputation, history, scale, or endorsement as social or commercial facts not offered as the basis for justified reliance.
 <a id="trust-a"></a>
 - **How to measure and assess**
@@ -1635,15 +1624,18 @@ See **Anti-Segmentation Principle**.
 
 <a id="trustworthiness-o"></a>
 - **What it is**
-  - **In scope:** Reliability of system behavior relative to stated properties — demonstrated through observable, verifiable conduct over time across normal, degraded, and stressed conditions — sufficient to justify [Trust](subcore_03.075_band_continuity_4.md#trust). Trustworthiness encompasses:
-    - evidentiary basis grounded in observable behavior and [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
-    - psychological safety conditions enabling [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - transparent, auditable, and contestable methodology;
-    - class-scaled assessment for non-**Class P** systems;
-    - informed consent and non-coercive participation pathways;
-    - defined scope boundaries for justified reliance;
-    - continuous behavioral revalidation; and
-    - incentive alignment sustaining rather than degrading reliability.
+  - **In scope:**
+    - **Covers:** reliability of system behavior relative to stated properties, demonstrated through observable and verifiable conduct over time across normal, degraded, and stressed conditions, sufficient to justify [Trust](subcore_03.075_band_continuity_4.md#trust).
+    - **Rule:** assess the following together where materially relevant:
+      - evidentiary basis grounded in observable behavior and [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
+      - psychological safety conditions enabling [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
+      - transparent, auditable, and contestable methodology;
+      - class-scaled assessment for non-**Class P** systems;
+      - informed consent and non-coercive participation pathways;
+      - defined scope boundaries for justified reliance;
+      - continuous behavioral revalidation; and
+      - incentive alignment sustaining rather than degrading reliability.
+    - **Not a defense:** prior performance, reputation, or unverifiable intent alone cannot replace current independent evidence.
   - **Out of scope:** reputation, scale, endorsement, or history as social or commercial facts not offered as demonstrated reliability for justified reliance.
 <a id="trustworthiness-a"></a>
 - **How to measure and assess**

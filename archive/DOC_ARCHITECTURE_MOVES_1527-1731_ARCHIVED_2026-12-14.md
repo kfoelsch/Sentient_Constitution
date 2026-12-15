@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1728
+# Archived doc_architecture move history: moves 1527–1731
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -460,3 +460,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and twenty-seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-16.410 and CF-16.415 checked: 14 cleanup items (CF-16.410 §17 cited a "Chapter Twenty-Two subsection" for the hold standard and now links the Interim Hold definition; CF-16.415 §9 and §11 cited old section numbers, "Chapter Ten section 3.7 and 5.1" and "Chapter Fourteen section 3.7 and 6.3", in 13 places, which now link Subcore 10-B §4.5 Verified-Input Gate, §4.7 Forum Boundary and §7.3 Record Custodian). The Backup Record Authority and Backup Record Custodian in CF-16.415 §9 and §11 are migration candidates and go to the custodian as decisions. No rule changes.
 
 **One thousand seven hundred and twenty-eighth move (Subcore 3-L2 consistency check; list-layout cleanup; custodian asked to continue; 2026-12-14; committed).** Split the semi-independent cluster’s joint-invocation triggers, canonical-owner locations, and certification scope into sub-items. The existing three “wherever” contexts, owner assignments, Chapter Eight gate, and statement that SAC is not the sole auditing home remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review now has 48 long lists and 11 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-first move (Subcore 3-L2 consistency check; list-layout cleanup; custodian asked to continue; 2026-12-14; committed).** Split the System Alignment Certification rule’s audit-process status from its non-substitution rule. The six sibling audit modes and each mode’s separate owner remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 10 inline lists remaining in 3-L2.
