@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1718
+# Archived doc_architecture move history: moves 1527–1720
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -444,3 +444,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and seventeenth move (Subcore 3-L2 consistency check; layout and link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Compared the System Alignment Certification Trace with the Chapter Three numbering register and its cited owners. No duty, authority, threshold, clock, or scope changed. The Trace now groups its constitutional frame, downstream links, and read-with references by topic; the Chapter Sixteen locator is corrected from 21.000 to 16.000. The focused list review continues: 48 long lists and 13 inline lists remain in 3-L2.
 
 **One thousand seven hundred and eighteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-8.210 checked: 6 cleanup items. The file-level Read with list drops five self-references and gains Subcore 6-A §3. The composition cites in §3.2 now point straight to [Subcore 6-A §3 Composition of Delegated Binding Bodies](../subcore_06.010_constitutional_lanes.md#3-composition-of-delegated-binding-bodies) and its §3.2, where the rules have lived since move 1675, instead of to CJS-24.110 §1 and §1.1, which now only point there. No rule changes.
+
+**One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
+
+**One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.

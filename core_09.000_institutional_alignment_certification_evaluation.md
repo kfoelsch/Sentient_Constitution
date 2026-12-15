@@ -32,16 +32,15 @@ Forum seats, roles, and sequence are in [Subcore 9-C](subcore_09.030_institution
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart LR
-  %% VIS-CHART-ORIENT-04 exception: two-track horizontal swimlanes to avoid crossing handoff arrows
+flowchart TB
   subgraph Inst["Institution (may form and operate without certification)"]
-    direction LR
+    direction TB
     I1["1. Classify institution<br/>and list its systems"]
     I2["2. Assess risk and<br/>plan safeguards"]
     I3["3. Operate within certified limits<br/>and report material changes"]
   end
   subgraph Con["Constitutional Forums and Oversight"]
-    direction LR
+    direction TB
     C1["A. Verify class and<br/>independent risk assessment"]
     C2["B. Evaluate requirements and<br/>verify risk disclosure"]
     C3["C. Independent forum review<br/>and stakeholder objections"]
@@ -52,7 +51,7 @@ flowchart LR
 
   I1 --> I2 --> C1 --> C2 --> C3 --> C4
   C4 -->|Certified scope| I3 --> C5 --> C6
-  C4 -.->|Not certified: correct and resubmit| I2
+  C4 -.->|Not certified:<br/>correct and resubmit| I2
   C6 -.->|Reopen review| I2
 ```
 

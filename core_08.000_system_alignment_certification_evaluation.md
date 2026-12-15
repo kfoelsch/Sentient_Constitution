@@ -32,17 +32,16 @@ The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_sys
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart LR
-  %% VIS-CHART-ORIENT-04 exception: two-track horizontal swimlanes to avoid crossing handoff arrows
+flowchart TB
   subgraph Sys["System and Operator"]
-    direction LR
+    direction TB
     S1["1. Classify system<br/>and submit evidence"]
     S2["2. Assess risk and<br/>plan safeguards"]
     S3["3. Complete notice and<br/>go-live prerequisites"]
     S4["4. Operate, monitor,<br/>and respond to incidents"]
   end
   subgraph Con["Constitutional Forums and Oversight"]
-    direction LR
+    direction TB
     C1["A. Verify class and<br/>independent risk assessment"]
     C2["B. Evaluate domains and<br/>verify risk disclosure"]
     C3["C. Independent forum review<br/>and stakeholder objections"]
@@ -54,7 +53,7 @@ flowchart LR
 
   S1 --> S2 --> C1 --> C2 --> C3 --> C4
   C4 -->|Certified| S3 --> C5 --> S4 --> C6
-  C4 -.->|Not certified: hold go-live and fix| S2
+  C4 -.->|Not certified:<br/>hold go-live and fix| S2
   C6 -.->|Recertify or reopen| S2
   C5 -.->|Verified inputs only| ST
 ```

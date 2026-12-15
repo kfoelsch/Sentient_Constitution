@@ -1651,13 +1651,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1718:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1718_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1718_ARCHIVED_2026-12-14.md) (base commit `9c5d05418`). Entries retain their original wording.
+**Historical moves 1527–1720:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md) (base commit `00f3912d0`). Entries retain their original wording.
 
 **Historical moves 1714–1714:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md) (base commit `ba4cff0`). Entries retain their original wording.
-
-**One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
-
-**One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.
 
 **One thousand seven hundred and twenty-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.205 checked: 6 cleanup items (five extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence ladder is a migration candidate together with CI-12.210 and goes to the custodian as a decision. Enforcement item 7 already matches the custodian's CI-4.215 decision: clawback follows an individualized finding with notice and a hearing. No rule changes.
 
@@ -1755,5 +1751,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and sixty-eighth move (Subcore 3-L4 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Corrected the two Chapter Twenty §5 labels from 27.000 to 20.000 in the Stewardship trace, matching the chapter numbering register. The links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and sixty-ninth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 10-B §9 (*Registrars and Backup Record Bodies*) holds, moved verbatim, CF-16.415 §7 Institutional and Local Registrars (§9.1), §8 Integrity Registrar (§9.2), §9 Backup Record Authority (§9.3), and §11 Backup Record Custodian (§9.4), with their seven-day silence-is-receipt clocks, funding, reporting, fallback and safeguards. A short plain-terms lead-in opens §9. CF-16.415 keeps pointers. Cites repointed in Chapters Five, Seven, Seventeen and Twenty-Two, Subcores 3-K, 3-L3, 3-N, 7-A, 10-B and 16-B, CF-16.435, CF-16.455, CI-6.205 and CI-6.215. Time-reference baseline refreshed. No rule changes in substance.
+
+**One thousand seven hundred and seventieth move (Chapter Eight and Chapter Nine §3 two-track diagrams: restore vertical TB house style; custodian decision; 2026-12-14; committed).** At the custodian's direction, switched the two-track Mermaid swimlane diagrams in [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) back to vertical `flowchart TB` (default VIS-CHART-ORIENT-04 house style, removing the `LR` exception notes) while keeping the wrapped labels, independent risk assessment, stakeholder objections, defect loops, and Standing Records boundary.
 
 **Next file:** [README.md](README.md)
