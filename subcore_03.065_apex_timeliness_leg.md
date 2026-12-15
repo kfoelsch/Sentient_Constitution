@@ -87,9 +87,14 @@ Every protection in this Constitution can be defeated by delay: a review that ne
   - **Timeliness** is the Tetrad leg that makes problems move in time.
   - **In scope:** problems are found, challenged, resolved, and repaired in time, and stewards correct their own failures in time, with the time allowed scaled to the [material stake](core_00.000_preamble.md#material-stake).
   - **Depends on:** timeliness works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition) maps them all:
-    - **resolving in time:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) and [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways);
-    - **correcting in time:** [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty); and
-    - **without needless burden:** [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency) and [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
+    - **resolving in time:**
+      - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
+      - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways)
+    - **correcting in time:**
+      - [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty)
+    - **without needless burden:**
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency)
+      - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)
   - **Out of scope:** this entry leaves two things to other texts:
     - what each Timeliness definition covers and how it is measured, which that definition sets for itself; and
     - how timeliness is carried out in practice, which the implementation files set.

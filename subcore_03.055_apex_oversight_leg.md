@@ -104,8 +104,15 @@ The sentients who run a system have reasons, sometimes good ones, not to see its
       - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large, high-stakes audit under that requirement, not the only one; and
     - **how much is required:** scales with the overseen system's or institution's [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk).
   - **Depends on:** oversight works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#oversight-tetrad-leg-decomposition) maps them all:
-    - **what sets how much oversight is needed:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk); and
-    - **what makes oversight possible:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Independence](subcore_03.070_band_accountability_2.md#independence).
+    - **what sets how much oversight is needed:**
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+      - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - **what makes oversight possible:**
+      - [Transparency](subcore_03.085_band_oversight.md#transparency)
+      - [Auditability](subcore_03.085_band_oversight.md#auditability)
+      - [Verifiability](subcore_03.085_band_oversight.md#verifiability)
+      - [Independence](subcore_03.070_band_accountability_2.md#independence)
   - **Out of scope:** this entry leaves two things to other texts:
     - what each Oversight definition covers and how it is measured, which that definition sets for itself; and
     - how oversight is carried out in practice, which the implementation files set.

@@ -104,8 +104,13 @@ Decisions made without those they affect miss harms that only those sentients ca
     - **how much is required:** scales with each sentient's [material stake](core_00.000_preamble.md#material-stake); and
     - **where the stakeholder layer takes over:** where governing authority has already been granted, the [Stakeholder System Participation](subcore_03.090_band_participation.md#stakeholder-status-and-weight) layer sets how stakeholders take part; this leg still sets the floor.
   - **Depends on:** participation works only when the terms below hold. Each term is defined and measured in its own entry, and the [Tetrad Leg Decomposition](#participation-tetrad-leg-decomposition) maps them all:
-    - **being able to take part:** [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Accessibility](subcore_03.090_band_participation.md#accessibility); and
-    - **having it count:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight).
+    - **being able to take part:**
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+      - [Accessibility](subcore_03.090_band_participation.md#accessibility)
+    - **having it count:**
+      - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+      - [Contestability](subcore_03.070_band_accountability.md#contestability)
+      - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)
   - **Out of scope:** this entry leaves two things to other texts:
     - what each Participation definition covers and how it is measured, which that definition sets for itself; and
     - how participation is carried out in practice, which the implementation files set.

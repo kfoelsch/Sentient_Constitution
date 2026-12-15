@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T04:19:10+00:00",
+  "generated_at": "2026-12-15T04:21:58+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1033,25 +1033,25 @@
       ]
     },
     "subcore_03.040_apex_accountability_leg.md": {
-      "total_lines": 170,
+      "total_lines": 175,
       "sections": [
-        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":170,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
+        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":175,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":63,"anchor":null},
         {"header":"2. Why Accountability Is a Leg of the Tetrad","level":3,"line_start":64,"line_end":82,"anchor":null},
-        {"header":"Accountability: Head Definition","level":3,"line_start":83,"line_end":114,"anchor":"#accountability"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":115,"line_end":135,"anchor":"#accountability-leg-decomposition"},
-        {"header":"Measuring Accountability","level":3,"line_start":136,"line_end":170,"anchor":"#accountability-measurement-family"}
+        {"header":"Accountability: Head Definition","level":3,"line_start":83,"line_end":119,"anchor":"#accountability"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":120,"line_end":140,"anchor":"#accountability-leg-decomposition"},
+        {"header":"Measuring Accountability","level":3,"line_start":141,"line_end":175,"anchor":"#accountability-measurement-family"}
       ]
     },
     "subcore_03.045_apex_continuity_aim.md": {
-      "total_lines": 181,
+      "total_lines": 189,
       "sections": [
-        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":181,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
+        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":189,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
         {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":58,"line_end":75,"anchor":null},
-        {"header":"Continuity: Head Definition","level":3,"line_start":76,"line_end":108,"anchor":null},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":109,"line_end":150,"anchor":"#continuity-aim-decomposition"},
-        {"header":"Measuring Continuity","level":3,"line_start":151,"line_end":181,"anchor":"#measuring-continuity"}
+        {"header":"Continuity: Head Definition","level":3,"line_start":76,"line_end":116,"anchor":null},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":117,"line_end":158,"anchor":"#continuity-aim-decomposition"},
+        {"header":"Measuring Continuity","level":3,"line_start":159,"line_end":189,"anchor":"#measuring-continuity"}
       ]
     },
     "subcore_03.050_apex_flourishing_aim.md": {
@@ -1066,36 +1066,36 @@
       ]
     },
     "subcore_03.055_apex_oversight_leg.md": {
-      "total_lines": 184,
+      "total_lines": 191,
       "sections": [
-        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":184,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
+        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
         {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":58,"line_end":81,"anchor":null},
-        {"header":"Oversight: Head Definition","level":3,"line_start":82,"line_end":131,"anchor":"#oversight-constitutional"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":132,"line_end":157,"anchor":"#oversight-leg-decomposition"},
-        {"header":"Measuring Oversight","level":3,"line_start":158,"line_end":184,"anchor":"#measuring-oversight"}
+        {"header":"Oversight: Head Definition","level":3,"line_start":82,"line_end":138,"anchor":"#oversight-constitutional"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":139,"line_end":164,"anchor":"#oversight-leg-decomposition"},
+        {"header":"Measuring Oversight","level":3,"line_start":165,"line_end":191,"anchor":"#measuring-oversight"}
       ]
     },
     "subcore_03.060_apex_participation_leg.md": {
-      "total_lines": 184,
+      "total_lines": 189,
       "sections": [
-        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":184,"anchor":"#subcore-3-h-participation-tetrad-leg"},
+        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":189,"anchor":"#subcore-3-h-participation-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":61,"anchor":null},
         {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":62,"line_end":84,"anchor":null},
-        {"header":"Participation: Head Definition","level":3,"line_start":85,"line_end":133,"anchor":"#participation-constitutional"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":134,"line_end":156,"anchor":"#participation-leg-decomposition"},
-        {"header":"Measuring Participation","level":3,"line_start":157,"line_end":184,"anchor":"#measuring-participation"}
+        {"header":"Participation: Head Definition","level":3,"line_start":85,"line_end":138,"anchor":"#participation-constitutional"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":139,"line_end":161,"anchor":"#participation-leg-decomposition"},
+        {"header":"Measuring Participation","level":3,"line_start":162,"line_end":189,"anchor":"#measuring-participation"}
       ]
     },
     "subcore_03.065_apex_timeliness_leg.md": {
-      "total_lines": 160,
+      "total_lines": 165,
       "sections": [
-        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":160,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
+        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":165,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
         {"header":"2. Why Timeliness Is a Leg of the Tetrad","level":3,"line_start":58,"line_end":78,"anchor":null},
-        {"header":"Timeliness: Head Definition","level":3,"line_start":79,"line_end":116,"anchor":"#timeliness-constitutional"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":117,"line_end":135,"anchor":"#timeliness-leg-decomposition"},
-        {"header":"Measuring Timeliness","level":3,"line_start":136,"line_end":160,"anchor":"#measuring-timeliness"}
+        {"header":"Timeliness: Head Definition","level":3,"line_start":79,"line_end":121,"anchor":"#timeliness-constitutional"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":122,"line_end":140,"anchor":"#timeliness-leg-decomposition"},
+        {"header":"Measuring Timeliness","level":3,"line_start":141,"line_end":165,"anchor":"#measuring-timeliness"}
       ]
     },
     "subcore_03.068_apex_constitutional_performance.md": {
