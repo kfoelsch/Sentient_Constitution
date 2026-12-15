@@ -32,14 +32,29 @@ Forum seats, roles, and sequence are in [Subcore 9-C](subcore_09.030_institution
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart TD
-  A[Classify institution and identify its systems] --> B[Risk assessment and planning]
-  B --> C[Evaluate institutional requirements]
-  C --> D[Independent forum review]
-  D --> E[Record outcome and its limits]
-  E --> F[Publish and maintain the Institutional Certification Record]
-  F --> G[Review new authority or material changes]
-  G --> H[Reopen affected system certification when required]
+flowchart TB
+  subgraph Inst["Institution"]
+    direction TB
+    I1["Classify institution and identify its systems"]
+    I2["Assess risk and plan safeguards"]
+    I3["Operate within stated limits and report material changes"]
+  end
+  subgraph Con["Constitutional Forums and Oversight"]
+    direction TB
+    C1["Verify class and evaluate institutional requirements"]
+    C2["Independent forum review"]
+    C3["Record outcome and publish Institutional Certification Record"]
+    C4["Review new authority or material changes"]
+    C5["Reopen affected system certification when required"]
+  end
+  I1 --> I2
+  I2 --> C1
+  C1 --> C2
+  C2 --> C3
+  C3 --> I3
+  I3 --> C4
+  C4 --> C5
+  C5 -.->|Reopen review| I2
 ```
 
 The institution's status, the scope of any certified authority, and the interaction with system certification follow the specific outcome rules; this chapter does not make institutional certification a precondition to formation or continued operation.

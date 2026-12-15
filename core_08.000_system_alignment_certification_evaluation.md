@@ -32,15 +32,31 @@ The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_sys
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart TD
-  A[Classify the system] --> B[Risk assessment and planning]
-  B --> C[Evaluate required domains]
-  C --> D[Independent forum review]
-  D --> E[Disposition and any conditions]
-  E --> F[Verify notice and go-live prerequisites]
-  F --> G[Publish and maintain the System Certification Record]
-  G --> H[Monitor, challenge, and recertify]
-  H --> I[Reopen when a trigger applies]
+flowchart TB
+  subgraph Sys["System and Operator"]
+    direction TB
+    S1["Classify the system and submit evidence"]
+    S2["Assess risk and plan safeguards"]
+    S3["Complete notice and go-live prerequisites"]
+    S4["Operate, monitor, and respond to incidents"]
+  end
+  subgraph Con["Constitutional Forums and Oversight"]
+    direction TB
+    C1["Verify class and evaluate required domains"]
+    C2["Independent forum review"]
+    C3["Issue disposition and certification conditions"]
+    C4["Verify prerequisites and publish System Certification Record"]
+    C5["Hear challenges, recertify, or reopen on trigger"]
+  end
+  S1 --> S2
+  S2 --> C1
+  C1 --> C2
+  C2 --> C3
+  C3 --> S3
+  S3 --> C4
+  C4 --> S4
+  S4 --> C5
+  C5 -.->|Recertify or reopen| S2
 ```
 
 The disposition may be full, provisional, or not certified under the applicable standards. Certification conditions required before go-live must be completed and independently verified. The forum procedure, outcomes, and go-live rules are in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).
