@@ -19,6 +19,12 @@ the next real fetch.
 
 What it does, in order (step 5 is the one that keeps the folder showing the work in progress):
 
+0. Clears stale git lock files (``.git/*.lock`` and ``.git/refs/**/*.lock``) older than
+   ``--lock-age`` minutes (default 10). A session shell on the custodian's computer may not delete
+   files, so git there cannot remove its own locks, and the next merge then refuses to run. A stale
+   lock is deleted, or, where deleting is not allowed, moved into ``.git/stale-locks/``. A younger lock
+   may belong to a running git (VS Code fetches every two minutes), so it is left alone and the sync
+   stops, naming it.
 1. ``git fetch origin --prune`` (a public repository needs no login to fetch), or, when that fails
    or ``--bundle`` is given, a fetch of ``refs/remotes/origin/*`` and ``refs/heads/*`` from the bundle
    into ``refs/remotes/origin/*``.
@@ -42,6 +48,7 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 
@@ -79,6 +86,51 @@ def unmerged_commits(root: Path, branch: str, base: str = "origin/main") -> int:
 
 DEFAULT_BUNDLE = Path("_sync") / "origin.bundle"
 SHARED = "work"
+STALE_LOCK_DIR = "stale-locks"
+DEFAULT_LOCK_AGE_MINUTES = 10.0
+
+
+def git_dir(root: Path) -> Path:
+    out = git(root, "rev-parse", "--absolute-git-dir").stdout.strip()
+    return Path(out)
+
+
+def find_locks(gdir: Path) -> list[Path]:
+    """Lock files git leaves when it cannot finish: top-level ``*.lock`` and ref locks."""
+    locks = [p for p in gdir.glob("*.lock") if p.is_file()]
+    refs = gdir / "refs"
+    if refs.is_dir():
+        locks.extend(p for p in refs.rglob("*.lock") if p.is_file())
+    return sorted(locks)
+
+
+def clear_stale_locks(root: Path, *, max_age_minutes: float = DEFAULT_LOCK_AGE_MINUTES,
+                      dry_run: bool = False, now: float | None = None) -> tuple[list[str], list[str]]:
+    """Step 0. Returns (messages, blocking): ``blocking`` names locks too young to clear safely."""
+    gdir = git_dir(root)
+    now = time.time() if now is None else now
+    say: list[str] = []
+    blocking: list[str] = []
+    for lock in find_locks(gdir):
+        rel = lock.relative_to(gdir).as_posix()
+        age = (now - lock.stat().st_mtime) / 60
+        if age < max_age_minutes:
+            blocking.append(f".git/{rel} ({age:.0f} min old)")
+            continue
+        if dry_run:
+            say.append(f"would clear stale lock .git/{rel} ({age:.0f} min old)")
+            continue
+        try:
+            lock.unlink()
+            say.append(f"deleted stale lock .git/{rel} ({age:.0f} min old)")
+        except OSError:
+            dest_dir = gdir / STALE_LOCK_DIR
+            dest_dir.mkdir(exist_ok=True)
+            dest = dest_dir / f"{rel.replace('/', '__')}-{int(now)}"
+            lock.rename(dest)
+            say.append(f"moved stale lock .git/{rel} ({age:.0f} min old) to .git/{STALE_LOCK_DIR}/ "
+                       "(deleting is not allowed in this shell)")
+    return say, blocking
 
 
 def has_ref(root: Path, ref: str) -> bool:
@@ -133,7 +185,9 @@ def sync_shared(root: Path, *, dry_run: bool) -> list[str]:
     else:
         proc = git(root, "merge", "--ff-only", "-q", target) if not dry_run else None
         if proc is not None and proc.returncode:
-            say.append(f"{SHARED} is {behind} behind {target} but could not fast-forward (uncommitted changes in the same files?)")
+            err = (proc.stderr or proc.stdout).strip()
+            first = err.splitlines()[0] if err else "no message from git"
+            say.append(f"{SHARED} is {behind} behind {target} but could not fast-forward: {first}")
         else:
             say.append(said(f"fast-forwarded {SHARED} by {behind} commit(s) to {short}",
                             f"fast-forward {SHARED} by {behind} commit(s) to {short}"))
@@ -164,10 +218,18 @@ def fetch_bundle(root: Path, bundle: Path) -> tuple[bool, str]:
 
 
 def sync(root: Path, *, fetch: bool = True, dry_run: bool = False, delete_merged: bool = False,
-         bundle: Path | None = None, shared: bool = True) -> list[str]:
+         bundle: Path | None = None, shared: bool = True,
+         lock_age_minutes: float = DEFAULT_LOCK_AGE_MINUTES) -> list[str]:
     say: list[str] = []
     if git(root, "rev-parse", "--git-dir").returncode:
         return [f"not a git checkout: {root}"]
+    # 0. stale lock files left by a git that could not delete them
+    cleared, blocking = clear_stale_locks(root, max_age_minutes=lock_age_minutes, dry_run=dry_run)
+    say.extend(cleared)
+    if blocking:
+        return say + [f"git lock file(s) younger than {lock_age_minutes:g} min: {', '.join(blocking)}; "
+                      "a git command may still be running. Wait and rerun; if no git is running, "
+                      "rerun with --lock-age 0. Nothing changed"]
     if bundle is not None:
         ok, msg = fetch_bundle(root, bundle if bundle.is_absolute() else root / bundle)
         if not ok:
@@ -258,11 +320,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--delete-merged", action="store_true", help="delete every merged branch whose remote is gone")
     ap.add_argument("--bundle", type=Path, help="take origin's refs from this git bundle instead of the network")
     ap.add_argument("--stay", action="store_true", help=f"do not switch to or update the shared {SHARED} branch")
+    ap.add_argument("--lock-age", type=float, default=DEFAULT_LOCK_AGE_MINUTES, metavar="MINUTES",
+                    help="clear .git lock files at least this old (default %(default)s); younger ones stop the sync")
     args = ap.parse_args(argv)
     root = Path(args.root).resolve()
     try:
         lines = sync(root, fetch=not args.no_fetch, dry_run=args.dry_run, delete_merged=args.delete_merged,
-                     bundle=args.bundle, shared=not args.stay)
+                     bundle=args.bundle, shared=not args.stay, lock_age_minutes=args.lock_age)
     except RuntimeError as exc:
         print(f"sync-local stopped: {exc}", file=sys.stderr)
         return 1
