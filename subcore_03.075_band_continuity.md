@@ -137,8 +137,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*); [**CS-4.350**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*); [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*).
 - Read with:
   - [Go-Live](subcore_03.075_band_continuity.md#go-live),
-  - [Gate](subcore_03.085_band_oversight.md#gate),
-  - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria), and
+  - [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate),
+  - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria), and
   - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
 
 </details>
@@ -149,7 +149,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), and it includes:
+    - **Covers:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [Adoption Transition gate criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria), and it includes:
       - the Adoption Transition window for a system already operating when the adopting document takes effect;
       - the attainment path from each Rights Floor's starting measure to the full floor;
       - interim authority, and its limits and reauthorization;
@@ -163,7 +163,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - mode or state changes in continuity operations, ordinary migration between vendors or formats, and a change of authority between operators; and
     - labor displacement and individual career change —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria).
+  - **Depends on:** [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria).
   - The operative rules are stated in [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry is the Chapter Three meaning only. Where the corpus uses the bare word "transition" it has an ordinary meaning, and the defined term is always written **Adoption Transition**.
 <a id="adoption-transition-a"></a>
 - **How to measure and assess**
@@ -200,8 +200,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Read with:
   - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition),
   - [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter),
-  - [Gate](subcore_03.085_band_oversight.md#gate),
-  - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria), and
+  - [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate),
+  - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria), and
   - [Go-Live](subcore_03.075_band_continuity.md#go-live).
 - Distinguish: the Adoption Transition Record is not the document by which a body adopts this Constitution (the adoption document) and not the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which states the settled arrangements after the transition ends.
 
@@ -214,7 +214,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **What it is**
   - **In scope:**
     - **Covers:** The published document in which an adopter keeps the record of its [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) from the day its adopting document takes effect until its steady-state phase begins. It holds:
-      - the phased plan and its [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), with each gate's result and the verified evidence it rested on;
+      - the phased plan and its [Adoption Transition gate criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria), with each gate's result and the verified evidence it rested on;
       - the Rights-Floor attainment ledger: each starting measure, open attainment gap, and dated path;
       - the accountable Adoption Transition owners and review bodies;
       - interim authority, its limits, and each reauthorization or re-baselining;

@@ -56,6 +56,145 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 ### Oversight: Independent Terms
 
+<a id="adoption-transition-gate"></a>
+
+#### Adoption Transition Gate
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
+- Canonical owner: this definition states what an Adoption Transition gate is. [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) states what must be shown for it to open.
+- Read with:
+  - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria),
+  - [Auditability](subcore_03.085_band_oversight.md#auditability),
+  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
+<br>
+
+*In plain terms: an Adoption Transition gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
+    - **Rule:** at an Adoption Transition gate, the plan advances only if it meets its [Adoption Transition Gate Criteria](#adoption-transition-gate-criteria). If it does not meet them, it holds.
+  - **Out of scope:** this entry does not govern:
+    - ordinary project milestones that do not open or widen constitutional operation;
+    - approval steps decided by discretion alone, with no published criteria to meet; or
+    - other constitutional gates owned by their own chapters:
+      - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
+      - **go-live and certification gates** ([Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification));
+      - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+      - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
+      - **standing and outstanding-lock gates** ([Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+<a id="adoption-transition-gate-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    **Primary assessment:** confirm from the Act Record that:
+    - the plan could not have advanced without a recorded decision against published criteria; and
+    - the decision, its evidence, and its date are visible to those affected.
+  - **Secondary measure:**
+    - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - affected stakeholders could challenge the Adoption Transition gate decision; and
+    - any scope of adoption widened without passing through an Adoption Transition gate.
+<a id="adoption-transition-gate-c"></a>
+- **What must hold**
+  - **Primary failure:** treating an Adoption Transition gate as a date or a formality, by advancing:
+    - because time passed;
+    - because it was convenient, or under pressure; or
+    - without a recorded decision against published criteria.
+  - **Secondary failure:** widening the scope of adoption without passing through an Adoption Transition gate.
+
+---
+
+<a id="adoption-transition-gate-criteria"></a>
+
+#### Adoption Transition Gate Criteria
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
+- Canonical owner: this definition states what Adoption Transition gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
+- Read with:
+  - **what must pass:**
+    - [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+  - **how it scales and can be reversed:**
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
+<br>
+
+*In plain terms: Adoption Transition gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before an [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate) opens. Each criterion states:
+      - **the test:** what is measured and the threshold; and
+      - **responsibility:** who owns the criterion and who verifies it independently.
+    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
+      - **continuity and oversight:** continuity of critical services and survival-supporting access, and readiness of oversight, audit, and contestability pathways; and
+      - **reversibility and rights:** whether rollback and fallback are feasible, and Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
+  - **Out of scope:** this entry does not govern:
+    - goals or aspirations that cannot be measured;
+    - the contents of a particular plan's criteria, which stay with that plan; or
+    - criteria for decisions that are not Adoption Transition gates.
+<a id="adoption-transition-gate-criteria-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    **Primary assessment:** confirm from the Act Record that:
+    - the criteria were published before the phase began;
+    - each states its measure, threshold, owner, and independent verifier;
+    - the evidence was verified by someone independent of the owner; and
+    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
+  - **Secondary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
+
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - the criteria are strict enough for the class and stake of what is moving; and
+    - any waiver was approved independently and paired with time-bounded compensating controls.
+<a id="adoption-transition-gate-criteria-c"></a>
+- **What must hold**
+  - **Primary failure:** criteria that are:
+    - unpublished, vague, or unmeasurable;
+    - set or loosened after the results were known;
+    - verified only by their owner; or
+    - passed on assertion rather than evidence.
+  - **Secondary failure:**
+    - a waiver without independent approval and time-bounded compensating controls; or
+    - criteria that are not scaled to the class and stake of what is moving.
+
+---
+
 <a id="adversarial-scaled-and-exploited-conditions"></a>
 
 #### Adversarial, Scaled, and Exploited Conditions
@@ -207,139 +346,6 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - **wrong oversight level:** one-size-fits-all oversight that ignores real differences in stake;
     - **understated class:** a class label that understates the system's real stake, impact, dependency, or risk, or running or labeling a system below what its full effects warrant; or
     - **skipped class duties:** failing to apply duties tied to the system's class when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Risk](subcore_03.075_band_continuity_2.md#risk) require stronger governance.
-
----
-
-<a id="gate"></a>
-
-#### Gate
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
-- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open.
-- Read with:
-  - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
-
-</details>
-<br>
-
-*In plain terms: a gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
-    - **Rule:** at a gate, the plan advances only if it meets its [Gate Criteria](#gate-criteria). If it does not meet them, it holds.
-  - **Out of scope:** this entry does not govern:
-    - ordinary project milestones that do not open or widen constitutional operation; or
-    - approval steps decided by discretion alone, with no published criteria to meet.
-<a id="gate-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-
-    **Primary assessment:** confirm from the Act Record that:
-    - the plan could not have advanced without a recorded decision against published criteria; and
-    - the decision, its evidence, and its date are visible to those affected.
-  - **Secondary measure:**
-    - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria)
-    - [Auditability](subcore_03.085_band_oversight.md#auditability)
-    - [Contestability](subcore_03.070_band_accountability.md#contestability)
-
-    **Secondary assessment:** alongside the primary assessment, test whether:
-    - affected stakeholders could challenge the gate decision; and
-    - any scope of adoption widened without passing through a gate.
-<a id="gate-c"></a>
-- **What must hold**
-  - **Primary failure:** treating a gate as a date or a formality, by advancing:
-    - because time passed;
-    - because it was convenient, or under pressure; or
-    - without a recorded decision against published criteria.
-  - **Secondary failure:** widening the scope of adoption without passing through a gate.
-
----
-
-<a id="gate-criteria"></a>
-
-#### Gate Criteria
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
-- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
-- Read with:
-  - **what must pass:**
-    - [Gate](subcore_03.085_band_oversight.md#gate)
-    - [Auditability](subcore_03.085_band_oversight.md#auditability)
-    - [Contestability](subcore_03.070_band_accountability.md#contestability)
-  - **how it scales and can be reversed:**
-    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
-
-</details>
-<br>
-
-*In plain terms: gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
-      - **the test:** what is measured and the threshold; and
-      - **responsibility:** who owns the criterion and who verifies it independently.
-    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
-      - **continuity and oversight:** continuity of critical services and survival-supporting access, and readiness of oversight, audit, and contestability pathways; and
-      - **reversibility and rights:** whether rollback and fallback are feasible, and Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
-  - **Out of scope:** this entry does not govern:
-    - goals or aspirations that cannot be measured;
-    - the contents of a particular plan's criteria, which stay with that plan; or
-    - criteria for decisions that are not Adoption Transition gates.
-<a id="gate-criteria-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-
-    **Primary assessment:** confirm from the Act Record that:
-    - the criteria were published before the phase began;
-    - each states its measure, threshold, owner, and independent verifier;
-    - the evidence was verified by someone independent of the owner; and
-    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
-  - **Secondary measure:**
-    - [Auditability](subcore_03.085_band_oversight.md#auditability)
-    - [Contestability](subcore_03.070_band_accountability.md#contestability)
-    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
-
-    **Secondary assessment:** alongside the primary assessment, test whether:
-    - the criteria are strict enough for the class and stake of what is moving; and
-    - any waiver was approved independently and paired with time-bounded compensating controls.
-<a id="gate-criteria-c"></a>
-- **What must hold**
-  - **Primary failure:** criteria that are:
-    - unpublished, vague, or unmeasurable;
-    - set or loosened after the results were known;
-    - verified only by their owner; or
-    - passed on assertion rather than evidence.
-  - **Secondary failure:**
-    - a waiver without independent approval and time-bounded compensating controls; or
-    - criteria that are not scaled to the class and stake of what is moving.
 
 ---
 

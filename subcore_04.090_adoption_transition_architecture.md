@@ -19,8 +19,8 @@
 - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) · [O](subcore_03.075_band_continuity.md#asset-remediation) · [M](subcore_03.075_band_continuity.md#asset-remediation-a) · [A](subcore_03.075_band_continuity.md#asset-remediation-a) · [C](subcore_03.075_band_continuity.md#asset-remediation-c)
 - [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) · [O](subcore_03.070_band_accountability_3.md#competency-bar) · [M](subcore_03.070_band_accountability_3.md#competency-bar-a) · [A](subcore_03.070_band_accountability_3.md#competency-bar-a) · [C](subcore_03.070_band_accountability_3.md#competency-bar-c)
 - [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) · [O](subcore_03.070_band_accountability_3.md#competency-clearance) · [M](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [A](subcore_03.070_band_accountability_3.md#competency-clearance-a) · [C](subcore_03.070_band_accountability_3.md#competency-clearance-c)
-- [Gate](subcore_03.085_band_oversight.md#gate) · [O](subcore_03.085_band_oversight.md#gate) · [M](subcore_03.085_band_oversight.md#gate-a) · [A](subcore_03.085_band_oversight.md#gate-a) · [C](subcore_03.085_band_oversight.md#gate-c)
-- [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) · [O](subcore_03.085_band_oversight.md#gate-criteria) · [M](subcore_03.085_band_oversight.md#gate-criteria-a) · [A](subcore_03.085_band_oversight.md#gate-criteria-a) · [C](subcore_03.085_band_oversight.md#gate-criteria-c)
+- [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate) · [O](subcore_03.085_band_oversight.md#adoption-transition-gate) · [M](subcore_03.085_band_oversight.md#adoption-transition-gate-a) · [A](subcore_03.085_band_oversight.md#adoption-transition-gate-a) · [C](subcore_03.085_band_oversight.md#adoption-transition-gate-c)
+- [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) · [O](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) · [M](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-a) · [A](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-a) · [C](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria-c)
 
 </details>
 
@@ -103,7 +103,7 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
-- Read with: [Gate](subcore_03.085_band_oversight.md#gate).
+- Read with: [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate).
 
 </details>
 
@@ -320,7 +320,7 @@ Running alongside all five pushes, the adopter must build and verify practical u
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) and [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
+- Read with: [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) and [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter).
 
 </details>
 
@@ -344,7 +344,7 @@ The five pushes converge at verified phase gates and close only when steady-stat
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria).
+- Read with: [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record) and [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria).
 
 </details>
 

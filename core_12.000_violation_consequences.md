@@ -720,7 +720,7 @@ This rule fills the attachment fields as follows:
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
-  - operation stays within a **documented Adoption Transition plan** and published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria) under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
+  - operation stays within a **documented Adoption Transition plan** and published [Adoption Transition gate criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
   - the system is proceeding toward [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight allows; and
   - operators and beneficiaries are not **knowingly concealing** misalignment, operating outside approved Adoption Transition scope, or using Adoption Transition status to evade certification, correction, or protected reporting.
 

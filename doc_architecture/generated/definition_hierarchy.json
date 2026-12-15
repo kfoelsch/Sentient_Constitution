@@ -1927,9 +1927,9 @@
       "notes": ""
     },
     {
-      "term": "Gate",
+      "term": "Adoption Transition Gate",
       "canonical_file": "subcore_03.085_band_oversight.md",
-      "anchor": "#gate",
+      "anchor": "#adoption-transition-gate",
       "line_start": 206,
       "definition_class": "semi_independent",
       "tetrad_leg": "Oversight",
@@ -1942,9 +1942,9 @@
       "notes": ""
     },
     {
-      "term": "Gate Criteria",
+      "term": "Adoption Transition Gate Criteria",
       "canonical_file": "subcore_03.085_band_oversight.md",
-      "anchor": "#gate-criteria",
+      "anchor": "#adoption-transition-gate-criteria",
       "line_start": 263,
       "definition_class": "semi_independent",
       "tetrad_leg": "Oversight",

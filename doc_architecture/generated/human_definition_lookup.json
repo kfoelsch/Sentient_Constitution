@@ -117,7 +117,7 @@
       "href": "../../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 332,
+  "term_count": 336,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -153,6 +153,20 @@
       "anchor": "#adoption-transition",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity.md#adoption-transition"
+    },
+    {
+      "term": "Adoption Transition Gate",
+      "file": "subcore_03.085_band_oversight.md",
+      "anchor": "#adoption-transition-gate",
+      "plain_terms": null,
+      "href": "../../subcore_03.085_band_oversight.md#adoption-transition-gate"
+    },
+    {
+      "term": "Adoption Transition Gate Criteria",
+      "file": "subcore_03.085_band_oversight.md",
+      "anchor": "#adoption-transition-gate-criteria",
+      "plain_terms": null,
+      "href": "../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria"
     },
     {
       "term": "Adoption Transition Record",
@@ -484,6 +498,13 @@
       "href": "../../subcore_03.090_band_participation.md#consent-sexual"
     },
     {
+      "term": "Consolidation Ceiling",
+      "file": "subcore_03.070_band_accountability_2.md",
+      "anchor": "#consolidation-ceiling",
+      "plain_terms": null,
+      "href": "../../subcore_03.070_band_accountability_2.md#consolidation-ceiling"
+    },
+    {
       "term": "Constitutional Archive",
       "file": "subcore_03.070_band_accountability_3.md",
       "anchor": "#constitutional-archive",
@@ -608,6 +629,13 @@
       "anchor": "#corpus",
       "plain_terms": null,
       "href": "../../subcore_03.080_band_integrative.md#corpus"
+    },
+    {
+      "term": "Correction Urgency",
+      "file": "subcore_03.075_band_continuity.md",
+      "anchor": "#correction-urgency",
+      "plain_terms": null,
+      "href": "../../subcore_03.075_band_continuity.md#correction-urgency"
     },
     {
       "term": "Covered Body",
@@ -993,20 +1021,6 @@
       "anchor": "#game-of-chance",
       "plain_terms": null,
       "href": "../../subcore_03.070_band_accountability.md#game-of-chance"
-    },
-    {
-      "term": "Gate",
-      "file": "subcore_03.085_band_oversight.md",
-      "anchor": "#gate",
-      "plain_terms": null,
-      "href": "../../subcore_03.085_band_oversight.md#gate"
-    },
-    {
-      "term": "Gate Criteria",
-      "file": "subcore_03.085_band_oversight.md",
-      "anchor": "#gate-criteria",
-      "plain_terms": null,
-      "href": "../../subcore_03.085_band_oversight.md#gate-criteria"
     },
     {
       "term": "Gated Pathway",
@@ -1562,6 +1576,13 @@
       "href": "../../subcore_03.090_band_participation.md#non-statelessness"
     },
     {
+      "term": "Notification Urgency",
+      "file": "subcore_03.075_band_continuity.md",
+      "anchor": "#notification-urgency",
+      "plain_terms": null,
+      "href": "../../subcore_03.075_band_continuity.md#notification-urgency"
+    },
+    {
       "term": "Occupancy Continuity",
       "file": "subcore_03.075_band_continuity_3.md",
       "anchor": "#occupancy-continuity-constitutional",
@@ -1714,6 +1735,13 @@
       "anchor": "#productive-capacity-constitutional",
       "plain_terms": null,
       "href": "../../subcore_03.075_band_continuity_2.md#productive-capacity"
+    },
+    {
+      "term": "Promptly",
+      "file": "subcore_03.075_band_continuity.md",
+      "anchor": "#promptly",
+      "plain_terms": null,
+      "href": "../../subcore_03.075_band_continuity.md#promptly"
     },
     {
       "term": "Proportionality",

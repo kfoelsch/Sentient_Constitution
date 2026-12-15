@@ -9,12 +9,12 @@
     "3.8 Constitutional performance": "#measuring-constitutional-performance"
   },
   "terms": {
-    "Gate": {
+    "Adoption Transition Gate": {
       "ch00_category": "3.5 Oversight",
       "tier_depth": "primary_secondary",
       "status": "approved"
     },
-    "Gate Criteria": {
+    "Adoption Transition Gate Criteria": {
       "ch00_category": "3.5 Oversight",
       "tier_depth": "primary_secondary",
       "status": "approved"

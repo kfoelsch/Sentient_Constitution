@@ -658,7 +658,7 @@
     },
     {
       "file": "subcore_03.085_band_oversight.md",
-      "heading": "Gate",
+      "heading": "Adoption Transition Gate",
       "owners": [
         "CS-4.350",
         "CI-4.275"
@@ -667,7 +667,7 @@
     },
     {
       "file": "subcore_03.085_band_oversight.md",
-      "heading": "Gate Criteria",
+      "heading": "Adoption Transition Gate Criteria",
       "owners": [
         "CS-4.350",
         "CI-4.275"
