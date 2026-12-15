@@ -149,6 +149,34 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
+### [5.1 Contribution Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: th__section_5_1_catalog.md; unreviewed. -->
+
+รายการนี้ระบุเส้นทางประโยชน์และการวัดในคำถาม 2 §5.2 ใช้ห้าโดเมนเดียวกันตามลำดับ การมอบหมายอย่างปลอดภัยอยู่ในบทสิบเอ็ด §3.2
+
+แถวหรือป้ายร่วมต้องเชื่อมทุกรายการที่ใช้ได้ ที่นี่กำหนดเพียงชื่อและการวัดคำถาม 2 กฎคำถาม 3 เรื่องการแนบ การเยียวยา ล็อก การอนุญาตและผลอื่นต่อ standing อยู่ใน 10-F เท่านั้น
+
+ตารางอยู่ใน 10-C §3
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.1):** Catalog routing prose only. Check links, domain names, and full source wording.
+
+### [5.2 Violation Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: th__section_5_2_catalog.md; unreviewed. -->
+
+รายการนี้ระบุเส้นทางความเสียหายและการวัดคำถาม 2 ใช้โดเมนและลำดับเดียวกับ §5.1 การบูรณาการและการแนบอยู่ใน 10-F §5 การป้องกันและออกแบบล็อกอยู่ในบทสิบสอง §3.2 และ §4
+
+แถวหรือป้ายร่วมต้องเชื่อมทุกรายการที่ใช้ได้ ที่นี่กำหนดเพียงชื่อและการวัดคำถาม 2 กฎคำถาม 3 อยู่ใน 10-F เท่านั้น
+
+ตารางอยู่ใน 10-C §4
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.2):** Catalog routing prose only. Check links, domain names, and full source wording.
+
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
 > **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.

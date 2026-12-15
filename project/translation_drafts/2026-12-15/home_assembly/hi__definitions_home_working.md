@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed hi candidate for opening and §1. -->
+# अध्याय तीन: मूलभूत परिभाषाएँ
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">संकलन में स्थान (गैर-प्रवर्तनकारी): फ़ाइल की संरचना और पढ़ने के नियम</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> यह फ़ाइल **संवेदनशील चेतन प्राणियों के संविधान का हिस्सा** है और शेष मूल पाठ के साथ एक ही पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **अध्याय तीन, भाग क** है — पाठक मार्गदर्शन, स्वतंत्र परिभाषाओं और आश्रित समूहों के नियम, वर्णानुक्रमिक सूची सहित संवैधानिक दिशासूचक और उदाहरण के रूप में दो पूरी परिभाषाएँ।
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">पाठक मार्गदर्शन (गैर-प्रवर्तनकारी): पढ़ने का क्रम और सरल भाषा में टिप्पणी</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> सरल भाषा में: उच्चस्तरीय मूल्यों और दिशा के लिए **अध्याय दो**, परिभाषाओं की संरचना, अखंडता और सत्यापन की प्रक्रियाओं के लिए **उपखंड 3-A से 3-C**, और मूल अधिकारों की न्यूनतम सीमा के लिए **अध्याय चार** पढ़ें। व्याख्या, लेखापरीक्षा और न्यायनिर्णय में शब्दों की सटीकता के लिए इस अध्याय पर लौटें। (अन्य अध्याय, जिनमें **अध्याय चौदह** *दुराचार* और **अध्याय दस** *Standing* शामिल हैं, अपने पठन मार्गों में लागू होते हैं। वे अध्याय चार की अधिकार-सीमा या उपखंड 3-A से 3-C की परिभाषा प्रक्रियाओं की जगह नहीं लेते।)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+अध्याय तीन **मूलभूत परिभाषाओं** का संवैधानिक अधिकृत स्थान है, जिनमें **प्राधिकार का क्रम और आंतरिक पदानुक्रम** तथा **पाठ-संग्रह** शामिल हैं।
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. उद्देश्य, भूमिका और दायरा
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*सरल शब्दों में: यह अध्याय शब्दकोश है। हर परिभाषित शब्द का एक आधिकारिक स्थान है। बाद के अध्याय उन शब्दों को लागू करते हैं और चुपचाप उनकी नई परिभाषा नहीं देते।*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**उद्देश्य:** अध्याय तीन बताता है कि हर मूलभूत शब्द का क्या अर्थ है, जिनमें प्राधिकार का क्रम और आंतरिक पदानुक्रम तथा पाठ-संग्रह शामिल हैं, और उसका एकमात्र आधिकारिक स्थान कहाँ है (**खंड 2**)।
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**भूमिका:** यह अध्याय परिभाषाओं की संरचना में नामकरण की परत है और उन शब्दों को रखता है जिन पर अन्य परतें काम करती हैं:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- इसके उपखंड वे प्रक्रियाएँ देते हैं जिन्हें यह अध्याय स्थिर मानता है:
+  - [उपखंड 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) बताता है कि हर परिभाषा कैसे बनती है;
+  - [उपखंड 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) बताता है कि लागू परिभाषा को पूरा न करने का क्या अर्थ है; और
+  - [उपखंड 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) बताता है कि अनुपालन किसे और कैसे सिद्ध करना है।
+- उपखंड 3-D से 3-O हर परिभाषा को पूरा रखते हैं। हर लक्ष्य और घटक के लिए एक शीर्ष फ़ाइल (3-D से 3-I), संवैधानिक प्रदर्शन के मापों के परिवार के लिए एक शीर्ष फ़ाइल (3-J), और हर पट्टी के लिए एक फ़ाइल (3-K से 3-O) है, जैसा कि [दिशासूचक](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) में सूचीबद्ध है। यह अध्याय उनका अवलोकन देता है।
+- बाद के अध्याय और कार्यान्वयन पाठ अध्याय तीन के शब्दों को **खंड 2** के नियम के अनुसार लागू करते हैं।
+- [अध्याय चार](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) अधिकारों की न्यूनतम सीमा रखता है। अधिकारों के लिए उसे पढ़ें और व्याख्या, लेखापरीक्षा तथा न्यायनिर्णय में शब्दों की सटीकता के लिए यहाँ लौटें।
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+दो नियम तय करते हैं कि दूसरा अध्याय अध्याय तीन की किसी परिभाषा को लागू करने पर उसे कैसे पूरा करता है:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- स्वतंत्र परिभाषा को लागू करने पर उसके सत्तात्मक, मापन, आकलन और अनुपालन भागों को पूरा करना होता है (**खंड 3**); और
+- आश्रित समूह के सदस्यों को साथ पूरा करना होता है और किसी सदस्य से बाकी को टाला नहीं जा सकता (**खंड 4**)।
 
-**Chapter scope:** The chapter covers:
+**अध्याय का दायरा:** इसमें शामिल हैं:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- अधिकृत स्थान और दोहराव न करने का नियम (**खंड 2**);
+- स्वतंत्र परिभाषाओं के नियम (**खंड 3**) और आश्रित समूहों के नियम (**खंड 4**);
+- परिभाषाएँ और प्रमाण कैसे काम करते हैं, हर गारंटी के लिए एक पंक्ति में, पूरे नियम अध्याय की उपखंड फ़ाइलों में (**खंड 5**);
+- दिशासूचक और परिभाषा मानचित्र, उसकी वर्णानुक्रमिक सूची सहित, जो हर परिभाषा का स्थान बताती है (**खंड 6**); और
+- दो पूरी परिभाषाएँ, एक स्वतंत्र और एक आश्रित समूह, जो हर परिभाषा की संरचना के पूरे उदाहरण हैं (**खंड 7**, अध्याय का अंत)।
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

@@ -48,7 +48,7 @@ the canonical source remain necessary.
 The other 18 working files are generated from the same source-linked excerpts
 using [assemble_all.py](assemble_all.py). Six Group B drafts have candidates
 for most source sections. The other 13 now have §4 opening and §4.1–4.2.1 prose
-in separate source-linked excerpts. They also have draft §5 plain introduction and descriptor rules. They retain gaps for §3.4, the rest of §5 and §6,
+in separate source-linked excerpts. They also have draft §5 plain introduction, descriptor rules and catalog routing prose. They retain gaps for §3.4, the rest of §5 and §6,
 and partial §3.2 and §4.2.2. English source headings are labeled as such.
 All drafts retain mixed-language headings, labels or technical fields and
 require independent comparison with the canonical source. No missing

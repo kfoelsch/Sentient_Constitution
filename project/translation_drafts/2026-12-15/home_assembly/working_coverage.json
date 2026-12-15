@@ -570,7 +570,7 @@
     "group": "other",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/hi__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: EN source scaffold with selected unreviewed candidates and labels.",
       "§3: EN source scaffold with selected unreviewed candidates and labels.",
       "§4: EN source scaffold with selected unreviewed candidates and labels.",
@@ -604,9 +604,11 @@
         "project/translation_drafts/2026-12-15/home_other_locales/hi__section_7_no_bypass_condition.md"
       ]
     },
-    "additional_candidates": [],
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/hi__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "No dedicated current §1 draft identified in this input group.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
       "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
       "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",
@@ -619,7 +621,7 @@
     "group": "other",
     "draft": "project/translation_drafts/2026-12-15/home_assembly/ta__definitions_home_working.md",
     "section_notes": [
-      "§1: EN source fallback; no complete staged section.",
+      "§1: unreviewed localized candidate.",
       "§2: EN source scaffold with selected unreviewed candidates and labels.",
       "§3: EN source scaffold with selected unreviewed candidates and labels.",
       "§4: EN source scaffold with selected unreviewed candidates and labels.",
@@ -653,9 +655,11 @@
         "project/translation_drafts/2026-12-15/home_other_locales/ta__section_7_no_bypass_condition.md"
       ]
     },
-    "additional_candidates": [],
+    "additional_candidates": [
+      "project/translation_drafts/2026-12-15/home_assembly/ta__opening_section_1_candidate.md"
+    ],
     "gaps": {
-      "1": "No dedicated current §1 draft identified in this input group.",
+      "1": "New opening and §1 candidate; terminology and fidelity need review.",
       "2": "Opening rationale, grounding and full paragraph alignment need comparison.",
       "3": "Most §§3.1–3.1.5, headings and links remain to assemble.",
       "4": "Joint-cluster explanation, lists, headings and links remain to assemble.",

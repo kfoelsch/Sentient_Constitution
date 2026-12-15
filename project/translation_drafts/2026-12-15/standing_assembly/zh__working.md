@@ -149,6 +149,34 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
+### [5.1 Contribution Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: zh__section_5_1_catalog.md; unreviewed. -->
+
+本目录列出利益路径及问题2的测量。§5.2按相同顺序使用五个领域。安全委托见第十一章§3.2。
+
+合并行或标签必须映射回每个适用描述项。本目录仅确定问题2的名称和测量。问题3的附着、补救、锁定、许可及其他 standing 影响规则仅见10-F。
+
+各领域表见10-C §3。
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.1):** Catalog routing prose only. Check links, domain names, and full source wording.
+
+### [5.2 Violation Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: zh__section_5_2_catalog.md; unreviewed. -->
+
+本目录列出损害路径及问题2的测量。领域和顺序与§5.1相同。整合和附着见10-F §5，预防和锁定设计见第十二章§3.2和§4。
+
+合并行或标签必须映射回每个适用描述项。本目录仅确定问题2的名称和测量。问题3的规则仅见10-F。
+
+各领域表见10-C §4。
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.2):** Catalog routing prose only. Check links, domain names, and full source wording.
+
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
 > **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.

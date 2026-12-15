@@ -149,6 +149,34 @@ Les catalogues des §5.1 et §5.2 constituent la liste officielle des descripteu
 
 > **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
+### [5.1 Contribution Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: fr__section_5_1_catalog.md; unreviewed. -->
+
+Ce catalogue nomme les voies de bénéfice et leurs mesures à la question 2. §5.2 reprend les cinq domaines dans le même ordre. La délégation sûre figure au chapitre onze §3.2.
+
+Une ligne ou étiquette commune doit renvoyer à chaque descripteur applicable. Ici seuls les noms et mesures de la question 2 sont fixés. Les règles de la question 3 sur rattachement, recours, verrous, autorisations et autres effets figurent uniquement dans 10-F.
+
+Les tableaux des domaines figurent dans 10-C §3.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.1):** Catalog routing prose only. Check links, domain names, and full source wording.
+
+### [5.2 Violation Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: fr__section_5_2_catalog.md; unreviewed. -->
+
+Ce catalogue nomme les voies de préjudice et leurs mesures à la question 2. Il reprend les domaines et l’ordre de §5.1. Intégration et rattachement figurent dans 10-F §5, prévention et conception des verrous au chapitre douze §3.2 et §4.
+
+Une ligne ou étiquette commune doit renvoyer à chaque descripteur applicable. Ici seuls les noms et mesures de la question 2 sont fixés. Les règles de la question 3 sur rattachement, recours, verrous, autorisations et autres effets figurent uniquement dans 10-F.
+
+Les tableaux des domaines figurent dans 10-C §4.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.2):** Catalog routing prose only. Check links, domain names, and full source wording.
+
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
 > **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.

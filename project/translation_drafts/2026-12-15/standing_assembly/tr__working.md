@@ -149,6 +149,34 @@ Aşağıdaki iki katalog, bir Standing Record içinde yer alabilecek doğrulanm�
 
 > **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
+### [5.1 Contribution Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: tr__section_5_1_catalog.md; unreviewed. -->
+
+Bu katalog yarar yollarını ve 2. soru ölçümlerini verir. §5.2 aynı beş alanı aynı sırada kullanır. Güvenli yetki devri bölüm on bir §3.2’dedir.
+
+Ortak satır veya etiket her geçerli tanımlayıcıya bağlanmalıdır. Burada yalnızca 2. soru adları ve ölçümleri belirlenir. Bağlama, giderim, kilit, izin ve diğer standing etkilerinin 3. soru kuralları yalnızca 10-F’dedir.
+
+Alan tabloları 10-C §3’tedir.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.1):** Catalog routing prose only. Check links, domain names, and full source wording.
+
+### [5.2 Violation Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: tr__section_5_2_catalog.md; unreviewed. -->
+
+Bu katalog zarar yollarını ve 2. soru ölçümlerini verir. §5.1 ile alanlar ve sıra aynıdır. Bütünleştirme ve bağlama 10-F §5’te, önleme ve kilit tasarımı bölüm on iki §3.2 ve §4’tedir.
+
+Ortak satır veya etiket her geçerli tanımlayıcıya bağlanmalıdır. Burada yalnızca 2. soru adları ve ölçümleri belirlenir. 3. soru kuralları yalnızca 10-F’dedir.
+
+Tablolar 10-C §4’tedir.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.2):** Catalog routing prose only. Check links, domain names, and full source wording.
+
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
 > **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.

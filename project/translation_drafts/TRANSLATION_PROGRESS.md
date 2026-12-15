@@ -252,5 +252,15 @@ break-even estimates still apply. The independent structural check confirmed
 has supplemental links and partial source coverage. Neither check verifies
 meaning. All candidates remain unreviewed and unpublished.
 
+## Catalog and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Hindi and Tamil opening and §1 candidates, bringing coverage to 12 locales. | Seven locales lack full opening and §1 candidates. Mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds condensed §5.1–5.2 catalog routing candidates for the 13 non-Group-B locales. | Compare exact catalog wording, domain names and linked titles. §6, Trace, §3.4, partial §3.2 and §4.2.2 remain open. |
+
+Source comparisons are unchanged. Drafts are unreviewed and unpublished, and
+structural checks do not establish semantic fidelity.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

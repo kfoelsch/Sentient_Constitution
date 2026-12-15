@@ -149,6 +149,34 @@ Los catálogos de §5.1 y §5.2 son la lista oficial de descriptores de ambos ej
 
 > **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
+### [5.1 Contribution Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: es__section_5_1_catalog.md; unreviewed. -->
+
+Este catálogo identifica vías de beneficio y sus medidas en la pregunta 2. §5.2 usa los mismos cinco ámbitos en el mismo orden. La delegación segura está en capítulo once §3.2.
+
+Cada fila o etiqueta agrupada debe vincular todos los descriptores aplicables. Aquí solo se fijan nombres y medidas de la pregunta 2. Las reglas de la pregunta 3 sobre vinculación, remedios, bloqueos, autorizaciones y otros efectos figuran solo en 10-F.
+
+Las tablas de los ámbitos están en 10-C §3.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.1):** Catalog routing prose only. Check links, domain names, and full source wording.
+
+### [5.2 Violation Route Descriptor Catalog and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (English source heading)
+
+<!-- Draft: es__section_5_2_catalog.md; unreviewed. -->
+
+Este catálogo identifica vías de daño y sus medidas en la pregunta 2. Usa los mismos ámbitos y orden de §5.1. Integración y vinculación están en 10-F §5; prevención y diseño de bloqueos, en capítulo doce §3.2 y §4.
+
+Toda fila o etiqueta conjunta debe vincular cada descriptor aplicable. Aquí solo se fijan nombres y medidas de la pregunta 2. Las reglas de la pregunta 3 sobre vinculación, remedios, bloqueos, autorizaciones y otros efectos están solo en 10-F.
+
+Las tablas de los ámbitos están en 10-C §4.
+
+[10-C §3](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors) · [10-C §4](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#4-violation-route-descriptors) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)
+
+> **Gap / review needed (§5.2):** Catalog routing prose only. Check links, domain names, and full source wording.
+
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
 > **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
