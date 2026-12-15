@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1754
+# Archived doc_architecture move history: moves 1527–1758
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -488,3 +488,11 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and fifty-third move (Subcore 3-L2 consistency check; rule grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped System Alignment Certification’s Rule statements under audit role, separate audit custody and System Certification Record contents, and constitutional aims. The sibling audit modes and all existing duties remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 39 long lists and 0 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and fifty-fourth move (Subcore 3-L2 consistency check; Trace grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the Shared-System Capacity, Constitutional Efficiency, and Avoidable Burden “Read with” pointers by stewardship, capacity, constraints, and measurement roles. All references remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 36 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-fifth move (Subcore 3-L2 consistency check; measurement-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Avoidable Burden’s secondary measures and Burden-Reduction Duty’s read-with and secondary-measure references into decision constraints, capacity measures, outcome integrity, and review roles. All links remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 33 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-sixth move (Subcore 3-L2 consistency check; assessment layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated Shared-System Capacity outcome measures from the Subcore 3-C traceability requirement while retaining all four measures and the trace link. No duty, authority, threshold, clock, or scope changed. The focused list review had 32 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-seventh move (Subcore 3-L2 consistency check; record-field grouping; custodian asked to continue; 2026-12-14; committed).** Grouped the System Data Types Record’s required fields under scope and classification, access and lifecycle controls, attribution and review, and disclosure and certified coverage. All fields, subfields, and references remain. No duty, authority, threshold, clock, or scope changed. The focused scan still flags 32 long lists and 0 inline lists; this grouped record-field list remains flagged for review.
+
+**One thousand seven hundred and fifty-eighth move (Subcore 3-L2 consistency check; assessment-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Self-Healing’s assessment dimensions under detection and containment, safe operation and restoration, and visibility and accountable authority. All nine dimensions and their links remain. No duty, authority, threshold, clock, or scope changed. The focused scan now reports 31 long lists and 0 inline lists in 3-L2.

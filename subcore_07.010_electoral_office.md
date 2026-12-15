@@ -148,32 +148,51 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
 
 *In plain terms: the roll lists everyone who may vote and no one else. You can see your own entry, fix a mistake, and challenge a refusal, and the rules for who counts are the same for every kind of sentient.*
 
-The office keeps one electorate roll for each tier, applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written:
+The office keeps one electorate roll for each tier, applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written.
 
-- **Eligibility and entries:**
-  - **Who is on it:** every sentient who meets the published eligibility criteria and whose residence period is complete, without its having to apply where the office already holds the facts. A sentient may also apply.
-  - **Residence period:** the office counts the one-year residence period under [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
-    - birth or creation in the community;
-    - joining the community; or
-    - for a branch, its election to be distinct.
+<a id="41-eligibility-and-entries"></a>
+#### 4.1 Eligibility and Entries
 
-    A merged sentient keeps the earlier of its two dates.
-  - **One subject, one entry:** each distinct subject has one entry, however many places it runs in.
-    - **Branches:** a branch that elects to be distinct gets its own entry when its own residence period is complete.
-    - **Merges:** a merge leaves one entry.
-- **Entries not yet settled or limited:**
-  - **Pending entries:** an entity whose sentience status or subject count is still being decided under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) has a pending entry, so that its residence time is counted.
-    - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
-    - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
-  - **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
-  - **Withheld political voice:** the office records a withheld durable political voice under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration) only on a final designation of anti-constitutional misconduct for a Violation Axis slot 7, 8, or 9 finding under Chapter Fourteen. It restores that voice on the record of restitution or a met milestone.
-- **Access and corrections:**
-  - **Your own entry:** every sentient can see its own entry and the facts it rests on at any time, free of charge, and can ask for a correction. A correction is decided within the **roll correction period**, which is fourteen days, or three days when asked for within the thirty days before a vote.
-  - **No silent removal:** no entry is removed or suspended without notice to the sentient, with the reason and the route to contest it. Removals in bulk are barred: each removal rests on a fact about that sentient.
-- **Voting and safeguards:**
-  - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
-  - **Privacy:** the roll is personal data under *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes counts by tier, area, and kind of sentient, never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
-  - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
+The roll records every eligible sentient under one published rule set:
+
+- **Who is on it:** every sentient who meets the published eligibility criteria and whose residence period is complete, without its having to apply where the office already holds the facts. A sentient may also apply.
+- **Residence period:** the office counts the one-year residence period under [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
+  - birth or creation in the community;
+  - joining the community; or
+  - for a branch, its election to be distinct.
+
+  A merged sentient keeps the earlier of its two dates.
+- **One subject, one entry:** each distinct subject has one entry, however many places it runs in.
+  - **Branches:** a branch that elects to be distinct gets its own entry when its own residence period is complete.
+  - **Merges:** a merge leaves one entry.
+
+<a id="42-entries-not-yet-settled-or-limited"></a>
+#### 4.2 Entries Not Yet Settled or Limited
+
+The office records forum-decided pending statuses, locks, and restorations without deciding status or counts itself:
+
+- **Pending entries:** an entity whose sentience status or subject count is still being decided under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) has a pending entry, so that its residence time is counted.
+  - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
+  - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
+- **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
+- **Withheld political voice:** the office records a withheld durable political voice under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration) only on a final designation of anti-constitutional misconduct for a Violation Axis slot 7, 8, or 9 finding under Chapter Fourteen. It restores that voice on the record of restitution or a met milestone.
+
+<a id="43-access-and-corrections"></a>
+#### 4.3 Access and Corrections
+
+Every sentient can inspect its own roll entry, ask for corrections, and contest any removal:
+
+- **Your own entry:** every sentient can see its own entry and the facts it rests on at any time, free of charge, and can ask for a correction. A correction is decided within the **roll correction period**, which is fourteen days, or three days when asked for within the thirty days before a vote.
+- **No silent removal:** no entry is removed or suspended without notice to the sentient, with the reason and the route to contest it. Removals in bulk are barred: each removal rests on a fact about that sentient.
+
+<a id="44-voting-and-safeguards"></a>
+#### 4.4 Voting and Safeguards
+
+The office protects roll closing, personal privacy, and anti-manipulation reporting for every vote:
+
+- **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
+- **Privacy:** the roll is personal data under *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes counts by tier, area, and kind of sentient, never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
+- **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
 
 <a id="5-running-and-counting-votes"></a>
 
