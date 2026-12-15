@@ -129,7 +129,25 @@ Doğrulanmış yarar veya zarar yollarını adlandırın. Birden çok yol uygula
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: tr__section_5_plain.md; unreviewed. -->
+
+Aşağıdaki iki katalog, bir Standing Record içinde yer alabilecek doğrulanmış yardım (bölüm 5.1) ve zarar (bölüm 5.2) türlerini adlandırır. Bir tanımlayıcı yararın veya zararın nasıl oluştuğunu belirtir. Birden çok tanımlayıcı birlikte kullanılabilir ve bunlar sınıfa bağlıdır.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: tr__section_5_rule.md; unreviewed. -->
+
+§5.1 ve §5.2 katalogları iki eksenin resmi tanımlayıcı listesidir. Tanımlayıcı doğrulanmış yarar veya zararın nasıl oluştuğunu belirtir.
+- Tanımlayıcılar birlikte kullanılabilir ve birbirini dışlamaz. Doğrulanmış olgular gerektiriyorsa bir Standing Record birden çok tanımlayıcı taşıyabilir.
+- Bunlar slota bağlıdır. Slot büyüklüğü belirtir, tanımlayıcılar oluş biçimini açıklar ve slotun yerini almaz.
+- Liste bir temeldir ve başka türleri dışlamaz.
+- Sabit kimlikler kataloğa bağlanabilir, ancak yalnızca bir tanımlayıcıya izin veren çelişkili bir sınıflandırma oluşturulamaz.
+- Doğrulamadan önce iddia edilen tanımlayıcı hukuka uygun kanıt korumayı, vaka ayırmayı veya geçici önlemleri destekleyebilir.
+- Yalnızca doğrulanmış tanımlayıcı ikinci sorunun çıktısı olarak kaydedilebilir veya standing üzerinde etkili olabilir.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

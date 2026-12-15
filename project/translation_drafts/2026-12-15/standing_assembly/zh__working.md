@@ -129,7 +129,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: zh__section_5_plain.md; unreviewed. -->
+
+下面两个目录列出Standing Record可以载明的已核实帮助（第5.1节）和损害（第5.2节）的类型。描述项说明利益或损害如何发生。多个描述项可以并用，且均从属于所定等级。
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: zh__section_5_rule.md; unreviewed. -->
+
+§5.1 和 §5.2 的目录是两个轴的正式描述项清单。描述项说明已核实的利益或损害如何发生。
+- 描述项可以叠加，彼此不排斥。经核实的事实支持时，一份 Standing Record 可以包含多个描述项。
+- 描述项从属于等级。等级说明大小，描述项补充发生方式，不能替代等级。
+- 清单是基础，其他类型也可以存在。
+- 可以将稳定标识符映射到目录，但不得建立只允许一个描述项的冲突分类。
+- 核实前，所指称的描述项可支持合法保存证据、案件分流或临时保障。
+- 只有核实后的描述项才能作为问题2的结果记录或影响 standing。
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

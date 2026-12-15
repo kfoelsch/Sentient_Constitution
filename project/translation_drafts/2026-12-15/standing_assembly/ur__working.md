@@ -129,7 +129,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: ur__section_5_plain.md; unreviewed. -->
+
+نیچے کی دو فہرستیں تصدیق شدہ مدد (دفعہ 5.1) اور نقصان (دفعہ 5.2) کی اقسام بتاتی ہیں جو Standing Record میں درج ہو سکتی ہیں۔ وضاحت بتاتی ہے کہ فائدہ یا نقصان کیسے ہوا۔ کئی وضاحتیں اکٹھی لاگو ہو سکتی ہیں اور درجے کے تابع ہیں۔
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: ur__section_5_rule.md; unreviewed. -->
+
+§5.1 اور §5.2 کے کیٹلاگ دونوں محوروں کے رسمی وضاحتی اندراجات کی فہرست ہیں۔ وضاحت بتاتی ہے کہ تصدیق شدہ فائدہ یا نقصان کیسے ہوا۔
+- کئی وضاحتیں اکٹھی لاگو ہو سکتی ہیں اور ایک دوسرے کو خارج نہیں کرتیں۔ تصدیق شدہ حقائق کے مطابق ایک Standing Record میں کئی ہو سکتی ہیں۔
+- یہ درجے کے تابع ہیں۔ درجہ مقدار بتاتا ہے اور وضاحتیں وقوع کا طریقہ بتاتی ہیں۔ یہ درجے کی جگہ نہیں لیتیں۔
+- فہرست ایک بنیاد ہے اور دوسری اقسام کو خارج نہیں کرتی۔
+- مستقل شناختی نشان فہرست سے جوڑے جا سکتے ہیں، مگر ایسا متضاد نظام نہیں بنانا چاہیے جو صرف ایک وضاحت کی اجازت دے۔
+- تصدیق سے پہلے مبینہ وضاحت قانونی ثبوت محفوظ کرنے، مقدمہ چھانٹنے یا عارضی تحفظ میں مدد دے سکتی ہے۔
+- صرف تصدیق شدہ وضاحت دوسرے سوال کے نتیجے میں درج ہو سکتی ہے یا standing کو متاثر کر سکتی ہے۔
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

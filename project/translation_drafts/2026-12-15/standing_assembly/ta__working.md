@@ -129,7 +129,25 @@ LEQU பயன்படுத்தும் போதெல்லாம் இ�
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: ta__section_5_plain.md; unreviewed. -->
+
+கீழுள்ள இரண்டு பட்டியல்கள் ஒரு Standing Record இல் இடம்பெறக்கூடிய சரிபார்க்கப்பட்ட உதவி (பிரிவு 5.1), தீங்கு (பிரிவு 5.2) ஆகியவற்றின் வகைகளைப் பெயரிடுகின்றன. ஒரு விளக்கம் நன்மை அல்லது தீங்கு எவ்வாறு ஏற்பட்டது என்பதைக் கூறுகிறது. பல விளக்கங்கள் பொருந்தலாம். அவை இடத்திற்குக் கீழ்ப்பட்டவை.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: ta__section_5_rule.md; unreviewed. -->
+
+§5.1 மற்றும் §5.2 பட்டியல்கள் இரு அச்சுகளுக்கும் அதிகாரப்பூர்வ விளக்கப் பட்டியல்கள். சரிபார்க்கப்பட்ட நன்மை அல்லது தீங்கு எவ்வாறு ஏற்பட்டது என்பதை விளக்கம் கூறுகிறது.
+- விளக்கங்கள் ஒன்றாகப் பொருந்தலாம், ஒன்றை ஒன்று விலக்குவதில்லை. சரிபார்க்கப்பட்ட உண்மைகள் ஆதரித்தால் ஒரு Standing Record பல விளக்கங்களைக் கொண்டிருக்கலாம்.
+- அவை இடத்திற்குக் கீழ்ப்பட்டவை. இடம் அளவைக் கூறுகிறது, விளக்கம் நிகழ்ந்த முறையைக் கூறுகிறது. அது இடத்தை மாற்றுவதில்லை.
+- பட்டியல் ஓர் அடிப்படை, பிற வகைகளையும் அனுமதிக்கிறது.
+- நிலையான அடையாளங்களைப் பட்டியலுடன் இணைக்கலாம், ஆனால் ஒரே விளக்கத்தை மட்டுமே அனுமதிக்கும் முரண்பட்ட வகைப்பாட்டை உருவாக்கக்கூடாது.
+- சரிபார்ப்புக்கு முன் கூறப்பட்ட விளக்கம் சட்டப்படி சான்றுகளைப் பாதுகாக்கவும் வழக்கை வகைப்படுத்தவும் தற்காலிக பாதுகாப்புக்கும் உதவலாம்.
+- சரிபார்க்கப்பட்ட விளக்கம் மட்டுமே இரண்டாம் கேள்வியின் முடிவாகப் பதிவாகலாம் அல்லது standing ஐப் பாதிக்கலாம்.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

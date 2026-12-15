@@ -129,7 +129,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: th__section_5_plain.md; unreviewed. -->
+
+รายการสองชุดด้านล่างระบุประเภทความช่วยเหลือที่ตรวจสอบแล้ว (หัวข้อ 5.1) และความเสียหายที่ตรวจสอบแล้ว (หัวข้อ 5.2) ที่บันทึกใน Standing Record ได้ คำอธิบายระบุว่าประโยชน์หรือความเสียหายเกิดขึ้นอย่างไร ใช้หลายคำร่วมกันได้และอยู่ภายใต้ระดับที่กำหนด
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: th__section_5_rule.md; unreviewed. -->
+
+รายการ §5.1 และ §5.2 เป็นรายการคำอธิบายทางการของทั้งสองแกน คำอธิบายระบุว่าประโยชน์หรือความเสียหายที่ตรวจสอบแล้วเกิดขึ้นอย่างไร
+- ใช้คำอธิบายหลายรายการร่วมกันได้โดยไม่ตัดกัน หากข้อเท็จจริงที่ตรวจสอบแล้วรองรับ หนึ่ง Standing Record อาจมีหลายรายการ
+- คำอธิบายอยู่ภายใต้ระดับที่กำหนด ระดับบอกขนาด ส่วนคำอธิบายบอกวิธีเกิดผลและใช้แทนระดับไม่ได้
+- รายการนี้เป็นฐานและเปิดรับประเภทอื่น
+- อาจเชื่อมรหัสคงที่กับรายการได้ แต่ห้ามสร้างการจัดประเภทที่ขัดกันและจำกัดให้มีเพียงคำอธิบายเดียว
+- ก่อนตรวจสอบ คำอธิบายที่กล่าวอ้างอาจช่วยเก็บหลักฐานโดยชอบด้วยกฎหมาย คัดแยกคดี หรือใช้มาตรการชั่วคราว
+- เฉพาะคำอธิบายที่ตรวจสอบแล้วเท่านั้นที่บันทึกเป็นผลของคำถาม 2 หรือส่งผลต่อ standing ได้
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

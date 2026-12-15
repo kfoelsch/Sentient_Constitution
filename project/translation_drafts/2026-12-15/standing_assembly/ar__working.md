@@ -129,7 +129,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: ar__section_5_plain.md; unreviewed. -->
+
+تسمي القائمتان أدناه أنواع المساعدة المثبتة (القسم 5.1) والضرر المثبت (القسم 5.2) التي يمكن أن يتضمنها Standing Record. يبين الوصف كيف حدثت المنفعة أو الضرر، ويمكن جمع عدة أوصاف، وهي تابعة للخانة.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: ar__section_5_rule.md; unreviewed. -->
+
+القائمتان في §5.1 و§5.2 هما القائمة الرسمية للأوصاف في كلا المحورين. يبين الوصف كيف حدثت المنفعة أو الضرر المثبت.
+- يمكن جمع الأوصاف ولا يستبعد أحدها الآخر. قد يحمل سجل واحد عدة أوصاف إذا بررت الوقائع المثبتة ذلك.
+- الأوصاف تابعة للخانة التي تحدد حجم المنفعة أو الضرر. تضيف تفاصيل عن كيفية حدوثه ولا تحل محل الخانة.
+- القائمة أساس غير حصري، ويمكن أن توجد أنواع أخرى.
+- يجوز للتنفيذ استخدام معرفات ثابتة مرتبطة بالقائمة، دون تصنيف متعارض يحصر السجل في وصف واحد.
+- قبل التحقق قد يدعم الوصف المزعوم حفظ الأدلة قانوناً وفرز القضية والضمانات المؤقتة.
+- لا يسجل كناتج للسؤال الثاني أو يؤثر في الاستحقاق إلا وصف مثبت.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

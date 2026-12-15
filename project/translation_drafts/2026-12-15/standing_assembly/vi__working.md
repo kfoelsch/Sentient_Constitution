@@ -129,7 +129,25 @@ Nêu các tuyến lợi ích hoặc tổn hại đã xác minh. Nhiều tuyến 
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: vi__section_5_plain.md; unreviewed. -->
+
+Hai danh mục dưới đây nêu các loại trợ giúp đã xác minh (mục 5.1) và thiệt hại đã xác minh (mục 5.2) mà một Standing Record có thể ghi nhận. Mô tả cho biết lợi ích hoặc thiệt hại xảy ra như thế nào. Có thể dùng nhiều mô tả cùng lúc và chúng phụ thuộc vào mức đã xếp.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: vi__section_5_rule.md; unreviewed. -->
+
+Các danh mục §5.1 và §5.2 là danh sách chính thức các mô tả cho hai trục. Mô tả cho biết lợi ích hoặc thiệt hại đã xác minh xảy ra như thế nào.
+- Nhiều mô tả có thể cùng áp dụng và không loại trừ nhau. Một Standing Record có thể mang nhiều mô tả khi sự việc đã xác minh cho phép.
+- Chúng phụ thuộc vào mức xếp. Mức xếp cho biết độ lớn, mô tả giải thích cách xảy ra và không thay thế mức xếp.
+- Danh sách là cơ sở và không loại trừ các loại khác.
+- Có thể ánh xạ mã cố định vào danh mục, nhưng không được tạo hệ phân loại mâu thuẫn chỉ cho phép một mô tả.
+- Trước khi xác minh, mô tả bị cáo buộc có thể hỗ trợ bảo toàn chứng cứ hợp pháp, phân luồng vụ việc hoặc biện pháp tạm thời.
+- Chỉ mô tả đã xác minh mới được ghi là kết quả Câu hỏi 2 hoặc ảnh hưởng đến standing.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

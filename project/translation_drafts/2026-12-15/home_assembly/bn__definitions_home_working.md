@@ -2,61 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# অধ্যায় তিন: মৌলিক সংজ্ঞা
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">সংকলনে অবস্থান (বাধ্যতামূলক নয়): ফাইলের কাঠামো ও পাঠের নিয়ম</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> এই ফাইল **সচেতন সত্তাদের সংবিধানের অংশ** এবং বাকি মূল পাঠের সঙ্গে একত্রে পড়লেই কেবল **বাধ্যতামূলক**। এতে আছে **অধ্যায় তিন, অংশ ক** — পাঠকের নির্দেশনা, স্বাধীন সংজ্ঞা ও নির্ভরশীল গুচ্ছের নিয়ম, বর্ণানুক্রমিক সূচিসহ সাংবিধানিক কম্পাস এবং উদাহরণ হিসেবে দুটি পূর্ণ সংজ্ঞা।
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">পাঠকের নির্দেশনা (বাধ্যতামূলক নয়): পাঠক্রম ও সহজ ভাষায় নোট</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> সহজ ভাষায়: উচ্চস্তরের মূল্যবোধ ও দিকনির্দেশের জন্য **অধ্যায় দুই**, সংজ্ঞার কাঠামো, অখণ্ডতা ও যাচাইয়ের পদ্ধতির জন্য **উপ-অধ্যায় 3-A থেকে 3-C**, এবং মৌলিক অধিকারের ন্যূনতম সীমার জন্য **অধ্যায় চার** পড়ুন। ব্যাখ্যা, নিরীক্ষা ও বিচারকাজে পরিভাষার নির্ভুলতার জন্য এই অধ্যায়ে ফিরে আসুন। (অন্য অধ্যায়গুলি, যেমন **অধ্যায় চৌদ্দ** *অসদাচরণ* ও **অধ্যায় দশ** *Standing*, নিজ নিজ পাঠপথে প্রযোজ্য। সেগুলি অধ্যায় চারের অধিকারসীমা বা উপ-অধ্যায় 3-A থেকে 3-C-এর সংজ্ঞা-পদ্ধতির বিকল্প নয়।)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+অধ্যায় তিন **মৌলিক সংজ্ঞাগুলির** সাংবিধানিক কর্তৃত্বপূর্ণ স্থান, যার মধ্যে **কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম** এবং **সংকলন** অন্তর্ভুক্ত।
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. উদ্দেশ্য, ভূমিকা ও পরিসর
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*সহজ কথায়: এই অধ্যায়টি অভিধান। প্রতিটি সংজ্ঞায়িত পরিভাষার একটি সরকারি স্থান আছে। পরের অধ্যায়গুলি সেই পরিভাষা প্রয়োগ করে, নীরবে নতুন সংজ্ঞা দেয় না।*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**উদ্দেশ্য:** অধ্যায় তিন প্রতিটি মৌলিক পরিভাষার অর্থ, কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম এবং সংকলনসহ, এবং তার একমাত্র সরকারি স্থান কোথায় তা জানায় (**বিভাগ 2**)।
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**ভূমিকা:** অধ্যায়টি সংজ্ঞা-কাঠামোর নামকরণ স্তর। অন্য স্তরগুলি যেসব পরিভাষা নিয়ে কাজ করে সেগুলি এখানে থাকে:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- এর উপ-অধ্যায়গুলি পদ্ধতি দেয়, যেগুলিকে এই অধ্যায় স্থির বলে গ্রহণ করে:
+  - [উপ-অধ্যায় 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) প্রতিটি সংজ্ঞা কীভাবে গঠিত হয় তা বলে;
+  - [উপ-অধ্যায় 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) প্রযোজ্য সংজ্ঞা পূরণে ব্যর্থতার অর্থ কী তা বলে;
+  - [উপ-অধ্যায় 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) কাকে কীভাবে সম্মতি প্রমাণ করতে হয় তা বলে।
+- উপ-অধ্যায় 3-D থেকে 3-O প্রতিটি সংজ্ঞা সম্পূর্ণ রাখে। প্রতিটি লক্ষ্য ও স্তম্ভের জন্য একটি শীর্ষ ফাইল (3-D থেকে 3-I), সাংবিধানিক কর্মসম্পাদন পরিমাপের পরিবারের জন্য একটি শীর্ষ ফাইল (3-J), এবং প্রতিটি গুচ্ছব্যান্ডের জন্য একটি ফাইল (3-K থেকে 3-O) আছে, যা [কম্পাসে](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) তালিকাভুক্ত। এই অধ্যায় তার সারসংক্ষেপ দেয়।
+- পরবর্তী অধ্যায় ও বাস্তবায়নের পাঠ অধ্যায় তিনের পরিভাষা **বিভাগ 2**-এর নিয়মে প্রয়োগ করে।
+- [অধ্যায় চার](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) অধিকারের ন্যূনতম সীমা ধারণ করে। অধিকারগুলির জন্য সেটি পড়ুন, তারপর ব্যাখ্যা, নিরীক্ষা ও বিচারকাজে পরিভাষার নির্ভুলতার জন্য এখানে ফিরুন।
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+অন্য অধ্যায় অধ্যায় তিনের কোনো সংজ্ঞা ব্যবহার করলে তা কীভাবে পূরণ করবে, দুটি নিয়ম তা নির্ধারণ করে:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- স্বাধীন সংজ্ঞা ব্যবহার করলে তার সত্তাতাত্ত্বিক, পরিমাপ, মূল্যায়ন ও সম্মতি অংশগুলি সম্পূর্ণ পূরণ করতে হয় (**বিভাগ 3**);
+- নির্ভরশীল গুচ্ছের সদস্যদের একসঙ্গে পূরণ করতে হয় এবং কোনো সদস্য দিয়ে বাকিগুলি এড়ানো যায় না (**বিভাগ 4**)।
 
-**Chapter scope:** The chapter covers:
+**অধ্যায়ের পরিসর:** এতে আছে:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- প্রামাণ্য স্থান ও পুনরাবৃত্তি না করার নিয়ম (**বিভাগ 2**);
+- স্বাধীন সংজ্ঞার নিয়ম (**বিভাগ 3**) এবং নির্ভরশীল গুচ্ছের নিয়ম (**বিভাগ 4**);
+- সংজ্ঞা ও প্রমাণ কীভাবে কাজ করে, প্রতিটি নিশ্চয়তার জন্য এক লাইনে, পূর্ণ নিয়ম অধ্যায়ের উপ-অধ্যায়গুলিতে (**বিভাগ 5**);
+- কম্পাস ও সংজ্ঞার মানচিত্র এবং প্রতিটি সংজ্ঞার স্থান জানানো বর্ণানুক্রমিক সূচি (**বিভাগ 6**);
+- প্রতিটি সংজ্ঞার কাঠামোর পূর্ণ উদাহরণ হিসেবে একটি স্বাধীন সংজ্ঞা ও একটি নির্ভরশীল গুচ্ছ (**বিভাগ 7**, অধ্যায়ের শেষে)।
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

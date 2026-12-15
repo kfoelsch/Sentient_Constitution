@@ -2,61 +2,58 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+# الفصل الثالث: التعريفات الأساسية
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">موضع الملف في المدونة (غير ملزم): بنية الملفات وقواعد القراءة</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> هذا الملف **جزء من دستور الكائنات الواعية**، وهو **ملزم فقط مع** بقية النص الأساسي، عند قراءتها نصًا واحدًا. ويضم **الفصل الثالث، الجزء أ** — إرشادات القارئ، وقواعد التعريفات المستقلة والعناقيد التابعة، والبوصلة الدستورية مع فهرسها الأبجدي، وتعريفين كاملين مثالين.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">إرشادات القارئ (غير ملزمة): ترتيب القراءة وملاحظة باللغة المبسطة</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> ملاحظة مبسطة: اقرأ **الفصل الثاني** للقيم والتوجه العام، و**الفصول الفرعية 3-A إلى 3-C** لآليات بنية التعريفات وسلامتها والتحقق منها، و**الفصل الرابع** للحد الأدنى للحقوق الأساسية، ثم عد إلى هذا الفصل لضبط المصطلحات في التفسير والتدقيق والفصل في النزاعات. (تطبق الفصول الأخرى، ومنها **الفصل الرابع عشر** *سوء السلوك* و**الفصل العاشر** *Standing*، ضمن مسارات قراءتها الخاصة. وهي لا تحل محل أساس الحقوق في الفصل الرابع أو آليات التعريف في الفصول الفرعية 3-A إلى 3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+الفصل الثالث هو المرجع الدستوري **للتعريفات الأساسية**، بما فيها **سلم السلطة والتسلسل الداخلي** و**المدونة**.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. الغرض والدور والنطاق
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*بعبارة مبسطة: هذا الفصل هو القاموس. لكل مصطلح معرّف موضع رسمي واحد، وتطبق الفصول اللاحقة المصطلحات دون إعادة تعريفها ضمنًا.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**الغرض:** يجيب الفصل الثالث عن معنى كل مصطلح أساسي، بما فيه سلم السلطة والتسلسل الداخلي والمدونة، وعن موضعه الرسمي الوحيد (**القسم 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**الدور:** هذا الفصل طبقة التسمية في بنية التعريفات، ويضم المصطلحات التي تعمل عليها الطبقات الأخرى:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- يوفر الفصل الفرعي آليات يتعامل معها هذا الفصل بوصفها ثابتة:
+  - [الفصل الفرعي 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) يبين كيف يُبنى كل تعريف؛
+  - [الفصل الفرعي 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) يبين معنى الإخفاق في استيفاء تعريف واجب التطبيق؛
+  - [الفصل الفرعي 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) يبين من يجب عليه إثبات الامتثال وكيف.
+- تضم الفصول الفرعية 3-D إلى 3-O كل تعريف كاملًا. يوجد ملف قمة لكل غاية وركيزة (3-D إلى 3-I)، وملف قمة لعائلة قياسات الأداء الدستوري (3-J)، وملف مجموعة لكل مجموعة (3-K إلى 3-O)، كما تسردها [البوصلة](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). وهذا الفصل يقدم نظرة عامة.
+- تطبق الفصول اللاحقة والنصوص التنفيذية مصطلحات الفصل الثالث وفق قاعدة **القسم 2**.
+- يتضمن [الفصل الرابع](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) أساس الحقوق. اقرأه للحقوق ذاتها، ثم عد إلى هنا لضبط المصطلحات في التفسير والتدقيق والفصل في النزاعات.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+تحكم قاعدتان كيفية استيفاء فصل آخر لتعريف من الفصل الثالث حين يستدعيه:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- يجب استيفاء التعريف المستقل، عند استدعائه، كاملًا في أجزائه الوجودية والقياسية والتقييمية والامتثالية (**القسم 3**)؛
+- يجب استيفاء أعضاء العنقود التابع معًا، ولا يجوز استخدام أي عضو لتجاوز البقية (**القسم 4**).
 
-**Chapter scope:** The chapter covers:
+**نطاق الفصل:** يشمل الفصل:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- قاعدة الموضع الرسمي الواحد وعدم التكرار (**القسم 2**)؛
+- قواعد التعريفات المستقلة (**القسم 3**) والعناقيد التابعة (**القسم 4**)؛
+- كيفية عمل التعريفات والإثبات، في سطر لكل ضمان، مع القواعد الكاملة في ملفات الفصل الفرعية (**القسم 5**)؛
+- البوصلة وخريطة التعريفات وفهرسها الأبجدي الذي يحدد موضع كل تعريف (**القسم 6**)؛
+- تعريفين كاملين، أحدهما مستقل والآخر عنقود تابع، يعرضان بنية كل تعريف مثالًا كاملًا (**القسم 7**، خاتمة الفصل).
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

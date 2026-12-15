@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1819
+# Archived doc_architecture move history: moves 1714–1820
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -111,3 +111,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and eighteenth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.470 §4 *Reserve, Substitute, and Surge Capacity* moved verbatim to Subcore 17-C §13, and CF-16.470 §5 *Shared Administration and Objective Assignment Safeguards* moved verbatim to Subcore 16-B §9, because adopters cannot change them. CF-16.470 keeps stubs with pointers. Subcore 17-C §1 and its placement note, the Subcore 16-B §1 owner sentence and placement note, and the Chapter Seventeen reader guidance now name the new sections. Cites in Chapter Seventeen §5.2, Subcore 3-N and the regression scenarios now point to the subcore. In the moved §13, a stale CF-16.420 §4.5 cite for the constitutional-review reserve roster now names Subcore 16-B §8. The CF section glosses for the moved sections were removed. No rule changes.
 
 **One thousand eight hundred and nineteenth move (Subcore 3 apex dependency lists, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked dependencies on separate lines in the Accountability, Continuity, Oversight, Participation, and Timeliness head definitions. Kept their existing groups and references. No duties or scope changed.
+
+**One thousand eight hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.470 checked: 2 cleanup items (a Trace whose only line named the file itself was removed from §3; a stale CF-16.420 §4.5 cite in the moved reserve text now names Subcore 16-B §8, done in the previous move). The migration candidates were carried out in the previous move. No rule changes.

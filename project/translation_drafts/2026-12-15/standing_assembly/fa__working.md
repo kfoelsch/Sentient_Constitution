@@ -129,7 +129,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: fa__section_5_plain.md; unreviewed. -->
+
+دو فهرست زیر انواع کمک تأییدشده (بخش 5.1) و آسیب تأییدشده (بخش 5.2) را نام می‌برند که یک Standing Record می‌تواند در بر بگیرد. توصیفگر نشان می‌دهد منفعت یا آسیب چگونه رخ داده است. چند توصیفگر می‌توانند هم‌زمان به کار روند و تابع رده هستند.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: fa__section_5_rule.md; unreviewed. -->
+
+فهرست‌های §5.1 و §5.2 فهرست رسمی توصیفگرهای هر دو محورند. توصیفگر می‌گوید منفعت یا آسیب تأییدشده چگونه رخ داده است.
+- توصیفگرها قابل جمع‌اند و یکدیگر رارد نمی‌کنند. یک Standing Record می‌تواند با تأیید شواهد چند توصیفگر داشته باشد.
+- توصیفگر تابع رده است. رده اندازه را نشان می‌دهد و توصیفگر چگونگی وقوع را توضیح می‌دهد و جای رده را نمی‌گیرد.
+- فهرست پایه است و انواع دیگر را رد نمی‌کند.
+- شناسه‌های ثابت می‌توانند به فهرست نگاشت شوند، اما دسته‌بندی متعارضی که تنها یک توصیفگر را مجاز کند نباید ساخته شود.
+- پیش از تأیید، توصیفگر ادعایی می‌تواند به حفظ قانونی شواهد، دسته‌بندی پرونده یا تدابیر موقت کمک کند.
+- تنها توصیفگر تأییدشده می‌تواند نتیجه پرسش دوم ثبت شود یا بر standing اثر بگذارد.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

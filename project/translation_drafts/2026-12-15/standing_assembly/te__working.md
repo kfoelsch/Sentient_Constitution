@@ -129,7 +129,25 @@ LEQU ఉపయోగించిన ప్రతిసారీ ఈ పరిమ
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: te__section_5_plain.md; unreviewed. -->
+
+కింది రెండు జాబితాలు ఒక Standing Record లో ఉండగల ధృవీకరించిన సహాయం (విభాగం 5.1), హాని (విభాగం 5.2) రకాలను పేర్కొంటాయి. వివరణ లాభం లేదా హాని ఎలా జరిగిందో చెబుతుంది. అనేక వివరణలు వర్తించవచ్చు, అవి స్లాట్‌కు లోబడి ఉంటాయి.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: te__section_5_rule.md; unreviewed. -->
+
+§5.1, §5.2 జాబితాలు రెండు అక్షాల అధికారిక వివరణల జాబితాలు. ధృవీకరించిన లాభం లేదా హాని ఎలా జరిగిందో వివరణ చెబుతుంది.
+- వివరణలు కలిపి వాడవచ్చు, ఒకటి మరొకటిని మినహాయించదు. ధృవీకరించిన వాస్తవాలు సమర్థిస్తే ఒక Standing Record లో అనేకం ఉండవచ్చు.
+- అవి స్లాట్‌కు లోబడి ఉంటాయి. స్లాట్ పరిమాణాన్ని చెబుతుంది, వివరణలు ఎలా జరిగిందో చెబుతాయి. అవి స్లాట్ స్థానాన్ని తీసుకోవు.
+- జాబితా ఒక ఆధారం, ఇతర రకాలను మినహాయించదు.
+- స్థిర గుర్తింపులను జాబితాతో అనుసంధానించవచ్చు, కానీ ఒకే వివరణను అనుమతించే విరుద్ధ వర్గీకరణ చేయకూడదు.
+- ధృవీకరణకు ముందు ఆరోపిత వివరణ చట్టబద్ధ సాక్ష్య సంరక్షణకు, కేసు వర్గీకరణకు లేదా తాత్కాలిక రక్షణకు సహాయపడవచ్చు.
+- ధృవీకరించిన వివరణ మాత్రమే రెండో ప్రశ్న ఫలితంగా నమోదవుతుంది లేదా standing పై ప్రభావం చూపుతుంది.
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

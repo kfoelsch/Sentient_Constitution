@@ -129,7 +129,25 @@ LEQU ব্যবহারের সময় নিম্নলিখিত স
 
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
-> **Gap / review needed (§5):** Split the preceding boundary from §5; verify rule placement.
+<!-- Draft: bn__section_5_plain.md; unreviewed. -->
+
+নিচের দুটি তালিকায় যাচাইকৃত সহায়তা (ধারা 5.1) ও ক্ষতির (ধারা 5.2) ধরনগুলোর নাম রয়েছে যা একটি Standing Record বহন করতে পারে। একটি বর্ণনা বলে কীভাবে লাভ বা ক্ষতি ঘটেছে। একাধিক বর্ণনা একসঙ্গে প্রযোজ্য হতে পারে এবং সেগুলো স্লটের অধীন।
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+<!-- Draft: bn__section_5_rule.md; unreviewed. -->
+
+ধারা 5.1 ও 5.2 দুই অক্ষের আনুষ্ঠানিক বর্ণনাতালিকা। বর্ণনা বলে যাচাইকৃত লাভ বা ক্ষতি কীভাবে ঘটেছে।
+- একাধিক বর্ণনা একসঙ্গে প্রযোজ্য হতে পারে। যাচাইকৃত তথ্য সমর্থন করলে একটি Standing Record-এ কয়েকটি বর্ণনা থাকতে পারে।
+- বর্ণনা স্লটের অধীন। স্লট লাভ বা ক্ষতির আকার বলে, বর্ণনা তার বদলে না এসে কীভাবে ঘটেছে তা জানায়।
+- তালিকাটি ভিত্তি, সম্পূর্ণ তালিকা নয়। অন্য ধরনও থাকতে পারে।
+- বাস্তবায়নে তালিকার সঙ্গে স্থায়ী পরিচয়সংকেত যুক্ত করা যায়, কিন্তু শুধু একটি বর্ণনা বেছে নিতে বাধ্য করে এমন বিরোধী শ্রেণিবিন্যাস করা যায় না।
+- যাচাইয়ের আগে অভিযোগিত বর্ণনা আইনসম্মত প্রমাণ সংরক্ষণ, মামলা বাছাই বা সাময়িক সুরক্ষায় সহায়তা করতে পারে।
+- শুধু যাচাইকৃত বর্ণনাই দ্বিতীয় প্রশ্নের ফল হিসেবে লেখা বা standing-এ প্রভাব ফেলতে পারে।
+
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)
+
+> **Gap / review needed (§5):** Introduction and descriptor rule drafts. Trace and catalog text remain open.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 

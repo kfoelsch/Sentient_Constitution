@@ -239,5 +239,18 @@ language expansion, prompts, tools, link repair, integration and semantic
 review can change the result. Record measured input and output usage if a
 controlled pilot becomes available. All candidates remain unreviewed.
 
+## Continued section drafting, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse remains preferred at 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Arabic, Bengali, Spanish and Persian opening and §1 candidates, for ten locales total. | Nine locales still lack full opening and §1 candidates. Mixed fields, link meaning and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse remains preferred at 65%. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §5 plain introductions and descriptor rules for the 13 non-Group-B locales. | §5 catalogs, §6, §3.4, partial §3.2 and §4.2.2 remain open, along with table and semantic review. |
+
+The English sources are unchanged, so the recorded historical comparison and
+break-even estimates still apply. The independent structural check confirmed
+493 ordered Home links per draft and valid tracked standing link paths. Standing
+has supplemental links and partial source coverage. Neither check verifies
+meaning. All candidates remain unreviewed and unpublished.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.
