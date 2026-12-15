@@ -109,6 +109,7 @@ The Public Standards Office is an Independent Body and meets [Chapter Seven §3 
 
 - **Public funding only — never industry user fees:** every division is funded strictly on its protected public track. The office may never accept user fees, review fees, sponsorship, or funding from pharmaceutical companies, chemical makers, construction suppliers, technology vendors, or trade associations whose products its standards touch.
 - **Firewalled division panels:** each technical division under §5 (*Nine Core Technical Divisions*) and §6 (*Extensible Technical Divisions*) is governed by its own competency-gated specialist panel drawn by lot under Chapter Seven §3 (*Appointment by sortition*), with conflict screening barring any [material stake](core_00.000_preamble.md#material-stake) in industries governed by that division's standards.
+- **Competency gate:** the office-wide gate covers open technical standard-setting, performance-based testing, anti-capture governance, and equivalency review, while each specialist division panel adds the domain-specific engineering, scientific, medical, or ecological competencies of that division.
 
 <a id="4-universal-standards-rules"></a>
 ### 4. Universal Standards Rules

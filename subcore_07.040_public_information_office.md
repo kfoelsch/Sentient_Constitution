@@ -112,9 +112,11 @@ The Constitution must be judged by what happens in the world, not only by what i
 
 *In plain terms: the office is protected from direction, and its funding and decisions cannot be controlled by those who like or dislike its figures.*
 
-The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, audit, challenge, and scaling. Its published competency gate includes statistics, research methods, and data protection. Its Office of the Census operates within it under the same safeguards; it is not a separate Independent Body.
+The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, including appointment by lot, protected funding and reserve, information handling, audit, challenge, and scaling. Its Office of the Census operates within it under the same safeguards; it is not a separate Independent Body. In addition:
 
-No governing authority, funder, or other body may direct the office's methods, findings, corrections, or release because of what a result shows. The office publishes its seat map and separates the production and independent checking of its work under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
+- **Competency gate:** the gate covers statistics, survey and census design, research methods, and data protection.
+- **No direction on results:** no governing authority, funder, or other body may direct the office's methods, findings, corrections, or release because of what a result shows.
+- **Separation of production and checking:** the office publishes its seat map and separates the production and independent checking of its work under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement).
 
 <a id="4-public-statistics-and-methods"></a>
 ### 4. Public Statistics and Methods

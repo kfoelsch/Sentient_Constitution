@@ -110,7 +110,7 @@ The Public Consular and Treaty Office is an Independent Body and meets [Chapter 
 
 - **Outside the diplomatic chain of command:** its decision-makers and consular officers sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the national executive and its foreign ministry. Where consular desks share physical embassy premises abroad for safety or cost, their consular case files, credential issuance, and case decisions remain strictly under this office's authority and data-custody controls.
 - **No executive override:** neither the national executive nor any ambassador may instruct the office to withhold a credential, delay consular assistance, or omit a treaty or conflict record from the register.
-- **Competencies:** its competency gate covers consular law, international agreements, privacy and exposure-risk protection, and neutral record custody.
+- **Competency gate:** its competency gate covers consular law, international agreements, privacy and exposure-risk protection, and neutral record custody.
 
 <a id="4-consular-protection-and-travel-credentials"></a>
 ### 4. Consular Protection and Travel Credentials

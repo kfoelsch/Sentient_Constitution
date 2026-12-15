@@ -109,7 +109,7 @@ The Public Infrastructure Office is an Independent Body and meets [Chapter Seven
 
 - **No contractor stakes:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in a construction firm, engineering consultancy, materials supplier, or infrastructure operator bidding on or affected by the office's projects, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **No override of the throttle:** neither an assembly nor an executive may order the office to accelerate new starts during a verified boom, hold back triggered starts during a verified downturn, or divert its reserve to other spending.
-- **Competencies:** its competency gate covers civil and systems engineering, lifecycle asset management, public finance, countercyclical economics, and open procurement integrity.
+- **Competency gate:** its competency gate covers civil and systems engineering, lifecycle asset management, public finance, countercyclical economics, and open procurement integrity.
 
 <a id="4-public-asset-inventory-and-shovel-ready-shelf"></a>
 ### 4. Public Asset Inventory and Shovel-Ready Shelf

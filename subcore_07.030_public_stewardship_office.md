@@ -135,7 +135,7 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
       - **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards);
       - **What it never rewards:** whether advice is welcome; and
       - **No penalty:** a low score is never a cause for removal.
-  - **Competencies:** the gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems, and at least one seat is held by a sentient under the age the adopter sets for its youth seat.
+  - **Competency gate:** the gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems, and at least one seat is held by a sentient under the age the adopter sets for its youth seat.
 - **Money:**
   - **Funding:** the office's running costs come under *Protected funding* in Chapter Seven §3 (*What Makes a Body Independent*), through a published floor that may not be cut in response to the office's advice. The Stewardship Fund is a separate budget under §8 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 

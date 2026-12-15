@@ -105,6 +105,7 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **Lent staff answer to the work:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
 - **No stake:** no member is lent to an institution in which they hold a [material stake](core_00.000_preamble.md#material-stake), or to a matter in which they have a conflict under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.
+- **Competency gate:** the gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
 
 <a id="4-general-reserve-capacity"></a>
 ### 4. General Reserve Capacity

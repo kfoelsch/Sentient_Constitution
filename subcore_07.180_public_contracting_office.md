@@ -108,7 +108,7 @@ The Public Contracting Office is an Independent Body and meets [Chapter Seven §
 
 - **No vendor stakes:** no decision-maker, evaluator, or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in a bidding firm or its affiliates, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **Not funded by bidders:** the office is funded solely on its protected public track, never from bidder filing fees, award commissions, or contractor payments.
-- **Competencies:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
+- **Competency gate:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
 
 <a id="4-open-fair-bidding-and-materiality-tiers"></a>
 ### 4. Open Fair Bidding and Materiality Tiers

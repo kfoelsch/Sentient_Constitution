@@ -120,6 +120,7 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
 
 - **Who sits:**
   - **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The office does not run its own draw: an Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the same published rule.
+  - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
   - **No candidates:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after.
   - **No dual roles:** under *No dual roles* in Chapter Seven §3 *What Makes a Body Independent*, no one may at the same time hold a seat in the office and a seat in any assembly, executive, or forum whose members are elected or drawn by the office.
 - **What it runs on:**

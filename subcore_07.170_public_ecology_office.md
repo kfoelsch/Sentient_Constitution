@@ -109,7 +109,7 @@ The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 Wh
 
 - **No extractive or contractor stakes:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in an extractive industry, major polluter, carbon-offset broker, or ecological contractor bidding on the office's work, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **No override of monitoring or throttle:** neither an assembly nor an executive may alter the office's ecological baseline measurements, divert its reserve in a boom, or delay triggered restoration releases in a downturn.
-- **Competencies:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
+- **Competency gate:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
 
 <a id="4-ecological-monitoring-and-restoration-shelf"></a>
 ### 4. Ecological Monitoring and Restoration Shelf
