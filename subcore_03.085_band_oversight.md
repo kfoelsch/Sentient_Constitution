@@ -647,7 +647,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="materiality-determination-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - labels on paper that change nothing about which duties apply to the system or event at issue, whether governance, oversight, capability requirements, or other duties scaled to stake;
+    - calling something "material" on paper while changing nothing in practice — failing to trigger the real governance, oversight, capability, or other risk-scaled duties that follow;
     - determinations that leave out a kind of material effect, such as prospective harm from an event, or whether the event matters to a sentient's [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing); or
     - determinations without a justified conclusion.
   - **Secondary failure:** calling effects immaterial that are material taken together, by:
