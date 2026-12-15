@@ -159,11 +159,9 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 <strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
-*Dalam bahasa sederhana: §4 mewajibkan peta jejak; bagian ini mewajibkan sistem membuka diri secukupnya agar pihak yang berwenang atau terdampak dapat memeriksa peta itu dalam praktik, bukan hanya dalam teori. Arsitektur opak, dependensi eksternal, dan komponen kotak hitam bukan alasan pengecualian.*
+*Dalam bahasa sederhana: §4 mewajibkan peta ketertelusuran. Bagian ini mewajibkan sistem membuka diri secukupnya agar pihak berwenang atau terdampak dapat memeriksanya dalam praktik, bukan hanya dalam teori. Titik awalnya adalah klaim Piagam Sistem atau Piagam Institusi, tetapi piagam yang sempit tidak mengurangi hal yang harus dapat diperiksa. Arsitektur opak, dependensi eksternal, dan komponen kotak hitam tidak dikecualikan.*
 
-§4 mewajibkan peta jejak; bagian ini mewajibkan sistem membuka diri secukupnya agar peta itu dapat diperiksa dalam praktik.
-
-
+§4 mewajibkan peta ketertelusuran; bagian ini mewajibkan sistem membuka diri secukupnya agar peta itu dapat diperiksa dalam praktik.
 
 **Berangkat dari Piagam Sistem atau Piagam Institusi.** Kewajiban keteramatan sistem berangkat dari klaim publiknya, tetapi tidak dibatasi oleh klaim itu:
 - **Piagam Sistem:** akses harus menjangkau setiap kegiatan dalam cakupan dan setiap ketergantungan material yang dinyatakan, serta Catatan Jenis Data Sistem yang dirujuk ([Bab Lima §5.1](../../../../core_05.000_charters.md#51-what-a-system-charter-states), butir 3, 5, 13).

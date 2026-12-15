@@ -8,3 +8,5 @@
 - 橡皮图章式审查、虚假审议，或被用来顶替所要求的负担或裁决的纸面记录分类
 - 形式上的更名、重组或实体重分类，卸下义务却未在实践中转移责任
 - 图方便的分类选择，抹去定义所要求的区分
+
+正式结构变化具有实质影响时，适用 [Chapter Two §19.6](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).

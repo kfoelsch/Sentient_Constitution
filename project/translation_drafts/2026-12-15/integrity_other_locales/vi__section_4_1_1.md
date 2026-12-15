@@ -8,3 +8,5 @@
 - rà soát đóng dấu suông, thảo luận giả, hoặc phân loại trên hồ sơ giấy dùng thay gánh đòi hoặc xét xử
 - đổi tên hình thức, tái cấu trúc, hoặc xếp lại thực thể làm rơi nghĩa vụ mà không chuyển trách nhiệm trong thực tế
 - lựa chọn phân loại tiện xóa các phân biệt định nghĩa đòi
+
+Khi thay đổi cấu trúc hình thức là đáng kể, áp dụng [Chapter Two §19.6](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).

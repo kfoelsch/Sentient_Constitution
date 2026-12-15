@@ -8,3 +8,5 @@ Bu, **Sahte ölçüler ve evrak**ın odaklı bir biçimidir. Sistemler, tanımı
 - gereken yük ya da hükme bağlamanın yerine kullanılan lastik damga incelemesi, göstermelik müzakere ya da kâğıt-kayıt sınıflaması
 - ödevleri pratikte sorumluluğu devretmeden düşüren biçimsel yeniden adlandırma, yeniden yapılandırma ya da varlık yeniden sınıflaması
 - tanımın istediği ayrımları silen elverişli taksonomi seçimleri
+
+Biçimsel yapı değişikliği önemliyse uygulayın [Chapter Two §19.6](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).

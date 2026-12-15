@@ -79,3 +79,11 @@ that an active certification does not lift the burden in all six drafts.
 English Trace annotations. The structural check covers seven section headings
 and local file/fragment targets in all six assemblies. It does not establish
 semantic accuracy or fluent review.
+
+## Charter introduction pass
+
+The six §5 introductions now include the charter starting point, the limit
+on narrowing by drafting, and the absence of an exemption for opacity,
+external dependencies or black boxes. The Korean §7 failure condition
+now distinguishes the system from a required definition or its parts.
+These drafts remain unreviewed, and Trace annotations need localization.

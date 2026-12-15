@@ -143,6 +143,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="5-observability-of-traceability-requirement"></a>
 #### §5 추적 가능성 요건의 관찰 가능성
 
+*쉽게 말해 §4는 추적 지도를 요구한다. 이 절은 권한 있는 당사자나 영향을 받는 당사자가 이론상으로만 아니라 실제로 지도를 확인할 수 있도록 시스템이 충분히 드러날 것을 요구한다. 헌장의 주장으로 시작하지만 좁게 작성된 헌장은 확인 범위를 줄이지 못한다. 불투명한 구조, 외부 의존성, 블랙박스는 면제되지 않는다.*
+
+§4는 추적 지도를 요구하고 이 절은 그 지도를 실제로 확인할 수 있도록 시스템이 충분히 드러날 것을 요구한다.
+
 **시스템 헌장 또는 기관 헌장에서 출발한다.** 시스템에 요구되는 관측 가능성은 공개적으로 주장한 범위에서 출발하지만 그 범위에 한정되지 않는다.
 - **시스템 헌장:** 접근은 헌장이 명시한 범위 내 모든 활동과 중대한 의존 관계, 그리고 헌장이 가리키는 시스템 데이터 유형 기록에 도달해야 한다([제5장 §5.1](../../../../core_05.000_charters.md#51-what-a-system-charter-states)의 항목 3, 5, 13).
 - **기관 헌장:** 기관 자체가 명시한 항목과 기관 헌장이 포함하는 모든 시스템 헌장에 접근할 수 있어야 한다([제5장 §5.3](../../../../core_05.000_charters.md#53-what-an-institutional-charter-adds)).
@@ -264,7 +268,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
     - 새로운 증거가 나오면 결론을 수정할 수 있음.
 
 **다음과 같은 경우 §3의 입증 책임은 충족되지 않는다:**
-- 시스템 또는 그 일부가 [Subcore 3-A §4.1 핵심 무결성 조건](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)에 따른 정의를 충족하지 못하거나 [Subcore 3-B §4 — 관찰 가능한 시스템 행동에서 비롯되는 비준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)에 따라 비준수인 경우. 이에 의존하는 이 장의 모든 준수 주장도 실패한다.
+- 시스템이 요구되는 정의 또는 그 일부를 [Subcore 3-A §4.1 핵심 무결성 조건](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)에 따른 정의를 충족하지 못하거나 [Subcore 3-B §4 — 관찰 가능한 시스템 행동에서 비롯되는 비준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)에 따라 비준수인 경우. 이에 의존하는 이 장의 모든 준수 주장도 실패한다.
 - 존재하는 증거나 이 장이 요구하는 증거가 제출되지 않은 경우;
 - 증명이 대리 측정이나 시스템 자체의 말에만 의존하거나, 요구 범위 일부만 다루거나, 편리한 범위를 골라서, 그것이 시스템의 증명으로 제시되었다면 [Subcore 3-B §4](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior)에 따라 비준수가 되는 경우; 또는
 - 증거가 위의 **증거는 다음을 해야 한다** 요건을 충족하기에 충분하지 않은 경우.

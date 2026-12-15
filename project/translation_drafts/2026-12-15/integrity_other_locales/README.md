@@ -46,3 +46,13 @@ Thirteen unreviewed drafts cover the reduction test and four evasion categories.
 ## Section 1 scope
 
 Thirteen unreviewed current-source §1 prose adaptations cover purpose, roles and the verified-input boundary. The detailed scope list, §2 grounding, §3–4 Trace and index, and §4.1 nested categories need localization. Links are rebased; terminology and semantic fidelity need review. Existing historical excerpts remain separate.
+
+## Current-source §2 and §§4.2–4.5
+
+All 13 locales have unreviewed §2 grounding, §4 evaluation rules and current-source
+§§4.2–4.5 operative excerpts. The §4.1.1 final cross-reference now points to
+Chapter Two §19.6. The newer §4.2–4.5 excerpts supersede the historical opening
+paragraphs for drafting purposes, subject to comparison and fluent review.
+The source's plain-language introductions, Trace, heading and link labels,
+exact nested structure and whole-file assembly remain open. The older excerpts
+remain separate for provenance; do not synchronize them as complete files.

@@ -142,6 +142,10 @@ A não invocação ou a aplicação incorreta de qualquer definição do **Capí
 <a id="5-observability-of-traceability-requirement"></a>
 #### §5 Requisito de observabilidade da rastreabilidade
 
+*Em termos simples, a seção 4 exige um mapa de rastreabilidade. Esta seção exige que o sistema exponha o suficiente para que partes autorizadas ou afetadas possam conferi-lo na prática. O ponto de partida é o que a Carta do Sistema ou Institucional afirma, mas uma carta estreita não reduz o que deve ser verificável. Arquitetura opaca, dependências externas e componentes de caixa-preta não são dispensados.*
+
+A seção 4 exige um mapa de rastreabilidade; esta seção exige exposição suficiente do sistema para que o mapa possa ser conferido na prática.
+
 **Partir da Carta do Sistema ou da Carta Institucional.** A observabilidade devida pelo sistema parte do que ele declara publicamente, sem se limitar a isso:
 - **Carta do Sistema:** o acesso deve alcançar toda atividade no escopo, toda dependência material declarada e o Registro de Tipos de Dados do Sistema indicado ([Capítulo Cinco §5.1](../../../../core_05.000_charters.md#51-what-a-system-charter-states), itens 3, 5 e 13).
 - **Carta Institucional:** o acesso deve alcançar os itens declarados pela própria instituição e cada Carta do Sistema que sua Carta Institucional abrange ([Capítulo Cinco §5.3](../../../../core_05.000_charters.md#53-what-an-institutional-charter-adds)).

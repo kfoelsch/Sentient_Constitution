@@ -46,7 +46,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **Peran:** Subcore 3-B berada di antara cara definisi dibangun dan cara kepatuhan dibuktikan.
 
 - Subcore 3-A menetapkan cara setiap definisi dibangun. Subcore ini berangkat dari struktur itu tanpa mengubahnya.
-- Definisi yang diuji diringkas dalam [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) dan dijabarkan lengkap dalam Subcore 3-D hingga 3-O, satu berkas apex untuk setiap tujuan dan kaki dan satu berkas band untuk setiap band, sebagaimana tercantum dalam [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- Definisi yang diuji diringkas dalam [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) dan dijabarkan lengkap dalam Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) hingga 3-O, satu berkas apex untuk setiap tujuan dan kaki dan satu berkas band untuk setiap band, sebagaimana tercantum dalam [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) menetapkan siapa yang harus membuktikan kepatuhan dan bagaimana caranya.
 - Beberapa temuan ketidakpatuhan terverifikasi juga masuk ke standing, catatan bantuan dan kerugian terverifikasi suatu pihak menurut [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Hanya fakta yang lolos gerbang masukan terverifikasi yang masuk. Bagian 5.1 hingga 5.3 menjelaskan penerapannya pada sistem yang sudah bersertifikat, sistem pada sertifikasi pertama, serta makhluk sadar dan institusi.
 
@@ -292,6 +292,38 @@ Jika ketidakpastian menghalangi pembuktian definitif kepatuhan atas komponen def
 
 ### 5. Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*Temuan ketidakpatuhan menyatakan sistem gagal memenuhi definisi. Temuan itu masuk standing hanya sebagai temuan pelanggaran terverifikasi, setelah fakta menunjukkan kerugian, bahaya, atau kegagalan kewajiban dan lolos gerbang masukan terverifikasi. Temuan terhadap pelaku tertentu juga memerlukan kesalahan. Kesalahan jujur dicatat sebagai peristiwa dan diteruskan ke analisis akar penyebab. Catatan pelanggaran, Sumbu Pelanggaran, dan integrasi menjawab apa yang terjadi, seberapa buruk, dan apa yang menyusul. Profil temuan bersifat opsional untuk perutean dan audit.*
+
+Temuan ketidakpatuhan menurut Subcore ini atau definisi Bab Tiga yang digunakan menyatakan sistem atau definisi yang diterapkan gagal. Temuan itu sendiri bukan temuan pelanggaran dan tidak dengan sendirinya masuk standing.
+
+**From non-compliance to a violation finding**
+
+- Pertanyaan 1 — fakta diverifikasi menurut 3-A sampai 3-C dan menunjukkan kerugian, bahaya atau kegagalan kewajiban jenis [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). Setelah lolos [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate), itu temuan pelanggaran terverifikasi. Temuan terhadap pelaku tertentu memerlukan kaitan dan kesalahan terverifikasi berupa pengetahuan, niat, kecerobohan, atau kelalaian menurut [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). Kesalahan jujur tidak membuka catatan pelaku; kerugian dicatat sebagai peristiwa untuk analisis akar penyebab. Jika kondisi institusi atau sistem membuat kesalahan itu mungkin terjadi, catatan dibuka atas institusi atau sistem itu ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). Wewenang pembukaan yang ditunjuk membuka atau memperbarui Catatan Standing pelanggaran menurut [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) dan [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- Pertanyaan 2 — [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) mengukur temuan pada Sumbu Pelanggaran dan menetapkan slot dari dampak terverifikasi.
+- Pertanyaan 3 — [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) mengintegrasikan temuan terukur; pemulihan, koreksi, dan kunci mengikuti [Bab Dua Belas](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+Siapa yang memikul, membuka dan menyimpan catatan bergantung pada subjek penilaian, status sertifikasi, serta Piagam Sistem atau Institusional yang mencakupnya. §§5.1–5.3 menangani kasus tersebut, §5.4 aturan operasional korpus implementasi bersama, §5.5 profil temuan, dan §5.6 peninjauan pelanggaran antikonstitusional.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 Dampak Standing bagi Sistem yang Sudah Bersertifikat
@@ -303,6 +335,9 @@ Sistem yang beroperasi di bawah sertifikasi, sertifikasi bersyarat, atau sertifi
 - Subcore 10-D mengukur temuan pelanggaran, dan Subcore 10-F menerapkan integrasi dan dampaknya.
 - Pembukaan kembali, pencabutan, atau konsekuensi sertifikasi lain tetap di bawah Subcore 8-D dan tidak menggantikan Catatan Standing sistem.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 Dampak Standing pada Sertifikasi Pertama
@@ -313,6 +348,9 @@ Bagian ini berlaku saat sistem masih dalam sertifikasi pertama Subcore 8-B dan b
 - Hasil itu tidak menghentikan masukan standing. Jika Catatan Sertifikasi Sistem menunjukkan temuan pelanggaran terverifikasi, catatan itu memasoknya menurut Subcore 8-F §6.2, dengan ketentuan yang sama seperti §5.1 dan hanya melalui gerbang masukan terverifikasi.
 - Temuan bahwa sistem belum selaras bukan pelanggaran dengan sendirinya.
 - Catatan pelanggaran terhadap operator atau pelaku lain juga memerlukan kesalahan terverifikasi menurut Subcore 10-B §6.3. Kesalahan jujur operator tidak membuka catatan pelanggaran terhadapnya.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -336,6 +374,9 @@ Catatan Standing pelanggaran suatu institusi harus tetap dapat ditelusuri secara
 - jika tidak ada piagam yang mencakup Catatan Standing tersebut, Subcore 10-B §7.8.
 
 Terapkan kasus tersebut menurut Subcore 10-B dan 10-F. Profil temuan membantu perutean dan audit. Profil itu sendiri tidak menetapkan hasil standing, slot, kunci, gerbang, atau pemulihan.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

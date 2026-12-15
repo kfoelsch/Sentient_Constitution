@@ -45,7 +45,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **역할:** Subcore 3-B는 정의를 구성하는 방법과 준수를 입증하는 방법 사이에 위치한다.
 
 - Subcore 3-A는 모든 정의의 구성 방법을 정한다. 이 Subcore는 이를 전제로 하며 변경하지 않는다.
-- 검증 대상 정의는 다음에 요약되어 있고 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore 3-D부터 3-O에 전문이 있다. 각 목적과 다리마다 하나의 apex 파일, 각 밴드마다 하나의 band 파일이 있으며 다음에 열거되어 있다. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- 검증 대상 정의는 다음에 요약되어 있고 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)부터 3-O에 전문이 있다. 각 목적과 다리마다 하나의 apex 파일, 각 밴드마다 하나의 band 파일이 있으며 다음에 열거되어 있다. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)는 누가 어떻게 준수를 입증해야 하는지 정한다.
 - 검증된 비준수 판정 일부는 당사자의 검증된 도움과 피해를 기록하는 standing에도 반영된다. 이는 다음에 따라 관리된다. [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). 검증 입력 관문을 통과한 사실만 들어간다. 5.1절부터 5.3절은 이미 인증된 시스템, 최초 인증 시의 시스템, 감각 주체와 기관에 대해 설명한다.
 
@@ -289,6 +289,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. 미준수 판정, 위반 판정 및 지위
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*비준수 판정은 시스템이 정의를 충족하지 못함을 뜻한다. 사실이 검증되고 손실, 위험 또는 의무 불이행을 보이며 검증 입력 관문을 통과한 경우에만 검증된 위반 판정으로 지위에 들어간다. 특정 행위자에 대한 판정에는 귀책의 검증도 필요하다. 정직한 오류는 사건으로 기록해 근본 원인을 분석한다. 위반 기록, 위반 축, 통합은 각각 사건, 심각도, 후속 조치를 다룬다. 판정 프로필은 경로 지정과 감사를 위한 선택적 표지다.*
+
+이 Subcore 또는 적용된 제3장 정의에 따른 비준수 판정은 시스템이나 적용된 정의가 실패함을 뜻한다. 그 자체로 위반 판정이 아니며 지위에 들어가지 않는다.
+
+**From non-compliance to a violation finding**
+
+- 질문 1에서 3-A~3-C에 따라 사실을 검증하고 [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)의 유형에 해당하는 손실, 위험 또는 의무 불이행을 확인한다. [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) 관문을 통과하면 검증된 위반 판정이다. 특정 행위자는 [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)에 따른 검증된 연계와 귀책인 지식, 의도, 무모함 또는 과실이 필요하다. 정직한 오류는 개인 기록을 열지 않으며 피해를 사건으로 기록해 근본 원인을 분석한다. 기관이나 시스템이 설정한 조건 때문에 오류가 일어나기 쉬웠다면 그 기관이나 시스템에 기록을 연다([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). 지정된 개설 권한자가 [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary)과 [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)에 따라 위반 기록을 열거나 갱신한다.
+- 질문 2에서 [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)는 위반 축으로 판정을 측정하고 검증된 영향에 따라 슬롯을 배정한다.
+- 질문 3에서 [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)는 측정된 판정을 통합하며 구제, 시정, 잠금은 [제12장](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)에 따른다.
+
+위반 기록을 누가 부담하고 열며 보관하는지는 평가 대상, 시스템의 인증 여부, 적용되는 시스템 또는 기관 헌장에 달려 있다. §§5.1~5.3은 해당 사례, §5.4는 공동 구현 코퍼스의 운영 규칙, §5.5는 판정 프로필, §5.6은 반헌법적 위법행위 심사를 다룬다.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 이미 인증된 시스템의 지위 영향
@@ -300,6 +332,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 위반 판정은 10-D에 따라 측정하고 통합과 효과는 10-F에 따라 적용한다.
 - 재개, 철회 등 인증 결과는 8-D에 따르며 시스템의 지위 기록을 대체하지 않는다.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 최초 인증 시 지위 영향
@@ -310,6 +345,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 결과는 지위 입력을 막지 않는다. 시스템 인증 기록에 검증된 위반 판정이 있으면 8-F §6.2에 따라 §5.1과 같은 조건으로 검증 입력 관문을 통해서만 제공한다.
 - 아직 정합하지 않다는 인증 판정만으로는 위반이 아니다.
 - 운영자 등 행위자에 대한 위반 기록에는 10-B §6.3의 검증된 귀책도 필요하다. 정직한 오류로 운영자 위반 기록을 열지 않는다.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -333,6 +371,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 어떤 헌장도 지위 기록에 미치지 않으면 하위헌법 10-B §7.8.
 
 이 경우는 하위헌법 10-B와 10-F에 따라 적용한다. 판정 프로필은 경로 지정과 감사를 돕는다. 그 자체로 지위 결과, 슬롯, 잠금, 관문 또는 구제를 정하지 않는다.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1806
+# Archived doc_architecture move history: moves 1714–1810
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -91,3 +91,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and ninth move (Subcore 7-A §4.2 Withheld political voice plain-English clarification; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the **Withheld political voice** item in [Subcore 7-A §4.2](../subcore_07.010_electoral_office.md#42-entries-not-yet-settled-or-limited) into plain English with explicit **When it pauses** and **When it restores** sub-items (linking Chapter Fourteen and matching Subcore 20-C §8). No change of meaning.
 
 **One thousand eight hundred and sixth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.460 §3 *Emergency Triage Hierarchy*, §4 *Independent Review during Emergency Mode*, §5 *Restoration and Reconciliation* and §7 *Non-Compliant Emergency Patterns* moved verbatim to Subcore 17-C §9 to §12, because adopters cannot relax them. CF-16.460 keeps stubs with pointers, and §6 on post-incident findings stays there. Subcore 17-C §1 and its placement note now name the new sections, and so does the Chapter Seventeen reader guidance. Cites in Chapter Seventeen §5.2, CF-16.425, CF-16.445 and the regression scenarios now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
+
+**One thousand eight hundred and tenth move (Subcore 3-B and 3-C wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Separated procedural and formal reduction examples and the honest-error record rules in Subcore 3-B. Put the requirements for limits on disclosure, audit, or verification on separate lines in Subcore 3-C. The requirements and their scope remain unchanged.

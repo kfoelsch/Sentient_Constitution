@@ -46,7 +46,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **Papel:** O Subcore 3-B situa-se entre a construção das definições e a demonstração da conformidade.
 
 - O Subcore 3-A estabelece como cada definição é construída. Este Subcore parte dessa estrutura sem alterá-la.
-- As definições usadas no teste são resumidas em [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) e apresentadas integralmente nos Subcores 3-D a 3-O, com um arquivo apex por finalidade e perna e um arquivo band por faixa, listados em [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- As definições usadas no teste são resumidas em [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) e apresentadas integralmente nos Subcores [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) a 3-O, com um arquivo apex por finalidade e perna e um arquivo band por faixa, listados em [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) estabelece quem deve provar a conformidade e como.
 - Algumas constatações verificadas de não conformidade também alimentam o standing, registro da ajuda e do dano verificados de uma parte, mantido em [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Somente fatos aprovados na verificação de entrada são incluídos. As seções 5.1 a 5.3 explicam a aplicação a sistemas já certificados, sistemas na primeira certificação, sentientes e instituições.
 
@@ -291,6 +291,38 @@ Quando a incerteza impede a demonstração definitiva de conformidade de compone
 
 ### 5. Constatações de desconformidade, de violação e posição
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*Um achado de não conformidade diz que o sistema não satisfaz uma definição. Só chega ao registro de posição como achado de violação verificado quando os fatos mostram perda, perigo ou falha de dever e passam pelo controle de entradas verificadas. Um achado contra agente específico também exige culpa verificada. O erro honesto é registrado como evento e encaminhado à análise de causa raiz. Registro de violação, Eixo de Violação e integração respondem ao ocorrido, à gravidade e ao que se segue. O perfil é opcional para encaminhamento e auditoria.*
+
+Um achado de não conformidade sob este Subcore ou uma definição invocada do Capítulo Três diz que o sistema ou a definição aplicada falha. Por si só não é um achado de violação nem entra no registro de posição.
+
+**From non-compliance to a violation finding**
+
+- Na Pergunta 1 os fatos são verificados sob 3-A a 3-C e mostram perda, perigo ou falha de dever de tipo indicado em [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). Após o controle de [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate), constituem achado de violação verificado. Um agente específico exige vínculo e culpa verificados, por conhecimento, intenção, imprudência ou negligência, sob [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). Erro honesto não abre registro individual. O dano é registrado como evento e segue para análise de causa raiz. Se condições de uma instituição ou sistema tornaram o erro provável, o registro é aberto para essa instituição ou sistema ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). A autoridade designada abre ou atualiza o registro de violação segundo [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) e [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- A Pergunta 2 é medida por [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) no Eixo de Violação, que atribui o slot pelo impacto verificado.
+- Na Pergunta 3, [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integra o achado medido, e reparação, correção e bloqueios seguem o [Capítulo Doze](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+Quem suporta, abre e guarda o registro depende do sujeito avaliado, da certificação do sistema e da Carta do Sistema ou Institucional aplicável. §§5.1–5.3 tratam dos casos, §5.4 das regras operacionais do corpus conjunto, §5.5 dos perfis e §5.6 da revisão de má conduta anticonstitucional.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 Efeitos na posição de sistemas já certificados
@@ -302,6 +334,9 @@ Esta seção aplica-se ao sistema em operação sob certificação, certificaç�
 - O 10-D mede a constatação de violação e o 10-F aplica sua integração e seus efeitos.
 - Reabertura, retirada e outras consequências de certificação permanecem no 8-D e não substituem os registros de posição do sistema.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 Efeitos na posição na primeira certificação
@@ -312,6 +347,9 @@ Esta seção aplica-se à primeira certificação sob 8-B antes de o sistema ser
 - O resultado não interrompe a entrada de posição. Se os Registros de Certificação de Sistema mostram constatação de violação verificada, fornecem-na sob 8-F §6.2, nos mesmos termos de §5.1 e apenas pelo filtro de entradas verificadas.
 - Uma constatação de que o sistema ainda não está alinhado não é, por si só, violação.
 - Um registro contra o operador ou outro agente também exige culpa verificada sob 10-B §6.3. Um erro honesto do operador não abre registro de violação contra ele.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -335,6 +373,9 @@ Os Registros de Posição de Violação de uma instituição permanecem rastreá
 - se nenhuma Carta alcança o Registro de Posição, o Subcore 10-B §7.8.
 
 Apliquem-se esses casos segundo os Subcores 10-B e 10-F. O perfil do achado auxilia o encaminhamento e a auditoria. Ele próprio não determina resultados de posição, slots, bloqueios, portas ou remédios.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

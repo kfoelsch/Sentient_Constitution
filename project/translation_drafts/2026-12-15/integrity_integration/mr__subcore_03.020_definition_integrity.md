@@ -45,7 +45,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **भूमिका:** Subcore 3-B व्याख्या कशा बांधल्या जातात आणि अनुपालन कसे सिद्ध केले जाते यांच्या दरम्यान आहे.
 
 - Subcore 3-A प्रत्येक व्याख्येची रचना ठरवतो. हा Subcore ती गृहीत धरतो आणि बदलत नाही.
-- तपासल्या जाणाऱ्या व्याख्यांचा सारांश येथे आहे [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) आणि Subcore 3-D ते 3-O मध्ये त्या पूर्ण दिल्या आहेत. प्रत्येक ध्येय व अंगासाठी एक apex फाइल आणि प्रत्येक band साठी एक band फाइल असून त्यांची सूची येथे आहे. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- तपासल्या जाणाऱ्या व्याख्यांचा सारांश येथे आहे [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) आणि Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) ते 3-O मध्ये त्या पूर्ण दिल्या आहेत. प्रत्येक ध्येय व अंगासाठी एक apex फाइल आणि प्रत्येक band साठी एक band फाइल असून त्यांची सूची येथे आहे. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) अनुपालन कोणी आणि कसे सिद्ध करावे हे ठरवतो.
 - काही पडताळलेले अनुपालनभंग निष्कर्ष पक्षाच्या पडताळलेल्या मदतीची व हानीची नोंद ठेवणाऱ्या standing मध्येही जातात. ती पुढील अंतर्गत ठेवली जाते. [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). केवळ पडताळलेल्या माहितीची अट पूर्ण करणारी तथ्येच नोंदवली जातात. कलम 5.1 ते 5.3 आधीच प्रमाणित प्रणाली, प्रथम प्रमाणनातील प्रणाली, संवेदनक्षम व्यक्ती आणि संस्थांसाठी हे स्पष्ट करतात.
 
@@ -291,6 +291,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. अननुपालन निष्कर्ष, उल्लंघन निष्कर्ष आणि स्थिती
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*अनुपालनभंगाचा निष्कर्ष प्रणाली व्याख्या पूर्ण करत नसल्याचे सांगतो. सत्यापित तथ्ये हानी, धोका किंवा कर्तव्यभंग दाखवून सत्यापित-इनपुट द्वारातून गेल्यावरच तो सत्यापित उल्लंघन निष्कर्ष म्हणून स्थिती नोंदीत जातो. विशिष्ट कर्त्याविरुद्ध निष्कर्षासाठी दोषही सत्यापित हवा. प्रामाणिक चूक घटना म्हणून नोंदवून मूळ कारणाचे विश्लेषण केले जाते. उल्लंघन नोंद, उल्लंघन अक्ष आणि एकत्रीकरण अनुक्रमे काय घडले, किती गंभीर होते आणि पुढे काय यांची उत्तरे देतात. निष्कर्ष प्रोफाइल मार्गनिर्देशन व लेखापरीक्षणासाठी ऐच्छिक आहे.*
+
+या Subcore किंवा वापरलेल्या अध्याय तीनच्या व्याख्येनुसार अनुपालनभंगाचा निष्कर्ष प्रणाली किंवा लागू व्याख्या अपयशी ठरल्याचे सांगतो. तो स्वतः उल्लंघन निष्कर्ष नाही आणि आपोआप स्थिती नोंदीत जात नाही.
+
+**From non-compliance to a violation finding**
+
+- प्रश्न 1 मध्ये 3-A ते 3-C नुसार तथ्ये सत्यापित करून [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) मधील प्रकारची हानी, धोका किंवा कर्तव्यभंग दाखवावा. [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) द्वार पार केल्यावर तो सत्यापित उल्लंघन निष्कर्ष होतो. विशिष्ट कर्त्यासाठी [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) नुसार सत्यापित संबंध आणि ज्ञान, हेतू, बेपर्वाई किंवा निष्काळजीपणा हा सत्यापित दोष हवा. प्रामाणिक चुकीसाठी वैयक्तिक नोंद उघडत नाही. हानी घटना म्हणून नोंदवून मूळ कारण तपासावे. संस्था किंवा प्रणालीच्या अटींमुळे चूक संभवनीय झाली असल्यास त्या संस्थेची किंवा प्रणालीची नोंद उघडते ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). नामनिर्दिष्ट अधिकारी [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) आणि [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) नुसार उल्लंघन नोंद उघडतो किंवा अद्ययावत करतो.
+- प्रश्न 2 मध्ये [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) उल्लंघन अक्षावर निष्कर्ष मोजतो आणि सत्यापित परिणामावरून स्लॉट देतो.
+- प्रश्न 3 मध्ये [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) मोजलेला निष्कर्ष एकत्रित करतो. उपाय, दुरुस्ती आणि लॉक [अध्याय बारानुसार](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) होतात.
+
+नोंद कोणाची, कोण उघडतो आणि ठेवतो हे मूल्यांकनाचा विषय, प्रणालीचे प्रमाणन आणि लागू प्रणाली किंवा संस्थात्मक सनद यांवर अवलंबून आहे. §§5.1–5.3 संबंधित प्रकरणे, §5.4 संयुक्त अंमलबजावणीतील नियम, §5.5 प्रोफाइल आणि §5.6 घटनाविरोधी गैरवर्तनाचे पुनरावलोकन हाताळतात.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 आधीच प्रमाणित प्रणालींच्या स्थितीवरील परिणाम
@@ -302,6 +334,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - उल्लंघनाचे मापन 10-D नुसार आणि एकत्रीकरण व परिणाम 10-F नुसार लागू होतात.
 - पुनरारंभ, मागे घेणे व इतर प्रमाणन परिणाम 8-D अंतर्गत राहतात; ते स्थिती नोंदींची जागा घेत नाहीत.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 पहिल्या प्रमाणनातील स्थिती परिणाम
@@ -312,6 +347,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - निकाल स्थिती इनपुट थांबवत नाही. प्रणाली प्रमाणन नोंदींत पडताळलेला उल्लंघन निष्कर्ष असल्यास 8-F §6.2 नुसार, §5.1 च्याच अटींवर आणि पडताळलेल्या इनपुट प्रवेशद्वारातूनच तो दिला जातो.
 - अद्याप संरेखित नसल्याचा निष्कर्ष स्वतः उल्लंघन नाही.
 - चालक किंवा अन्य कर्त्यावरील उल्लंघन नोंदीसाठी 10-B §6.3 नुसार पडताळलेला दोषही आवश्यक आहे. प्रामाणिक चुकीमुळे चालकाची उल्लंघन नोंद उघडत नाही.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -335,6 +373,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - कोणतीही सनद स्थिती नोंदीला लागू नसल्यास उपसंविधान 10-B §7.8.
 
 ही प्रकरणे उपसंविधान 10-B आणि 10-F नुसार लागू करावीत. निष्कर्षाचे प्रोफाइल मार्गनिश्चिती व लेखापरीक्षणास मदत करते. ते स्वतः स्थितीचे परिणाम, स्लॉट, कुलपे, प्रवेशद्वारे किंवा उपाय ठरवत नाही.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

@@ -8,3 +8,5 @@ Esta es una forma acotada de **Medidas y papeleo falsos**. Los sistemas no deben
 - revisión de sello de goma, deliberación simulada o clasificación de registro de papel usadas en lugar de la carga o la adjudicación exigidas
 - renombrar, reestructurar o reclasificar entidades de forma formal de modo que se suelten deberes sin transferir la responsabilidad en la práctica
 - elecciones taxonómicas convenientes que borran distinciones que la definición exige
+
+Cuando el cambio de estructura formal sea material, aplique [Chapter Two §19.6](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).

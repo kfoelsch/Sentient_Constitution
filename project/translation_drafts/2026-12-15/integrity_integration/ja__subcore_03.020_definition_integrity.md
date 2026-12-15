@@ -45,7 +45,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **役割：** Subcore 3-B は定義の構築方法と遵守の立証方法の間に位置する。
 
 - Subcore 3-A は各定義の構築方法を定める。この Subcore はそれを前提とし、変更しない。
-- 検証対象の定義は次に要約され、 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore 3-D から 3-O に全文が置かれている。各目的と脚に一つの apex ファイル、各バンドに一つの band ファイルがあり、次に一覧がある。 [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- 検証対象の定義は次に要約され、 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) から 3-O に全文が置かれている。各目的と脚に一つの apex ファイル、各バンドに一つの band ファイルがあり、次に一覧がある。 [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) は誰がどのように遵守を立証するかを定める。
 - 検証済みの不遵守所見の一部は、当事者の検証済みの助力と害を記録する standing にも反映される。その管理は次による。 [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). 検証済み入力の審査を通過した事実のみが入る。5.1 節から 5.3 節は、認証済みシステム、初回認証時のシステム、感覚主体および機関について説明する。
 
@@ -157,7 +157,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <br>
 
-*実際の行動や結果が適用される定義に違反する場合、十分な機能条件の下で評価して不遵守となる。回避とは適用時に定義を弱めることである。この Subcore は意図、認識、主張された目的にかかわらず回避を不遵守として扱う。Subcore 3-A §4.2 は定義の構築と読解に対応する規則を定める。*構造的または適用上の弱化による不遵守*）に基づく不遵守である。*
+*実際の行動や結果が適用される定義に違反する場合、十分な機能条件の下で評価して不遵守となる。回避とは適用時に定義を弱めることである。この Subcore は意図、認識、主張された目的にかかわらず回避を不遵守として扱う。Subcore 3-A §4.2 は定義の構築と読解に対応する規則を定める。*
 
 本節は、宣言された行動や範囲と実際の影響が食い違う場合、また重要な時間、規模、システム間相互作用、運転条件にまたがる回避を含め、観察可能な行動と結果に基づいてシステムが不遵守となる場合を定める。
 
@@ -287,6 +287,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. 不適合認定、違反認定およびステンディング
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*不遵守の認定はシステムが定義を満たさないことを示す。事実が検証され、損失、危険、義務不履行を示し、検証済み入力の関門を通った場合に限り、検証済み違反認定としてステンディングに入る。特定の行為者への認定には過失等の検証も必要である。誠実な誤りは事象として記録し根本原因を分析する。違反記録、違反軸、統合は出来事、深刻さ、その後の措置を扱う。認定プロファイルは経路指定と監査の任意ラベルである。*
+
+本 Subcore または援用された第3章の定義による不遵守認定は、システムまたは適用された定義が失敗したことを示す。それ自体は違反認定ではなく、単独ではステンディングに入らない。
+
+**From non-compliance to a violation finding**
+
+- 質問1では3-A～3-Cに従って事実を検証し、[10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)の種類の損失、危険、義務不履行を示す。[10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate)の関門を通れば検証済み違反認定となる。特定行為者には[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)により検証済みの結び付きと責任ある過失等（知識、意図、無謀、怠慢）が必要である。誠実な誤りでは個人の記録を開かず、害を事象として記録し根本原因を分析する。機関やシステムの条件が誤りを生じやすくした場合、その機関やシステムに記録を開く（[§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)）。指定された権限者が[10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary)と[§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)に従い違反記録を開くか更新する。
+- 質問2では[10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)が違反軸で認定を測り、検証済み影響に基づきスロットを割り当てる。
+- 質問3では[10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)が測定済み認定を統合し、救済、是正、ロックは[第12章](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)に従う。
+
+違反記録を誰が負い、開き、保管するかは、評価対象、認証済みかどうか、適用されるシステムまたは機関憲章による。§§5.1～5.3は各事例、§5.4は共同実装コーパスの運用規則、§5.5は認定プロファイル、§5.6は反憲法的非行の審査を扱う。
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 認証済みシステムへのステンディング上の影響
@@ -298,6 +330,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 違反認定は10-Dで測定し、その統合と効果は10-Fで適用する。
 - 再開、撤回などの認証上の結果は8-Dに従い、システムのステンディング記録に代わらない。
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 初回認証時の影響
@@ -308,6 +343,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 結果はステンディング入力を止めない。システム認証記録が検証済み違反認定を示す場合、8-F §6.2により、§5.1と同じ条件で検証済み入力ゲートのみを通じて供給する。
 - まだ整合していないという認証上の認定だけでは違反ではない。
 - 運用者などへの違反記録には10-B §6.3の検証済み帰責性も必要であり、誠実な誤りでは運用者の違反記録を開かない。
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -331,6 +369,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - どの憲章も記録に及ばない場合、サブコア10-B §7.8。
 
 これらの場合はサブコア10-Bと10-Fに従って適用する。認定プロファイルは経路指定と監査を助ける。それ自体はステンディングの結果、スロット、ロック、ゲート、救済を決めない。
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

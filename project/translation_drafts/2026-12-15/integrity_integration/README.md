@@ -26,3 +26,12 @@ English pending localization. Added the missing §5.5 Finding Profiles and
 All local file and fragment targets in the six assemblies passed the structural
 check. Sections 2–4.2, linked titles and navigation still need independent
 semantic and fluent review.
+
+## Section 5 routing and source links
+
+The six integrations now include the previously missing §5 plain-language
+explanation, non-compliance/violation distinction, Questions 1–3 routing,
+custody scope and subsection map. The current §5 Trace and source links for
+§§5.1–5.3 are included. §1 now links the apex and band examples. The §5 routing
+uses condensed prose in places; source list structure and Trace labels still
+need reconciliation and fluent review. No published translation changed.

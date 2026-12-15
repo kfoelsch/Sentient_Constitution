@@ -159,11 +159,9 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <strong><span style="color: #2563eb;">定義：</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
-*平易に言えば：§4はトレース・マップを求める。本節は、適切な権限を持つ者または影響を受ける者が理論上だけでなく実際にそのマップを確認できるよう、システムに十分な開示を求める。不透明な構造、外部依存、ブラックボックスの構成要素は免責理由にならない。*
+*平易に言えば、§4は追跡マップを求めます。本節は、権限のある当事者または影響を受ける当事者が理論上だけでなく実際にマップを確認できるよう、システムに十分な開示を求めます。出発点はシステム憲章または機関憲章の主張ですが、狭い憲章によって確認可能であるべき範囲は縮まりません。不透明な構造、外部依存、ブラックボックスは免除されません。*
 
-§4はトレース・マップを求める。本節は、そのマップを実際に確認できるだけの情報をシステムに開示させる。
-
-
+§4は追跡マップを求め、本節はそのマップを実際に確認できるだけの開示を求めます。
 
 **システム憲章または機関憲章を出発点とする。** システムが提供すべき観測可能性は公開された主張を出発点とするが、それに限定されない。
 - **システム憲章:** アクセスは憲章が示す範囲内のすべての活動と重要な依存関係、および参照先のシステムデータ型記録に及ばなければならない（[第5章§5.1](../../../../core_05.000_charters.md#51-what-a-system-charter-states)の項目3、5、13）。

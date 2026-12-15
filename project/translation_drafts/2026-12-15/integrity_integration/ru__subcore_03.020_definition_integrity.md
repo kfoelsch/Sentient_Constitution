@@ -45,7 +45,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 **Роль:** Subcore 3-B связывает построение определений с доказательством соблюдения.
 
 - Subcore 3-A устанавливает устройство каждого определения. Этот Subcore исходит из него и не изменяет его.
-- Проверяемые определения кратко изложены в [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) и полностью приведены в Subcore 3-D–3-O. Для каждой цели и составляющей предусмотрен отдельный файл apex, для каждой полосы — файл band. Они перечислены в [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- Проверяемые определения кратко изложены в [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) и полностью приведены в Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)–3-O. Для каждой цели и составляющей предусмотрен отдельный файл apex, для каждой полосы — файл band. Они перечислены в [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) определяет, кто и как должен доказать соблюдение.
 - Некоторые подтвержденные выводы о несоответствии также учитываются в standing, записи о подтвержденной помощи и вреде со стороны участника, которая ведется по [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). В нее входят только факты, прошедшие проверку входных данных. Разделы 5.1–5.3 объясняют применение к уже сертифицированным системам, системам при первой сертификации, чувствующим субъектам и учреждениям.
 
@@ -291,6 +291,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. Выводы о несоответствии, нарушении и статусе
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*Вывод о несоответствии означает, что система не выполняет определение. Он входит в учет статуса только как проверенный вывод о нарушении, когда факты показывают потерю, опасность или невыполнение обязанности и проходят проверку входных данных. Для вывода о конкретном деятеле нужна также проверенная вина. Честная ошибка записывается как событие и направляется на анализ первопричин. Запись о нарушении, ось нарушения и интеграция отвечают на вопросы о случившемся, тяжести и последствиях. Профиль необязателен и служит маршрутизации и аудиту.*
+
+Вывод о несоответствии по этому Subcore или примененному определению главы Три означает, что система или определение в применении не выполнены. Сам по себе это не вывод о нарушении, и он не входит в учет статуса.
+
+**From non-compliance to a violation finding**
+
+- В Вопросе 1 факты проверяются по 3-A–3-C и показывают потерю, опасность или невыполнение обязанности типа из [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). После проверки по [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) это проверенный вывод о нарушении. Для конкретного деятеля нужны проверенные связь и вина, включая знание, намерение, безрассудство или небрежность по [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). Честная ошибка не открывает индивидуальную запись. Вред записывается как событие и направляется на анализ первопричин. Если условия учреждения или системы сделали ошибку вероятной, запись открывается на учреждение или систему ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). Назначенный орган открывает или обновляет запись о нарушении по [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) и [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- В Вопросе 2 [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) измеряет вывод по оси Нарушения и назначает слот по проверенному воздействию.
+- В Вопросе 3 [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) интегрирует измеренный вывод, а меры, исправление и блокировки следуют [главе Двенадцать](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+Кто несет, открывает и хранит запись, зависит от оцениваемого субъекта, наличия сертификации и охватывающей его системной или институциональной хартии. §§5.1–5.3 охватывают эти случаи, §5.4 — операционные правила совместного корпуса, §5.5 — профили, §5.6 — проверку антиконституционного проступка.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 Последствия для статуса уже сертифицированных систем
@@ -302,6 +334,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - Нарушение измеряется по 10-D, его интеграция и последствия применяются по 10-F.
 - Возобновление, отзыв и другие последствия сертификации остаются в ведении 8-D и не заменяют записи статуса системы.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 Последствия для статуса при первой сертификации
@@ -312,6 +347,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - Результат не прекращает передачу данных статуса. Если записи сертификации системы показывают подтвержденное нарушение, они передают его по 8-F §6.2 на условиях §5.1 и только через проверку подтвержденных входных данных.
 - Само установление того, что система еще не согласована, не является нарушением.
 - Запись против оператора или иного лица требует также подтвержденной вины по 10-B §6.3. Честная ошибка оператора не открывает запись нарушения против него.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -335,6 +373,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - Если ни одна хартия не охватывает запись статуса, применяется субкорпус 10-B §7.8.
 
 Эти случаи применяются по субкорпусам 10-B и 10-F. Профиль вывода помогает маршрутизации и аудиту. Сам по себе он не определяет последствия для статуса, слоты, блокировки, допуски или средства исправления.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

@@ -146,5 +146,19 @@ are proxies and do not measure actual token use.
 All drafts remain unreviewed. Source links and section coverage do not
 establish semantic fidelity or authorize publication.
 
+## Integrity and burden continuation, 2026-12-15
+
+These passes used selective reuse and fresh drafting for changed text. The
+historical changed-line estimates were 48% for integrity and 42% for burden
+traceability. The estimates do not measure actual token use.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) §5 opening and routing, and [other locales](2026-12-15/integrity_other_locales/README.md) §2 grounding, §4 rules and §4.1.1 reference. | Reconcile plain-language text, exact list structure, labels and final assembly. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) §5 introductions and a §7 condition, and [other locales](2026-12-15/burden_other_locales/README.md) §5 access and verification and §7 conditions. | Check full §7 integration, Trace, navigation, terminology and historical provenance. |
+
+All drafts remain unreviewed. Structural link checks cannot establish semantic
+fidelity. Published translations remain unchanged.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

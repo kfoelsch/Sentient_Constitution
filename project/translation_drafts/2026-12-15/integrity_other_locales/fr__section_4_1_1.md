@@ -8,3 +8,5 @@ C’est une forme ciblée de **Mesures et paperasse fictives**. Les systèmes ne
 - un examen tampon, une délibération de façade, ou une classification sur registre de papier utilisée à la place de la charge ou de l’adjudication exigées
 - un renommage formel, une restructuration ou une reclassification d’entité qui fait tomber des devoirs sans transférer la responsabilité en pratique
 - des choix taxonomiques de convenance qui effacent des distinctions qu’exige la définition
+
+Lorsque le changement de structure formelle est matériel, appliquez [Chapter Two §19.6](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).

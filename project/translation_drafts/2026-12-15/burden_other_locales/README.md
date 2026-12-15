@@ -44,3 +44,13 @@ Thirteen unreviewed §6 prose adaptations cover proportionate security limits, i
 ## Structural validation
 
 The current 3-C source was checked at SHA-256 `045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1`. All 13 published-file hashes match the inventory. Local file and fragment targets in the two 3-C draft directories were checked with the repository Markdown parser. Copy-suffixed artifacts were excluded. These checks do not verify meaning or individual historical provenance.
+
+## Current §5 and §7 condition pass
+
+The 13 locales now have separate §5 requirements and §7 current-condition
+drafts. §5 adapts the access and failure conditions to the current Subcore,
+including the practical-verification outcome. §7 adds the current 3-A/3-B,
+§4–§6, collision and uncertainty references and the dependent-claim rule.
+Combine these with the charter drafts and the historical evidence fields.
+The excerpts are unreviewed. Trace and navigation, full integration,
+terminology, and historical provenance still need review.
