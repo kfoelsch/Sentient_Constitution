@@ -1129,7 +1129,7 @@ The burden this duty places on a steward who carries consequential authority is 
   - [§16 Consequential Stewardship](#16-consequential-stewardship-the-steward-role) (*parent — Pillar 1, extended here to sentients and communities not yet inside a formal role*);
   - [§15.1 Distributed Understanding](#151-distributed-understanding) (*Pillar 3 — self-organized work is a source of the community understanding that pillar requires, not only a consumer of it*);
   - [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency), especially
-  - [§7.2.1 Aligned Self-Organization](core_02.000_values_principles.md#721-aligned-self-organization).
+  - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation).
 - Read with:
   - [Assembly](subcore_03.090_band_participation.md#assembly);
   - [System Creation](subcore_03.090_band_participation.md#system-creation);

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1800
+# Archived doc_architecture move history: moves 1714–1801
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -71,3 +71,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.450 checked: 1 cleanup item (a split CS-4.345 §8 cite in §10 is now one named link). The migration candidates were carried out in the previous move. No rule changes.
 
 **One thousand eight hundredth move (Subcore 3-L3 and 3-K3 definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the remaining dependency, System, System Charter, Institutional Charter, and continuity definitions in 3-L3 and the two general incident definitions in 3-K3. Preserved existing source conditions and exclusions. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand eight hundred and first move (Subcore 3 chapter-reference labels; custodian asked to continue; 2026-12-14; uncommitted).** Corrected 14 numeric chapter labels in 3-M, 3-N, 3-O1, and 3-O2 against the chapter registry. Links and source wording remain unchanged. This is a citation cleanup with no change to duties, authority, thresholds, clocks, or scope.

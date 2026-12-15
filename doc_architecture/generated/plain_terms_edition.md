@@ -6,13 +6,13 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **516** of **798** headings carry a gloss (65%).
+Coverage: **515** of **797** headings carry a gloss (65%).
 
 ## Contents
 
 - [PREAMBLE / FOUNDATIONAL REQUIREMENTS](#preamble--foundational-requirements) — `core_00.000_preamble.md` (7/12 glossed)
 - [CHAPTER ONE: CONSTITUTIONAL MAP](#chapter-one-constitutional-map) — `core_01.000_constitutional_map.md` (10/21 glossed)
-- [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](#chapter-02-part-a-purpose-and-the-flourishing-aim) — `core_02.000_values_principles.md` (22/39 glossed)
+- [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](#chapter-02-part-a-purpose-and-the-flourishing-aim) — `core_02.000_values_principles.md` (21/38 glossed)
 - [CHAPTER 02, PART B: THE CONTINUITY AIM](#chapter-02-part-b-the-continuity-aim) — `core_02.010_values_principles_continuity_aim.md` (17/18 glossed)
 - [CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT](#chapter-02-part-c-collision-resolution-and-the-override-limit) — `core_02.020_interaction_interpretation.md` (14/18 glossed)
 - [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](#chapter-02-part-d-constitutional-interpretation) — `core_02.030_constitutional_interpretation.md` (5/12 glossed)
@@ -242,7 +242,7 @@ four adopted corpora (joint structure, systems, institutions, and forum operatio
 
 ## CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM
 
-Source file: [`core_02.000_values_principles.md`](../../core_02.000_values_principles.md) · 22/39 headings glossed
+Source file: [`core_02.000_values_principles.md`](../../core_02.000_values_principles.md) · 21/38 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -447,12 +447,6 @@ freedom is bounded, not disposable. Do not restrict someone's freedom unless you
 you cannot chop assembly, union-style organizing, platform access, or permission-to-operate questions into separate boxes in a way that keeps the paperwork friendly but defeats real collective action. This section does not replace the Rights Floor: **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) still owns assembly, and **Article III-C** (*Labor and Economic Floor*) still owns labor organizing.
 
 [Source](../../core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation)
-
-###### 7.2.1 Aligned Self-Organization
-
-you may start legitimate work without a sponsor, and institutions must give credible work a real procedural path — but that path is not power to govern others, and it is not a final decision on the substance.
-
-[Source](../../core_02.000_values_principles.md#721-aligned-self-organization)
 
 ##### 7.3 Dissent and Peaceful Protest
 

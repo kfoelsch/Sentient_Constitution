@@ -1546,31 +1546,9 @@ If limiting freedom clashes with other constitutional values or rights, first ma
 
 **Scope and limits of this section:**
 
-- **What it does not change:** Chapter Three supplies the cluster's joint-reading mechanics. Section 7.2 applies the [Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) when the full definition cluster applies and adds the [§7.2.1 Aligned Self-Organization](#721-aligned-self-organization) pointer only.
+- **What it does not change:** Chapter Three supplies the cluster's joint-reading mechanics. Section 7.2 applies the [Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) when the full definition cluster applies. The freedom to assemble or form a system includes a real way to start legitimate work without a sponsor; that rule, and its limit that starting work confers no power over others, is [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
 - **Compartments:** Civic-association, labor-organization, platform-access, and authorization framings. Separating them is non-compliant where it preserves formal access while defeating assembly or collective-organization protection.
 - **Whole-system evaluations:** When the full definition cluster applies, the evaluation must check that the related questions have not been split apart in a way that defeats protection for assembly or collective organization. The evaluation must follow [Subcore 8-B §5.3 Assembly, Collective Organization, and Institutional Formation](subcore_08.020_system_alignment_certification_evaluation.md#53-assembly-collective-organization-and-institutional-formation) before claims about classification, governance, or compliance can stand.
-
-##### 7.2.1 Aligned Self-Organization
-<a id="721-aligned-self-organization"></a>
-
-*In plain terms: you may start legitimate work without a sponsor, and institutions must give credible work a real procedural path — but that path is not power to govern others, and it is not a final decision on the substance.*
-
-The freedom to assemble or create a system includes a real way to start work this Constitution treats as legitimate, without waiting for stewards already in charge to sponsor it. [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) is the operative home. This subsection applies that rule at the Freedom / assembly-and-formation layer.
-
-When that work is credible and materially relevant, institutions must give it a real procedural path:
-- receive it
-- preserve it where warranted
-- route it
-- give a reasoned response
-- have it reviewed by someone independent of those whose actions are being examined
-
-That path is not a grant of power. Starting, running, funding, publishing, or submitting the work does not, by itself:
-- give anyone the power to govern others, enforce against them, or coerce them
-- bind sentients who did not agree to a substantive outcome
-- decide standing, liability, entitlement, validity, a mandate, a remedy, a classification, or a rights restriction
-- count as a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) — a binding decision on the substance of the dispute
-
-Being received, routed, or answered is not approval of the authors' conclusions. Any governing or merits effect requires the separate lawful authority, evidence, fair process, review, and remedy this Constitution assigns. The full no-self-appointment rule lives in [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
 
 #### 7.3 Dissent and Peaceful Protest
 
