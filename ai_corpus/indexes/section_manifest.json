@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T01:10:26+00:00",
+  "generated_at": "2026-12-15T01:13:31+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2704,16 +2704,17 @@
       ]
     },
     "subcore_16.020_forum_case_seats_contest_routing.md": {
-      "total_lines": 284,
+      "total_lines": 327,
       "sections": [
-        {"header":"SUBCORE 16-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":284,"anchor":"#subcore-16-b-forum-case-seats-and-contest-routing"},
+        {"header":"SUBCORE 16-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":327,"anchor":"#subcore-16-b-forum-case-seats-and-contest-routing"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":32,"line_end":63,"anchor":null},
         {"header":"3. Intake Table","level":3,"line_start":64,"line_end":86,"anchor":"#3-intake-table"},
         {"header":"4. Seats in a Forum Case","level":3,"line_start":87,"line_end":131,"anchor":"#4-seats-in-a-forum-case"},
         {"header":"5. Certification Contest Paths","level":3,"line_start":132,"line_end":176,"anchor":"#5-certification-contest-paths"},
         {"header":"6. Standing-Record Contests","level":3,"line_start":177,"line_end":227,"anchor":"#6-standing-record-contests"},
-        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":228,"line_end":284,"anchor":"#7-adoption-transition-record-contests"}
+        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":228,"line_end":280,"anchor":"#7-adoption-transition-record-contests"},
+        {"header":"8. Review-Body Assignment and the Constitutional Review Panel","level":3,"line_start":281,"line_end":327,"anchor":"#8-review-body-assignment-and-the-constitutional-review-panel"}
       ]
     },
     "subcore_18.010_taxation.md": {
@@ -3778,9 +3779,9 @@
       ]
     },
     "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md": {
-      "total_lines": 320,
+      "total_lines": 286,
       "sections": [
-        {"header":"CF-16.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":320,"anchor":null},
+        {"header":"CF-16.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":286,"anchor":null},
         {"header":"CF-16.420 §1 Purpose, Role, and Scope","level":2,"line_start":67,"line_end":87,"anchor":null},
         {"header":"CF-16.420 §2 Why Appeal and Secondary Review Exist","level":2,"line_start":88,"line_end":100,"anchor":null},
         {"header":"CF-16.420 §3 Disposition-Effect Categories and Record Labels","level":2,"line_start":101,"line_end":163,"anchor":null},
@@ -3788,13 +3789,13 @@
         {"header":"CF-16.420 §3.2 Scope-Anchored Disposition Effect","level":3,"line_start":138,"line_end":141,"anchor":null},
         {"header":"CF-16.420 §3.3 Published Panel-Rule Disposition Effect","level":3,"line_start":142,"line_end":152,"anchor":null},
         {"header":"CF-16.420 §3.4 Technical Shared-Standard Disposition Effect","level":3,"line_start":153,"line_end":163,"anchor":null},
-        {"header":"CF-16.420 §4 Core Rules","level":2,"line_start":164,"line_end":320,"anchor":null},
+        {"header":"CF-16.420 §4 Core Rules","level":2,"line_start":164,"line_end":286,"anchor":null},
         {"header":"CF-16.420 §4.1 Review-Lane Architecture","level":3,"line_start":184,"line_end":207,"anchor":null},
         {"header":"CF-16.420 §4.2 Emergency, Exhaustion, and Timing Rules","level":3,"line_start":208,"line_end":215,"anchor":null},
         {"header":"CF-16.420 §4.3 Rights-Collision Records","level":3,"line_start":216,"line_end":239,"anchor":null},
         {"header":"CF-16.420 §4.4 Sanctions, Restrictions, and Corrective Measures","level":3,"line_start":240,"line_end":263,"anchor":null},
-        {"header":"CF-16.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":264,"line_end":305,"anchor":null},
-        {"header":"CF-16.420 §4.6 Non-Compliant Patterns","level":3,"line_start":306,"line_end":320,"anchor":null}
+        {"header":"CF-16.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":264,"line_end":271,"anchor":null},
+        {"header":"CF-16.420 §4.6 Non-Compliant Patterns","level":3,"line_start":272,"line_end":286,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md": {
