@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1732
+# Archived doc_architecture move history: moves 1714–1733
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -15,3 +15,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and thirtieth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-14; committed).** The list of who may be named record custodian or substitute holder, and the tests each Standing-Record seat holder must pass, moved verbatim from CI-6.205 §6.3 field 10 to a new Subcore 10-B §7.10 (*Who May Hold a Standing-Record Seat*), because adopters may not change them. The only wording change: "an amendment under field 7" now names CI-6.205 §6.3 field 7. CI-6.205 field 10 keeps a pointer. Chapter Five §6.5, §6.6.1, §6.7.2 and §6.7.3, Subcore 10-B §7.3 and §7.6, and CF-16.415 §9 and §11 now cite Subcore 10-B §7.10 for the tests. No rule changes in substance.
 
 **One thousand seven hundred and thirty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-B pointer as two plain sentences, separating its owner statement from the limit on this Chapter Three entry. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 9 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-third move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** The System Certification Record Trace now separates the canonical record owner from the four supporting read-with references. All links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 8 inline lists remaining in 3-L2.

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T02:03:39+00:00",
+  "generated_at": "2026-12-15T02:07:22+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3848,18 +3848,18 @@
       ]
     },
     "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md": {
-      "total_lines": 284,
+      "total_lines": 287,
       "sections": [
-        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":284,"anchor":null},
-        {"header":"CF-16.435 §1 Purpose, Role, and Scope","level":2,"line_start":81,"line_end":86,"anchor":null},
-        {"header":"CF-16.435 §2 Why Independence Matters","level":2,"line_start":87,"line_end":114,"anchor":null},
-        {"header":"CF-16.435 §3 Basic Rule","level":2,"line_start":115,"line_end":139,"anchor":null},
-        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":140,"line_end":174,"anchor":null},
-        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":175,"line_end":208,"anchor":null},
-        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":209,"line_end":214,"anchor":null},
-        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":215,"line_end":220,"anchor":null},
-        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":221,"line_end":248,"anchor":null},
-        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":249,"line_end":284,"anchor":null}
+        {"header":"CF-16.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":287,"anchor":null},
+        {"header":"CF-16.435 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":90,"anchor":null},
+        {"header":"CF-16.435 §2 Why Independence Matters","level":2,"line_start":91,"line_end":118,"anchor":null},
+        {"header":"CF-16.435 §3 Basic Rule","level":2,"line_start":119,"line_end":143,"anchor":null},
+        {"header":"CF-16.435 §4 Where the Investigative Service Belongs","level":2,"line_start":144,"line_end":178,"anchor":null},
+        {"header":"CF-16.435 §5 What Investigators May Do","level":2,"line_start":179,"line_end":212,"anchor":null},
+        {"header":"CF-16.435 §6 Required Separations","level":2,"line_start":213,"line_end":218,"anchor":null},
+        {"header":"CF-16.435 §7 No Self-Investigation","level":2,"line_start":219,"line_end":224,"anchor":null},
+        {"header":"CF-16.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":225,"line_end":251,"anchor":null},
+        {"header":"CF-16.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":252,"line_end":287,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md": {
