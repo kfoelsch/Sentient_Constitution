@@ -110,4 +110,4 @@ This authority must not be used to:
 
 **Previous file:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md)
 
-**Next file:** [core_18.000_assemblies.md](core_18.000_assemblies.md)
+**Next file:** [subcore_17.020_stage_targets_outer_bounds.md](subcore_17.020_stage_targets_outer_bounds.md)

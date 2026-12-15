@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T02:43:17+00:00",
+  "generated_at": "2026-12-15T02:46:37+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -779,35 +779,35 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1068,
+      "total_lines": 1069,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1068,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":64,"line_end":81,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":82,"line_end":110,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
-        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":111,"line_end":411,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
-        {"header":"3.1 Sentient Forums","level":4,"line_start":159,"line_end":184,"anchor":"#31-sentient-forums"},
-        {"header":"3.2 Technical Forum Domains","level":4,"line_start":185,"line_end":222,"anchor":"#32-technical-forum-domains"},
-        {"header":"3.3 Institutional Forums","level":4,"line_start":223,"line_end":257,"anchor":"#33-institutional-forums"},
-        {"header":"3.4 Environment Forums","level":4,"line_start":258,"line_end":297,"anchor":"#34-environment-forums"},
-        {"header":"3.5 Integrity Forums","level":4,"line_start":298,"line_end":372,"anchor":"#35-integrity-forums"},
-        {"header":"3.6 Constitutional Forums","level":4,"line_start":373,"line_end":395,"anchor":"#36-constitutional-forums"},
-        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":396,"line_end":411,"anchor":"#37-provisional-implementation-operational-law"},
-        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":412,"line_end":712,"anchor":"#4-escalation-and-questions-for-ruling"},
-        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":445,"line_end":462,"anchor":null},
-        {"header":"Family-to-Family Escalation","level":4,"line_start":463,"line_end":486,"anchor":null},
-        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":487,"line_end":493,"anchor":null},
-        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":494,"line_end":511,"anchor":null},
-        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":512,"line_end":524,"anchor":null},
-        {"header":"Interim Protection","level":4,"line_start":525,"line_end":538,"anchor":"#interim-protection"},
-        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":539,"line_end":609,"anchor":null},
-        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":610,"line_end":629,"anchor":null},
-        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":630,"line_end":695,"anchor":null},
-        {"header":"Referral Distinguished from Expansion","level":4,"line_start":696,"line_end":703,"anchor":null},
-        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":704,"line_end":712,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":713,"line_end":1016,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
-        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":892,"line_end":933,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":934,"line_end":1016,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1017,"line_end":1068,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1069,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":65,"line_end":82,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":83,"line_end":111,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
+        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":112,"line_end":412,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
+        {"header":"3.1 Sentient Forums","level":4,"line_start":160,"line_end":185,"anchor":"#31-sentient-forums"},
+        {"header":"3.2 Technical Forum Domains","level":4,"line_start":186,"line_end":223,"anchor":"#32-technical-forum-domains"},
+        {"header":"3.3 Institutional Forums","level":4,"line_start":224,"line_end":258,"anchor":"#33-institutional-forums"},
+        {"header":"3.4 Environment Forums","level":4,"line_start":259,"line_end":298,"anchor":"#34-environment-forums"},
+        {"header":"3.5 Integrity Forums","level":4,"line_start":299,"line_end":373,"anchor":"#35-integrity-forums"},
+        {"header":"3.6 Constitutional Forums","level":4,"line_start":374,"line_end":396,"anchor":"#36-constitutional-forums"},
+        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":397,"line_end":412,"anchor":"#37-provisional-implementation-operational-law"},
+        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":413,"line_end":713,"anchor":"#4-escalation-and-questions-for-ruling"},
+        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":446,"line_end":463,"anchor":null},
+        {"header":"Family-to-Family Escalation","level":4,"line_start":464,"line_end":487,"anchor":null},
+        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":488,"line_end":494,"anchor":null},
+        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":495,"line_end":512,"anchor":null},
+        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":513,"line_end":525,"anchor":null},
+        {"header":"Interim Protection","level":4,"line_start":526,"line_end":539,"anchor":"#interim-protection"},
+        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":540,"line_end":610,"anchor":null},
+        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":611,"line_end":630,"anchor":null},
+        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":631,"line_end":696,"anchor":null},
+        {"header":"Referral Distinguished from Expansion","level":4,"line_start":697,"line_end":704,"anchor":null},
+        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":705,"line_end":713,"anchor":null},
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":714,"line_end":1017,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":893,"line_end":934,"anchor":"#51-emergency-measures-and-continuation-burden"},
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":935,"line_end":1017,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1018,"line_end":1069,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -2751,6 +2751,16 @@
         {"header":"6. Research and Uncertainty-Reduction Authority","level":3,"line_start":87,"line_end":113,"anchor":null}
       ]
     },
+    "subcore_17.020_stage_targets_outer_bounds.md": {
+      "total_lines": 143,
+      "sections": [
+        {"header":"SUBCORE 17-B: STAGE TARGETS AND OUTER BOUNDS","level":1,"line_start":2,"line_end":143,"anchor":"#subcore-17-b-stage-targets-and-outer-bounds"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":16,"line_end":25,"anchor":null},
+        {"header":"2. Why Fixed Clocks Exist","level":3,"line_start":26,"line_end":38,"anchor":null},
+        {"header":"3. Stage Targets and Outer Bounds","level":3,"line_start":39,"line_end":115,"anchor":null},
+        {"header":"4. Restricted-Evidence Timing","level":3,"line_start":116,"line_end":143,"anchor":null}
+      ]
+    },
     "subcore_18.010_taxation.md": {
       "total_lines": 550,
       "sections": [
@@ -3915,9 +3925,9 @@
       ]
     },
     "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md": {
-      "total_lines": 553,
+      "total_lines": 462,
       "sections": [
-        {"header":"CF-16.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":553,"anchor":null},
+        {"header":"CF-16.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":462,"anchor":null},
         {"header":"CF-16.445 §1 Purpose, Role, and Scope","level":2,"line_start":84,"line_end":103,"anchor":null},
         {"header":"CF-16.445 §2 Why Forum Performance and Accessibility Matter","level":2,"line_start":104,"line_end":117,"anchor":null},
         {"header":"CF-16.445 §3 Core Rule","level":2,"line_start":118,"line_end":130,"anchor":null},
@@ -3926,18 +3936,18 @@
         {"header":"CF-16.445 §4.2 Service Lifecycle Traceability","level":3,"line_start":161,"line_end":172,"anchor":null},
         {"header":"CF-16.445 §4.3 Minimum Urgency Categories","level":3,"line_start":173,"line_end":197,"anchor":null},
         {"header":"CF-16.445 §4.4 Cross-Layer Requirements and Escalation","level":3,"line_start":198,"line_end":215,"anchor":null},
-        {"header":"CF-16.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":216,"line_end":357,"anchor":null},
-        {"header":"CF-16.445 §5.1 Stage Targets and Outer Bounds","level":3,"line_start":238,"line_end":317,"anchor":null},
-        {"header":"CF-16.445 §5.2 Publication Timeliness","level":3,"line_start":318,"line_end":334,"anchor":null},
-        {"header":"CF-16.445 §5.3 Restricted-Evidence Timing","level":3,"line_start":335,"line_end":357,"anchor":null},
-        {"header":"CF-16.445 §6 Performance Thresholds and Alerts","level":2,"line_start":358,"line_end":389,"anchor":null},
-        {"header":"CF-16.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":390,"line_end":417,"anchor":null},
-        {"header":"CF-16.445 §8 Forum-Performance Review Cadence","level":2,"line_start":418,"line_end":452,"anchor":null},
-        {"header":"CF-16.445 §8.1 Assurance Scenarios","level":3,"line_start":432,"line_end":452,"anchor":null},
-        {"header":"CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":453,"line_end":492,"anchor":null},
-        {"header":"CF-16.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":493,"line_end":506,"anchor":null},
-        {"header":"CF-16.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":507,"line_end":522,"anchor":null},
-        {"header":"CF-16.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":523,"line_end":553,"anchor":null}
+        {"header":"CF-16.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":216,"line_end":266,"anchor":null},
+        {"header":"Subcore 17-B §3 Stage Targets and Outer Bounds","level":3,"line_start":238,"line_end":243,"anchor":null},
+        {"header":"CF-16.445 §5.2 Publication Timeliness","level":3,"line_start":244,"line_end":260,"anchor":null},
+        {"header":"Subcore 17-B §4 Restricted-Evidence Timing","level":3,"line_start":261,"line_end":266,"anchor":null},
+        {"header":"CF-16.445 §6 Performance Thresholds and Alerts","level":2,"line_start":267,"line_end":298,"anchor":null},
+        {"header":"CF-16.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":299,"line_end":326,"anchor":null},
+        {"header":"CF-16.445 §8 Forum-Performance Review Cadence","level":2,"line_start":327,"line_end":361,"anchor":null},
+        {"header":"CF-16.445 §8.1 Assurance Scenarios","level":3,"line_start":341,"line_end":361,"anchor":null},
+        {"header":"CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":362,"line_end":401,"anchor":null},
+        {"header":"CF-16.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":402,"line_end":415,"anchor":null},
+        {"header":"CF-16.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":416,"line_end":431,"anchor":null},
+        {"header":"CF-16.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":432,"line_end":462,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.450_forum_continuity.md": {

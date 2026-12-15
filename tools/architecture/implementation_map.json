@@ -563,9 +563,9 @@
       "file": "core_04.050_rights_part_f.md",
       "heading": "Article XXX-C: Timely Resolution and Anti-Delay Floor",
       "owners": [
-        "CF-16.445 §5.1"
+        "CF-16.445 §5"
       ],
-      "why": "Numeric tier-default windows and stage tables live in Chapter Sixteen's forum performance file."
+      "why": "The metrics that track the tier windows live in Chapter Sixteen's forum performance file."
     },
     {
       "file": "core_04.060_rights_part_g.md",

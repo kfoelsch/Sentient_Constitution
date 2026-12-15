@@ -399,10 +399,6 @@
       "snippet": "- dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, after a body outside the forum and its family has verified the f"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::77205b660e42",
-      "snippet": "Remedy systems under [Chapter Thirteen §5.2](../core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (*Remedy-System Durability*), *"
-    },
-    {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::92d477faa9a6",
       "snippet": "Forums publish urgency-scaled metrics and stage targets under **CF-16.445 §5** (*Metric Registry and Reporting Taxonomy*). Institutions publish compatible **not"
     },
@@ -463,12 +459,12 @@
       "snippet": "Apply **CJS-3.125 §11** (*distributed and proportional authority terms*), **CJS-3.125 §12** (*burden-of-justification and constraint terms*), and **CJS-3.125 §1"
     },
     {
-      "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::771b1834e5ec",
-      "snippet": "Apply **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) **Representation and participation legitimacy controls** and **CJS-3.12"
+      "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::13e78293ab9c",
+      "snippet": "- [Subcore 17-B §3 Stage Targets and Outer Bounds](../subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), [Chapter Seventeen §5](../"
     },
     {
-      "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::a9b931d61528",
-      "snippet": "- **CF-16.445 §5.1** (*Stage targets and outer bounds*), [Chapter Seventeen §5](../core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resoluti"
+      "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::771b1834e5ec",
+      "snippet": "Apply **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) **Representation and participation legitimacy controls** and **CJS-3.12"
     },
     {
       "key": "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md::ecb99d57d070",
@@ -703,8 +699,8 @@
       "snippet": "Where a multi-member body uses a different deciding-bench balance or materially different hybrid staging, the document must publish substitute capture safeguard"
     },
     {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::84b3c46bab15",
-      "snippet": "- a duty to **open or join** dissolution review or alignment-supervision review within the **intake target** of the matching tier ([CF-16.445 §5.1](../corpus_fo"
+      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::21bf1393f767",
+      "snippet": "- a duty to **open or join** dissolution review or alignment-supervision review within the **intake target** of the matching tier ([Subcore 17-B §3 Stage Target"
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::9c2074eb4ace",
@@ -1967,10 +1963,6 @@
       "snippet": "- It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup Record Custodian under [§9.4 Backup Record Custodian](#94-b"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::5b4213231909",
-      "snippet": "- **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Wi"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::6465e948ca9f",
       "snippet": "**What the Integrity registrar receives:** Results of a financial audit or a resource audit that the review cadence in [Chapter Seventeen §5 Timely Resolution, "
     },
@@ -2021,6 +2013,10 @@
     {
       "key": "subcore_10.020_standing_assessment.md::f1f7902dfe95",
       "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-a"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::f7bb5bcc60eb",
+      "snippet": "- **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Wi"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::6fd8023e12a2",
@@ -2077,6 +2073,10 @@
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::a5cc71a928af",
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignet"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::68b0a8ac70b7",
+      "snippet": "Remedy systems under [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (*Remedy-System Durability*), **CI"
     },
     {
       "key": "subcore_19.020_special_enforcement_procedure.md::1bab9174e81d",

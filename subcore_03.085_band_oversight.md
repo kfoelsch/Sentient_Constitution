@@ -1731,7 +1731,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - **how preservation must be done:**
-      - promptly, meaning within the **intake target** of the matching tier once a matter is open ([CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*));
+      - promptly, meaning within the **intake target** of the matching tier once a matter is open ([Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds));
       - sized to materiality and risk;
       - traceable through custody, and tamper-evident where feasible; and
       - protecting privacy, safety, security, and protected reporting;

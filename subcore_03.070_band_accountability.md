@@ -1048,7 +1048,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - **Out of scope:**
     - disputes about the merits of a matter, which run on the materiality tier of the matter;
     - a breakdown for which a more specific rule sets its own window; or
-    - the figures themselves, which [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage Targets and Outer Bounds*) states —
+    - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution); [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier).
   - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.

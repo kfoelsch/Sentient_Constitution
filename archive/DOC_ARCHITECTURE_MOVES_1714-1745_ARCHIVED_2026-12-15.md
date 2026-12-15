@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1739
+# Archived doc_architecture move history: moves 1714–1745
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -23,3 +23,7 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and thirty-eighth move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the canonical dual-axis contents of the System Classification Record from the Subcore 8-B and 8-F incorporation statement, and clarified the specific record and Chapter Three boundary. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 3 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and thirty-ninth move (Subcore 3-L2 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Data Types Record’s subject matter from its material-audited-information status in the In scope definition. Both existing statements remain unchanged in meaning. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 2 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and forty-fourth move (move-log status correction; 2026-12-14; committed).** Corrected move 1741’s status after its commit, push, and local sync. No corpus text, duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and forty-fifth move (archive-link and history recovery; 2026-12-14; committed).** Restored the missing archived move 1693 from the shared work log and pointed the historical-moves entry to the generated archive through move 1694. This preserves the recorded move history; no corpus duties or meanings changed.

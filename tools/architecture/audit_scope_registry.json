@@ -963,8 +963,8 @@
         "core_05.000_charters.md",
         "core_16.000_forum.md",
         "core_17.000_forum_families_escalation_timeliness_support.md",
-        "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md",
-        "guides/CONCEPTUAL_OVERVIEW.md"
+        "guides/CONCEPTUAL_OVERVIEW.md",
+        "subcore_17.020_stage_targets_outer_bounds.md"
       ],
       "reason": "Lockstep audit: checks registered copies, routers or pointers against their owner; the scope is the registered set."
     },

@@ -115,30 +115,6 @@
       "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), within the one-year ordinary maximum for a rotating s"
     },
     {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::1f24f5b20505",
-      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::40c90d93d8dc",
-      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::754f7e4f1952",
-      "snippet": "Those outer bounds implement [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 d"
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::895a8e06d4f8",
-      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::ad88a551471f",
-      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::b590baa8728b",
-      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
-    },
-    {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::vague::94477bea6beb",
       "snippet": "obtain a lawful forum without unreasonable delay;"
     },
@@ -325,6 +301,30 @@
     {
       "key": "subcore_11.010_recency_competency_clearance.md::duration::cf2c20419d9b",
       "snippet": "After 50 years, a contribution remains in the historical record but supplies no current clearance weight."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::1f24f5b20505",
+      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::40c90d93d8dc",
+      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::754f7e4f1952",
+      "snippet": "Those outer bounds implement [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 d"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::895a8e06d4f8",
+      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::ad88a551471f",
+      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::b590baa8728b",
+      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
     }
   ]
 }
