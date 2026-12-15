@@ -517,6 +517,7 @@ An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter St
 
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.
+- **Beneficial owners and controlling entities:** The real sentients who own or control the Institution above a published materiality threshold, every parent, subsidiary, or affiliate inside its [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), and its key principals, kept current whenever control changes. Shell layers, nominees, or intermediaries never excuse omitting who actually owns or controls the Institution; omitting them is a missing item and, where deliberate, an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
 **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) may require more and sets the formation template, but it may not drop an item above.
 
