@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1751
+# Archived doc_architecture move history: moves 1714–1762
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -33,3 +33,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and fiftieth move (archive-history recovery; 2026-12-14; committed).** Restored the missing archived move 1698 from the shared work log and updated the historical-moves pointer to the regenerated archive through move 1700. This preserves the recorded move history; no corpus duties or meanings changed.
 
 **One thousand seven hundred and fifty-first move (Subcore 3-L2 consistency check; assessment layout cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the System Certification Record assessment contents into four topics: identity and scope, domain evaluations, process review, and outcome and reliance. All original fields and cited requirements remain. No duty, authority, threshold, clock, or scope changed. The focused list review had 44 long lists remaining in 3-L2.
+
+**One thousand seven hundred and sixty-second move (Two-track certification sequence diagrams in Chapters Eight and Nine; custodian decision; 2026-12-14; committed).** At the custodian's direction, rebuilt the Mermaid certification-sequence diagrams in [Chapter Eight §3](../core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) (*System and Operator* vs. *Constitutional Forums and Oversight*) and [Chapter Nine §3](../core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) (*Institution* vs. *Constitutional Forums and Oversight*) as two-track swimlane flowcharts so operator/institutional duties and independent constitutional oversight duties are visually distinct.

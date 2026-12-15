@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T03:34:59+00:00",
+  "generated_at": "2026-12-15T03:37:10+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2766,9 +2766,9 @@
       ]
     },
     "subcore_17.030_forum_continuity.md": {
-      "total_lines": 153,
+      "total_lines": 213,
       "sections": [
-        {"header":"SUBCORE 17-C: FORUM CONTINUITY","level":1,"line_start":2,"line_end":153,"anchor":"#subcore-17-c-forum-continuity"},
+        {"header":"SUBCORE 17-C: FORUM CONTINUITY","level":1,"line_start":2,"line_end":213,"anchor":"#subcore-17-c-forum-continuity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":26,"anchor":null},
         {"header":"2. Why Forum Continuity Needs Floors","level":3,"line_start":27,"line_end":39,"anchor":null},
         {"header":"3. Rights-Floor Continuity Rule","level":3,"line_start":40,"line_end":54,"anchor":null},
@@ -2776,7 +2776,11 @@
         {"header":"5. Continuity Minimum Functions","level":3,"line_start":80,"line_end":93,"anchor":null},
         {"header":"6. Temporary Quorum and Provisional Authority","level":3,"line_start":94,"line_end":109,"anchor":null},
         {"header":"7. Capture-Sensitive Fallback Operation","level":3,"line_start":110,"line_end":121,"anchor":null},
-        {"header":"8. Family-Capture Fallback Operation","level":3,"line_start":122,"line_end":153,"anchor":null}
+        {"header":"8. Family-Capture Fallback Operation","level":3,"line_start":122,"line_end":148,"anchor":null},
+        {"header":"9. Emergency Triage Hierarchy","level":3,"line_start":149,"line_end":163,"anchor":null},
+        {"header":"10. Independent Review during Emergency Mode","level":3,"line_start":164,"line_end":179,"anchor":null},
+        {"header":"11. Restoration and Reconciliation","level":3,"line_start":180,"line_end":193,"anchor":null},
+        {"header":"12. Non-Compliant Emergency Patterns","level":3,"line_start":194,"line_end":213,"anchor":null}
       ]
     },
     "subcore_18.010_taxation.md": {
@@ -3997,16 +4001,16 @@
       ]
     },
     "corpus_forum/cf_16.460_emergency_adjudication.md": {
-      "total_lines": 163,
+      "total_lines": 131,
       "sections": [
-        {"header":"CF-16.460: Emergency Adjudication","level":1,"line_start":1,"line_end":163,"anchor":null},
+        {"header":"CF-16.460: Emergency Adjudication","level":1,"line_start":1,"line_end":131,"anchor":null},
         {"header":"CF-16.460 §1 Purpose, Role, and Scope","level":2,"line_start":65,"line_end":76,"anchor":null},
         {"header":"CF-16.460 §2 Why Emergency Adjudication Exists","level":2,"line_start":77,"line_end":89,"anchor":null},
-        {"header":"CF-16.460 §3 Emergency Triage Hierarchy","level":2,"line_start":90,"line_end":103,"anchor":null},
-        {"header":"CF-16.460 §4 Independent Review during Emergency Mode","level":2,"line_start":104,"line_end":118,"anchor":null},
-        {"header":"CF-16.460 §5 Restoration and Reconciliation","level":2,"line_start":119,"line_end":131,"anchor":null},
-        {"header":"CF-16.460 §6 Post-Incident Review","level":2,"line_start":132,"line_end":144,"anchor":null},
-        {"header":"CF-16.460 §7 Non-Compliant Emergency Patterns","level":2,"line_start":145,"line_end":163,"anchor":null}
+        {"header":"CF-16.460 §3 Emergency Triage Hierarchy","level":2,"line_start":90,"line_end":95,"anchor":null},
+        {"header":"CF-16.460 §4 Independent Review during Emergency Mode","level":2,"line_start":96,"line_end":101,"anchor":null},
+        {"header":"CF-16.460 §5 Restoration and Reconciliation","level":2,"line_start":102,"line_end":107,"anchor":null},
+        {"header":"CF-16.460 §6 Post-Incident Review","level":2,"line_start":108,"line_end":120,"anchor":null},
+        {"header":"CF-16.460 §7 Non-Compliant Emergency Patterns","level":2,"line_start":121,"line_end":131,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md": {

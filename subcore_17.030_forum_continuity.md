@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), and its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), and its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*).
 >
 > **Upstream:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Read with:** [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
@@ -18,9 +18,9 @@
 
 *In plain terms: when a forum is degraded or in an emergency, some things must keep working. This file says what may never be lost, when a continuity mode may start, and the minimum functions that must survive.*
 
-**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, and the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured.
+**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured, triage while capacity is short, independent review and reauthorization while emergency mode runs, restoration when it ends, and the emergency patterns presumed non-compliant.
 
-**Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-16.455** (*Fallback operation*).
+**Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-16.455** (*Fallback operation*). Post-incident findings stay in **CF-16.460** (*Emergency adjudication*).
 
 **Out of scope:** This file does not govern emergency measures against a party, which stay under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
 
@@ -145,6 +145,66 @@ During family-capture continuity, the displaced family must not control record c
 The restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)) keeps answering during family-capture continuity. The displaced family does not appoint, staff, fund, or instruct it, and takes no part in settling its budget. The body that the continuity record names for activation oversight also names who keeps the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) until restoration. The other families carry the displaced family's share under the published formula until restoration. If the authority cannot act, the silence rule in **CF-16.415 §10** (*Restricted Information Authority*) applies.
 
 Restoration from family-capture continuity requires independent findings that the triggering capture or compromise has cleared, that pending records have been reconciled, that materially rights-affecting emergency orders have a review path, and that hardening measures are in place for the failure mode that caused activation. Restoration does not validate prior compromised actions by default; actions taken before or during activation remain subject to ordinary review, correction, reopening, or remediation where lawful standards require it.
+
+### 9. Emergency Triage Hierarchy
+
+
+*In plain terms: when capacity is insufficient, forums must prioritize imminent serious harm, evidence that may be lost, time-sensitive review of coercive measures, blocked adjudication, and matters where delay could extinguish remedy.*
+
+Where capacity is insufficient for normal operations, forums must prioritize:
+
+- matters involving imminent loss of life or irreversible harm;
+- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) needs likely to become impossible if delayed;
+- detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+- inability-to-form and anti-self-judging cases that block lawful merits adjudication;
+- matters where delay would predictably extinguish practical remedy.
+
+The triage rule must be published in plain language accessible to everyday sentients.
+
+### 10. Independent Review during Emergency Mode
+
+
+*In plain terms: Emergency powers are rechecked on a schedule while still in force — is the trigger still real, is the simplification still proportionate, is temporary authority hardening into permanent control?*
+
+Continuity activation must be subject to independent review on a documented cadence.
+
+That review must assess:
+
+- whether the trigger still exists;
+- whether emergency simplifications remain necessary and proportionate;
+- whether continuity powers are drifting into durable concentration;
+- whether Rights-Floor, challenge, and publication duties are being preserved enough to remain lawful.
+
+Continuation beyond the published window requires reasoned reauthorization.
+
+### 11. Restoration and Reconciliation
+
+
+*In plain terms: Once the trigger passes, ordinary rules resume, emergency orders that affected rights get reviewed, and delayed records are published or reconstructed.*
+
+When the triggering condition subsides, the system must enter a restoration mode that includes:
+
+- return to ordinary panel-formation and routing rules;
+- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under *Emergency panels* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession);
+- publication or reconstruction of delayed records;
+- correction of continuity-period docket inaccuracies;
+- remediation for continuity failures that materially harmed parties;
+- assessment of whether fallback actions exceeded lawful scope.
+
+### 12. Non-Compliant Emergency Patterns
+
+
+*In plain terms: The recognizable abuses — emergency mode extended indefinitely without reauthorization, emergency quorum used to concentrate lasting control, and loss of docket identity or evidence custody.*
+
+The following are presumptively non-compliant unless clearly justified and corrected:
+
+- indefinite emergency forum mode without reauthorization;
+- emergency quorum use that concentrates durable control;
+- loss of docket identity or chain of custody under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+- emergency orders with no later review path;
+- continuity activation used to bypass recusal, anti-self-judging, or publication obligations;
+- family-capture restoration controlled by the displaced or compromised family;
+- restoration without retrospective review of materially impactful emergency decisions.
 
 ---
 
