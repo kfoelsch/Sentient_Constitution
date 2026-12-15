@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), and its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*).
 >
 > **Upstream:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Read with:** [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
@@ -18,9 +18,9 @@
 
 *In plain terms: when a forum is degraded or in an emergency, some things must keep working. This file says what may never be lost, when a continuity mode may start, and the minimum functions that must survive.*
 
-**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, and the functions that must survive every degraded or emergency mode.
+**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, and the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured.
 
-**Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*).
+**Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-16.455** (*Fallback operation*).
 
 **Out of scope:** This file does not govern emergency measures against a party, which stay under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
 
@@ -90,6 +90,61 @@ In any degraded or emergency mode, the system must preserve at minimum:
 - record preservation and chain of custody under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
 - a way to challenge emergency orders;
 - a path to restore ordinary forum review when feasible.
+
+### 6. Temporary Quorum and Provisional Authority
+
+
+*In plain terms: A smaller panel may sit temporarily only if the rule was written in advance, independence is preserved as far as possible, and a fuller panel starts reviewing rights-affecting decisions inside the prompt-review window.*
+
+Adopting systems may define temporary reduced-size or provisional panels only if:
+
+- the temporary quorum rule is predeclared;
+- competence and independence are still preserved as far as feasible;
+- the measure is limited in duration and scope;
+- rights-affecting emergency decisions remain subject to review, begun inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), by a fuller lawful panel or backup forum.
+
+Temporary quorum rules must not be used to concentrate durable control or to bypass anti-capture constraints.
+
+An emergency panel formed when no backup in a matter's escalation chain has capacity sits under these rules and gives only preliminary rulings, capped at the emergency's urgency tier, as *Emergency panels* in [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) provides. The predeclared temporary quorum is its minimum size, and a larger panel is preferred.
+
+### 7. Capture-Sensitive Fallback Operation
+
+
+*In plain terms: Where the emergency includes suspected capture or concealment, fallback must not leave control inside the suspected chain.*
+
+If the emergency condition includes credible capture, concealment, or compromise within the ordinary forum chain, continuity operation must:
+
+- avoid leaving sole control in the compromised chain;
+- use backup-forum and contest-integrity mechanisms where feasible;
+- preserve independent record review;
+- require later restoration review by a body not materially implicated in the compromise.
+
+### 8. Family-Capture Fallback Operation
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Read with: **CF-16.425 §5.8** (*Family-Level Capture Activation*).
+</details>
+
+<br>
+
+*In plain terms: The severe case: a whole family loses control of intake, panels, or publication. The Forum Case Record must state which family, on what basis, and what replaced it.*
+
+Family-capture continuity applies when **CF-16.425 §5.8** (*Family-Level Capture Activation*) activation displaces a forum family as a whole or materially limits its ordinary control over intake, panel formation, merits adjudication, questions for ruling, appeal, publication, record custody, emergency relief, or restoration. The continuity record must state:
+
+- the affected forum family and functions;
+- the backup family, external reviewer, or Constitutional certification path responsible for activation oversight;
+- which urgent matters remain available for intake and emergency relief;
+- how evidence, filings, timestamps, panel-formation records, recusal records, publication records, and emergency orders are preserved outside the compromised chain;
+- what ordinary matters are frozen, transferred, narrowed to emergency handling, or held for restoration review;
+- when activation status will be reviewed and what evidence is needed for restoration.
+
+During family-capture continuity, the displaced family must not control record custody, emergency prioritization, public communications about the activation, or restoration findings. It may provide administrative assistance under safeguards set by the independent activation authority; that assistance must be logged and reviewable. Restricted-evidence handling must preserve contestability as far as lawful and feasible, and must not become a route for the compromised chain to hide the basis for activation or restoration.
+
+The restricted information authority (**CF-16.415 §10** (*Restricted Information Authority*)) keeps answering during family-capture continuity. The displaced family does not appoint, staff, fund, or instruct it, and takes no part in settling its budget. The body that the continuity record names for activation oversight also names who keeps the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) until restoration. The other families carry the displaced family's share under the published formula until restoration. If the authority cannot act, the silence rule in **CF-16.415 §10** (*Restricted Information Authority*) applies.
+
+Restoration from family-capture continuity requires independent findings that the triggering capture or compromise has cleared, that pending records have been reconciled, that materially rights-affecting emergency orders have a review path, and that hardening measures are in place for the failure mode that caused activation. Restoration does not validate prior compromised actions by default; actions taken before or during activation remain subject to ordinary review, correction, reopening, or remediation where lawful standards require it.
 
 ---
 
