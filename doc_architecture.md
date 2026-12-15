@@ -1755,4 +1755,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and eighty-fifth move (Subcore 7-R §4 plain-English callout rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the *In plain terms* callout in [Subcore 7-R §4](subcore_07.180_public_contracting_office.md#4-open-fair-bidding-and-materiality-tiers) into shorter, everyday English covering big contracts, small everyday purchases, and pre-vetted emergency backup contractors. No change of meaning.
 
+**One thousand seven hundred and eighty-sixth move (Subcore 3-O2 status and agency definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the sentience, stakeholder-choice, agency, and developing-sentient entries. Corrected Chapter Sixteen and Chapter Twenty numeric references and refreshed the Chapter Three worked examples from their canonical homes. No duty, authority, threshold, clock, or scope changed.
+
+
 **Next file:** [README.md](README.md)

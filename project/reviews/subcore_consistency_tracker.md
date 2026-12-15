@@ -175,3 +175,7 @@ Move 1783 applies the definition template to the remaining likeness, stewardship
 ### 3-O1 consistency pass (2026-12-14)
 
 Move 1784 applies the definition template to the participation entries and corrects the LEQU scale references to Subcore 10-D §8. The existing exclusions, data classifications, and boundary notes remain. Long-list and plain-wording advisories remain for review. Custodian confirmation is pending.
+
+### 3-O2 consistency pass (2026-12-14)
+
+Move 1786 applies the definition template to the status, stakeholder-choice, and agency entries, corrects chapter-number references, and refreshes the Chapter Three worked examples. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
