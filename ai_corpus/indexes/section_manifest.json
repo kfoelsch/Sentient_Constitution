@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T02:46:37+00:00",
+  "generated_at": "2026-12-15T02:48:45+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3925,29 +3925,29 @@
       ]
     },
     "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md": {
-      "total_lines": 462,
+      "total_lines": 456,
       "sections": [
-        {"header":"CF-16.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":462,"anchor":null},
-        {"header":"CF-16.445 §1 Purpose, Role, and Scope","level":2,"line_start":84,"line_end":103,"anchor":null},
-        {"header":"CF-16.445 §2 Why Forum Performance and Accessibility Matter","level":2,"line_start":104,"line_end":117,"anchor":null},
-        {"header":"CF-16.445 §3 Core Rule","level":2,"line_start":118,"line_end":130,"anchor":null},
-        {"header":"CF-16.445 §4 Urgency-Scaled Service Requirements (Notice through Remediation Closure)","level":2,"line_start":131,"line_end":215,"anchor":null},
-        {"header":"CF-16.445 §4.1 Purpose and Owner Boundary","level":3,"line_start":146,"line_end":160,"anchor":null},
-        {"header":"CF-16.445 §4.2 Service Lifecycle Traceability","level":3,"line_start":161,"line_end":172,"anchor":null},
-        {"header":"CF-16.445 §4.3 Minimum Urgency Categories","level":3,"line_start":173,"line_end":197,"anchor":null},
-        {"header":"CF-16.445 §4.4 Cross-Layer Requirements and Escalation","level":3,"line_start":198,"line_end":215,"anchor":null},
-        {"header":"CF-16.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":216,"line_end":266,"anchor":null},
-        {"header":"Subcore 17-B §3 Stage Targets and Outer Bounds","level":3,"line_start":238,"line_end":243,"anchor":null},
-        {"header":"CF-16.445 §5.2 Publication Timeliness","level":3,"line_start":244,"line_end":260,"anchor":null},
-        {"header":"Subcore 17-B §4 Restricted-Evidence Timing","level":3,"line_start":261,"line_end":266,"anchor":null},
-        {"header":"CF-16.445 §6 Performance Thresholds and Alerts","level":2,"line_start":267,"line_end":298,"anchor":null},
-        {"header":"CF-16.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":299,"line_end":326,"anchor":null},
-        {"header":"CF-16.445 §8 Forum-Performance Review Cadence","level":2,"line_start":327,"line_end":361,"anchor":null},
-        {"header":"CF-16.445 §8.1 Assurance Scenarios","level":3,"line_start":341,"line_end":361,"anchor":null},
-        {"header":"CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":362,"line_end":401,"anchor":null},
-        {"header":"CF-16.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":402,"line_end":415,"anchor":null},
-        {"header":"CF-16.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":416,"line_end":431,"anchor":null},
-        {"header":"CF-16.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":432,"line_end":462,"anchor":null}
+        {"header":"CF-16.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":456,"anchor":null},
+        {"header":"CF-16.445 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":104,"anchor":null},
+        {"header":"CF-16.445 §2 Why Forum Performance and Accessibility Matter","level":2,"line_start":105,"line_end":118,"anchor":null},
+        {"header":"CF-16.445 §3 Core Rule","level":2,"line_start":119,"line_end":131,"anchor":null},
+        {"header":"CF-16.445 §4 Urgency-Scaled Service Requirements (Notice through Remediation Closure)","level":2,"line_start":132,"line_end":209,"anchor":null},
+        {"header":"CF-16.445 §4.1 Purpose and Owner Boundary","level":3,"line_start":147,"line_end":154,"anchor":null},
+        {"header":"CF-16.445 §4.2 Service Lifecycle Traceability","level":3,"line_start":155,"line_end":166,"anchor":null},
+        {"header":"CF-16.445 §4.3 Minimum Urgency Categories","level":3,"line_start":167,"line_end":191,"anchor":null},
+        {"header":"CF-16.445 §4.4 Cross-Layer Requirements and Escalation","level":3,"line_start":192,"line_end":209,"anchor":null},
+        {"header":"CF-16.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":210,"line_end":260,"anchor":null},
+        {"header":"CF-16.445 §5.1 Stage Targets and Outer Bounds","level":3,"line_start":232,"line_end":237,"anchor":null},
+        {"header":"CF-16.445 §5.2 Publication Timeliness","level":3,"line_start":238,"line_end":254,"anchor":null},
+        {"header":"CF-16.445 §5.3 Restricted-Evidence Timing","level":3,"line_start":255,"line_end":260,"anchor":null},
+        {"header":"CF-16.445 §6 Performance Thresholds and Alerts","level":2,"line_start":261,"line_end":292,"anchor":null},
+        {"header":"CF-16.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":293,"line_end":320,"anchor":null},
+        {"header":"CF-16.445 §8 Forum-Performance Review Cadence","level":2,"line_start":321,"line_end":355,"anchor":null},
+        {"header":"CF-16.445 §8.1 Assurance Scenarios","level":3,"line_start":335,"line_end":355,"anchor":null},
+        {"header":"CF-16.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":356,"line_end":395,"anchor":null},
+        {"header":"CF-16.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":396,"line_end":409,"anchor":null},
+        {"header":"CF-16.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":410,"line_end":425,"anchor":null},
+        {"header":"CF-16.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":426,"line_end":456,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.450_forum_continuity.md": {
