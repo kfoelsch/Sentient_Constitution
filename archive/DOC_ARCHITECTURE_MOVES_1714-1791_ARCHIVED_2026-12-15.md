@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1790
+# Archived doc_architecture move history: moves 1714–1791
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -49,3 +49,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and eighty-eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.440 checked: 2 cleanup items (two bare file names in §10 and §13 are now named links to Chapter Sixteen §4 and Chapter Four). The migration candidates were carried out in the previous move. No rule changes.
 
 **One thousand seven hundred and ninetieth move (Subcore 3-K1 accountability definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the accountability definitions. Corrected numeric chapter references against the chapter registry and the Article IX-C publication citation. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and ninety-first move (Subcore 3-K2 governance and authority definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to governance, authority-seat, and market-structure definitions. Corrected chapter-number references against the registry. No duty, authority, threshold, clock, or scope changed.

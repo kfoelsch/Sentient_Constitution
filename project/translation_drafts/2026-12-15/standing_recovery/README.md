@@ -15,3 +15,13 @@ current home of standing measurement. [Section routes](standing_sections.jsonl)
 compare the pinned historical English with the current corpus. Review changed,
 unmapped, and ambiguous sections before transferring any passage. The original
 drafts remain in their existing locations.
+
+## Draft link routing
+
+[draft_link_routes.jsonl](draft_link_routes.jsonl) records the self-fragment
+links in each of the 19 partial drafts, including their line numbers and
+proposed current destinations from the historical section crosswalk. It contains
+114 locale/anchor routes. Every matched section has changed text, so these are
+review pointers and must not be applied automatically. External links and
+translated passage fidelity still need separate review. The original drafts
+remain untouched.
