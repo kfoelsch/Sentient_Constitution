@@ -49,21 +49,21 @@ Subcore 3-A adalah pemilik konstitusional **struktur definisi dan keselarasan ko
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
+- Hulu:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
   - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
   - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- Tetrad leg(s): **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
-- Downstream:
+- Kaki tetrad: **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
+- Hilir:
   - within this Subcore:
-    - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
-    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
+    - [§3.2 Komponen Pengukuran](#32-measurement-components-m--how-it-must-be-measured) and
+    - [§3.3 Komponen Penilaian](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+    - [§4 Persyaratan Integritas Definisi](#4-definition-integrity-requirement);
   - in the rest of the definition stack:
     - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Chapter Three Compass and Definition Map](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
-- Read with:
+    - [Kompas dan Peta Definisi Bab Tiga](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+- Baca bersama:
   - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
   - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
@@ -143,7 +143,7 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan O de
 
 Bagian Pengukuran (M) menyatakan ukuran yang berlaku bagi istilah pada tiap lapisan. Bagian ini mengarahkan penilaian ke bukti yang tepat. Bagian ini tidak boleh menyatakan hal yang dianggap lulus atau gagal — itu hanya termasuk dalam bagian Kepatuhan (C).
 
-Dalam definisi daun Chapter Three, M terjalin dengan bagian Penilaian (A) di bawah judul yang ditujukan kepada pembaca **Cara mengukur dan menilai**. Tiap lapisan menyebutkan ukurannya terlebih dahulu, lalu penilaian pasangannya tepat pada baris di bawahnya. Bidangnya berfungsi sebagai berikut:
+Dalam setiap entri definisi di Subcore 3-D sampai 3-O, M terjalin dengan bagian Penilaian (A) di bawah judul **Cara mengukur dan menilai**. Tiap lapisan menyebutkan ukuran terlebih dahulu, lalu penilaian pasangannya tepat pada baris di bawahnya. Bidangnya berfungsi sebagai berikut:
 
 - **Ukuran utama:** hal utama yang pertama diperiksa — jejak bukti pertama yang harus diikuti evaluator untuk istilah ini dalam konteks ini.
 - **Ukuran sekunder:** *(jika berlaku)* ukuran tambahan yang wajib disertakan bersama ukuran utama, bukan tambahan opsional. Ukuran ini memperluas penilaian agar masalah tidak tersembunyi di balik potongan bukti yang sempit.
@@ -166,12 +166,12 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan M de
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - Principles:
-    - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- Downstream: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Read with: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+- Hulu:
+  - Prinsip:
+    - [Pembukaan Subcore 3-A](#subcore-3-a-definition-structure-and-component-requirements)
+    - [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
+- Hilir: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
+- Baca bersama: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
 
 </details>
 
@@ -181,7 +181,7 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan M de
 
 Bagian Penilaian (A) menjelaskan cara menilai definisi. Bagian ini tidak boleh menyatakan hal yang dianggap lulus atau gagal — itu hanya termasuk dalam bagian Kepatuhan (C).
 
-Dalam definisi istilah individual di Chapter Three, pengukuran (M) dan penilaian (A) muncul bersama dalam satu bagian berjudul **Cara mengukur dan menilai**.
+Dalam setiap entri definisi di Subcore 3-D sampai 3-O, pengukuran (M) dan penilaian (A) muncul bersama dalam satu bagian berjudul **Cara mengukur dan menilai**.
 
 Dalam bagian itu, tiap lapisan merupakan pasangan: ukuran dicantumkan lebih dahulu, lalu penilaian untuk ukuran tersebut tepat pada baris di bawahnya. Bidang penilaiannya adalah:
 
@@ -241,16 +241,16 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan C de
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
-- Downstream:
+- Hulu: [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
+- Hilir:
   - within this Subcore:
-    - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
-    - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
+    - [§4.4 Aturan Penafsiran dalam Ambiguitas](#44-interpretation-rule-under-ambiguity);
+    - [§5 Konsistensi dalam Tumpukan Definisi](#5-consistency-across-the-definition-stack);
   - in Subcores 3-B and 3-C:
     - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+- Baca bersama: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
 
 </details>
 
@@ -306,12 +306,12 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream:
-  - Principles:
-    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
-    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
-- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+- Hulu:
+  - Prinsip:
+    - [§4 Persyaratan Integritas Definisi](#4-definition-integrity-requirement)
+    - [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction).
+- Hilir: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
+- Baca bersama: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
 
 </details>
 

@@ -20,7 +20,7 @@ Coverage: section 4.1 output table and no-offset reminder; section 4.2 step 2 di
 
 | 調べる事項 | 役割 | 規定箇所 |
 | --- | --- | --- |
-| 全体の大きさ（LEQU） | 区分を決める主要尺度。貢献では検証済みの善の総量を LEQU で数え、違反では検証済みの憲法上の損失総量を数える。第十四章の不正行為指定は別に決める。 | §8 統一比例 LEQU 尺度 [統一比例 LEQU 尺度](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| 誰に及ぶか（人数、深さ、脆弱性） | LEQU 推計と利益や害の重要性（実質性）を調整する。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](#62-shared-impact-scaling-rules)、実質性 [実質性](../../../../subcore_03.085_band_oversight.md#materiality) |
-| 持続期間（利益の耐久性、害の不可逆性） | LEQU 推計を調整する。貢献では持続的な管理、世代を越える利益、長期的な制度修復が最上位区分を示唆する。違反では長期の心的外傷、取り戻せない損失、有感主体の自律能力への持続的損傷が総損失の推計を高める。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](#62-shared-impact-scaling-rules) |
-| 及ぶ範囲（地域や制度を越える広がり） | LEQU 推計を調整する。貢献には共同体や制度を越えた利益、文明規模の利益などがある。違反では共同体、制度、文明全体に広がる害が総損失の推計を高めうる。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](#62-shared-impact-scaling-rules) |
+| 全体の大きさ（LEQU） | 区分を決める主要尺度。貢献では検証済みの善の総量を LEQU で数え、違反では検証済みの憲法上の損失総量を数える。第十四章の不正行為指定は別に決める。 | §8 統一比例 LEQU 尺度 [統一比例 LEQU 尺度](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
+| 誰に及ぶか（人数、深さ、脆弱性） | LEQU 推計と利益や害の重要性（実質性）を調整する。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)、実質性 [実質性](../../../../subcore_03.085_band_oversight.md#materiality) |
+| 持続期間（利益の耐久性、害の不可逆性） | LEQU 推計を調整する。貢献では持続的な管理、世代を越える利益、長期的な制度修復が最上位区分を示唆する。違反では長期の心的外傷、取り戻せない損失、有感主体の自律能力への持続的損傷が総損失の推計を高める。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) |
+| 及ぶ範囲（地域や制度を越える広がり） | LEQU 推計を調整する。貢献には共同体や制度を越えた利益、文明規模の利益などがある。違反では共同体、制度、文明全体に広がる害が総損失の推計を高めうる。 | §6.2 共通影響尺度調整規則 [共通影響尺度調整規則](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) |

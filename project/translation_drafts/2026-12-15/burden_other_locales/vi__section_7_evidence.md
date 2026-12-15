@@ -1,0 +1,5 @@
+<!-- Unreviewed §7 prose adaptation. Detailed conditions and links require checking. -->
+
+§7: Chuẩn chứng cứ tùy theo tác động, mức phụ thuộc và rủi ro. Chứng cứ phải chứng minh tuân thủ 3-A và 3-B trong phạm vi và điều kiện yêu cầu, gồm dấu vết §4 và khả năng quan sát §5, dưới điều kiện phản ánh hoạt động thực tế. Chứng cứ phải quan sát được, xác minh được, đầy đủ và duy trì theo thời gian, đủ nghiêm ngặt cho kiểm toán độc lập và thử nghiệm đối kháng. Dùng xác minh độc lập khi khả thi hợp lý và giải thích khi thiếu. Tuân thủ §6, giải quyết xung đột theo Chương Hai §12 và giữ liêm chính khoa học đối với các khẳng định thực nghiệm, dự báo hay nhân quả. Yêu cầu thất bại nếu định nghĩa cần thiết thất bại, chứng cứ không được cung cấp, chỉ dựa vào thước đo thay thế hoặc lời hệ thống, chọn phạm vi một phần hoặc chứng cứ không đủ. Nếu gánh nặng chứng minh chưa được đáp ứng, mặc định là không tuân thủ.
+
+[3-A](../../../../subcore_03.010_definition_structure.md) · [3-B](../../../../subcore_03.020_definition_integrity.md) · [Chapter Two §12](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)

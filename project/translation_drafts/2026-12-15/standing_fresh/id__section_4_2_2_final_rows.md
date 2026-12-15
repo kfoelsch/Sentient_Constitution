@@ -1,0 +1,5 @@
+<!-- Partial unreviewed §4.2.2 continuation. Source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. -->
+
+| Kesalahan jujur tanpa pengetahuan, niat, kecerobohan atau kelalaian | Tidak membuka catatan pelanggaran pelaku. Kerugian dicatat dan pemulihan tetap wajib. Penyebab dianalisis menurut Pasal XXI. Jika kondisi lembaga atau sistem membuat kesalahan mungkin terjadi, catatan dibuka pada lembaga atau sistem sebagai fasilitasi struktural. [§4.4.1](../../../../core_12.000_violation_consequences.md#441-negligence-and-neglect) |
+
+| Menerima atau mempertahankan secara sadar imbalan signifikan yang bertentangan dengan Konstitusi tanpa pelaporan terlindungi tepat waktu | Dicatat menurut Bab Dua Belas §4.4.2, tunduk pada Pasal XXXIII-A. Hanya kerugian konstitusional terverifikasi memengaruhi slot. [§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) |

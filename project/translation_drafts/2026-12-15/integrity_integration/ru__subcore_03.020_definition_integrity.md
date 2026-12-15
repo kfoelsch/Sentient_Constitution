@@ -8,6 +8,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <a id="subcore-3-b-definition-integrity-evasion-and-non-compliance"></a>
 # Субкорпус 3-B: целостность определений, уклонение и несоответствие
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Место в корпусе (неоперативное)</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Руководство читателя (неоперативное)</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -93,6 +116,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 [Ограничение временной целостности и непрерывности](#44-temporal-integrity-and-continuity-constraint)
 
 [Ограничение целостности неопределенности и запрета ее эксплуатации](#45-uncertainty-integrity-and-non-exploitation-constraint)
+
+[Профили выводов](#55-finding-profiles)
+
+[Проверка антиконституционного проступка](#56-review-for-anti-constitutional-misconduct)
 
 </details>
 

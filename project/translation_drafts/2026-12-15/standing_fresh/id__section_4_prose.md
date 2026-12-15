@@ -31,13 +31,13 @@ Untuk menentukan slot kontribusi pada Sumbu Kontribusi atau pelanggaran pada Sum
 
 **1. Periksa cara hasil dihasilkan. Kedua sumbu memperlakukannya secara berbeda.**
 
-- Kontribusi (mutu perilaku): hal ini dapat menambah atau membatasi manfaat yang dihitung. Apakah dapat ditelusuri, tidak membebankan biaya kepada pihak lain, dilakukan dengan cermat, dan sesuai Konstitusi? Lima pemeriksaan ada di [§4.2.1](#421-how-the-way-a-benefit-was-produced-affects-what-counts).
-- Pelanggaran (karakter perilaku): dicatat terpisah dari besarnya dampak. Kewajiban, kelalaian, penipuan, penyembunyian, penghalangan akuntabilitas, pemaksaan, kekerasan, niat, kekejaman, dan pemungkinan struktural membentuk tanggung jawab, kebutuhan perlindungan, dan tanggapan. Aturan bahwa semuanya tidak mengubah slot dan cara mencatatnya ada di [§4.2.2](#422-how-the-way-a-harm-was-caused-is-recorded).
+- Kontribusi (mutu perilaku): hal ini dapat menambah atau membatasi manfaat yang dihitung. Apakah dapat ditelusuri, tidak membebankan biaya kepada pihak lain, dilakukan dengan cermat, dan sesuai Konstitusi? Lima pemeriksaan ada di [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts).
+- Pelanggaran (karakter perilaku): dicatat terpisah dari besarnya dampak. Kewajiban, kelalaian, penipuan, penyembunyian, penghalangan akuntabilitas, pemaksaan, kekerasan, niat, kekejaman, dan pemungkinan struktural membentuk tanggung jawab, kebutuhan perlindungan, dan tanggapan. Aturan bahwa semuanya tidak mengubah slot dan cara mencatatnya ada di [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
 
 **2. Ukur besarnya manfaat atau kerugian. Inilah yang menentukan slot.**
 
-[§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
 **3. Namai jenis manfaat atau kerugian (jalur). Namai cara terjadinya manfaat atau kerugian terverifikasi. Beberapa dapat berlaku dan ditumpuk. Daftarnya ada di katalog deskriptor jalur manfaat dan jalur kerugian.**
 
-[§5.1](#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](#52-violation-route-descriptor-catalog-and-measurement-roles)
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)

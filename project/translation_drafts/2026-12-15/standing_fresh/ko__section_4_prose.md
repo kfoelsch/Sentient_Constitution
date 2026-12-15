@@ -31,13 +31,13 @@ Coverage: section 4 opening, 4.1 introduction, and 4.2 introduction and steps 1�
 
 **1. 결과가 생긴 방식을 확인한다. 두 축은 이를 다르게 취급한다.**
 
-- 기여(행위의 질): 계산되는 이익을 늘리거나 제한할 수 있다. 추적 가능한가, 비용을 타인에게 전가하지 않았는가, 주의 깊었는가, 헌법에 부합하는가를 본다. 다섯 검사는 [§4.2.1](#421-how-the-way-a-benefit-was-produced-affects-what-counts)에 있다.
-- 위반(행위의 성격): 영향의 크기와 별도로 기록한다. 의무, 과실, 기만, 은폐, 책임 추궁 방해, 강제, 폭력, 의도, 잔혹성, 구조적 조장은 책임과 필요한 보호 및 대응을 결정하는 데 영향을 준다. 어느 것도 구간을 바꾸지 않는다는 규칙과 기록 방법은 [§4.2.2](#422-how-the-way-a-harm-was-caused-is-recorded)에 있다.
+- 기여(행위의 질): 계산되는 이익을 늘리거나 제한할 수 있다. 추적 가능한가, 비용을 타인에게 전가하지 않았는가, 주의 깊었는가, 헌법에 부합하는가를 본다. 다섯 검사는 [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts)에 있다.
+- 위반(행위의 성격): 영향의 크기와 별도로 기록한다. 의무, 과실, 기만, 은폐, 책임 추궁 방해, 강제, 폭력, 의도, 잔혹성, 구조적 조장은 책임과 필요한 보호 및 대응을 결정하는 데 영향을 준다. 어느 것도 구간을 바꾸지 않는다는 규칙과 기록 방법은 [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)에 있다.
 
 **2. 이익이나 손실의 크기를 잰다. 이것이 구간을 정한다.**
 
-[§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
 **3. 이익 또는 피해의 유형(경로)에 이름을 붙인다. 검증된 이익이나 피해가 발생한 방식을 명명한다. 여러 경로가 적용되어 누적될 수 있다. 이익 경로와 피해 경로 서술자 목록을 참조한다.**
 
-[§5.1](#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](#52-violation-route-descriptor-catalog-and-measurement-roles)
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)

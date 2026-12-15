@@ -20,7 +20,7 @@ Coverage: section 4.1 output table and no-offset reminder; section 4.2 step 2 di
 
 | 살필 사항 | 역할 | 규정 위치 |
 | --- | --- | --- |
-| 전체 크기(LEQU) | 구간을 결정하는 주요 척도다. 기여에서는 검증된 선의 총량을 LEQU로 세고, 위반에서는 검증된 헌법적 손실 총량을 센다. 제14장의 비행 지정은 따로 결정한다. | §8 통합 비례 LEQU 척도 [통합 LEQU 척도](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| 누구에게 미치는가(수, 깊이, 취약성) | LEQU 추정치와 이익 또는 피해의 중요성(실질성)을 조정한다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](#62-shared-impact-scaling-rules); 실질성 [실질성](../../../../subcore_03.085_band_oversight.md#materiality) |
-| 지속 기간(이익의 지속성, 피해의 비가역성) | LEQU 추정치를 조정한다. 기여에서는 지속적 관리, 세대에 걸친 이익, 지속되는 기관 복구가 최고 구간을 가리킨다. 위반에서는 지속적 외상, 되돌릴 수 없는 손실, 감각 주체의 자율적 행동 능력에 대한 지속적 손상이 총손실 추정치를 높인다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](#62-shared-impact-scaling-rules) |
-| 영향 범위(장소나 기관을 가로질러) | LEQU 추정치를 조정한다. 기여의 예로 공동체나 기관을 가로지르거나 문명 규모의 이익이 있다. 위반에서는 공동체, 기관 또는 문명 전체로 퍼지는 피해가 총손실 추정치를 높일 수 있다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](#62-shared-impact-scaling-rules) |
+| 전체 크기(LEQU) | 구간을 결정하는 주요 척도다. 기여에서는 검증된 선의 총량을 LEQU로 세고, 위반에서는 검증된 헌법적 손실 총량을 센다. 제14장의 비행 지정은 따로 결정한다. | §8 통합 비례 LEQU 척도 [통합 LEQU 척도](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
+| 누구에게 미치는가(수, 깊이, 취약성) | LEQU 추정치와 이익 또는 피해의 중요성(실질성)을 조정한다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules); 실질성 [실질성](../../../../subcore_03.085_band_oversight.md#materiality) |
+| 지속 기간(이익의 지속성, 피해의 비가역성) | LEQU 추정치를 조정한다. 기여에서는 지속적 관리, 세대에 걸친 이익, 지속되는 기관 복구가 최고 구간을 가리킨다. 위반에서는 지속적 외상, 되돌릴 수 없는 손실, 감각 주체의 자율적 행동 능력에 대한 지속적 손상이 총손실 추정치를 높인다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) |
+| 영향 범위(장소나 기관을 가로질러) | LEQU 추정치를 조정한다. 기여의 예로 공동체나 기관을 가로지르거나 문명 규모의 이익이 있다. 위반에서는 공동체, 기관 또는 문명 전체로 퍼지는 피해가 총손실 추정치를 높일 수 있다. | §6.2 공통 영향 척도 조정 규칙 [공통 영향 척도 조정 규칙](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) |

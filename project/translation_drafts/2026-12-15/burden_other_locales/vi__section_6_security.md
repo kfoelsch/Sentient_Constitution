@@ -1,0 +1,5 @@
+<!-- Unreviewed §6 prose adaptation. List structure and references require checking. -->
+
+§6: An ninh, ngăn lạm dụng và rủi ro đối kháng có thể cho phép giới hạn tương xứng đối với công bố, kiểm toán và xác minh, nhưng không bỏ nghĩa vụ §§4–5. Áp dụng giới hạn ít hạn chế nhất cho rủi ro dự kiến và giữ tối đa quyền kiểm toán, xác minh, phản đối độc lập. Giới hạn phải thực sự cần thiết, tương xứng, hẹp, kiểm toán được và không là cớ; lý do, phạm vi phải xác minh độc lập được và có thời hạn nếu khả thi. Thẩm định phải độc lập. Không viện bí mật để tránh tạo, giữ hoặc xác minh độc lập chứng cứ trọng yếu hay thiết kế cản trở dự kiến được. Nếu chặn thẩm định độc lập có ý nghĩa thì yêu cầu không tuân thủ, trừ khi không có đường an toàn hơn khả thi hợp lý, kết luận đó độc lập và kiểm toán được, và còn đủ liêm chính nhận thức. Mật mã và loại dữ liệu phải phù hợp Hiến pháp, 4-A, CS-4.305, cho phép xác minh đầy đủ và không thay thế chân lý, an toàn hoặc §§4–6.
+
+[4-A](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) · [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)

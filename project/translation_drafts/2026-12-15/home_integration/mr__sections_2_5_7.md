@@ -177,7 +177,7 @@
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **चुकवणूकविरोध** rules apply this definition inside their own cluster.
+  - [आक्षेपक्षमता](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **चुकवणूकविरोध** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -194,7 +194,7 @@
       - **some requirements no framing may bypass:**
         - **floors:** हक्कांच्या किमान मर्यादा आणि संविधान कायदेशीररीत्या बदलण्याचे नियम;
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [आक्षेपक्षमता](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** कार्यात्मक स्वातंत्र्य आणि कर्तव्यांची विभागणी.
@@ -220,7 +220,7 @@
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 अवलंबित समूह: Binding Stakeholder Choice
 
-[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) हा तीन सदस्यांचा सर्वात लहान अवलंबित समूह आहे. त्याचे अधिकृत ठिकाण [Participation band](../../../../subcore_03.090_band_participation.md) आहे.
+[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) हा तीन सदस्यांचा सर्वात लहान अवलंबित समूह आहे. त्याचे अधिकृत ठिकाण [Participation band](../../../../subcore_03.090_band_participation.md) आहे.
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -234,14 +234,14 @@
 
 - मालकीची किमान मर्यादा: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - यांसह वाचा:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [शासन](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [हितधारक वजन](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -280,8 +280,8 @@
 
 हे पुढील गोष्टींची जागा घेत नाही:
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -304,7 +304,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -318,7 +318,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*सोप्या भाषेत, महत्त्वाच्या मतभेदामुळे आधीच अधिकृत क्षेत्रात बंधनकारक हितधारक निवड आवश्यक असल्यास सहभाग, प्रतिनिधित्व, आक्षेप आणि प्रमाणबद्ध प्रभावासाठी प्रकाशित, पारदर्शक, लेखापरीक्षणयोग्य क्रम आवश्यक आहे. मनमानी सत्ता चालत नाही.*
 
 - **हे काय आहे**
   - **व्याप्तीत:**
@@ -339,7 +339,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **मोजमाप व मूल्यमापन कसे करावे**
-  - **प्राथमिक मोजमाप:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **प्राथमिक मोजमाप:** [सहभाग मापन कुटुंब](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **प्राथमिक मूल्यमापन:**
     - **संरचित क्रम:** संपूर्ण क्रम पुढीलप्रमाणे आहे का ते तपासा.
@@ -352,12 +352,12 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - **महत्त्व वाढल्यास विविध मूल्यमापन:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [अवलंबित्व](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       पुढील गोष्टींऐवजी विविध आणि योग्यरीत्या स्वतंत्र मूल्यमापन होते का ते तपासा.
       - एकाच अधिकाऱ्यावर अवलंबून राहणे किंवा
       - आव्हान देता न येणाऱ्या अर्थावर अवलंबून राहणे.
-    - **पुनरावलोकन आणि विचलनावर पुनरारंभ:** महत्त्वाचे बंधनकारक निष्कर्ष आव्हानयोग्य राहतात का ते तपासा. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **पुनरावलोकन आणि विचलनावर पुनरारंभ:** महत्त्वाचे बंधनकारक निष्कर्ष आव्हानयोग्य राहतात का ते तपासा. लागू कायदेशीर आक्षेप व पुनरावलोकन मार्गांनी याच्याशी सुसंगत पुनःउघडणे तपासा. [आक्षेपक्षमता](../../../../subcore_03.070_band_accountability.md#contestability) पुढीलपैकी काही घडल्यास
       - परिणाम अपेक्षेपेक्षा लक्षणीय वेगळे निघाले;
       - महत्त्वाचा नवा पुरावा मिळाला; किंवा
       - प्रक्रियेतच दोष असल्याचे दिसले.
@@ -367,85 +367,85 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - दिखाऊ विचारविनिमय;
     - केवळ शिक्कामोर्तब करणारे पुनरावलोकन; किंवा
     - आवश्यक आक्षेप किंवा कायदेशीर पुनरारंभ रोखणे.
-  - मालकीची किमान मर्यादा: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*सोप्या भाषेत, आधीच अधिकृत शासनात परिणाम, अवलंबित्व, standing किंवा समान घटकांवरील वजन प्रकाशित असावे, एका घटकाचे वर्चस्व मर्यादित असावे आणि आक्षेप व पुनर्पडताळणीस खुले असावे. मूलभूत समान वजनाच्या अधिकृतता नियमांची जागा ते घेऊ नये.*
 
 - **हे काय आहे**
   - **व्याप्तीत:**
-    - **समाविष्ट:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **समाविष्ट:** प्रभावित संवेदनक्षम घटकांना किती मतप्रभाव असावा याची मर्यादा — **weighting** — आधीच अधिकृत क्षेत्रातील बंधनकारक हितधारक निवडीत [शासन](../../../../subcore_03.070_band_accountability_2.md#governance). हितधारकाचा मतप्रभाव पुढील बाबींनुसार असू शकतो:
+      - [महत्त्वपूर्ण परिणाम](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [अवलंबित्व](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - समान घटक.
+      या मर्यादा एक व्यक्ती एक मत नियमांची जागा **घेत नाहीत** [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) नियम. पाहा [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers) कोणते नियम लागू आहेत हे ठरवण्यासाठी (**[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **नियम:** येथील घटकांनुसार आधीच अधिकृत शासनातील प्रतिनिधित्व आणि वजन मर्यादित करा.
-    - **बचाव ठरत नाही:** Stakeholder weight does not create authority outside the authorized domain.
+    - **बचाव ठरत नाही:** हितधारकांचे वजन अधिकृत क्षेत्राबाहेर अधिकार निर्माण करत नाही.
   - **व्याप्तीबाहेर:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - मूलभूत घटनात्मक निवडीचे समान वजन नियम; or
+    - बंधनकारक वजन न ठरवणारे अनौपचारिक मतसर्वेक्षण.
 - **मोजमाप व मूल्यमापन कसे करावे**
-  - **प्राथमिक मोजमाप:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **प्राथमिक मोजमाप:** [सहभाग मापन कुटुंब](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* वजन नियम प्रकाशित आहेत का, एकाच घटकाच्या वर्चस्वावर मर्यादा आहेत का आणि आक्षेप व नियमित पुनर्पडताळणी शक्य आहे का हे तपासा.
 
-    **प्राथमिक मूल्यमापन:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **प्राथमिक मूल्यमापन:** वजन नियम असे असावेत
+    - प्रकाशित;
+    - एकाच घटकाच्या वर्चस्वावर मर्यादा असलेले; and
+    - आक्षेप आणि नियमित पुनर्पडताळणीस खुले.
+    यांच्याशी पडताळा
+    - [हितधारक वजन](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    लागू असल्यास.
 - **काय पूर्ण झाले पाहिजे**
   - **प्राथमिक अपयश:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - मालकीची किमान मर्यादा: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - अप्रकाशित वजन;
+    - अनियंत्रित एकघटक वर्चस्व; or
+    - यंत्रणेच्या वर्गासाठी नियमित पुनरावलोकन आवश्यक असताना आक्षेप किंवा पुनर्पडताळणी नसणे.
+  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show तणाव, पर्याय, सर्वात कमी निर्बंधाचे कारण, तडजोडी, अनिश्चिततेचे हाताळणे आणि पुनरावलोकन किंवा उलट निर्णयाच्या अटी.*
+*सोप्या भाषेत, बंधनकारक हितधारक निवड हक्क किंवा संरचनात्मक कर्तव्यांतील महत्त्वपूर्ण संघर्षावर अवलंबून असल्यास हक्क-संघर्ष नोंदीने तणाव, पर्याय, किमान निर्बंधाचे कारण, तडजोडी, अनिश्चिततेची हाताळणी आणि पुनरावलोकन किंवा उलटफेराचे संकेत दाखवावेत.*
 
 - **हे काय आहे**
   - **व्याप्तीत:**
-    - **समाविष्ट:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **समाविष्ट:** बंधनकारक हितधारक निवड पुढील बाबींतील महत्त्वपूर्ण संघर्षावर अवलंबून असताना आवश्यक हक्क-संघर्ष नोंद घटक **turns on material conflict** among:
+      - घटनात्मक हक्क तळमर्यादा;
+      - संरक्षणे; किंवा
+      - संरचनात्मक कर्तव्ये —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [अध्याय दोन §12.1.5 हक्क-संघर्ष प्रक्रिया](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **नियम:** बंधनकारक निवड हक्कांतील महत्त्वाच्या संघर्षावर अवलंबून असेल तेव्हा हितधारक हक्कसंघर्ष नोंदीचे घटक आवश्यक ठरवा.
-    - **बचाव ठरत नाही:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **बचाव ठरत नाही:** केवळ निष्पत्तीने आवश्यक हितधारक हक्क-संघर्ष नोंद सिद्ध होत नाही.
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [घटनात्मक संघर्ष नोंद](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). हे घटक आवश्यक संघर्ष नोंद घटकांशी जुळतात आणि त्यांना संकुचित करत नाहीत
+    - तणावातील हक्क → लागू नियम आणि कारणीभूत तथ्ये;
+    - व्यवहार्य पर्याय → विचारात घेतलेले पर्याय;
+    - किमान निर्बंधाचे कारण and स्वीकारलेले तडजोडीचे परिणाम → निवडीचा आधार;
+    - अनिश्चिततेची हाताळणी → पुरावा आणि अनिश्चितता; and
+    - पुनरावलोकन किंवा उलटफेराचे संकेत → पुनरावलोकनाचे संकेत.
   - **व्याप्तीबाहेर:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - सामान्य बैठकीचे इतिवृत्त; or
+    - बंधनकारक निवड संघर्षावर अवलंबून नसताना अध्याय दोनची हक्क-संघर्ष प्रक्रिया स्वतः.
 - **मोजमाप व मूल्यमापन कसे करावे**
-  - **प्राथमिक मोजमाप:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **प्राथमिक मोजमाप:** [सहभाग मापन कुटुंब](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* हक्कांवर परिणाम करणाऱ्या बंधनकारक निवडींमध्ये अस्पष्ट तडजोडींऐवजी वापरता येणारी हक्क-संघर्ष नोंद आहे का ते तपासा.
 
-    **प्राथमिक मूल्यमापन:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **प्राथमिक मूल्यमापन:** हितधारक हक्क-संघर्ष नोंदीने पुढील बाबी सांगाव्यात
+    - तणावातील हक्क;
+    - व्यवहार्य पर्याय;
+    - किमान निर्बंधाचे कारण;
+    - स्वीकारलेले तडजोडीचे परिणाम;
+    - अनिश्चिततेची हाताळणी; and
+    - पुनरावलोकन किंवा उलटफेराचे संकेत —
+    **अनुच्छेद XXX-B** (हक्क-संघर्ष प्रक्रिया आणि पुनर्स्थापनात्मक सुसंगती) आणि अध्याय दोन §12.3 (टाळता येणाऱ्या भाराचे न्यूनीकरण) यांशी सुसंगत असावे. त्या अनुच्छेदात अतिरिक्त कर्तव्ये असल्यास ही यादी त्यांना संकुचित करते असे मानू नये.
 - **काय पूर्ण झाले पाहिजे**
   - **प्राथमिक अपयश:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - मालकीची किमान मर्यादा: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - हक्कांवरील परिणाम महत्त्वाचा असताना संघर्षाचे निराकरण कसे केले याचे स्पष्ट लेखी वर्णन न देता बंधनकारक निवड अंतिम करणे; or
+    - प्रत्यक्ष हक्क संघर्ष असताना आवश्यक नोंद घटक नसणे.
+  - मालकीची किमान मर्यादा: [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

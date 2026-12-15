@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: سامانه ممکن است در برابر قواعد عملیاتی مفصل متن اجرایی مشترک نیز نامنطبق شناخته شود. همان متن نمایه‌های پیش‌فرض را پیشنهاد و کاربردشان را مشخص می‌کند. §5.5: یافته مادی می‌تواند نمایه اختیاری صرفاً برای ارجاع و حسابرسی داشته باشد. نمایه می‌تواند ضلع چهارگانه و جهت دو هدف را نام ببرد، اما برآورده شدن تعریف را تغییر نمی‌دهد، رأی دوم نمی‌سازد و نوع رویداد تخلف، جایگاه محور یا اثر وضعیت را تعیین نمی‌کند. §5.6: تنها فصل چهاردهم برای تخلف در جایگاه 7، 8 یا 9 سوءرفتار ضدقانون اساسی را تعیین می‌کند. عدم انطباق می‌تواند ارجاع شود ولی به تنهایی این عنوان را تعیین یا منع نمی‌کند.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

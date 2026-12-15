@@ -31,13 +31,13 @@ Coverage: section 4 opening, 4.1 introduction, and 4.2 introduction and steps 1�
 
 **1. 生じ方を確認する。両軸で扱いは異なる。**
 
-- 貢献（行為の質）：利益として数える量を増減または制限しうる。追跡可能か、他者への費用転嫁を避けたか、慎重に行ったか、憲法に適合するか。五つの確認は [§4.2.1](#421-how-the-way-a-benefit-was-produced-affects-what-counts) にある。
-- 違反（行為の性質）：影響の大きさとは別に記録する。義務、過失、欺瞞、隠蔽、説明責任の妨害、強制、暴力、意図、残虐性、構造的な助長は、責任、必要な保障、対応を左右する。いずれも区分を動かさない規則と記録方法は [§4.2.2](#422-how-the-way-a-harm-was-caused-is-recorded) にある。
+- 貢献（行為の質）：利益として数える量を増減または制限しうる。追跡可能か、他者への費用転嫁を避けたか、慎重に行ったか、憲法に適合するか。五つの確認は [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) にある。
+- 違反（行為の性質）：影響の大きさとは別に記録する。義務、過失、欺瞞、隠蔽、説明責任の妨害、強制、暴力、意図、残虐性、構造的な助長は、責任、必要な保障、対応を左右する。いずれも区分を動かさない規則と記録方法は [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) にある。
 
 **2. 規模を測る。利益や損失がどれほど大きいかが区分を決める。**
 
-[§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
 **3. 利益や害の種類（経路）に名を付ける。検証済みの利益や害が生じた経路を示す。複数が適用され積み重なる。利益経路と害経路の記述子一覧を参照する。**
 
-[§5.1](#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](#52-violation-route-descriptor-catalog-and-measurement-roles)
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)

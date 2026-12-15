@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: قد يثبت عدم امتثال النظام لقواعد التشغيل المفصلة في المتن التنفيذي المشترك. يقترح ذلك المتن ملفات النتائج الافتراضية ويبين تطبيقها. §5.5: يجوز إرفاق ملف نتيجة عدم الامتثال المادي للتوجيه والتدقيق فقط. قد يسمي ضلع الرباعية الدستورية واتجاه الغايتين الدستوريتين، لكنه لا يغير استيفاء التعريف ولا ينشئ حكماً ثانياً ولا يحدد نوع حدث المخالفة أو خانة محورها أو أثراً في المكانة. §5.6: الفصل الرابع عشر وحده يقرر سوء السلوك المناقض للدستور عند خانة المخالفة 7 أو 8 أو 9. يجوز إحالة عدم الامتثال للمراجعة ولا يقرر الوصف أو يمنعه بذاته.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

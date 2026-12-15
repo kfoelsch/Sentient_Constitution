@@ -178,7 +178,7 @@
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **우회 방지** rules apply this definition inside their own cluster.
+  - [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **우회 방지** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -195,7 +195,7 @@
       - **some requirements no framing may bypass:**
         - **floors:** 권리의 최저 보장과 적법한 헌법 변경 규칙.
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** 기능적 독립과 직무 분리.
@@ -221,7 +221,7 @@
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 종속 클러스터: 구속력 있는 이해관계자 선택
 
-[구속력 있는 이해관계자 선택](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)은 세 구성원으로 된 가장 작은 종속 클러스터다. 정본은 [참여 밴드](../../../../subcore_03.090_band_participation.md)다.
+[구속력 있는 이해관계자 선택](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)은 세 구성원으로 된 가장 작은 종속 클러스터다. 정본은 [참여 밴드](../../../../subcore_03.090_band_participation.md)다.
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -235,14 +235,14 @@
 
 - 소관 하한: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 함께 읽기:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [거버넌스](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [이해관계자 가중치](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -281,8 +281,8 @@
 
 다음을 대체하지 않는다.
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[제20장 §6.1 권리와 적격성](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -305,7 +305,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -319,7 +319,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*쉽게 말해 중대한 의견 불일치로 이미 승인된 영역에서 구속력 있는 이해관계자 선택이 필요하면 참여, 대표, 이의제기와 비례적 영향에 대해 공개되고 투명하며 감사 가능한 절차가 있어야 한다. 임의적 권력은 허용되지 않는다.*
 
 - **무엇인가**
   - **적용 범위:**
@@ -340,7 +340,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **측정 및 평가 방법**
-  - **주요 측정:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **주요 측정:** [참여 측정 계열](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **주요 평가:**
     - **구조화된 순서:** 전체 순서가 다음과 같은지 확인한다.
@@ -353,12 +353,12 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - **중대성이 높을 때 복수 평가:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [의존](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       다음과 같은 고착 없이 복수의 적절히 독립적인 평가가 이루어지는지 확인한다.
       - 단일 권위에 대한 고착 또는
       - 반박할 수 없는 해석에 대한 고착.
-    - **검토와 괴리 시 재개:** 실질적으로 구속력 있는 결과에 계속 이의를 제기할 수 있는지 확인한다. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **검토와 괴리 시 재개:** 실질적으로 구속력 있는 결과에 계속 이의를 제기할 수 있는지 확인한다. 적용 가능한 적법한 이의제기와 검토 경로를 통해 다음과 일치하는 재개를 확인한다. [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability) 다음 중 하나가 발생하면
       - 결과가 예상과 실질적으로 달랐거나,
       - 중요한 새 증거가 드러나거나,
       - 절차 자체의 결함이 밝혀진 경우.
@@ -368,85 +368,85 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - 형식적인 숙의,
     - 도장 찍기식 복수 검토 또는
     - 필요한 이의 제기나 적법한 재개를 막는 것.
-  - 소관 하한: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*쉽게 말해, 이미 승인된 거버넌스에서 영향, 의존, standing 등의 가중치는 공개되고 단일 요인 지배가 제한되며 이의제기와 재검증이 가능해야 한다. 기초적인 동등 가중치 승인 규칙을 대체해서는 안 된다.*
 
 - **무엇인가**
   - **적용 범위:**
-    - **포함 대상:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **포함 대상:** 영향받는 감각 주체의 발언 가중치 한계 — **weighting** — 승인된 범위 *안의* 구속력 있는 이해관계자 선택에서 [거버넌스](../../../../subcore_03.070_band_accountability_2.md#governance). 이해관계자의 발언 가중치는 다음을 따를 수 있다:
+      - [중대한 영향](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [의존](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - 유사한 요인.
+      이 한계는 일인 일표 규칙을 **대체하지 않는다** [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 규칙. 참조 [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers) 적용 규칙을 판단하기 위해 (**[제20장 §6.1 권리와 적격성](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **규칙:** 여기에 열거된 요소에 따라 이미 승인된 통치 내 대표와 가중치를 제한한다.
-    - **항변이 되지 않는 것:** Stakeholder weight does not create authority outside the authorized domain.
+    - **항변이 되지 않는 것:** 이해관계자 가중치는 승인된 영역 밖의 권한을 만들지 않는다.
   - **범위 밖:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - 기초 헌법 선택의 동등 가중치 규칙; or
+    - 구속력 있는 가중치를 정하지 않는 비공식 의견조사.
 - **측정 및 평가 방법**
-  - **주요 측정:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **주요 측정:** [참여 측정 계열](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* 가중치 규칙이 공개되고 단일 요인 지배가 제한되며 이의제기와 정기 재검증의 대상인지 살핀다.
 
-    **주요 평가:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **주요 평가:** 가중치 규칙은 다음을 충족해야 한다
+    - 공개될 것;
+    - 단일 요인 지배가 제한될 것; and
+    - 이의제기와 정기 재검증의 대상일 것.
+    다음과 대조
+    - [이해관계자 가중치](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    해당하는 경우.
 - **충족 조건**
   - **주요 실패:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - 소관 하한: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - 공개되지 않은 가중치;
+    - 통제되지 않은 단일 요인 지배; or
+    - 해당 기제 유형에 정기 검토가 필요한데 이의제기나 재검증이 없음.
+  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show 긴장, 대안, 최소 제한의 근거, 상충 관계, 불확실성 처리, 검토 또는 번복의 발동 조건.*
+*쉽게 말해, 구속력 있는 이해관계자 선택이 권리나 구조적 의무의 중대한 충돌에 좌우되면 권리충돌 기록은 긴장, 대안, 최소 제한 이유, 상충관계, 불확실성 처리, 재검토나 번복 계기를 보여야 한다.*
 
 - **무엇인가**
   - **적용 범위:**
-    - **포함 대상:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **포함 대상:** 구속력 있는 이해관계자 선택이 다음 사이의 중대한 충돌에 좌우될 때 필요한 권리충돌 기록 요소 **turns on material conflict** among:
+      - 헌법적 권리 하한;
+      - 보호 또는
+      - 구조적 의무 —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [제2장 §12.1.5 권리충돌 절차](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **규칙:** 구속력 있는 선택이 권리 간 중대한 충돌에 달려 있을 때 이해관계자 권리 충돌 기록의 요소를 요구한다.
-    - **항변이 되지 않는 것:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **항변이 되지 않는 것:** 결과만으로 필요한 이해관계자 권리충돌 기록이 입증되지 않는다.
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [헌법 충돌 기록](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). 각 요소는 필요한 충돌 기록 요소에 대응하며 이를 좁히지 않는다
+    - 충돌하는 권리 → 적용 규칙과 발동 사실;
+    - 실행 가능한 대안 → 검토한 대안;
+    - 최소 제한 선택의 근거 and 수용한 상충관계 → 선택 근거;
+    - 불확실성 처리 → 증거와 불확실성; and
+    - 재검토 또는 번복의 계기 → 재검토 계기.
   - **범위 밖:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - 일반 회의록; or
+    - 구속력 있는 선택이 충돌에 좌우되지 않을 때 제2장의 권리충돌 절차 자체.
 - **측정 및 평가 방법**
-  - **주요 측정:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **주요 측정:** [참여 측정 계열](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* 권리에 영향을 주는 구속력 있는 선택에 불투명한 절충을 피할 수 있는 사용 가능한 권리충돌 기록이 있는지 살핀다.
 
-    **주요 평가:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **주요 평가:** 이해관계자 권리충돌 기록은 다음을 밝혀야 한다
+    - 충돌하는 권리;
+    - 실행 가능한 대안;
+    - 최소 제한 선택의 근거;
+    - 수용한 상충관계;
+    - 불확실성 처리; and
+    - 재검토 또는 번복의 계기 —
+    **제XXX-B조**(권리충돌 절차와 회복적 정렬) 및 제2장 §12.3(피할 수 있는 부담의 최소화)에 부합해야 한다. 해당 조항이 추가 의무를 부과할 때 이 목록으로 그 범위를 좁혀서는 안 된다.
 - **충족 조건**
   - **주요 실패:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - 소관 하한: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - 권리 효과가 중요할 때 충돌하는 권리의 해결 방법을 명확히 서면으로 설명하지 않고 구속력 있는 선택을 확정함; or
+    - 실제 권리 충돌이 있을 때 필요한 기록 요소가 빠짐.
+  - 소관 하한: [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

@@ -1,0 +1,5 @@
+<!-- Unreviewed §7 prose adaptation. Detailed conditions and links require checking. -->
+
+§7: El estándar se ajusta al impacto, dependencia y riesgo. La prueba debe demostrar cumplimiento de 3-A y 3-B bajo el alcance y condiciones exigidos, con trazas de §4 y observabilidad de §5, representando la operación real. Debe ser observable, verificable, completa y sostenida, con rigor suficiente para auditoría independiente y pruebas adversariales. Se usa validación independiente cuando sea razonablemente posible y se justifica su ausencia. Rigen §6, la resolución de conflictos del Capítulo Dos §12 y la integridad científica para afirmaciones empíricas, predictivas o causales. Fallan las afirmaciones si falla una definición requerida, se omiten pruebas, solo hay sustitutos o autodeclaración, se elige un alcance parcial o la prueba es insuficiente. Si no se satisface la carga de prueba, el resultado por defecto es incumplimiento.
+
+[3-A](../../../../subcore_03.010_definition_structure.md) · [3-B](../../../../subcore_03.020_definition_integrity.md) · [Chapter Two §12](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)

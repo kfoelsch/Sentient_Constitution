@@ -184,7 +184,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-pengelakan** rules apply this definition inside their own cluster.
+  - [Kemungkinan Digugat](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-pengelakan** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -201,7 +201,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
       - **some requirements no framing may bypass:**
         - **floors:** Batas minimum Lantai Hak dan aturan perubahan Konstitusi yang sah;
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [Kemungkinan Digugat](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** independensi fungsional dan pemisahan tugas.
@@ -227,7 +227,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 Klaster Dependen: Pilihan Pemangku Kepentingan yang Mengikat
 
-[Pilihan Pemangku Kepentingan yang Mengikat](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) adalah klaster dependen terkecil, dengan tiga anggota. Tempat kanonisnya adalah [pita Partisipasi](../../../../subcore_03.090_band_participation.md).
+[Pilihan Pemangku Kepentingan yang Mengikat](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) adalah klaster dependen terkecil, dengan tiga anggota. Tempat kanonisnya adalah [pita Partisipasi](../../../../subcore_03.090_band_participation.md).
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -241,14 +241,14 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 
 - Batas minimum pemilik: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Baca bersama:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [Tata Kelola](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [Bobot Pemangku Kepentingan](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -287,8 +287,8 @@ Jika cakupan penerapan terpenuhi, klaster ini menyatukan aturan tersebut di dala
 
 Ini tidak menggantikan:
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[Bab Dua Puluh §6.1 Hak dan Kelayakan](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -311,7 +311,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -325,7 +325,7 @@ Lihat **Prinsip Antisegmentasi**.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*Dalam istilah sederhana: bila perselisihan material memerlukan pilihan pemangku kepentingan yang mengikat dalam ranah yang telah disahkan, harus ada urutan yang dipublikasikan, transparan, dan dapat diaudit untuk partisipasi, representasi, keberatan, serta pengaruh proporsional apa pun. Kekuasaan ad hoc tidak cukup.*
 
 - **Yang dibahas**
   - **Dalam lingkup:**
@@ -346,7 +346,7 @@ Lihat **Prinsip Antisegmentasi**.
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Ukuran utama:** [Keluarga Pengukuran Partisipasi](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Penilaian utama:**
     - **Urutan terstruktur:** pastikan seluruh urutan:
@@ -359,12 +359,12 @@ Lihat **Prinsip Antisegmentasi**.
     - **Evaluasi majemuk ketika taruhannya meningkat:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [Ketergantungan](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       pastikan evaluasi majemuk dan cukup independen, bukan:
       - penguncian pada satu otoritas; atau
       - penguncian pada tafsir yang tak dapat digugat.
-    - **Peninjauan dan pembukaan kembali atas penyimpangan:** pastikan hasil yang mengikat secara material tetap dapat digugat. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **Peninjauan dan pembukaan kembali atas penyimpangan:** pastikan hasil yang mengikat secara material tetap dapat digugat. Verifikasi pembukaan kembali melalui jalur keberatan dan peninjauan yang sah dan berlaku sesuai dengan [Kemungkinan Digugat](../../../../subcore_03.070_band_accountability.md#contestability) bila salah satu hal berikut terjadi:
       - hasil ternyata berbeda secara berarti dari yang diharapkan;
       - bukti baru yang penting terungkap; atau
       - proses itu sendiri terbukti cacat.
@@ -374,85 +374,85 @@ Lihat **Prinsip Antisegmentasi**.
     - musyawarah semu;
     - peninjauan majemuk yang sekadar menyetujui; atau
     - menutup keberatan atau pembukaan kembali yang sah ketika diwajibkan.
-  - Batas minimum pemilik: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*Dalam istilah sederhana: dalam tata kelola yang telah disahkan, pembobotan berdasarkan dampak, ketergantungan, standing, atau faktor serupa harus dipublikasikan, dibatasi agar satu faktor tidak mendominasi, dan terbuka bagi keberatan serta validasi ulang. Pembobotan tidak boleh menggantikan aturan otorisasi mendasar dengan bobot setara.*
 
 - **Yang dibahas**
   - **Dalam lingkup:**
-    - **Mencakup:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **Mencakup:** Batas atas besarnya suara yang dapat dimiliki sentien terdampak — **weighting** — dalam pilihan pemangku kepentingan yang mengikat *di dalam* [Tata Kelola](../../../../subcore_03.070_band_accountability_2.md#governance). Besarnya suara pemangku kepentingan dapat mengikuti:
+      - [Dampak Material](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [Ketergantungan](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - faktor serupa.
+      Batas ini **tidak** menggantikan aturan satu orang satu suara [Pilihan Konstitusional Mendasar](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) aturan. Baca [Pembukaan §3.2 disiplin lapisan tata kelola](../../../../core_00.000_preamble.md#32-governance-layers) untuk menentukan kumpulan aturan yang berlaku (**[Bab Dua Puluh §6.1 Hak dan Kelayakan](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **Aturan:** Batasi representasi dan bobot dalam tata kelola yang telah disahkan menurut faktor yang tercantum di sini.
-    - **Bukan pembelaan:** Stakeholder weight does not create authority outside the authorized domain.
+    - **Bukan pembelaan:** Bobot pemangku kepentingan tidak menciptakan wewenang di luar ranah yang disahkan.
   - **Di luar lingkup:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - aturan bobot setara pilihan konstitusional mendasar; or
+    - jajak pendapat informal yang tidak menetapkan bobot pemangku kepentingan yang mengikat.
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Ukuran utama:** [Keluarga Pengukuran Partisipasi](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Gunakan untuk menanyakan apakah aturan bobot dipublikasikan, dibatasi agar satu faktor tidak mendominasi, serta dapat digugat dan divalidasi ulang secara berkala.
 
-    **Penilaian utama:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **Penilaian utama:** Aturan bobot harus
+    - dipublikasikan;
+    - dibatasi agar satu faktor tidak mendominasi; and
+    - terbuka untuk keberatan dan validasi ulang berkala.
+    Periksa silang dengan
+    - [Bobot Pemangku Kepentingan](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    bila berlaku.
 - **Yang harus berlaku**
   - **Kegagalan utama:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Batas minimum pemilik: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - bobot yang tidak dipublikasikan;
+    - dominasi satu faktor tanpa kendali; or
+    - ketiadaan keberatan atau validasi ulang ketika peninjauan berkala diwajibkan untuk kelas mekanisme itu.
+  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show ketegangan, alternatif, alasan pilihan yang paling sedikit membatasi, pertukaran kepentingan, penanganan ketidakpastian, dan pemicu peninjauan atau pembalikan.*
+*Dalam istilah sederhana: bila pilihan pemangku kepentingan yang mengikat bergantung pada konflik material antarahak atau kewajiban struktural, Catatan Konflik Hak Pemangku Kepentingan harus menunjukkan ketegangan, alternatif, alasan pilihan paling sedikit membatasi, pertukaran kepentingan, penanganan ketidakpastian, dan pemicu peninjauan atau pembalikan.*
 
 - **Yang dibahas**
   - **Dalam lingkup:**
-    - **Mencakup:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **Mencakup:** Unsur Catatan Konflik Hak Pemangku Kepentingan diwajibkan ketika pilihan pemangku kepentingan yang mengikat **turns on material conflict** among:
+      - Lantai Hak konstitusional;
+      - perlindungan; atau
+      - kewajiban struktural —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [Bab Dua §12.1.5 Prosedur Konflik Hak](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Aturan:** Wajibkan unsur Catatan Konflik Hak Pemangku Kepentingan ketika pilihan mengikat bergantung pada konflik hak yang material.
-    - **Bukan pembelaan:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **Bukan pembelaan:** Hasil semata tidak membuktikan adanya Catatan Konflik Hak Pemangku Kepentingan yang diwajibkan.
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Catatan Konflik Konstitusional](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Unsur-unsurnya dipetakan ke unsur Catatan Konflik yang diwajibkan dan tidak mempersempitnya
+    - hak yang bertentangan → aturan yang berlaku dan fakta pemicu;
+    - alternatif yang layak → alternatif yang dipertimbangkan;
+    - alasan pilihan paling sedikit membatasi and pertukaran kepentingan yang diterima → dasar pemilihan;
+    - penanganan ketidakpastian → bukti dan ketidakpastian; and
+    - pemicu peninjauan atau pembalikan → pemicu peninjauan.
   - **Di luar lingkup:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - risalah rapat biasa; or
+    - prosedur konflik hak Bab Dua sendiri bila tidak ada pilihan pemangku kepentingan mengikat yang bergantung pada konflik itu.
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Ukuran utama:** [Keluarga Pengukuran Partisipasi](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Gunakan untuk menanyakan apakah pilihan mengikat yang memengaruhi hak memiliki catatan konflik hak yang dapat digunakan, sehingga pertukaran kepentingan tidak disembunyikan.
 
-    **Penilaian utama:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **Penilaian utama:** Catatan Konflik Hak Pemangku Kepentingan harus mengidentifikasi
+    - hak yang bertentangan;
+    - alternatif yang layak;
+    - alasan pilihan paling sedikit membatasi;
+    - pertukaran kepentingan yang diterima;
+    - penanganan ketidakpastian; and
+    - pemicu peninjauan atau pembalikan —
+    Sesuai dengan **Pasal XXX-B** (*Prosedur Konflik Hak dan Penyelarasan Restoratif*) dan Bab Dua §12.3 (*Peminimalan Beban yang Dapat Dihindari*). Jangan gunakan daftar ini untuk mempersempit Pasal XXX-B bila pasal itu menetapkan kewajiban tambahan.
 - **Yang harus berlaku**
   - **Kegagalan utama:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Batas minimum pemilik: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - pilihan pemangku kepentingan yang mengikat ditetapkan tanpa uraian tertulis yang jelas tentang penyelesaian konflik hak ketika dampak hak itu material; or
+    - unsur Catatan Konflik Hak Pemangku Kepentingan yang diwajibkan tidak ada ketika konflik hak nyata terjadi.
+  - Batas minimum pemilik: [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

@@ -31,13 +31,13 @@ Para determinar a faixa de uma contribuição ou violação nos respectivos eixo
 
 **1. Verifique como foi produzido. Os eixos tratam isso de modo diferente.**
 
-- Contribuição (qualidade da conduta): isso pode aumentar ou limitar o benefício contado. Era rastreável, evitou transferir custos a outros, foi feito com cuidado e é compatível com a Constituição? As cinco verificações estão na [§4.2.1](#421-how-the-way-a-benefit-was-produced-affects-what-counts).
-- Violação (caráter da conduta): é registrada separadamente do tamanho do impacto. Dever, negligência, engano, ocultação, obstrução da responsabilização, coerção, violência, intenção, crueldade e viabilização estrutural moldam a responsabilidade, as salvaguardas necessárias e a resposta. A regra de que nenhum move a faixa e como registrar cada um está na [§4.2.2](#422-how-the-way-a-harm-was-caused-is-recorded).
+- Contribuição (qualidade da conduta): isso pode aumentar ou limitar o benefício contado. Era rastreável, evitou transferir custos a outros, foi feito com cuidado e é compatível com a Constituição? As cinco verificações estão na [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts).
+- Violação (caráter da conduta): é registrada separadamente do tamanho do impacto. Dever, negligência, engano, ocultação, obstrução da responsabilização, coerção, violência, intenção, crueldade e viabilização estrutural moldam a responsabilidade, as salvaguardas necessárias e a resposta. A regra de que nenhum move a faixa e como registrar cada um está na [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
 
 **2. Dimensione o benefício ou a perda. Isso determina a faixa.**
 
-[§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
 **3. Nomeie os tipos de benefício ou dano (rotas). Nomeie as formas pelas quais ocorreu o benefício ou dano verificado. Várias podem aplicar-se e se acumular. Consulte os catálogos de descritores de rotas de benefício e de dano.**
 
-[§5.1](#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](#52-violation-route-descriptor-catalog-and-measurement-roles)
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)

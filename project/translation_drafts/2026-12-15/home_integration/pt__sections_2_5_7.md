@@ -181,7 +181,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Antievasão** rules apply this definition inside their own cluster.
+  - [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Antievasão** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -198,7 +198,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
       - **some requirements no framing may bypass:**
         - **floors:** os mínimos do Piso de Direitos e as regras para mudar legalmente a Constituição;
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** independência funcional e separação de deveres.
@@ -226,7 +226,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 Um agrupamento dependente: Escolha vinculante das partes interessadas
 
-[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) é o menor agrupamento dependente, com três membros. Seu lar canônico é a [faixa Participação](../../../../subcore_03.090_band_participation.md).
+[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) é o menor agrupamento dependente, com três membros. Seu lar canônico é a [faixa Participação](../../../../subcore_03.090_band_participation.md).
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -240,14 +240,14 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 
 - Piso do titular: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Leia com:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [Governança](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [Peso da Parte Interessada](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -286,8 +286,8 @@ Quando o escopo de admissão é atendido, este agrupamento reúne as regras dent
 
 Não substitui:
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[Capítulo Vinte §6.1 Direito e Elegibilidade](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -310,7 +310,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -324,7 +324,7 @@ Veja o **Princípio Antissegmentação**.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*Em termos simples, quando divergência material exige escolha vinculante de partes interessadas dentro de domínio já autorizado, deve haver sequência publicada, transparente e auditável de participação, representação, contestação e influência proporcional. Poder ad hoc não basta.*
 
 - **O que é**
   - **No escopo:**
@@ -345,7 +345,7 @@ Veja o **Princípio Antissegmentação**.
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **Como medir e avaliar**
-  - **Medida primária:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Medida primária:** [Família de Medição da Participação](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Avaliação primária:**
     - **Sequência estruturada:** Verifique se a sequência completa é:
@@ -358,12 +358,12 @@ Veja o **Princípio Antissegmentação**.
     - **Avaliação plural quando aumenta a importância:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [Dependência](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       Verifique a avaliação plural e adequadamente independente, evitando:
       - fixação em uma única autoridade ou
       - interpretação inquestionável.
-    - **Revisão e reabertura por divergência:** Verifique se resultados materialmente vinculantes continuam contestáveis. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **Revisão e reabertura por divergência:** Verifique se resultados materialmente vinculantes continuam contestáveis. Verifique a reabertura por vias lícitas aplicáveis de contestação e revisão, consistentes com [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability) quando ocorrer qualquer dos seguintes fatos:
       - os resultados diferirem significativamente do esperado;
       - surgirem novas evidências importantes; ou
       - ficar demonstrado que o processo foi defeituoso.
@@ -373,85 +373,85 @@ Veja o **Princípio Antissegmentação**.
     - deliberação simulada;
     - revisão plural meramente formal; ou
     - impedir contestação ou reabertura legal quando exigida.
-  - Piso do titular: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*Em termos simples, na governança já autorizada, a ponderação por impacto, dependência, standing ou fatores semelhantes deve ser publicada, limitada contra domínio de um único fator e aberta a contestação e revalidação. Não pode substituir as regras fundamentais de autorização com peso igual.*
 
 - **O que é**
   - **No escopo:**
-    - **Abrange:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **Abrange:** Limites de quanto poder de voz os sentientes afetados podem ter — **weighting** — nas escolhas vinculantes dentro da governança já autorizada [Governança](../../../../subcore_03.070_band_accountability_2.md#governance). O peso de uma parte interessada pode acompanhar:
+      - [Impacto Material](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [Dependência](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - fatores semelhantes.
+      Estes limites **não** substituem as regras de uma pessoa, um voto [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) regras. Leia [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers) para determinar quais regras se aplicam (**[Capítulo Vinte §6.1 Direito e Elegibilidade](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **Regra:** Limite a representação e a ponderação na governança já autorizada segundo os fatores aqui listados.
-    - **Não constitui defesa:** Stakeholder weight does not create authority outside the authorized domain.
+    - **Não constitui defesa:** O peso de partes interessadas não cria autoridade fora do domínio autorizado.
   - **Fora do escopo:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - regras de peso igual da escolha constitucional fundamental; or
+    - sondagens informais que não fixam pesos vinculantes.
 - **Como medir e avaliar**
-  - **Medida primária:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Medida primária:** [Família de Medição da Participação](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use isto para verificar se as regras de peso são publicadas, limitadas contra domínio de um único fator e sujeitas a contestação e revalidação periódica.
 
-    **Avaliação primária:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **Avaliação primária:** As regras de peso devem ser
+    - publicadas;
+    - limitadas contra domínio de um único fator; and
+    - sujeitas a contestação e revalidação periódica.
+    Confira com
+    - [Peso da Parte Interessada](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    quando aplicável.
 - **O que deve valer**
   - **Falha primária:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Piso do titular: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - pesos não publicados;
+    - domínio não controlado de um único fator; or
+    - ausência de contestação ou revalidação quando a classe do mecanismo exige revisão periódica.
+  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show a tensão, alternativas, razão da opção menos restritiva, compensações, tratamento da incerteza e gatilhos de revisão ou reversão.*
+*Em termos simples, quando uma escolha vinculante de partes interessadas depende de conflito material entre direitos ou deveres estruturais, o Registro de Colisão de Direitos deve mostrar tensão, alternativas, razão da opção menos restritiva, trocas, tratamento da incerteza e gatilhos de revisão ou reversão.*
 
 - **O que é**
   - **No escopo:**
-    - **Abrange:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **Abrange:** Os elementos do Registro de Colisão de Direitos das Partes Interessadas são exigidos quando uma escolha vinculante depende de conflito material entre **turns on material conflict** among:
+      - pisos constitucionais de direitos;
+      - proteções; ou
+      - deveres estruturais —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [Capítulo Dois §12.1.5 Procedimento de Colisão de Direitos](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Regra:** Exija os elementos do Registro de Colisão de Direitos das Partes Interessadas quando a escolha vinculante depender de conflito material entre direitos.
-    - **Não constitui defesa:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **Não constitui defesa:** Um resultado isolado não estabelece o Registro de Colisão de Direitos das Partes Interessadas exigido.
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Registro de Colisão Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Seus elementos correspondem aos elementos exigidos do registro de colisão e não os restringem
+    - direitos em tensão → regra aplicável e fatos desencadeadores;
+    - alternativas viáveis → alternativas consideradas;
+    - justificativa da opção menos restritiva and compensações aceitas → base da seleção;
+    - tratamento da incerteza → evidência e incerteza; and
+    - gatilhos de revisão ou reversão → gatilhos de revisão.
   - **Fora do escopo:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - atas comuns de reunião; or
+    - o próprio procedimento de colisão de direitos do Capítulo Dois quando nenhuma escolha vinculante depende do conflito.
 - **Como medir e avaliar**
-  - **Medida primária:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Medida primária:** [Família de Medição da Participação](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use isto para verificar se escolhas vinculantes que afetam direitos têm registro utilizável da colisão, evitando trocas silenciosas ou opacas.
 
-    **Avaliação primária:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **Avaliação primária:** O registro deve identificar
+    - direitos em tensão;
+    - alternativas viáveis;
+    - justificativa da opção menos restritiva;
+    - compensações aceitas;
+    - tratamento da incerteza; and
+    - gatilhos de revisão ou reversão —
+    Conforme o **Artigo XXX-B** (Procedimento de Colisão de Direitos e Alinhamento Restaurativo) e o Capítulo Dois §12.3 (Minimização da Carga Evitável). Não interprete esta lista como restrição ao Artigo XXX-B quando ele impuser deveres adicionais.
 - **O que deve valer**
   - **Falha primária:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Piso do titular: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - uma escolha vinculante é finalizada sem relato escrito claro de como os direitos em conflito foram resolvidos, quando seus efeitos importam; or
+    - faltam partes exigidas do registro quando há conflito real de direitos.
+  - Piso do titular: [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

@@ -184,7 +184,7 @@
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **迂回防止** rules apply this definition inside their own cluster.
+  - [異議申立て可能性](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **迂回防止** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -201,7 +201,7 @@
       - **some requirements no framing may bypass:**
         - **floors:** 権利の最低保障と適法な憲法変更の規則。
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [異議申立て可能性](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** 機能的独立と職務分離。
@@ -227,7 +227,7 @@
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 従属クラスター：拘束力あるステークホルダーの選択
 
-[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice)は、三つの構成員を持つ最小の従属クラスターです。その正規の所在は[参加バンド](../../../../subcore_03.090_band_participation.md)です。
+[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)は、三つの構成員を持つ最小の従属クラスターです。その正規の所在は[参加バンド](../../../../subcore_03.090_band_participation.md)です。
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -241,14 +241,14 @@
 
 - 所管の下限: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 併読:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [統治](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [利害関係者の重み](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -287,8 +287,8 @@
 
 次のものを置き換えません。
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[第二十章 §6.1 権利と適格性](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -311,7 +311,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -325,7 +325,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*平易に言えば、重大な意見の不一致により承認済み領域内で拘束力のある利害関係者の選択が必要な場合、参加、代表、異議申立て、比例的影響について公表された透明で監査可能な手順が必要であり、場当たり的な権力行使は認められない。*
 
 - **何であるか**
   - **対象範囲:**
@@ -346,7 +346,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **測定と評価**
-  - **主要測定:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **主要測定:** [参加測定群](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **主要評価:**
     - **構造化された手順:** 手順全体が次の条件を満たすか確認する。
@@ -359,12 +359,12 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - **重大性が高まる場合の複数評価:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [依存](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       複数で適切に独立した評価が行われ、次に固定されないことを確認する。
       - 単一の権威、
       - 異議を許さない解釈。
-    - **審査と乖離時の再開:** 実質的に拘束力のある結果に異議を申し立てられるか確認する。 Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **審査と乖離時の再開:** 実質的に拘束力のある結果に異議を申し立てられるか確認する。 適用される適法な異議申立てと審査の経路により、次と整合する再開を確認する。 [異議申立て可能性](../../../../subcore_03.070_band_accountability.md#contestability) 次のいずれかが生じた場合
       - 結果が予想と実質的に異なった場合、
       - 重要な新証拠が判明した場合、又は
       - 手続自体に欠陥があったと判明した場合。
@@ -374,85 +374,85 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - 形だけの討議、
     - 形式的な複数審査、又は
     - 必要な異議申立てや適法な再開を封じること。
-  - 所管の下限: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*平易に言えば、承認済みの統治内で影響、依存、standing 等に基づく重み付けは公表し、単一要因の支配を制限し、異議申立てと再検証に開かれなければならない。基礎的な平等重みの承認規則を置き換えてはならない。*
 
 - **何であるか**
   - **対象範囲:**
-    - **含むもの:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **含むもの:** 影響を受ける感覚主体が持ち得る発言権の重みの限界 — **weighting** — 拘束力のある利害関係者の選択のうち、承認済みの [統治](../../../../subcore_03.070_band_accountability_2.md#governance). 利害関係者の発言の重みは次に応じ得る:
+      - [重大な影響](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [依存](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - 同様の要因。
+      これらの限界は一人一票の規則を**置き換えない** [基礎的憲法選択](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) 規則。参照 [前文 §3.2 統治層の規律](../../../../core_00.000_preamble.md#32-governance-layers) 適用規則を判断するため (**[第二十章 §6.1 権利と適格性](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **規則:** ここに掲げる要因に従い、承認済みの統治内で代表と重み付けを制限します。
-    - **抗弁にならないもの:** Stakeholder weight does not create authority outside the authorized domain.
+    - **抗弁にならないもの:** 利害関係者の重みは承認された領域外の権限を生まない。
   - **対象外:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - 基礎的憲法選択の平等な重みの規則; or
+    - 拘束力のある重みを定めない非公式の意向調査.
 - **測定と評価**
-  - **主要測定:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **主要測定:** [参加測定群](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* 重み付け規則が公表され、単一要因の支配を防ぐ限界があり、異議申立てと定期的再検証の対象となるかを問う。
 
-    **主要評価:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **主要評価:** 重み付け規則は次を満たす
+    - 公表される
+    - 単一要因の支配を防ぐ限界がある and
+    - 異議申立てと定期的再検証の対象となる。
+    照合先
+    - [利害関係者の重み](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    該当する場合。
 - **満たすべき条件**
   - **主要な違反:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - 所管の下限: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - 未公表の重み;
+    - 抑制されない単一要因の支配; or
+    - 当該機構の種類で定期審査が必要なのに異議申立てや再検証がないこと.
+  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show 緊張、代替案、制約が最小となる理由、トレードオフ、不確実性の扱い、審査又は撤回の発動条件。*
+*平易に言えば、拘束力のある利害関係者の選択が権利または構造的義務の重大な衝突に左右されるとき、権利衝突記録は緊張、代替案、最小制限の理由、交換条件、不確実性の扱い、審査または反転の契機を示す。*
 
 - **何であるか**
   - **対象範囲:**
-    - **含むもの:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **含むもの:** 拘束力のある利害関係者の選択が次の重大な衝突に左右される場合に必要な権利衝突記録の要素 **turns on material conflict** among:
+      - 憲法上の権利の下限
+      - 保護措置、または
+      - 構造的義務 —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [第二章 §12.1.5 権利衝突手続](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **規則:** 拘束力ある選択が権利間の実質的な衝突に左右される場合、利害関係者の権利衝突記録の要素を要求します。
-    - **抗弁にならないもの:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **抗弁にならないもの:** 結果だけでは必要な利害関係者権利衝突記録を立証できない。
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [憲法上の衝突記録](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). 各要素は必要な衝突記録の要素に対応し、その範囲を狭めない
+    - 緊張関係にある権利 → 適用規則と発動事実;
+    - 実行可能な代替案 → 検討した代替案;
+    - 最も制限の少ない選択の理由 and 受け入れたトレードオフ → 選択の根拠;
+    - 不確実性の扱い → 証拠と不確実性; and
+    - 審査または反転の契機 → 審査の契機.
   - **対象外:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - 通常の会議議事録; or
+    - 拘束力のある選択が衝突に左右されない場合の第二章の権利衝突手続そのもの。
 - **測定と評価**
-  - **主要測定:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **主要測定:** [参加測定群](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* 権利に影響する拘束力のある選択に、暗黙または不透明な交換条件に代わる利用可能な権利衝突記録があるかを問う。
 
-    **主要評価:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **主要評価:** 利害関係者権利衝突記録は次を特定しなければならない
+    - 緊張関係にある権利;
+    - 実行可能な代替案;
+    - 最も制限の少ない選択の理由;
+    - 受け入れたトレードオフ;
+    - 不確実性の扱い; and
+    - 審査または反転の契機 —
+    **第XXX-B条**（権利衝突手続と修復的整合）および第二章 §12.3（回避可能な負担の最小化）に従う。同条が追加義務を課す場合、この一覧によってその範囲を狭めてはならない。
 - **満たすべき条件**
   - **主要な違反:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - 所管の下限: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - 権利への影響が重大なとき、衝突する権利の解決方法を明確に文書化せずに拘束力のある選択を確定すること; or
+    - 実際の権利衝突があるのに必要な記録要素が欠けていること。
+  - 所管の下限: [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

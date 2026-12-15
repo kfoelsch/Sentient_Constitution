@@ -1,0 +1,5 @@
+<!-- Unreviewed current-source prose adaptation of §3. Trace, index and labels remain open. -->
+
+Cette section régit l’interprétation et l’application des définitions selon le comportement et les résultats observables en pleine condition fonctionnelle. Sont interdites les interprétations, constructions et conduites qui réduisent la portée sémantique, de mesure, d’évaluation ou de conformité des composantes O, M, A et C. Le §4 précise la non-conformité observable et le contournement. L’équivalence fonctionnelle prime sur le nom, la structure, la décomposition, la représentation ou l’intention déclarée ; les résultats gouvernent classification et évaluation. Les normes d’évaluation, la suffisance des preuves et leur charge relèvent exclusivement de 3-A §3 et 3-C §§3 et 7.
+
+[§4](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) · [3-A](../../../../subcore_03.010_definition_structure.md) · [3-C](../../../../subcore_03.030_burden_traceability_verification.md)

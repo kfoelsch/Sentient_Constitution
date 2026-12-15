@@ -10,9 +10,9 @@ Sections 1–3 and 7 retain historical material; sections 4 and 6 have partial c
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Глава три](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
-> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
+> **Upstream:** [Глава три](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](../../../../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -42,9 +42,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 **Цель:** Subcore 3-C делает заявление о соответствии проверяемым другими, а не требующим доверия. Тот, кто заявляет, что система соответствует требованиям, должен это доказать. Доказательство связывает требования каждого применимого определения с фактическими действиями системы в форме, которую сентенты вне системы могут исследовать и проверить. Безопасность может ограничить способ, время и адресатов представления доказательств, но не отменяет обязанность их предоставить.
 
-**Роль и сфера действия:** [Subcores 3-A–3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) устанавливают правила для каждого заявления о соответствии. Механика определений в 3-A и [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), а также сами определения принимаются как заданные. [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) дает обзор; Subcores 3-D–3-O содержат их полностью и перечислены в [компасе](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). Эти правила применяются при сертификации в Chapter Eight и к проверенным фактам для Standing Records в Chapter Fourteen. Действующая сертификация не позволяет обойти 3-A–3-C (§7).
+**Роль и сфера действия:** [Subcores 3-A–3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) устанавливают правила для каждого заявления о соответствии. Механика определений в 3-A и [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), а также сами определения принимаются как заданные. [Глава три](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) дает обзор; Subcores 3-D–3-O содержат их полностью и перечислены в [компасе](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). Эти правила применяются при сертификации в Chapter Eight и к проверенным фактам для Standing Records в Chapter Fourteen. Действующая сертификация не позволяет обойти 3-A–3-C (§7).
 
-**Сфера действия:** §3 распределение бремени; §4 прослеживаемость; §5 наблюдаемость; §6 проверка с учетом ограничений безопасности; §7 стандарт доказательств соответствия; §8 связь с сертификацией системного согласования. Процесс сертификации относится к [Subcore 8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); значение определений — к Chapter Three; Standing Records и их последствия — к [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+<!-- New AI-assisted scope update; fluent review pending. -->
+Сфера действия: распределение бремени (§3), прослеживаемость (§4), наблюдаемость (§5), проверка с ограничениями безопасности (§6) и стандарт доказательств (§7). Процессы и записи сертификации относятся к 8-B/8-F для систем и 9-B/9-F для учреждений. Значение определений относится к Главе Три, записи статуса и их последствия — к 10-B.
 
 <a id="why-the-burden-of-proof-exists"></a>
 <a id="2-why-the-burden-of-proof-exists"></a>
@@ -54,7 +55,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 Обычно пострадавший сентент меньше всех знает о работе системы, а оператор — больше всех. Если бы бремя лежало на пострадавшем, многие нарушения нельзя было бы выявить. Поэтому бремя возлагается на заявляющего о соответствии, а доказательства должны быть прослеживаемыми, доступными для проверки и проверяемыми другими, даже если безопасность ограничивает способ или время показа. Так заявление не становится обещанием, которое никто не может проверить.
 
-**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](../../../../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
+**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) and [Article XVIII-A](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
 
 
 > **Стадированное добавление §3 из текущего источника (пока не интегрировано):** этот перевод остается отдельным от неизмененного прежнего текста. Он не перенумеровывает этот текст и не подтверждает точность всего файла.
@@ -62,7 +63,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 Исключительное применение и распределение бремени доказывания
 
-*Простыми словами: тот, кто заявляет о соответствии требованиям, должен доказать это посредством единой проверки из пяти этапов. Если любой этап не пройден, заявление не подтверждается.*
+*Простыми словами: тот, кто заявляет о соответствии требованиям, должен доказать это посредством единой проверки из пяти этапов. Если любой этап не пройден, заявление не подтверждается. Действующая сертификация не снимает этого бремени.*
 
 В этом разделе указано, кто несет бремя доказывания и как обеспечивается исполнение настоящей главы:
 
@@ -90,7 +91,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - простой язык **не** меняет и не снижает требования Subcores 3-A–3-C;
 - если версия простым языком отличается от определений или правил проверки в Subcores 3-A–3-C, применяются правила этих сабкоров, а не версия простым языком; и
-- использование жаргона, нагромождения сложности или непрозрачности для блокирования [оспоримости](../../../../subcore_03.070_band_accountability.md#contestability) или доступа к [Статье XVII: Аудит, прозрачность и независимая проверка](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) является несоблюдением требований настоящей главы и **Главы второй §5.2 — Доступность простого языка (обязанность участия и ответственного управления)**.
+- использование жаргона, нагромождения сложности или непрозрачности для блокирования [оспоримости](../../../../subcore_03.070_band_accountability.md#contestability) или доступа к [Статье XVIII: Аудит, прозрачность и независимая проверка](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) является несоблюдением требований настоящей главы и **Главы второй §5.2 — Доступность простого языка (обязанность участия и ответственного управления)**.
 
 ---
 
@@ -164,12 +165,17 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 Правило наблюдаемости и верификации с учетом ограничений безопасности
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong>Прослеживаемость</strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **Основание — принципы:** [Subcore 3-C, §5 — Требование наблюдаемости прослеживаемости](#5-observability-of-traceability-requirement); [Глава вторая, §12.2 — Ограничения на эпистемическое раскрытие](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- **Дальше:** [Subcore 3-C, §7 — Стандарт доказательств соответствия](#7-compliance-evidence-standard); [Subcore 4-A — Типы данных](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types), [CS-4.305 — Типы и обработка информации](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) и [CS-4.340 — Требования к системам](../../../../corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) — пользовательские поверхности возможностей, учетные данные и обработка по типам информации.
-- **Читать вместе с:** [Предсказуемость](../../../../subcore_03.085_band_oversight.md#foreseeability) (S3-N): решения о проектировании, которые предсказуемо мешают проверке в разумно предвидимых условиях, являются несоответствием требованиям независимо от заявленной причины безопасности; [Истина](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) и [Безопасность](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2): криптография и обработка типов информации не заменяют **§§3**, **4** или **6**; также применяются **Статьи VII-A**, **VII-B**, **XVII-A** и **XVIII-A**, когда существенны ограничения на разделение сред.
+- Вышестоящие: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- Нижестоящие:
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Подкорпус 3-C раздел 7 Стандарт доказательств соответствия](#7-compliance-evidence-standard)
+- Читайте вместе с:
+  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Chapter Five §5 What System and Institutional Charters Must State](../../../../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
@@ -212,25 +218,29 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="7-compliance-evidence-standard"></a>
 #### §7 Стандарт доказательств соответствия
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong>Связи и основания</strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **Вышестоящие положения:**
-  - [Глава третья, включая ее сабкор](#3-exclusive-enforcement-and-burden-allocation);
-  - [Subcore 3-A, §3 — Компоненты определения и их совместное выполнение](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
-  - [Subcore 3-A, §4 — Требование целостности определения](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
-  - [Subcore 3-A, §5 — Согласованность всего стека определений](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
-  - [Subcore 3-B, §3 — Целостность определений и ограничения против обхода](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-B, §4 — Несоответствие, выявляемое по наблюдаемому поведению системы](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
-  - [Subcore 3-B, §4.5 — Целостность при неопределенности и запрет ее эксплуатации](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6) — содержательные правила об определениях и несоответствии; **§7** устанавливает только требования к слою доказательств и не повторяет эти правила.
-- **Нижестоящие положения:** [Subcore 10-B — Записи о статусе](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- **Читать вместе с:**
-  - [Subcore 3-C, §4 — Требование прослеживаемости определения](#4-definition-traceability-requirement) — неиспользование или неправильное применение любого материально необходимого конституционного определения полностью обесценивает связанную оценку, доказательства и вывод о соответствии;
-  - [Глава вторая, §12 — Процесс разрешения конституционных коллизий](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
-  - [Две конституционные цели](../../../../core_00.000_preamble.md#two-constitutional-aims), когда масштабирование затрагивает компромиссы между благополучием сентентов и долгосрочной устойчивостью;
-  - [Безопасность (конституционное ограничение)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
-  - [Истина (конституционное ограничение)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); и
-  - [Эпистемическая добросовестность](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M) — соответствие научным данным для эмпирических, прогностических и причинных утверждений.
+- Вышестоящие:
+  - [Глава три](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
+  - Subcore 3-A:
+    - [Подкорпус 3-A §3 Компоненты определения и совместное выполнение](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+    - [Подкорпус 3-A §4 Требование целостности определения](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+    - [Подкорпус 3-A §5 Согласованность системы определений](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - Subcore 3-B:
+    - [Подкорпус 3-B раздел 3 Целостность определения и ограничения обхода](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Подкорпус 3-B раздел 4 Несоответствие по наблюдаемому поведению системы](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+    - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
+- Нижестоящие: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- Читайте вместе с:
+  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
+  - for science-informed evidence alignment on empirical, predictive, or causal claims:
+    - [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2);
+    - [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N); and
+    - [Subcore 3-N — Epistemic Integrity](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-N).
 
 </details>
 

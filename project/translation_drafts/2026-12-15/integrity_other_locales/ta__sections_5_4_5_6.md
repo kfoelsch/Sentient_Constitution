@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: கூட்டுச் செயலாக்கத் தொகுப்பின் விரிவான இயக்க விதிகளையும் அமைப்பு மீறியதாகக் கண்டறியலாம். அந்தத் தொகுப்பே இயல்புநிலை விவரங்களைப் பரிந்துரைத்து அவற்றின் பயன்பாட்டைக் கூறுகிறது. §5.5: முக்கிய கண்டறிதலின் விருப்ப விவரம் வழிப்படுத்தல், தணிக்கைக்கு மட்டும். அது நாற்கூறின் உறுப்பையும் இரு நோக்கங்களின் திசையையும் குறிப்பிடலாம். வரையறை நிறைவை மாற்றாது, இரண்டாம் தீர்ப்பு உருவாக்காது, மீறல் நிகழ்வு வகை, அச்சு இடம் அல்லது நிலை விளைவைத் தீர்மானிக்காது. §5.6: 7, 8 அல்லது 9 இட மீறலுக்கு அரசியலமைப்புக்கு எதிரான தவறை அத்தியாயம் பதினான்கு மட்டுமே தீர்மானிக்கும். கண்டறிதலை ஆய்வுக்கு அனுப்பலாம், அது தானாகப் பெயரிடவோ தடுக்கவோ முடியாது.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

@@ -180,7 +180,7 @@
   - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
   - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
-  - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Против обхода** rules apply this definition inside their own cluster.
+  - [Оспоримость](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Против обхода** rules apply this definition inside their own cluster.
 
 </details>
 
@@ -197,7 +197,7 @@
       - **some requirements no framing may bypass:**
         - **floors:** минимумы Предела прав и правила законного изменения Конституции;
         - **checks:**
-          - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
+          - [Оспоримость](../../../../subcore_03.070_band_accountability.md#contestability)
           - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
           - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** функциональная независимость и разделение обязанностей.
@@ -225,7 +225,7 @@
 <a id="72-a-dependent-cluster-binding-stakeholder-choice"></a>
 #### 7.2 Зависимый кластер: Binding Stakeholder Choice
 
-[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation.md#defp2-binding-stakeholder-choice) — наименьший зависимый кластер, состоящий из трех членов. Его канонический источник — [полоса Participation](../../../../subcore_03.090_band_participation.md).
+[Binding Stakeholder Choice](../../../../subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) — наименьший зависимый кластер, состоящий из трех членов. Его канонический источник — [полоса Participation](../../../../subcore_03.090_band_participation.md).
 
 <!-- ch3-example:start subcore_03.090_band_participation_2.md#binding-stakeholder-choice-cluster #### Def.P2 Binding Stakeholder Choice -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -239,14 +239,14 @@
 
 - Минимум владельца: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Читать вместе:
-  - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
+  - [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers);
   - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
   - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
   - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
-  - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
+  - [Управление](../../../../subcore_03.070_band_accountability_2.md#governance),
   - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
-  - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
-  - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
+  - [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
+  - [Вес заинтересованной стороны](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
   - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
@@ -285,8 +285,8 @@
 
 Не заменяет:
 
-- [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
-- equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
+- [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice);
+- equal-weight authorization rules under **[Глава двадцать §6.1 Право и соответствие требованиям](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
 When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
@@ -309,7 +309,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
 - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
-- [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
+- [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
 
@@ -323,7 +323,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
-*In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
+*Простыми словами, если существенное разногласие требует обязательного выбора заинтересованных сторон в уже разрешенной области, нужна опубликованная, прозрачная и проверяемая последовательность участия, представительства, оспаривания и пропорционального влияния. Произвольная власть недопустима.*
 
 - **Что это**
   - **В сфере действия:**
@@ -344,7 +344,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - unilateral operator decrees; or
     - Foundational Constitutional Choice equal-weight voting rules used inside already-authorized Stakeholder System Participation decisions.
 - **Как измерять и оценивать**
-  - **Основное измерение:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
+  - **Основное измерение:** [Семейство измерений участия](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the full published sequence is real — deliberation, plural evaluation where stakes rise, and lawful reopening — not a rubber stamp.
 
     **Основная оценка:**
     - **Структурированная последовательность:** Проверьте, что вся последовательность:
@@ -357,12 +357,12 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - **Множественная оценка при росте значимости:** when any of the following rises:
       - impact;
       - irreversibility;
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency); or
+      - [Зависимость](../../../../subcore_03.075_band_continuity_3.md#dependency); or
       - uncertainty,
       Проверьте наличие множественной и надлежащим образом независимой оценки вместо:
       - закрепления единственной власти или
       - закрепления неоспоримого толкования.
-    - **Пересмотр и возобновление при расхождении:** Проверьте, можно ли по-прежнему оспорить существенно обязательные результаты. Verify reopening through applicable lawful challenge and review routes consistent with [Contestability](../../../../subcore_03.070_band_accountability.md#contestability) when any of the following arises:
+    - **Пересмотр и возобновление при расхождении:** Проверьте, можно ли по-прежнему оспорить существенно обязательные результаты. Проверьте возобновление через применимые законные пути оспаривания и пересмотра в соответствии с [Оспоримость](../../../../subcore_03.070_band_accountability.md#contestability) при возникновении любого из следующего:
       - результаты существенно отличаются от ожидаемых;
       - появились важные новые свидетельства; или
       - выявлен дефект самого процесса.
@@ -372,85 +372,85 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
     - мнимое обсуждение;
     - формальное одобрение под видом множественной проверки; или
     - блокирование требуемого оспаривания или законного возобновления.
-  - Минимум владельца: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
-*In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
+*Простыми словами, в уже разрешенном управлении вес по воздействию, зависимости, standing или сходным факторам должен публиковаться, ограничиваться против доминирования одного фактора и допускать оспаривание и повторную проверку. Он не заменяет основополагающие правила равного веса при авторизации.*
 
 - **Что это**
   - **В сфере действия:**
-    - **Охватывает:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](../../../../subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-      - [Material Impact](../../../../subcore_03.085_band_oversight.md#material-impact);
-      - [Dependency](../../../../subcore_03.075_band_continuity_3.md#dependency);
+    - **Охватывает:** Пределы влияния затронутых чувствующих субъектов — **weighting** — в обязательном выборе внутри уже разрешенного управления [Управление](../../../../subcore_03.070_band_accountability_2.md#governance). Вес голоса заинтересованной стороны может учитывать:
+      - [Существенное воздействие](../../../../subcore_03.085_band_oversight.md#material-impact);
+      - [Зависимость](../../../../subcore_03.075_band_continuity_3.md#dependency);
       - **standing**; or
-      - similar factors.
-      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
+      - подобные факторы.
+      Эти пределы **не** заменяют правило один человек один голос [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice) правила. См. [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers) чтобы определить применимые правила (**[Глава двадцать §6.1 Право и соответствие требованиям](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**).
     - **Правило:** Ограничивайте представительство и взвешивание в уже разрешенном управлении по указанным здесь факторам.
-    - **Не является защитой:** Stakeholder weight does not create authority outside the authorized domain.
+    - **Не является защитой:** Вес заинтересованной стороны не создает полномочий вне разрешенной области.
   - **Вне сферы действия:**
-    - foundational constitutional choice equal-weight rules; or
-    - informal straw polls that do not set binding stakeholder weights.
+    - правила равного веса основополагающего конституционного выбора; or
+    - неформальные опросы без установления обязательных весов.
 - **Как измерять и оценивать**
-  - **Основное измерение:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether weighting rules are published, bounded against single-factor dominance, and subject to contest and periodic revalidation.
+  - **Основное измерение:** [Семейство измерений участия](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Проверьте, опубликованы ли правила веса, ограничено ли доминирование одного фактора и доступны ли оспаривание и периодическая повторная проверка.
 
-    **Основная оценка:** Weighting rules must be:
-    - published;
-    - bounded against single-factor dominance; and
-    - subject to contest and periodic revalidation.
-    Cross-check against:
-    - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
+    **Основная оценка:** Правила веса должны быть
+    - опубликованы;
+    - ограничены против доминирования одного фактора; and
+    - доступны для оспаривания и периодической повторной проверки.
+    Сверьте с
+    - [Вес заинтересованной стороны](../../../../subcore_03.090_band_participation.md#stakeholder-weight); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*)
-    where applicable.
+    где применимо.
 - **Что должно выполняться**
   - **Основное нарушение:**
-    - unpublished weights;
-    - unchecked single-factor dominance; or
-    - absent contest or revalidation where periodic review is required for the mechanism class.
-  - Минимум владельца: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - неопубликованные веса;
+    - неконтролируемое доминирование одного фактора; or
+    - отсутствие оспаривания или повторной проверки при обязательном периодическом пересмотре.
+  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 
 ---
 
 ###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
-*In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show напряжение, альтернативы, обоснование наименее ограничительного решения, компромиссы, учет неопределенности и основания пересмотра или отмены.*
+*Простыми словами, когда обязательный выбор заинтересованных сторон зависит от существенного конфликта прав или структурных обязанностей, запись о конфликте прав должна показывать противоречие, альтернативы, обоснование наименее ограничительного выбора, компромиссы, учет неопределенности и основания пересмотра или отмены.*
 
 - **Что это**
   - **В сфере действия:**
-    - **Охватывает:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-      - constitutional Rights Floors;
-      - protections; or
-      - structural duties —
+    - **Охватывает:** Элементы записи о конфликте прав заинтересованных сторон требуются, когда обязательный выбор зависит от существенного конфликта между **turns on material conflict** among:
+      - конституционными минимумами прав;
+      - защитой; или
+      - структурными обязанностями —
       the **Stakeholder System Participation** record discipline read together with:
-      - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - [Глава два §12.1.5 Процедура конфликта прав](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Правило:** Требуйте элементы Записи о столкновении прав заинтересованных сторон, когда обязательный выбор зависит от существенного конфликта прав.
-    - **Не является защитой:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
-  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
-    - rights in tension → the operative rule and triggering facts;
-    - feasible alternatives → alternatives considered;
-    - least-restrictive rationale and accepted trade-offs → the basis for selection;
-    - uncertainty treatment → evidence and uncertainty; and
-    - review or reversal triggers → review triggers.
+    - **Не является защитой:** Один результат не подтверждает наличие требуемой записи о конфликте прав заинтересованных сторон.
+  - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Запись конституционного конфликта](../../../../subcore_03.080_band_integrative.md#constitutional-collision-record). Ее элементы соответствуют требуемым элементам записи о конфликте и не сужают их
+    - права в противоречии → применимое правило и факты, вызвавшие конфликт;
+    - осуществимые альтернативы → рассмотренные альтернативы;
+    - обоснование наименее ограничительного выбора and принятые компромиссы → основание выбора;
+    - учет неопределенности → доказательства и неопределенность; and
+    - основания пересмотра или отмены → основания пересмотра.
   - **Вне сферы действия:**
-    - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - обычные протоколы собраний; or
+    - саму процедуру конфликта прав главы два, когда обязательный выбор не зависит от конфликта.
 - **Как измерять и оценивать**
-  - **Основное измерение:** [Participation measurement family](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
+  - **Основное измерение:** [Семейство измерений участия](../../../../subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Проверьте, сопровождается ли обязательный выбор, затрагивающий права, пригодной записью конфликта без скрытых или непрозрачных компромиссов.
 
-    **Основная оценка:** The Stakeholder Rights-Collision Record must identify:
-    - rights in tension;
-    - feasible alternatives;
-    - least-restrictive rationale;
-    - accepted trade-offs;
-    - uncertainty treatment; and
-    - review or reversal triggers —
-    consistent with **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) and Chapter Two §12.3 (*Minimization of Avoidable Burden*). Do not treat this list as narrowing **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*) where that article imposes additional duties.
+    **Основная оценка:** Запись должна указать
+    - права в противоречии;
+    - осуществимые альтернативы;
+    - обоснование наименее ограничительного выбора;
+    - принятые компромиссы;
+    - учет неопределенности; and
+    - основания пересмотра или отмены —
+    В соответствии со **статьей XXX-B** (Процедура конфликта прав и восстановительное согласование) и главой два §12.3 (Минимизация предотвратимого бремени). Этот список не сужает статью XXX-B, если она устанавливает дополнительные обязанности.
 - **Что должно выполняться**
   - **Основное нарушение:**
-    - a binding stakeholder choice is finalized without a clear written account of how colliding rights were resolved, when those rights effects matter; or
-    - the required Stakeholder Rights-Collision Record pieces are missing when a real rights conflict is in play.
-  - Минимум владельца: [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - обязательный выбор завершен без ясного письменного описания разрешения конфликта прав, когда последствия для прав существенны; or
+    - при реальном конфликте прав отсутствуют требуемые части записи.
+  - Минимум владельца: [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <!-- ch3-example:end -->

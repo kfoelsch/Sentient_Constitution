@@ -10,9 +10,9 @@ Sections 1–3 and 7 retain historical material; sections 4 and 6 have partial c
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Capítulo Três](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
-> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
+> **Upstream:** [Capítulo Três](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](../../../../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -42,9 +42,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 **Propósito:** o Subcore 3-C torna uma alegação de conformidade verificável por outras pessoas, em vez de algo que devem aceitar por confiança. Quem afirma que um sistema está em conformidade deve prová-lo. A prova conecta cada definição aplicável ao que o sistema realmente faz, em forma que sencientes externos possam inspecionar e testar. A segurança pode limitar como, quando e a quem a prova é mostrada, mas não elimina o dever de apresentá-la.
 
-**Papel e escopo:** [Subcores 3-A a 3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) estabelecem as regras para toda alegação de conformidade. A mecânica das definições em 3-A e [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), e as próprias definições, são fixas. O [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) oferece o resumo; Subcores 3-D–3-O as apresentam por completo e estão listados na [bússola](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). As regras são aplicadas na certificação do Chapter Eight e aos fatos verificados usados nos Standing Records do Chapter Fourteen. Uma certificação vigente não contorna 3-A–3-C (§7).
+**Papel e escopo:** [Subcores 3-A a 3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) estabelecem as regras para toda alegação de conformidade. A mecânica das definições em 3-A e [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance), e as próprias definições, são fixas. O [Capítulo Três](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) oferece o resumo; Subcores 3-D–3-O as apresentam por completo e estão listados na [bússola](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). As regras são aplicadas na certificação do Chapter Eight e aos fatos verificados usados nos Standing Records do Chapter Fourteen. Uma certificação vigente não contorna 3-A–3-C (§7).
 
-**Escopo:** §3 distribuição do ônus; §4 rastreabilidade; §5 observabilidade; §6 verificação limitada pela segurança; §7 padrão de evidência de conformidade; §8 relação com a Certificação de Alinhamento do Sistema. O processo de certificação fica no [Subcore 8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); o significado das definições, no Chapter Three; Standing Records e efeitos, no [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+<!-- New AI-assisted scope update; fluent review pending. -->
+Escopo: distribuição do ônus (§3), rastreabilidade (§4), observabilidade (§5), verificação sob limites de segurança (§6) e padrão de evidência (§7). Processos e registros de certificação cabem a 8-B/8-F para sistemas e 9-B/9-F para instituições. O significado das definições cabe ao Capítulo Três; registros de posição e efeitos a 10-B.
 
 <a id="why-the-burden-of-proof-exists"></a>
 <a id="2-why-the-burden-of-proof-exists"></a>
@@ -54,7 +55,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 O senciente afetado normalmente sabe menos sobre o funcionamento do sistema, enquanto o operador sabe mais. Se o ônus recaísse sobre quem sofreu o dano, muitas falhas jamais poderiam ser demonstradas. Este arquivo atribui o ônus a quem alega conformidade e exige prova rastreável, aberta à inspeção e verificável por outras pessoas, mesmo quando a segurança limita como ou quando ela pode ser mostrada. Assim, a alegação não vira uma promessa impossível de testar.
 
-**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](../../../../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
+**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) and [Article XVIII-A](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
 
 
 > **Adição de preparação da §3 da fonte atual (ainda não integrada):** esta tradução permanece separada do corpo legado, que não foi alterado. Ela não renumera esse corpo nem comprova a fidelidade do arquivo inteiro.
@@ -62,7 +63,7 @@ O senciente afetado normalmente sabe menos sobre o funcionamento do sistema, enq
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 Execução exclusiva e alocação do ônus da prova
 
-*Em termos simples: quem afirma conformidade deve prová-la por meio de uma verificação de cinco etapas. Se qualquer etapa falhar, a alegação falha.*
+*Em termos simples: quem afirma conformidade deve prová-la por meio de uma verificação de cinco etapas. Se qualquer etapa falhar, a alegação falha. Uma certificação vigente não elimina esse ônus.*
 
 Esta seção define quem tem o ônus da prova e como este capítulo é aplicado:
 
@@ -90,7 +91,7 @@ Seguem-se três regras:
 
 - a linguagem simples **não** altera nem reduz o que os Subcores 3-A a 3-C exigem;
 - se uma versão em linguagem simples disser algo diferente das regras de definição ou verificação nos Subcores 3-A a 3-C, aplicam-se as regras desses subcores, e não a versão em linguagem simples; e
-- usar jargão, complexidade acumulada ou opacidade para impedir o acesso à [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability) ou ao [Artigo XVII: Auditoria, transparência e verificação independente](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) é não conformidade sob este capítulo e a **§5.2 do Capítulo Dois — Acessibilidade da linguagem simples (dever de participação e gestão responsável)**.
+- usar jargão, complexidade acumulada ou opacidade para impedir o acesso à [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability) ou ao [Artigo XVIII: Auditoria, transparência e verificação independente](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) é não conformidade sob este capítulo e a **§5.2 do Capítulo Dois — Acessibilidade da linguagem simples (dever de participação e gestão responsável)**.
 
 ---
 
@@ -164,12 +165,17 @@ A não invocação ou a aplicação incorreta de qualquer definição do **Capí
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 Regra de observabilidade e verificação sob restrições de segurança
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong>Rastreio</strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **Origem — princípios:** [Subcore 3-C, §5 — Requisito de observabilidade da rastreabilidade](#5-observability-of-traceability-requirement); [Capítulo Dois, §12.2 — Restrições de divulgação epistêmica](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- **Destino:** [Subcore 3-C, §7 — Padrão de evidência de conformidade](#7-compliance-evidence-standard); [Subcore 4-A — Tipos de dados](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types), [CS-4.305 — Tipos e tratamento de informações](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) e [CS-4.340 — Requisitos do sistema](../../../../corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements), quanto a interfaces de capacidade voltadas ao usuário, credenciais e tratamento por tipo de informação.
-- **Leia com:** [Previsibilidade](../../../../subcore_03.085_band_oversight.md#foreseeability) (S3-N): decisões de projeto que previsivelmente impeçam a verificação em condições razoavelmente previsíveis são não conformes, qualquer que seja a justificativa de segurança declarada; [Verdade](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) e [Segurança](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2): criptografia e tratamento por tipo de informação não substituem as **seções 3**, **4** ou **6**; aplicam-se também os **Artigos VII-A**, **VII-B**, **XVII-A** e **XVIII-A** quando forem materiais as restrições de separação de ambientes.
+- Origem: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- Destino:
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subnúcleo 3-C seção 7 Padrão de Evidência de Conformidade](#7-compliance-evidence-standard)
+- Leia com:
+  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Chapter Five §5 What System and Institutional Charters Must State](../../../../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
@@ -212,25 +218,29 @@ Se um limite impedir validação independente significativa, as alegações de c
 <a id="7-compliance-evidence-standard"></a>
 #### §7 Padrão de evidência de conformidade
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong>Relações e fundamento</strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- **A montante:**
-  - [Capítulo Três, inclusive seu subcore](#3-exclusive-enforcement-and-burden-allocation);
-  - [Subcore 3-A, §3 — Componentes da definição e satisfação conjunta](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
-  - [Subcore 3-A, §4 — Requisito de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
-  - [Subcore 3-A, §5 — Consistência em toda a pilha de definições](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
-  - [Subcore 3-B, §3 — Integridade das definições e restrições contra evasão](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-B, §4 — Não conformidade decorrente do comportamento observável do sistema](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
-  - [Subcore 3-B, §4.5 — Integridade da incerteza e restrição contra exploração](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6) — regras substantivas sobre definições e não conformidade; a **§7** estabelece apenas requisitos da camada de evidência e não repete essas regras.
-- **A jusante:** [Subcore 10-B — Registros de standing](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- **Leia junto com:**
-  - [Subcore 3-C, §4 — Requisito de rastreabilidade da definição](#4-definition-traceability-requirement) — deixar de invocar ou aplicar corretamente qualquer definição constitucional materialmente exigida invalida integralmente a avaliação, as evidências e a determinação de conformidade associadas;
-  - [Capítulo Dois, §12 — Processo de resolução de colisões constitucionais](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
-  - [Dois objetivos constitucionais](../../../../core_00.000_preamble.md#two-constitutional-aims), quando a escala afeta os tradeoffs entre o bem-estar dos sencientes e a estabilidade de longo prazo;
-  - [Segurança (Restrição Constitucional)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
-  - [Verdade (Restrição Constitucional)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); e
-  - [Integridade Epistêmica](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M) — alinhamento da evidência com a ciência para alegações empíricas, preditivas ou causais.
+- Origem:
+  - [Capítulo Três](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
+  - Subcore 3-A:
+    - [Subnúcleo 3-A §3 Componentes da Definição e Satisfação Conjunta](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+    - [Subnúcleo 3-A §4 Requisito de Integridade da Definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+    - [Subnúcleo 3-A §5 Consistência na Estrutura de Definições](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - Subcore 3-B:
+    - [Subnúcleo 3-B seção 3 Integridade da Definição e Restrições Antievasão](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subnúcleo 3-B seção 4 Não Conformidade por Comportamento Observável](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+    - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
+- Destino: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- Leia com:
+  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
+  - for science-informed evidence alignment on empirical, predictive, or causal claims:
+    - [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2);
+    - [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N); and
+    - [Subcore 3-N — Epistemic Integrity](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-N).
 
 </details>
 

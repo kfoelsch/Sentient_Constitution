@@ -3,3 +3,17 @@
 Six partial, unreviewed Group B drafts for `subcore_03.010_definition_structure.md` retain historical prose and current-source updates. The source hash and section status are recorded in [coverage](coverage.jsonl).
 
 The pass updated component-entry scope statements, the failure-layer distinction, §2 references, §4.3 proxy constraints, and §5 consistency conditions and definition links. Section 5's Trace has been restored in English. Other English Trace and navigation text still needs localization. Check retained prose against the current source, especially §§2, 3.1–3.3, 4.1 and 4.3. [Link checks](link_checks.json) cover file targets and explicit local anchors only. Semantic link review and independent fluent review remain necessary before synchronization. Published translations are unchanged.
+
+## Component scope pass
+
+The six drafts now identify Subcores 3-D to 3-O explicitly in the §3.2 and
+§3.3 measurement/assessment pairing paragraphs. Retained §2, §3.1, §4.1 and
+widget wording still needs independent semantic and terminology review.
+
+## Navigation and section 2 check
+
+All six drafts retain the current §2, §3.3 and §4 link targets in the
+English source. Clear navigation labels and selected linked titles were
+localized in the widgets. English explanations, longer titles and Trace
+annotations still require localization and semantic review. The §2 prose
+requires independent fidelity and terminology review.

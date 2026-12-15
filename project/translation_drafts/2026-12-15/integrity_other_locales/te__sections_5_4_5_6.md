@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: ఉమ్మడి అమలు సమాహారంలోని వివరణాత్మక నిర్వహణ నియమాలకు అననుసరణ కూడా నిర్ధారించవచ్చు. ఆ సమాహారమే ప్రామాణిక ప్రొఫైళ్లను సూచించి వాటి వినియోగాన్ని చెబుతుంది. §5.5: ముఖ్య నిర్ధారణకు ఐచ్ఛిక ప్రొఫైల్ మార్గనిర్దేశం, ఆడిట్ కోసమే. చతుష్టయ భాగం, రెండు లక్ష్యాల దిశను పేర్కొనవచ్చు, కానీ నిర్వచన నెరవేర్పును మార్చదు, రెండో తీర్పును సృష్టించదు, ఉల్లంఘన ఘటన రకం, అక్ష స్థానం లేదా స్థితి ప్రభావాన్ని నిర్ణయించదు. §5.6: 7, 8 లేదా 9 స్థానాల్లో ఉల్లంఘనకు రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తనను పన్నెండవది కాదు, పద్నాలుగవ అధ్యాయం మాత్రమే నిర్ణయిస్తుంది. నిర్ధారణను సమీక్షకు పంపవచ్చు, అది స్వయంగా హోదాను నిర్ణయించదు లేదా అడ్డుకోదు.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

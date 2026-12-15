@@ -1,0 +1,5 @@
+<!-- Unreviewed current-source prose adaptation of §3. Trace, index and labels remain open. -->
+
+Esta sección rige la interpretación y aplicación práctica de definiciones según el comportamiento y los resultados observables bajo condiciones funcionales completas. Se prohíben interpretaciones, construcciones y conductas que debiliten el alcance semántico, de medición, evaluación y cumplimiento de los componentes O, M, A y C. §4 especifica el incumplimiento observable y la evasión. La equivalencia funcional prevalece sobre nombre, estructura, descomposición, representación o intención declarada; los resultados gobiernan clasificación y evaluación. Los estándares de evaluación, suficiencia probatoria y carga de prueba corresponden exclusivamente a 3-A §3 y 3-C §§3 y 7.
+
+[§4](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) · [3-A](../../../../subcore_03.010_definition_structure.md) · [3-C](../../../../subcore_03.030_burden_traceability_verification.md)

@@ -31,13 +31,13 @@ Coverage: section 4 opening, 4.1 introduction, and 4.2 introduction and steps 1�
 
 **1. परिणाम कसा निर्माण झाला ते तपासा. दोन्ही अक्षांत त्याची हाताळणी वेगळी आहे.**
 
-- योगदान (वर्तनाची गुणवत्ता): यामुळे मोजला जाणारा लाभ वाढू किंवा मर्यादित होऊ शकतो. तो मागोवा घेण्याजोगा होता का, खर्च इतरांवर ढकलणे टाळले का, काळजीपूर्वक केला का आणि संविधानाशी सुसंगत आहे का? पाच तपासण्या [§4.2.1](#421-how-the-way-a-benefit-was-produced-affects-what-counts) मध्ये आहेत.
-- उल्लंघन (वर्तनाचे स्वरूप): ते परिणामाच्या आकारापासून स्वतंत्र नोंदवले जाते. कर्तव्य, निष्काळजीपणा, फसवणूक, लपवणे, उत्तरदायित्वात अडथळा, सक्ती, हिंसा, हेतू, क्रूरता आणि संरचनात्मक प्रोत्साहन जबाबदारी, आवश्यक संरक्षण व प्रतिसाद घडवतात. यांपैकी काहीही स्तर बदलत नाही हा नियम आणि नोंदवण्याच्या पद्धती [§4.2.2](#422-how-the-way-a-harm-was-caused-is-recorded) मध्ये आहेत.
+- योगदान (वर्तनाची गुणवत्ता): यामुळे मोजला जाणारा लाभ वाढू किंवा मर्यादित होऊ शकतो. तो मागोवा घेण्याजोगा होता का, खर्च इतरांवर ढकलणे टाळले का, काळजीपूर्वक केला का आणि संविधानाशी सुसंगत आहे का? पाच तपासण्या [§4.2.1](../../../../subcore_10.040_standing_measurement.md#421-how-the-way-a-benefit-was-produced-affects-what-counts) मध्ये आहेत.
+- उल्लंघन (वर्तनाचे स्वरूप): ते परिणामाच्या आकारापासून स्वतंत्र नोंदवले जाते. कर्तव्य, निष्काळजीपणा, फसवणूक, लपवणे, उत्तरदायित्वात अडथळा, सक्ती, हिंसा, हेतू, क्रूरता आणि संरचनात्मक प्रोत्साहन जबाबदारी, आवश्यक संरक्षण व प्रतिसाद घडवतात. यांपैकी काहीही स्तर बदलत नाही हा नियम आणि नोंदवण्याच्या पद्धती [§4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) मध्ये आहेत.
 
 **2. लाभ किंवा तोटा किती मोठा आहे ते मोजा. यावर स्तर ठरतो.**
 
-[§8](#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
 **3. लाभ किंवा हानीच्या प्रकारांना (मार्गांना) नावे द्या. सत्यापित लाभ किंवा हानी ज्या मार्गांनी झाली ते नोंदवा. अनेक मार्ग लागू होऊन एकत्र येऊ शकतात. लाभ-मार्ग आणि हानी-मार्ग वर्णक सूची पाहा.**
 
-[§5.1](#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](#52-violation-route-descriptor-catalog-and-measurement-roles)
+[§5.1](../../../../subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) · [§5.2](../../../../subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles)

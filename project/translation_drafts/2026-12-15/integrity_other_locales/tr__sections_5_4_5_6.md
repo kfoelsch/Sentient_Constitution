@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: Ortak uygulama bütününün ayrıntılı işletim kurallarına uyumsuzluk da saptanabilir. Varsayılan profilleri ve uygulanmalarını o bütün belirtir. §5.5: Maddi bulgunun isteğe bağlı profili yalnız yönlendirme ve denetim içindir. Dörtlünün unsurunu ve iki amacın yönünü adlandırabilir, tanımın karşılanmasını değiştirmez, ikinci hüküm oluşturmaz, ihlal olay türünü, eksen konumunu veya statü etkisini belirlemez. §5.6: Yalnız On Dördüncü Bölüm 7, 8 veya 9 konumundaki ihlal için anayasa karşıtı davranışı kararlaştırır. Uyumsuzluk incelemeye gönderilebilir ama kendi başına bu nitelemeyi belirlemez veya engellemez.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

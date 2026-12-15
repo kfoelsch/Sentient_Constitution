@@ -49,3 +49,25 @@ requirements and measurement explanations still need translation. Treat both
 examples as partial adaptations and compare every field against the canonical
 source before use. Terminology and semantic links require independent review.
 The separate English reference remains available for that comparison.
+
+## Further example localization
+
+The six prose excerpts now localize clear §7 rights-collision assessment
+fields, selected failure conditions and scope exclusions. The English
+reference remains available. Remaining mixed-language explanations and
+linked titles require localization and review against the source.
+
+Further §7 localization covers clear stakeholder weighting conditions and
+rights-collision record requirements and failure conditions. Some sentences,
+article titles and terminology remain English or mixed pending fluent review.
+
+The final bounded pass localizes the two §7 plain-language introductions,
+additional rights-collision mappings and scope text. Comparing normalized
+historical and current English found the long changed prose lines in the §7
+examples. §§2–5 retained prose still needs independent semantic comparison.
+Some embedded titles, abbreviations and mixed-language sentences remain.
+
+The latest §7 pass localizes the two remaining introductions, reopening
+instruction, applicability label and Article XXX-B / §12.3 qualification.
+Article terminology and the precise scope of the translated instructions
+remain subject to independent fluent review.

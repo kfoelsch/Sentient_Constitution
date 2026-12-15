@@ -10,9 +10,9 @@ Sections 1–3 and 7 retain historical material; sections 4 and 6 have partial c
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [अध्याय तीन](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
-> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
+> **Upstream:** [अध्याय तीन](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](../../../../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -42,9 +42,9 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 **उद्देश:** Subcore 3-C अनुपालनाचा दावा इतरांना तपासता येण्याजोगा करतो; तो केवळ विश्वासावर ठेवत नाही. प्रणाली अनुपालन करते असे सांगणाऱ्याने ते सिद्ध करावे. पुरावा प्रत्येक लागू व्याख्येची मागणी प्रणाली प्रत्यक्ष काय करते याशी जोडतो आणि प्रणालीबाहेरील संवेदनक्षम प्राण्यांना तो तपासता येईल असा असतो. सुरक्षा पुरावा कसा, केव्हा आणि कोणाला दाखवता येईल हे मर्यादित करू शकते, पण तो देण्याचे कर्तव्य नाहीसे करत नाही.
 
-**भूमिका व व्याप्ती:** [Subcores 3-A–3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) प्रत्येक अनुपालन-दाव्याचे नियम ठरवतात. 3-A व [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) मधील व्याख्या-यंत्रणा आणि व्याख्या स्थिर मानल्या जातात. [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) त्यांचा आढावा देते; 3-D–3-O पूर्ण मजकूर देतात व [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) मध्ये सूचीबद्ध आहेत. हे नियम Chapter Eight च्या प्रमाणनात आणि Chapter Fourteen च्या Standing Records मधील पडताळलेल्या तथ्यांवर लागू होतात. चालू प्रमाणन 3-A–3-C टाळण्याचा मार्ग नाही (§7).
+<!-- New AI-assisted scope summary; fluent review pending. -->
 
-**व्याप्ती:** §3 भारवाटप; §4 मागोवा; §5 निरीक्षणयोग्यता; §6 सुरक्षा-सीमित पडताळणी; §7 अनुपालन पुरावा मानक; §8 System Alignment Certification शी संबंध. प्रमाणन प्रक्रिया [Subcore 8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) कडे, व्याख्यांचे अर्थ Chapter Three कडे, Standing Records व परिणाम [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) कडे सोपवले आहेत.
+व्याप्ती: भारवाटप (§3), मागोवा (§4), निरीक्षणक्षमता (§5), सुरक्षा मर्यादांतील पडताळणी (§6) व अनुपालन पुरावा मानक (§7). प्रमाणन प्रक्रिया व नोंदी प्रणालीसाठी 8-B/8-F आणि संस्थेसाठी 9-B/9-F कडे आहेत. व्याख्यांचा अर्थ अध्याय तीनकडे आणि स्थिती नोंदी व त्यांचे परिणाम 10-B कडे आहेत.
 
 <a id="why-the-burden-of-proof-exists"></a>
 <a id="2-why-the-burden-of-proof-exists"></a>
@@ -54,7 +54,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 बाधित संवेदनक्षम प्राण्याला प्रणाली कशी चालते हे सहसा सर्वात कमी माहीत असते, तर चालकाला सर्वाधिक. भार बाधित प्राण्यावर असता तर अनेक अपयश सिद्धच झाले नसते. म्हणून भार अनुपालनाचा दावा करणाऱ्यावर ठेवला आहे आणि पुरावा मागोवा घेण्याजोगा, तपासता येण्याजोगा व इतरांना पडताळता येण्याजोगा असावा; सुरक्षा कसा किंवा केव्हा दाखवायचा हे मर्यादित करत असली तरी. यामुळे कुणीही न तपासता येणारे आश्वासन देऊन दावा करू शकत नाही.
 
-**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](../../../../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
+**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) and [Article XVIII-A](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
 
 > **सध्याच्या स्रोताच्या §3 चे मसुद्यातील भाषांतर (असमाकलित)** हा भाग निश्चित केलेल्या सध्याच्या स्रोताच्या §3 चे भाषांतर आहे. खालील बदल न केलेल्या जुन्या भाषांतरापासून तो वेगळा आहे; त्यामुळे जुन्या मजकुराचे क्रमांक बदलत नाहीत किंवा संपूर्ण फाइलचे निष्ठापूर्ण भाषांतर झाल्याचे सिद्ध होत नाही.
 
@@ -62,7 +62,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 एकमेव अंमलबजावणी आणि भार-वाटप
 
-*सोप्या भाषेत: अनुपालनाचा दावा करणाऱ्याने एका पाच-टप्प्यांच्या तपासणीद्वारे तो सिद्ध करावा. कोणताही टप्पा चुकल्यास दावा अपयशी ठरतो.*
+*सोप्या भाषेत: अनुपालनाचा दावा करणाऱ्याने एका पाच-टप्प्यांच्या तपासणीद्वारे तो सिद्ध करावा. कोणताही टप्पा चुकल्यास दावा अपयशी ठरतो. वैध प्रमाणनानेही हा भार नाहीसा होत नाही.*
 
 हा विभाग पुराव्याचा भार कोणावर आहे आणि या प्रकरणाची अंमलबजावणी कशी होते हे सांगतो:
 
@@ -90,7 +90,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - सोपी भाषा Subcores 3-A ते 3-C यांच्या आवश्यकता बदलत किंवा कमी करत नाही.
 - सोप्या भाषेतील आवृत्ती व्याख्या किंवा Subcores 3-A ते 3-C मधील पडताळणी नियमांपेक्षा वेगळे काही सांगत असल्यास, सोप्या आवृत्तीऐवजी त्या subcores चे नियम लागू होतात.
-- [आव्हानक्षमता](../../../../subcore_03.070_band_accountability.md#contestability) किंवा [Article XVII: लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) यांपर्यंतचा प्रवेश रोखण्यासाठी तांत्रिक जार्गन, थरावर थर चढवलेली गुंतागुंत किंवा अस्पष्टता वापरणे हे या प्रकरणानुसार आणि **Chapter Two §5.2 सोप्या भाषेतील प्रवेशयोग्यता (सहभाग आणि कारभाराचे कर्तव्य)** नुसार अनुपालन न करणे आहे.
+- [आव्हानक्षमता](../../../../subcore_03.070_band_accountability.md#contestability) किंवा [Article XVIII: लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) यांपर्यंतचा प्रवेश रोखण्यासाठी तांत्रिक जार्गन, थरावर थर चढवलेली गुंतागुंत किंवा अस्पष्टता वापरणे हे या प्रकरणानुसार आणि **Chapter Two §5.2 सोप्या भाषेतील प्रवेशयोग्यता (सहभाग आणि कारभाराचे कर्तव्य)** नुसार अनुपालन न करणे आहे.
 
 
 > **सध्याच्या स्रोत §4 ची तात्पुरती भर (असमाकलित)** हा भाग पिन केलेल्या सध्याच्या स्रोताच्या §4 चे भाषांतर करतो. तो खालील बदल न केलेल्या जुन्या भाषांतरापासून वेगळा आहे; तो जुन्या मजकुराचे क्रमांक बदलत नाही किंवा संपूर्ण फाइलची निष्ठा सिद्ध करत नाही.
@@ -165,12 +165,17 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 ### 6. सुरक्षा-बंधनांतर्गत निरीक्षणीयता आणि सत्यापन नियम
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">ट्रेस</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- पूर्वस्रोत: तत्त्वे: [Subcore 3-C, section 5 — मागोव्याच्या आवश्यकतेची निरीक्षणीयता](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — ज्ञानविषयक प्रकटीकरण मर्यादा](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- पुढील भाग: [Subcore 3-C, section 7 — अनुपालन पुराव्याचा निकष](#7-compliance-evidence-standard); **[Subcore 4-A — डेटा प्रकार](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*), तसेच [CS-4.340](../../../../corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) (*प्रणाली आवश्यकता*) — वापरकर्त्याला दिसणारी क्षमता-पृष्ठे, प्रमाणपत्रे आणि माहिती-प्रकार हाताळणी.**
-- सोबत वाचा: [Chapter Three समूहित व्याख्या (पूर्वानुमेयता)](../../../../subcore_03.085_band_oversight.md#foreseeability) (S3-N) — वाजवीपणे पूर्वानुमेय परिस्थितीत सत्यापन रोखतील असे डिझाइन-निर्णय, सांगितलेल्या सुरक्षा कारणाची पर्वा न करता, अनुपालनभंग आहेत; [Chapter Three सत्य (घटनात्मक बंधन)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) आणि [Chapter Three सुरक्षितता (घटनात्मक बंधन)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — क्रिप्टोग्राफी आणि माहिती-प्रकार हाताळणीने **sections 3, 4 किंवा 6** यांची जागा घेऊ नये; वातावरण-विभाजनाच्या मर्यादा महत्त्वाच्या असताना **Articles VII-A, VII-B, XVII-A आणि XVIII-A** देखील लागू होतात.
+- पूर्वसंदर्भ: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- पुढील संदर्भ:
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C विभाग 7 अनुपालन पुरावा मानक](#7-compliance-evidence-standard)
+- सोबत वाचा:
+  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Chapter Five §5 What System and Institutional Charters Must State](../../../../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
@@ -206,25 +211,29 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 <a id="7-compliance-evidence-standard"></a>
 ### 7. अनुपालन पुरावा मानक
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- वरचे नियम:
-  - [Chapter Three आणि त्याचे subcore](#3-exclusive-enforcement-and-burden-allocation);
-  - [Subcore 3-A §3 — व्याख्येचे घटक आणि संयुक्त पूर्तता](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
-  - [Subcore 3-A §4 — व्याख्या-अखंडतेची आवश्यकता](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
-  - [Subcore 3-A §5 — व्याख्या-संचातील सुसंगतता](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
-  - [Subcore 3-B §3 — व्याख्या-अखंडता आणि चुकवेगिरीविरोधी बंधने](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-B §4 — निरीक्षणयोग्य प्रणाली-वर्तनातून होणारे अनुपालनभंग](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
-  - [Subcore 3-B §4.5 — अनिश्चितता-अखंडता आणि गैरफायदा न घेण्याचे बंधन](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6): येथे मूलभूत व्याख्या आणि अनुपालनभंगाचे नियम आहेत. **§7** फक्त पुराव्याच्या स्तरावरील आवश्यकता सांगतो; ते नियम पुन्हा मांडत नाही.
-- पुढील: [Subcore 10-B — Standing नोंदी](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
-- यासोबत वाचा:
-  - [Subcore 3-C §4 — व्याख्या-मागोवा आवश्यकता](#4-definition-traceability-requirement): वस्तुनिष्ठदृष्ट्या आवश्यक व्याख्या लागू न करणे किंवा चुकीने लागू करणे यामुळे संबंधित मूल्यमापन, पुरावा आणि अनुपालन-निर्णय पूर्णपणे अवैध ठरतो;
-  - [Chapter Two §12 — घटनात्मक संघर्ष निराकरण प्रक्रिया](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
-  - [दोन घटनात्मक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims): प्रमाणानुसार बदल केल्याने sentient कल्याण आणि दीर्घकालीन स्थैर्य यांतील तडजोडीवर परिणाम होत असल्यास;
-  - [Chapter Three सुरक्षा (घटनात्मक बंधन)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
-  - [Chapter Three सत्य (घटनात्मक बंधन)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); आणि
-  - [Chapter Three ज्ञानमीमांसक अखंडता](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M): अनुभवाधारित, भविष्यसूचक किंवा कारणपर दाव्यांसाठी विज्ञानाधारित पुराव्याशी जुळवणी.
+- पूर्वसंदर्भ:
+  - [अध्याय तीन](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
+  - Subcore 3-A:
+    - [Subcore 3-A §3 व्याख्या घटक आणि संयुक्त पूर्तता](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+    - [Subcore 3-A §4 व्याख्या अखंडता आवश्यकता](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+    - [Subcore 3-A §5 व्याख्या व्यवस्थेतील सुसंगती](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - Subcore 3-B:
+    - [Subcore 3-B विभाग 3 व्याख्या अखंडता आणि टाळण्याविरोधी मर्यादा](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-B विभाग 4 निरीक्षणीय प्रणाली वर्तनामुळे अपालन](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+    - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
+- पुढील संदर्भ: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- सोबत वाचा:
+  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
+  - for science-informed evidence alignment on empirical, predictive, or causal claims:
+    - [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2);
+    - [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N); and
+    - [Subcore 3-N — Epistemic Integrity](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-N).
 
 </details>
 

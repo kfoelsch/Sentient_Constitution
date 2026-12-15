@@ -36,3 +36,46 @@ targets. These checks do not establish semantic fidelity.
 - Independently review meaning and terminology with fluent reviewers before
   any separately authorized synchronization. These drafts have no review
   attestation.
+
+## Reference correction pass
+
+The six assemblies correct the Article XVIII auditability reference and the
+Contestability link target, and identify Foreseeability as Subcore 3-N.
+The source's §2 grounding and §4–6 Trace widgets still retain substantial
+English. Sections 1–3 and 7 require full passage-level comparison. The §5
+introductory and definition widgets still need reconciliation. All six
+assemblies remain unreviewed.
+
+## Current Trace source check
+
+The §5 and §7 Trace widgets now use the current English source targets,
+rebased to the draft directory, with common navigation labels localized.
+English annotations and long linked titles remain for localization. §§1–3
+and §7 prose and evidence conditions still require independent semantic
+and fluent review. These updates are unreviewed.
+
+## Current source navigation pass
+
+All six §5 and §7 Trace widgets now use current source targets with paths
+rebased for the draft location. Common navigation labels and selected linked
+titles are localized. Longer annotations and titles remain English pending
+localization. §§1–3 and §7 prose still require independent semantic review.
+
+## Role and scope review
+
+Updated Korean, Portuguese and Russian §1 scope summaries to use §§3–7 and
+identify both system and institutional certification routes, Chapter Three and
+10-B. These new summaries need fluent and full semantic review. Other §1 role
+and scope passages and the §§2–3 grounding, §5 charter widgets and §7 Trace
+still require localization and comparison with current English. All six
+assemblies remain partial. File and fragment targets were checked structurally.
+
+## Final bounded scope pass
+
+Updated Indonesian, Japanese and Marathi §1 scope summaries to cover §§3–7
+and both certification routes. Added the current §3 plain-language qualification
+that an active certification does not lift the burden in all six drafts.
+§2 grounding and the §5 charter widgets still contain English. §7 retains
+English Trace annotations. The structural check covers seven section headings
+and local file/fragment targets in all six assemblies. It does not establish
+semantic accuracy or fluent review.

@@ -112,5 +112,25 @@ and updates. Historical drafts may exist for those locales.
 No fluent review or publication is recorded for these passes. Link and
 structure checks cannot establish semantic fidelity.
 
+## Continued checkpoint, 2026-12-15
+
+The source snapshot at the start of this pass was `0edfd8a96`. Subagents
+worked on at most two English sources at once. Group B integrations remain
+separate from excerpts for the other 13 locales. The latter include provisional
+adaptations and newly drafted passages, with provenance and gaps recorded in
+each directory. A matching link or heading does not verify translated meaning.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | [Group B](2026-12-15/structure_integration/README.md) scope and navigation updates; [other locales](2026-12-15/structure_other_locales/README.md) excerpts through parts of §4. | Check retained text, terminology, widgets and uncertain historical alignment. |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) placement and index updates; [other locales](2026-12-15/integrity_other_locales/README.md) excerpts for §§1, 3–5. | Reconcile detailed lists, Trace, grounding and translated link labels. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) reference and widget updates; [other locales](2026-12-15/burden_other_locales/README.md) provisional excerpts and formal conditions. | Compare remaining passages, charter and cryptography conditions, Trace and navigation. |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) example localization; [other locales](2026-12-15/home_other_locales/README.md) provisional directory targets and selected prose. | Finish examples, unmatched labels, compass tables and semantic review. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) fresh drafts through parts of §6; [other locales](2026-12-15/standing_other_locales/README.md) §2 and parts of §3. | Complete remaining sections, reconcile tables and links, and review terminology. |
+
+All excerpts and assemblies remain unreviewed. Historical source groups are
+candidate baselines unless individual provenance is verified. Published
+translations and review attestations remain unchanged.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

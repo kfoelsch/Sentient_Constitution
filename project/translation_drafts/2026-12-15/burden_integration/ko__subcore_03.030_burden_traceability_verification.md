@@ -10,9 +10,9 @@ Sections 1–3 and 7 retain historical material; sections 4 and 6 have partial c
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [제3장](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
-> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
+> **Upstream:** [제3장](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](../../../../subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](../../../../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -42,9 +42,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 **목적:** Subcore 3-C는 준수 주장을 신뢰에 맡기지 않고 다른 사람이 확인할 수 있게 한다. 시스템이 준수한다고 주장하는 자가 입증해야 한다. 증거는 적용되는 각 정의의 요구사항과 시스템의 실제 행위를 연결하고, 시스템 외부의 감지자가 조사하고 시험할 수 있어야 한다. 보안은 공개 방법·시점·대상을 제한할 수 있지만 증거 제시 의무를 없애지 않는다.
 
-**역할과 범위:** [Subcores 3-A–3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 모든 준수 주장에 적용되는 규칙을 정한다. 3-A와 [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)의 정의 메커니즘과 정의 자체는 고정된 것으로 취급한다. [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions)가 개요를, Subcore 3-D–3-O가 전체 정의를 제공하며 [나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)에 목록이 있다. 이 규칙은 Chapter Eight의 인증과 Chapter Fourteen의 Standing Records에 쓰이는 검증된 사실에 적용된다. 유효한 인증도 3-A–3-C를 우회하지 못한다(§7).
+**역할과 범위:** [Subcores 3-A–3-C](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 모든 준수 주장에 적용되는 규칙을 정한다. 3-A와 [3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)의 정의 메커니즘과 정의 자체는 고정된 것으로 취급한다. [제3장](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions)가 개요를, Subcore 3-D–3-O가 전체 정의를 제공하며 [나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)에 목록이 있다. 이 규칙은 Chapter Eight의 인증과 Chapter Fourteen의 Standing Records에 쓰이는 검증된 사실에 적용된다. 유효한 인증도 3-A–3-C를 우회하지 못한다(§7).
 
-**범위:** §3 입증 책임 배분, §4 추적 가능성, §5 관찰 가능성, §6 보안 제약 아래 검증, §7 준수 증거 기준, §8 시스템 정렬 인증과의 관계. 인증 절차는 [Subcore 8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), 정의의 의미는 Chapter Three, Standing Records와 효과는 [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)에 맡긴다.
+<!-- New AI-assisted scope update; fluent review pending. -->
+범위: 입증 책임 배분(§3), 추적 가능성(§4), 관찰 가능성(§5), 보안 제약 아래 검증(§6), 준수 증거 기준(§7). 인증 절차와 기록은 시스템의 8-B/8-F, 기관의 9-B/9-F가 담당한다. 정의의 의미는 제3장, 지위 기록과 효과는 10-B가 담당한다.
 
 <a id="why-the-burden-of-proof-exists"></a>
 <a id="2-why-the-burden-of-proof-exists"></a>
@@ -54,7 +55,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 피해를 입은 감지자는 대개 시스템 작동 방식에 대해 가장 적게 알고, 운영자는 가장 많이 안다. 피해자가 입증 책임을 지면 많은 실패를 드러낼 수 없다. 그래서 준수를 주장하는 자에게 책임을 두고, 보안상 공개 방식이나 시점이 제한되어도 증거는 추적 가능하고 조사 가능하며 다른 사람이 검증할 수 있게 한다. 그래야 아무도 시험할 수 없는 약속으로 준수 주장을 대신하지 못한다.
 
-**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) and [Article XVII-A](../../../../core_04.020_rights_part_c.md#article-xvii-a-auditability-and-observable-evidence).
+**Grounded in:** [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) (the claimant must show compliance) and [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) (evidence must be verifiable); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](../../../../core_00.000_preamble.md#flourishing) and [Continuity](../../../../core_00.000_preamble.md#continuity); Chapter Two [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§15.4 Document at Action](../../../../core_02.040_stewardship_capacity_principles.md#154-document-at-action); Chapter Four [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) and [Article XVIII-A](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
 
 > **현행 출처 §3의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §3을 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
 
@@ -62,7 +63,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="3-exclusive-enforcement-and-burden-allocation"></a>
 #### §3 배타적 집행과 입증 책임 배분
 
-*쉬운 말로: 준수를 주장하는 자는 하나의 5단계 점검을 거쳐 이를 증명해야 합니다. 어느 한 단계라도 빠지면 그 주장은 실패합니다.*
+*쉬운 말로: 준수를 주장하는 자는 하나의 5단계 점검을 거쳐 이를 증명해야 합니다. 어느 한 단계라도 빠지면 그 주장은 실패합니다. 유효한 인증도 그 입증 책임을 없애지 않는다.*
 
 이 절은 입증 책임을 누가 지는지와 이 장이 어떻게 집행되는지를 정합니다.
 
@@ -90,7 +91,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - 쉬운 언어는 Subcores 3-A부터 3-C까지의 요구사항을 바꾸거나 줄이지 않습니다.
 - 쉬운 언어 버전이 3-A부터 3-C까지의 정의 또는 검증 규칙과 다르게 말하면, 쉬운 언어 버전이 아니라 해당 subcore의 규칙이 적용됩니다.
-- 전문용어, 겹겹이 쌓인 복잡성, 또는 불투명성을 이용해 [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability)이나 [Article XVII: 감사, 투명성 및 독립 검증](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification)에 대한 접근을 막는 것은 이 장과 **Chapter Two §5.2 쉬운 언어 접근성(참여 및 관리 책무)**에 따른 비준수입니다.
+- 전문용어, 겹겹이 쌓인 복잡성, 또는 불투명성을 이용해 [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability)이나 [Article XVIII: 감사, 투명성 및 독립 검증](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)에 대한 접근을 막는 것은 이 장과 **Chapter Two §5.2 쉬운 언어 접근성(참여 및 관리 책무)**에 따른 비준수입니다.
 
 
 > **현행 출처 §4의 스테이징 추가분(미통합)** 이 블록은 고정된 현재 출처의 §4를 번역한다. 아래의 변경되지 않은 기존 번역과 분리되어 있으며, 기존 본문의 번호를 바꾸거나 파일 전체의 충실성을 입증하지 않는다.
@@ -165,12 +166,17 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 ### 6. 보안 제약 관찰 가능성 및 검증 규칙
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- 상위 원칙: [Subcore 3-C, section 5 — 추적 가능성 요건의 관찰 가능성](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — 인식론적 공개 제약](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- 하위 항목: [Subcore 3-C, section 7 — 준수 증거 기준](#7-compliance-evidence-standard); **[Subcore 4-A — 데이터 유형](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**, 그리고 **[CS-4.340](../../../../corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements) (*시스템 요구사항*) — 사용자 대면 기능 표면, 자격 증명 및 정보 유형 처리.**
-- 함께 읽기: [Chapter Three 군집 정의 (예견 가능성)](../../../../subcore_03.085_band_oversight.md#foreseeability) (S3-N) — 합리적으로 예견 가능한 조건에서 검증을 막을 것이 예상되는 설계 선택은 명시된 보안 근거와 무관하게 비준수이다; [Chapter Three 진실 (헌법상 제약)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) 및 [Chapter Three 안전 (헌법상 제약)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — 암호학 및 정보 유형 처리는 **sections 3, 4 또는 6**을 대체해서는 안 된다; 환경 분리 제약이 중요한 경우 **Articles VII-A, VII-B, XVII-A 및 XVIII-A**도 함께 읽는다.
+- 상위: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- 하위:
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C 제7절 준수 증거 기준](#7-compliance-evidence-standard)
+- 함께 읽기:
+  - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Chapter Five §5 What System and Institutional Charters Must State](../../../../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
@@ -206,25 +212,29 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 <a id="7-compliance-evidence-standard"></a>
 ### 7. 준수 증거 기준
 
+<!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- 상위 항목:
-  - [Chapter Three 및 그 하위 코어](#3-exclusive-enforcement-and-burden-allocation);
-  - [Subcore 3-A §3 — 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
-  - [Subcore 3-A §4 — 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
-  - [Subcore 3-A §5 — 정의 스택 전반의 일관성](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
-  - [Subcore 3-B §3 — 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-  - [Subcore 3-B §4 — 관찰 가능한 시스템 행동에서 비롯되는 비준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
-  - [Subcore 3-B §4.5 — 불확실성 무결성과 이용 금지 제약](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.6): 실질적인 정의와 비준수 규칙을 담는다. **§7**은 증거 계층의 요구만 말하며 그 규칙을 되풀이하지 않는다.
-- 하위 항목: [Subcore 10-B — 스탠딩 기록](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+- 상위:
+  - [제3장](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
+  - Subcore 3-A:
+    - [Subcore 3-A §3 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
+    - [Subcore 3-A §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
+    - [Subcore 3-A §5 정의 체계 일관성](../../../../subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack) (S3-A §5);
+  - Subcore 3-B:
+    - [Subcore 3-B 제3절 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-B 제4절 관찰된 시스템 행동에 따른 불준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B);
+    - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
+- 하위: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - 함께 읽기:
-  - [Subcore 3-C §4 — 정의 추적 가능성 요건](#4-definition-traceability-requirement): 실질적으로 필요한 정의를 호출하지 않거나 올바르게 적용하지 못하면 관련 평가, 증거 및 준수 판정 전체가 무효가 된다;
-  - [Chapter Two §12 — 헌법 충돌 해결 절차](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
-  - [두 가지 헌법상 목적](../../../../core_00.000_preamble.md#two-constitutional-aims): 비례 조정이 센티언트의 안녕과 장기 안정 사이의 상충에 영향을 미치는 경우;
-  - [Chapter Three 안전 (헌법상 제약)](../../../../subcore_03.075_band_continuity.md#safety-constitutional-constraint) (S3-K);
-  - [Chapter Three 진실 (헌법상 제약)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-M); 그리고
-  - [Chapter Three 인식론적 무결성](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-M): 경험적, 예측적 또는 인과적 주장에 대한 과학적 근거와 증거의 정합성.
+  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
+  - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
+  - for science-informed evidence alignment on empirical, predictive, or causal claims:
+    - [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2);
+    - [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N); and
+    - [Subcore 3-N — Epistemic Integrity](../../../../subcore_03.085_band_oversight.md#epistemic-integrity) (S3-N).
 
 </details>
 

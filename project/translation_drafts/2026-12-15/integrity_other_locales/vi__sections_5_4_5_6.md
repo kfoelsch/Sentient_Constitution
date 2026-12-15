@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: Hệ thống cũng có thể không tuân thủ quy tắc vận hành chi tiết trong bộ triển khai chung. Bộ đó đề xuất hồ sơ mặc định và cách áp dụng. §5.5: Kết luận trọng yếu có thể kèm hồ sơ tùy chọn chỉ để định tuyến và kiểm toán. Nó có thể nêu thành phần Bộ bốn và định hướng hai mục tiêu, nhưng không đổi việc đáp ứng định nghĩa, không tạo phán quyết thứ hai và không định loại sự kiện, vị trí trục vi phạm hay hệ quả trạng thái. §5.6: Chỉ Chương Mười Bốn quyết định hành vi sai trái chống hiến pháp cho vi phạm ở vị trí 7, 8 hoặc 9. Kết luận có thể được đưa ra xem xét nhưng tự nó không xác lập hay ngăn định danh đó.
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
