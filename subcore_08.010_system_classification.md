@@ -1139,6 +1139,87 @@ Stewardship must reflect dependency and system impact. The stewardship level set
 
 If the same organization also affects Class A or Class B, the highest affected class governs under [CS-20.305 §4 Scaling Obligations](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-4-scaling-obligations). An organization may not be held at CSS-C to avoid a higher level.
 
+<a id="15-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"></a>
+### 15. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
+- Read with: [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+
+</details>
+
+<br>
+
+*In plain terms: these three operational procedures govern how small businesses apply Domain-Specific Materiality without bureaucracy, how insiders report a Class P to Class L crossing safely, and how classification challenges run lightly without shutting anyone down.*
+
+<a id="151-small-businesses-routine-decisions-and-policy-once-rule"></a>
+#### 15.1 Small Businesses: Routine Decisions and Policy-Once Rule
+
+A small business — one run by a single sentient or a few — decides its own affairs without placing constitutional seats unless an act crosses a line under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality):
+
+- **Its own decisions:** these are not materially binding acts where the business cannot shape the market's terms and those it deals with can walk away:
+  - what it makes or sells;
+  - its prices within ordinary trade;
+  - whom it hires, and its hours; and
+  - whom it buys from.
+
+  It places seats only on an act that is material in at least one listed area, and its routine decisions are not split off one by one.
+- **Policy once:** a recurring covered decision, such as a refund rule, a tenancy rule, or a booking policy, is a materially binding act once, when the business publishes or changes the policy:
+  - **applying it:** applying the published policy to a case is a clerical step that carries out an act already recorded; and
+  - **no seat of its own:** that step needs none, unless it departs from the policy or changes its effect.
+- **Limits for routine choices:** an adopting document may publish limits for pre-authorized routine choices, such as spending or hiring, so that a business need not seek approval for each one. The limits sit at or below what the domain tests imply, are published and open to review, and cannot move the line. Core sets no number.
+- **Seats in common:** a small business that does take a covered act may place its other seats with a local group under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats Held in Common*).
+
+<a id="152-insider-reporting-of-a-domain-crossing"></a>
+#### 15.2 Insider Reporting of a Domain Crossing
+
+Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
+
+- **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
+- **Where it goes:** the route in §15.3 (*Light Classification Challenge Procedure*) below. Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
+- **Protection:** the report is [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](subcore_03.070_band_accountability.md#good-faith) and has no protection.
+- **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation)).
+- **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
+- **Suppression:** suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)).
+- **Contribution:** a report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
+- **Limits:**
+  - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
+  - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
+  - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a valid basis for punishing a sentient who was dependent or afraid; and
+  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), which separate Class P from Class L. Moves between higher classes stay with §7.5 (*Reclassification Edges*) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+- **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
+
+<a id="153-light-classification-challenge-procedure"></a>
+#### 15.3 Light Classification Challenge Procedure
+
+A classification finding resting on [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
+
+- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
+- **For an Institution:**
+  - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); and
+  - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+
+The challenger names a specific crossing, and the Operating Party answers with its written showing and reasons. Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
+
+- **The Operating Party answers first:** a challenge goes first to the Operating Party's published challenge route:
+  - **when the answer is due:** inside the **response window**, counted from the challenge. The window is the intake target of the Tier that matches the more critical of two classes: the class the Operating Party holds, and any class the challenge shows on a prima facie basis. Where the Operating Party holds no class, or holds Class P, it is Tier C ([Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)); and
+  - **when a forum steps in:** when the answer does not settle the matter or does not come, and directly where delay would endanger rights, evidence, or independence.
+- **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one:
+  - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again; and
+  - **at a forum:** such a filing goes to the family's routine class under [CF-16.415 §3 Published Intake Classes](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-3-published-intake-classes), and is not refused at intake.
+- **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), are heard as one matter under [Chapter Sixteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+- **A finding stands until something changes:** a finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describes. A repeat challenge with neither is answered by pointing to the finding.
+- **A challenge does not stop the Operating Party:** classification blocks no operation ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)):
+  - a pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct;
+  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal;
+  - a challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself;
+  - a review-worthy challenge extends the due date: a new resolution window starts when it is decided;
+  - when an Operating Party is found Class L, the date of the finding counts as a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at Tier L; and
+  - a forum may still grant interim protection under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
+- **Forums plan capacity for it:** waves of classification challenges, such as when a line moves or an Operating Party on a shared system is reclassified, are a foreseeable surge under [Subcore 17-C §13 Reserve, Substitute, and Surge Capacity](subcore_17.030_forum_continuity.md#13-reserve-substitute-and-surge-capacity). Core sets no number for it.
+
 ---
 
 **Previous file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
