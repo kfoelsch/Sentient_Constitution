@@ -1654,11 +1654,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1769:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1769_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1769_ARCHIVED_2026-12-14.md) (base commit `fd0c6f056`). Entries retain their original wording.
 
-**Historical moves 1714–1762:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md) (base commit `1285042`). Entries retain their original wording.
-
-**One thousand seven hundred and seventieth move (Chapter Eight and Chapter Nine §3 two-track diagrams: restore vertical TB house style; custodian decision; 2026-12-14; committed).** At the custodian's direction, switched the two-track Mermaid swimlane diagrams in [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) back to vertical `flowchart TB` (default VIS-CHART-ORIENT-04 house style, removing the `LR` exception notes) while keeping the wrapped labels, independent risk assessment, stakeholder objections, defect loops, and Standing Records boundary.
-
-**One thousand seven hundred and seventy-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 checked: 3 cleanup items (the §3 and §3.3 Read with lists no longer list the file itself; the §4 Read with list ends with a full stop). The §4.5 review-body assignment and Constitutional Review Panel are a migration candidate and go to the custodian as a decision. No rule changes.
+**Historical moves 1714–1771:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1771_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1771_ARCHIVED_2026-12-15.md) (base commit `51d976a`). Entries retain their original wording.
 
 **One thousand seven hundred and seventy-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 §4: the previous move put a full stop on the wrong Read with item; it is a semicolon again, since the list continues. No rule changes.
 
@@ -1757,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and sixteenth move (Subcore 3-A and 3-C citation and wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Corrected the short labels on Subcore 3-N citations in Subcores 3-A and 3-C. Split the measure and proxy divergence requirements in Subcore 3-A into separate items. No duties or their scope changed.
 
 **One thousand eight hundred and seventeenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.465 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §4). The migration candidates were carried out in the previous move. No rule changes.
+
+**One thousand eight hundred and eighteenth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.470 §4 *Reserve, Substitute, and Surge Capacity* moved verbatim to Subcore 17-C §13, and CF-16.470 §5 *Shared Administration and Objective Assignment Safeguards* moved verbatim to Subcore 16-B §9, because adopters cannot change them. CF-16.470 keeps stubs with pointers. Subcore 17-C §1 and its placement note, the Subcore 16-B §1 owner sentence and placement note, and the Chapter Seventeen reader guidance now name the new sections. Cites in Chapter Seventeen §5.2, Subcore 3-N and the regression scenarios now point to the subcore. In the moved §13, a stale CF-16.420 §4.5 cite for the constitutional-review reserve roster now names Subcore 16-B §8. The CF section glosses for the moved sections were removed. No rule changes.
 
 **Next file:** [README.md](README.md)

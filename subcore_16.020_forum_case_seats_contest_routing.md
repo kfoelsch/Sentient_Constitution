@@ -5,6 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. Until 2026-11-21 its text was in Chapter Twenty-One: §3 was the intake table of §5.1 (*Intakes*), §4 was the body of §5.2 (*Seats in a Forum Case*), and §§5–7 were the bodies of §§5.4–5.6 (*Contests of Certification Records*, *of Standing Records*, and *of Adoption Transition Records*). Chapter Sixteen, which replaced Chapter Twenty-One, keeps one line for each guarantee and links the full text here.
 >
+> On 2026-12-15 its §9 was added from §5 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
+>
 > **Upstream:** [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 16-A](subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*forum intake and default venue*).
 > **Downstream:** [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
@@ -27,7 +29,7 @@
 
 *In plain terms: Chapter Sixteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
-Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, and the full rules for contesting a Standing Record or an Adoption Transition Record. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 <details>
@@ -319,6 +321,38 @@ Other forum families must treat the Constitutional Review Panel's constitutional
 **No general portfolio.** The Constitutional Review Panel's standing responsibilities are limited to maintaining readiness, deciding assigned manifest-constitutional-error reviews, issuing necessary interim preservation orders, sending or receiving component questions for ruling needed for that review, publishing reasons and disposition-effect labels, and reporting anonymized or structural recurrence patterns to the proper forum-governance or integrity channel. It must not issue advisory opinions, initiate cases on its own, supervise other forum families generally, manage system alignment, conduct discipline, set ordinary technical standards, or become a routine appellate layer for disagreement with lawful Constitutional Forum judgments.
 
 Finality, exhaustion, or disposition-effect labeling must not be used to avoid the reviewer assigned above. A request for manifest-constitutional-error review must identify the controlling constitutional floor, authority-stack conflict, Rights-Floor violation, or impossible reading alleged. Mere disagreement with weighing, credibility, remedy choice, or ordinary legal interpretation does not trigger this lane unless the Forum Case Record shows a non-frivolous material basis that the ruling cannot lawfully harden under this Constitution.
+
+<a id="9-shared-administration-and-objective-assignment-safeguards"></a>
+### 9. Shared Administration and Objective Assignment Safeguards
+
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Forum Family, Technical](subcore_03.070_band_accountability_3.md#forum-family-technical) · [O](subcore_03.070_band_accountability_3.md#forum-family-technical) · [M](subcore_03.070_band_accountability_3.md#forum-family-technical-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-technical-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-technical-c)
+
+</details>
+
+<br>
+
+*In plain terms: shared administration can save resources, but assignment must remain objective and independent.*
+
+Adopting systems may share buildings, clerks, technology, records systems, libraries, and other administrative services across families only if shared administration does not compromise independence or routing integrity.
+
+Where more than one forum, region, or chamber can hear a matter, assignment and internal distribution rules must be:
+
+- published in advance;
+- based on objective and reviewable criteria;
+- resistant to manipulation for preferred outcomes, preferred judges, or partisan concentration;
+- auditable after the fact.
+
+Internal administrative convenience must not become a covert routing mechanism that defeats primary-stakes allocation or anti-self-judging protections.
 
 ---
 

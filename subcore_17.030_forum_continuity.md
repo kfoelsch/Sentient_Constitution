@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), and its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*).
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*), and its §13 was §4 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
 > **Upstream:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Read with:** [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
@@ -18,7 +18,7 @@
 
 *In plain terms: when a forum is degraded or in an emergency, some things must keep working. This file says what may never be lost, when a continuity mode may start, and the minimum functions that must survive.*
 
-**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured, triage while capacity is short, independent review and reauthorization while emergency mode runs, restoration when it ends, and the emergency patterns presumed non-compliant.
+**Purpose:** Subcore 17-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured, triage while capacity is short, independent review and reauthorization while emergency mode runs, restoration when it ends, the emergency patterns presumed non-compliant, and the reserve, substitute, and surge capacity every forum family keeps.
 
 **Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-16.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-16.455** (*Fallback operation*). Post-incident findings stay in **CF-16.460** (*Emergency adjudication*).
 
@@ -205,6 +205,42 @@ The following are presumptively non-compliant unless clearly justified and corre
 - continuity activation used to bypass recusal, anti-self-judging, or publication obligations;
 - family-capture restoration controlled by the displaced or compromised family;
 - restoration without retrospective review of materially impactful emergency decisions.
+
+<a id="13-reserve-substitute-and-surge-capacity"></a>
+### 13. Reserve, Substitute, and Surge Capacity
+
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
+- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+
+</details>
+
+<br>
+
+*In plain terms: every family needs qualified substitutes and surge capacity that can work when ordinary staffing is unavailable or conflicted.*
+
+Each forum family must maintain published reserve-capacity rules sufficient to reduce capture, deadlock, and operational failure. Those rules must address:
+
+- substitute or reserve adjudicators qualified to serve when ordinary members are unavailable, recused, incapacitated, or overloaded;
+- temporary cross-region, cross-district, or cross-division assistance within the same forum family;
+- lawful access to backup-forum activation where independence or composition failure prevents ordinary service;
+- surge staffing for foreseeable spikes in urgent filings, waves of classification challenges after a class line moves or an Operating Party on a shared system is reclassified, mass-harm events, election-period disputes, institutional-failure cascades, or comparable stress conditions;
+- training, competency-refresh, and readiness requirements for reserve personnel;
+- succession-effective administrative support for filing, records custody, scheduling, publication, and other materially binding forum-operation lanes.
+
+For the **Constitutional** forum family, reserve capacity must include the constitutional-review reserve roster required by [Subcore 16-B §8 Review-Body Assignment and the Constitutional Review Panel](subcore_16.020_forum_case_seats_contest_routing.md#8-review-body-assignment-and-the-constitutional-review-panel) for manifest-constitutional-error review. That roster must be maintained as review readiness, not as a separate forum family or general appellate body.
+
+Reserve capacity must not be designed so narrowly that a predictable set of recusals, absences, or conflicts disables ordinary adjudication in politically sensitive or high-stakes matters.
+
+Reserve and substitute design must also account for conflict integrity. A forum family must not rely for its ordinary backup capacity on a pool so conflict-entangled, dependency-linked, or patronage-shaped that the backup mechanism itself predictably fails when the dispute is sensitive.
 
 ---
 
