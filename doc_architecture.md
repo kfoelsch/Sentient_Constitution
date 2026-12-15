@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1783:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1783_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1783_ARCHIVED_2026-12-14.md) (base commit `8206b5517`). Entries retain their original wording.
+**Historical moves 1527–1784:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1784_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1784_ARCHIVED_2026-12-14.md) (base commit `5d6ec24b1`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and eighty-fourth move (Subcore 3-O1 participation definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the participation definitions while retaining their existing scope, exclusions, and data-type notes. Corrected the LEQU unified-scale references to Subcore 10-D §8. Restored move 1783 to the move log after its entry was inserted into a navigation paragraph. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and eighty-fifth move (Subcore 7-R §4 plain-English callout rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the *In plain terms* callout in [Subcore 7-R §4](subcore_07.180_public_contracting_office.md#4-open-fair-bidding-and-materiality-tiers) into shorter, everyday English covering big contracts, small everyday purchases, and pre-vetted emergency backup contractors. No change of meaning.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and thirtieth move (Subcore 3 trace list layout, custodian asked to continue, 2026-12-14, uncommitted).** Separated references in packed principle traces and the examples of Commercial Compliance in 3-O1. Retained the source labels, references, and order. Refreshed the Chapter Three worked example and removed the resolved reference-density baseline entry. No duties or scope changed.
 
 **One thousand eight hundred and thirty-first move (Subcore 3 definition rule labels, custodian asked to continue, 2026-12-14, uncommitted).** Added Rule lines to 14 definitions in 3-L2, 3-L3, and 3-N using their existing failure conditions and measurement requirements. Kept the existing conditions and scope limits.
+
+**One thousand eight hundred and thirty-second move (Custodian sign-off on Subcore 7-A Electoral Office; custodian decision; 2026-12-14; committed).** Recorded custodian sign-off on [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*) in `tools/architecture/custodian_signoff.json`.
 
 **Next file:** [README.md](README.md)

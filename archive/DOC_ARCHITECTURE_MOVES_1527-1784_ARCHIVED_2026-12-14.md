@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1783
+# Archived doc_architecture move history: moves 1527–1784
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -538,3 +538,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and eighty-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.435 checked: 1 cleanup item (a Read with line that named the file itself was removed). The migration candidate was carried out in the previous move. No rule changes.
 
 **One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and eighty-fourth move (Subcore 3-O1 participation definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the participation definitions while retaining their existing scope, exclusions, and data-type notes. Corrected the LEQU unified-scale references to Subcore 10-D §8. Restored move 1783 to the move log after its entry was inserted into a navigation paragraph. No duty, authority, threshold, clock, or scope changed.
