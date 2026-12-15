@@ -1061,6 +1061,9 @@
     },
     "data-type-description-audit": {
       "scope": "corpus"
+    },
+    "pending-tests-audit": {
+      "scope": "corpus"
     }
   }
 }

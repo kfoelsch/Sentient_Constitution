@@ -644,6 +644,13 @@ long-bullet-list-audit:
 long-bullet-list-audit-test:
 	$(PYTHON) tools/test_find_long_bullet_lists.py
 
+# PENDING-TESTS-01: forms and templates waiting for testing, one advisory line per pending form.
+pending-tests-audit:
+	$(PYTHON) tools/pending_tests_audit.py --root .
+
+pending-tests-audit-test:
+	cd tools && $(PYTHON) -m unittest test_pending_tests_audit -q
+
 # CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, corpus, and support documents.
 custodian-signoff-audit:
 	$(PYTHON) tools/custodian_signoff_audit.py --root .
@@ -893,6 +900,8 @@ regression:
 		long-bullet-list-audit \
 		long-bullet-list-audit-test \
 		custodian-signoff-audit \
+		pending-tests-audit \
+		pending-tests-audit-test \
 		spelling-us-audit \
 		spelling-us-audit-test \
 		scope-qualified-audit \
@@ -1212,4 +1221,4 @@ ai-corpus-help:
 	@echo "  4. Never edit ai_corpus/ files directly"
 	@echo "  5. make regression includes ai-manifest-validate"
 
-.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test
+.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test

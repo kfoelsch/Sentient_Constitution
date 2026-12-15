@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T07:00:28+00:00",
+  "generated_at": "2026-12-15T07:07:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3707,28 +3707,28 @@
       ]
     },
     "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md": {
-      "total_lines": 226,
+      "total_lines": 228,
       "sections": [
-        {"header":"CI-7.205: Public Policy Office Templates and Forms","level":1,"line_start":1,"line_end":226,"anchor":null},
-        {"header":"CI-7.205 §1: Evaluation Template","level":2,"line_start":49,"line_end":90,"anchor":null},
-        {"header":"CI-7.205 §2: Sponsor's Impact Statement Template","level":2,"line_start":91,"line_end":112,"anchor":null},
-        {"header":"CI-7.205 §3: Intake Forms","level":2,"line_start":113,"line_end":158,"anchor":null},
-        {"header":"CI-7.205 §4: Constitutional Alignment Screening Finding","level":2,"line_start":159,"line_end":179,"anchor":null},
-        {"header":"CI-7.205 §5: Review After Adoption Template","level":2,"line_start":180,"line_end":202,"anchor":null},
-        {"header":"CI-7.205 §6: Published Settings","level":2,"line_start":203,"line_end":226,"anchor":null}
+        {"header":"CI-7.205: Public Policy Office Templates and Forms","level":1,"line_start":1,"line_end":228,"anchor":null},
+        {"header":"CI-7.205 §1: Evaluation Template","level":2,"line_start":51,"line_end":92,"anchor":null},
+        {"header":"CI-7.205 §2: Sponsor's Impact Statement Template","level":2,"line_start":93,"line_end":114,"anchor":null},
+        {"header":"CI-7.205 §3: Intake Forms","level":2,"line_start":115,"line_end":160,"anchor":null},
+        {"header":"CI-7.205 §4: Constitutional Alignment Screening Finding","level":2,"line_start":161,"line_end":181,"anchor":null},
+        {"header":"CI-7.205 §5: Review After Adoption Template","level":2,"line_start":182,"line_end":204,"anchor":null},
+        {"header":"CI-7.205 §6: Published Settings","level":2,"line_start":205,"line_end":228,"anchor":null}
       ]
     },
     "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md": {
-      "total_lines": 237,
+      "total_lines": 239,
       "sections": [
-        {"header":"CI-7.210: Public Stewardship Office Templates and Forms","level":1,"line_start":1,"line_end":237,"anchor":null},
-        {"header":"CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template","level":2,"line_start":48,"line_end":85,"anchor":null},
-        {"header":"CI-7.210 §2: Long-Term Risk Register Fields","level":2,"line_start":86,"line_end":112,"anchor":null},
-        {"header":"CI-7.210 §3: Stewardship Guidance and Response Form","level":2,"line_start":113,"line_end":130,"anchor":null},
-        {"header":"CI-7.210 §4: Strategic-Development List Form","level":2,"line_start":131,"line_end":157,"anchor":null},
-        {"header":"CI-7.210 §5: Stewardship Plan and Progress Report Templates","level":2,"line_start":158,"line_end":188,"anchor":null},
-        {"header":"CI-7.210 §6: Review and Alignment Rating Record","level":2,"line_start":189,"line_end":211,"anchor":null},
-        {"header":"CI-7.210 §7: Submissions for Future Generations","level":2,"line_start":212,"line_end":237,"anchor":null}
+        {"header":"CI-7.210: Public Stewardship Office Templates and Forms","level":1,"line_start":1,"line_end":239,"anchor":null},
+        {"header":"CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template","level":2,"line_start":50,"line_end":87,"anchor":null},
+        {"header":"CI-7.210 §2: Long-Term Risk Register Fields","level":2,"line_start":88,"line_end":114,"anchor":null},
+        {"header":"CI-7.210 §3: Stewardship Guidance and Response Form","level":2,"line_start":115,"line_end":132,"anchor":null},
+        {"header":"CI-7.210 §4: Strategic-Development List Form","level":2,"line_start":133,"line_end":159,"anchor":null},
+        {"header":"CI-7.210 §5: Stewardship Plan and Progress Report Templates","level":2,"line_start":160,"line_end":190,"anchor":null},
+        {"header":"CI-7.210 §6: Review and Alignment Rating Record","level":2,"line_start":191,"line_end":213,"anchor":null},
+        {"header":"CI-7.210 §7: Submissions for Future Generations","level":2,"line_start":214,"line_end":239,"anchor":null}
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {
