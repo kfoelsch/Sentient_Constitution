@@ -307,15 +307,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <br>
 
-*In plain terms: every working sentient has a right to real time off — enough rest and recuperation to stay healthy, maintain their agency, and participate fully in life. Productivity demands that exhaust sentients don't satisfy this floor.*
+*In plain terms: every sentient has a right to enough rest and recuperation to preserve agency, wellbeing, and participation. This applies whatever the source of the demand on their time.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering sentients' entitlement to rest, recuperation, and non-productive time sufficient to preserve:
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing); and
-    - participation capacity.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Stated in Rights-Floor terms rather than fixed quantitative units; the substantive floor is participation-capacity preservation.
+  - **In scope:**
+    - **Covers:** sentients' entitlement to rest, recuperation, and non-productive time sufficient to preserve:
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+      - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing)
+      - participation capacity.
+    - **Rule:** under [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*), compensation and productivity requirements must not defeat this right. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across substrates. The floor protects participation capacity without fixed quantitative units.
+    - **Not a defense:** formal rest provision does not satisfy the floor when participation capacity fails.
   - **Out of scope:** ordinary contractual rest terms, schedules, and similar workplace mechanics that actually leave the sentient able to preserve participation capacity — this entry does not rewrite those day-to-day arrangements.
 <a id="leisure-and-rest-constitutional-a"></a>
 - **How to measure and assess**
@@ -447,14 +448,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept addressing the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is:
-    - used;
-    - reproduced;
-    - adapted;
-    - transformed; or
-    - incorporated into derivative output by systems or other sentients.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Attribution is a substantive traceability interest from derivative output back to upstream creator-work, not a specific format; structured attribution — direct, aggregate, or inventory-based — is permitted where the substantive traceability function survives.
+  - **In scope:**
+    - **Covers:** the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is:
+      - used
+      - reproduced
+      - adapted
+      - transformed
+      - incorporated into derivative output by systems or other sentients.
+    - **Rule:** attribution must preserve substantive traceability from derivative output to the creator's work. Direct, aggregate, or inventory-based attribution is permitted where that traceability survives. The rule applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across substrates.
+    - **Not a defense:** a credit line or aggregate credit that defeats substantive traceability does not satisfy attribution.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) attribution duties do not apply; or
     - anonymous aggregates not traced to specific creators —
@@ -506,18 +508,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 ##### Training-Data Use
 
 - **What it is**
-  - **In scope:** Use of sentient-produced work as training data for generative, analytical, or comparable systems, read with **[Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*)** and this cluster. Covered material includes work that is:
-    - creative or expressive;
-    - personal;
-    - experiential;
-    - otherwise identifiable to the sentient who produced it; or
-    - pooled or aggregated from such work.
-
-    Because sentients own their own data under **[Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)**, the following duties apply jointly — including when the work is pooled or aggregated with other sentients' data:
-    - [Consent](subcore_03.090_band_participation.md#consent);
-    - experiential-data discipline under **Article IX-B** (*Experiential and Derived Data Rights*);
-    - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational); and
-    - [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution).
+  - **In scope:**
+    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster. Covered material includes work that is:
+      - creative or expressive
+      - personal
+      - experiential
+      - otherwise identifiable to the sentient who produced it
+      - pooled or aggregated from such work.
+    - **Rule:** sentients own their data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*). These duties apply jointly, including when work is pooled with other sentients' data:
+      - [Consent](subcore_03.090_band_participation.md#consent)
+      - experiential-data discipline under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)
+      - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational)
+      - [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution).
+    - **Not a defense:** pooling or labeling identifiable work as non-personal does not remove applicable consent and attribution duties.
   - **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or
@@ -587,19 +590,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: when automation or generative systems take work away from sentients at population scale, those sentients must get real mitigation — pay, transition support, credit for their work, and a share in the value created — not slogans about productivity or innovation. Looking only at one company or one platform does not settle the question.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept governing deployment of generative, automation, or comparable systems that produce material displacement of sentient labor at population scale. Displacement is material when, at population scale, it degrades:
-    - volume of available work;
-    - compensation;
-    - attribution; or
-    - ability to sustain livelihood.
-
-    Where deployment-scale displacement foreseeably degrades the sustainability of sentient labor — creative, analytical, service, or comparable — for an affected population, mitigation must be substantive:
-    - compensation regimes;
-    - transition support;
-    - attribution or licensing structures; and
-    - participation in derived value.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept governing deployment of generative, automation, or comparable systems that materially displace sentient labor at population scale. Displacement is material when it degrades:
+      - volume of available work
+      - compensation
+      - attribution
+      - ability to sustain livelihood.
+    - **Rule:** where deployment-scale displacement foreseeably degrades the sustainability of creative, analytical, service, or comparable sentient labor for an affected population, mitigation must be substantive. It includes:
+      - compensation regimes
+      - transition support
+      - attribution or licensing structures
+      - participation in derived value.
+      The rule applies across substrates under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Not a defense:** aggregate productivity claims and nominal mitigation do not satisfy the floor when affected sentients lose the protections above.
   - **Out of scope:** voluntary individual job change or ordinary career transition with no population-scale labor displacement.
 <a id="anti-displacement-floor-constitutional-a"></a>
 - **How to measure and assess**
