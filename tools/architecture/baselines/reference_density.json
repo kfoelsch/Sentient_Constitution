@@ -415,7 +415,7 @@
       "snippet": "Where forum continuity materially depends on constitutional systems, this section must be read with [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_ve"
     },
     {
-      "key": "corpus_forum/cf_16.450_forum_continuity.md::fa5d9f2f02eb",
+      "key": "corpus_forum/cf_16.450_forum_continuity.md::bb52ea366e25",
       "snippet": "During continuity-mode operation, forum-facing communications must apply [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs"
     },
     {
@@ -939,8 +939,8 @@
       "snippet": "The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) (*o"
     },
     {
-      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::b48b81f65a2b",
-      "snippet": "For a forum's emergency departure, apply [CF-16.450 §5 Activation Triggers](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-5-activation-triggers), [CF-1"
+      "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::b5f7551e1c55",
+      "snippet": "For a forum's emergency departure, apply [Subcore 17-C §4 Activation Triggers](../subcore_17.030_forum_continuity.md#4-activation-triggers), [CF-16.455 §3 Tempo"
     },
     {
       "key": "corpus_joint_structure/cjs_24.110_specific_joint_interlocks.md::cc62b3eb886c",

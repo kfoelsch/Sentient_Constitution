@@ -140,4 +140,4 @@ For such matters, systems must separately track:
 
 **Previous file:** [subcore_17.010_shared_technical_standards.md](subcore_17.010_shared_technical_standards.md)
 
-**Next file:** [core_18.000_assemblies.md](core_18.000_assemblies.md)
+**Next file:** [subcore_17.030_forum_continuity.md](subcore_17.030_forum_continuity.md)

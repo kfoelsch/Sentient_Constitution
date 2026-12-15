@@ -1291,6 +1291,20 @@
       "ordinal_name": "12-B"
     },
     {
+      "old_id": "Subcore 17-C",
+      "original_file": "subcore_17.030_forum_continuity.md",
+      "machine_id": "SUB-17030",
+      "display_id": "S17-C",
+      "layer": "SUBCORE",
+      "core_home": "17",
+      "title": "17-C",
+      "destination_file": "subcore_17.030_forum_continuity.md",
+      "status": "active",
+      "machine_number": "17030",
+      "layer_digit": "0",
+      "ordinal_name": "17-C"
+    },
+    {
       "old_id": "Subcore 17-B",
       "original_file": "subcore_17.020_stage_targets_outer_bounds.md",
       "machine_id": "SUB-17020",

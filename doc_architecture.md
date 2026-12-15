@@ -1755,4 +1755,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and ninety-seventh move (Subcore 3 reference-list and failure wording cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Expanded packed dependency links in 3-K1, 3-K2, and 3-L1 into individual items. Split the Adoption Charter and Adoption Transition Record secondary-failure clauses into readable items. This is layout and wording only. No duty, authority, threshold, clock, or scope changed.
 
+**One thousand seven hundred and ninety-eighth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-C *Forum Continuity* (subcore_17.030_forum_continuity.md), attached to Chapter Seventeen §5.2. Its §3 to §5 are CF-16.450 §3 *Rights-Floor Continuity Rule*, §5 *Activation Triggers* and §6 *Continuity Minimum Functions*, moved verbatim because adopters cannot lower them; §1 and §2 are new. CF-16.450 keeps stubs with pointers. The cite in CJS-24.110 now points to the subcore. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. The CF section glosses for the moved sections were removed. No rule changes.
+
 **Next file:** [README.md](README.md)

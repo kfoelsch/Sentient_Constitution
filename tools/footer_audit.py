@@ -114,6 +114,7 @@ CORE_CHAIN = (
     "core_17.000_forum_families_escalation_timeliness_support.md",
     "subcore_17.010_shared_technical_standards.md",
     "subcore_17.020_stage_targets_outer_bounds.md",
+    "subcore_17.030_forum_continuity.md",
     "core_18.000_assemblies.md",
     "subcore_18.010_taxation.md",
     "core_19.000_enforcement.md",
