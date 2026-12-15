@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1771
+# Archived doc_architecture move history: moves 1714–1774
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -39,3 +39,7 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and seventieth move (Chapter Eight and Chapter Nine §3 two-track diagrams: restore vertical TB house style; custodian decision; 2026-12-14; committed).** At the custodian's direction, switched the two-track Mermaid swimlane diagrams in [Chapter Eight §3](../core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Nine §3](../core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) back to vertical `flowchart TB` (default VIS-CHART-ORIENT-04 house style, removing the `LR` exception notes) while keeping the wrapped labels, independent risk assessment, stakeholder objections, defect loops, and Standing Records boundary.
 
 **One thousand seven hundred and seventy-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 checked: 3 cleanup items (the §3 and §3.3 Read with lists no longer list the file itself; the §4 Read with list ends with a full stop). The §4.5 review-body assignment and Constitutional Review Panel are a migration candidate and go to the custodian as a decision. No rule changes.
+
+**One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; committed).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and seventy-fourth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. Retained the existing requirements, exceptions, links, and assessment limits; moved the existing statements on insufficient compliance into Not a defense. No duty, authority, threshold, clock, or scope changed.

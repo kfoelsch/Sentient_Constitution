@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T04:24:02+00:00",
+  "generated_at": "2026-12-15T04:24:43+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4059,12 +4059,12 @@
       ]
     },
     "corpus_forum/cf_16.475_sentience_status_record.md": {
-      "total_lines": 93,
+      "total_lines": 95,
       "sections": [
-        {"header":"Sentience-Status Adjudication Record (Implementation Protocol)","level":1,"line_start":1,"line_end":93,"anchor":null},
+        {"header":"Sentience-Status Adjudication Record (Implementation Protocol)","level":1,"line_start":1,"line_end":95,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":2,"line_start":49,"line_end":54,"anchor":null},
-        {"header":"2. Why the Sentience-Status Record Exists","level":2,"line_start":55,"line_end":63,"anchor":null},
-        {"header":"3. Record Format and Boundaries","level":2,"line_start":64,"line_end":93,"anchor":null}
+        {"header":"2. Why the Sentience-Status Record Exists","level":2,"line_start":55,"line_end":65,"anchor":null},
+        {"header":"3. Record Format and Boundaries","level":2,"line_start":66,"line_end":95,"anchor":null}
       ]
     }
   }

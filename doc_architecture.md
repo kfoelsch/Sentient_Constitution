@@ -1654,11 +1654,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1772:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1772_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1772_ARCHIVED_2026-12-14.md) (base commit `fadafff82`). Entries retain their original wording.
 
-**Historical moves 1714–1771:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1771_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1771_ARCHIVED_2026-12-15.md) (base commit `51d976a`). Entries retain their original wording.
-
-**One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; committed).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
-
-**One thousand seven hundred and seventy-fourth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. Retained the existing requirements, exceptions, links, and assessment limits; moved the existing statements on insufficient compliance into Not a defense. No duty, authority, threshold, clock, or scope changed.
+**Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
 
 **One thousand seven hundred and seventy-fifth move (Chapter Eight and Chapter Nine §3 diagrams: keep Constitutional track single-column; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, added invisible vertical alignment links (`C4 ~~~ C5`, and `C5 ~~~ C6` in Chapter Eight) inside the Constitutional track of [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) so the later oversight boxes stack directly beneath `D` instead of drifting into a separate column to the right.
 
@@ -1757,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and nineteenth move (Subcore 3 apex dependency lists, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked dependencies on separate lines in the Accountability, Continuity, Oversight, Participation, and Timeliness head definitions. Kept their existing groups and references. No duties or scope changed.
 
 **One thousand eight hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.470 checked: 2 cleanup items (a Trace whose only line named the file itself was removed from §3; a stale CF-16.420 §4.5 cite in the moved reserve text now names Subcore 16-B §8, done in the previous move). The migration candidates were carried out in the previous move. No rule changes.
+
+**One thousand eight hundred and twenty-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.475 checked: 2 cleanup items (the Read with link to the forum records file now names CF-16.465; the §2 Grounded in list now uses the standard nested form). No migration candidates: the minimum record fields already sit in Chapter Seventeen §4. No rule changes.
 
 **Next file:** [README.md](README.md)

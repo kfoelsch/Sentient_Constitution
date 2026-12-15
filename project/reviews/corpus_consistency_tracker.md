@@ -97,4 +97,4 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 77 | [cf_16.460_emergency_adjudication.md](../../corpus_forum/cf_16.460_emergency_adjudication.md) | Not checked |  |
 | 78 | [cf_16.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) | Done |  |
 | 79 | [cf_16.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) | Done |  |
-| 80 | [cf_16.475_sentience_status_record.md](../../corpus_forum/cf_16.475_sentience_status_record.md) | Not checked |  |
+| 80 | [cf_16.475_sentience_status_record.md](../../corpus_forum/cf_16.475_sentience_status_record.md) | Done |  |
