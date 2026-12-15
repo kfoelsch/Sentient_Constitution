@@ -706,19 +706,88 @@ Implication can exist without misalignment. Misalignment always implies material
       - **The Operating Party test (does a group or organization need to publish a System Charter or Institutional Charter?):** if what an Operating Party does in its own name (not just one member acting alone) crosses the line in even one domain and affects sentients outside its private household or circle, it becomes Class L or higher and must publish a System Charter or Institutional Charter under [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required). If it stays below every line, it remains Class P, where publishing a System Charter or Institutional Charter is optional.
     - **Rule:** Above a domain's line, its duties attach. Crossing a line never blocks forming or operating an Operating Party, subject only to the narrow limits in *No formation gate* below. Operational procedures for small businesses, insider reporting of crossings, and light classification challenges live in [Subcore 8-A §15 Domain-Crossing Procedures](subcore_08.010_system_classification.md#15-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges).
     - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it and whose acts and effects stay among them. Ordinary community activity open to others is tested by the nine domains below.
-    - **The nine domains:** each row states the domain question, when an act or ongoing activity is above the line (duties attach), what stays below it (Constitutional Constraints still bind), and where the duties live:
+    - **The nine domains:** each table below states one domain's core question, when an act or ongoing activity is above the line (duties attach), what stays below it (Constitutional Constraints still bind), and where the duties live:
 
-| Domain | Core Question | Material When | Not Material | Owners |
-| :--- | :--- | :--- | :--- | :--- |
-| <a id="domain-specific-materiality-survival"></a>**1. Survival and essential access** | Could others lose something they need to live if the Operating Party stopped? | Supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage without a timely substitute. | Sharing something others can easily get elsewhere. | **Article I** (*Environmental Survival*); **Article III** (*Survival and Essential Access*) |
-| <a id="domain-specific-materiality-safety"></a>**2. Safety** | Could the activity hurt someone who did not choose that risk and cannot walk away? | Creates a credible causal pathway to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for someone who has not knowingly accepted the risk and cannot freely leave (e.g., care of dependents, medical/psychological care, directed working conditions, hazardous products or materials). | Risks adults knowingly accept, can freely leave, and that ordinary life already carries. | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); **Article III-D** (*Safe Working Conditions*); **Article VII** (*Self-Ownership*); **Article VIII** (*Family, Care, and Developing Sentients*) |
-| <a id="domain-specific-materiality-authority"></a>**3. Authority over others** | Does it make decisions others must follow or treat as final that change what they can get or do? | Takes an official act affecting survival essentials, education, safety, livelihood, rights, or standing (making it a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act)), or excludes, disciplines, or removes a member in a way that materially affects any of those. | Voluntary aid, goods, or services that block no one's access; private-unit choices; non-binding drafts or invitations. | **Article VI** (*Equal Basic Rights*); **Article X** (*Self-Determination, Agency, and Participation*); **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); Chapter Six |
-| <a id="domain-specific-materiality-livelihood"></a>**4. Livelihood and economic terms** | Do others depend on it for income, or on its prices and terms for something they need? | Major source of others' income (employer, payer, buyer, platform), sets terms for something needed and not easily replaced, or holds market power under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure). | Occasional exchange among those who can walk away; ordinary trade without power to shape market terms. | **Article III-C** (*Labor and Economic Floor*); **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) |
-| <a id="domain-specific-materiality-custody"></a>**5. Custody** | Does it hold things that matter to others who depend on it to keep them safe? | Holds funds, assets, credentials, keys, or personal/sensitive records about non-members beyond members' own contributions; holds [Standing Records](subcore_03.070_band_accountability_3.md#standing-record); or serves as a forum, certifier, or record office. | A members' kitty spent on the group's own materials; a contact list kept with members' knowledge for group notices. | **Article II-E** (*Data Handling and Network Dependency*); **Article IX** (*Likeness, Experiential Data, and Publication Rights*); **Article XVIII** (*Audit, Transparency, and Independent Verification*); [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) |
-| <a id="domain-specific-materiality-information"></a>**6. Information and truth** | Will others rely on what it says as true when deciding about safety, money, health, rights, or standing? | States, publishes, rates, or certifies claims others foreseeably rely on for those decisions beyond those who know the source; or runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure (platform, index, rating). | Opinion, art, personal accounts, and correspondence presented as such; accurate sharing among those who know the source. | [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*); **Article XXII** (*Info-Sphere Integrity*) |
-| <a id="domain-specific-materiality-dependence"></a>**7. Dependence and exit** | Would others lose something real if they left, replaced it, or it failed? | Declining, replacing, or leaving it would cost others materially (access, data, income, community, or time not easily recovered); or failure would spread ([Dependency](subcore_03.075_band_continuity_3.md#dependency), [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure)). | Reliance others can drop without material loss. | **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*); **Article XXIV** (*Interoperability, Portability, and Exit Integrity*); **Article II-F** (*Continuity and Operator Shutdown*) |
-| <a id="domain-specific-materiality-ecology"></a>**8. Ecology** | If the activity stopped today, would the ecosystem recover on its own? | Impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity): ecosystem would not recover unaided in its period; moves biodiversity, soil, water, climate stability, or habitat measurably closer to a tipping point; draws down a regenerating stock faster than it regenerates; or creates any credible causal pathway to irreversible loss (**Article I-D** (*Existential Risk and Ecological Recovery Capacity*)). | Use within what the ecosystem regenerates (unless already stressed or threatened); careful ecological restoration work (see note below). [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) is disclosure, not this line. | **Article I-A** (*Environmental Preconditions and Ecological Integrity*); **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) |
-| <a id="domain-specific-materiality-systemic"></a>**9. Systemic and irreversible effects** | Could it, alone or with others, concentrate power, capture something shared, spread failure, or lock in irreversible states? | Alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, lock in an irreversible state, or create a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk). | Effects that stay local, bounded, and reversible. | [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); **Article XV-A** (*Non-Capture Structure*); **Article XIX** (*System Lifecycle, Environments, and Reversibility*); **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) |
+<a id="domain-specific-materiality-survival"></a>
+
+| Domain 1 | Survival and Essential Access |
+| :--- | :--- |
+| **Core Question** | Could others lose something they need to live if the Operating Party stopped? |
+| **Material When** | Supplies, controls, or can cut off food, water, shelter, energy, healthcare, or safe passage without a timely substitute. |
+| **Not Material** | Sharing something others can easily get elsewhere. |
+| **Owners** | **Article I** (*Environmental Survival*); **Article III** (*Survival and Essential Access*) |
+
+<a id="domain-specific-materiality-safety"></a>
+
+| Domain 2 | Safety |
+| :--- | :--- |
+| **Core Question** | Could the activity hurt someone who did not choose that risk and cannot walk away? |
+| **Material When** | Creates a credible causal pathway to bodily or psychological [Harm](subcore_03.070_band_accountability_3.md#harm) for someone who has not knowingly accepted the risk and cannot freely leave (e.g., care of dependents, medical or psychological care, directed working conditions, hazardous products or materials). |
+| **Not Material** | Risks adults knowingly accept, can freely leave, and that ordinary life already carries. |
+| **Owners** | [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); **Article III-D** (*Safe Working Conditions*); **Article VII** (*Self-Ownership*); **Article VIII** (*Family, Care, and Developing Sentients*) |
+
+<a id="domain-specific-materiality-authority"></a>
+
+| Domain 3 | Authority Over Others |
+| :--- | :--- |
+| **Core Question** | Does it make decisions others must follow or treat as final that change what they can get or do? |
+| **Material When** | Takes an official act affecting survival essentials, education, safety, livelihood, rights, or standing (making it a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act)), or excludes, disciplines, or removes a member in a way that materially affects any of those. |
+| **Not Material** | Voluntary aid, goods, or services that block no one's access; private-unit choices; non-binding drafts or invitations. |
+| **Owners** | **Article VI** (*Equal Basic Rights*); **Article X** (*Self-Determination, Agency, and Participation*); **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); Chapter Six |
+
+<a id="domain-specific-materiality-livelihood"></a>
+
+| Domain 4 | Livelihood and Economic Terms |
+| :--- | :--- |
+| **Core Question** | Do others depend on it for income, or on its prices and terms for something they need? |
+| **Material When** | Major source of others' income (employer, payer, buyer, platform), sets terms for something needed and not easily replaced, or holds market power under [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure). |
+| **Not Material** | Occasional exchange among those who can walk away; ordinary trade without power to shape market terms. |
+| **Owners** | **Article III-C** (*Labor and Economic Floor*); **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) |
+
+<a id="domain-specific-materiality-custody"></a>
+
+| Domain 5 | Custody |
+| :--- | :--- |
+| **Core Question** | Does it hold things that matter to others who depend on it to keep them safe? |
+| **Material When** | Holds funds, assets, credentials, keys, or personal/sensitive records about non-members beyond members' own contributions; holds [Standing Records](subcore_03.070_band_accountability_3.md#standing-record); or serves as a forum, certifier, or record office. |
+| **Not Material** | A members' kitty spent on the group's own materials; a contact list kept with members' knowledge for group notices. |
+| **Owners** | **Article II-E** (*Data Handling and Network Dependency*); **Article IX** (*Likeness, Experiential Data, and Publication Rights*); **Article XVIII** (*Audit, Transparency, and Independent Verification*); [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) |
+
+<a id="domain-specific-materiality-information"></a>
+
+| Domain 6 | Information and Truth |
+| :--- | :--- |
+| **Core Question** | Will others rely on what it says as true when deciding about safety, money, health, rights, or standing? |
+| **Material When** | States, publishes, rates, or certifies claims others foreseeably rely on for those decisions beyond those who know the source; or runs [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) infrastructure (platform, index, rating). |
+| **Not Material** | Opinion, art, personal accounts, and correspondence presented as such; accurate sharing among those who know the source. |
+| **Owners** | [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*); **Article XXII** (*Info-Sphere Integrity*) |
+
+<a id="domain-specific-materiality-dependence"></a>
+
+| Domain 7 | Dependence and Exit |
+| :--- | :--- |
+| **Core Question** | Would others lose something real if they left, replaced it, or it failed? |
+| **Material When** | Declining, replacing, or leaving it would cost others materially (access, data, income, community, or time not easily recovered); or failure would spread ([Dependency](subcore_03.075_band_continuity_3.md#dependency), [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure)). |
+| **Not Material** | Reliance others can drop without material loss. |
+| **Owners** | **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*); **Article XXIV** (*Interoperability, Portability, and Exit Integrity*); **Article II-F** (*Continuity and Operator Shutdown*) |
+
+<a id="domain-specific-materiality-ecology"></a>
+
+| Domain 8 | Ecology |
+| :--- | :--- |
+| **Core Question** | If the activity stopped today, would the ecosystem recover on its own? |
+| **Material When** | Impairs [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity): ecosystem would not recover unaided in its period; moves biodiversity, soil, water, climate stability, or habitat measurably closer to a tipping point; draws down a regenerating stock faster than it regenerates; or creates any credible causal pathway to irreversible loss (**Article I-D** (*Existential Risk and Ecological Recovery Capacity*)). |
+| **Not Material** | Use within what the ecosystem regenerates (unless already stressed or threatened); careful ecological restoration work (see note below). [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) is disclosure, not this line. |
+| **Owners** | **Article I-A** (*Environmental Preconditions and Ecological Integrity*); **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) |
+
+<a id="domain-specific-materiality-systemic"></a>
+
+| Domain 9 | Systemic and Irreversible Effects |
+| :--- | :--- |
+| **Core Question** | Could it, alone or with others, concentrate power, capture something shared, spread failure, or lock in irreversible states? |
+| **Material When** | Alone or with others under common control or on the same shared system, can concentrate power or capture a shared function, cascade across systems, lock in an irreversible state, or create a credible causal pathway to [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk). |
+| **Not Material** | Effects that stay local, bounded, and reversible. |
+| **Owners** | [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); **Article XV-A** (*Non-Capture Structure*); **Article XIX** (*System Lifecycle, Environments, and Reversibility*); **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) |
 
     - **Ecology recovery-work note:** active restoration (replanting, habitat or stream repair, invasive-species removal, soil rebuilding, cleanup) done within what the ecosystem can sustain is ordinary community activity, not an impairment — unless the restoration itself harms recovery capacity (e.g., an invasive introduction or downstream water disruption) or crosses another domain (e.g., holding funds others depend on). Recovery work remains eligible for individual Ecological Stewardship contribution credit under [Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) without requiring a System Charter or Institutional Charter.
   - **Out of scope:** this entry does not govern:
