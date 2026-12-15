@@ -579,7 +579,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), under which this limit on association is justified.
 - Downstream:
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), whose cooling-off period governs a move from a public seat to a private one;
-  - **CI-20.205 §9** (*Private Primary Roles: Registers, Thresholds, and Vacating a Seat*).
+  - [Subcore 20-E §5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](subcore_20.050_role_holders_interpretive_bodies.md#5-private-primary-roles-registers-thresholds-and-vacating-a-seat).
 </details>
 
 <details>

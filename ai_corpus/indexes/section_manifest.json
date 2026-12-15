@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T00:38:16+00:00",
+  "generated_at": "2026-12-15T00:39:59+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -591,25 +591,25 @@
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {
-      "total_lines": 75,
+      "total_lines": 76,
       "sections": [
-        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":75,"anchor":"#chapter-eight-system-alignment-certification"},
+        {"header":"CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":76,"anchor":"#chapter-eight-system-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Certification Uses Independent, Scaled Review","level":3,"line_start":23,"line_end":31,"anchor":null},
-        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":62,"anchor":null},
-        {"header":"4. Records and Continuing Review","level":3,"line_start":63,"line_end":66,"anchor":null},
-        {"header":"5. Relationship to Standing","level":3,"line_start":67,"line_end":75,"anchor":null}
+        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":63,"anchor":null},
+        {"header":"4. Records and Continuing Review","level":3,"line_start":64,"line_end":67,"anchor":null},
+        {"header":"5. Relationship to Standing","level":3,"line_start":68,"line_end":76,"anchor":null}
       ]
     },
     "core_09.000_institutional_alignment_certification_evaluation.md": {
-      "total_lines": 72,
+      "total_lines": 73,
       "sections": [
-        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":72,"anchor":"#chapter-nine-institutional-alignment-certification"},
+        {"header":"CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION","level":1,"line_start":2,"line_end":73,"anchor":"#chapter-nine-institutional-alignment-certification"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":15,"line_end":22,"anchor":null},
         {"header":"2. Why Institutional Review Has Its Own Tests and Limits","level":3,"line_start":23,"line_end":31,"anchor":null},
-        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":59,"anchor":null},
-        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":60,"line_end":63,"anchor":null},
-        {"header":"5. Relationship to System Certification","level":3,"line_start":64,"line_end":72,"anchor":null}
+        {"header":"3. Certification Sequence","level":3,"line_start":32,"line_end":60,"anchor":null},
+        {"header":"4. Records, Reopening, and New Authority","level":3,"line_start":61,"line_end":64,"anchor":null},
+        {"header":"5. Relationship to System Certification","level":3,"line_start":65,"line_end":73,"anchor":null}
       ]
     },
     "core_10.000_standing_assessment.md": {
@@ -2837,13 +2837,14 @@
       ]
     },
     "subcore_20.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 122,
+      "total_lines": 151,
       "sections": [
-        {"header":"SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":122,"anchor":"#subcore-20-e-role-holders-and-interpretive-bodies"},
+        {"header":"SUBCORE 20-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":151,"anchor":"#subcore-20-e-role-holders-and-interpretive-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
         {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":32,"line_end":62,"anchor":null},
         {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":63,"line_end":94,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
-        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":95,"line_end":122,"anchor":"#4-interpretive-body-composition-controls"}
+        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":95,"line_end":118,"anchor":"#4-interpretive-body-composition-controls"},
+        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":119,"line_end":151,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
       ]
     },
     "subcore_20.060_binding_collective_choice.md": {
@@ -3662,9 +3663,9 @@
       ]
     },
     "corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 273,
+      "total_lines": 252,
       "sections": [
-        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":273,"anchor":null},
+        {"header":"CI-20.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":252,"anchor":null},
         {"header":"CI-20.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":89,"line_end":108,"anchor":null},
         {"header":"CI-20.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":109,"line_end":114,"anchor":null},
         {"header":"CI-20.205 §3: Periodic Performance and Capability Review","level":2,"line_start":115,"line_end":132,"anchor":null},
@@ -3673,7 +3674,7 @@
         {"header":"CI-20.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":186,"line_end":191,"anchor":null},
         {"header":"CI-20.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":192,"line_end":197,"anchor":null},
         {"header":"CI-20.205 §8: Reference Design: Tiered Assemblies","level":2,"line_start":198,"line_end":241,"anchor":null},
-        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":242,"line_end":273,"anchor":null}
+        {"header":"CI-20.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":242,"line_end":252,"anchor":null}
       ]
     },
     "corpus_forum/cf_00.405_registry_and_reading_rules.md": {
