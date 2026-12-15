@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1707
+# Archived doc_architecture move history: moves 1527–1708
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -424,3 +424,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and sixth move (CONSISTENCY-CHECK-01; custodian decision 2026-12-14; committed).** CI-4.215 pay consequences now follow the split in [Subcore 7-N §6 Deferred Rewards](../subcore_07.140_public_compensation_office.md#6-deferred-rewards). §4 says a published rule may reduce rewards not yet paid, including after verified continuity sabotage, willful negligence in continuity planning, or severe control failure; forfeiture or recovery of pay already received is ordered only by a forum under Chapter Twelve, including [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and the institution publishes how it carries out the order. §1 no longer labels continuity sabotage as anti-constitutional misconduct; it routes the conduct for verification under Subcores 3-A to 3-C and leaves the misconduct question to Chapter Fourteen. The orientation lines match.
 
 **One thousand seven hundred and seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.255 checked: 3 cleanup items. The standard-measures line cited a stale "Chapter Fourteen §7.1 Separation of duties"; it now points to [Subcore 10-B §7.1 Separation of Duties](../subcore_10.020_standing_assessment.md#71-separation-of-duties), as Subcore 10-D §9 does. The Chapter Six §3 cite carries its real title (*Four-Seat Constitutional Requirement*), and the Subcore 10-B §7 cite gains its link. Checked against Subcore 10-D §9: the core already holds the floor-not-cap, forward-only and seat rules, so there are no migration candidates. No rule changes.
+
+**One thousand seven hundred and eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.260 checked: 1 cleanup item (a missing blank line that ran the closing read-with sentence into the role-map list). No migration candidates. No rule changes.

@@ -1003,15 +1003,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - epistemic degradation under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); and
     - an incentive-alignment defect under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment).
   - **Evaluation covers:**
-    - detection latency;
-    - containment scope;
-    - graceful-degradation paths;
-    - safe-failure preference;
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) of recovery actions;
-    - observability of recovery attempts (including suppressed attempts);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) propagation;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) for recovery decisions; and
-    - autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Detection and containment:** detection latency; containment scope; and [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) propagation.
+    - **Safe operation and restoration:** graceful-degradation paths; safe-failure preference; and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) of recovery actions.
+    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts); [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) for recovery decisions; and autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability).
   - Incorporated implementation text must not narrow this constitutional requirement.
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**
