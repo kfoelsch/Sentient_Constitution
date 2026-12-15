@@ -1653,9 +1653,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1731:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1731_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1731_ARCHIVED_2026-12-14.md) (base commit `c82624aa1`). Entries retain their original wording.
 
-**Historical moves 1714–1730:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1730_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1730_ARCHIVED_2026-12-15.md) (base commit `586426b`). Entries retain their original wording.
-
-**One thousand seven hundred and thirty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-B pointer as two plain sentences, separating its owner statement from the limit on this Chapter Three entry. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 9 inline lists remaining in 3-L2.
+**Historical moves 1714–1732:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1732_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1732_ARCHIVED_2026-12-15.md) (base commit `91861de`). Entries retain their original wording.
 
 **One thousand seven hundred and thirty-third move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** The System Certification Record Trace now separates the canonical record owner from the four supporting read-with references. All links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 8 inline lists remaining in 3-L2.
 
@@ -1753,5 +1751,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and eightieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.430 checked: 1 cleanup item (a Read with line that named the file itself now names CI-6.215 §3). No migration candidates. No rule changes.
 
 **One thousand seven hundred and eighty-first move (Subcore 3-L4 consistency check, definition layout cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Applied Covers, Rule, and Not a defense to Privacy, Protected Internal-State Boundary, Identity Data Protection, Surveillance Boundary, Trust, and Trustworthiness. The statements follow the existing scope, handling rules, and failure conditions. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and eighty-first move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.435 §6 *Required Separations* (with §6.1 and §6.2) and §7 *No Self-Investigation* moved verbatim to new Subcore 6-A §6 *Investigation Roles and Required Separations* and §7 *No Self-Investigation*, because adopters cannot change them. CF-16.435 keeps stubs with pointers. Cites in Subcores 6-A, 9-D, 9-F, 10-B and 12-C, in CF-16.415, CF-16.465, CI-6.205, CJS-0.105, the steward entry doors and the operator notes now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
 
 **Next file:** [README.md](README.md)

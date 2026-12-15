@@ -391,14 +391,6 @@
       "snippet": "Access to restricted evidence must also satisfy **Chapter Three** (*Auditability*, *Verifiability*, *Transparency*),   **Subcores 3-A to 3-C** security-constrai"
     },
     {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::8aceddd6c8db",
-      "snippet": "When the investigative service is designated to verify independently, it produces the standing finding that a Chapter Ten Standing Record may rest on under [Sub"
-    },
-    {
-      "key": "corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md::ad9f64b3571e",
-      "snippet": "For non-forum security-support or enforcement-adjacent bodies, apply **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), [**CI-6.205**]"
-    },
-    {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::1c66154ace55",
       "snippet": "Operational detail for non-forum institutions sits in **[CI-16.205](../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-1"
     },
@@ -1715,6 +1707,14 @@
       "snippet": "- **Held by, for example:** the record-opening authority under Subcore 10-B §7 (*Record Custody and Opening Authority*); the countersigner of an alignment claim"
     },
     {
+      "key": "subcore_06.010_constitutional_lanes.md::6dd28c9ab9f0",
+      "snippet": "For non-forum security-support or enforcement-adjacent bodies, apply **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), [**CI-6.205**]"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::d7b062b0f6df",
+      "snippet": "When the investigative service is designated to verify independently, it produces the standing finding that a Chapter Ten Standing Record may rest on under [Sub"
+    },
+    {
       "key": "subcore_06.010_constitutional_lanes.md::e18f6a68799e",
       "snippet": "**Class scaling:** A small adopter may host two seat types in one office only under a published, auditable, contestable merged-hosting safeguard under Chapter S"
     },
@@ -1959,10 +1959,6 @@
       "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)) and the registrars ([§9.1 Institutional and Local Registrars](#91-institutiona"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::416e7bf1a42f",
-      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::499ad04b82bf",
       "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-sys"
     },
@@ -2013,6 +2009,10 @@
     {
       "key": "subcore_10.020_standing_assessment.md::cae741632008",
       "snippet": "Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Art"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::d0a921c61a29",
+      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
     },
     {
       "key": "subcore_10.020_standing_assessment.md::eacd5b84bde6",

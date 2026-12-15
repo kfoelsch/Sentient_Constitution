@@ -197,7 +197,7 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
   - [Recertification](subcore_03.075_band_continuity.md#recertification);
   - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification);
   - [Full Certification](subcore_03.075_band_continuity.md#full-certification);
-  - **CF-16.435 §7** (*no self-investigation*).
+  - [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
 
 </details>
 
