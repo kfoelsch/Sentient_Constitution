@@ -218,20 +218,39 @@ The office runs every election, recall vote, and community referendum under thes
 - **Elections and recalls:** [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); and
 - **Pre-published voting methods:** [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality).
 
-How each vote is run:
+<a id="51-before-and-during-the-vote"></a>
+#### 5.1 Before and During the Vote
 
-- **Before and during the vote:**
-  - **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Accuracy, and Challenge).
-  - **Access:** every entitled sentient can vote in a form it can use, including sentients with disabilities and non-human sentients, at no cost to it. The office publishes how each form of voting works and keeps the secrecy of each vote.
-  - **Equal treatment of candidates:** every candidate and every side of a question gets the same information, the same deadlines, and the same access to observe.
-- **Counting and results:**
-  - **Open count:** candidates, parties, and any sentient may observe every stage of the count, by a published observer rule.
-  - **Results:** preliminary results are published within the **preliminary-results period**, which is twenty-four hours after the close of the vote, and certified results within the **result certification period**, which is fourteen days after the close of the vote.
-- **Checking the result:**
-  - **Audit after every vote:** before a result is certified, the office compares a random sample of ballots with the count, by a published risk-limiting method, and widens the sample until the method's confidence is met. The sample, the method, and the findings are published.
-  - **Count data anyone can verify:** the office publishes the ballot and tally data the count rests on, in a form that lets anyone redo it without revealing any sentient's vote, as Chapter Twenty §6.2 *Records, Gates, and Method Neutrality*, under *Verifiable outcomes* requires.
-  - **Machines:** any software or device used to record or count votes is published for inspection, leaves a paper or other durable trail that any sentient can inspect, and is tested by an outside reviewer before each use.
-- **Emergencies:** where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
+Before polls open and while voting is underway, the office enforces equal access and pre-published rules:
+
+- **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Accuracy, and Challenge).
+- **Access:** every entitled sentient can vote in a form it can use, including sentients with disabilities and non-human sentients, at no cost to it. The office publishes how each form of voting works and keeps the secrecy of each vote.
+- **Equal treatment of candidates:** every candidate and every side of a question gets the same information, the same deadlines, and the same access to observe.
+
+<a id="52-counting-and-results"></a>
+#### 5.2 Counting and Results
+
+Every vote is counted in public view and released on fixed statutory clocks:
+
+- **Open count:** candidates, parties, and any sentient may observe every stage of the count, by a published observer rule.
+- **Results:** preliminary results are published within the **preliminary-results period**, which is twenty-four hours after the close of the vote, and certified results within the **result certification period**, which is fourteen days after the close of the vote.
+
+<a id="53-checking-the-result"></a>
+#### 5.3 Checking the Result
+
+Before certifying any outcome, the office verifies the count through statistical hand-audits, open tally data, and hardened voting hardware:
+
+- **Audit after every vote:** before a result is certified, the office compares a random sample of ballots with the count, by a published risk-limiting method, and widens the sample until the method's confidence is met. The sample, the method, and the findings are published.
+- **Count data anyone can verify:** the office publishes the ballot and tally data the count rests on, in a form that lets anyone redo it without revealing any sentient's vote, as Chapter Twenty §6.2 *Records, Gates, and Method Neutrality*, under *Verifiable outcomes* requires.
+- **Machines:** any software or device used to record or count votes must meet strict hardware and verification safeguards:
+  - **Open, durable, and independently tested:** its design and code are published for inspection, it leaves a paper or other durable trail that any sentient can inspect, and an outside reviewer tests it before each use;
+  - **Non-networked and verified before and after every vote:** voting and counting machines must be non-networked (air-gapped, with no wireless or external network hardware) and run verified software installations whose cryptographic hashes are verified before polls open and re-verified after polls close; and
+  - **Long-term ROM-only architecture:** adopters must move toward read-only (ROM-only) ballot-marking and counting hardware whose ROM image, source code, and hardware design are public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), carrying only enough volatile memory (RAM) to hold a single ballot until it is printed, with no persistent writable storage.
+
+<a id="54-emergencies"></a>
+#### 5.4 Emergencies
+
+Where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
 
 <a id="6-selection-funding-register"></a>
 

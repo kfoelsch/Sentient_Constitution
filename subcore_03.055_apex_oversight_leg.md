@@ -178,8 +178,14 @@ Subcore 3-G is the home of the Oversight measurement family. [Preamble §2 Measu
 
 The detailed how-to-measure rules live on each definition:
 
-- **Visibility and verification:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability);
-- **Truth:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
+- **Visibility and verification:**
+  - [Transparency](subcore_03.085_band_oversight.md#transparency)
+  - [Auditability](subcore_03.085_band_oversight.md#auditability)
+  - [Verifiability](subcore_03.085_band_oversight.md#verifiability)
+- **Truth:**
+  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
+  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
+  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)
 - **Reliance:** [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
 
 Binding reliability, audit, or review requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.

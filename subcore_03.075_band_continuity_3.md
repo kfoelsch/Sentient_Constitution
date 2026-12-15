@@ -133,8 +133,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Reach:** direct effects, indirect effects, and effects that cross systems; and
     - **Time and recovery:** delayed effects, cumulative effects, and recovery-capacity effects under [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
   - **Secondary measure:** co-measures that can defeat integrity claims even when local compliance appears satisfied:
-    - **Condition and continuity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint).
-    - **Harm and governance scale:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **Condition and continuity:**
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+    - **Harm and governance scale:**
+      - [Harm](subcore_03.070_band_accountability_3.md#harm)
+      - [Risk](subcore_03.075_band_continuity_2.md#risk)
+      - [Materiality](subcore_03.085_band_oversight.md#materiality)
 
     **Secondary assessment:** Formal compliance, local mitigation, or offset accounting is not sufficient where aggregate effect materially degrades:
     - **System condition:** ecological function, resilience, or biodiversity; or
@@ -171,9 +177,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Owner floor: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - **Conditions and integrity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-  - **Risk and continuity:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
-  - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+  - **Conditions and integrity:**
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+  - **Risk and continuity:**
+    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - **Adjacent recovery concepts:**
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+    - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
 
 </details>
 
@@ -187,6 +201,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - regenerate;
       - restore functional continuity; and
       - sustain sentient survival.
+    - **Rule:** Do not present irreversible loss of ecological recovery capacity as an ordinary localized impact.
     - **Recovery domains:** the regeneration processes on which [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) depends, including:
       - biodiversity, soil, and water;
       - climate stability and habitat connectivity; and
@@ -215,9 +230,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - read with [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) where civilization-scale pathways are credible; and
     - distinguish temporary disturbance with viable ecological recovery from locked-in ecological collapse.
   - **Secondary measure:** co-measures that can defeat recovery-capacity claims even when local restoration or systems-layer recovery appears satisfied:
-    - **Ecological conditions:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-    - **Long-horizon and system exposure:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
-    - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+    - **Ecological conditions:**
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+    - **Long-horizon and system exposure:**
+      - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
+      - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - **Adjacent recovery concepts:**
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+      - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
 
     **Secondary assessment:** When evaluating the primary trace:
     - do not treat systems-layer [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) or [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) as substitutes for ecological recovery capacity where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) applies;
@@ -275,7 +298,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - verification accessibility under **Article XVIII-C** (*Verification Accessibility*); and
       - a reduction only where another constitutional rule, implementation file, or adoption document requires it. Footprint accounting alone does not require anyone to cut their footprint.
     - **Not a defense:** local or nominal compliance, footprint branding, or single-metric reporting does not excuse obscuring material lifecycle or whole-system environmental burden.
-  - **Read with:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - **Read with:**
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
   - **Out of scope:**
     - ordinary local amenity metrics with no attributable lifecycle or [Dependency](subcore_03.075_band_continuity_3.md#dependency) burden; or
     - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) or [Sustainability](subcore_03.075_band_continuity_3.md#sustainability) as sibling concepts —
@@ -398,8 +423,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - **Ecological conditions:**
-    - **Integrity and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity); and
-    - **Footprint and conditions:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+    - **Integrity and recovery:**
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
+    - **Footprint and conditions:**
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
   - **Community continuity:**
     - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
     - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and
@@ -442,10 +472,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - stewardship; and
     - disclosure.
   - **Secondary measure:** co-measures that can defeat intergenerational-responsibility claims even when present-horizon accounting appears satisfied:
-    - **Ecological condition and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
-    - **Footprint and continuity:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-    - **Community continuity and standing:** [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity), [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing).
-    - **Assessment controls:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
+    - **Ecological condition and recovery:**
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+    - **Footprint and continuity:**
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+    - **Community continuity and standing:**
+      - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity)
+      - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage)
+      - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing)
+    - **Assessment controls:**
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+      - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty)
 
     **Secondary assessment:** When evaluating the primary trace, require consistency with ecological integrity, recovery capacity, sustainability, cultural and heritage continuity, and materiality under uncertainty — including where future affected parties are not yet identified.
 <a id="intergenerational-responsibility-constitutional-c"></a>
@@ -504,7 +544,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment))
+    - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**-bounded emergency mechanics read with **Chapter Seventeen §5.1** (*Emergency Measures and Continuation Burden*)).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Read with:
   - [Constitutional Emergency and Contingency](subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency),
@@ -563,7 +606,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (authorization / emergency discipline); [Preamble §3.2](core_00.000_preamble.md#32-governance-layers) (Constitutional Contract Layer vs Stakeholder System Participation, where constitutional continuity is at stake).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (authorization / emergency discipline)
+    - [Preamble §3.2](core_00.000_preamble.md#32-governance-layers) (Constitutional Contract Layer vs Stakeholder System Participation, where constitutional continuity is at stake).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Read with:
   - **Authorization and capture:**
@@ -618,7 +664,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)); [Preamble — Stakeholder System Participation](core_00.000_preamble.md#preamble--foundational-requirements) (emergency within SSP layer).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ([**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment))
+    - [Preamble — Stakeholder System Participation](core_00.000_preamble.md#preamble--foundational-requirements) (emergency within SSP layer).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Read with:
   - **Emergency pathways:**
@@ -683,7 +732,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity** / **Proportionality** for pre-deliberation timing).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)
+    - [12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity** / **Proportionality** for pre-deliberation timing).
 - Cluster component: [Emergency and Contingency Cluster](subcore_03.075_band_continuity_3.md#emergency-and-contingency-cluster).
 - Cluster member: [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency), especially [Stakeholder Emergency and Contingency](subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency).
 - Read with:
@@ -1976,7 +2028,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (heightened-risk index: **Systemic Lock-In**, **Reversibility**, **Dependency**); [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration) (2.040 §15.3) (anti-lock-in aspiration read with interoperability / exit artifacts).
+- Downstream:
+  - Principles:
+    - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (heightened-risk index: **Systemic Lock-In**, **Reversibility**, **Dependency**)
+    - [Chapter Two §15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration) (2.040 §15.3) (anti-lock-in aspiration read with interoperability / exit artifacts).
 - Cluster component: [the dependent cluster *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration)
 - Read with:
   - [Dependency](#dependency),
@@ -2054,7 +2109,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** stack read with survival-floor access).
+- Downstream:
+  - Principles:
+    - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
+    - [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** stack read with survival-floor access).
 - Owner floor: [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); read with **Article VII-A** (*Self-Ownership of Body*) non-intrusion and **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*) involuntary-intervention floor.
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity_3.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where care access is materially tied to survival-floor continuity, occupancy continuity, essential operating environments, or environmental preconditions. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 
@@ -2205,7 +2263,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (community continuity / cumulative effects).
+- Downstream:
+  - Principles:
+    - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (community continuity / cumulative effects).
 - Owner floors:
   - [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*territorial / ecosystem-integrity precondition*); and
   - [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*nondiscrimination and language / culture / heritage protection*).
@@ -2273,7 +2334,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests; using this entry or [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents;
+  - **Primary failure:** either condition applies
+    - narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) tests
+    - using this entry or [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents
   - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty-One non-regression](core_21.000_non_regression.md); [Chapter Twenty-Four §4 Safeguards](core_24.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect));
   - **Tertiary failure:** misreading the boundary of this entry, including:
     - category-label framings substituting for capability-functional evaluation; and
@@ -2288,7 +2351,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (nondiscrimination limitations tests).
+- Downstream:
+  - Principles:
+    - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
+    - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (nondiscrimination limitations tests).
 - Owner floor: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](subcore_03.075_band_continuity_3.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where language, culture, or heritage continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](subcore_03.075_band_continuity_3.md#community-anchored-continuity-indigenous-language-culture-and-heritage).

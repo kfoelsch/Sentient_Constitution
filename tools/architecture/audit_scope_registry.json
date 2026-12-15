@@ -1035,6 +1035,9 @@
     "scope-qualified-audit": {
       "scope": "corpus"
     },
+    "gate-qualified-audit": {
+      "scope": "corpus"
+    },
     "criterion-named-audit": {
       "scope": "corpus"
     },
@@ -1057,6 +1060,9 @@
       "scope": "corpus"
     },
     "data-type-description-audit": {
+      "scope": "corpus"
+    },
+    "pending-tests-audit": {
       "scope": "corpus"
     }
   }

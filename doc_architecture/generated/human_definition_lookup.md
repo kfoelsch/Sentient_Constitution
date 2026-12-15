@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **332** registry terms carry a source gloss.
+Coverage: **0** of **336** registry terms carry a source gloss.
 
 ## Start here
 
@@ -38,6 +38,8 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Adjudication and Dispute Resolution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) |
 | Adoption Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#adoption-charter) |
 | Adoption Transition | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#adoption-transition) |
+| Adoption Transition Gate | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#adoption-transition-gate) |
+| Adoption Transition Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) |
 | Adoption Transition Record | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#adoption-transition-record) |
 | Adversarial, Scaled, and Exploited Conditions | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions) |
 | Animal Cruelty | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_3.md#animal-cruelty) |
@@ -85,6 +87,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_3.md#competency-clearance) |
 | Consent | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#consent) |
 | Consent, Sexual | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#consent-sexual) |
+| Consolidation Ceiling | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_2.md#consolidation-ceiling) |
 | Constitutional Archive | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_3.md#constitutional-archive) |
 | Constitutional Charter | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#constitutional-charter) |
 | Constitutional Collision | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#constitutional-collision) |
@@ -103,6 +106,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Continuity | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#continuity) |
 | Contribution Nature | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_3.md#contribution-nature) |
 | Corpus | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#corpus) |
+| Correction Urgency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#correction-urgency) |
 | Covered Body | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_2.md#covered-body) |
 | Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_4.md#creative-work-attribution) |
 | Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#cross-system-extraction) |
@@ -158,8 +162,6 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../subcore_03.080_band_integrative.md#fullest-protective-effect) |
 | Funding Cycle | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#funding-cycle) |
 | Game of Chance | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#game-of-chance) |
-| Gate | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#gate) |
-| Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#gate-criteria) |
 | Gated Pathway | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability_3.md#gated-pathway) |
 | Go-Live | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#go-live) |
 | Good Faith | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#good-faith) |
@@ -239,6 +241,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Non-Imposition (Cooperative Interaction) | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) |
 | Non-Separation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-separation) |
 | Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#non-statelessness) |
+| Notification Urgency | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#notification-urgency) |
 | Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#occupancy-continuity) |
 | One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#one-system-evaluation) |
 | One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../subcore_03.085_band_oversight.md#one-way-statistics-rule) |
@@ -261,6 +264,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#procedural-fairness) |
 | Process | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#process) |
 | Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_2.md#productive-capacity) |
+| Promptly | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity.md#promptly) |
 | Proportionality | *(no plain-terms gloss in source)* | [Source](../../subcore_03.070_band_accountability.md#proportionality) |
 | Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../subcore_03.075_band_continuity_3.md#proportionate-cross-system-support) |
 | Protected Characteristic Proxying and Disparate Impact | *(no plain-terms gloss in source)* | [Source](../../subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) |

@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Twenty §5.3 Public Institutions Supporting Stewardship](core_20.000_governance.md#53-public-institutions-supporting-stewardship).
 > **Read with:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), which prepares the long-horizon section of an evaluation; [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.7 *Proposed Amendments*).
-> **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms.
+> **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms; the template and forms are in [CI-7.205](corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) (*Public Policy Office templates and forms*).
 
 </details>
 

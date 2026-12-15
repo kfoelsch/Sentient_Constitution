@@ -163,10 +163,19 @@ Subcore 3-D is the home of the Accountability measurement family. [Preamble §2 
 
 The detailed how-to-measure rules live on each definition:
 
-- **Incentives and proxies:** [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence);
-- **Markets:** [Market Structure](subcore_03.070_band_accountability_2.md#market-structure) and [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold);
-- **Attribution:** [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity); and
-- **Recourse:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), and [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
+- **Incentives and proxies:**
+  - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)
+  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)
+- **Markets:**
+  - [Market Structure](subcore_03.070_band_accountability_2.md#market-structure)
+  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold)
+- **Attribution:**
+  - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action)
+  - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity)
+- **Recourse:**
+  - [Contestability](subcore_03.070_band_accountability.md#contestability)
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
+  - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing)
 
 ---
 

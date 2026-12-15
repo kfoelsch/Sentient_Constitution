@@ -123,7 +123,12 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - "general access" patterns that lean on defaults without producing real participation capacity;
     - accommodations that exist on paper but cannot be reached in practice; and
     - selective [Materiality](subcore_03.085_band_oversight.md#materiality) arguments used to scale accommodation below the participation floor.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency) — related tests. A system can still fail accessibility under these even when formal accommodations exist on paper.
+  - **Secondary measure:** These are related tests. A system can still fail accessibility under them even when formal accommodations exist on paper.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
 
     **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](subcore_03.085_band_oversight.md#materiality)) and how hard it is to leave or work around the system ([Dependency](subcore_03.075_band_continuity_3.md#dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact). Whoever claims compliance must prove sentients can actually take part.
 <a id="accessibility-constitutional-c"></a>
@@ -145,7 +150,10 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and [Self-Determination](subcore_03.090_band_participation_2.md#self-determination).
+- Read with:
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
+  - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
+  - [Self-Determination](subcore_03.090_band_participation_2.md#self-determination)
 
 </details>
 
@@ -177,9 +185,15 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing); [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
+- Downstream:
+  - Principles:
+    - [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)
+    - [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
 - Cluster component: [*Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)*
-- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Self-Determination](subcore_03.090_band_participation_2.md#self-determination), [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
+- Read with:
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
+  - [Self-Determination](subcore_03.090_band_participation_2.md#self-determination)
+  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
 
 </details>
 
@@ -639,7 +653,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack); [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (limitations tests for assembly restrictions).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (assembly / expression stack)
+    - [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (limitations tests for assembly restrictions).
 - Owner floor: [Article XII-A](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*). Consent-conditions interaction: **Article XII-B** (*Non-Imposition and Consent in Association*), via [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction).
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
@@ -702,7 +719,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for collective voice).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / dependency scaling for collective voice).
 - Owner floor: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*). Read with [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*) and [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*) covert-power limits.
 - Read with: the
   - [Assembly, Collective Organization, and Institutional Formation cluster](subcore_03.090_band_participation.md#assembly-collective-organization-and-institutional-formation),
@@ -964,7 +984,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
       - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
       - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
       - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
-      - Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
+      - Known cases:
+        - practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*))
+        - certification before go-live
+        - lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*))
+        - safety and health information (**Article III-F** (*Safe Products and Health Information*))
     - **Rule:** Conditions on offering goods or services that pose credible serious harm must address the applicable safety and disclosure requirements.
     - **Not a defense:** A requirement on an offer does not by itself authorize compelled endorsement of a belief.
   - **Out of scope:**
@@ -1069,7 +1093,12 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - coercion or manipulation is absent;
     - processes are accessible; and
     - review is meaningful.
-  - **Secondary measure:** [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) — co-measures that can defeat agency even when formal choice menus exist.
+  - **Secondary measure:** These factors can defeat agency even when formal choices exist.
+    - [Consent](subcore_03.090_band_participation.md#consent)
+    - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in)
 
     **Secondary assessment:** When checking the primary answer, include [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), and [Contestability](subcore_03.070_band_accountability.md#contestability) pathways that would hollow agency.
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where engagement, utilization, or acceptance metrics substitute for substantive agency.
@@ -1099,7 +1128,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (meaningful agency / cooperative interaction); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (dependency / materiality in consent asymmetry).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7) (meaningful agency / cooperative interaction)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (dependency / materiality in consent asymmetry).
 - Cluster component: [§2 *Agency, Consent, and Anti-Coercion](subcore_03.090_band_participation.md#agency-consent-and-anti-coercion) (S3-N §2)*.
 - Read with: the
   - [Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity cluster](subcore_03.090_band_participation_2.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity),
@@ -1159,7 +1191,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (bodily autonomy and dignity read-with **Article VII-A** (*Self-Ownership of Body*) / VII-E stack).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (bodily autonomy and dignity read-with **Article VII-A** (*Self-Ownership of Body*) / VII-E stack).
 - Owner floors: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*bodily autonomy and non-intrusion*) and [Article VII-E](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*adult consensual commercial sexual services and sexual exploitation*).
 - Cluster component: [§2 *Agency, Consent, and Anti-Coercion](subcore_03.090_band_participation.md#agency-consent-and-anti-coercion) (S3-N §2)*.
 - Read with:
@@ -1233,7 +1268,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (manipulation implicating Truth / Safety).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (manipulation implicating Truth / Safety).
 - Cluster component: [§2 *Agency, Consent, and Anti-Coercion](subcore_03.090_band_participation.md#agency-consent-and-anti-coercion) (S3-N §2)*.
 - Read with:
   - [Consent](subcore_03.090_band_participation.md#consent),
@@ -1358,7 +1396,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - selective enforcement;
     - exclusion by cost or convenience; and
     - Rights-Floor degradation hidden behind neutral language.
-  - **Secondary measure:** [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — co-measures that can defeat fairness even when formal classifications appear neutral.
+  - **Secondary measure:** These factors can defeat fairness even when formal classifications appear neutral.
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
 
     **Secondary assessment:** When evaluating the primary trace, compare like cases in light of:
     - dependency;
@@ -1430,7 +1472,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - obtain review.
 
     **Primary assessment:** Assess whether those capacities hold in practice for the decision at issue.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Contestability](subcore_03.070_band_accountability.md#contestability), [Due Process](subcore_03.070_band_accountability.md#due-process), and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that can defeat process even when formal steps exist.
+  - **Secondary measure:** These factors can defeat fair process even when formal steps exist.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Due Process](subcore_03.070_band_accountability.md#due-process)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
 
     **Secondary assessment:** When evaluating the primary trace, scale process to:
     - material impact;
@@ -1513,7 +1559,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - proxy discrimination through correlates or model features; and
     - replication of historical disadvantage.
     Do not treat the absence of an expressly named trait as sufficient where observable group-pattern effects or functional equivalents indicate protected-status burdening.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), and [Materiality](subcore_03.085_band_oversight.md#materiality) — co-measures that scale nondiscrimination obligations.
+  - **Secondary measure:** These measures scale nondiscrimination obligations.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
 
     **Secondary assessment:** When evaluating the primary trace, detect neutral-form rules that mainly burden lawful work or protected association without constitutionally sufficient justification, including:
     - licensing;
@@ -1667,7 +1716,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floors: [Article VII-E](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*adult consensual commercial sexual services and sexual exploitation*); **[CI-4.240](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)** (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) anti-circumvention routing where cited.
 - Upstream: Principles: [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
-- Downstream: Principles: [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination); [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity; [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
+- Downstream:
+  - Principles:
+    - [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
+    - [Article VII-A: Self-Ownership of Body](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) where intimate inference implicates bodily integrity
+    - [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) for evidentiary and observability pathways tied to intimate-signal workflows.
 - Cluster component: [the dependent cluster *Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status*](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics),
@@ -1973,7 +2026,10 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (derivation / dignity read-with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) stack).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (derivation / dignity read-with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) stack).
 - Owner floor: [Article VIII-C](core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*).
 - Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](subcore_03.090_band_participation.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](subcore_03.090_band_participation.md#family-care-reproductive-autonomy-and-instantiation).
 - Read with: the
@@ -2468,7 +2524,10 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floor: [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (movement, dependency, procedural fairness scaling).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (movement, dependency, procedural fairness scaling).
 - Cluster component: Movement, refuge, and non-statelessness topic group (see cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting)).
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways);

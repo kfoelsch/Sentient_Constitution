@@ -354,7 +354,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-B trigger category.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
-  - **Depends on:** [Interested Party](subcore_03.070_band_accountability_2.md#interested-party); [Independence](subcore_03.070_band_accountability_2.md#independence).
+  - **Depends on:**
+    - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party)
+    - [Independence](subcore_03.070_band_accountability_2.md#independence)
 <a id="integrity-trigger-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether triggers were recognized, recorded, and investigated by an independent seat.
@@ -444,7 +446,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Apply the public-figure criteria listed here to the sentient’s standing in the matter.
     - **Not a defense:** Attention arising only from the matter at hand does not establish public-figure status.
   - **Out of scope:** A sentient known only within their own community, workplace, or field, or known to the public only because of the matter at hand.
-  - **Depends on:** [Primary Role](subcore_03.070_band_accountability_2.md#primary-role); [Covered Body](subcore_03.070_band_accountability_2.md#covered-body).
+  - **Depends on:**
+    - [Primary Role](subcore_03.070_band_accountability_2.md#primary-role)
+    - [Covered Body](subcore_03.070_band_accountability_2.md#covered-body)
 <a id="public-figure-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether the influence of those whose names carry weight was made visible.
@@ -505,7 +509,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - Independence is not indifference. An independent holder may hold views, work in the same field, or belong to the same community.
     - Which seats exist, who may hold them, and how a map places them are Chapter Six questions, not part of this definition.
     - "Independent term" and "semi-independent term" in this chapter are labels for how a definition stands. They do not use this meaning.
-  - **Depends on:** [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [Interested Party](subcore_03.070_band_accountability_2.md#interested-party).
+  - **Depends on:**
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
+    - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party)
 <a id="independence-a"></a>
 <a id="independent-a"></a>
 - **How to measure and assess**
@@ -674,8 +680,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force; whether an authority with an interest in the official record declined and routed it; and whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
 <a id="record-opening-authority-c"></a>
 - **What must hold**
-  - **Primary failure:** The official record's subject, a claimant, a challenger, or anyone in their Material Control Line acts as the authority; the authority also enters and holds the official record or hears the contest of an official record it authorized; or it authorizes a change without verifying the facts.
-  - **Secondary failure:** The authority is not named before it acts, or is named only by the party it checks; the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force; a conflicted authority does not decline and route; or the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls.
+  - **Primary failure:** any of these conditions applies
+    - The official record's subject, a claimant, a challenger, or anyone in their Material Control Line acts as the authority
+    - the authority also enters and holds the official record or hears the contest of an official record it authorized
+    - it authorizes a change without verifying the facts
+  - **Secondary failure:** any of these conditions applies
+    - The authority is not named before it acts, or is named only by the party it checks
+    - the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force
+    - a conflicted authority does not decline and route
+    - the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls
 
 ---
 
@@ -723,7 +736,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether the official record can be reconstructed without treating the recorder's statement as proof of the underlying merits, and whether a challenge can be marked and routed without alteration or suppression.
 <a id="record-seat-c"></a>
 - **What must hold**
-  - **Primary failure:** The Record Seat creates, changes, or enters a determination on its own judgment; records an unverified claim as an authorized determination; or is held by the Verify-or-Authorize Seat for the same act where separation is required.
+  - **Primary failure:** any of these conditions applies
+    - The Record Seat creates, changes, or enters a determination on its own judgment
+    - records an unverified claim as an authorized determination
+    - is held by the Verify-or-Authorize Seat for the same act where separation is required
   - **Secondary failure:** The official record lacks attribution, version integrity, preservation, required publication, challenge status, or a reconstructable link to the determination it records.
 
 ---
@@ -773,7 +789,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed with its full trail when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
 <a id="record-custodian-c"></a>
 - **What must hold**
-  - **Primary failure:** The custodian is the subject, a claimant, a challenger, or in their Material Control Line; it also verifies or hears the contest of the same official record; or it enters a version no authority authorized.
+  - **Primary failure:** any of these conditions applies
+    - The custodian is the subject, a claimant, a challenger, or in their Material Control Line
+    - it also verifies or hears the contest of the same official record
+    - it enters a version no authority authorized
   - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, the audit trail is lost in a transfer, the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
 
 ---
@@ -867,7 +886,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Apply the definition to institutional seats exercising the listed authority over others.
     - **Not a defense:** Ordinary employment without such authority does not establish a Primary Role.
   - **Out of scope:** Ordinary employment that exercises no such authority, volunteer work, and one-off service drawn by lot for a single matter are not Primary Roles. A role held only as part of another Primary Role in the same institution, such as a committee seat within one's own assembly, is part of that role and not a second one.
-  - **Depends on:** [Governance](subcore_03.070_band_accountability_2.md#governance); [Institution](subcore_03.075_band_continuity_3.md#institution).
+  - **Depends on:**
+    - [Governance](subcore_03.070_band_accountability_2.md#governance)
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
 <a id="primary-role-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether an institution's published seat map marks which seats are Primary Roles from the authority each seat actually holds.
@@ -993,8 +1014,15 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>
 - **What must hold**
-  - **Primary failure:** A materially binding act proceeds without an identifiable Act Record; the Act Record omits or obscures a required seat, authority, determination, material departure, clock, or challenge route; or a log, attestation, or unverified input is treated as the official determination.
-  - **Secondary failure:** The official trail is fragmented across records that are not attributable or reliably linked; conflicting versions cannot be resolved; a correction or challenge is detached from the affected version; or a process-specific record is used to narrow the Chapter Six minimum.
+  - **Primary failure:** any of these conditions applies
+    - A materially binding act proceeds without an identifiable Act Record
+    - the Act Record omits or obscures a required seat, authority, determination, material departure, clock, or challenge route
+    - a log, attestation, or unverified input is treated as the official determination
+  - **Secondary failure:** any of these conditions applies
+    - The official trail is fragmented across records that are not attributable or reliably linked
+    - conflicting versions cannot be resolved
+    - a correction or challenge is detached from the affected version
+    - a process-specific record is used to narrow the Chapter Six minimum
 
 ---
 
@@ -1005,7 +1033,11 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6) (*the common-form counterweight*); [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (non-concentration / subsidiarity read-with); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (centralization justification).
+- Downstream:
+  - Principles:
+    - [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6) (*the common-form counterweight*)
+    - [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (non-concentration / subsidiarity read-with)
+    - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (centralization justification).
 - Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
@@ -1058,7 +1090,11 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces); [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6); [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity).
+- Downstream:
+  - Principles:
+    - [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces)
+    - [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6)
+    - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity).
 - Read with:
   - [Decentralization](subcore_03.070_band_accountability_2.md#decentralization),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),

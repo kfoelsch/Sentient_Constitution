@@ -1,0 +1,34 @@
+{
+  "_comment": "PENDING-TESTS-01. Files the custodian has marked as waiting for testing, and each form or template in them that still needs a test. A listed file carries the 'Testing status: waiting for testing' line in its placement block, and every '## <ID> §N' section of a listed file is listed here. When a form has been tested, set its status to 'tested' with the date and a pointer to the evidence; when every form in a file is tested, remove the file entry and the status line together. `make pending-tests-audit` reports each pending form in the audit report.",
+  "files": [
+    {
+      "file": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
+      "id": "CI-7.205",
+      "marked": "2026-12-15",
+      "decided_by": "custodian, asked in session",
+      "forms": [
+        {"section": "CI-7.205 §1", "name": "Evaluation Template", "status": "pending"},
+        {"section": "CI-7.205 §2", "name": "Sponsor's Impact Statement Template", "status": "pending"},
+        {"section": "CI-7.205 §3", "name": "Intake Forms", "status": "pending"},
+        {"section": "CI-7.205 §4", "name": "Constitutional Alignment Screening Finding", "status": "pending"},
+        {"section": "CI-7.205 §5", "name": "Review After Adoption Template", "status": "pending"},
+        {"section": "CI-7.205 §6", "name": "Published Settings", "status": "pending"}
+      ]
+    },
+    {
+      "file": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
+      "id": "CI-7.210",
+      "marked": "2026-12-15",
+      "decided_by": "custodian, asked in session",
+      "forms": [
+        {"section": "CI-7.210 §1", "name": "Yearly Stewardship Report and Long-Term Outlook Template", "status": "pending"},
+        {"section": "CI-7.210 §2", "name": "Long-Term Risk Register Fields", "status": "pending"},
+        {"section": "CI-7.210 §3", "name": "Stewardship Guidance and Response Form", "status": "pending"},
+        {"section": "CI-7.210 §4", "name": "Strategic-Development List Form", "status": "pending"},
+        {"section": "CI-7.210 §5", "name": "Stewardship Plan and Progress Report Templates", "status": "pending"},
+        {"section": "CI-7.210 §6", "name": "Review and Alignment Rating Record", "status": "pending"},
+        {"section": "CI-7.210 §7", "name": "Submissions for Future Generations", "status": "pending"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+diff --git a/subcore_03.010_definition_structure.md b/subcore_03.010_definition_structure.md
+index e1a675618..fdbef3efb 100644
+--- a/subcore_03.010_definition_structure.md
++++ b/subcore_03.010_definition_structure.md
+@@ -6 +6 @@
+-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the numbered `core_*` files and the rest of the subcore read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-A**: definition structure and component alignment (O/M/A/C). **Subcore 3-B** — definition integrity, evasion, and non-compliance — is in [`subcore_03.020_definition_integrity.md`](subcore_03.020_definition_integrity.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
++> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-A**: definition structure and component alignment (O/M/A/C). **Subcore 3-B** — definition integrity, evasion, and non-compliance — is in [`subcore_03.020_definition_integrity.md`](subcore_03.020_definition_integrity.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+@@ -20 +20 @@
+-> - **Chapter Three** — shared vocabulary for measurement, evaluation, and compliance (stand-alone, grouped, and package definitions in sections 1–3 across the five Tetrad band files and constitutional aim files: [Flourishing aim](subcore_03.050_apex_flourishing_aim.md), [Oversight](subcore_03.085_band_oversight.md), [Participation](subcore_03.090_band_participation.md), [Accountability](subcore_03.070_band_accountability.md), [Continuity](subcore_03.075_band_continuity.md), [Integrative](subcore_03.080_band_integrative.md)); reading order and map in [Chapter Three Part A](core_03.000_definitions_home.md#6-compass-and-definition-map).
++> - **Chapter Three and Subcores 3-D to 3-O** — shared vocabulary for measurement, evaluation, and compliance: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J); reading order and map in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+@@ -23,2 +23 @@
+-> Additional navigation:
+-> - **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this chapter.
++> **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this Subcore.
+@@ -38,2 +37,2 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-  - [Chapter Two §1 Purpose, Role, and Scope](core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*).
+-- Upstream: [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements) — O/M/A/C decomposition and internal-alignment requirement.
++  - [Chapter Two §1 Purpose, Role, and Scope](core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
++  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
+@@ -42,6 +41,8 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-  - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
+-  - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape in this chapter*);
+-  - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
+-  - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+-  - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
++  - within this Subcore:
++    - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
++    - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
++    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
++  - in the rest of the definition stack:
++    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
++    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
++    - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+@@ -51,2 +52 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply;
+-  - [CJS-3.105 §1 Constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — operational definitions apply, and MUST NOT redefine, Chapter Three canonical homes.
++  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+@@ -56 +56 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-<br>
++<strong><span style="color: #2563eb;">Implementation:</span></strong> [Library: Constitutional Compass and Cluster Map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-1-library-constitutional-compass-and-cluster-map).
+@@ -58 +58 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-*In plain terms: Chapter Three and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions live in the joint-structure family ([CJS-3.105 §1 constitutional compass and cluster map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)); they apply Chapter Three terms and do not redefine them.*
++*In plain terms: Chapter Three and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions apply Chapter Three terms and do not redefine them.*
+@@ -62 +62 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-**Role:** Subcore 3-A is the first layer of the definition stack:
++**Role:** Subcore 3-A is the first layer of the definition stack. Later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply with the [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) set here. The layers are:
+@@ -67,2 +67 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-J](subcore_03.070_band_accountability.md#subcore-3-j-accountability-definitions) to 3-O), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+-- Later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply with the [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint) set here.
++- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of the canonical definitions. Subcores 3-D to 3-O hold them in full, written in the shape set here: one apex file for each aim and leg ([Subcore 3-D](subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and one band file for each band ([Subcore 3-K](subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) to 3-J), listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
+@@ -70 +69 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-**Chapter scope:** The chapter covers:
++**Subcore scope:** This Subcore covers:
+@@ -76 +75 @@ Subcore 3-A is the constitutional owner of **definition structure and component
+-The chapter leaves:
++It leaves:
+@@ -99,0 +99 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair
++  - [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
+@@ -101,2 +101,2 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair
+-  - [Article XVII](core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+-  - [Article XXIV-A](core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
++  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
++  - [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+@@ -106 +106 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair
+-*In plain terms: every constitutional definition is built from linked parts — what a term is (O), how it must be measured and assessed (the Measurement register interwoven with assessment, M/A), and what must hold in practice (C) — and those parts must stay aligned. Satisfying one while sidestepping another does not count. Enforcement, governance, and measurement operations live in later chapters and must comply with what this chapter establishes.*
++*In plain terms: every constitutional definition is built from linked parts — what a term is (O), how it must be measured and assessed (the Measurement register interwoven with assessment, M/A), and what must hold in practice (C) — and those parts must stay aligned. Satisfying one while sidestepping another does not count. Enforcement, governance, and measurement operations live in later chapters and must comply with what this Subcore establishes.*
+@@ -111 +111 @@ Every constitutional definition MUST be built from linked parts, each with exact
+-- **Assessment (A)** — how the term must be assessed. On Chapter Three leaf definitions, the **Measurement (M)** register is woven into the **Assessment (A)** component. See [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed).
++- **Assessment (A)** — how the term must be assessed. In each definition entry in Subcores 3-D to 3-O, the **Measurement (M)** register is woven into the **Assessment (A)** component. See [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed).
+@@ -124 +124 @@ The Ontological part (O) describes what the term is about. It must not say how t
+-On a definition, the O part is written as a short list of labelled fields. Each field answers a plain question:
++On a definition, the O part is written as a short list of labeled fields. Each field answers a plain question:
+@@ -136 +136 @@ A few things deliberately do **not** go in the O part:
+-Chapter Three leaf definitions must carry those O requirements using the Ontological component shape stated in this section.
++Each definition entry in Subcores 3-D to 3-O must carry those O requirements using the Ontological component shape stated in this section.
+@@ -146 +146 @@ The Measurement part (M) says which measure applies to a term at each layer. It
+-On Chapter Three leaf definitions, M is woven into the Assessment part (A) under the reader-facing header **How to measure and assess**. Each layer names its measure first, then its matching assessment on the line directly beneath. The fields work like this:
++In each definition entry in Subcores 3-D to 3-O, M is woven into the Assessment part (A) under the reader-facing header **How to measure and assess**. Each layer names its measure first, then its matching assessment on the line directly beneath. The fields work like this:
+@@ -160 +160 @@ A few things deliberately do **not** go in the M part:
+-Chapter Three leaf definitions must carry those M requirements using the Measurement component shape stated in this section.
++Each definition entry in Subcores 3-D to 3-O must carry those M requirements using the Measurement component shape stated in this section.
+@@ -168 +168,4 @@ Chapter Three leaf definitions must carry those M requirements using the Measure
+-- Upstream: Principles: [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements); [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
++- Upstream:
++  - Principles:
++    - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
++    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
+@@ -170 +173 @@ Chapter Three leaf definitions must carry those M requirements using the Measure
+-- Read with: [Chapter Three Independent Definitions](core_03.000_definitions_home.md#3-interdependent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
++- Read with: [Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+@@ -180 +183 @@ The Assessment part (A) says how a definition must be assessed. It must not say
+-On individual term definitions in Chapter Three, measurement (M) and assessment (A) appear together in one section titled **How to measure and assess**.
++In each definition entry in Subcores 3-D to 3-O, measurement (M) and assessment (A) appear together in one section titled **How to measure and assess**.
+@@ -200 +203 @@ A few things deliberately do **not** go in the A part:
+-Chapter Three leaf definitions must carry those A requirements using the Assessment component shape stated in this section.
++Each definition entry in Subcores 3-D to 3-O must carry those A requirements using the Assessment component shape stated in this section.
+@@ -210 +213 @@ The Compliance part (C) states the real-world conditions that must hold for a te
+-On individual term definitions in Chapter Three, the Compliance part (C) appears under the heading **What must hold**. The fields work like this:
++In each definition entry in Subcores 3-D to 3-O, the Compliance part (C) appears under the heading **What must hold**. The fields work like this:
+@@ -216 +219,3 @@ On individual term definitions in Chapter Three, the Compliance part (C) appears
+-Not every definition lists all three failure layers. Some terms declare a primary failure only; others add secondary or tertiary failures when the term needs layer-aligned violation conditions.
++Not every definition lists all three failure layers. Some terms declare a primary failure only; others add secondary or tertiary failures when the term needs them.
++
++Failure layers need not match measure layers one for one. A definition may state a secondary or tertiary failure without declaring a measure at that layer; that failure is then assessed under the measures the definition does declare, and the missing measure layer never narrows what the failure covers.
+@@ -229 +234 @@ A few things deliberately do **not** go in the C part:
+-Chapter Three leaf definitions must carry those C requirements using the Compliance component shape stated in this section.
++Each definition entry in Subcores 3-D to 3-O must carry those C requirements using the Compliance component shape stated in this section.
+@@ -237,6 +242,8 @@ Chapter Three leaf definitions must carry those C requirements using the Complia
+-  - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
+-  - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
+-  - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+-  - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+-- Read with: [Chapter Three Clustered Definitions (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
++  - within this Subcore:
++    - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
++    - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
++  - in Subcores 3-B and 3-C:
++    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
++    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
++    - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
++- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+@@ -258 +265,6 @@ Failing any part means the definition is not met.
+-#### 4.2 Non-Compliance by Structural or Applied Weakening
++<a id="42-non-compliance-by-structural-or-applied-weakening"></a>
++<a id="42-weakening-defeats-a-definition"></a>
++
++#### 4.2 Weakening Defeats a Definition
++This section is a rule about how definitions are built and read. Whether a system has failed a definition in practice, and which evasion patterns count, is set by [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) and [§4 Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior).
++
+@@ -268 +280,3 @@ Definitions must be written so that:
+-- no measure stands in for the result it is meant to capture; a measure that drifts from the real-world result it represents (see [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)) cannot meet the definition, and the choice of measures must not shrink what has to be assessed or what has to hold in practice
++- no measure stands in for the result it is meant to capture:
++  - a measure that drifts from the real-world result it represents (see [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)) cannot meet the definition
++  - the choice of measures must not shrink what has to be assessed or what has to hold in practice
+@@ -272 +286 @@ Definitions must be written so that:
+-When a definition can be read in more than one reasonable way, use the reading that keeps its full meaning. That reading governs how the definition is applied. The reading must also keep assessment rigorous, and it must keep the real-world requirements intact.
++When a definition can be read in more than one reasonable way, use the reading that keeps its full meaning, as [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) requires: the reading with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect), never one reached by [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness). That reading governs how the definition is applied. The reading must also keep assessment rigorous, and it must keep the real-world requirements intact.
+@@ -274 +288 @@ When a definition can be read in more than one reasonable way, use the reading t
+-A definition cannot be used to decide whether a system complies if applying it leads to any of these problems:
++A definition is broken if applying it leads to any of these problems:
+@@ -280 +294,3 @@ A definition cannot be used to decide whether a system complies if applying it l
+-A broken definition is non-compliant on its own. That holds even when the system looks like it is behaving fine and even when nothing has gone wrong yet.
++A broken definition is non-compliant with this Subcore on its own. That holds even when the system looks like it is behaving fine and even when nothing has gone wrong yet.
++
++A broken definition never supports a finding that a system complies, and a defect in a definition is never a ground for avoiding or delaying assessment. Until the definition is repaired at its canonical home, assess the system under the reading of that definition with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) that its wording and purpose allow, together with every other applicable definition.
+@@ -288 +304,4 @@ If one reasonable reading would weaken safeguards, narrow what must be checked,
+-- Upstream: Principles: [§4 Definition Integrity Requirement](#4-definition-integrity-requirement); [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
++- Upstream:
++  - Principles:
++    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
++    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
+@@ -290 +309 @@ If one reasonable reading would weaken safeguards, narrow what must be checked,
+-- Read with: [Chapter Three Clustered Definitions (Foreseeability)](subcore_03.085_band_oversight.md#foreseeability) (S3-M) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) in Chapter Three.
++- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+@@ -298 +317 @@ If one reasonable reading would weaken safeguards, narrow what must be checked,
+-Whenever “reasonably foreseeable” appears anywhere in **Subcores 3-A to 3-C**, it means exactly what the Foreseeability definitions in Chapter Three, section 3 — Dependent clusters (Truth and Epistemic Integrity cluster; Foreseeability) say — nothing looser. Each use must point clearly back to those definitions.
++Whenever “reasonably foreseeable” appears anywhere in **Subcores 3-A to 3-C**, it means exactly what the [Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) definitions in Subcore 3-N (part of Def.O2 *Truth and Epistemic Integrity*) say — nothing looser. Each use must point clearly back to those definitions.
+@@ -302 +321 @@ A definition's parts must stay consistent across:
+-- every reasonably foreseeable condition, as set out in Chapter Three, section 3 — Dependent clusters (Truth and Epistemic Integrity cluster; Foreseeability) (Foreseeability)
++- every reasonably foreseeable condition, as set out in [Reasonably Foreseeable](subcore_03.085_band_oversight.md#reasonably-foreseeable) (Subcore 3-N)

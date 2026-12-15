@@ -264,6 +264,8 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter)
 - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition)
+- [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
 - [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty)
@@ -385,8 +387,6 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Funding Cycle](subcore_03.075_band_continuity.md#funding-cycle)
 - [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance)
-- [Gate](subcore_03.085_band_oversight.md#gate)
-- [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria)
 - [Gated Pathway](subcore_03.070_band_accountability_3.md#gated-pathway)
 - [Go-Live](subcore_03.075_band_continuity.md#go-live)
 - [Good Faith](subcore_03.070_band_accountability.md#good-faith)
@@ -655,7 +655,10 @@ A dependent cluster adds a head before its members. The head says when the clust
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
+    - [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -676,7 +679,10 @@ A dependent cluster adds a head before its members. The head says when the clust
       - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
-        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **checks:**
+          - [Contestability](subcore_03.070_band_accountability.md#contestability)
+          - [Auditability](subcore_03.085_band_oversight.md#auditability)
+          - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or

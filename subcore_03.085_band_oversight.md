@@ -56,6 +56,145 @@ An audit that can choose what to look at, or a system that can decide what is ma
 
 ### Oversight: Independent Terms
 
+<a id="adoption-transition-gate"></a>
+
+#### Adoption Transition Gate
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
+- Canonical owner: this definition states what an Adoption Transition gate is. [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria) states what must be shown for it to open.
+- Read with:
+  - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria),
+  - [Auditability](subcore_03.085_band_oversight.md#auditability),
+  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
+  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
+<br>
+
+*In plain terms: an Adoption Transition gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
+    - **Rule:** at an Adoption Transition gate, the plan advances only if it meets its [Adoption Transition Gate Criteria](#adoption-transition-gate-criteria). If it does not meet them, it holds.
+  - **Out of scope:** this entry does not govern:
+    - ordinary project milestones that do not open or widen constitutional operation;
+    - approval steps decided by discretion alone, with no published criteria to meet; or
+    - other constitutional gates owned by their own chapters:
+      - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
+      - **go-live and certification gates** ([Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification));
+      - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
+      - **legitimacy and binding-effect gates** ([Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality)); and
+      - **standing and outstanding-lock gates** ([Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+<a id="adoption-transition-gate-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    **Primary assessment:** confirm from the Act Record that:
+    - the plan could not have advanced without a recorded decision against published criteria; and
+    - the decision, its evidence, and its date are visible to those affected.
+  - **Secondary measure:**
+    - [Adoption Transition Gate Criteria](subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - affected stakeholders could challenge the Adoption Transition gate decision; and
+    - any scope of adoption widened without passing through an Adoption Transition gate.
+<a id="adoption-transition-gate-c"></a>
+- **What must hold**
+  - **Primary failure:** treating an Adoption Transition gate as a date or a formality, by advancing:
+    - because time passed;
+    - because it was convenient, or under pressure; or
+    - without a recorded decision against published criteria.
+  - **Secondary failure:** widening the scope of adoption without passing through an Adoption Transition gate.
+
+---
+
+<a id="adoption-transition-gate-criteria"></a>
+
+#### Adoption Transition Gate Criteria
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
+- Canonical owner: this definition states what Adoption Transition gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
+- Read with:
+  - **what must pass:**
+    - [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+  - **how it scales and can be reversed:**
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
+
+- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+
+</details>
+<br>
+
+*In plain terms: Adoption Transition gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before an [Adoption Transition Gate](subcore_03.085_band_oversight.md#adoption-transition-gate) opens. Each criterion states:
+      - **the test:** what is measured and the threshold; and
+      - **responsibility:** who owns the criterion and who verifies it independently.
+    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
+      - **continuity and oversight:** continuity of critical services and survival-supporting access, and readiness of oversight, audit, and contestability pathways; and
+      - **reversibility and rights:** whether rollback and fallback are feasible, and Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
+  - **Out of scope:** this entry does not govern:
+    - goals or aspirations that cannot be measured;
+    - the contents of a particular plan's criteria, which stay with that plan; or
+    - criteria for decisions that are not Adoption Transition gates.
+<a id="adoption-transition-gate-criteria-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    **Primary assessment:** confirm from the Act Record that:
+    - the criteria were published before the phase began;
+    - each states its measure, threshold, owner, and independent verifier;
+    - the evidence was verified by someone independent of the owner; and
+    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
+  - **Secondary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
+
+    **Secondary assessment:** alongside the primary assessment, test whether:
+    - the criteria are strict enough for the class and stake of what is moving; and
+    - any waiver was approved independently and paired with time-bounded compensating controls.
+<a id="adoption-transition-gate-criteria-c"></a>
+- **What must hold**
+  - **Primary failure:** criteria that are:
+    - unpublished, vague, or unmeasurable;
+    - set or loosened after the results were known;
+    - verified only by their owner; or
+    - passed on assertion rather than evidence.
+  - **Secondary failure:**
+    - a waiver without independent approval and time-bounded compensating controls; or
+    - criteria that are not scaled to the class and stake of what is moving.
+
+---
+
 <a id="adversarial-scaled-and-exploited-conditions"></a>
 
 #### Adversarial, Scaled, and Exploited Conditions
@@ -63,7 +202,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Risk](subcore_03.075_band_continuity_2.md#risk), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+- Read with:
+  - [Risk](subcore_03.075_band_continuity_2.md#risk)
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture)
 
 </details>
 
@@ -80,6 +222,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
         - repeated interaction;
       - **scale:** high-scale deployment by volume, concurrency, or reach where behavior or effects can differ from small-scale or lab use; and
       - **strategy:** adaptive or intentional misuse.
+    - **Rule:** Evaluate these conditions where they are relevant, especially where omitting them understates Risk or hides System Capture.
   - **Out of scope:** this entry does not govern:
     - ordinary benign use;
     - ideal-lab testing; or
@@ -111,7 +254,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
-- Read with: [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Transparency](subcore_03.085_band_oversight.md#transparency), and [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries).
+- Read with:
+  - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+  - [Transparency](subcore_03.085_band_oversight.md#transparency)
+  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries)
 
 </details>
 
@@ -152,8 +298,14 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Upstream: Principles: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Cluster component: [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - **what changes the required level:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
-  - **how to apply it:** [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity), [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+  - **what changes the required level:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - **how to apply it:**
+    - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
 - Downstream: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — class-scaled whole-system evaluation duty.
 
 </details>
@@ -194,134 +346,6 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - **wrong oversight level:** one-size-fits-all oversight that ignores real differences in stake;
     - **understated class:** a class label that understates the system's real stake, impact, dependency, or risk, or running or labeling a system below what its full effects warrant; or
     - **skipped class duties:** failing to apply duties tied to the system's class when [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), or [Risk](subcore_03.075_band_continuity_2.md#risk) require stronger governance.
-
----
-
-<a id="gate"></a>
-
-#### Gate
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**.
-- Canonical owner: this definition states what a gate is. [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria) states what must be shown for it to open.
-- Read with:
-  - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability), and
-  - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
-
-</details>
-<br>
-
-*In plain terms: a gate is a checkpoint in an Adoption Transition. The plan stops there, and only goes on if the published tests have been met and checked. It is not a date on a calendar.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** the checkpoint between two phases of an Adoption Transition plan under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), or before the plan widens the scope of adoption.
-    - **Rule:** at a gate, the plan advances only if it meets its [Gate Criteria](#gate-criteria). If it does not meet them, it holds.
-  - **Out of scope:** this entry does not govern:
-    - ordinary project milestones that do not open or widen constitutional operation; or
-    - approval steps decided by discretion alone, with no published criteria to meet.
-<a id="gate-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-
-    **Primary assessment:** confirm from the Act Record that:
-    - the plan could not have advanced without a recorded decision against published criteria; and
-    - the decision, its evidence, and its date are visible to those affected.
-  - **Secondary measure:**
-    - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria)
-    - [Auditability](subcore_03.085_band_oversight.md#auditability)
-    - [Contestability](subcore_03.070_band_accountability.md#contestability)
-
-    **Secondary assessment:** alongside the primary assessment, test whether:
-    - affected stakeholders could challenge the gate decision; and
-    - any scope of adoption widened without passing through a gate.
-<a id="gate-c"></a>
-- **What must hold**
-  - **Primary failure:** treating a gate as a date or a formality, by advancing:
-    - because time passed;
-    - because it was convenient, or under pressure; or
-    - without a recorded decision against published criteria.
-  - **Secondary failure:** widening the scope of adoption without passing through a gate.
-
----
-
-<a id="gate-criteria"></a>
-
-#### Gate Criteria
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
-- Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
-- Read with:
-  - **what must pass:** [Gate](subcore_03.085_band_oversight.md#gate), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability); and
-  - **how it scales and can be reversed:** [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
-
-</details>
-
-<details>
-<summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
-
-- [Adoption Transition Constitution and Migration Governance](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
-
-</details>
-<br>
-
-*In plain terms: gate criteria are the specific tests an Adoption Transition plan must publish in advance and then actually pass, with checked evidence, before it can move on. They are set before the results are known, not after.*
-
-- **What it is**
-  - **In scope:**
-    - **Covers:** the specific, measurable conditions that an Adoption Transition plan publishes before a phase begins, and that must be shown met on verified evidence before a [Gate](subcore_03.085_band_oversight.md#gate) opens. Each criterion states:
-      - **the test:** what is measured and the threshold; and
-      - **responsibility:** who owns the criterion and who verifies it independently.
-    - **Rule:** criteria are scaled to material stake and cover, as the stake warrants:
-      - **continuity and oversight:** continuity of critical services and survival-supporting access, and readiness of oversight, audit, and contestability pathways; and
-      - **reversibility and rights:** whether rollback and fallback are feasible, and Rights-Floor attainment and enforcement-readiness milestones under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*).
-  - **Out of scope:** this entry does not govern:
-    - goals or aspirations that cannot be measured;
-    - the contents of a particular plan's criteria, which stay with that plan; or
-    - criteria for decisions that are not Adoption Transition gates.
-<a id="gate-criteria-a"></a>
-- **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-
-    **Primary assessment:** confirm from the Act Record that:
-    - the criteria were published before the phase began;
-    - each states its measure, threshold, owner, and independent verifier;
-    - the evidence was verified by someone independent of the owner; and
-    - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
-  - **Secondary measure:**
-    - [Auditability](subcore_03.085_band_oversight.md#auditability)
-    - [Contestability](subcore_03.070_band_accountability.md#contestability)
-    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
-
-    **Secondary assessment:** alongside the primary assessment, test whether:
-    - the criteria are strict enough for the class and stake of what is moving; and
-    - any waiver was approved independently and paired with time-bounded compensating controls.
-<a id="gate-criteria-c"></a>
-- **What must hold**
-  - **Primary failure:** criteria that are:
-    - unpublished, vague, or unmeasurable;
-    - set or loosened after the results were known;
-    - verified only by their owner; or
-    - passed on assertion rather than evidence.
-  - **Secondary failure:**
-    - a waiver without independent approval and time-bounded compensating controls; or
-    - criteria that are not scaled to the class and stake of what is moving.
 
 ---
 
@@ -505,8 +529,13 @@ Implication can exist without misalignment. Misalignment always implies material
   - **whole-system evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), for materiality and evaluation completeness;
   - **principles:** [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), where proportionality is read with material effects.
 - Read with:
-  - **effects:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); and
-  - **classification:** [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **effects:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+  - **classification:**
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
 
 </details>
 
@@ -517,6 +546,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    - **Rule:** Include conditions that the Materiality test would treat as material.
   - **Out of scope:** this entry does not govern:
     - trivia;
     - cosmetic details; or
@@ -557,7 +587,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - **effects and scope:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); and
+  - **effects and scope:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
   - **recording the determination:** [Auditability](subcore_03.085_band_oversight.md#auditability).
 
 </details>
@@ -677,6 +711,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) defines the classes.
         - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
         - A member acting alone does not make the Operating Party covered.
+    - **Rule:** Above a domain’s line, its duties attach. Crossing the line does not gate forming or operating an Operating Party, subject to the narrow limits below.
     - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them.
       - **beyond it:** effects that reach others, or that others rely on; and
       - **not a private unit:** ordinary community activity open to others, which the domain questions test.
@@ -842,7 +877,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Challenge route:** a finding that rests on this list is challenged on the route that already exists for it. This entry adds no office, forum, or fee.
     - **for a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
-    - **for an Institution:** [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification);
+    - **for an Institution:**
+      - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
+      - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)
     - **how it runs:** the challenger names a specific crossing, and the Operating Party answers with its written showing and reasons.
 
     Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
@@ -936,7 +973,9 @@ Implication can exist without misalignment. Misalignment always implies material
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
     2. Operating Parties run from one center of power are counted as one operation under Domain-Specific Materiality; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability_2.md#governance) and [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+  - **Secondary measure:**
+    - [Governance](subcore_03.070_band_accountability_2.md#governance)
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
     - **use them here to ask:** who actually directs the party.
 
     **Secondary assessment:** alongside the primary assessment, identify any actor that directs the activity without being named as the party, and judge the party by where authority actually sits.
@@ -954,7 +993,10 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (aggregation and boundary integrity in evaluation); [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4) (metric/reality gaps that can manipulate materiality).
+- Downstream:
+  - Principles:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (aggregation and boundary integrity in evaluation)
+    - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4) (metric/reality gaps that can manipulate materiality).
 - Read with:
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
@@ -972,6 +1014,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** a ban on making materiality look smaller by manipulating [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), aggregation, or classification, contrary to [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity).
+    - **Rule:** Do not use structural manipulation to treat effects that are material together as immaterial.
   - **Out of scope:** this entry does not govern:
     - ordinary disagreement about materiality; or
     - honest clarification of a boundary that does not shrink effects that are material taken together, whether by splitting, aggregation games, or reclassification.
@@ -1037,6 +1080,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - how far they reach;
       - how large they are; and
       - how severe they are.
+    - **Rule:** Assess Material Impact by actual reach, size, and severity. Material impacts must trigger the applicable classification, oversight, and transparency constraints.
   - **Out of scope:** this entry does not govern:
     - attention, visibility, or paperwork significance with no stake in reach, size, or severity; or
     - analysis of future risk, which belongs to [Material Risk](subcore_03.085_band_oversight.md#material-risk).
@@ -1098,6 +1142,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - how likely it is;
       - how fast it can arrive; and
       - how hard it is to undo.
+    - **Rule:** Distinguish harm that has already occurred from future risk. Address and constrain material risk under Safety, Risk, and Classification-Scaled Governance.
   - **Out of scope:** this entry does not govern:
     - speculative worry without a plausible path to harm; or
     - [Harm](subcore_03.070_band_accountability_3.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
@@ -1134,7 +1179,10 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (precaution against omitted harms).
+- Downstream:
+  - Principles:
+    - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (reversibility under uncertainty)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (precaution against omitted harms).
 - Read with:
   - [Material Impact](subcore_03.085_band_oversight.md#material-impact),
   - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
@@ -1284,7 +1332,10 @@ Implication can exist without misalignment. Misalignment always implies material
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** / **Truth** degradation paths).
+- Downstream:
+  - Principles:
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
+    - [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** / **Truth** degradation paths).
 - Read with:
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality),
@@ -1305,6 +1356,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
       - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+    - **Rule:** Treat material degradation as material under Materiality.
   - **Out of scope:** this entry does not govern changes that do not meaningfully reduce safety, epistemic integrity, or meaningful agency, such as:
     - trivial dips in operational metrics or system throughput;
     - planned maintenance; or
@@ -1408,7 +1460,10 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Downstream: Principles: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg; [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15), [12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
+- Downstream:
+  - Principles:
+    - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg
+    - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15), [12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
 - Read with:
   - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
@@ -1996,7 +2051,11 @@ See **Anti-Segmentation Principle**.
     - rest on evidence detectable from outside, not on internal claims or inferred intent;
     - are sized to the system's impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - stay reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Tertiary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+  - **Tertiary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
     - **use them here to ask:** whether verification fails even though its methods are documented on paper.
 
     **Tertiary assessment:** alongside the primary and secondary assessments, spot verification that fails any of the conditions in the Rule, even when a channel exists on paper.

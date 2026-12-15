@@ -35,23 +35,14 @@
 
 - [ ] Restore `project/translation_drafts/2026-11-11/ch12-standing-measurement/` from the custodian's backup; translations remain paused and this recovery is separate from English edits.
 
-- [ ] Write the corpus-institutions files that the Public Policy Office (Subcore 7-B) and Public Stewardship Office (Subcore 7-C) point to for their templates, including the form of the strategic-development list (carried 2026-11-24 from the closed core-reorganization item, 974th move).
 - [ ] Full review of Subcore 7-N public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).
-- [ ] Decide whether the "burden" in Article XIII-D and Subcore 11-A §4.5 also covers cost (fees). The 1289th move left this choice of meaning open; the move is now archived in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 
 ### Everyday reader improvements
 
 Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
 
-- [ ] Put [help finding a challenge route](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) in the opening [README](README.md) navigation, visible without expanding Quick Find. Keep the adoption caveat clear.
 - [ ] Add a five-minute reading path and time it with a new reader.
-- [ ] Explain which rights nobody has to earn, linking to [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
-- [ ] Expand the [FAQ](implementation/FAQ.md) on social credit and on living without a Standing Record. Answer each question separately.
-- [ ] Explain in the FAQ how someone can oppose the Constitution and seek peaceful replacement, and who reviews the overseers.
-- [ ] Answer the FAQ question about bureaucracy with the existing safeguards, actual costs where known, and what remains untested.
-- [ ] Give the two E19 guides distinct identifiers in the [reader roster](implementation/adoption/easy_entry/README.md) and update references to both.
-- [ ] Correct subject agreement in the [forum routing paragraph](subcore_16.010_forum_intake_default_venue.md#4-routing-sequence-at-filing) to “Chapter Ten tells” and “It does.”
 
 ### Process, system, and institution — potential follow-ups
 
@@ -73,6 +64,7 @@ Items the custodian has set aside are in [project/SHELVED.md](project/SHELVED.md
 
 ## Archives
 
+- **2026-12-15 resolved TODO items:** [archive/TODO_RESOLVED_2026-12-15.md](archive/TODO_RESOLVED_2026-12-15.md)
 - **2026-12-13 resolved TODO items:** [archive/TODO_RESOLVED_2026-12-13.md](archive/TODO_RESOLVED_2026-12-13.md)
 - **2026-11-24 archive run (base commit `044bc9a`):** [archive/DOC_ARCHITECTURE_MOVES_958-978_ARCHIVED_2026-11-24.md](archive/DOC_ARCHITECTURE_MOVES_958-978_ARCHIVED_2026-11-24.md) (moves 958–978); five checked TODO items, with their two emptied sections, moved to [archive/TODO_RESOLVED_2026-11-24.md](archive/TODO_RESOLVED_2026-11-24.md); two open parts carried into the backlog.
 - **2026-11-23 archive runs (base commits `170da7d4`, `8f9719c`, `ab27dfe`, and `100cb93`):** [archive/DOC_ARCHITECTURE_MOVES_925-957_ARCHIVED_2026-11-23.md](archive/DOC_ARCHITECTURE_MOVES_925-957_ARCHIVED_2026-11-23.md) (moves 925–926; moves 927–928, 929–932, and 933–957 added on later runs the same day); nine finished drafts from `project/plans/` moved to `archive/` with the suffix `_APPLIED_2026-11-23` (move 928); on the third run, fifteen checked TODO items moved to [archive/TODO_RESOLVED_2026-11-23.md](archive/TODO_RESOLVED_2026-11-23.md) (the capacity-lock item stays until the custodian reviews CJS-14.105 §10.13 and §10.14); on the fourth run, five more checked items moved to the same file.

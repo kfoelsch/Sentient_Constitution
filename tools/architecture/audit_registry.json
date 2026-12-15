@@ -46,6 +46,10 @@
       "title": "Translations"
     },
     {
+      "id": "pending",
+      "title": "Pending tests"
+    },
+    {
       "id": "tests",
       "title": "Unit tests of the audits"
     }
@@ -1099,6 +1103,16 @@
       "run": "auto",
       "writes": false
     },
+    "gate-qualified-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "gate-qualified-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "criterion-named-audit": {
       "category": "vocab",
       "run": "auto",
@@ -1173,6 +1187,17 @@
       "writes": false
     },
     "data-type-description-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "pending-tests-audit": {
+      "category": "pending",
+      "run": "auto",
+      "writes": false,
+      "note": "PENDING-TESTS-01: forms and templates waiting for testing, from tools/architecture/pending_tests.json; one advisory line per pending form"
+    },
+    "pending-tests-audit-test": {
       "category": "tests",
       "run": "auto",
       "writes": false

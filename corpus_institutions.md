@@ -105,6 +105,13 @@ This page is the non-operative navigation home for the Institutions layer. The s
 | CI-4.215: Resource Stewardship and Incentive Integrity | [ci_04.215_resource_stewardship_incentive_integrity.md](corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) |
 | CI-16.210: Cross-Institution Coordination and Escalation | [ci_16.210_cross_institution_coordination_escalation.md](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) |
 
+### Independent Body Templates
+
+| Stable family | Authoritative subfile |
+|---|---|
+| CI-7.205: Public Policy Office Templates and Forms | [ci_07.205_public_policy_office_templates_forms.md](corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) |
+| CI-7.210: Public Stewardship Office Templates and Forms | [ci_07.210_public_stewardship_office_templates_forms.md](corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md) |
+
 ### Failure and Adoption Transition
 
 | Stable family | Authoritative subfile |

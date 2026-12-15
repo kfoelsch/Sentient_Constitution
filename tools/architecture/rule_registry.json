@@ -661,6 +661,13 @@
       "summary": "Flag retired H/I descriptions and recognized exhaustive inventories or marked TypeGrid diagrams that disagree with Subcore 4-A headings and subtypes.",
       "make_target": "data-type-description-audit",
       "status": "blocking"
+    },
+    {
+      "id": "PENDING-TESTS-01",
+      "legacy_ref": "custodian decision 2026-12-15",
+      "summary": "List each form or template marked as waiting for testing in tools/architecture/pending_tests.json, report each pending form as advisory, and fail when the ledger and the files' Testing status lines or sections disagree.",
+      "make_target": "pending-tests-audit",
+      "status": "blocking"
     }
   ]
 }

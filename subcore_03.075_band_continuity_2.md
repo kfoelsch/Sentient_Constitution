@@ -636,6 +636,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - likelihood of harm;
       - speed of onset or escalation; and
       - severity of harm if realized.
+    - **Rule:** Assessment must include Risk where it is materially implicated.
   - **Out of scope:**
     - speculative worry without assessed likelihood, speed, and severity of harm;
     - harm already realized (assess under [Harm](subcore_03.070_band_accountability_3.md#harm), not as open risk).
@@ -761,6 +762,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation;
       - sustained viability of supporting systems and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
       - conditions that materially affect these states, directly or indirectly, through system interactions, dependencies, or environments.
+    - **Rule:** A system satisfies **Wellbeing** only if it preserves or improves the Ontological conditions under full functional system conditions.
   - **Out of scope:** ordinary mood, satisfaction, or engagement talk with no material continuity stake for sentients or the systems they depend on.
 <a id="wellbeing-measurements"></a>
 <a id="wellbeing-a"></a>
@@ -798,7 +800,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <a id="wellbeing-c"></a>
 - **What must hold**
-  - A system satisfies **Wellbeing** only if it preserves or improves the Ontological conditions under full functional system conditions.
   - **Primary failure:** claiming wellbeing without being able to show it in what sentients actually experience, across the whole system in real operating conditions — including:
     - paper wellbeing;
     - reputation scores; or
@@ -826,7 +827,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (ecological bounds and **Environmental Preconditions** / **Ecological Integrity** in the productive-capacity discipline); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (cumulative / long-horizon ecological effects).
+- Downstream:
+  - Principles:
+    - [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (ecological bounds and **Environmental Preconditions** / **Ecological Integrity** in the productive-capacity discipline)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (cumulative / long-horizon ecological effects).
 - Owner floor: [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
@@ -986,6 +990,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - intended and disclosed degradation paths;
       - safe-failure preference under uncertainty; and
       - proportionate restoration that preserves the Chapter Four Rights Floor.
+    - **Rule:** Automatic recovery must not mask the root cause, suppress evidence, silently narrow the Rights Floor, expand authority beyond pre-fault limits, or bypass Contestability or audit channels. If recovery closes a defective condition, keep the root-cause obligation open.
   - **Depends on** these constitutive bounds — recovery outside them is not Self-Healing within the meaning of this Constitution:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
@@ -1033,7 +1038,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
-- Read with: [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Risk](subcore_03.075_band_continuity_2.md#risk), and [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity).
+- Read with:
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - [Risk](subcore_03.075_band_continuity_2.md#risk)
+  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
 
 </details>
 
@@ -1047,6 +1055,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - systems;
       - components; or
       - institutions.
+    - **Rule:** Systems must identify, prevent, or mitigate cascading pathways that System Boundary Integrity or dependency mapping should reveal.
   - **Out of scope:** an isolated fault that is:
     - contained to one system;
     - without dependency-linked spread; and
@@ -1107,6 +1116,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - collapse of critical layers supporting sentient life;
       - failures of coordination around [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
       - rare paths that are unlikely to occur, but would cause catastrophic harm if they did.
+    - **Rule:** Governance, classification-scaled governance, transparency, and safety analysis must not ignore or materially understate credible existential pathways.
   - **Out of scope:** harm that does not threaten civilization-scale or survival-critical layers, including:
     - ordinary localized harm;
     - reversible operational incidents; and
@@ -1172,7 +1182,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9); [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) through [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling).
+- Downstream:
+  - Principles:
+    - [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9)
+    - [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) through [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Cluster component: [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality).
 - Read with:
@@ -1442,6 +1455,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
         - the Chapter Four Rights Floor;
         - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
         - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    - **Rule:** Do not impose or maintain avoidable burden where a less burdensome option satisfies the same constitutional outcomes.
   - **Out of scope:**
     - ordinary transaction costs;
     - costs required by proportionate audit;

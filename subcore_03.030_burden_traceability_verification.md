@@ -126,7 +126,10 @@ Three rules follow:
   - Subcore 3-B:
     - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B) — substantive definition and non-compliance rules; **§4** states the trace-map requirement only and does not restate those rules.
-- Downstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard).
+- Downstream:
+  - [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement)
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard)
 
 </details>
 
@@ -156,7 +159,9 @@ Failure to invoke or correctly apply any materially required **Chapter Three** d
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
-- Downstream: [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule); [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard).
+- Downstream:
+  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard)
 - Read with:
   - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.

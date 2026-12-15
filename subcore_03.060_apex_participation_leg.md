@@ -175,9 +175,16 @@ Subcore 3-H is the home of the Participation measurement family. [Preamble §2 M
 
 The detailed how-to-measure rules live on each definition:
 
-- **Voice:** [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice);
-- **Fairness:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact);
-- **Access and agency:** [Accessibility](subcore_03.090_band_participation.md#accessibility), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency); and
+- **Voice:**
+  - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight)
+  - [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)
+- **Fairness:**
+  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+  - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+- **Access and agency:**
+  - [Accessibility](subcore_03.090_band_participation.md#accessibility)
+  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+  - [Educational Agency](subcore_03.090_band_participation_2.md#educational-agency)
 - **Privacy:** the [Privacy (Informational) cluster](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head) in the Continuity band.
 
 Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four, [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.

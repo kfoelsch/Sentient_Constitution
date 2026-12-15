@@ -1,0 +1,32 @@
+{
+  "id": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  },
+  "ja": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  },
+  "ko": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  },
+  "mr": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  },
+  "pt": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  },
+  "ru": {
+    "duplicate_explicit_ids": 0,
+    "missing_explicit_local_anchors": [],
+    "missing_file_targets": []
+  }
+}

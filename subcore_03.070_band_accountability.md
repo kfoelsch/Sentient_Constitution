@@ -859,7 +859,11 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (participation leg); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (review, escalation, and emergency proportionality read-with); [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (where contestability operationalizes Truth / Safety).
+- Downstream:
+  - Principles:
+    - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) (participation leg)
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (review, escalation, and emergency proportionality read-with)
+    - [2.1. Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (where contestability operationalizes Truth / Safety).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -898,7 +902,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <a id="contestability-c"></a>
 - **What must hold**
   - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity_3.md#dependency), capture, or access interference makes them unusable; taking part is conditioned on waiving a protected right to challenge, audit, or standing; or independent review that a rule requires is skipped or suppressed.
+  - **Secondary failure:** any of these conditions applies
+    - Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity_3.md#dependency), capture, or access interference makes them unusable
+    - taking part is conditioned on waiving a protected right to challenge, audit, or standing
+    - independent review that a rule requires is skipped or suppressed
   - **Tertiary failure:** The system treats a challenge process as sufficient merely because it exists on paper, even when it is reasonably clear that the process does not work in practice ([Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)).
 
 ---
@@ -910,7 +917,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (collision procedure and review pathways).
+- Downstream:
+  - Principles:
+    - [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)
+    - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (collision procedure and review pathways).
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability) where attribution, challenge routing, adjudication mechanics, diffusion, collective failure, or force-majeure relief are materially implicated.
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways) where remediation, restorative posture, remedy-system capacity, or negligence-linked correction are materially implicated; the
@@ -1050,7 +1060,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - a breakdown for which a more specific rule sets its own window; or
     - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution); [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier).
+  - **Depends on:**
+    - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
+    - [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier)
   - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
 <a id="class-repair-window-a"></a>
 - **How to measure and assess**
@@ -1564,7 +1576,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (diffuse responsibility and capture); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (systemic and cumulative evaluation).
+- Downstream:
+  - Principles:
+    - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (diffuse responsibility and capture)
+    - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (systemic and cumulative evaluation).
 - Read with: the
   - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.040_apex_accountability_leg.md#accountability),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -1680,7 +1695,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) (systems); [Subcore 9-D §4.4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (institutions).
 - Forum routing: [Chapter Seventeen §3.5 Constitutional alignment certification and validation](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
-- Read with: [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution).
+- Read with:
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
+  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
 
 </details>
 
@@ -1795,7 +1813,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways)
-- Read with: [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+- Read with:
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
+  - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
 
 </details>
 
@@ -1960,7 +1981,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     **Secondary assessment:** A reporter does not need to state the legal issue perfectly. Protection applies when the reporter had a reasonable basis and used a channel proportionate to the circumstances.
 <a id="protected-reporting-whistleblowing-c"></a>
 - **What must hold**
-  - **Primary failure:** Suppressing, burdening, burying, or refusing to receive Protected Reporting; treating Good Faith reporting as misconduct only because it exposes an institutional or system failure; or a protected-reporting label or channel that provides no real protection, or that is used to identify, expose, punish, intimidate, or otherwise retaliate against a reporter or anyone who supports the report.
+  - **Primary failure:** any of these conditions applies
+    - Suppressing, burdening, burying, or refusing to receive Protected Reporting
+    - treating Good Faith reporting as misconduct only because it exposes an institutional or system failure
+    - a protected-reporting label or channel that provides no real protection, or that is used to identify, expose, punish, intimidate, or otherwise retaliate against a reporter or anyone who supports the report
   - **Secondary failure:** Requiring silence as a condition of access to remedy when accountability, safety, or truth duties require disclosure.
 
 ---
@@ -2024,7 +2048,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
 - Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
 - Rights-Floor read-with: **[Article XII-A](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:

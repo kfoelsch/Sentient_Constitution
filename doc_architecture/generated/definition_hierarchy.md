@@ -135,8 +135,8 @@ CH5-HIER-01 tag vocabulary: [doc_architecture.md](../../doc_architecture.md) sec
 | Fullest Protective Effect | `subcore_03.080_band_integrative.md` | cluster_member | cross-cutting | Integrative | 3.6 Accountability | — |
 | Funding Cycle | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Game of Chance | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |
-| Gate | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
-| Gate Criteria | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
+| Adoption Transition Gate | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
+| Adoption Transition Gate Criteria | `subcore_03.085_band_oversight.md` | cluster_member | cross-cutting | Oversight | 3.5 Oversight | — |
 | Gated Pathway | `subcore_03.070_band_accountability.md` | cluster_member | Flourishing | Accountability | 3.6 Accountability | Def.A3 Standing State, Contribution, and Violation |
 | Go-Live | `subcore_03.075_band_continuity.md` | cluster_member | cross-cutting | Continuity | 3.3 Continuity | — |
 | Good Faith | `subcore_03.070_band_accountability.md` | cluster_member | cross-cutting | Accountability | 3.6 Accountability · 3.7 Timeliness | — |

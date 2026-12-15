@@ -644,9 +644,19 @@ long-bullet-list-audit:
 long-bullet-list-audit-test:
 	$(PYTHON) tools/test_find_long_bullet_lists.py
 
-# CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, and corpus.
+# PENDING-TESTS-01: forms and templates waiting for testing, one advisory line per pending form.
+pending-tests-audit:
+	$(PYTHON) tools/pending_tests_audit.py --root .
+
+pending-tests-audit-test:
+	cd tools && $(PYTHON) -m unittest test_pending_tests_audit -q
+
+# CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, corpus, and support documents.
 custodian-signoff-audit:
 	$(PYTHON) tools/custodian_signoff_audit.py --root .
+
+support-docs-inventory:
+	$(PYTHON) tools/custodian_signoff_audit.py --root . --write-inventory
 
 # SPELLING-US-01: a British spelling that a sweep removed ("licence") fails; older British spellings are counted and do not fail.
 spelling-us-audit:
@@ -662,6 +672,14 @@ scope-qualified-audit:
 
 scope-qualified-audit-test:
 	$(PYTHON) tools/test_scope_qualified_audit.py
+
+# GATE-QUALIFIED-01: a bare "gate" (the, a, this, that, its, each, no, ...) leaves the reader guessing which constitutional gate is meant; name Adoption Transition gate, verified-input gate, competency gate, go-live gate, certification gate, legitimacy gate, standing gate, etc.
+# Older uses sit in tools/architecture/baselines/gate_qualified.json (shrink-only); `--ignore-baseline` lists them all and `--report` counts them per file.
+gate-qualified-audit:
+	$(PYTHON) tools/gate_qualified_audit.py --root .
+
+gate-qualified-audit-test:
+	$(PYTHON) tools/test_gate_qualified_audit.py
 
 # CRITERION-NAMED-01: a numbered anti-constitutional-misconduct criterion ("criterion 3", "criteria 1 and 2", "criteria 1-4") carries the name of every criterion it cites in a parenthetical right after the number (names from Chapter Thirteen §4.3).
 # No baseline: `python3 tools/criterion_named_audit.py --fix` inserts the names, and `--report` counts unnamed references per file.
@@ -882,10 +900,14 @@ regression:
 		long-bullet-list-audit \
 		long-bullet-list-audit-test \
 		custodian-signoff-audit \
+		pending-tests-audit \
+		pending-tests-audit-test \
 		spelling-us-audit \
 		spelling-us-audit-test \
 		scope-qualified-audit \
 		scope-qualified-audit-test \
+		gate-qualified-audit \
+		gate-qualified-audit-test \
 		criterion-named-audit \
 		criterion-named-audit-test \
 		ch10-duplication-audit \
@@ -1199,4 +1221,4 @@ ai-corpus-help:
 	@echo "  4. Never edit ai_corpus/ files directly"
 	@echo "  5. make regression includes ai-manifest-validate"
 
-.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit
+.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test

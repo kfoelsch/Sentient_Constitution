@@ -296,6 +296,7 @@ The integration record must say, in plain view, for each clearance result:
 **Safeguards:**
 
 - The body that adopts the requirement bears the burden of showing, on the Public Risk Office's finding, that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
+- **Fees at cost:** any issuer's fee for a license or clearance, or for renewing it, may not exceed the cost of deciding and issuing it, and the issuer waives it for any sentient who cannot pay it. Cost never keeps a sentient who has the competence from the license or clearance.
 - The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers.
 - A change in capacity is judged on the capacity the act requires and not on disability or health status as such. It is judged as it is now, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 
@@ -343,7 +344,7 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
 
 - **When it acts:** no other issuer exists or can be reached, the others do not decide inside the tier window, or they refuse to take the application. It does not rehear a refusal on the merits, which goes to the route to contest it.
 - **It must decide:** it may not turn an application away for lack of capacity, to protect incumbents or other issuers, or on criteria of its own. It accepts every equal route.
-- **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost, and it waives or lowers them where they would be an [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden). Silence grants nothing: where the window is missed, the Institutional Forum family has another issuer decide the application.
+- **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost and waived for any sentient who cannot pay, as for every issuer (§4.5 *Safeguards*), and it lowers them further where they would be an [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden). Silence grants nothing: where the window is missed, the Institutional Forum family has another issuer decide the application.
 - **Independent:** it is an Institution of Class L or higher with its own Institutional Charter, takes the four seats, and is outside the control of practitioners, of other issuers, and of hosts. It is never also the host of last resort, and neither is in the other's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
 - **A backstop:** it does not close or favor any other route, and the other issuers go on.
 

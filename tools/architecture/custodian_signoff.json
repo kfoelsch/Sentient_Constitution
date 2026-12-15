@@ -1,5 +1,5 @@
 {
-  "note": "Custodian sign-off ledger across core, subcore, and implementation corpus files. All 35 core files (100%) are signed off on, plus signed-off subcore files.",
+  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files.",
   "signed_off": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",
@@ -46,6 +46,7 @@
     "subcore_03.060_apex_participation_leg.md",
     "subcore_03.065_apex_timeliness_leg.md",
     "subcore_03.068_apex_constitutional_performance.md",
+    "subcore_07.010_electoral_office.md",
     "subcore_07.150_public_consular_and_treaty_office.md",
     "subcore_07.160_public_infrastructure_office.md",
     "subcore_07.170_public_ecology_office.md",

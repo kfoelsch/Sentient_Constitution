@@ -194,6 +194,8 @@ CI_CHAIN = tuple(
         "ci_08.210_classification_linked_institutional_obligations.md",
         "ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md",
         "ci_04.215_resource_stewardship_incentive_integrity.md",
+        "ci_07.205_public_policy_office_templates_forms.md",
+        "ci_07.210_public_stewardship_office_templates_forms.md",
         "ci_16.210_cross_institution_coordination_escalation.md",
         "ci_12.210_institutional_failure_dissolution.md",
         "ci_19.205_institutional_accountability_sanctions.md",
