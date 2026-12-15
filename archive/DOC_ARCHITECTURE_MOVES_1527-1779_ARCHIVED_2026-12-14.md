@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1778
+# Archived doc_architecture move history: moves 1527–1779
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -526,3 +526,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and seventy-seventh move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 16-B §8 (*Review-Body Assignment and the Constitutional Review Panel*) holds, moved verbatim from CF-16.420 §4.5, the review-body assignment list, the Constitutional Review Panel staffing and status, its relationship to other forums, its limited portfolio, and the rule that finality or labeling cannot avoid the assigned reviewer. A short lead-in names CF-16.420 §4.5 for outcomes and records, which stay in the corpus; "required by this section" now names CF-16.420 §3. CF-16.420 §4.5 keeps a pointer, and Article XXXI-B now cites Subcore 16-B §8. No rule changes in substance.
 
 **One thousand seven hundred and seventy-eighth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to Leisure and Rest, Creative Work Attribution, Training-Data Use, and Anti-Displacement Floor. The rest gloss now reflects the right of every sentient under Article III-E. Existing scope limits and assessment requirements remain. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and seventy-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.425 checked: 2 cleanup items (a doubled title gloss after CJS-3.135 in §4.3; the §4.3 Read with list no longer nests under a "References" label). No migration candidates: the §5.8 family-level capture rules implement Chapter Sixteen §6.4 and Chapter Seventeen, and the §4 certification mechanics implement Subcores 8-A to 8-D. No rule changes.

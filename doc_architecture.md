@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1778:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1778_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1778_ARCHIVED_2026-12-14.md) (base commit `63265e084`). Entries retain their original wording.
+**Historical moves 1527–1779:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1779_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1779_ARCHIVED_2026-12-14.md) (base commit `82feb697e`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and seventy-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.425 checked: 2 cleanup items (a doubled title gloss after CJS-3.135 in §4.3; the §4.3 Read with list no longer nests under a "References" label). No migration candidates: the §5.8 family-level capture rules implement Chapter Sixteen §6.4 and Chapter Seventeen, and the §4 certification mechanics implement Subcores 8-A to 8-D. No rule changes.
 
 **One thousand seven hundred and eightieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.430 checked: 1 cleanup item (a Read with line that named the file itself now names CI-6.215 §3). No migration candidates. No rule changes.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and twenty-fourth move (Subcore 7-A §5 voting machine air-gap, pre/post verification, and ROM-only target; custodian decision; 2026-12-14; committed).** At the custodian's direction, strengthened **Machines** in [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) to require that voting and counting machines be non-networked (air-gapped, no wireless or external network hardware), run verified software installations re-verified both before polls open and after polls close, and move long-term toward read-only (ROM-only) hardware with only enough volatile RAM to hold a single ballot until printed and no persistent writable storage.
 
 **One thousand eight hundred and twenty-fifth move (Subcore 3-O1 measurement list wording, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked secondary measures in five Participation entries on separate lines and clarified their lead sentences. The measures and assessment requirements remain unchanged.
+
+**One thousand eight hundred and twenty-sixth move (Subcore 7-A §5 public auditable Type O ROM requirement; custodian decision; 2026-12-14; committed).** At the custodian's direction, specified in [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Machines*) that the long-term ROM-only voting hardware's ROM image, source code, and hardware design must be public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), and refreshed AI corpus indexes.
 
 **Next file:** [README.md](README.md)
