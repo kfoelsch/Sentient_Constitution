@@ -322,6 +322,6 @@ A polity adopter owes covered sentients abroad neutral, non-discriminatory consu
 
 ---
 
-**Previous file:** [core_17.000_forum_families_escalation_timeliness_support.md](core_17.000_forum_families_escalation_timeliness_support.md)
+**Previous file:** [subcore_17.010_shared_technical_standards.md](subcore_17.010_shared_technical_standards.md)
 
 **Next file:** [subcore_18.010_taxation.md](subcore_18.010_taxation.md)

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T02:23:56+00:00",
+  "generated_at": "2026-12-15T02:25:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -779,35 +779,35 @@
       ]
     },
     "core_17.000_forum_families_escalation_timeliness_support.md": {
-      "total_lines": 1067,
+      "total_lines": 1068,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1067,"anchor":null},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":81,"line_end":109,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
-        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":110,"line_end":410,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
-        {"header":"3.1 Sentient Forums","level":4,"line_start":158,"line_end":183,"anchor":"#31-sentient-forums"},
-        {"header":"3.2 Technical Forum Domains","level":4,"line_start":184,"line_end":221,"anchor":"#32-technical-forum-domains"},
-        {"header":"3.3 Institutional Forums","level":4,"line_start":222,"line_end":256,"anchor":"#33-institutional-forums"},
-        {"header":"3.4 Environment Forums","level":4,"line_start":257,"line_end":296,"anchor":"#34-environment-forums"},
-        {"header":"3.5 Integrity Forums","level":4,"line_start":297,"line_end":371,"anchor":"#35-integrity-forums"},
-        {"header":"3.6 Constitutional Forums","level":4,"line_start":372,"line_end":394,"anchor":"#36-constitutional-forums"},
-        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":395,"line_end":410,"anchor":"#37-provisional-implementation-operational-law"},
-        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":411,"line_end":711,"anchor":"#4-escalation-and-questions-for-ruling"},
-        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":444,"line_end":461,"anchor":null},
-        {"header":"Family-to-Family Escalation","level":4,"line_start":462,"line_end":485,"anchor":null},
-        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":486,"line_end":492,"anchor":null},
-        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":493,"line_end":510,"anchor":null},
-        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":511,"line_end":523,"anchor":null},
-        {"header":"Interim Protection","level":4,"line_start":524,"line_end":537,"anchor":"#interim-protection"},
-        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":538,"line_end":608,"anchor":null},
-        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":609,"line_end":628,"anchor":null},
-        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":629,"line_end":694,"anchor":null},
-        {"header":"Referral Distinguished from Expansion","level":4,"line_start":695,"line_end":702,"anchor":null},
-        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":703,"line_end":711,"anchor":null},
-        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":712,"line_end":1015,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
-        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":891,"line_end":932,"anchor":"#51-emergency-measures-and-continuation-burden"},
-        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":933,"line_end":1015,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
-        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1016,"line_end":1067,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
+        {"header":"CHAPTER SEVENTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT","level":1,"line_start":1,"line_end":1068,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":64,"line_end":81,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Forum Families, Escalation, and Clocks Exist","level":3,"line_start":82,"line_end":110,"anchor":"#2-why-forum-families-escalation-and-clocks-exist"},
+        {"header":"3. Forum Family Definitions — Accountability through Adjudication","level":3,"line_start":111,"line_end":411,"anchor":"#3-forum-family-definitions--accountability-through-adjudication"},
+        {"header":"3.1 Sentient Forums","level":4,"line_start":159,"line_end":184,"anchor":"#31-sentient-forums"},
+        {"header":"3.2 Technical Forum Domains","level":4,"line_start":185,"line_end":222,"anchor":"#32-technical-forum-domains"},
+        {"header":"3.3 Institutional Forums","level":4,"line_start":223,"line_end":257,"anchor":"#33-institutional-forums"},
+        {"header":"3.4 Environment Forums","level":4,"line_start":258,"line_end":297,"anchor":"#34-environment-forums"},
+        {"header":"3.5 Integrity Forums","level":4,"line_start":298,"line_end":372,"anchor":"#35-integrity-forums"},
+        {"header":"3.6 Constitutional Forums","level":4,"line_start":373,"line_end":395,"anchor":"#36-constitutional-forums"},
+        {"header":"3.7 Provisional Implementation Operational Law","level":4,"line_start":396,"line_end":411,"anchor":"#37-provisional-implementation-operational-law"},
+        {"header":"4. Escalation and Questions for Ruling","level":3,"line_start":412,"line_end":712,"anchor":"#4-escalation-and-questions-for-ruling"},
+        {"header":"Ways a Matter Moves Between Forums","level":4,"line_start":445,"line_end":462,"anchor":null},
+        {"header":"Family-to-Family Escalation","level":4,"line_start":463,"line_end":486,"anchor":null},
+        {"header":"Existential Risk and Uncertainty on the Forum Case Record","level":4,"line_start":487,"line_end":493,"anchor":null},
+        {"header":"Sending Questions to **Constitutional** Forums for Ruling","level":4,"line_start":494,"line_end":511,"anchor":null},
+        {"header":"Technical Support and Preserved **Integrity** Escalation","level":4,"line_start":512,"line_end":524,"anchor":null},
+        {"header":"Interim Protection","level":4,"line_start":525,"line_end":538,"anchor":"#interim-protection"},
+        {"header":"Interim Hold on a Named Sentient's Pathway","level":4,"line_start":539,"line_end":609,"anchor":null},
+        {"header":"Backup Routing under the Anti-Self-Judging Rule","level":4,"line_start":610,"line_end":629,"anchor":null},
+        {"header":"Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook)","level":4,"line_start":630,"line_end":695,"anchor":null},
+        {"header":"Referral Distinguished from Expansion","level":4,"line_start":696,"line_end":703,"anchor":null},
+        {"header":"Chapter Ten Designation and Independent Review","level":4,"line_start":704,"line_end":712,"anchor":null},
+        {"header":"5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline","level":3,"line_start":713,"line_end":1016,"anchor":"#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"},
+        {"header":"5.1 Emergency Measures and Continuation Burden","level":4,"line_start":892,"line_end":933,"anchor":"#51-emergency-measures-and-continuation-burden"},
+        {"header":"5.2 Escalation Chain, Capacity, and Emergency Succession","level":4,"line_start":934,"line_end":1016,"anchor":"#52-escalation-chain-capacity-and-emergency-succession"},
+        {"header":"6. Forum Support Before, during, and After Review — Oversight Architecture","level":3,"line_start":1017,"line_end":1068,"anchor":"#6-forum-support-before-during-and-after-review--oversight-architecture"}
       ]
     },
     "core_18.000_assemblies.md": {
@@ -2721,6 +2721,18 @@
         {"header":"8. Review-Body Assignment and the Constitutional Review Panel","level":3,"line_start":281,"line_end":327,"anchor":"#8-review-body-assignment-and-the-constitutional-review-panel"}
       ]
     },
+    "subcore_17.010_shared_technical_standards.md": {
+      "total_lines": 113,
+      "sections": [
+        {"header":"SUBCORE 17-A: SHARED TECHNICAL STANDARDS","level":1,"line_start":2,"line_end":113,"anchor":"#subcore-17-a-shared-technical-standards"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":26,"anchor":null},
+        {"header":"2. Why Shared Standards Need Fixed Rules","level":3,"line_start":27,"line_end":40,"anchor":null},
+        {"header":"3. Standard-Setting Constraints","level":3,"line_start":41,"line_end":49,"anchor":null},
+        {"header":"4. Departure and Variance","level":3,"line_start":50,"line_end":65,"anchor":null},
+        {"header":"5. Cross-Jurisdiction Recognition","level":3,"line_start":66,"line_end":86,"anchor":null},
+        {"header":"6. Research and Uncertainty-Reduction Authority","level":3,"line_start":87,"line_end":113,"anchor":null}
+      ]
+    },
     "subcore_18.010_taxation.md": {
       "total_lines": 550,
       "sections": [
@@ -3863,9 +3875,9 @@
       ]
     },
     "corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md": {
-      "total_lines": 293,
+      "total_lines": 253,
       "sections": [
-        {"header":"CF-16.440: Technical Specialist Forums and Specialist Chambers","level":1,"line_start":1,"line_end":293,"anchor":null},
+        {"header":"CF-16.440: Technical Specialist Forums and Specialist Chambers","level":1,"line_start":1,"line_end":253,"anchor":null},
         {"header":"CF-16.440 §1 Purpose, Role, and Scope","level":2,"line_start":92,"line_end":97,"anchor":null},
         {"header":"CF-16.440 §2 Why Technical Specialist Forums Exist","level":2,"line_start":98,"line_end":111,"anchor":null},
         {"header":"CF-16.440 §3 Basic Rule","level":2,"line_start":112,"line_end":117,"anchor":null},
@@ -3873,15 +3885,15 @@
         {"header":"CF-16.440 §5 Required Chamber Coverage","level":2,"line_start":145,"line_end":163,"anchor":null},
         {"header":"CF-16.440 §6 Optional Additional Chambers","level":2,"line_start":164,"line_end":176,"anchor":null},
         {"header":"CF-16.440 §7 Routing and Limits","level":2,"line_start":177,"line_end":184,"anchor":null},
-        {"header":"CF-16.440 §8 Standard-Setting Constraints","level":2,"line_start":185,"line_end":192,"anchor":null},
-        {"header":"CF-16.440 §9 Shared Standards and Decentralized Enforcement","level":2,"line_start":193,"line_end":200,"anchor":null},
-        {"header":"CF-16.440 §10 Institutional-Forum Interface","level":2,"line_start":201,"line_end":208,"anchor":null},
-        {"header":"CF-16.440 §11 Departure and Variance","level":2,"line_start":209,"line_end":223,"anchor":null},
-        {"header":"CF-16.440 §12 Cross-Jurisdiction Recognition","level":2,"line_start":224,"line_end":243,"anchor":null},
-        {"header":"CF-16.440 §13 Educational Materials and Textbook Disputes","level":2,"line_start":244,"line_end":251,"anchor":null},
-        {"header":"CF-16.440 §14 Independence and Composition","level":2,"line_start":252,"line_end":259,"anchor":null},
-        {"header":"CF-16.440 §15 Research and Uncertainty-Reduction Authority","level":2,"line_start":260,"line_end":280,"anchor":null},
-        {"header":"CF-16.440 §16 Publication and Review Governance","level":2,"line_start":281,"line_end":293,"anchor":null}
+        {"header":"CF-16.440 §8 Standard-Setting Constraints","level":2,"line_start":185,"line_end":190,"anchor":null},
+        {"header":"CF-16.440 §9 Shared Standards and Decentralized Enforcement","level":2,"line_start":191,"line_end":198,"anchor":null},
+        {"header":"CF-16.440 §10 Institutional-Forum Interface","level":2,"line_start":199,"line_end":206,"anchor":null},
+        {"header":"CF-16.440 §11 Departure and Variance","level":2,"line_start":207,"line_end":212,"anchor":null},
+        {"header":"CF-16.440 §12 Cross-Jurisdiction Recognition","level":2,"line_start":213,"line_end":218,"anchor":null},
+        {"header":"CF-16.440 §13 Educational Materials and Textbook Disputes","level":2,"line_start":219,"line_end":226,"anchor":null},
+        {"header":"CF-16.440 §14 Independence and Composition","level":2,"line_start":227,"line_end":234,"anchor":null},
+        {"header":"CF-16.440 §15 Research and Uncertainty-Reduction Authority","level":2,"line_start":235,"line_end":240,"anchor":null},
+        {"header":"CF-16.440 §16 Publication and Review Governance","level":2,"line_start":241,"line_end":253,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md": {

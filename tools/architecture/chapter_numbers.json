@@ -1277,6 +1277,20 @@
       "ordinal_name": "12-B"
     },
     {
+      "old_id": "Subcore 17-A",
+      "original_file": "subcore_17.010_shared_technical_standards.md",
+      "machine_id": "SUB-17010",
+      "display_id": "S17-A",
+      "layer": "SUBCORE",
+      "core_home": "17",
+      "title": "17-A",
+      "destination_file": "subcore_17.010_shared_technical_standards.md",
+      "status": "active",
+      "machine_number": "17010",
+      "layer_digit": "0",
+      "ordinal_name": "17-A"
+    },
+    {
       "old_id": "Subcore 12-C",
       "original_file": "subcore_12.030_consequence_orders_dissolution.md",
       "machine_id": "SUB-12030",
