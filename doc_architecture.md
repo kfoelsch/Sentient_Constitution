@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1766:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1766_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1766_ARCHIVED_2026-12-14.md) (base commit `1e38f1ae5`). Entries retain their original wording.
+**Historical moves 1527–1767:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1767_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1767_ARCHIVED_2026-12-14.md) (base commit `46939facd`). Entries retain their original wording.
 
 **Historical moves 1714–1762:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1762_ARCHIVED_2026-12-15.md) (base commit `1285042`). Entries retain their original wording.
-
-**One thousand seven hundred and sixty-seventh move (Subcore 3-L3 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; committed).** Corrected three Chapter Twenty labels from 27.000 to 20.000 and one Chapter Twenty-Two label from 29.000 to 22.000, matching the chapter numbering register. Links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and sixty-eighth move (Subcore 3-L4 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; committed).** Corrected the two Chapter Twenty §5 labels from 27.000 to 20.000 in the Stewardship trace, matching the chapter numbering register. The links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and twelfth move (Subcore 7-A §4.4 Privacy data types; custodian decision; 2026-12-14; committed).** At the custodian's request, named the explicit [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications) data types in [Subcore 7-A §4.4](subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*): **Type I** (*Personal Data*) for the electorate roll and **Type O** (*Open Public Oversight Baseline Disclosure Data*) for published aggregate counts, and refreshed AI corpus indexes.
 
 **One thousand eight hundred and thirteenth move (Subcore 7-A §5 opening reference list and REF-DENSITY-01 baseline shrink; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke the three-link opening sentence of [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) into a bulleted list and shrunk `tools/architecture/baselines/reference_density.json` by dropping its grandfathered `REF-DENSITY-01` entry. Layout only; no change of meaning.
+
+**One thousand eight hundred and fourteenth move (Subcore 7-A §4.4 Privacy redundant clause removal; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, deleted the redundant tail "and *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*" from [Subcore 7-A §4.4](subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*), since Subcore 7-A §3 already applies Chapter Seven §3 in full and the sentence now directly cites Subcore 4-A §12 **Type I** (*Personal Data*). No change of meaning.
 
 **Next file:** [README.md](README.md)
