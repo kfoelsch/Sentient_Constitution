@@ -190,7 +190,7 @@ Every sentient can inspect its own roll entry, ask for corrections, and contest 
 <a id="44-voting-and-safeguards"></a>
 #### 4.4 Voting and Safeguards
 
-The office protects roll closing, personal privacy, and anti-manipulation reporting for every vote:
+Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:
 
 - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
 - **Privacy:** the roll is personal data under *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes counts by tier, area, and kind of sentient, never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
