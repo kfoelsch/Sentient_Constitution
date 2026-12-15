@@ -1754,4 +1754,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and sixty-eighth move (Subcore 3-L4 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Corrected the two Chapter Twenty §5 labels from 27.000 to 20.000 in the Stewardship trace, matching the chapter numbering register. The links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
+**One thousand seven hundred and sixty-ninth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 10-B §9 (*Registrars and Backup Record Bodies*) holds, moved verbatim, CF-16.415 §7 Institutional and Local Registrars (§9.1), §8 Integrity Registrar (§9.2), §9 Backup Record Authority (§9.3), and §11 Backup Record Custodian (§9.4), with their seven-day silence-is-receipt clocks, funding, reporting, fallback and safeguards. A short plain-terms lead-in opens §9. CF-16.415 keeps pointers. Cites repointed in Chapters Five, Seven, Seventeen and Twenty-Two, Subcores 3-K, 3-L3, 3-N, 7-A, 10-B and 16-B, CF-16.435, CF-16.455, CI-6.205 and CI-6.215. Time-reference baseline refreshed. No rule changes in substance.
+
 **Next file:** [README.md](README.md)

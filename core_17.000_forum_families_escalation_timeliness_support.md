@@ -871,7 +871,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
   - **Provisional interval:** a system or Institution holding provisional certification runs on a shorter interval, which the forum sets and the Forum Case Record states. Its audit still falls at the midpoint of the interval in force.
   - **Class P:** the cadence applies to a Class P body only where it publishes a System Charter or Institutional Charter.
   - **Floors, not ceilings:** an adopted document may set shorter intervals and never longer ones. Reopening for cause under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) is unaffected, and the next certification and audit dates run from the latest completed certification pass.
-  - **Where results go:** audit results go to the forum that enforces them and to the Integrity registrar under [CF-16.415 §8 Integrity Registrar](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-8-integrity-registrar).
+  - **Where results go:** audit results go to the forum that enforces them and to the Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar).
 - **Anti-delay floor:** The following are non-compliant where they foreseeably nullify rights, remedies, or timely protection:
   - designed backlog, chronic underfunding, or inaccessible intake that defeats **Article XVII-B** (*Right to Redress and Remedy*) practical access;
   - delay regimes designed to exhaust claimants;

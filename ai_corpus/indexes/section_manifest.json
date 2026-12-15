@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T00:44:48+00:00",
+  "generated_at": "2026-12-15T00:50:32+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2392,9 +2392,9 @@
       ]
     },
     "subcore_10.020_standing_assessment.md": {
-      "total_lines": 1108,
+      "total_lines": 1300,
       "sections": [
-        {"header":"SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED","level":1,"line_start":1,"line_end":1108,"anchor":null},
+        {"header":"SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED","level":1,"line_start":1,"line_end":1300,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":107,"anchor":"#chapter-ten-orientation"},
         {"header":"2. Why Standing Records Exist","level":3,"line_start":108,"line_end":143,"anchor":"#2-why-standing-records-exist"},
         {"header":"3. The Three Questions","level":3,"line_start":144,"line_end":213,"anchor":null},
@@ -2435,12 +2435,17 @@
         {"header":"7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record","level":4,"line_start":904,"line_end":917,"anchor":"#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"},
         {"header":"7.9 Informal and Small-Scope Records","level":4,"line_start":918,"line_end":936,"anchor":"#79-informal-and-small-scope-records"},
         {"header":"7.10 Who May Hold a Standing-Record Seat","level":4,"line_start":937,"line_end":964,"anchor":"#710-who-may-hold-a-standing-record-seat"},
-        {"header":"8. Handling a Standing Record","level":3,"line_start":965,"line_end":1108,"anchor":"#8-handling-a-standing-record"},
+        {"header":"8. Handling a Standing Record","level":3,"line_start":965,"line_end":1102,"anchor":"#8-handling-a-standing-record"},
         {"header":"8.1 Recorder Statements Are Inputs","level":4,"line_start":1002,"line_end":1021,"anchor":"#81-recorder-statements-are-inputs"},
         {"header":"8.2 Attributed Entry","level":4,"line_start":1022,"line_end":1037,"anchor":"#82-attributed-entry"},
         {"header":"8.3 Challenge Received on the Standing Record","level":4,"line_start":1038,"line_end":1060,"anchor":"#83-challenge-received-on-the-standing-record"},
         {"header":"8.4 Custody Is Not Delay, and Custody Is Not Ownership","level":4,"line_start":1061,"line_end":1080,"anchor":"#84-custody-is-not-delay-and-custody-is-not-ownership"},
-        {"header":"8.5 Physical Backup and Certified Copies","level":4,"line_start":1081,"line_end":1108,"anchor":"#85-physical-backup-and-certified-copies"}
+        {"header":"8.5 Physical Backup and Certified Copies","level":4,"line_start":1081,"line_end":1102,"anchor":"#85-physical-backup-and-certified-copies"},
+        {"header":"9. Registrars and Backup Record Bodies","level":3,"line_start":1103,"line_end":1300,"anchor":"#9-registrars-and-backup-record-bodies"},
+        {"header":"9.1 Institutional and Local Registrars","level":4,"line_start":1110,"line_end":1148,"anchor":"#91-institutional-and-local-registrars"},
+        {"header":"9.2 Integrity Registrar","level":4,"line_start":1149,"line_end":1187,"anchor":"#92-integrity-registrar"},
+        {"header":"9.3 Backup Record Authority","level":4,"line_start":1188,"line_end":1235,"anchor":"#93-backup-record-authority"},
+        {"header":"9.4 Backup Record Custodian","level":4,"line_start":1236,"line_end":1300,"anchor":"#94-backup-record-custodian"}
       ]
     },
     "subcore_10.030_route_descriptor_constitutional_input_tables.md": {
@@ -3740,9 +3745,9 @@
       ]
     },
     "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md": {
-      "total_lines": 476,
+      "total_lines": 317,
       "sections": [
-        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":476,"anchor":null},
+        {"header":"CF-16.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment","level":1,"line_start":1,"line_end":317,"anchor":null},
         {"header":"CF-16.415 §1 Purpose, Role, and Scope","level":2,"line_start":73,"line_end":98,"anchor":null},
         {"header":"CF-16.415 §2 Why Forum Routing Exists","level":2,"line_start":99,"line_end":111,"anchor":null},
         {"header":"CF-16.415 §3 Published Intake Classes","level":2,"line_start":112,"line_end":121,"anchor":null},
@@ -3750,12 +3755,12 @@
         {"header":"CF-16.415 §4.1 Repeated Filings","level":3,"line_start":144,"line_end":171,"anchor":null},
         {"header":"CF-16.415 §5 Natural-Systems Representatives","level":2,"line_start":172,"line_end":188,"anchor":null},
         {"header":"CF-16.415 §6 Capacity-Failure Routing","level":2,"line_start":189,"line_end":204,"anchor":null},
-        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":205,"line_end":243,"anchor":null},
-        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":244,"line_end":282,"anchor":null},
-        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":283,"line_end":329,"anchor":null},
-        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":330,"line_end":379,"anchor":null},
-        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":380,"line_end":437,"anchor":null},
-        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":438,"line_end":476,"anchor":null}
+        {"header":"CF-16.415 §7 Institutional and Local Registrars","level":2,"line_start":205,"line_end":210,"anchor":null},
+        {"header":"CF-16.415 §8 Integrity Registrar","level":2,"line_start":211,"line_end":216,"anchor":null},
+        {"header":"CF-16.415 §9 Backup Record Authority","level":2,"line_start":217,"line_end":222,"anchor":null},
+        {"header":"CF-16.415 §10 Restricted Information Authority","level":2,"line_start":223,"line_end":272,"anchor":null},
+        {"header":"CF-16.415 §11 Backup Record Custodian","level":2,"line_start":273,"line_end":278,"anchor":null},
+        {"header":"CF-16.415 §12 Transfer Procedure","level":2,"line_start":279,"line_end":317,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md": {

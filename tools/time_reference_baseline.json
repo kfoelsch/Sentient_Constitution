@@ -115,22 +115,6 @@
       "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), within the one-year ordinary maximum for a rotating s"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::0611efa5d411",
-      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::5f1e95668667",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::718d600cc6a4",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::de8f6ef99d28",
-      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
-    },
-    {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::1f24f5b20505",
       "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
     },
@@ -285,6 +269,22 @@
     {
       "key": "subcore_06.010_constitutional_lanes.md::duration::ad9621bf347a",
       "snippet": "Forum chambers, rotating spells: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::0611efa5d411",
+      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::5f1e95668667",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::718d600cc6a4",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::de8f6ef99d28",
+      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
     },
     {
       "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",

@@ -132,7 +132,7 @@ Every later check (certification, standing, forum review) asks whether a system 
 - Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class and certification depth*); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*the class of an Institution*); **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) for the class catalog.
 - Read with:
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
-  - **CF-16.415 §7** (*Institutional and Local Registrars*);
+  - [Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*Classification-linked institutional obligations*);
   - [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3);
   - [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3);
@@ -238,7 +238,7 @@ A covered System or Institution publishes its [System Charter](subcore_03.075_ba
 - **One that already operates:** at its next classification review or certification, or within the resolution window after a request under [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing), whichever comes first. It is in default until it does.
   - **Which certification:** For a System, its System Alignment Certification. For an Institution, its institutional alignment certification under [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running). Its first-certification window, under [Subcore 9-B §2.3 Window for the First Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#23-window-for-the-first-certification), is never a requirement for publishing the Institutional Charter or for operating.
 - **The formation check:** It also completes the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) at the same moment.
-- **Where it is lodged:** It lodges the System Charter or Institutional Charter, with its Charter Role Map and formation check statement, with the Institutional registrar, or with the local registrar where its activity and the sentients it affects are local (**CF-16.415 §7** (*Institutional and Local Registrars*)):
+- **Where it is lodged:** It lodges the System Charter or Institutional Charter, with its Charter Role Map and formation check statement, with the Institutional registrar, or with the local registrar where its activity and the sentients it affects are local ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)):
   - **What the registrar does:** It checks that nothing required is missing and gives a dated receipt.
   - **What the registrar never does:** It never grants permission and never rules on class or content.
   - **A late or missing receipt:** It never stops the Chartered Party from operating.
@@ -656,8 +656,8 @@ Operator Standing Records are records about the Chartered Party, its chartered s
 
 Where the System Charter or Institutional Charter names no route (a gap under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records)), these defaults apply:
 
-- **Record-opening authority:** The Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*) is the default.
-- **Custodian:** The Backup Record Custodian under **CF-16.415 §11** (*Backup Record Custodian*) is the default. It also holds the Standing Record where the named custodian cannot act.
+- **Record-opening authority:** The Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority) is the default.
+- **Custodian:** The Backup Record Custodian under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian) is the default. It also holds the Standing Record where the named custodian cannot act.
 - **Who may be named, and the tests:** Who may be named to these seats, and the tests each holder must pass, are in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
 
 <a id="662-stakeholder-standing-records"></a>
@@ -667,7 +667,7 @@ Stakeholder Standing Records are records about the sentients and institutions th
 
 - **The Chartered Party's stake:** It may be the one making a claim or an accusation in these Standing Records.
 - **Its own offices:** They may hold a seat on a Standing Record only if the Chartered Party has no stake in that Standing Record. If it has a stake, the Standing Record goes to an office outside the Chartered Party's control, or to independent verification.
-- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)), or to a forum, as [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No Self-Custody*) provides.
+- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)), or to a forum, as [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No Self-Custody*) provides.
 - **Naming offices is optional:** The map may name offices for these Standing Records ahead of time, but it doesn't have to, and a map that names none is still valid.
 
 <a id="67-gaps-in-the-map-for-operator-standing-records"></a>
@@ -689,7 +689,7 @@ A map with gaps makes the System Charter or Institutional Charter invalid. The m
 
 Until the gap is resolved, no one may perform the function of the unfilled seat except by the route below. A Standing Record made any other way for the affected scope is not valid.
 
-- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) to verify and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)) to hold, or to a forum instead, so nobody's record waits on the Chartered Party's repair ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *No self-custody*).
+- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) to verify and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) to hold, or to a forum instead, so nobody's record waits on the Chartered Party's repair ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *No self-custody*).
 - **When custody goes back:** The Backup Record Authority and Backup Record Custodian keep handling the Standing Record until all three of these have happened. Then custody goes back to the named holders.
   - **All seats are filled:** Every seat the map requires has a named holder again.
   - **The holders pass the tests:** The Backup Record Authority or a forum confirms that each holder passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
@@ -701,7 +701,7 @@ Until the gap is resolved, no one may perform the function of the unfilled seat 
 If something nobody could have foreseen leaves one of those seats without a qualified holder, the Chartered Party gets the usual response window and resolution window ([§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
 - **Emergency substitution:** It is allowed only for a seat that is actually empty, and it is temporary.
-- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum confirms that it passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
+- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) or a forum confirms that it passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
 - **When the substitution lapses:** An emergency substitute is a stopgap. It ends when its check window ends, unless it has by then become a regular holder change under [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders).
   - **Who sets the window:** The System Charter or Institutional Charter sets the length of that window, but it can't be longer than the maximum for your Tier.
   - **The maximums:** 7 days for Tier A, 14 for Tier B, 30 for Tier C, and 60 for Tier L (the resolution windows in the [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing) table).
@@ -871,7 +871,7 @@ A holder may be identified by office and dated Role Map version where naming wou
 
 - **Verification:**
   - The standing facts are verified by the record-opening authority and the record custodian the Charter Role Map names ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
-  - The governing authority does not verify the authenticity of its own members, and a holder does not verify its own check: where the covered office is itself a seat in the map, the formation check is made by the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum.
+  - The governing authority does not verify the authenticity of its own members, and a holder does not verify its own check: where the covered office is itself a seat in the map, the formation check is made by the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) or a forum.
   - Where a Chartered Party is small and no independent seat is yet in place, the statement is a declaration with its evidence, and it is verified at the Chartered Party's first certification.
   - Being unverified for that interval is never a bar to forming or operating.
 - **False statement:**

@@ -191,7 +191,7 @@ A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability_
 
 - **Raising a challenge:**
   - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
-  - Where the record-opening authority was a Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
+  - Where the record-opening authority was a Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
   - A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
     - **Wrong or incomplete:**
       - wrong;

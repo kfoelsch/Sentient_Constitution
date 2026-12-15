@@ -1802,7 +1802,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) (*what a System Charter or Institutional Charter may point to, and the duty that each pointer resolve*);
   - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
-  - **CF-16.415 §7** (*Institutional and Local Registrars*) (*the completeness check that each pointer resolves*).
+  - [Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars) (*the completeness check that each pointer resolves*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
 - Read with:
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),

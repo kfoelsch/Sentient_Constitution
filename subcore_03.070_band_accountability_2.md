@@ -602,7 +602,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
   - [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); and
-  - **CF-16.415 §9** (*Backup Record Authority*).
+  - [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
@@ -626,7 +626,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - an office or role placed by a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map);
     - a forum acting as a record-opening authority;
     - a body that relies on the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it; or
-    - the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)), which is the default where a System Charter or Institutional Charter names none or has a gap.
+    - the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)), which is the default where a System Charter or Institutional Charter names none or has a gap.
   - **Out of scope:** The Record Custodian that enters and holds the official record. The Contest Seat that hears a challenge. A registrar that files and receipts. A body that only supplies inputs such as a recorder's statement, a log, or a photograph. A forum's merits decision. Any body that only requests the official record.
 <a id="record-opening-authority-a"></a>
 - **How to measure and assess**
@@ -700,7 +700,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); and
-  - **CF-16.415 §11** (*Backup Record Custodian*).
+  - [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Record Seat](subcore_03.070_band_accountability_2.md#record-seat),
@@ -719,7 +719,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: the Record Custodian is the body that enters, keeps, and amends a Standing Record after an authority has authorized it. It keeps what was verified. It does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
 
 - **What it is**
-  - **In scope:** The body that holds the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) for a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)).
+  - **In scope:** The body that holds the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) for a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
   - **Out of scope:** The [Record-Opening Authority](subcore_03.070_band_accountability_2.md#record-opening-authority) that verifies and authorizes. The Contest Seat. A registrar that files and receipts. Incidental storage or a copy held without authority over the official record.
 <a id="record-custodian-a"></a>
 - **How to measure and assess**

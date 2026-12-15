@@ -103,20 +103,20 @@
       "snippet": "Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Sh"
     },
     {
-      "key": "core_05.000_charters.md::69e322695477",
-      "snippet": "- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*"
+      "key": "core_05.000_charters.md::6720a2baddec",
+      "snippet": "- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standi"
     },
     {
-      "key": "core_05.000_charters.md::c0a619dda45f",
-      "snippet": "- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) to verify and the B"
+      "key": "core_05.000_charters.md::77c299b294b5",
+      "snippet": "- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority]"
+    },
+    {
+      "key": "core_05.000_charters.md::8394cb520456",
+      "snippet": "- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority ([Sub"
     },
     {
       "key": "core_05.000_charters.md::e73ccaf1bebb",
       "snippet": "**Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-"
-    },
-    {
-      "key": "core_05.000_charters.md::f6533f0d74ff",
-      "snippet": "- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF"
     },
     {
       "key": "core_07.000_independent_bodies.md::f019889d2f14",
@@ -275,12 +275,12 @@
       "snippet": "- **Official statistics:** the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), w"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::5646e73721ad",
-      "snippet": "- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1](subcore_07.020_public_policy_office.md#41-the-mate"
+      "key": "core_22.000_amendment_ratification.md::2c1e2ed3de11",
+      "snippet": "It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](subcore_03.075_band_continuity_3.md#chart"
     },
     {
-      "key": "core_22.000_amendment_ratification.md::bd604ef686bb",
-      "snippet": "It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](subcore_03.075_band_continuity_3.md#chart"
+      "key": "core_22.000_amendment_ratification.md::5646e73721ad",
+      "snippet": "- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1](subcore_07.020_public_policy_office.md#41-the-mate"
     },
     {
       "key": "core_23.000_expansion_supremacy.md::47206d4831be",
@@ -323,56 +323,16 @@
       "snippet": "Those subjects are governed by **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **CF-16.445** (*Forum performance, backlog"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::008cdd7dea6e",
-      "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::0d4e1e8bb8f2",
-      "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](../core_05.000_charters.md#35-when-a-"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::1b7ecb8e3e77",
-      "snippet": "**What the Integrity registrar receives:** Results of a financial audit or a resource audit that the review cadence in [Chapter Seventeen §5 Timely Resolution, "
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::1d447e81c077",
-      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars (**CF-16.415 §7** (*Institutional and Local Registrars*), **CF"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::2421fe6b94ce",
-      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars (**CF-16.415 §7** (*Institutional and Local Registrars*), **CF"
-    },
-    {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::248e845973f0",
       "snippet": "Each forum family must have an intake triage body — its first-touch desk — under [Chapter Sixteen §4](../core_16.000_forum.md#4-default-venue-and-primary-stakes"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::2bb428fcbb05",
-      "snippet": "This subsection implements, and must not narrow, [Chapter Seventeen §3.5 Integrity Forums](../core_17.000_forum_families_escalation_timeliness_support.md#35-int"
     },
     {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::3374c55ab6f6",
       "snippet": "Intake under **CF-16.415 §3** (*Published Intake Classes*) and **CF-16.415 §4** (*Intake Triage Body*) must not refuse an Environment-forum filing solely becaus"
     },
     {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::71048ab91aa7",
-      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::8a1a55caf39b",
-      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::8a1a55caf39b#2",
-      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::a53eee89873a",
-      "snippet": "- It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup Record Custodian under **CF-16.415 §11** (*Backup Record Cu"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::afa4207f146d",
-      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)) and the registrars (**CF-16.415 §7** (*Institutional and Local Registrars*), *"
+      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::4163e03e0e6c",
+      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars ([Subcore 10-B §9.1 Institutional and Local Registrars](../sub"
     },
     {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::dfb17560ed6d",
@@ -679,10 +639,6 @@
       "snippet": "Apply **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) **Property-custody and incentive-separation control chain** for the shared f"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::270db67fc495",
-      "snippet": "- After an unforeseeable loss of the last qualified substitute, the Chartered Party has the usual response window and resolution window, and until then its own "
-    },
-    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::5b7de1972c22",
       "snippet": "**Alignment and contest hooks** — how a mismatch between the System Charter or Institutional Charter and behavior, overdue review, or operation outside chartere"
     },
@@ -705,6 +661,10 @@
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::c8e7bf151315",
       "snippet": "Seat types, their boundaries, and the wrong-seat rule are fixed in [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore"
+    },
+    {
+      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::d2c08284e8c4",
+      "snippet": "- After an unforeseeable loss of the last qualified substitute, the Chartered Party has the usual response window and resolution window, and until then its own "
     },
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::e5d25293efd8",
@@ -1995,12 +1955,36 @@
       "snippet": "- a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluatio"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::4133072794e8",
+      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)) and the registrars ([§9.1 Institutional and Local Registrars](#91-institutiona"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::416e7bf1a42f",
+      "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-16.415 §6** (*Capacity-Failure Routing*), the Standing "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::499ad04b82bf",
+      "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-sys"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::4c38281e3200",
+      "snippet": "- It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup Record Custodian under [§9.4 Backup Record Custodian](#94-b"
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::5b4213231909",
       "snippet": "- **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Wi"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::6465e948ca9f",
+      "snippet": "**What the Integrity registrar receives:** Results of a financial audit or a resource audit that the review cadence in [Chapter Seventeen §5 Timely Resolution, "
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::784fbd2f64b6",
       "snippet": "Forum families under [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::7a84e4217db2",
+      "snippet": "This subsection implements, and must not narrow, [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integr"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::8743d7eb6e47",
@@ -2015,12 +1999,28 @@
       "snippet": "- Forum outputs must **not** substitute dispute narratives, routing convenience, or panel preference for demonstrable verified inputs ([§4.5 Verified-Input Gate"
     },
     {
+      "key": "subcore_10.020_standing_assessment.md::8fdf6a3045d7",
+      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::8fdf6a3045d7#2",
+      "snippet": "- **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess"
+    },
+    {
       "key": "subcore_10.020_standing_assessment.md::bd92355df49c",
       "snippet": "- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Ch"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::cae741632008",
       "snippet": "Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Art"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::eacd5b84bde6",
+      "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::f1f7902dfe95",
+      "snippet": "It stays outside the intake triage body (**CF-16.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-a"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::6fd8023e12a2",
