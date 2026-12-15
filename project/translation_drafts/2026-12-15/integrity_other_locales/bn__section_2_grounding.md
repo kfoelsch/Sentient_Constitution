@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*সংজ্ঞা প্রকাশ্যে না ভেঙেও প্রয়োগের সময় তার পরিসর সংকুচিত করে বা ক্ষতিকে গণনার অযোগ্য ছোট ভাগে ভেঙে তা এড়ানো যায়। এই অংশ সেই পথগুলো বন্ধ করে।*
+
 **Grounded in**
 
 - Preamble

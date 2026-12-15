@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*ஒரு வரையறையை வெளிப்படையாக மீறாமலே, பயன்படுத்தும்போது அதன் வரம்பைக் குறைத்தோ, தீங்கை கணக்கில் வராத சிறு பகுதிகளாகப் பிரித்தோ தவிர்க்கலாம். இந்தப் பகுதி அந்த வழிகளை மூடுகிறது.*
+
 **Grounded in**
 
 - Preamble

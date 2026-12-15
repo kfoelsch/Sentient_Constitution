@@ -99,19 +99,19 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 #### §4 定義の追跡可能性要件
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream:
-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](#3-exclusive-enforcement-and-burden-allocation);
+- 上流:
+  - [Subcore 3-C §3 — 排他的執行と立証責任の配分](#3-exclusive-enforcement-and-burden-allocation);
   - Subcore 3-A:
     - [Subcore 3-A §3 定義の構成要素と共同充足](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
     - [Subcore 3-A §4 定義の完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
   - Subcore 3-B:
     - [Subcore 3-B 第3節 定義の完全性と回避防止制約](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-B 第4節 観測可能なシステム行動による不遵守](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B) — substantive definition and non-compliance rules; **§4** states the trace-map requirement only and does not restate those rules.
-- Downstream:
-  - [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement)
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+- 下流:
+  - [Subcore 3-C §5 — トレース可能性の可観測性要件](#5-observability-of-traceability-requirement)
+  - [Subcore 3-C §6 — セキュリティ制約下の可観測性および検証の規則](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C 第7節 遵守証拠基準](#7-compliance-evidence-standard)
 
 </details>
@@ -145,11 +145,11 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- 上流: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- 上流: [Subcore 3-C §4 — 定義の追跡可能性要件](#4-definition-traceability-requirement).
 - 下流:
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C §6 — セキュリティ制約下の可観測性および検証の規則](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C 第7節 遵守証拠基準](#7-compliance-evidence-standard)
 - 併読:
   - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
@@ -157,7 +157,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *平易に言えば、§4は追跡マップを求めます。本節は、権限のある当事者または影響を受ける当事者が理論上だけでなく実際にマップを確認できるよう、システムに十分な開示を求めます。出発点はシステム憲章または機関憲章の主張ですが、狭い憲章によって確認可能であるべき範囲は縮まりません。不透明な構造、外部依存、ブラックボックスは免除されません。*
 
@@ -170,32 +170,36 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - **文案による縮小の禁止:** 憲章の範囲を狭く書いても観測すべき範囲は狭まらない。観測可能性はシステムの実際の行為とそれに依存するものに従う（[第5章§9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)）。
 
 **システムは次を行わなければならない。**
-- 適切な権限を持つ当事者または影響を受ける当事者が第4節を完全に満たせるよう、構成要素、データ、相互作用について十分な観測可能性、計測設備、アクセスを、釣り合いの取れた方法、資源、条件で提供する。
-- 不適合の検出、異議申立て、対応が可能な期間内にアクセスを提供する。
-- 分断、集約、雑音で隠さず、検証に使える完全な情報を構成する。
-- 評価条件下で実質的に関連するO/M/A/Cのいずれかを観測、測定、検証できない場合は不適合と扱う。
-- 設計、不透明な構造、外部依存、第三者部品による限界を設計上の欠陥と扱い、変更、制約、除外で対処する。要件の免除にはしない。
-- 完全な追跡ができない場合、影響を受ける定義部分と依存する適合性主張を不適合と扱う。
+- マップを確認できる十分なアクセスを提供する
+  - 適切な権限を持つ当事者または影響を受ける当事者が第4節を完全に満たせるよう、構成要素、データ、相互作用について十分な観測可能性、計測設備、アクセスを、釣り合いの取れた方法、資源、条件で提供する。
+  - 不適合の検出、異議申立て、対応が可能な期間内にアクセスを提供する。
+  - 分断、集約、雑音で隠さず、検証に使える完全な情報を構成する。
+- アクセスの不足を失敗として扱う
+  - 評価条件下で実質的に関連するO/M/A/Cのいずれかを観測、測定、検証できない場合は不適合と扱う。
+  - 設計、不透明な構造、外部依存、第三者部品による限界を設計上の欠陥と扱い、変更、制約、除外で対処する。要件の免除にはしない。
+  - 完全な追跡ができない場合、影響を受ける定義部分と依存する適合性主張を不適合と扱う。
 
 **システムは次をしてはならない。**
-- 合理的に予見可能な条件でこの要件の充足を妨げる構成要素や依存関係に頼る。
-- 費用、複雑さ、遅延、アクセス制限、情報条件によって独立検証を実質的に損なう。
-- 合理的に予見可能な条件で実際の検証ができないのに理論上の検証可能性に頼る。技術的には可能でも実際にはできない場合、その適合性主張は不適合である。
-- 必要最小限を超えて、適合性を主張するシステムまたは主体への依存を要求する。
+- 検証の障害を設けたり正当化したりする
+  - 合理的に予見可能な条件でこの要件の充足を妨げる構成要素や依存関係に頼る。
+- 独立した検証を実務上困難にする
+  - 費用、複雑さ、遅延、アクセス制限、情報条件によって独立検証を実質的に損なう。
+  - 合理的に予見可能な条件で実際の検証ができないのに理論上の検証可能性に頼る。技術的には可能でも実際にはできない場合、その適合性主張は不適合である。
+  - 必要最小限を超えて、適合性を主張するシステムまたは主体への依存を要求する。
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 セキュリティ制約下の可観測性および検証の規則
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- Downstream: [Subcore 3-C 第7節 遵守証拠基準](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) and [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- 上流: [Subcore 3-C §5 — トレース可能性の可観測性要件](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
+- 下流: [Subcore 3-C 第7節 遵守証拠基準](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
+- 併せて読む: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) and [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *平易に言えば：セキュリティは、開示や監査をどのように、いつ、誰に行うかを制限し得る。しかし、追跡し、検証し、独立した確認を可能にする義務をなくすことはできない。*
 
@@ -229,7 +233,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流:
   - [第三章](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -243,7 +247,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - 下流: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - 併読:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — 定義の追跡可能性要件](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

@@ -99,19 +99,19 @@ Tiga aturan berlaku:
 #### §4 Persyaratan Ketertelusuran Definisi
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Upstream:
-  - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](#3-exclusive-enforcement-and-burden-allocation);
+- Hulu:
+  - [Subcore 3-C §3 — Penegakan Eksklusif dan Alokasi Beban Pembuktian](#3-exclusive-enforcement-and-burden-allocation);
   - Subcore 3-A:
     - [Subcore 3-A, §3 — Komponen Definisi dan Pemenuhan Bersama](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3);
     - [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4);
   - Subcore 3-B:
     - [Subcore 3-B, bagian 3 — Integritas Definisi dan Batasan Antipengelakan](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subcore 3-B, bagian 4 — Ketidakpatuhan dari Perilaku Sistem yang Teramati](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B) — substantive definition and non-compliance rules; **§4** states the trace-map requirement only and does not restate those rules.
-- Downstream:
-  - [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement)
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+- Hilir:
+  - [Subcore 3-C §5 — Persyaratan Keteramatan Ketertelusuran](#5-observability-of-traceability-requirement)
+  - [Subcore 3-C §6 — Aturan Observabilitas dan Verifikasi dengan Batasan Keamanan](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard)
 
 </details>
@@ -145,11 +145,11 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- Hulu: [Subcore 3-C §4 — Persyaratan Ketertelusuran Definisi](#4-definition-traceability-requirement).
 - Hilir:
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C §6 — Aturan Observabilitas dan Verifikasi dengan Batasan Keamanan](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard)
 - Baca bersama:
   - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
@@ -157,7 +157,7 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 
 </details>
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keterdugaan](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *Dalam bahasa sederhana: §4 mewajibkan peta ketertelusuran. Bagian ini mewajibkan sistem membuka diri secukupnya agar pihak berwenang atau terdampak dapat memeriksanya dalam praktik, bukan hanya dalam teori. Titik awalnya adalah klaim Piagam Sistem atau Piagam Institusi, tetapi piagam yang sempit tidak mengurangi hal yang harus dapat diperiksa. Arsitektur opak, dependensi eksternal, dan komponen kotak hitam tidak dikecualikan.*
 
@@ -170,32 +170,36 @@ Kegagalan memanggil atau menerapkan dengan benar definisi Bab Tiga yang diwajibk
 - **Perumusan tidak mempersempit:** cakupan piagam yang lebih sempit tidak mempersempit apa yang harus dapat diamati, karena keteramatan mengikuti tindakan nyata sistem dan apa yang bergantung padanya ([Bab Lima §9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **Sistem wajib:**
-- menyediakan keteramatan, instrumentasi, dan akses yang cukup ke komponen, data, dan interaksi agar bagian 4 terpenuhi sepenuhnya oleh pihak yang berwenang atau terdampak, dengan metode, sumber daya, dan kondisi akses yang proporsional;
-- menyediakan akses tepat waktu agar ketidakpatuhan dapat dideteksi, ditentang, dan ditanggapi;
-- menyusun informasi agar lengkap dan dapat digunakan untuk verifikasi tanpa tersamarkan oleh fragmentasi, agregasi, atau gangguan;
-- memperlakukan kegagalan mengamati, mengukur, atau memverifikasi bagian O/M/A/C yang relevan secara material sebagai ketidakpatuhan;
-- memperlakukan keterbatasan desain, arsitektur yang tidak transparan, ketergantungan eksternal, atau komponen pihak ketiga sebagai kegagalan desain yang harus diperbaiki melalui perubahan, pembatasan, atau pengecualian, tanpa pengecualian kewajiban;
-- memperlakukan bagian definisi yang terdampak dan klaim kepatuhan yang bergantung padanya sebagai tidak patuh jika penelusuran penuh tidak dapat dilakukan.
+- Berikan akses yang cukup untuk memeriksa peta
+  - menyediakan keteramatan, instrumentasi, dan akses yang cukup ke komponen, data, dan interaksi agar bagian 4 terpenuhi sepenuhnya oleh pihak yang berwenang atau terdampak, dengan metode, sumber daya, dan kondisi akses yang proporsional;
+  - menyediakan akses tepat waktu agar ketidakpatuhan dapat dideteksi, ditentang, dan ditanggapi;
+  - menyusun informasi agar lengkap dan dapat digunakan untuk verifikasi tanpa tersamarkan oleh fragmentasi, agregasi, atau gangguan;
+- Perlakukan celah akses sebagai kegagalan
+  - memperlakukan kegagalan mengamati, mengukur, atau memverifikasi bagian O/M/A/C yang relevan secara material sebagai ketidakpatuhan;
+  - memperlakukan keterbatasan desain, arsitektur yang tidak transparan, ketergantungan eksternal, atau komponen pihak ketiga sebagai kegagalan desain yang harus diperbaiki melalui perubahan, pembatasan, atau pengecualian, tanpa pengecualian kewajiban;
+  - memperlakukan bagian definisi yang terdampak dan klaim kepatuhan yang bergantung padanya sebagai tidak patuh jika penelusuran penuh tidak dapat dilakukan.
 
 **Sistem dilarang:**
-- mengandalkan komponen atau ketergantungan yang menghalangi pemenuhan persyaratan ini dalam kondisi yang dapat diperkirakan secara wajar;
-- membebankan biaya, kerumitan, penundaan, pembatasan akses, atau kondisi informasi yang secara material mengganggu verifikasi independen;
-- mengandalkan keterverifikasian teoretis ketika verifikasi praktis tidak dapat dilakukan dalam kondisi yang dapat diperkirakan secara wajar; klaim kepatuhan tidak patuh jika verifikasi secara teknis mungkin tetapi secara praktis tidak dapat dilakukan;
-- mewajibkan ketergantungan pada sistem atau pihak yang mengklaim kepatuhan melebihi yang benar-benar diperlukan.
+- Bangun atau benarkan hambatan pemeriksaan
+  - mengandalkan komponen atau ketergantungan yang menghalangi pemenuhan persyaratan ini dalam kondisi yang dapat diperkirakan secara wajar;
+- Persulit pemeriksaan independen dalam praktik
+  - membebankan biaya, kerumitan, penundaan, pembatasan akses, atau kondisi informasi yang secara material mengganggu verifikasi independen;
+  - mengandalkan keterverifikasian teoretis ketika verifikasi praktis tidak dapat dilakukan dalam kondisi yang dapat diperkirakan secara wajar; klaim kepatuhan tidak patuh jika verifikasi secara teknis mungkin tetapi secara praktis tidak dapat dilakukan;
+  - mewajibkan ketergantungan pada sistem atau pihak yang mengklaim kepatuhan melebihi yang benar-benar diperlukan.
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 Aturan Observabilitas dan Verifikasi dengan Batasan Keamanan
 
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Upstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
-- Downstream: [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) and [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- Hulu: [Subcore 3-C §5 — Persyaratan Keteramatan Ketertelusuran](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](../../../../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
+- Hilir: [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) — information-type handling.
+- Baca bersama: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Subcore 3-N — Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) (S3-N) and [Subcore 3-L — Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) (S3-L2) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keterdugaan](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *Dalam bahasa sederhana: keamanan dapat membatasi bagaimana, kapan, dan kepada siapa pengungkapan atau audit dilakukan — tetapi tidak menghapus kewajiban untuk menelusuri, memverifikasi, dan memungkinkan pemeriksaan independen.*
 
@@ -232,7 +236,7 @@ Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan 
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu:
   - [Bab Tiga](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -246,7 +250,7 @@ Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan 
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - Hilir: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Baca bersama:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — Persyaratan Ketertelusuran Definisi](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

@@ -82,7 +82,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - 上流：原則：[Subcore 3-A §3 — 定義の構成要素と同時充足](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)（S3-A §3）；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）。
 - 下流：
-  - [Subcore 3-B §4 — 観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior)；
+  - [観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior)；
   - [Subcore 3-C §4 — 定義の追跡可能性要件](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)（S3-C）；
   - [Subcore 3-C §7 — 遵守証拠の基準](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)（S3-C）；
   - [Subcore 10-B — スタンディング記録](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）。
@@ -138,7 +138,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：原則：[Subcore 3-B §3 — 定義完全性と回避防止の制約](#3-definition-integrity-and-anti-evasion-constraints)；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）；[Subcore 3-A §4.2 構造的または適用上の弱化による不遵守](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition)（S3-A §4.2）。
+- 上流：原則：[定義の完全性と回避防止の制約](#3-definition-integrity-and-anti-evasion-constraints)；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）；[Subcore 3-A §4.2 構造的または適用上の弱化による不遵守](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition)（S3-A §4.2）。
 - 下流：類型カタログ：
   - [§4.1](#41-common-evasion-patterns)から
   - [§4.5](#45-uncertainty-integrity-and-non-exploitation-constraint)まで；
@@ -289,9 +289,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

@@ -174,5 +174,25 @@ drafting at 65%. These are historical source comparisons, not measured usage.
 
 All drafts remain unreviewed. No published translations changed.
 
+## Detail passes, 2026-12-15
+
+The five sources were reassessed at their existing pins. The historical
+changed-line estimates remain 17% for Definitions Home, 33% for structure, 48%
+for integrity, 42% for burden traceability and 65% for standing measurement.
+Selective reuse remains preferred for the first four. Standing measurement
+continues to favor fresh drafting. These are estimates, not observed usage.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | [Group B](2026-12-15/structure_integration/README.md) and [other locales](2026-12-15/structure_other_locales/README.md) have provisional Trace and navigation text. | Review external labels, placeholders and terminology. |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) and [other locales](2026-12-15/integrity_other_locales/README.md) have additional plain introductions, nested rules and Trace labels. | Reconcile remaining English Trace prose, linked titles and excerpt assembly. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) and [other locales](2026-12-15/burden_other_locales/README.md) have §5 and §7 conditions and source-linked Trace references. | Review remaining annotations, external titles and assembly. |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) and [other locales](2026-12-15/home_other_locales/README.md) have five transition labels and §7.2 Anti-bypass drafts. | Localize remaining directory and example fields, and review semantic links. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) and [other locales](2026-12-15/standing_other_locales/README.md) have §8 table and chart drafts and §11 owner/effect cells. | Review diagram rendering, source-structure assembly and terminology. |
+
+All candidates remain unreviewed. English routing supplements provide targets
+for unresolved labels and do not certify translations. Independent fluent and
+semantic review is still required before any authorized synchronization.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

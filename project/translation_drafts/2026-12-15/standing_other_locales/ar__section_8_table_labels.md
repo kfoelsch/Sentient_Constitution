@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | معايرة عمر بشري 80 عاماً — منفعة مضافة / خسارة مفروضة | محور المساهمة | محور الانتهاك |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **مساهمة أساسية طفيفة** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **أثر دستوري طفيف** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **مساهمة أساسية صغيرة** — reliable, bounded performance above the minimum floor within this impact level. | **أثر دستوري صغير** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **مساهمة إيجابية جوهرية** — demonstrable benefit beyond baseline at this impact level. | **أثر دستوري جوهري** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **مساهمة إيجابية كبيرة** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **أثر دستوري كبير** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **مساهمة رعاية إيجابية جسيمة** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **أثر دستوري جسيم** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **مساهمة رعاية إيجابية كبرى** — major verified benefit approaching one LEQU. | **أثر دستوري كبير جداً** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **بطل معترف به** — at least one LEQU of verified, constitutionally aligned benefit. | **أثر دستوري شديد** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **بطل متميز** — verified benefit materially exceeding `s` = 7. | **أثر دستوري بالغ** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **بطل نموذجي** — verified benefit materially exceeding `s` = 8. | **أثر دستوري كارثي** — verified loss materially exceeding `s` = 8. |
+| 1 | أقل من نحو **9 أيام** | **مساهمة أساسية طفيفة** — استيفاء متحقق منه للحد الدستوري في النطاق المقيم، وأي تحسين قابل للقياس دون s = 2. | **أثر دستوري طفيف** — خسارة أو إعاقة تشغيلية متحققة دون s = 2، تشمل عيباً شكلياً دون ضرر جوهري مثبت. |
+| 2 | نحو **9–47 أيام** | **مساهمة أساسية صغيرة** — أداء موثوق ومحدود فوق الحد الأدنى في هذا المستوى. | **أثر دستوري صغير** — خسارة محدودة متحققة في هذا المستوى. |
+| 3 | نحو **47 أيام–8 أشهر** | **مساهمة إيجابية جوهرية** — منفعة قابلة للإثبات فوق الأساس في هذا المستوى. | **أثر دستوري جوهري** — خسارة جوهرية متحققة في هذا المستوى. |
+| 4 | نحو **8 أشهر–3.2 سنوات** | **مساهمة إيجابية كبيرة** — منفعة متحققة أعمق أو دائمة أو متكررة أو تستجيب للهشاشة أو أوسع. | **أثر دستوري كبير** — خسارة دستورية كبيرة متحققة. |
+| 5 | نحو **3.2–16 سنوات** | **مساهمة رعاية إيجابية جسيمة** — رعاية دائمة أو تنسيق أو صيانة أو إصلاح أو منفعة مستدامة مماثلة. | **أثر دستوري جسيم** — خسارة دستورية جسيمة متحققة. |
+| 6 | نحو **16–80 سنوات** | **مساهمة رعاية إيجابية كبرى** — منفعة كبيرة متحققة تقترب من LEQU واحد. | **أثر دستوري كبير جداً** — خسارة كبيرة متحققة تقترب من LEQU واحد. |
+| 7 | نحو **1–5 أعمار** (**80–400 سنوات**) | **بطل معترف به** — وحدة LEQU واحدة على الأقل من منفعة متحققة متسقة دستورياً. | **أثر دستوري شديد** — وحدة LEQU واحدة على الأقل من خسارة دستورية متحققة. |
+| 8 | نحو **5–25 أعمار** (**400–2,000 سنوات**) | **بطل متميز** — منفعة متحققة تتجاوز s = 7 مادياً. | **أثر دستوري بالغ** — خسارة متحققة تتجاوز s = 7 مادياً. |
+| 9 | على الأقل **25 أعمار** (**2,000+ سنوات**) | **بطل نموذجي** — منفعة متحققة تتجاوز s = 8 مادياً. | **أثر دستوري كارثي** — خسارة متحققة تتجاوز s = 8 مادياً. |

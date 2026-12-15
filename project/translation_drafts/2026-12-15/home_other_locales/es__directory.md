@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [Estrictez abstracta](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [Accesibilidad](../../../../subcore_03.090_band_participation.md#accessibility)
 - [Rendición de cuentas](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Adjudicación y resolución de disputas](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [Transición de adopción](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [Puerta de transición de adopción](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [Criterios de la puerta de transición de adopción](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Registro de transición de adopción](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Condiciones adversarias, escaladas y explotadas](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Crueldad animal](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Vida animal](../../../../subcore_03.090_band_participation_2.md#animal-life)

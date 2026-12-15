@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*Bir tanım açıkça çiğnenmeden, uygulanırken daraltılarak ya da zarar sayılamayacak kadar küçük parçalara bölünerek aşılabilir. Bu bölüm bu yolları kapatır.*
+
 **Grounded in**
 
 - Preamble

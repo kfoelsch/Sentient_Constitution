@@ -13,3 +13,11 @@
 <!-- §7.2 canonical home and owner floor -->
 
 本集群的规范归属是参与子核心3-O。第二十章§6.3规定复合要求的治理底线。 [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+
+<!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
+
+**防止规避。各部分包括审议、代表、权重、记录和权利冲突。其他部分未达标时仅检查一项属于不合规。以下任何一项单独存在均不构成合规**
+
+- 缺乏实质性利益相关方代表的已公布流程。
+- 无法质疑或重新验证的权重模型。
+- 缺少所需权利冲突记录却对权利产生影响的有约束力结果。

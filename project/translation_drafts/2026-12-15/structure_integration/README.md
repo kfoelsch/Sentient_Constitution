@@ -34,3 +34,10 @@ to the repository root, including fragment identifiers. This is a routing
 reference only. It does not supply translated prose or establish that a localized
 widget has been integrated. Run `python3 build_trace_routes.py --check` from
 this directory to verify the source hash and file targets.
+
+## Trace detail pass
+
+The six drafts now localize clear Trace link titles, direction labels and
+annotations. Aim labels follow the corresponding published preamble wording
+provisionally. All target paths and fragments are preserved. Terminology,
+annotations and linked-title fidelity still need independent review.

@@ -313,11 +313,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Bab Dua Puluh §6.3 Persyaratan Penyelesaian Keputusan bagi Pilihan Pemangku Kepentingan yang Mengikat](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**Pencegahan pengelakan. Bagiannya meliputi deliberasi, perwakilan, pembobotan, catatan, dan benturan hak. Memeriksa satu bagian ketika bagian lain gagal merupakan ketidakpatuhan. Tidak satu pun contoh berikut cukup untuk menunjukkan kepatuhan**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- urutan yang diterbitkan tanpa perwakilan pemangku kepentingan yang bermakna.
+- model pembobotan yang tidak dapat digugat atau divalidasi ulang.
+- hasil mengikat yang memengaruhi hak tanpa catatan benturan hak yang diwajibkan.
 
 Lihat **Prinsip Antisegmentasi**.
 

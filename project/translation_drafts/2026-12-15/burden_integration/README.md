@@ -87,3 +87,15 @@ on narrowing by drafting, and the absence of an exemption for opacity,
 external dependencies or black boxes. The Korean §7 failure condition
 now distinguishes the system from a required definition or its parts.
 These drafts remain unreviewed, and Trace annotations need localization.
+
+## Charter, evidence and navigation detail
+
+The six assemblies now group §5 access and failure conditions under the
+source's four headings. Trace headings, direction labels, selected internal
+section titles, Foreseeability and previous/next labels have provisional
+localized wording. External titles and longer Trace annotations remain partly
+English. The [English Trace reference](trace_routes_english.json) preserves
+the four current source widgets and root-relative targets for all 19 locales.
+Run `python3 build_trace_routes.py --check` here to verify the source hash and
+file targets. The reference supplies no translated prose. All drafts remain
+unreviewed.

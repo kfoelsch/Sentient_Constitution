@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*On peut contourner une définition sans la enfreindre ouvertement, en la rétrécissant lors de son application ou en divisant un préjudice en morceaux trop petits pour compter. Cette section ferme ces voies.*
+
 **Grounded in**
 
 - Preamble

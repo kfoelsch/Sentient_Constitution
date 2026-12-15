@@ -83,7 +83,7 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 - Origem: Princípios: [Subcore 3-A, §3 — Componentes da definição e satisfação conjunta](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Destino:
-  - [Subcore 3-B, seção 4 — Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior);
+  - [Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, seção 4 — Exigência de rastreabilidade da definição](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, seção 7 — Padrão de evidência de conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Registros de standing](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -100,7 +100,7 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 [Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints)
 
-[Perfis de achado de não conformidade](#5-non-compliance-findings-violation-findings-and-standing)
+[Constatações de desconformidade, de violação e posição](#5-non-compliance-findings-violation-findings-and-standing)
 
 [Restrições operacionais](#54-operational-constraints)
 
@@ -139,11 +139,11 @@ Esta seção não define padrões de avaliação, suficiência de evidências ou
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Origem: Princípios: [Subcore 3-B, seção 3 — Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Não conformidade por enfraquecimento estrutural ou aplicado](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Origem: Princípios: [Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Não conformidade por enfraquecimento estrutural ou aplicado](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Destino: catálogos de tipos nas seções
   - [4.1](#41-common-evasion-patterns) até
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
-  - [5. Perfis de achado de não conformidade](#5-non-compliance-findings-violation-findings-and-standing);
+  - [Constatações de desconformidade, de violação e posição](#5-non-compliance-findings-violation-findings-and-standing);
   - [Subcore 3-C, seção 7 — Padrão de evidência de conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 3-C, seção 5 — Observabilidade da exigência de rastreabilidade](../../../../subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement) (S3-C);
   - [Subcore 8-D §4](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*ponteiro para reabertura da certificação de alinhamento do sistema e antievasão*);
@@ -293,9 +293,9 @@ Quando a incerteza impede a demonstração definitiva de conformidade de compone
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

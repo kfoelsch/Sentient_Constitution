@@ -153,29 +153,33 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - **Сужение формулировкой недопустимо:** более узкая сфера устава не сужает требуемую наблюдаемость, поскольку она следует за реальными действиями системы и тем, что от нее зависит ([глава Пять §9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **Системы обязаны:**
-- обеспечивать достаточную наблюдаемость, средства измерения и доступ к компонентам, данным и взаимодействиям для полного выполнения раздела 4 уполномоченными или затронутыми сторонами с соразмерными методами, ресурсами и условиями доступа;
-- предоставлять доступ в сроки, позволяющие выявить несоответствие, оспорить его и отреагировать;
-- организовывать информацию полно и пригодно для проверки, без сокрытия фрагментацией, агрегированием или шумом;
-- считать невозможность наблюдать, измерить или проверить любую существенно значимую часть O/M/A/C в условиях оценки несоответствием;
-- считать ограничения конструкции, непрозрачной архитектуры, внешних зависимостей или сторонних компонентов дефектами проектирования, устраняемыми изменением, ограничением или исключением, без освобождения от требования;
-- считать затронутые части определения и зависимые заявления о соответствии несоответствующими требованиям, если полная прослеживаемость невозможна.
+- Обеспечить достаточный доступ для проверки карты
+  - обеспечивать достаточную наблюдаемость, средства измерения и доступ к компонентам, данным и взаимодействиям для полного выполнения раздела 4 уполномоченными или затронутыми сторонами с соразмерными методами, ресурсами и условиями доступа;
+  - предоставлять доступ в сроки, позволяющие выявить несоответствие, оспорить его и отреагировать;
+  - организовывать информацию полно и пригодно для проверки, без сокрытия фрагментацией, агрегированием или шумом;
+- Считать пробелы доступа отказами
+  - считать невозможность наблюдать, измерить или проверить любую существенно значимую часть O/M/A/C в условиях оценки несоответствием;
+  - считать ограничения конструкции, непрозрачной архитектуры, внешних зависимостей или сторонних компонентов дефектами проектирования, устраняемыми изменением, ограничением или исключением, без освобождения от требования;
+  - считать затронутые части определения и зависимые заявления о соответствии несоответствующими требованиям, если полная прослеживаемость невозможна.
 
 **Системам запрещено:**
-- полагаться на компоненты или зависимости, мешающие выполнить это требование в разумно предвидимых условиях;
-- создавать затраты, сложность, задержки, ограничения доступа или информационные условия, существенно мешающие независимой проверке;
-- полагаться на теоретическую проверяемость, если практическая проверка в разумно предвидимых условиях недостижима; техническая возможность без практической осуществимости означает несоответствие заявлений;
-- требовать зависимости от системы или лица, заявляющего о соответствии, сверх строго необходимого.
+- Создавать или оправдывать препятствия проверке
+  - полагаться на компоненты или зависимости, мешающие выполнить это требование в разумно предвидимых условиях;
+- Затруднять независимую проверку на практике
+  - создавать затраты, сложность, задержки, ограничения доступа или информационные условия, существенно мешающие независимой проверке;
+  - полагаться на теоретическую проверяемость, если практическая проверка в разумно предвидимых условиях недостижима; техническая возможность без практической осуществимости означает несоответствие заявлений;
+  - требовать зависимости от системы или лица, заявляющего о соответствии, сверх строго необходимого.
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 Правило наблюдаемости и верификации с учетом ограничений безопасности
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
-- Вышестоящие: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- Вышестоящие: [Subcore 3-C §4 — Требование прослеживаемости определений](#4-definition-traceability-requirement).
 - Нижестоящие:
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C §6 — Правило наблюдаемости и верификации с учетом ограничений безопасности](#6-security-constrained-observability-and-verification-rule)
   - [Подкорпус 3-C раздел 7 Стандарт доказательств соответствия](#7-compliance-evidence-standard)
 - Читайте вместе с:
   - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
@@ -224,7 +228,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
   - [Глава три](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -238,7 +242,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - Нижестоящие: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Читайте вместе с:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — Требование прослеживаемости определений](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

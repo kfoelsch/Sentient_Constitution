@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [الصرامة التجريدية](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [تيسير الوصول](../../../../subcore_03.090_band_participation.md#accessibility)
 - [المساءلة](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [البتّ وحل النزاعات](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [بوابة الانتقال للاعتماد](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [معايير بوابة الانتقال للاعتماد](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [انتقال الاعتماد](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [بوابة انتقال الاعتماد](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [معايير بوابة انتقال الاعتماد](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [سجل انتقال الاعتماد](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [الشروط الخصومية والمقاسة والمستغَلّة](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [القسوة على الحيوانات](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [حياة الحيوان](../../../../subcore_03.090_band_participation_2.md#animal-life)

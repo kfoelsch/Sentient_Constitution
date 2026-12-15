@@ -313,11 +313,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [第二十章 §6.3 拘束力のある利害関係者選択の決定解決要件](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**迂回防止。構成区分は審議、代表、重み付け、記録、権利衝突である。他の区分が要件を満たさないまま一つだけを確認することは不遵守となる。以下のいずれも単独では遵守に当たらない**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- 実質的な利害関係者の代表を欠く公表済みの手順。
+- 異議申立ても再検証もできない重み付けモデル。
+- 必要な権利衝突記録を欠く、権利に影響する拘束的な結果。
 
 **分割防止原則**を参照。
 

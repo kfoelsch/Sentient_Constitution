@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80 वर्षांचे मानवी आयुष्य अंशांकन — जोडलेला लाभ / लादलेली हानी | योगदान अक्ष | उल्लंघन अक्ष |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **किरकोळ आधारभूत योगदान** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **किरकोळ घटनात्मक परिणाम** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **लहान आधारभूत योगदान** — reliable, bounded performance above the minimum floor within this impact level. | **लहान घटनात्मक परिणाम** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **ठोस सकारात्मक योगदान** — demonstrable benefit beyond baseline at this impact level. | **ठोस घटनात्मक परिणाम** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **लक्षणीय सकारात्मक योगदान** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **लक्षणीय घटनात्मक परिणाम** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **गंभीर निगा-सकारात्मक योगदान** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **गंभीर घटनात्मक परिणाम** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **मोठे निगा-सकारात्मक योगदान** — major verified benefit approaching one LEQU. | **मोठा घटनात्मक परिणाम** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **मान्यताप्राप्त चॅम्पियन** — at least one LEQU of verified, constitutionally aligned benefit. | **अत्यंत गंभीर घटनात्मक परिणाम** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **विशिष्ट चॅम्पियन** — verified benefit materially exceeding `s` = 7. | **भीषण घटनात्मक परिणाम** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **आदर्श चॅम्पियन** — verified benefit materially exceeding `s` = 8. | **आपत्तीजनक घटनात्मक परिणाम** — verified loss materially exceeding `s` = 8. |
+| 1 | सुमारे यापेक्षा कमी **9 दिवस** | **किरकोळ आधारभूत योगदान** — मूल्यांकित व्याप्तीत घटनात्मक किमान हमीची सत्यापित पूर्तता, मोजता येणारी वाढ s = 2 खाली. | **किरकोळ घटनात्मक परिणाम** — s = 2 खाली सत्यापित हानी किंवा कार्यातील बाधा, सिद्ध ठोस हानी नसलेला औपचारिक दोषही. |
+| 2 | सुमारे **9–47 दिवस** | **लहान आधारभूत योगदान** — या परिणाम पातळीवर किमान हमीपेक्षा वर विश्वसनीय मर्यादित कामगिरी. | **लहान घटनात्मक परिणाम** — या पातळीवरील सत्यापित मर्यादित हानी. |
+| 3 | सुमारे **47 दिवस–8 महिने** | **ठोस सकारात्मक योगदान** — या पातळीवर आधारापलीकडील दाखवता येणारा लाभ. | **ठोस घटनात्मक परिणाम** — या पातळीवरील सत्यापित ठोस हानी. |
+| 4 | सुमारे **8 महिने–3.2 वर्षे** | **लक्षणीय सकारात्मक योगदान** — अधिक खोल, टिकाऊ, पुनरावर्ती, असुरक्षिततेला प्रतिसाद देणारा किंवा व्यापक सत्यापित लाभ. | **लक्षणीय घटनात्मक परिणाम** — सत्यापित लक्षणीय घटनात्मक हानी. |
+| 5 | सुमारे **3.2–16 वर्षे** | **गंभीर निगा-सकारात्मक योगदान** — टिकाऊ निगा, समन्वय, देखभाल, दुरुस्ती किंवा तुलनीय सातत्यपूर्ण लाभ. | **गंभीर घटनात्मक परिणाम** — सत्यापित गंभीर घटनात्मक हानी. |
+| 6 | सुमारे **16–80 वर्षे** | **मोठे निगा-सकारात्मक योगदान** — एका LEQU जवळचा मोठा सत्यापित लाभ. | **मोठा घटनात्मक परिणाम** — एका LEQU जवळची मोठी सत्यापित हानी. |
+| 7 | सुमारे **1–5 आयुष्ये** (**80–400 वर्षे**) | **मान्यताप्राप्त चॅम्पियन** — किमान एक LEQU सत्यापित घटनासुसंगत लाभ. | **अत्यंत गंभीर घटनात्मक परिणाम** — किमान एक LEQU सत्यापित घटनात्मक हानी. |
+| 8 | सुमारे **5–25 आयुष्ये** (**400–2,000 वर्षे**) | **विशिष्ट चॅम्पियन** — s = 7 पेक्षा लक्षणीय अधिक सत्यापित लाभ. | **भीषण घटनात्मक परिणाम** — s = 7 पेक्षा लक्षणीय अधिक सत्यापित हानी. |
+| 9 | किमान **25 आयुष्ये** (**2,000+ वर्षे**) | **आदर्श चॅम्पियन** — s = 8 पेक्षा लक्षणीय अधिक सत्यापित लाभ. | **आपत्तीजनक घटनात्मक परिणाम** — s = 8 पेक्षा लक्षणीय अधिक सत्यापित हानी. |

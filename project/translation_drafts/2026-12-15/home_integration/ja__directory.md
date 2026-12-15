@@ -1,5 +1,7 @@
 <!-- AI-assisted partial directory draft. English source: core_03.000_definitions_home.md; SHA-256 2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc. Historical input: ../home_recovery/ja__core_03.000_definitions_home.md. Unreviewed, not ready for synchronization. Labels without a reliable prior translation remain English. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 <details>
 <summary><strong><span style="color: #2563eb;">アルファベット順索引：定義とクラスター</span></strong></summary>
 
@@ -21,10 +23,10 @@ Definitions A–Z と Clusters A–Z を別々に掲載します。第3章の各
 - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Adjudication and Dispute Resolution](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [採用移行](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [採用移行ゲート](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [採用移行ゲートの基準](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [採用移行記録](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Adversarial, Scaled, and Exploited Conditions](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Animal Cruelty](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Animal Life](../../../../subcore_03.090_band_participation_2.md#animal-life)

@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | Калибровка по 80-летней жизни — добавленная польза / причиненная потеря | Ось Вклада | Ось Нарушения |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **Незначительный базовый вклад** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **Незначительное конституционное воздействие** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **Малый базовый вклад** — reliable, bounded performance above the minimum floor within this impact level. | **Малое конституционное воздействие** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **Существенный положительный вклад** — demonstrable benefit beyond baseline at this impact level. | **Существенное конституционное воздействие** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **Значительный положительный вклад** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **Значительное конституционное воздействие** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **Серьезный положительный вклад в управление** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **Серьезное конституционное воздействие** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **Крупный положительный вклад в управление** — major verified benefit approaching one LEQU. | **Крупное конституционное воздействие** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **Признанный чемпион** — at least one LEQU of verified, constitutionally aligned benefit. | **Тяжелое конституционное воздействие** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **Выдающийся чемпион** — verified benefit materially exceeding `s` = 7. | **Исключительно тяжкое конституционное воздействие** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **Образцовый чемпион** — verified benefit materially exceeding `s` = 8. | **Катастрофическое конституционное воздействие** — verified loss materially exceeding `s` = 8. |
+| 1 | менее примерно **9 дней** | **Незначительный базовый вклад** — проверенное соблюдение конституционного минимума в оцененной области, измеримое улучшение ниже s = 2. | **Незначительное конституционное воздействие** — проверенная потеря или рабочее нарушение ниже s = 2, включая формальный дефект без доказанного существенного вреда. |
+| 2 | около **9–47 дней** | **Малый базовый вклад** — надежное ограниченное выполнение выше минимума на этом уровне. | **Малое конституционное воздействие** — проверенная ограниченная потеря на этом уровне. |
+| 3 | около **47 дней–8 месяцев** | **Существенный положительный вклад** — доказуемая польза сверх базы на этом уровне. | **Существенное конституционное воздействие** — проверенная существенная потеря на этом уровне. |
+| 4 | около **8 месяцев–3.2 лет** | **Значительный положительный вклад** — более глубокая, длительная, повторная, учитывающая уязвимость или широкая проверенная польза. | **Значительное конституционное воздействие** — проверенная значительная конституционная потеря. |
+| 5 | около **3.2–16 лет** | **Серьезный положительный вклад в управление** — долговременное управление, координация, обслуживание, ремонт или сопоставимая устойчивая польза. | **Серьезное конституционное воздействие** — проверенная серьезная конституционная потеря. |
+| 6 | около **16–80 лет** | **Крупный положительный вклад в управление** — крупная проверенная польза, приближающаяся к одному LEQU. | **Крупное конституционное воздействие** — крупная проверенная потеря, приближающаяся к одному LEQU. |
+| 7 | около **1–5 жизней** (**80–400 лет**) | **Признанный чемпион** — не менее одного LEQU проверенной конституционно согласованной пользы. | **Тяжелое конституционное воздействие** — не менее одного LEQU проверенной конституционной потери. |
+| 8 | около **5–25 жизней** (**400–2,000 лет**) | **Выдающийся чемпион** — проверенная польза существенно выше s = 7. | **Исключительно тяжкое конституционное воздействие** — проверенная потеря существенно выше s = 7. |
+| 9 | не менее **25 жизней** (**2,000+ лет**) | **Образцовый чемпион** — проверенная польза существенно выше s = 8. | **Катастрофическое конституционное воздействие** — проверенная потеря существенно выше s = 8. |

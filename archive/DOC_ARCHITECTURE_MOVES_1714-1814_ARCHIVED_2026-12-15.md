@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1813
+# Archived doc_architecture move history: moves 1714–1814
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -99,3 +99,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and twelfth move (Subcore 7-A §4.4 Privacy data types; custodian decision; 2026-12-14; committed).** At the custodian's request, named the explicit [Subcore 4-A §12 Data Classifications](../subcore_04.070_data_types.md#12-data-classifications) data types in [Subcore 7-A §4.4](../subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*): **Type I** (*Personal Data*) for the electorate roll and **Type O** (*Open Public Oversight Baseline Disclosure Data*) for published aggregate counts, and refreshed AI corpus indexes.
 
 **One thousand eight hundred and thirteenth move (Subcore 7-A §5 opening reference list and REF-DENSITY-01 baseline shrink; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke the three-link opening sentence of [Subcore 7-A §5](../subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) into a bulleted list and shrunk `tools/architecture/baselines/reference_density.json` by dropping its grandfathered `REF-DENSITY-01` entry. Layout only; no change of meaning.
+
+**One thousand eight hundred and fourteenth move (Subcore 7-A §4.4 Privacy redundant clause removal; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, deleted the redundant tail "and *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*" from [Subcore 7-A §4.4](../subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*), since Subcore 7-A §3 already applies Chapter Seven §3 in full and the sentence now directly cites Subcore 4-A §12 **Type I** (*Personal Data*). No change of meaning.

@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 Ràng buộc tính toàn vẹn phạm vi xuyên thành phần
+
+*Cả bốn phần phải được đáp ứng trên cùng hệ thống, trong cùng điều kiện và cùng thời điểm. Đạt từng phần trên các phạm vi khác nhau là chưa đủ.*
 
 Ràng buộc này áp dụng Nguyên tắc Chống Phân đoạn cho các thành phần định nghĩa. 3-A §4.1 yêu cầu cả bốn thành phần cùng được đáp ứng trên cùng hệ thống, điều kiện và khung thời gian.
 
@@ -15,7 +17,9 @@ Sự lệch giữa các thành phần vừa là né tránh vừa là không tuâ
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 Ràng buộc tính toàn vẹn tương tác xuyên hệ thống
+
+*Hệ thống được đánh giá cùng các hệ thống mà nó phụ thuộc và tác động. Chuyển thiệt hại sang hệ thống khác không làm thiệt hại biến mất.*
 
 Đánh giá hệ thống trong hệ thống chức năng rộng hơn, gồm phụ thuộc trước, tác động sau và đường tương tác có ý nghĩa đáng kể. Phải áp dụng định nghĩa qua các hệ thống tương tác khi tương tác ảnh hưởng đáng kể đến kết quả do định nghĩa điều chỉnh.
 
@@ -23,7 +27,9 @@ Sự lệch giữa các thành phần vừa là né tránh vừa là không tuâ
 - chuyển tác động sang hệ thống, cộng đồng hoặc môi trường khác để giữ tuân thủ cục bộ.
 - dùng ranh giới loại tác động tương tác quan trọng.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 Ràng buộc tính toàn vẹn thời gian và liên tục
+
+*Việc tuân thủ phải kéo dài. Đạt một lần hoặc ở một giai đoạn trong vòng đời hệ thống là chưa đủ.*
 
 Mọi thành phần phải được đáp ứng liên tục trong điều kiện chức năng đầy đủ suốt vòng đời, gồm cập nhật, đổi phiên bản, huấn luyện lại, tái cấu hình và đổi bối cảnh triển khai.
 
@@ -33,7 +39,9 @@ Hệ thống không tuân thủ khi
 - thay đổi làm suy giảm hay vô hiệu thành phần trước đó.
 - phân mảnh tuân thủ qua các giai đoạn khiến không giai đoạn nào đáp ứng đủ trong điều kiện đầy đủ.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 Ràng buộc tính toàn vẹn bất định và không khai thác
+
+*Không chắc chắn không bao giờ là lý do bào chữa. Khi không thể chứng minh tuân thủ một cách chắc chắn, hệ thống phải phòng ngừa tương xứng với thiệt hại có thể xảy ra.*
 
 Khi bất định, giữ toàn bộ phạm vi ngữ nghĩa, đo lường, đánh giá và tuân thủ trong điều kiện tương xứng với tổn hại, phụ thuộc và rủi ro tiềm tàng. Không dùng bất định để làm yếu, trì hoãn hoặc né áp dụng.
 

@@ -83,7 +83,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - 상류: 원칙: [Subcore 3-A, §3 — 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - 하류:
-  - [Subcore 3-B, section 4 — 관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior);
+  - [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, section 4 — 정의 추적성 요건](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, section 7 — 준수 증거 표준](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -129,7 +129,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 이 절은 정의를 실제로 해석하고 적용하는 방식을 규율한다.
 
 - 정의는 완전한 기능 상태의 시스템 조건 아래에서 관찰 가능한 시스템 행위와 결과를 토대로 해석하고 적용해야 한다.
-- 정의의 의미·측정·평가·준수 범위를 약화하는 해석, 구성 및 시스템 행위는 금지된다. 이는 존재론적(O), 측정(M), 평가(A), 준수(C) 구성요소에 해당한다. 이 장의 [**section 4**](#4-non-compliance-from-observable-system-behavior)는 관찰 가능한 행위와 회피에서 비롯되는 비준수를 구체화한다.
+- 정의의 의미·측정·평가·준수 범위를 약화하는 해석, 구성 및 시스템 행위는 금지된다. 이는 존재론적(O), 측정(M), 평가(A), 준수(C) 구성요소에 해당한다. 이 장의 [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior)는 관찰 가능한 행위와 회피에서 비롯되는 비준수를 구체화한다.
 - 명칭, 구조, 분해, 표현 또는 선언된 의도보다 기능적 동등성이 우선한다. 시스템이 산출하는 결과가 분류와 평가를 좌우한다.
 
 이 절은 평가 기준, 증거의 충분성 또는 입증책임을 정하지 않는다. 이는 오직 **Subcore 3-A, section 3**과 **Subcore 3-C, sections 3 and 7**이 정한다.
@@ -140,7 +140,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: 원칙: [Subcore 3-B, section 3 — 정의 무결성 및 회피 방지 제약](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 구조적 또는 적용상 약화에 의한 비준수](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- 상류: 원칙: [정의 무결성 및 회피 방지 제약](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 구조적 또는 적용상 약화에 의한 비준수](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - 하류: 다음 절의 유형 목록:
   - [4.1](#41-common-evasion-patterns)부터
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint)까지;
@@ -291,9 +291,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

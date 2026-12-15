@@ -312,11 +312,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**Prevenção de evasão. As partes são deliberação, representação, ponderação, registro e conflito de direitos. Verificar uma enquanto as demais falham constitui descumprimento. Nenhum dos casos seguintes basta por si só para cumprir a regra**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- sequência publicada sem representação significativa das partes interessadas.
+- modelo de ponderação que não pode ser contestado nem revalidado.
+- resultado vinculante que afeta direitos sem o registro exigido do conflito de direitos.
 
 Veja o **Princípio Antissegmentação**.
 

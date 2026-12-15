@@ -82,7 +82,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - Вышестоящие положения: [Subcore 3-A, §3 — Компоненты определения и их совместное выполнение](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Требование целостности определения](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Нижестоящие положения:
-  - [Subcore 3-B, раздел 4 — Несоответствие по наблюдаемому поведению системы](#4-non-compliance-from-observable-system-behavior);
+  - [Несоответствие по наблюдаемому поведению системы](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, раздел 4 — Требование прослеживаемости определения](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, раздел 7 — Стандарт доказательств соответствия](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Записи о статусе](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -138,7 +138,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Вышестоящие положения: [Subcore 3-B, раздел 3 — Целостность определения и ограничения против уклонения](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Требование целостности определения](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Несоответствие из-за структурного или прикладного ослабления](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Вышестоящие положения: [Целостность определения и ограничения против уклонения](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Требование целостности определения](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Несоответствие из-за структурного или прикладного ослабления](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Нижестоящие положения: каталог типов в разделах
   - [4.1](#41-common-evasion-patterns)–[4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
   - [5. Профили выводов о несоответствии](#5-non-compliance-findings-violation-findings-and-standing);
@@ -293,9 +293,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [Несоответствие по наблюдаемому поведению системы](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

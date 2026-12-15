@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [বিমূর্ত কঠোরতা](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [প্রবেশযোগ্যতা](../../../../subcore_03.090_band_participation.md#accessibility)
 - [জবাবদিহি](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [নিষ্পত্তি ও বিরোধ সমাধান](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [গ্রহণ-পরিবর্তনের দ্বার](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [গ্রহণ-পরিবর্তনের দ্বারের মানদণ্ড](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [গ্রহণের রূপান্তর](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [গ্রহণের রূপান্তর দ্বার](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [গ্রহণের রূপান্তর দ্বারের মানদণ্ড](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [গ্রহণের রূপান্তর নথি](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [বিরোধী, স্কেল করা ও শোষিত শর্ত](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [প্রাণীর প্রতি নিষ্ঠুরতা](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [প্রাণী জীবন](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -96,7 +100,7 @@
 - [স্বাধীনতা (সীমিত কর্তৃত্ব)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
 - [সর্বাধিক সুরক্ষামূলক প্রভাব](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [সুযোগের খেলা](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [শর্তসাপেক্ষ পথ](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [শর্তাধীন পথ](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [সরাসরি চালু হওয়া](../../../../subcore_03.075_band_continuity.md#go-live)
 - [সদ্বিশ্বাস](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [শাসন](../../../../subcore_03.070_band_accountability_2.md#governance)

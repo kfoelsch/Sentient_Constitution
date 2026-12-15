@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [Rigueur abstraite](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [Accessibilité](../../../../subcore_03.090_band_participation.md#accessibility)
 - [Reddition de comptes](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Adjudication et résolution des différends](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [Seuil de transition d’adoption](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [Critères du seuil de transition d’adoption](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Transition d’adoption](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Porte de transition d’adoption](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [Critères de la porte de transition d’adoption](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Registre de transition d’adoption](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Conditions adversaires, mises à l’échelle et exploitées](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Cruauté envers les animaux](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Vie animale](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -96,7 +100,7 @@
 - [Liberté (agence bornée)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
 - [Effet protecteur le plus complet](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Jeu de hasard](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [Parcours à étapes conditionnelles](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [Parcours conditionnel](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [Mise en service](../../../../subcore_03.075_band_continuity.md#go-live)
 - [Bonne foi](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [Gouvernance](../../../../subcore_03.070_band_accountability_2.md#governance)

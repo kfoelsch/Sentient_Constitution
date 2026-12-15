@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [ความเข้มงวดเชิงนามธรรม](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [การเข้าถึงได้](../../../../subcore_03.090_band_participation.md#accessibility)
 - [ความรับผิดชอบ](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [การชี้ขาดและการยุติข้อพิพาท](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [ด่านเปลี่ยนผ่านการรับรองใช้](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [เกณฑ์ด่านเปลี่ยนผ่านการรับรองใช้](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [การเปลี่ยนผ่านสู่การรับรอง](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [ประตูการเปลี่ยนผ่านสู่การรับรอง](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [เกณฑ์ประตูการเปลี่ยนผ่านสู่การรับรอง](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [บันทึกการเปลี่ยนผ่านสู่การรับรอง](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [การทารุณกรรมสัตว์](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [ชีวิตสัตว์](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -96,7 +100,7 @@
 - [เสรีภาพ (พลังกระทำการที่มีขอบเขต)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
 - [ผลการคุ้มครองสูงสุด](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [เกมแห่งโอกาส](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [เส้นทางแบบมีเงื่อนไข](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [เส้นทางที่มีเงื่อนไข](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [เริ่มใช้งานจริง](../../../../subcore_03.075_band_continuity.md#go-live)
 - [ความสุจริตใจ](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [การปกครอง](../../../../subcore_03.070_band_accountability_2.md#governance)

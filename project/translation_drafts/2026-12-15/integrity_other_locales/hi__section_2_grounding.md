@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*किसी परिभाषा को खुले तौर पर तोड़े बिना लागू करते समय उसका दायरा घटाकर या हानि को इतने छोटे हिस्सों में बाँटकर टाला जा सकता है कि वे गिने ही न जाएँ। यह खंड उन रास्तों को बंद करता है।*
+
 **Grounded in**
 
 - Preamble

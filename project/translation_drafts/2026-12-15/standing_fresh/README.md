@@ -83,33 +83,22 @@ assembly with the source structure, fluent semantic and terminology review,
 and link review. Sections 8–11 remain outstanding in this pass.
 
 
-## Section 8 partial rules
+## Sections 8–11 current draft coverage
 
-Each locale has an unreviewed `*__section_8_rules_partial.md` excerpt covering
-the five-times progression, assignment prerequisites and safeguards,
-proportionality and separation of conduct character. English headings remain.
-The human-readable calibration anchor, full source chart and its labels,
-nine-row Table 2, implementation interop note and full source structure still
-need drafting or alignment. The excerpt is not a complete §8 translation.
-Sections 9–11 remain outstanding. Fluent semantic, terminology and link review
-is required before any synchronization.
+Each locale has `*__section_8_rules_partial.md` for the progression and
+assignment rules, `*__section_8_table_labels.md` for the calibration anchor,
+nine slot descriptions and units on both axes, `*__section_8_chart.md` for the
+source graph topology and draft localized labels, and
+`*__section_8_implementation.md` for the implementation interop note.
 
-## Sections 9–11
+Each locale also has `*__section_9.md` for standard contribution measures,
+`*__section_10.md` for worked-example summaries, and
+`*__section_11_guide_partial.md` for cross-question guidance, the 15-row
+owner and effect tables, and §11.1 distinctions. The compact section links
+preserve the source destinations.
 
-All locales have fresh, unreviewed §9 standard-measure excerpts, §10 worked
-example summaries, and §11 guidance and §11.1 distinctions. The §11 tables
-preserve the English Question 2 and 3 owner cells and effects, with draft
-translations of the 15 verified-feature labels. The owner cells, table
-explanatory text, headings and link labels still need localization. The
-excerpts need assembly against the source and independent semantic and
-terminology review. The §8 calibration anchor, chart and full table and
-implementation note remain open. No published translations changed.
-
-
-## Section 8 table labels and calibration
-
-All locales now have `*__section_8_table_labels.md` with draft labels for the
-nine slots on both axes and the human-readable calibration anchor. The table
-retains English descriptions, calibration units and headings pending
-localization. The flowchart and its labels, implementation note and complete
-section assembly remain open.
+These are unreviewed excerpts, not assembled translations. Some headings,
+technical identifiers and link labels retain English. The source structure,
+terminology, exact scope and chart rendering need independent fluent review
+before any separately authorized synchronization. No published translations
+changed.

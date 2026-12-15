@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [अमूर्त कठोरता](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [सुगम्यता](../../../../subcore_03.090_band_participation.md#accessibility)
 - [जवाबदेही](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [न्यायनिर्णयन और विवाद समाधान](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [अंगीकरण संक्रमण](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [अंगीकरण संक्रमण द्वार](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [अंगीकरण संक्रमण द्वार के मानदंड](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [अंगीकरण संक्रमण अभिलेख](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [विरोधी, स्केल और शोषित शर्तें](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [पशु क्रूरता](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [पशु जीवन](../../../../subcore_03.090_band_participation_2.md#animal-life)

@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80年の人間寿命による較正 — 追加利益／課された損失 | 貢献軸 | 違反軸 |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **軽微な基準貢献** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **軽微な憲法上の影響** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **小規模な基準貢献** — reliable, bounded performance above the minimum floor within this impact level. | **小規模な憲法上の影響** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **実質的な正の貢献** — demonstrable benefit beyond baseline at this impact level. | **実質的な憲法上の影響** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **顕著な正の貢献** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **顕著な憲法上の影響** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **重大な管理上の正の貢献** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **重大な憲法上の影響** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **大規模な管理上の正の貢献** — major verified benefit approaching one LEQU. | **大規模な憲法上の影響** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **認定チャンピオン** — at least one LEQU of verified, constitutionally aligned benefit. | **深刻な憲法上の影響** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **卓越したチャンピオン** — verified benefit materially exceeding `s` = 7. | **甚大な憲法上の影響** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **模範的チャンピオン** — verified benefit materially exceeding `s` = 8. | **壊滅的な憲法上の影響** — verified loss materially exceeding `s` = 8. |
+| 1 | 約未満 **9 日** | **軽微な基準貢献** — 評価範囲で憲法上の最低基準を満たしたことが検証され、測定可能な向上は s = 2 未満. | **軽微な憲法上の影響** — s = 2 未満の検証済み損失または運用障害、実質的害が証明されない形式的欠陥を含む. |
+| 2 | 約 **9–47 日** | **小規模な基準貢献** — この影響水準で最低基準を上回る信頼できる限定的な実績. | **小規模な憲法上の影響** — この水準の検証済み限定的損失. |
+| 3 | 約 **47 日–8 か月** | **実質的な正の貢献** — この水準で基準を超える実証可能な利益. | **実質的な憲法上の影響** — この水準の検証済み実質的損失. |
+| 4 | 約 **8 か月–3.2 年** | **顕著な正の貢献** — より深く、持続的、反復的、脆弱性に対応する、または広範な検証済み利益. | **顕著な憲法上の影響** — 検証済みの顕著な憲法上の損失. |
+| 5 | 約 **3.2–16 年** | **重大な管理上の正の貢献** — 持続する管理、調整、保守、修復または同等の継続的利益. | **重大な憲法上の影響** — 検証済みの重大な憲法上の損失. |
+| 6 | 約 **16–80 年** | **大規模な管理上の正の貢献** — 1 LEQU に近い大きな検証済み利益. | **大規模な憲法上の影響** — 1 LEQUに近い大きな検証済み損失. |
+| 7 | 約 **1–5 生涯** (**80–400 年**) | **認定チャンピオン** — 少なくとも1 LEQUの検証済みで憲法に沿う利益. | **深刻な憲法上の影響** — 少なくとも1 LEQUの検証済み憲法上の損失. |
+| 8 | 約 **5–25 生涯** (**400–2,000 年**) | **卓越したチャンピオン** — s = 7 を実質的に超える検証済み利益. | **甚大な憲法上の影響** — s = 7 を実質的に超える検証済み損失. |
+| 9 | 少なくとも **25 生涯** (**2,000+ 年**) | **模範的チャンピオン** — s = 8 を実質的に超える検証済み利益. | **壊滅的な憲法上の影響** — s = 8 を実質的に超える検証済み損失. |

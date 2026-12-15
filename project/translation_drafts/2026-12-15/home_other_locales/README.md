@@ -67,3 +67,12 @@ Rebuild with `python3 project/translation_drafts/2026-12-15/home_integration/bui
 or add `--check` to verify the manifest and current source anchor targets.
 The supplement supplies navigation only and does not establish semantic
 fidelity or authorize synchronization.
+
+## Current-source transition and §7.2 pass
+
+The 13 locales now have candidate labels for Adoption Transition, Adoption
+Transition Gate, its Criteria and Record, and Gated Pathway, with canonical
+targets retained. The §7.2 Anti-bypass paragraph and three examples were added
+to the example-details excerpts. These are unreviewed drafts. Other directory
+labels, complete example fields, Trace and semantic link review remain open.
+No synchronization is authorized by this pass.

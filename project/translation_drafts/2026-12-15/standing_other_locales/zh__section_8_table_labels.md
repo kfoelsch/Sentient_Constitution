@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80年人类校准 — 增加利益 / 施加损失 | 贡献轴 | 违反轴 |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **轻微基准贡献** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **轻微宪制影响** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **小幅基准贡献** — reliable, bounded performance above the minimum floor within this impact level. | **小幅宪制影响** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **实质积极贡献** — demonstrable benefit beyond baseline at this impact level. | **实质宪制影响** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **显著积极贡献** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **显著宪制影响** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **严重管理积极贡献** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **严重宪制影响** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **重大管理积极贡献** — major verified benefit approaching one LEQU. | **重大宪制影响** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **认可的典范者** — at least one LEQU of verified, constitutionally aligned benefit. | **严峻宪制影响** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **杰出典范者** — verified benefit materially exceeding `s` = 7. | **极重宪制影响** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **模范典范者** — verified benefit materially exceeding `s` = 8. | **灾难性宪制影响** — verified loss materially exceeding `s` = 8. |
+| 1 | 少于约 **9 天** | **轻微基准贡献** — 经核实在评估范围内满足宪制底线，可测提升低于 s = 2. | **轻微宪制影响** — 低于 s = 2 的经核实损失或运行障碍，包括未证明实质伤害的形式缺陷. |
+| 2 | 约 **9–47 天** | **小幅基准贡献** — 本影响级别高于最低底线的可靠有限表现. | **小幅宪制影响** — 本级别经核实的有限损失. |
+| 3 | 约 **47 天–8 月** | **实质积极贡献** — 本级别可证明超出基准的利益. | **实质宪制影响** — 本级别经核实的实质损失. |
+| 4 | 约 **8 月–3.2 年** | **显著积极贡献** — 经核实更深、持久、重复、回应脆弱性或更广泛的利益. | **显著宪制影响** — 经核实的显著宪制损失. |
+| 5 | 约 **3.2–16 年** | **严重管理积极贡献** — 持久的管理、协调、维护、修复或可比的持续利益. | **严重宪制影响** — 经核实的严重宪制损失. |
+| 6 | 约 **16–80 年** | **重大管理积极贡献** — 接近一 LEQU 的经核实重大利益. | **重大宪制影响** — 接近一 LEQU 的经核实重大损失. |
+| 7 | 约 **1–5 寿命** (**80–400 年**) | **认可的典范者** — 至少一 LEQU 经核实且符合宪制的利益. | **严峻宪制影响** — 至少一 LEQU 经核实的宪制损失. |
+| 8 | 约 **5–25 寿命** (**400–2,000 年**) | **杰出典范者** — 实质超出 s = 7 的经核实利益. | **极重宪制影响** — 实质超出 s = 7 的经核实损失. |
+| 9 | 至少 **25 寿命** (**2,000+ 年**) | **模范典范者** — 实质超出 s = 8 的经核实利益. | **灾难性宪制影响** — 实质超出 s = 8 的经核实损失. |

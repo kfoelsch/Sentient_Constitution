@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [Tính nghiêm ngặt trừu tượng](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [Khả năng tiếp cận](../../../../subcore_03.090_band_participation.md#accessibility)
 - [Trách nhiệm giải trình](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Phân xử và giải quyết tranh chấp](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
+- [Chuyển tiếp áp dụng](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [Cổng chuyển tiếp áp dụng](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [Tiêu chí cổng chuyển tiếp áp dụng](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Hồ sơ chuyển tiếp áp dụng](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Tàn ác với động vật](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Sự sống động vật](../../../../subcore_03.090_band_participation_2.md#animal-life)

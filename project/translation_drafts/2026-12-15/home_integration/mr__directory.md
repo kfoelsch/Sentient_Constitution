@@ -1,5 +1,7 @@
 <!-- AI-assisted partial directory draft. English source: core_03.000_definitions_home.md; SHA-256 2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc. Historical input: ../home_recovery/mr__core_03.000_definitions_home.md. Unreviewed, not ready for synchronization. Labels without a reliable prior translation remain English. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 <details>
 <summary><strong><span style="color: #2563eb;">वर्णानुक्रमिक निर्देशिका — व्याख्या आणि समूह</span></strong></summary>
 
@@ -21,10 +23,10 @@ Definitions A–Z आणि Clusters A–Z स्वतंत्र दिले
 - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [न्यायनिर्णय आणि विवाद निराकरण](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [स्वीकार संक्रमण](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [स्वीकार संक्रमण द्वार](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [स्वीकार संक्रमण द्वाराचे निकष](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [स्वीकार संक्रमण नोंद](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [विरोधक, प्रमाणित आणि शोषित अटी](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [प्राण्यांवरील क्रूरता](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [प्राणी जीवन](../../../../subcore_03.090_band_participation_2.md#animal-life)

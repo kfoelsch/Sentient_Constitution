@@ -83,7 +83,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 - Hulu: Prinsip: [Subcore 3-A, §3 — Komponen Definisi dan Pemenuhan Bersama](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Hilir:
-  - [Subcore 3-B, bagian 4 — Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior);
+  - [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, bagian 4 — Persyaratan Ketertelusuran Definisi](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Catatan Standing](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -100,7 +100,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 [Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints)
 
-[Profil Temuan Ketidakpatuhan](#5-non-compliance-findings-violation-findings-and-standing)
+[Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing](#5-non-compliance-findings-violation-findings-and-standing)
 
 [Batasan Operasional](#54-operational-constraints)
 
@@ -129,7 +129,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 Bagian ini mengatur cara definisi harus ditafsirkan dan diterapkan dalam praktik.
 
 - Definisi harus ditafsirkan dan diterapkan berdasarkan perilaku serta hasil sistem yang dapat diamati, dalam kondisi sistem fungsional secara utuh.
-- Penafsiran, konstruksi, dan perilaku sistem yang merusak cakupan semantik, pengukuran, penilaian, dan kepatuhan definisi secara penuh—yang bersesuaian dengan komponen Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)—dilarang; [**Bagian 4**](#4-non-compliance-from-observable-system-behavior) dalam bab ini menjelaskan ketidakpatuhan dari perilaku teramati dan pengelakan.
+- Penafsiran, konstruksi, dan perilaku sistem yang merusak cakupan semantik, pengukuran, penilaian, dan kepatuhan definisi secara penuh—yang bersesuaian dengan komponen Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)—dilarang; [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior) dalam bab ini menjelaskan ketidakpatuhan dari perilaku teramati dan pengelakan.
 - Kesetaraan fungsional mengungguli penamaan, struktur, penguraian, representasi, atau maksud yang dinyatakan; hasil yang dihasilkan sistem menentukan klasifikasi dan penilaiannya.
 
 Bagian ini tidak menetapkan standar penilaian, kecukupan bukti, atau beban pembuktian. Hal-hal itu hanya diatur oleh **Subcore 3-A, bagian 3** dan **Subcore 3-C, bagian 3 dan 7**.
@@ -140,11 +140,11 @@ Bagian ini tidak menetapkan standar penilaian, kecukupan bukti, atau beban pembu
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: Prinsip: [Subcore 3-B, bagian 3 — Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Ketidakpatuhan karena Pelemahan Struktural atau Penerapan](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Hulu: Prinsip: [Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Ketidakpatuhan karena Pelemahan Struktural atau Penerapan](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Hilir: katalog jenis pada bagian
   - [4.1](#41-common-evasion-patterns) sampai
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
-  - [5. Profil Temuan Ketidakpatuhan](#5-non-compliance-findings-violation-findings-and-standing);
+  - [Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing](#5-non-compliance-findings-violation-findings-and-standing);
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 3-C, bagian 5 — Keteramatan Persyaratan Ketertelusuran](../../../../subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement) (S3-C);
   - [Subcore 8-D §4](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*pembukaan kembali sertifikasi keselarasan sistem dan rujukan anti-pengelakan*);
@@ -294,9 +294,9 @@ Jika ketidakpastian menghalangi pembuktian definitif kepatuhan atas komponen def
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Ketertelusuran</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

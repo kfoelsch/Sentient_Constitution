@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80년 인간 수명 보정 — 추가 이익 / 부과 손실 | 기여 축 | 위반 축 |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **경미한 기준 기여** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **경미한 헌법적 영향** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **소규모 기준 기여** — reliable, bounded performance above the minimum floor within this impact level. | **소규모 헌법적 영향** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **실질적 긍정 기여** — demonstrable benefit beyond baseline at this impact level. | **실질적 헌법적 영향** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **상당한 긍정 기여** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **상당한 헌법적 영향** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **중대한 관리 긍정 기여** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **중대한 헌법적 영향** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **대규모 관리 긍정 기여** — major verified benefit approaching one LEQU. | **대규모 헌법적 영향** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **인정된 챔피언** — at least one LEQU of verified, constitutionally aligned benefit. | **심각한 헌법적 영향** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **탁월한 챔피언** — verified benefit materially exceeding `s` = 7. | **막대한 헌법적 영향** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **모범 챔피언** — verified benefit materially exceeding `s` = 8. | **재앙적 헌법적 영향** — verified loss materially exceeding `s` = 8. |
+| 1 | 약 미만 **9 일** | **경미한 기준 기여** — 평가 범위에서 헌법 최저선을 충족한 검증, 측정 가능한 향상은 s = 2 미만. | **경미한 헌법적 영향** — s = 2 미만의 검증된 손실 또는 운영 장애, 실질 피해가 입증되지 않은 형식 결함 포함. |
+| 2 | 약 **9–47 일** | **소규모 기준 기여** — 이 영향 수준에서 최저선보다 높은 신뢰할 수 있는 제한적 수행. | **소규모 헌법적 영향** — 이 수준의 검증된 제한적 손실. |
+| 3 | 약 **47 일–8 개월** | **실질적 긍정 기여** — 이 수준에서 기준 이상의 입증 가능한 이익. | **실질적 헌법적 영향** — 이 수준의 검증된 실질 손실. |
+| 4 | 약 **8 개월–3.2 년** | **상당한 긍정 기여** — 더 깊고 지속적이며 반복적이거나 취약성에 대응하거나 더 넓은 검증된 이익. | **상당한 헌법적 영향** — 검증된 상당한 헌법적 손실. |
+| 5 | 약 **3.2–16 년** | **중대한 관리 긍정 기여** — 지속적 관리, 조정, 유지, 수리 또는 유사한 지속 이익. | **중대한 헌법적 영향** — 검증된 심각한 헌법적 손실. |
+| 6 | 약 **16–80 년** | **대규모 관리 긍정 기여** — 1 LEQU에 가까운 큰 검증된 이익. | **대규모 헌법적 영향** — 1 LEQU에 가까운 큰 검증된 손실. |
+| 7 | 약 **1–5 일생** (**80–400 년**) | **인정된 챔피언** — 최소 1 LEQU의 검증되고 헌법에 부합하는 이익. | **심각한 헌법적 영향** — 최소 1 LEQU의 검증된 헌법적 손실. |
+| 8 | 약 **5–25 일생** (**400–2,000 년**) | **탁월한 챔피언** — s = 7을 실질적으로 초과하는 검증된 이익. | **막대한 헌법적 영향** — s = 7을 실질적으로 초과하는 검증된 손실. |
+| 9 | 최소 **25 일생** (**2,000+ 년**) | **모범 챔피언** — s = 8을 실질적으로 초과하는 검증된 이익. | **재앙적 헌법적 영향** — s = 8을 실질적으로 초과하는 검증된 손실. |

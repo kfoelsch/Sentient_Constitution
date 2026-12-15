@@ -1,0 +1,232 @@
+{
+  "source": "subcore_03.020_definition_integrity.md",
+  "source_sha256": "a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f",
+  "status": "English-only routing reference; targets relative to repository root",
+  "locales": [
+    "ar",
+    "bn",
+    "es",
+    "fa",
+    "fr",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "mr",
+    "pt",
+    "ru",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "ur",
+    "vi",
+    "zh"
+  ],
+  "widgets": [
+    {
+      "english_markdown": "<details>\n<summary><strong><span style=\"color: #2563eb;\">Trace</span></strong></summary>\n\n- Upstream:\n  - Principles:\n    - [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3)\n    - [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).\n- Downstream:\n  - [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior);\n  - [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);\n  - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);\n  - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).\n- Read with: [Chapter Two, section 5 — Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000) — interpretation based on observable behavior rather than declared structure or intent operationalizes the constitutional truth constraint at the definition-integrity layer.\n\n</details>",
+      "links": [
+        {
+          "english_label": "Subcore 3-A, §3 — Definition Components and Joint Satisfaction",
+          "source_target": "subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction"
+        },
+        {
+          "english_label": "Subcore 3-A, §4 Definition Integrity Requirement",
+          "source_target": "subcore_03.010_definition_structure.md#4-definition-integrity-requirement"
+        },
+        {
+          "english_label": "Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior",
+          "source_target": "#4-non-compliance-from-observable-system-behavior"
+        },
+        {
+          "english_label": "Subcore 3-C, section 4 — Definition Traceability Requirement",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement"
+        },
+        {
+          "english_label": "Subcore 3-C, section 7 — Compliance Evidence Standard",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard"
+        },
+        {
+          "english_label": "Subcore 10-B — Standing Records",
+          "source_target": "subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened"
+        },
+        {
+          "english_label": "Chapter Two, section 5 — Truth (Epistemic Integrity Constraint)",
+          "source_target": "core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint"
+        }
+      ]
+    },
+    {
+      "english_markdown": "<details>\n<summary><strong><span style=\"color: #2563eb;\">Subcore 3-B index (non-operative): alphabetical links to the headings in this Subcore</span></strong></summary>\n\n[Common Evasion Patterns](#41-common-evasion-patterns)\n\n[Cross-Component Scope Integrity Constraint](#42-cross-component-scope-integrity-constraint)\n\n[Cross-System Interaction Integrity Constraint](#43-cross-system-interaction-integrity-constraint)\n\n[Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints)\n\n[Finding Profiles](#55-finding-profiles)\n\n[Non-Compliance Findings, Violation Findings, and Standing](#5-non-compliance-findings-violation-findings-and-standing)\n\n[Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior)\n\n[Operational Constraints](#54-operational-constraints)\n\n[Review for Anti-Constitutional Misconduct](#56-review-for-anti-constitutional-misconduct)\n\n[Standing Effects at First Certification](#52-standing-effects-at-first-certification)\n\n[Standing Effects for Already-Certified Systems](#51-standing-effects-for-already-certified-systems)\n\n[Standing Effects for Sentients and Institutions](#53-standing-effects-for-sentients-and-institutions)\n\n[Temporal Integrity and Continuity Constraint](#44-temporal-integrity-and-continuity-constraint)\n\n[Uncertainty Integrity and Non-Exploitation Constraint](#45-uncertainty-integrity-and-non-exploitation-constraint)\n\n</details>",
+      "links": [
+        {
+          "english_label": "Common Evasion Patterns",
+          "source_target": "#41-common-evasion-patterns"
+        },
+        {
+          "english_label": "Cross-Component Scope Integrity Constraint",
+          "source_target": "#42-cross-component-scope-integrity-constraint"
+        },
+        {
+          "english_label": "Cross-System Interaction Integrity Constraint",
+          "source_target": "#43-cross-system-interaction-integrity-constraint"
+        },
+        {
+          "english_label": "Definition Integrity and Anti-Evasion Constraints",
+          "source_target": "#3-definition-integrity-and-anti-evasion-constraints"
+        },
+        {
+          "english_label": "Finding Profiles",
+          "source_target": "#55-finding-profiles"
+        },
+        {
+          "english_label": "Non-Compliance Findings, Violation Findings, and Standing",
+          "source_target": "#5-non-compliance-findings-violation-findings-and-standing"
+        },
+        {
+          "english_label": "Non-Compliance from Observable System Behavior",
+          "source_target": "#4-non-compliance-from-observable-system-behavior"
+        },
+        {
+          "english_label": "Operational Constraints",
+          "source_target": "#54-operational-constraints"
+        },
+        {
+          "english_label": "Review for Anti-Constitutional Misconduct",
+          "source_target": "#56-review-for-anti-constitutional-misconduct"
+        },
+        {
+          "english_label": "Standing Effects at First Certification",
+          "source_target": "#52-standing-effects-at-first-certification"
+        },
+        {
+          "english_label": "Standing Effects for Already-Certified Systems",
+          "source_target": "#51-standing-effects-for-already-certified-systems"
+        },
+        {
+          "english_label": "Standing Effects for Sentients and Institutions",
+          "source_target": "#53-standing-effects-for-sentients-and-institutions"
+        },
+        {
+          "english_label": "Temporal Integrity and Continuity Constraint",
+          "source_target": "#44-temporal-integrity-and-continuity-constraint"
+        },
+        {
+          "english_label": "Uncertainty Integrity and Non-Exploitation Constraint",
+          "source_target": "#45-uncertainty-integrity-and-non-exploitation-constraint"
+        }
+      ]
+    },
+    {
+      "english_markdown": "<details>\n<summary><strong><span style=\"color: #2563eb;\">Trace</span></strong></summary>\n\n- Upstream:\n  - Principles:\n    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints)\n    - [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4)\n    - [Subcore 3-A, §4.2 Weakening Defeats a Definition](subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).\n- Downstream:\n  - within this Subcore:\n    - the type catalogs in [§4.1](#41-common-evasion-patterns) through [§4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);\n    - [5. Non-Compliance Findings, Violation Findings, and Standing](#5-non-compliance-findings-violation-findings-and-standing);\n  - in Subcore 3-C:\n    - [Subcore 3-C, section 5 — Observability of Traceability Requirement](subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement) (S3-C);\n    - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);\n  - in certification and standing:\n    - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*system alignment certification reopening and anti-evasion pointer*);\n    - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).\n- Read with:\n  - [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3) for the joint-satisfaction rule under full functional system conditions;\n  - [Subcore 3-A, §4.4 Interpretation Rule under Ambiguity](subcore_03.010_definition_structure.md#44-interpretation-rule-under-ambiguity) (S3-A §4.4) — interpretations that weaken safeguards, shrink what must be evaluated, or worsen real-world results are invalid;\n  - [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence must demonstrate compliance under the rules in this section; proof that would be non-compliant here fails the burden of proof;\n  - [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance).\n\n</details>",
+      "links": [
+        {
+          "english_label": "Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints",
+          "source_target": "#3-definition-integrity-and-anti-evasion-constraints"
+        },
+        {
+          "english_label": "Subcore 3-A, §4 Definition Integrity Requirement",
+          "source_target": "subcore_03.010_definition_structure.md#4-definition-integrity-requirement"
+        },
+        {
+          "english_label": "Subcore 3-A, §4.2 Weakening Defeats a Definition",
+          "source_target": "subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition"
+        },
+        {
+          "english_label": "§4.1",
+          "source_target": "#41-common-evasion-patterns"
+        },
+        {
+          "english_label": "§4.5",
+          "source_target": "#45-uncertainty-integrity-and-non-exploitation-constraint"
+        },
+        {
+          "english_label": "5. Non-Compliance Findings, Violation Findings, and Standing",
+          "source_target": "#5-non-compliance-findings-violation-findings-and-standing"
+        },
+        {
+          "english_label": "Subcore 3-C, section 5 — Observability of Traceability Requirement",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement"
+        },
+        {
+          "english_label": "Subcore 3-C, section 7 — Compliance Evidence Standard",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard"
+        },
+        {
+          "english_label": "Subcore 8-D §4",
+          "source_target": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes"
+        },
+        {
+          "english_label": "Subcore 10-B — Standing Records",
+          "source_target": "subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened"
+        },
+        {
+          "english_label": "Subcore 3-A, §3 — Definition Components and Joint Satisfaction",
+          "source_target": "subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction"
+        },
+        {
+          "english_label": "Subcore 3-A, §4.4 Interpretation Rule under Ambiguity",
+          "source_target": "subcore_03.010_definition_structure.md#44-interpretation-rule-under-ambiguity"
+        },
+        {
+          "english_label": "Subcore 3-C, section 7 — Compliance Evidence Standard",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard"
+        },
+        {
+          "english_label": "Non-Compliance",
+          "source_target": "subcore_03.080_band_integrative.md#non-compliance"
+        }
+      ]
+    },
+    {
+      "english_markdown": "<details>\n<summary><strong><span style=\"color: #2563eb;\">Trace</span></strong></summary>\n\n- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).\n- Downstream:\n  - in this definition stack and in certification:\n    - [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);\n    - [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);\n  - in the standing pipeline:\n    - [Subcore 10-A §3.2 Violation Event Types](subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);\n    - [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);\n    - [Subcore 10-D — Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);\n    - [Subcore 10-F — Standing Effects and Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).\n- Read with: [Non-Compliance Finding Profile](subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).\n\n</details>",
+      "links": [
+        {
+          "english_label": "Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior",
+          "source_target": "#4-non-compliance-from-observable-system-behavior"
+        },
+        {
+          "english_label": "Subcore 3-A, §4 Definition Integrity Requirement",
+          "source_target": "subcore_03.010_definition_structure.md#4-definition-integrity-requirement"
+        },
+        {
+          "english_label": "Subcore 3-C, section 4 — Definition Traceability Requirement",
+          "source_target": "subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement"
+        },
+        {
+          "english_label": "Subcore 8-B — System Alignment Certification",
+          "source_target": "subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation"
+        },
+        {
+          "english_label": "Subcore 10-A §3.2 Violation Event Types",
+          "source_target": "subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types"
+        },
+        {
+          "english_label": "Subcore 10-B — Standing Records",
+          "source_target": "subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened"
+        },
+        {
+          "english_label": "Subcore 10-D — Standing Measurement",
+          "source_target": "subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it"
+        },
+        {
+          "english_label": "Subcore 10-F — Standing Effects and Integration",
+          "source_target": "subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows"
+        },
+        {
+          "english_label": "Non-Compliance Finding Profile",
+          "source_target": "subcore_03.070_band_accountability_3.md#non-compliance-finding-profile"
+        },
+        {
+          "english_label": "Constitutional Tetrad",
+          "source_target": "core_00.000_preamble.md#constitutional-tetrad"
+        },
+        {
+          "english_label": "Two Constitutional Aims",
+          "source_target": "core_00.000_preamble.md#two-constitutional-aims"
+        }
+      ]
+    }
+  ]
+}

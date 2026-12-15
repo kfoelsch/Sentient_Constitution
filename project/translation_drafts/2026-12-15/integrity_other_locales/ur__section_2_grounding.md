@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*کسی تعریف کو کھلے عام توڑے بغیر بھی اس کے اطلاق کے وقت اسے محدود کر کے یا نقصان کو اتنے چھوٹے حصوں میں بانٹ کر ٹالا جا سکتا ہے کہ وہ شمار نہ ہوں۔ یہ حصہ ان راستوں کو بند کرتا ہے۔*
+
 **Grounded in**
 
 - Preamble

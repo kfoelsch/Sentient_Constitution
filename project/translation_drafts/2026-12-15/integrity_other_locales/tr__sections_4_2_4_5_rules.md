@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 Bileşenler arası kapsam bütünlüğü kısıtı
+
+*Dört bölüm aynı sistemde, aynı koşullarda ve aynı anda karşılanmalıdır. Her bölümü farklı bir kapsamda geçmek yeterli değildir.*
 
 Bu kısıt tanım bileşenlerine Bölmeme İlkesini uygular. 3-A §4.1 dört bileşenin aynı sistem, koşul ve zaman çerçevesinde birlikte karşılanmasını ister.
 
@@ -15,7 +17,9 @@ Bileşenlerin uyumsuzluğu hem kaçınma hem uyumsuzluktur, bunlar dahil
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 Sistemler arası etkileşim bütünlüğü kısıtı
+
+*Sistem, bağlı olduğu ve etkilediği sistemlerle birlikte değerlendirilir. Zararı başka bir sisteme aktarmak onu ortadan kaldırmaz.*
 
 Sistem daha geniş işlevsel sistem içinde, önemli önceki bağımlılıklar, sonraki etkiler ve etkileşim yollarıyla değerlendirilmelidir. Etkileşim tanımın yönettiği sonuçları önemli ölçüde etkiliyorsa tanımlar etkileşen sistemler boyunca uygulanır.
 
@@ -23,7 +27,9 @@ Sistem daha geniş işlevsel sistem içinde, önemli önceki bağımlılıklar, 
 - yerel uyumu korumak için etkiler başka sistemlere, topluluklara veya çevrelere aktarılır.
 - sınırlar önemli etkileşimleri dışlamakta kullanılır.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 Zamansal bütünlük ve süreklilik kısıtı
+
+*Uyum sürmelidir. Bir kez veya sistem ömrünün tek bir aşamasında geçmek yeterli değildir.*
 
 Yaşam döngüsü boyunca tam işlevsel koşullarda tüm bileşenler sürekli karşılanmalıdır. Güncellemeler, sürüm değişimleri, yeniden eğitim, yapılandırma ve kullanım bağlamı değişimleri dahildir.
 
@@ -33,7 +39,9 @@ Sistem şu durumlarda uyumsuzdur
 - değişikliklerle önceki bileşenleri zayıflatmak ya da geçersiz kılmak.
 - hiçbir aşamada tüm bileşenleri tam koşullarda karşılamadan uyumu aşamalara bölmek.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 Belirsizlik bütünlüğü ve sömürmeme kısıtı
+
+*Belirsizlik asla mazeret değildir. Uyum kesin olarak gösterilemiyorsa sistem olası zararla orantılı önlemler almalıdır.*
 
 Belirsizlikte anlamsal, ölçüm, değerlendirme ve uyum kapsamını olası zarar, bağımlılık ve riske orantılı koşullarda koruyun. Belirsizlik uygulamayı zayıflatmak, geciktirmek veya kaçınmak için kullanılmamalıdır.
 

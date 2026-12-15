@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*即使不公开违反定义，也可以在应用时缩小其范围，或将伤害拆成小到不被计入的部分，从而规避定义。本节堵住这些途径。*
+
 **Grounded in**
 
 - Preamble

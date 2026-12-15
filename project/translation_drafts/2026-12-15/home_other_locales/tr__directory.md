@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [Soyut Katılık](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [Erişilebilirlik](../../../../subcore_03.090_band_participation.md#accessibility)
 - [Hesap verebilirlik](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Hükme bağlama ve uyuşmazlık çözümü](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [Kabul geçiş kapısı](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [Kabul geçiş kapısı ölçütleri](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Benimseme Geçişi](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Benimseme Geçiş Kapısı](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [Benimseme Geçiş Kapısı Ölçütleri](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [Benimseme Geçiş Kaydı](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Karşıt, ölçeklenmiş ve sömürülen koşullar](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Hayvanlara eziyet](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Hayvan yaşamı](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -96,7 +100,7 @@
 - [Özgürlük (Sınırlı eylem yetisi)](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
 - [Tam Koruyucu Etki](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Şans oyunu](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [Koşullu yol](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [Koşullu Yol](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [Canlıya Geçiş](../../../../subcore_03.075_band_continuity.md#go-live)
 - [İyi niyet](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [Yönetişim](../../../../subcore_03.070_band_accountability_2.md#governance)

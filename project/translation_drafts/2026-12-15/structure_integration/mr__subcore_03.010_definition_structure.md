@@ -45,28 +45,28 @@ Subcore 3-A ही **व्याख्या संरचना आणि घ�
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. उद्देश, भूमिका आणि व्याप्ती
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- चतुष्टयाचे घटक: **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
+  - [प्रस्तावना §1 नमुना](../../../../core_00.000_preamble.md#the-model);
+  - [अध्याय दोन §1 उद्देश, भूमिका आणि व्याप्ती](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*या व्याख्या-स्तराने सेवा दिलेली मूल्ये व मर्यादा*);
+  - [अध्याय दोन §14.2 व्याख्या स्तर आणि आवश्यक शिस्ती](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*अध्याय तीन आणि त्याचा Subcore प्रत्येक संज्ञेचा अर्थ, मूल्यांकन व पूर्ततेच्या अटी ठरवतात*).
+- चतुष्टयाचे घटक: **देखरेख**, **उत्तरदायित्व** (व्याख्यांचे निरीक्षणयोग्य वर्तनावर मूल्यांकन व अंमलबजावणी करता आली पाहिजे). प्रमुख उद्दिष्टे: **समुन्नती** · **सातत्य**. [भौतिक हितसंबंध](../../../../core_00.000_preamble.md#material-stake) प्रमाणानुसार समायोजन संपूर्ण अध्यायाला लागू आहे.
 - पुढील संदर्भ:
-  - within this Subcore:
-    - [§3.2 मापन घटक](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 मूल्यांकन घटक](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+  - या Subcore मध्ये:
+    - [§3.2 मापन घटक](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 मूल्यांकन घटक](#33-assessment-components-a--how-it-must-be-assessed) (*मापन (M) नोंदणी मूल्यांकनाच्या कर्तव्यात गुंफलेली आहे; अध्याय तीनच्या व्याख्या O/M/A/C नोंद रचना वापरतात*);
     - [§4 व्याख्या अखंडता आवश्यकता](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+  - व्याख्या-स्तराच्या उर्वरित भागात:
+    - [Subcore 3-B §3 व्याख्या-अखंडता आणि टाळण्यावरील मर्यादा](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C §3 एकमेव अंमलबजावणी आणि भार-वाटप](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [अध्याय तीन दिशादर्शक आणि व्याख्या नकाशा](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - सोबत वाचा:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+  - [अध्याय एक — घटनात्मक मालकी नोंदवही](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [अधिकार स्तर आणि अंतर्गत उतरंड](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [घटनात्मक मर्यादा](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — पुढील अंमलबजावणी, शासन, अंमलबजावणीची साधने, मापन, लेखापरीक्षण व वर्गीकरण यंत्रणांनी याचे पालन करावे.
 
 </details>
 
@@ -162,16 +162,16 @@ Subcore 3-D ते 3-O मधील प्रत्येक व्याख्�
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 Assessment घटक (A) — मूल्यांकन कसे करावे
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
   - तत्त्वे:
     - [Subcore 3-A प्रारंभ](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- पुढील संदर्भ: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- सोबत वाचा: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+    - [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction) — O/M/A/C विभाजनातील A घटकाची भूमिका.
+- पुढील संदर्भ: [Subcore 3-B §3 व्याख्या-अखंडता आणि टाळण्यावरील मर्यादा](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C §3 एकमेव अंमलबजावणी आणि भार-वाटप](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — 3-A व 3-B मधील मूल्यांकन आवश्यकतांचा एकमेव अंमलबजावणी मार्ग; [Subcore 3-C §7 अनुपालन पुरावा मानक](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — त्या अंमलबजावणीसाठी पुराव्याची पर्याप्तता.
+- सोबत वाचा: [अध्याय तीन §3 स्वतंत्र व्याख्या](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — लागू व्याख्या मूल्यांकनाची व्याप्ती व अटी ठरवतात; मूल्यांकन आवश्यकता त्यांच्या स्वीकार व्याप्तीतील अध्याय तीनच्या प्रत्येक लागू व्याख्येशी सुसंगत असाव्यात.
 
 </details>
 
@@ -237,20 +237,20 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. व्याख्या-अखंडतेची आवश्यकता
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वसंदर्भ: [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
+- पूर्वसंदर्भ: [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction) — O/M/A/C घटक रचना आणि संपूर्ण प्रणालीच्या संयुक्त पूर्ततेचा नियम.
 - पुढील संदर्भ:
-  - within this Subcore:
+  - या Subcore मध्ये:
     - [§4.4 संदिग्धतेतील अर्थनिर्णय नियम](#44-interpretation-rule-under-ambiguity);
     - [§5 व्याख्या व्यवस्थेतील सुसंगती](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- सोबत वाचा: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+  - Subcore 3-B आणि 3-C मध्ये:
+    - [Subcore 3-B §3 व्याख्या-अखंडता आणि टाळण्यावरील मर्यादा](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C §3 एकमेव अंमलबजावणी आणि भार-वाटप](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Subcore 3-C §7 अनुपालन पुरावा मानक](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- सोबत वाचा: [Subcore 3-N — पूर्वानुमेयता आणि वाजवीपणे पूर्वानुमेय](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — 3-A ते 3-C मधील प्रत्येक ‘वाजवीपणे पूर्वानुमेय’ याचा लागू अर्थ.
 
 </details>
 
@@ -302,7 +302,7 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. व्याख्या-स्तरभर सुसंगती
-<!-- Trace and definition links use English labels pending localization. -->
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
@@ -310,8 +310,8 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
   - तत्त्वे:
     - [§4 व्याख्या अखंडता आवश्यकता](#4-definition-integrity-requirement)
     - [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction).
-- पुढील संदर्भ: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- सोबत वाचा: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+- पुढील संदर्भ: [Subcore 3-B §4 निरीक्षणयोग्य प्रणाली वर्तनातून अननुपालन](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C §4 व्याख्या-मागोवा आवश्यकता](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C च्या **4**, **3**, **5**, **6** विभागांत अध्याय तीनचा थेट संदर्भ नसताना ‘वाजवीपणे पूर्वानुमेय’ येते.
+- सोबत वाचा: [Subcore 3-N — पूर्वानुमेयता आणि वाजवीपणे पूर्वानुमेय](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — 3-A ते 3-C मधील प्रत्येक ‘वाजवीपणे पूर्वानुमेय’ याचा नियम. संज्ञेची व्याख्या [वाजवीपणे पूर्वानुमेय](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) Subcore 3-N मध्ये आहे.
 
 </details>
 

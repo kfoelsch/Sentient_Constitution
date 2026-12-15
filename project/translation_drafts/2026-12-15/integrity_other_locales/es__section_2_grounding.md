@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*Una definición puede eludirse sin quebrantarla abiertamente, estrechándola al aplicarla o dividiendo un daño en partes demasiado pequeñas para contar. Este apartado cierra esas vías.*
+
 **Grounded in**
 
 - Preamble

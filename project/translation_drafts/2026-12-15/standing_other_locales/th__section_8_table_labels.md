@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | เทียบอายุมนุษย์ 80 ปี — ประโยชน์เพิ่ม / ความสูญเสียที่ก่อ | แกนการมีส่วนร่วม | แกนการละเมิด |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **การมีส่วนร่วมฐานเล็กน้อย** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **ผลกระทบรัฐธรรมนูญเล็กน้อย** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **การมีส่วนร่วมฐานขนาดเล็ก** — reliable, bounded performance above the minimum floor within this impact level. | **ผลกระทบรัฐธรรมนูญขนาดเล็ก** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **การมีส่วนร่วมเชิงบวกอย่างมีนัยสำคัญ** — demonstrable benefit beyond baseline at this impact level. | **ผลกระทบรัฐธรรมนูญอย่างมีนัยสำคัญ** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **การมีส่วนร่วมเชิงบวกที่เด่นชัด** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **ผลกระทบรัฐธรรมนูญที่เด่นชัด** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **การมีส่วนร่วมเชิงบวกด้านดูแลระดับจริงจัง** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **ผลกระทบรัฐธรรมนูญจริงจัง** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **การมีส่วนร่วมเชิงบวกด้านดูแลขนาดใหญ่** — major verified benefit approaching one LEQU. | **ผลกระทบรัฐธรรมนูญขนาดใหญ่** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **แชมเปียนที่ได้รับการยอมรับ** — at least one LEQU of verified, constitutionally aligned benefit. | **ผลกระทบรัฐธรรมนูญรุนแรง** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **แชมเปียนดีเด่น** — verified benefit materially exceeding `s` = 7. | **ผลกระทบรัฐธรรมนูญร้ายแรง** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **แชมเปียนเป็นแบบอย่าง** — verified benefit materially exceeding `s` = 8. | **ผลกระทบรัฐธรรมนูญวิบัติ** — verified loss materially exceeding `s` = 8. |
+| 1 | น้อยกว่าประมาณ **9 วัน** | **การมีส่วนร่วมฐานเล็กน้อย** — การบรรลุเกณฑ์ขั้นต่ำรัฐธรรมนูญที่ตรวจสอบแล้วในขอบเขตประเมิน การเพิ่มที่วัดได้ต่ำกว่า s = 2. | **ผลกระทบรัฐธรรมนูญเล็กน้อย** — ความสูญเสียหรือความบกพร่องปฏิบัติการที่ตรวจสอบแล้วต่ำกว่า s = 2 รวมข้อบกพร่องรูปแบบที่ไม่พิสูจน์ความเสียหายสาระสำคัญ. |
+| 2 | ประมาณ **9–47 วัน** | **การมีส่วนร่วมฐานขนาดเล็ก** — ผลงานจำกัดขอบเขตที่เชื่อถือได้เหนือขั้นต่ำในระดับนี้. | **ผลกระทบรัฐธรรมนูญขนาดเล็ก** — ความสูญเสียจำกัดที่ตรวจสอบแล้วในระดับนี้. |
+| 3 | ประมาณ **47 วัน–8 เดือน** | **การมีส่วนร่วมเชิงบวกอย่างมีนัยสำคัญ** — ประโยชน์พิสูจน์ได้เกินฐานในระดับนี้. | **ผลกระทบรัฐธรรมนูญอย่างมีนัยสำคัญ** — ความสูญเสียมากที่ตรวจสอบแล้วในระดับนี้. |
+| 4 | ประมาณ **8 เดือน–3.2 ปี** | **การมีส่วนร่วมเชิงบวกที่เด่นชัด** — ประโยชน์ตรวจสอบแล้วที่ลึกกว่า ยั่งยืน เกิดซ้ำ ตอบความเปราะบาง หรือกว้างขึ้น. | **ผลกระทบรัฐธรรมนูญที่เด่นชัด** — ความสูญเสียรัฐธรรมนูญสำคัญที่ตรวจสอบแล้ว. |
+| 5 | ประมาณ **3.2–16 ปี** | **การมีส่วนร่วมเชิงบวกด้านดูแลระดับจริงจัง** — การดูแล ประสาน บำรุง ซ่อมอย่างยั่งยืน หรือประโยชน์ต่อเนื่องเทียบเท่า. | **ผลกระทบรัฐธรรมนูญจริงจัง** — ความสูญเสียรัฐธรรมนูญร้ายแรงที่ตรวจสอบแล้ว. |
+| 6 | ประมาณ **16–80 ปี** | **การมีส่วนร่วมเชิงบวกด้านดูแลขนาดใหญ่** — ประโยชน์ใหญ่ที่ตรวจสอบแล้วใกล้หนึ่ง LEQU. | **ผลกระทบรัฐธรรมนูญขนาดใหญ่** — ความสูญเสียมากที่ตรวจสอบแล้วใกล้หนึ่ง LEQU. |
+| 7 | ประมาณ **1–5 ช่วงชีวิต** (**80–400 ปี**) | **แชมเปียนที่ได้รับการยอมรับ** — อย่างน้อยหนึ่ง LEQU ของประโยชน์ที่ตรวจสอบและสอดคล้องรัฐธรรมนูญ. | **ผลกระทบรัฐธรรมนูญรุนแรง** — อย่างน้อยหนึ่ง LEQU ของความสูญเสียรัฐธรรมนูญที่ตรวจสอบแล้ว. |
+| 8 | ประมาณ **5–25 ช่วงชีวิต** (**400–2,000 ปี**) | **แชมเปียนดีเด่น** — ประโยชน์ตรวจสอบแล้วเกิน s = 7 อย่างมีนัยสำคัญ. | **ผลกระทบรัฐธรรมนูญร้ายแรง** — ความสูญเสียตรวจสอบแล้วเกิน s = 7 อย่างมีนัยสำคัญ. |
+| 9 | อย่างน้อย **25 ช่วงชีวิต** (**2,000+ ปี**) | **แชมเปียนเป็นแบบอย่าง** — ประโยชน์ตรวจสอบแล้วเกิน s = 8 อย่างมีนัยสำคัญ. | **ผลกระทบรัฐธรรมนูญวิบัติ** — ความสูญเสียตรวจสอบแล้วเกิน s = 8 อย่างมีนัยสำคัญ. |

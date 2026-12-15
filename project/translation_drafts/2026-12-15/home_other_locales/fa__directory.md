@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [سخت‌گیری انتزاعی](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [دسترس‌پذیری](../../../../subcore_03.090_band_participation.md#accessibility)
 - [پاسخگویی](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [داوری و حل اختلاف](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [دروازهٔ گذار پذیرش](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [معیارهای دروازهٔ گذار پذیرش](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [گذار پذیرش](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [دروازه گذار پذیرش](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [معیارهای دروازه گذار پذیرش](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [سابقه گذار پذیرش](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [حیوان‌آزاری](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [حیات جانوری](../../../../subcore_03.090_band_participation_2.md#animal-life)

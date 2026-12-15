@@ -306,11 +306,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**वळसा रोखणे. भाग म्हणजे विचारविनिमय, प्रतिनिधित्व, भारनिर्धारण, नोंद आणि हक्कांचा संघर्ष. इतर भाग अयशस्वी असताना एक तपासणे अनुपालनभंग आहे. खालीलपैकी कोणतीही बाब स्वतंत्रपणे अनुपालन ठरत नाही**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- हितधारकांच्या अर्थपूर्ण प्रतिनिधित्वाशिवाय प्रकाशित क्रम.
+- आव्हान देता येत नाही किंवा पुन्हा पडताळता येत नाही असे भारनिर्धारण मॉडेल.
+- आवश्यक हक्क-संघर्ष नोंदीशिवाय हक्कांवर परिणाम करणारा बंधनकारक निकाल.
 
 **विभाजनविरोधी तत्त्व** पाहा.
 

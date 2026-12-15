@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [నైరూప్య కఠినత్వం](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [ప్రవేశ్యత](../../../../subcore_03.090_band_participation.md#accessibility)
 - [జవాబుదారీతనం](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [తీర్పు మరియు వివాద పరిష్కారం](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [ఆమోద మార్పు ద్వారం](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [ఆమోద మార్పు ద్వారం ప్రమాణాలు](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [అంగీకార పరివర్తన](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [అంగీకార పరివర్తన ద్వారం](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [అంగీకార పరివర్తన ద్వార ప్రమాణాలు](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [అంగీకార పరివర్తన నమోదు](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [జంతు క్రూరత్వం](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [జంతు జీవితం](../../../../subcore_03.090_band_participation_2.md#animal-life)

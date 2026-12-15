@@ -82,7 +82,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - पूर्ववाहिनी: तत्त्वे: [Subcore 3-A, §3 — व्याख्येचे घटक आणि संयुक्त पूर्तता](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - पश्चवाहिनी:
-  - [Subcore 3-B, विभाग 4 — प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior);
+  - [प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, विभाग 4 — व्याख्या मागोवा-क्षमता अट](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, विभाग 7 — अनुपालन पुरावा मानक](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — प्रस्थिति अभिलेख](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -139,7 +139,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्ववाहिनी: तत्त्वे: [Subcore 3-B, विभाग 3 — व्याख्या सचोटी आणि टाळाटाळ-निरोध बंधने](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 रचनात्मक किंवा अनुप्रयुक्त दुर्बलीकरणामुळे अनुपालनभंग](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- पूर्ववाहिनी: तत्त्वे: [व्याख्या सचोटी आणि टाळाटाळ-निरोध बंधने](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 रचनात्मक किंवा अनुप्रयुक्त दुर्बलीकरणामुळे अनुपालनभंग](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - पश्चवाहिनी: प्रकारांची सूची विभागांमध्ये
   - [4.1](#41-common-evasion-patterns) ते
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
@@ -293,9 +293,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <!-- Trace labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- Upstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream: [प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - in this definition stack and in certification:
     - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);

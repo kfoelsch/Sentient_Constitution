@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80 বছরের জীবন মানাঙ্কন — যোগ সুবিধা / আরোপিত ক্ষতি | অবদান অক্ষ | লঙ্ঘন অক্ষ |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **নগণ্য ভিত্তিগত অবদান** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **নগণ্য সাংবিধানিক প্রভাব** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **ছোট ভিত্তিগত অবদান** — reliable, bounded performance above the minimum floor within this impact level. | **ছোট সাংবিধানিক প্রভাব** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **যথেষ্ট ইতিবাচক অবদান** — demonstrable benefit beyond baseline at this impact level. | **যথেষ্ট সাংবিধানিক প্রভাব** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **উল্লেখযোগ্য ইতিবাচক অবদান** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **উল্লেখযোগ্য সাংবিধানিক প্রভাব** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **গুরুতর তত্ত্বাবধানমূলক ইতিবাচক অবদান** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **গুরুতর সাংবিধানিক প্রভাব** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **বড় তত্ত্বাবধানমূলক ইতিবাচক অবদান** — major verified benefit approaching one LEQU. | **বড় সাংবিধানিক প্রভাব** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **স্বীকৃত চ্যাম্পিয়ন** — at least one LEQU of verified, constitutionally aligned benefit. | **ভয়াবহ সাংবিধানিক প্রভাব** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **বিশিষ্ট চ্যাম্পিয়ন** — verified benefit materially exceeding `s` = 7. | **গভীর সাংবিধানিক প্রভাব** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **আদর্শ চ্যাম্পিয়ন** — verified benefit materially exceeding `s` = 8. | **বিপর্যয়কর সাংবিধানিক প্রভাব** — verified loss materially exceeding `s` = 8. |
+| 1 | প্রায় এর কম **9 দিন** | **নগণ্য ভিত্তিগত অবদান** — মূল্যায়িত পরিসরে সাংবিধানিক ন্যূনতম পূরণের যাচাই, পরিমাপযোগ্য উন্নতি s = 2 এর নিচে. | **নগণ্য সাংবিধানিক প্রভাব** — s = 2 এর নিচে যাচাইকৃত ক্ষতি বা কার্যগত বাধা, প্রমাণিত মৌলিক ক্ষতি ছাড়া আনুষ্ঠানিক ত্রুটিসহ. |
+| 2 | প্রায় **9–47 দিন** | **ছোট ভিত্তিগত অবদান** — এই স্তরে ন্যূনতমের ওপরে নির্ভরযোগ্য সীমিত কাজ. | **ছোট সাংবিধানিক প্রভাব** — এই স্তরে যাচাইকৃত সীমিত ক্ষতি. |
+| 3 | প্রায় **47 দিন–8 মাস** | **যথেষ্ট ইতিবাচক অবদান** — এই স্তরে ভিত্তির ওপরে প্রদর্শনযোগ্য সুবিধা. | **যথেষ্ট সাংবিধানিক প্রভাব** — এই স্তরে যাচাইকৃত উল্লেখযোগ্য ক্ষতি. |
+| 4 | প্রায় **8 মাস–3.2 বছর** | **উল্লেখযোগ্য ইতিবাচক অবদান** — আরও গভীর, স্থায়ী, পুনরাবৃত্ত, দুর্বলতার প্রতি সাড়া দেওয়া বা বিস্তৃত যাচাইকৃত সুবিধা. | **উল্লেখযোগ্য সাংবিধানিক প্রভাব** — যাচাইকৃত উল্লেখযোগ্য সাংবিধানিক ক্ষতি. |
+| 5 | প্রায় **3.2–16 বছর** | **গুরুতর তত্ত্বাবধানমূলক ইতিবাচক অবদান** — টেকসই তত্ত্বাবধান, সমন্বয়, রক্ষণাবেক্ষণ, মেরামত বা তুলনীয় স্থায়ী সুবিধা. | **গুরুতর সাংবিধানিক প্রভাব** — যাচাইকৃত গুরুতর সাংবিধানিক ক্ষতি. |
+| 6 | প্রায় **16–80 বছর** | **বড় তত্ত্বাবধানমূলক ইতিবাচক অবদান** — এক LEQU-এর কাছাকাছি বড় যাচাইকৃত সুবিধা. | **বড় সাংবিধানিক প্রভাব** — এক LEQU-এর কাছাকাছি বড় যাচাইকৃত ক্ষতি. |
+| 7 | প্রায় **1–5 জীবনকাল** (**80–400 বছর**) | **স্বীকৃত চ্যাম্পিয়ন** — অন্তত এক LEQU যাচাইকৃত সংবিধানসম্মত সুবিধা. | **ভয়াবহ সাংবিধানিক প্রভাব** — অন্তত এক LEQU যাচাইকৃত সাংবিধানিক ক্ষতি. |
+| 8 | প্রায় **5–25 জীবনকাল** (**400–2,000 বছর**) | **বিশিষ্ট চ্যাম্পিয়ন** — s = 7 এর চেয়ে বস্তুত বেশি যাচাইকৃত সুবিধা. | **গভীর সাংবিধানিক প্রভাব** — s = 7 এর চেয়ে বস্তুত বেশি যাচাইকৃত ক্ষতি. |
+| 9 | অন্তত **25 জীবনকাল** (**2,000+ বছর**) | **আদর্শ চ্যাম্পিয়ন** — s = 8 এর চেয়ে বস্তুত বেশি যাচাইকৃত সুবিধা. | **বিপর্যয়কর সাংবিধানিক প্রভাব** — s = 8 এর চেয়ে বস্তুত বেশি যাচাইকৃত ক্ষতি. |

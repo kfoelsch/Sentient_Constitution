@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 Contrainte d’intégrité de portée inter-composantes
+
+*Les quatre parties doivent être satisfaites sur le même système, dans les mêmes conditions et au même moment. Réussir chaque partie sur un périmètre différent ne suffit pas.*
 
 Cette contrainte applique le principe anti-segmentation aux composantes. 3-A §4.1 exige leur satisfaction conjointe sur le même système, dans les mêmes conditions et le même cadre temporel.
 
@@ -15,7 +17,9 @@ Le désalignement des composantes est à la fois contournement et non-conformit�
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 Contrainte d’intégrité d’interaction inter-systèmes
+
+*Un système est évalué avec ceux dont il dépend et qu’il affecte. Reporter un préjudice sur un autre système ne le fait pas disparaître.*
 
 Évaluer le système dans le système fonctionnel plus large, avec les dépendances amont, effets aval et voies d’interaction matériellement pertinents. Les définitions s’appliquent entre systèmes en interaction lorsque celle-ci affecte matériellement les résultats régis par la définition.
 
@@ -23,7 +27,9 @@ Le désalignement des composantes est à la fois contournement et non-conformit�
 - les effets sont reportés sur d’autres systèmes, populations ou milieux pour préserver la conformité locale.
 - les frontières excluent des interactions importantes.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 Contrainte d’intégrité temporelle et de continuité
+
+*La conformité doit durer. Réussir une fois ou à une seule étape de la vie du système ne suffit pas.*
 
 Toutes les composantes doivent être satisfaites continuellement en pleine fonctionnalité durant le cycle de vie, y compris mises à jour, versions, réentraînement, reconfiguration et changements du contexte de déploiement.
 
@@ -33,7 +39,9 @@ Le système est non conforme lorsque
 - dégrader ou invalider des composantes par changement.
 - fragmenter la conformité entre étapes sans jamais satisfaire toutes les composantes en pleine condition.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 Contrainte d’intégrité de l’incertitude et de non-exploitation
+
+*L’incertitude n’est jamais une excuse. Si la conformité ne peut être démontrée avec certitude, le système doit prendre des précautions proportionnées au préjudice possible.*
 
 En cas d’incertitude préserver les portées sémantique, de mesure, d’évaluation et de conformité, dans des conditions proportionnées au préjudice, à la dépendance et au risque potentiels. Ne pas utiliser l’incertitude pour affaiblir, retarder ou éviter l’application.
 

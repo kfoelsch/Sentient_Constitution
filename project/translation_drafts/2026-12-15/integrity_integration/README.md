@@ -35,3 +35,13 @@ custody scope and subsection map. The current §5 Trace and source links for
 §§5.1–5.3 are included. §1 now links the apex and band examples. The §5 routing
 uses condensed prose in places; source list structure and Trace labels still
 need reconciliation and fluent review. No published translation changed.
+
+## Detail and navigation pass
+
+The six integrated drafts now localize Trace headings, previous/next labels,
+and selected internal links using their existing section headings. External
+titles and Trace explanations remain partly English. The
+[English routing reference](trace_routes_english.json) preserves the current
+source widgets and their root-relative targets for all 19 locales. It supplies
+no localized prose. Run `python3 build_trace_routes.py --check` from this
+directory to verify it. All changes remain provisional and unreviewed.

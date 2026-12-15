@@ -307,11 +307,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**우회 방지. 구성 부분은 숙의, 대표, 가중치, 기록, 권리 충돌이다. 다른 부분이 실패한 상태에서 하나만 확인하면 비준수이다. 다음 어느 것도 단독으로는 준수가 아니다**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- 실질적인 이해관계자 대표 없이 공표된 절차.
+- 이의를 제기하거나 재검증할 수 없는 가중치 모델.
+- 필수 권리 충돌 기록 없이 권리에 영향을 미치는 구속력 있는 결과.
 
 **분할 방지 원칙**을 참조한다.
 

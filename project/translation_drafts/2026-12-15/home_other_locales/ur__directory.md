@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [خلاصہ سختی](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [رسائی پذیری](../../../../subcore_03.090_band_participation.md#accessibility)
 - [جوابدہی](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [فیصلہ اور تنازعے کا حل](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [باقاعدہ قبولیت کی منتقلی کا دروازہ](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [باقاعدہ قبولیت کی منتقلی کے دروازے کے معیار](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [قبولیت کی منتقلی](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [قبولیت کی منتقلی کا دروازہ](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [قبولیت کی منتقلی کے دروازے کے معیارات](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [قبولیت کی منتقلی کا ریکارڈ](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [مخالفانہ، پیمانہ شدہ، اور استحصالی شرائط](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [جانوروں پر ظلم](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [حیوانی زندگی](../../../../subcore_03.090_band_participation_2.md#animal-life)

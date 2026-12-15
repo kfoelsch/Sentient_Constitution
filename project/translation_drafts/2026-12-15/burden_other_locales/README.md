@@ -54,3 +54,17 @@ including the practical-verification outcome. §7 adds the current 3-A/3-B,
 Combine these with the charter drafts and the historical evidence fields.
 The excerpts are unreviewed. Trace and navigation, full integration,
 terminology, and historical provenance still need review.
+
+## Charter, evidence and navigation detail
+
+The 13 §5 requirement excerpts now group access and failure conditions under
+the four source headings. Charter links have provisional descriptive labels.
+The §7 condition excerpts now group evidence requirements and include the four
+scientific-integrity subitems and representative operating conditions. These
+are separate excerpts and need full assembly and independent semantic and fluent
+review. Historical provenance and terminology remain unverified.
+
+The [English Trace reference](../burden_integration/trace_routes_english.json)
+contains the four source widgets for all locales. Resolve targets from the
+repository root. Trace prose, external labels and navigation still require
+localization.

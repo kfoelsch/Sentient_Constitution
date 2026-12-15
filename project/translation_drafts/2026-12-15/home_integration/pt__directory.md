@@ -1,5 +1,7 @@
 <!-- AI-assisted partial directory draft. English source: core_03.000_definitions_home.md; SHA-256 2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc. Historical input: ../home_recovery/pt__core_03.000_definitions_home.md. Unreviewed, not ready for synchronization. Labels without a reliable prior translation remain English. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 <details>
 <summary><strong><span style="color: #2563eb;">Diretório alfabético — definições e agrupamentos</span></strong></summary>
 
@@ -21,10 +23,10 @@ O diretório lista Definitions A–Z e Clusters A–Z separadamente. Cada rótul
 - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Adjudicação e resolução de disputas](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Transição de adoção](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [Portão de transição de adoção](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [Critérios do portão de transição de adoção](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [Registro de transição de adoção](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Condições adversárias, escaladas e exploradas](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Crueldade contra animais](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Vida animal](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -145,7 +147,7 @@ O diretório lista Definitions A–Z e Clusters A–Z separadamente. Cada rótul
 - [Máximo Efeito Protetivo](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Funding Cycle](../../../../subcore_03.075_band_continuity.md#funding-cycle)
 - [Jogo de azar](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [Percurso condicionado](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [Via condicionada](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [Entrada em operação](../../../../subcore_03.075_band_continuity.md#go-live)
 - [Boa-fé](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance)

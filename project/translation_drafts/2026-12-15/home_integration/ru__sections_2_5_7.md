@@ -311,11 +311,11 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
-**Anti-bypass.** Compartments: deliberation, representation, weighting, record, and rights-collision. Checking one while the others fail is non-compliant; none of these counts as compliance on its own:
+**Предотвращение обхода. Части включают обсуждение, представительство, взвешивание, запись и конфликт прав. Проверка одной части при несоблюдении остальных означает несоблюдение требования. Ни один из следующих случаев сам по себе не означает соблюдения**
 
-- a published sequence without meaningful stakeholder representation;
-- a weighting model that cannot be contested or revalidated; or
-- a binding rights-affecting outcome without the required rights-collision record.
+- опубликованная последовательность без содержательного представительства заинтересованных сторон.
+- модель взвешивания, которую нельзя оспорить или повторно проверить.
+- обязательный результат, затрагивающий права, без требуемой записи конфликта прав.
 
 См. **Принцип противодействия сегментации**.
 

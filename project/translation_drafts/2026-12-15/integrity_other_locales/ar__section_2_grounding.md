@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*يمكن التحايل على تعريف دون خرقه علنًا، بتضييقه عند تطبيقه أو بتقسيم الضرر إلى أجزاء أصغر من أن تُحتسب. يغلق هذا القسم تلك السبل.*
+
 **Grounded in**
 
 - Preamble

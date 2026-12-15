@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 قيد سلامة النطاق عبر المكوّنات
+
+*يجب استيفاء الأجزاء الأربعة في النظام نفسه وتحت الظروف نفسها وفي الوقت نفسه. لا يكفي اجتياز كل جزء في نطاق مختلف.*
 
 تطبق هذه القيود مبدأ منع التجزئة على أجزاء التعريف. تتطلب 3-A §4.1 استيفاء الأجزاء الأربعة معاً للنظام نفسه وفي الظروف والإطار الزمني نفسيهما.
 
@@ -15,7 +17,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 قيد سلامة التفاعل عبر الأنظمة
+
+*يُقيّم النظام مع الأنظمة التي يعتمد عليها ويؤثر فيها. نقل الضرر إلى نظام آخر لا يزيله.*
 
 يُقيّم النظام ضمن النظام الوظيفي الأوسع، بما يشمل التبعيات السابقة والآثار اللاحقة ومسارات التفاعل ذات الصلة الجوهرية. تطبق التعريفات عبر الأنظمة المتفاعلة حين تؤثر جوهرياً في النتائج التي تحكمها.
 
@@ -23,7 +27,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 - ينقل الآثار إلى أنظمة أو سكان أو بيئات أخرى للحفاظ على الامتثال المحلي.
 - تستخدم حدود النظام لاستبعاد آثار تفاعل جوهرية.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 قيد السلامة الزمنية والاستمرارية
+
+*يجب أن يستمر الامتثال. لا يكفي الاجتياز مرة واحدة أو في مرحلة واحدة من حياة النظام.*
 
 يجب استيفاء جميع الأجزاء باستمرار في ظروف التشغيل الوظيفي الكاملة طوال دورة الحياة، بما فيها التحديثات وتغيير النسخ وإعادة التدريب وإعادة التهيئة وتغير سياق النشر.
 
@@ -33,7 +39,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 - تدهور الأجزاء المستوفاة سابقاً أو إبطالها بتغير النظام.
 - تجزئة الامتثال عبر مراحل لا تستوفي أي منها جميع الأجزاء بالكامل.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 قيد سلامة عدم اليقين وعدم الاستغلال
+
+*عدم اليقين ليس عذرًا. عندما يتعذر إثبات الامتثال يقينًا، يجب اتخاذ احتياطات تتناسب مع الضرر المحتمل.*
 
 عند عدم اليقين تحفظ التعريفات كامل نطاق الدلالة والقياس والتقييم والامتثال في ظروف تتناسب مع الضرر والتبعية والخطر المحتمل. لا يستخدم الشك لإضعاف التطبيق أو تأخيره أو تجنبه.
 

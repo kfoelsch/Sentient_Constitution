@@ -45,28 +45,28 @@ Subcore 3-A adalah pemilik konstitusional **struktur definisi dan keselarasan ko
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Tujuan, Peran, dan Lingkup
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- Kaki tetrad: **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
+  - [Pembukaan §1 Model](../../../../core_00.000_preamble.md#the-model);
+  - [Bab Dua §1 Tujuan, Peran, dan Cakupan](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*nilai dan batasan yang dilayani tumpukan definisi ini*);
+  - [Bab Dua §14.2 Lapisan Definisi dan Disiplin yang Diwajibkan](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Bab Tiga dan subcore-nya mengatur makna, penilaian, dan syarat pemenuhan setiap istilah*).
+- Kaki tetrad: **pengawasan**, **akuntabilitas** (definisi harus dapat dinilai dan ditegakkan berdasarkan perilaku teramati). Tujuan utama: **Berkembang** · **Kesinambungan**. [taruhan material](../../../../core_00.000_preamble.md#material-stake) penskalaan berlaku di seluruh bab.
 - Hilir:
-  - within this Subcore:
-    - [§3.2 Komponen Pengukuran](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 Komponen Penilaian](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+  - dalam Subcore ini:
+    - [§3.2 Komponen Pengukuran](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 Komponen Penilaian](#33-assessment-components-a--how-it-must-be-assessed) (*register Pengukuran (M) terjalin dengan kewajiban penilaian; bentuk entri O/M/A/C digunakan oleh definisi Bab Tiga*);
     - [§4 Persyaratan Integritas Definisi](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+  - dalam bagian lain tumpukan definisi:
+    - [Subcore 3-B §3 Integritas Definisi dan Batasan Antipengelakan](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C §3 Penegakan Eksklusif dan Alokasi Beban](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Kompas dan Peta Definisi Bab Tiga](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Baca bersama:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+  - [Bab Satu — register pemilik konstitusional](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [Tumpukan Otoritas dan Hierarki Internal](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Batasan Konstitusional](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — mekanisme penegakan, tata kelola, implementasi, pengukuran, audit, dan klasifikasi selanjutnya wajib mematuhi ini.
 
 </details>
 
@@ -162,16 +162,16 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan M de
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 Komponen Penilaian (A) — Cara Menilainya
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu:
   - Prinsip:
     - [Pembukaan Subcore 3-A](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- Hilir: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Baca bersama: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+    - [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — peran komponen A dalam penguraian O/M/A/C.
+- Hilir: [Subcore 3-B §3 Integritas Definisi dan Batasan Antipengelakan](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C §3 Penegakan Eksklusif dan Alokasi Beban](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — jalur penegakan eksklusif bagi persyaratan penilaian dalam Subcore 3-A dan 3-B; [Subcore 3-C §7 Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — kecukupan bukti bagi penegakan itu.
+- Baca bersama: [Bab Tiga §3 Definisi Independen](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — definisi yang berlaku mengatur lingkup dan kondisi penilaian; persyaratan penilaian berlaku konsisten dengan setiap definisi Bab Tiga yang berlaku dalam lingkup penerimaannya.
 
 </details>
 
@@ -237,20 +237,20 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan C de
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. Persyaratan Integritas Definisi
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
-- Hulu: [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
+- Hulu: [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — struktur komponen O/M/A/C dan aturan pemenuhan bersama untuk seluruh sistem.
 - Hilir:
-  - within this Subcore:
+  - dalam Subcore ini:
     - [§4.4 Aturan Penafsiran dalam Ambiguitas](#44-interpretation-rule-under-ambiguity);
     - [§5 Konsistensi dalam Tumpukan Definisi](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Baca bersama: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+  - dalam Subcore 3-B dan 3-C:
+    - [Subcore 3-B §3 Integritas Definisi dan Batasan Antipengelakan](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subcore 3-C §3 Penegakan Eksklusif dan Alokasi Beban](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Subcore 3-C §7 Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- Baca bersama: [Subcore 3-N — Keterdugaan dan Dapat Diperkirakan Secara Wajar](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — makna yang berlaku bagi setiap “dapat diperkirakan secara wajar” dalam Subcore 3-A sampai 3-C.
 
 </details>
 
@@ -302,7 +302,7 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. Konsistensi di Seluruh Tumpukan Definisi
-<!-- Trace and definition links use English labels pending localization. -->
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
@@ -310,8 +310,8 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
   - Prinsip:
     - [§4 Persyaratan Integritas Definisi](#4-definition-integrity-requirement)
     - [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction).
-- Hilir: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- Baca bersama: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+- Hilir: [Subcore 3-B §4 Ketidakpatuhan dari Perilaku Sistem yang Teramati](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C §4 Persyaratan Ketertelusuran Definisi](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C bagian **4**, **3**, **5**, dan **6** memuat “dapat diperkirakan secara wajar” tanpa rujukan langsung ke Bab Tiga.
+- Baca bersama: [Subcore 3-N — Keterdugaan dan Dapat Diperkirakan Secara Wajar](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — aturan bagi setiap “dapat diperkirakan secara wajar” dalam Subcore 3-A sampai 3-C. Istilah itu sendiri didefinisikan di [Dapat Diperkirakan Secara Wajar](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) dalam Subcore 3-N.
 
 </details>
 

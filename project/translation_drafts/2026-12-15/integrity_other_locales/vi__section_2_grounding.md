@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*Có thể né một định nghĩa mà không công khai vi phạm bằng cách thu hẹp nó khi áp dụng hoặc chia thiệt hại thành những phần quá nhỏ để được tính. Phần này đóng các lối đó.*
+
 **Grounded in**
 
 - Preamble

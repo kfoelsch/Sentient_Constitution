@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | کالیبراسیون عمر 80 ساله — منفعت افزوده / زیان تحمیل‌شده | محور مشارکت | محور نقض |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **مشارکت پایه جزئی** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **اثر قانون اساسی جزئی** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **مشارکت پایه کوچک** — reliable, bounded performance above the minimum floor within this impact level. | **اثر قانون اساسی کوچک** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **مشارکت مثبت قابل توجه** — demonstrable benefit beyond baseline at this impact level. | **اثر قانون اساسی قابل توجه** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **مشارکت مثبت چشمگیر** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **اثر قانون اساسی چشمگیر** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **مشارکت مثبت جدی در سرپرستی** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **اثر قانون اساسی جدی** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **مشارکت مثبت عمده در سرپرستی** — major verified benefit approaching one LEQU. | **اثر قانون اساسی عمده** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **قهرمان شناخته‌شده** — at least one LEQU of verified, constitutionally aligned benefit. | **اثر قانون اساسی شدید** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **قهرمان ممتاز** — verified benefit materially exceeding `s` = 7. | **اثر قانون اساسی بسیار شدید** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **قهرمان نمونه** — verified benefit materially exceeding `s` = 8. | **اثر قانون اساسی فاجعه‌بار** — verified loss materially exceeding `s` = 8. |
+| 1 | کمتر از حدود **9 روز** | **مشارکت پایه جزئی** — برآوردن تأییدشده کف قانون اساسی در دامنه ارزیابی، با بهبود قابل سنجش زیر s = 2. | **اثر قانون اساسی جزئی** — زیان یا اختلال عملیاتی تأییدشده زیر s = 2، شامل نقص رسمی بدون زیان اساسی اثبات‌شده. |
+| 2 | حدود **9–47 روز** | **مشارکت پایه کوچک** — عملکرد قابل اعتماد و محدود بالاتر از کف در این سطح. | **اثر قانون اساسی کوچک** — زیان محدود تأییدشده در این سطح. |
+| 3 | حدود **47 روز–8 ماه** | **مشارکت مثبت قابل توجه** — منفعت قابل اثبات فراتر از مبنا در این سطح. | **اثر قانون اساسی قابل توجه** — زیان قابل توجه تأییدشده در این سطح. |
+| 4 | حدود **8 ماه–3.2 سال** | **مشارکت مثبت چشمگیر** — منفعت تأییدشده عمیق‌تر، پایدار، تکراری، پاسخگو به آسیب‌پذیری یا گسترده‌تر. | **اثر قانون اساسی چشمگیر** — زیان چشمگیر قانون اساسی تأییدشده. |
+| 5 | حدود **3.2–16 سال** | **مشارکت مثبت جدی در سرپرستی** — سرپرستی، هماهنگی، نگهداری، تعمیر پایدار یا منفعت مداوم مشابه. | **اثر قانون اساسی جدی** — زیان جدی قانون اساسی تأییدشده. |
+| 6 | حدود **16–80 سال** | **مشارکت مثبت عمده در سرپرستی** — منفعت عمده تأییدشده نزدیک به یک LEQU. | **اثر قانون اساسی عمده** — زیان عمده تأییدشده نزدیک به یک LEQU. |
+| 7 | حدود **1–5 طول عمر** (**80–400 سال**) | **قهرمان شناخته‌شده** — دست‌کم یک LEQU منفعت تأییدشده و همسو با قانون اساسی. | **اثر قانون اساسی شدید** — دست‌کم یک LEQU زیان قانون اساسی تأییدشده. |
+| 8 | حدود **5–25 طول عمر** (**400–2,000 سال**) | **قهرمان ممتاز** — منفعت تأییدشده به‌طور مادی بالاتر از s = 7. | **اثر قانون اساسی بسیار شدید** — زیان تأییدشده به‌طور مادی بالاتر از s = 7. |
+| 9 | دست‌کم **25 طول عمر** (**2,000+ سال**) | **قهرمان نمونه** — منفعت تأییدشده به‌طور مادی بالاتر از s = 8. | **اثر قانون اساسی فاجعه‌بار** — زیان تأییدشده به‌طور مادی بالاتر از s = 8. |

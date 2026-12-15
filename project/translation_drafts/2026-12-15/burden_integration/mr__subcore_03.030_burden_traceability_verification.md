@@ -153,27 +153,31 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - **शब्दरचनेने व्याप्ती कमी होत नाही:** सनदेची व्याप्ती अरुंद लिहिल्याने निरीक्षणाची व्याप्ती कमी होत नाही. ती प्रणाली प्रत्यक्ष काय करते आणि त्यावर काय अवलंबून आहे यानुसार ठरते ([अध्याय पाच §9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **प्रणालींनी पुढील बाबी कराव्यात.**
-- योग्य अधिकार असलेल्या किंवा प्रभावित पक्षांना विभाग 4 पूर्ण करता यावा म्हणून घटक, डेटा आणि परस्परक्रिया यांची पुरेशी निरीक्षणक्षमता, मापन साधने व प्रवेश प्रमाणबद्ध पद्धती, संसाधने आणि अटींसह द्यावा.
-- अननुपालन ओळखणे, त्यावर आक्षेप घेणे व प्रतिसाद देणे शक्य राहील अशा वेळेत प्रवेश द्यावा.
-- तुकडे, एकत्रीकरण किंवा गोंधळामुळे न लपता माहिती पूर्ण व पडताळणीस उपयुक्त ठेवावी.
-- मूल्यमापनाच्या अटींनुसार महत्त्वाचा O/M/A/C भाग पाहता, मोजता किंवा पडताळता न आल्यास ते अननुपालन मानावे.
-- रचना, अपारदर्शक वास्तुरचना, बाह्य अवलंबित्व किंवा तृतीय पक्ष घटकांच्या मर्यादा रचनेतील अपयश मानून बदल, निर्बंध किंवा वगळणे यांद्वारे सोडवाव्यात. त्या सूट देत नाहीत.
-- पूर्ण मागोवा शक्य नसल्यास प्रभावित व्याख्या भाग आणि त्यांवर अवलंबून अनुपालन दावे अननुपालनाचे मानावेत.
+- नकाशा तपासण्यासाठी पुरेसा प्रवेश द्या
+  - योग्य अधिकार असलेल्या किंवा प्रभावित पक्षांना विभाग 4 पूर्ण करता यावा म्हणून घटक, डेटा आणि परस्परक्रिया यांची पुरेशी निरीक्षणक्षमता, मापन साधने व प्रवेश प्रमाणबद्ध पद्धती, संसाधने आणि अटींसह द्यावा.
+  - अननुपालन ओळखणे, त्यावर आक्षेप घेणे व प्रतिसाद देणे शक्य राहील अशा वेळेत प्रवेश द्यावा.
+  - तुकडे, एकत्रीकरण किंवा गोंधळामुळे न लपता माहिती पूर्ण व पडताळणीस उपयुक्त ठेवावी.
+- प्रवेशातील त्रुटी अपयश माना
+  - मूल्यमापनाच्या अटींनुसार महत्त्वाचा O/M/A/C भाग पाहता, मोजता किंवा पडताळता न आल्यास ते अननुपालन मानावे.
+  - रचना, अपारदर्शक वास्तुरचना, बाह्य अवलंबित्व किंवा तृतीय पक्ष घटकांच्या मर्यादा रचनेतील अपयश मानून बदल, निर्बंध किंवा वगळणे यांद्वारे सोडवाव्यात. त्या सूट देत नाहीत.
+  - पूर्ण मागोवा शक्य नसल्यास प्रभावित व्याख्या भाग आणि त्यांवर अवलंबून अनुपालन दावे अननुपालनाचे मानावेत.
 
 **प्रणालींनी पुढील गोष्टी करू नयेत.**
-- वाजवीपणे पूर्वानुमान करता येणाऱ्या स्थितीत ही अट पूर्ण होण्यास अडथळा आणणाऱ्या घटकांवर अवलंबून राहू नये.
-- खर्च, गुंतागुंत, विलंब, प्रवेश मर्यादा किंवा माहितीच्या अटींनी स्वतंत्र पडताळणीला महत्त्वपूर्ण बाधा आणू नये.
-- प्रत्यक्ष पडताळणी शक्य नसताना केवळ सैद्धांतिक शक्यतेवर अवलंबून राहू नये. तांत्रिकदृष्ट्या शक्य पण प्रत्यक्ष अशक्य असल्यास अनुपालन दावे अननुपालनाचे आहेत.
-- आवश्यकतेपेक्षा अधिक अनुपालनाचा दावा करणाऱ्या प्रणालीवर किंवा कर्त्यावर अवलंबित्व लादू नये.
+- तपासणीचे अडथळे निर्माण करणे किंवा समर्थनीय ठरवणे
+  - वाजवीपणे पूर्वानुमान करता येणाऱ्या स्थितीत ही अट पूर्ण होण्यास अडथळा आणणाऱ्या घटकांवर अवलंबून राहू नये.
+- स्वतंत्र तपासणी प्रत्यक्षात कठीण करणे
+  - खर्च, गुंतागुंत, विलंब, प्रवेश मर्यादा किंवा माहितीच्या अटींनी स्वतंत्र पडताळणीला महत्त्वपूर्ण बाधा आणू नये.
+  - प्रत्यक्ष पडताळणी शक्य नसताना केवळ सैद्धांतिक शक्यतेवर अवलंबून राहू नये. तांत्रिकदृष्ट्या शक्य पण प्रत्यक्ष अशक्य असल्यास अनुपालन दावे अननुपालनाचे आहेत.
+  - आवश्यकतेपेक्षा अधिक अनुपालनाचा दावा करणाऱ्या प्रणालीवर किंवा कर्त्यावर अवलंबित्व लादू नये.
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 ### 6. सुरक्षा-बंधनांतर्गत निरीक्षणीयता आणि सत्यापन नियम
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वसंदर्भ: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- पूर्वसंदर्भ: [Subcore 3-C §4 — व्याख्या-मागोवा आवश्यकता](#4-definition-traceability-requirement).
 - पुढील संदर्भ:
   - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C विभाग 7 अनुपालन पुरावा मानक](#7-compliance-evidence-standard)
@@ -217,7 +221,7 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
   - [अध्याय तीन](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -231,7 +235,7 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - पुढील संदर्भ: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - सोबत वाचा:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — व्याख्या-मागोवा आवश्यकता](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

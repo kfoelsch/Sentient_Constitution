@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80 ஆண்டு மனித அளவுத்திருத்தம் — சேர்த்த நன்மை / சுமத்திய இழப்பு | பங்களிப்பு அச்சு | மீறல் அச்சு |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **சிறிய அடிப்படைப் பங்களிப்பு** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **சிறிய அரசியலமைப்புத் தாக்கம்** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **குறைந்த அடிப்படைப் பங்களிப்பு** — reliable, bounded performance above the minimum floor within this impact level. | **குறைந்த அரசியலமைப்புத் தாக்கம்** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **கணிசமான நேர்மறைப் பங்களிப்பு** — demonstrable benefit beyond baseline at this impact level. | **கணிசமான அரசியலமைப்புத் தாக்கம்** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **குறிப்பிடத்தக்க நேர்மறைப் பங்களிப்பு** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **குறிப்பிடத்தக்க அரசியலமைப்புத் தாக்கம்** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **தீவிர பராமரிப்பு நேர்மறைப் பங்களிப்பு** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **தீவிர அரசியலமைப்புத் தாக்கம்** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **பெரும் பராமரிப்பு நேர்மறைப் பங்களிப்பு** — major verified benefit approaching one LEQU. | **பெரும் அரசியலமைப்புத் தாக்கம்** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **அங்கீகரிக்கப்பட்ட சாம்பியன்** — at least one LEQU of verified, constitutionally aligned benefit. | **கடுமையான அரசியலமைப்புத் தாக்கம்** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **சிறப்புற்ற சாம்பியன்** — verified benefit materially exceeding `s` = 7. | **மிகக் கடுமையான அரசியலமைப்புத் தாக்கம்** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **முன்மாதிரி சாம்பியன்** — verified benefit materially exceeding `s` = 8. | **பேரழிவான அரசியலமைப்புத் தாக்கம்** — verified loss materially exceeding `s` = 8. |
+| 1 | சுமார் அளவுக்குக் குறைவு **9 நாட்கள்** | **சிறிய அடிப்படைப் பங்களிப்பு** — மதிப்பிட்ட எல்லையில் அரசியலமைப்புக் குறைந்தபட்சம் நிறைவேறியதன் சரிபார்ப்பு, அளக்கக்கூடிய உயர்வு s = 2 க்குக் கீழ். | **சிறிய அரசியலமைப்புத் தாக்கம்** — s = 2 க்குக் கீழ் சரிபார்த்த இழப்பு அல்லது செயல்பாட்டுக் குறை, நிரூபித்த தீங்கில்லாத முறையான குறை உட்பட. |
+| 2 | சுமார் **9–47 நாட்கள்** | **குறைந்த அடிப்படைப் பங்களிப்பு** — இந்நிலையில் குறைந்தபட்சத்திற்கு மேல் நம்பகமான வரையறுக்கப்பட்ட செயல்பாடு. | **குறைந்த அரசியலமைப்புத் தாக்கம்** — இந்நிலையில் சரிபார்த்த வரையறுக்கப்பட்ட இழப்பு. |
+| 3 | சுமார் **47 நாட்கள்–8 மாதங்கள்** | **கணிசமான நேர்மறைப் பங்களிப்பு** — இந்நிலையில் அடிப்படைக்கு மேல் காட்டக்கூடிய நன்மை. | **கணிசமான அரசியலமைப்புத் தாக்கம்** — இந்நிலையில் சரிபார்த்த கணிசமான இழப்பு. |
+| 4 | சுமார் **8 மாதங்கள்–3.2 ஆண்டுகள்** | **குறிப்பிடத்தக்க நேர்மறைப் பங்களிப்பு** — ஆழமான, நீடித்த, மீண்டும் நிகழும், பாதிப்புநிலைக்குப் பதிலளிக்கும் அல்லது விரிந்த சரிபார்த்த நன்மை. | **குறிப்பிடத்தக்க அரசியலமைப்புத் தாக்கம்** — சரிபார்த்த குறிப்பிடத்தக்க அரசியலமைப்பு இழப்பு. |
+| 5 | சுமார் **3.2–16 ஆண்டுகள்** | **தீவிர பராமரிப்பு நேர்மறைப் பங்களிப்பு** — நீடித்த பராமரிப்பு, ஒருங்கிணைப்பு, பேணல், பழுது அல்லது ஒத்த தொடர்நன்மை. | **தீவிர அரசியலமைப்புத் தாக்கம்** — சரிபார்த்த கடுமையான அரசியலமைப்பு இழப்பு. |
+| 6 | சுமார் **16–80 ஆண்டுகள்** | **பெரும் பராமரிப்பு நேர்மறைப் பங்களிப்பு** — ஒரு LEQU க்கு நெருங்கும் பெரிய சரிபார்த்த நன்மை. | **பெரும் அரசியலமைப்புத் தாக்கம்** — ஒரு LEQU க்கு நெருங்கும் பெரிய சரிபார்த்த இழப்பு. |
+| 7 | சுமார் **1–5 வாழ்நாள்** (**80–400 ஆண்டுகள்**) | **அங்கீகரிக்கப்பட்ட சாம்பியன்** — குறைந்தது ஒரு LEQU சரிபார்த்த அரசியலமைப்புக்கு இணங்கும் நன்மை. | **கடுமையான அரசியலமைப்புத் தாக்கம்** — குறைந்தது ஒரு LEQU சரிபார்த்த அரசியலமைப்பு இழப்பு. |
+| 8 | சுமார் **5–25 வாழ்நாள்** (**400–2,000 ஆண்டுகள்**) | **சிறப்புற்ற சாம்பியன்** — s = 7 ஐ முக்கியமாக மீறும் சரிபார்த்த நன்மை. | **மிகக் கடுமையான அரசியலமைப்புத் தாக்கம்** — s = 7 ஐ முக்கியமாக மீறும் சரிபார்த்த இழப்பு. |
+| 9 | குறைந்தது **25 வாழ்நாள்** (**2,000+ ஆண்டுகள்**) | **முன்மாதிரி சாம்பியன்** — s = 8 ஐ முக்கியமாக மீறும் சரிபார்த்த நன்மை. | **பேரழிவான அரசியலமைப்புத் தாக்கம்** — s = 8 ஐ முக்கியமாக மீறும் சரிபார்த்த இழப்பு. |

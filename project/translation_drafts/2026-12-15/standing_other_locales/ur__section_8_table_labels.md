@@ -1,4 +1,4 @@
-<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions, units and headers retain English pending review. -->
+<!-- Unreviewed §8 table labels and calibration anchor. Source SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. Descriptions and units are draft translations. Headers and descriptions require review. -->
 
 **Human-readable anchor**
 
@@ -6,14 +6,14 @@
 
 **Table 2**
 
-| `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
+| `s` | 80 سالہ انسانی معیار — شامل فائدہ / عائد نقصان | شراکت محور | خلاف ورزی محور |
 | ---: | --- | --- | --- |
-| 1 | Less than about **9 days** | **معمولی بنیادی شراکت** — verified satisfaction of the constitutional floor for the assessed scope; any measurable uplift remains below `s` = 2. | **معمولی آئینی اثر** — verified loss or operational impairment below `s` = 2, including a formal defect without proven substantive harm. |
-| 2 | About **9–47 days** | **چھوٹی بنیادی شراکت** — reliable, bounded performance above the minimum floor within this impact level. | **چھوٹا آئینی اثر** — verified bounded loss at this impact level. |
-| 3 | About **47 days–8 months** | **نمایاں مثبت شراکت** — demonstrable benefit beyond baseline at this impact level. | **نمایاں آئینی اثر** — verified substantial loss at this impact level. |
-| 4 | About **8 months–3.2 years** | **اہم مثبت شراکت** — deeper, lasting, repeated, vulnerability-responsive, or broader verified benefit. | **اہم آئینی اثر** — verified significant constitutional loss. |
-| 5 | About **3.2–16 years** | **سنگین نگہداشت مثبت شراکت** — durable stewardship, coordination, maintenance, repair, or comparable sustained benefit. | **سنگین آئینی اثر** — verified serious constitutional loss. |
-| 6 | About **16–80 years** | **بڑی نگہداشت مثبت شراکت** — major verified benefit approaching one LEQU. | **بڑا آئینی اثر** — major verified loss approaching one LEQU. |
-| 7 | About **1–5 lifetimes** (**80–400 years**) | **تسلیم شدہ چیمپئن** — at least one LEQU of verified, constitutionally aligned benefit. | **شدید آئینی اثر** — at least one LEQU of verified constitutional loss. |
-| 8 | About **5–25 lifetimes** (**400–2,000 years**) | **ممتاز چیمپئن** — verified benefit materially exceeding `s` = 7. | **انتہائی سنگین آئینی اثر** — verified loss materially exceeding `s` = 7. |
-| 9 | At least **25 lifetimes** (**2,000+ years**) | **مثالی چیمپئن** — verified benefit materially exceeding `s` = 8. | **تباہ کن آئینی اثر** — verified loss materially exceeding `s` = 8. |
+| 1 | تقریباً سے کم **9 دن** | **معمولی بنیادی شراکت** — جانچے گئے دائرے میں آئینی کم از کم حد کی تصدیق شدہ تکمیل، قابل پیمائش اضافہ s = 2 سے کم. | **معمولی آئینی اثر** — s = 2 سے کم تصدیق شدہ نقصان یا عملی خرابی، ثابت بنیادی ضرر کے بغیر رسمی نقص سمیت. |
+| 2 | تقریباً **9–47 دن** | **چھوٹی بنیادی شراکت** — اس سطح پر کم از کم حد سے اوپر معتبر محدود کارکردگی. | **چھوٹا آئینی اثر** — اس سطح پر تصدیق شدہ محدود نقصان. |
+| 3 | تقریباً **47 دن–8 مہینے** | **نمایاں مثبت شراکت** — اس سطح پر بنیاد سے بڑھ کر قابل مظاہرہ فائدہ. | **نمایاں آئینی اثر** — اس سطح پر تصدیق شدہ نمایاں نقصان. |
+| 4 | تقریباً **8 مہینے–3.2 سال** | **اہم مثبت شراکت** — زیادہ گہرا، پائیدار، بار بار، کمزوری کا جواب دینے والا یا وسیع تصدیق شدہ فائدہ. | **اہم آئینی اثر** — تصدیق شدہ اہم آئینی نقصان. |
+| 5 | تقریباً **3.2–16 سال** | **سنگین نگہداشت مثبت شراکت** — پائیدار نگہداشت، ہم آہنگی، دیکھ بھال، مرمت یا مماثل مسلسل فائدہ. | **سنگین آئینی اثر** — تصدیق شدہ سنگین آئینی نقصان. |
+| 6 | تقریباً **16–80 سال** | **بڑی نگہداشت مثبت شراکت** — ایک LEQU کے قریب بڑا تصدیق شدہ فائدہ. | **بڑا آئینی اثر** — ایک LEQU کے قریب بڑا تصدیق شدہ نقصان. |
+| 7 | تقریباً **1–5 عمریں** (**80–400 سال**) | **تسلیم شدہ چیمپئن** — کم از کم ایک LEQU تصدیق شدہ آئین سے ہم آہنگ فائدہ. | **شدید آئینی اثر** — کم از کم ایک LEQU تصدیق شدہ آئینی نقصان. |
+| 8 | تقریباً **5–25 عمریں** (**400–2,000 سال**) | **ممتاز چیمپئن** — s = 7 سے مادی طور پر زیادہ تصدیق شدہ فائدہ. | **انتہائی سنگین آئینی اثر** — s = 7 سے مادی طور پر زیادہ تصدیق شدہ نقصان. |
+| 9 | کم از کم **25 عمریں** (**2,000+ سال**) | **مثالی چیمپئن** — s = 8 سے مادی طور پر زیادہ تصدیق شدہ فائدہ. | **تباہ کن آئینی اثر** — s = 8 سے مادی طور پر زیادہ تصدیق شدہ نقصان. |

@@ -13,3 +13,11 @@ Comparez l’acte tel qu’il est présenté à sa substance. Une exigence est c
 <!-- §7.2 canonical home and owner floor -->
 
 Le lieu canonique de ce groupe est le sous-noyau 3-O de Participation. Le chapitre vingt §6.3 fixe le minimum de gouvernance de l’exigence composée. [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)
+
+<!-- §7.2 Anti-bypass. Current-source candidate, unreviewed. -->
+
+**Prévention du contournement. Les parties sont la délibération, la représentation, la pondération, le registre et le conflit de droits. Vérifier une seule partie lorsque les autres échouent constitue un manquement. Aucun des cas suivants ne suffit à établir la conformité**
+
+- une séquence publiée sans représentation effective des parties prenantes.
+- un modèle de pondération qui ne peut être contesté ni revalidé.
+- un résultat contraignant touchant aux droits sans le registre requis du conflit de droits.

@@ -60,3 +60,13 @@ records the current source widgets for §§1, 3.3, 4 and 5 and the previous/next
 file targets. Resolve targets from the repository root. These English-only
 references still need localized labels, explanations and integration into each
 locale. No translated Trace or complete file is claimed here.
+
+## Provisional Trace excerpts
+
+Each of the 13 locales has a separate `*__trace_navigation.md` excerpt for
+§§1, 3.3, 4 and 5. These use canonical English targets from the routing
+reference. Clear section titles, navigation labels and selected annotations
+are provisionally localized. Text marked `⟦EN: …⟧` remains an English
+placeholder. Links point to English source files, including this source for
+internal references. Integrate and review the excerpts before any publication.
+No independent fluent or semantic review is claimed.

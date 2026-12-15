@@ -1,5 +1,7 @@
 <!-- Unreviewed §2 grounding excerpt; SHA-256 a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f. Linked labels retain English. -->
 
+*อาจหลบเลี่ยงนิยามโดยไม่ฝ่าฝืนอย่างเปิดเผย ด้วยการจำกัดขอบเขตเมื่อนำไปใช้หรือแบ่งความเสียหายเป็นส่วนเล็กจนไม่นับ ส่วนนี้ปิดช่องทางเหล่านั้น*
+
 **Grounded in**
 
 - Preamble

@@ -1,5 +1,7 @@
 <!-- AI-assisted partial directory draft. English source: core_03.000_definitions_home.md; SHA-256 2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc. Historical input: ../home_recovery/id__core_03.000_definitions_home.md. Unreviewed, not ready for synchronization. Labels without a reliable prior translation remain English. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 <details>
 <summary><strong><span style="color: #2563eb;">Direktori alfabetis: definisi dan klaster</span></strong></summary>
 
@@ -21,10 +23,10 @@ Direktori ini mencantumkan Definitions A–Z dan Clusters A–Z secara terpisah.
 - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [Adjudication and Dispute Resolution](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [Transisi Adopsi](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [Gerbang Transisi Adopsi](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [Kriteria Gerbang Transisi Adopsi](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [Catatan Transisi Adopsi](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [Adversarial, Scaled, and Exploited Conditions](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [Animal Cruelty](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [Animal Life](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -145,7 +147,7 @@ Direktori ini mencantumkan Definitions A–Z dan Clusters A–Z secara terpisah.
 - [Fullest Protective Effect](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Funding Cycle](../../../../subcore_03.075_band_continuity.md#funding-cycle)
 - [Game of Chance](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [Jalur dengan Gerbang](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [Jalur Bersyarat](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [Go-Live](../../../../subcore_03.075_band_continuity.md#go-live)
 - [Good Faith](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance)

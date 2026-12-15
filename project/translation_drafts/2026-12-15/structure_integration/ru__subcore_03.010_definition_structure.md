@@ -45,28 +45,28 @@ Subcore 3-A — конституционный владелец **структу
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Цель, роль и сфера действия
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- Звенья тетрады: **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
+  - [Преамбула §1 Модель](../../../../core_00.000_preamble.md#the-model);
+  - [Глава вторая §1 Цель, роль и сфера действия](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*ценности и ограничения, которым служит этот стек определений*);
+  - [Глава вторая §14.2 Уровень определений и обязательные дисциплины](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Глава третья и ее подкорпус определяют смысл, оценку и условия выполнения каждого термина*).
+- Звенья тетрады: **надзор**, **подотчетность** (определения должны поддаваться оценке и обеспечению исполнения по наблюдаемому поведению). Основные цели: **Расцвет** · **Преемственность**. [существенная заинтересованность](../../../../core_00.000_preamble.md#material-stake) пропорциональное масштабирование действует во всей главе.
 - Нижестоящие:
-  - within this Subcore:
-    - [§3.2 Компоненты измерения](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 Компоненты оценки](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+  - в этом Подкорпусе:
+    - [§3.2 Компоненты измерения](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 Компоненты оценки](#33-assessment-components-a--how-it-must-be-assessed) (*реестр измерений (M) переплетен с обязанностью оценки; определения главы третьей используют форму O/M/A/C*);
     - [§4 Требование целостности определения](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+  - в остальной части стека определений:
+    - [Подкорпус 3-B §3 Целостность определения и ограничения обхода](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Подкорпус 3-C §3 Исключительное применение и распределение бремени](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Компас и карта определений главы три](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Читайте вместе с:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+  - [Глава первая — реестр конституционной принадлежности](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [Структура полномочий и внутренняя иерархия](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Конституционное ограничение](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — последующие механизмы исполнения, управления, реализации, измерения, аудита и классификации должны этому соответствовать.
 
 </details>
 
@@ -163,16 +163,16 @@ Subcore 3-A — конституционный владелец **структу
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 Компоненты оценки (A) — как это должно оцениваться
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
   - Принципы:
     - [Начало Subcore 3-A](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- Нижестоящие: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Читайте вместе с: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+    - [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction) — роль компонента A в разложении O/M/A/C.
+- Нижестоящие: [Подкорпус 3-B §3 Целостность определения и ограничения обхода](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Подкорпус 3-C §3 Исключительное применение и распределение бремени](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — исключительный путь исполнения требований оценки, определенных в Подкорпусах 3-A и 3-B; [Подкорпус 3-C §7 Стандарт доказательств соответствия](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — достаточность доказательств для такого исполнения.
+- Читайте вместе с: [Глава третья §3 Независимые определения](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — применимые определения задают объем и условия оценки; требования оценки должны согласовываться с каждым применимым определением главы третьей в пределах его области допуска.
 
 </details>
 
@@ -238,20 +238,20 @@ Subcore 3-A — конституционный владелец **структу
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. Требование целостности определения
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
-- Вышестоящие: [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
+- Вышестоящие: [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction) — структура компонентов O/M/A/C и правило совместного выполнения для всей системы.
 - Нижестоящие:
-  - within this Subcore:
+  - в этом Подкорпусе:
     - [§4.4 Правило толкования при неоднозначности](#44-interpretation-rule-under-ambiguity);
     - [§5 Согласованность системы определений](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Читайте вместе с: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+  - в Подкорпусах 3-B и 3-C:
+    - [Подкорпус 3-B §3 Целостность определения и ограничения обхода](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Подкорпус 3-C §3 Исключительное применение и распределение бремени](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Подкорпус 3-C §7 Стандарт доказательств соответствия](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- Читайте вместе с: [Подкорпус 3-N — Предвидимость и разумно предвидимое](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — действующий смысл каждого «разумно предвидимого» в Подкорпусах 3-A–3-C.
 
 </details>
 
@@ -307,7 +307,7 @@ Subcore 3-A — конституционный владелец **структу
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. Согласованность всего стека определений
-<!-- Trace and definition links use English labels pending localization. -->
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
@@ -315,8 +315,8 @@ Subcore 3-A — конституционный владелец **структу
   - Принципы:
     - [§4 Требование целостности определения](#4-definition-integrity-requirement)
     - [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction).
-- Нижестоящие: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- Читайте вместе с: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+- Нижестоящие: [Подкорпус 3-B §4 Несоответствие по наблюдаемому поведению системы](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Подкорпус 3-C §4 Требование прослеживаемости определения](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); В разделах **4**, **3**, **5** и **6** Подкорпуса 3-C «разумно предвидимое» встречается без прямой ссылки на главу третью.
+- Читайте вместе с: [Подкорпус 3-N — Предвидимость и разумно предвидимое](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — правило для каждого «разумно предвидимого» в Подкорпусах 3-A–3-C. Сам термин определен в [Разумно предвидимое](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) Подкорпусе 3-N.
 
 </details>
 

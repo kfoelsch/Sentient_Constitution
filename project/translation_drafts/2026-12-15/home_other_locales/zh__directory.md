@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [抽象严格性](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [可及性](../../../../subcore_03.090_band_participation.md#accessibility)
 - [问责](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [裁决与争议解决](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [采纳过渡关卡](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [采纳过渡关卡标准](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [采纳过渡](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [采纳过渡关口](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [采纳过渡关口标准](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [采纳过渡记录](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [对抗性、规模化与被利用条件](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [虐待动物](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [动物生命](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -96,7 +100,7 @@
 - [自由（有界能动性）](../../../../subcore_03.090_band_participation.md#freedom-bounded-agency)
 - [最大保护效力](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [机会博弈](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [设关路径](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [有条件路径](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [上线](../../../../subcore_03.075_band_continuity.md#go-live)
 - [善意](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [治理](../../../../subcore_03.070_band_accountability_2.md#governance)

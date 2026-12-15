@@ -1,11 +1,15 @@
 <!-- Unreviewed directory adaptation. Labels are historical; verify terminology and renamed entries. Unmatched entries are omitted and listed in coverage. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 - [கருத்தியல் கண்டிப்பு](../../../../subcore_03.080_band_integrative.md#abstract-strictness)
 - [அணுகத்தக்க தன்மை](../../../../subcore_03.090_band_participation.md#accessibility)
 - [பொறுப்புக்கூறல்](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [தீர்ப்பும் தகராறுத் தீர்வும்](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
-- [ஏற்றுக்கொள்ளல் மாற்ற வாயில்](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
-- [ஏற்றுக்கொள்ளல் மாற்ற வாயிலின் அளவுகோல்கள்](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [ஏற்றுக்கொள்ளும் மாற்றம்](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [ஏற்றுக்கொள்ளும் மாற்ற நுழைவாயில்](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
+- [ஏற்றுக்கொள்ளும் மாற்ற நுழைவாயில் அளவுகோல்கள்](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
+- [ஏற்றுக்கொள்ளும் மாற்றப் பதிவு](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [விலங்குகள்மீதான கொடுமை](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [விலங்கு உயிர்](../../../../subcore_03.090_band_participation_2.md#animal-life)

@@ -153,29 +153,33 @@ A seção 4 exige um mapa de rastreabilidade; esta seção exige exposição suf
 - **A redação não reduz o escopo:** um escopo mais estreito na Carta não reduz o que deve ser observável, pois a observabilidade acompanha o que o sistema realmente faz e o que dele depende ([Capítulo Cinco §9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **Os sistemas devem:**
-- fornecer observabilidade, instrumentação e acesso suficientes aos componentes, dados e interações para cumprir integralmente a seção 4, para partes devidamente autorizadas ou afetadas, com métodos, recursos e condições proporcionais;
-- fornecer acesso em prazo que preserve a capacidade de detectar, contestar e responder à não conformidade;
-- organizar informações completas e úteis à verificação, sem ocultação por fragmentação, agregação ou ruído;
-- tratar a impossibilidade de observar, medir ou verificar qualquer parte O/M/A/C materialmente relevante nas condições de avaliação como não conformidade;
-- tratar limitações de projeto, arquitetura opaca, dependências externas ou componentes de terceiros como falhas de projeto a resolver por modificação, restrição ou exclusão, sem isenção;
-- tratar partes afetadas e alegações de conformidade dependentes como não conformes quando a rastreabilidade integral for impossível.
+- Dar acesso suficiente para verificar o mapa
+  - fornecer observabilidade, instrumentação e acesso suficientes aos componentes, dados e interações para cumprir integralmente a seção 4, para partes devidamente autorizadas ou afetadas, com métodos, recursos e condições proporcionais;
+  - fornecer acesso em prazo que preserve a capacidade de detectar, contestar e responder à não conformidade;
+  - organizar informações completas e úteis à verificação, sem ocultação por fragmentação, agregação ou ruído;
+- Tratar lacunas de acesso como falhas
+  - tratar a impossibilidade de observar, medir ou verificar qualquer parte O/M/A/C materialmente relevante nas condições de avaliação como não conformidade;
+  - tratar limitações de projeto, arquitetura opaca, dependências externas ou componentes de terceiros como falhas de projeto a resolver por modificação, restrição ou exclusão, sem isenção;
+  - tratar partes afetadas e alegações de conformidade dependentes como não conformes quando a rastreabilidade integral for impossível.
 
 **Os sistemas não devem:**
-- depender de componentes ou dependências que impeçam o cumprimento desta exigência em condições razoavelmente previsíveis;
-- impor custos, complexidade, demora, restrições de acesso ou condições informacionais que prejudiquem materialmente a verificação independente;
-- invocar verificabilidade teórica quando a verificação prática não for viável em condições razoavelmente previsíveis; alegações são não conformes quando a verificação é tecnicamente possível mas impraticável;
-- exigir dependência do sistema ou agente que alega conformidade além do estritamente necessário.
+- Criar ou justificar obstáculos à verificação
+  - depender de componentes ou dependências que impeçam o cumprimento desta exigência em condições razoavelmente previsíveis;
+- Dificultar a verificação independente na prática
+  - impor custos, complexidade, demora, restrições de acesso ou condições informacionais que prejudiquem materialmente a verificação independente;
+  - invocar verificabilidade teórica quando a verificação prática não for viável em condições razoavelmente previsíveis; alegações são não conformes quando a verificação é tecnicamente possível mas impraticável;
+  - exigir dependência do sistema ou agente que alega conformidade além do estritamente necessário.
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 #### §6 Regra de observabilidade e verificação sob restrições de segurança
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Origem: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- Origem: [Subcore 3-C §4 — Requisito de rastreabilidade das definições](#4-definition-traceability-requirement).
 - Destino:
-  - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
+  - [Subcore 3-C §6 — Regra de observabilidade e verificação sob restrições de segurança](#6-security-constrained-observability-and-verification-rule)
   - [Subnúcleo 3-C seção 7 Padrão de Evidência de Conformidade](#7-compliance-evidence-standard)
 - Leia com:
   - [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
@@ -224,7 +228,7 @@ Se um limite impedir validação independente significativa, as alegações de c
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem:
   - [Capítulo Três](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -238,7 +242,7 @@ Se um limite impedir validação independente significativa, as alegações de c
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - Destino: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Leia com:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — Requisito de rastreabilidade das definições](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

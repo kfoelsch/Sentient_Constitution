@@ -45,28 +45,28 @@ Subcore 3-A는 **정의 구조와 구성요소 정렬**을 다루는 헌법상 �
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. 목적, 역할 및 범위
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- 사중 구조의 축: **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
+  - [서문 §1 모델](../../../../core_00.000_preamble.md#the-model);
+  - [제2장 §1 목적, 역할 및 범위](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*이 정의 체계가 뒷받침하는 가치와 제약*);
+  - [제2장 §14.2 정의 층위와 필수 규율](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*제3장과 그 서브코어는 모든 용어의 의미, 평가 및 충족 조건을 정한다*).
+- 사중 구조의 축: **감독**, **책무성** (정의는 관찰 가능한 행동에 따라 평가하고 집행할 수 있어야 한다). 주요 목적: **번영** · **연속**. [실질적 이해관계](../../../../core_00.000_preamble.md#material-stake) 비례 조정은 장 전체에 적용된다.
 - 하위:
-  - within this Subcore:
-    - [§3.2 측정 구성요소](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 평가 구성요소](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
+  - 이 서브코어 안에서:
+    - [§3.2 측정 구성요소](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 평가 구성요소](#33-assessment-components-a--how-it-must-be-assessed) (*측정(M) 등록부는 평가 의무에 엮여 있으며 제3장 정의는 O/M/A/C 항목 형식을 사용한다*);
     - [§4 정의 무결성 요건](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+  - 정의 체계의 나머지 부분:
+    - [서브코어 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [서브코어 3-C §3 배타적 집행과 입증 책임 배분](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [제3장 나침반과 정의 지도](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - 함께 읽기:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+  - [제1장 — 헌법상 소관 목록](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [권한 체계와 내부 위계](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [헌법적 제약](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — 후속 집행, 통치, 구현, 측정, 감사 및 분류 체계는 이를 준수해야 한다.
 
 </details>
 
@@ -163,16 +163,16 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 M은 독자용 제목 **�
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 평가 구성요소(A) — 어떻게 평가해야 하는가
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
   - 원칙:
     - [Subcore 3-A 서두](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- 하위: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- 함께 읽기: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+    - [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction) — O/M/A/C 분해에서 A 구성요소의 역할.
+- 하위: [서브코어 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [서브코어 3-C §3 배타적 집행과 입증 책임 배분](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — 3-A와 3-B에 정의된 평가 요건의 배타적 집행 경로; [서브코어 3-C §7 준수 증거 기준](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — 그 집행에 필요한 증거의 충분성.
+- 함께 읽기: [제3장 §3 독립 정의](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — 적용 정의는 평가 범위와 조건을 정하며 평가 요건은 적용 범위 내 제3장의 모든 해당 정의와 일치해야 한다.
 
 </details>
 
@@ -238,20 +238,20 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. 정의 무결성 요건
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상위: [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
+- 상위: [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction) — O/M/A/C 구성 구조와 전체 시스템의 공동 충족 규칙.
 - 하위:
-  - within this Subcore:
+  - 이 서브코어 안에서:
     - [§4.4 모호성 해석 규칙](#44-interpretation-rule-under-ambiguity);
     - [§5 정의 체계 전반의 일관성](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- 함께 읽기: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+  - 서브코어 3-B와 3-C에서:
+    - [서브코어 3-B §3 정의 무결성과 회피 방지 제약](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [서브코어 3-C §3 배타적 집행과 입증 책임 배분](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [서브코어 3-C §7 준수 증거 기준](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- 함께 읽기: [서브코어 3-N — 예견 가능성과 합리적으로 예견 가능함](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — 3-A부터 3-C의 모든 ‘합리적으로 예견 가능함’에 적용되는 의미.
 
 </details>
 
@@ -307,7 +307,7 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. 정의 스택 전체의 정합성
-<!-- Trace and definition links use English labels pending localization. -->
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
@@ -315,8 +315,8 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
   - 원칙:
     - [§4 정의 무결성 요건](#4-definition-integrity-requirement)
     - [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction).
-- 하위: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
-- 함께 읽기: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) in Subcore 3-N.
+- 하위: [서브코어 3-B §4 관찰 가능한 시스템 행동에 따른 비준수](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [서브코어 3-C §4 정의 추적성 요건](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); 서브코어 3-C의 **4**, **3**, **5**, **6**절에는 제3장 본문 내 참조 없이 ‘합리적으로 예견 가능함’이 나온다.
+- 함께 읽기: [서브코어 3-N — 예견 가능성과 합리적으로 예견 가능함](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — 3-A부터 3-C의 모든 ‘합리적으로 예견 가능함’에 적용되는 규칙. 용어 자체의 정의는 [합리적으로 예견 가능함](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) 서브코어 3-N에 있다.
 
 </details>
 

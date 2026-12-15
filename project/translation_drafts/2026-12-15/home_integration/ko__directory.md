@@ -1,5 +1,7 @@
 <!-- AI-assisted partial directory draft. English source: core_03.000_definitions_home.md; SHA-256 2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc. Historical input: ../home_recovery/ko__core_03.000_definitions_home.md. Unreviewed, not ready for synchronization. Labels without a reliable prior translation remain English. -->
 
+<!-- Candidate translations for the five adoption-transition and gated-pathway labels follow the current English source. Terminology is unreviewed. -->
+
 <details>
 <summary><strong><span style="color: #2563eb;">알파벳 색인: 정의와 클러스터</span></strong></summary>
 
@@ -21,10 +23,10 @@
 - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
 - [재결과 분쟁 해결](../../../../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution)
 - [Adoption Charter](../../../../subcore_03.075_band_continuity.md#adoption-charter)
-- [Adoption Transition](../../../../subcore_03.075_band_continuity.md#adoption-transition)
+- [채택 전환](../../../../subcore_03.075_band_continuity.md#adoption-transition)
 - [채택 전환 관문](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate)
 - [채택 전환 관문 기준](../../../../subcore_03.085_band_oversight.md#adoption-transition-gate-criteria)
-- [Adoption Transition Record](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
+- [채택 전환 기록](../../../../subcore_03.075_band_continuity.md#adoption-transition-record)
 - [적대적·규모화된·착취된 조건](../../../../subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 - [동물 학대](../../../../subcore_03.070_band_accountability_3.md#animal-cruelty)
 - [동물 생명](../../../../subcore_03.090_band_participation_2.md#animal-life)
@@ -145,7 +147,7 @@
 - [최대한의 보호 효과](../../../../subcore_03.080_band_integrative.md#fullest-protective-effect)
 - [Funding Cycle](../../../../subcore_03.075_band_continuity.md#funding-cycle)
 - [우연 게임](../../../../subcore_03.070_band_accountability.md#game-of-chance)
-- [관문 경로](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
+- [조건부 경로](../../../../subcore_03.070_band_accountability_3.md#gated-pathway)
 - [가동 개시](../../../../subcore_03.075_band_continuity.md#go-live)
 - [선의](../../../../subcore_03.070_band_accountability.md#good-faith)
 - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance)

@@ -154,27 +154,31 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - **문안으로 축소할 수 없음:** 헌장 범위를 좁게 작성해도 관측해야 할 범위는 줄지 않는다. 관측 가능성은 시스템이 실제로 하는 일과 그것에 의존하는 것을 따른다([제5장 §9.2](../../../../core_05.000_charters.md#92-no-quiet-widening-of-scope)).
 
 **시스템은 다음을 해야 한다.**
-- 적절한 권한이 있거나 영향을 받는 당사자가 4절을 완전히 충족하도록 구성 요소, 데이터, 상호작용에 충분한 관측 가능성, 계측 및 접근을 비례적인 방법, 자원, 조건으로 제공한다.
-- 미준수를 감지하고 이의를 제기하며 대응할 수 있는 기간 안에 접근을 제공한다.
-- 분할, 집계 또는 잡음으로 가리지 않고 검증에 완전하고 유용하게 정보를 구성한다.
-- 평가 조건에서 실질적으로 관련된 O/M/A/C 부분을 관측, 측정 또는 검증하지 못하면 미준수로 취급한다.
-- 설계, 불투명한 구조, 외부 의존 또는 제3자 구성 요소의 한계를 설계 실패로 취급하고 변경, 제한 또는 제외로 해결하며 면제 사유로 삼지 않는다.
-- 완전한 추적이 불가능하면 영향을 받는 정의 부분과 이에 의존하는 준수 주장을 미준수로 취급한다.
+- 지도를 확인할 충분한 접근 제공
+  - 적절한 권한이 있거나 영향을 받는 당사자가 4절을 완전히 충족하도록 구성 요소, 데이터, 상호작용에 충분한 관측 가능성, 계측 및 접근을 비례적인 방법, 자원, 조건으로 제공한다.
+  - 미준수를 감지하고 이의를 제기하며 대응할 수 있는 기간 안에 접근을 제공한다.
+  - 분할, 집계 또는 잡음으로 가리지 않고 검증에 완전하고 유용하게 정보를 구성한다.
+- 접근의 공백을 실패로 취급
+  - 평가 조건에서 실질적으로 관련된 O/M/A/C 부분을 관측, 측정 또는 검증하지 못하면 미준수로 취급한다.
+  - 설계, 불투명한 구조, 외부 의존 또는 제3자 구성 요소의 한계를 설계 실패로 취급하고 변경, 제한 또는 제외로 해결하며 면제 사유로 삼지 않는다.
+  - 완전한 추적이 불가능하면 영향을 받는 정의 부분과 이에 의존하는 준수 주장을 미준수로 취급한다.
 
 **시스템은 다음을 해서는 안 된다.**
-- 합리적으로 예견 가능한 조건에서 이 요건의 충족을 막는 구성 요소나 의존 관계에 의존한다.
-- 비용, 복잡성, 지연, 접근 제한 또는 정보 조건으로 독립 검증을 실질적으로 저해한다.
-- 합리적으로 예견 가능한 조건에서 실질적 검증이 불가능한데 이론적 검증 가능성에 의존한다. 기술적으로 가능해도 실제로 불가능하면 준수 주장은 미준수이다.
-- 필요한 수준을 넘어 준수를 주장하는 시스템이나 행위자에 대한 의존을 요구한다.
+- 검증 장애를 만들거나 정당화
+  - 합리적으로 예견 가능한 조건에서 이 요건의 충족을 막는 구성 요소나 의존 관계에 의존한다.
+- 독립 검증을 실제로 어렵게 함
+  - 비용, 복잡성, 지연, 접근 제한 또는 정보 조건으로 독립 검증을 실질적으로 저해한다.
+  - 합리적으로 예견 가능한 조건에서 실질적 검증이 불가능한데 이론적 검증 가능성에 의존한다. 기술적으로 가능해도 실제로 불가능하면 준수 주장은 미준수이다.
+  - 필요한 수준을 넘어 준수를 주장하는 시스템이나 행위자에 대한 의존을 요구한다.
 
 <a id="6-security-constrained-observability-and-verification-rule"></a>
 ### 6. 보안 제약 관찰 가능성 및 검증 규칙
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상위: [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement).
+- 상위: [Subcore 3-C §4 — 정의 추적성 요건](#4-definition-traceability-requirement).
 - 하위:
   - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C 제7절 준수 증거 기준](#7-compliance-evidence-standard)
@@ -218,7 +222,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 <!-- Current English Trace annotations; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
   - [제3장](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and its subcore;
@@ -232,7 +236,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](../../../../subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - 하위: [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - 함께 읽기:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C §4 — 정의 추적성 요건](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

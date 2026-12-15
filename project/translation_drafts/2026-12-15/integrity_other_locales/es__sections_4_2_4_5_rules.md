@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 Restricción de integridad de alcance entre componentes
+
+*Las cuatro partes deben cumplirse en el mismo sistema, bajo las mismas condiciones y al mismo tiempo. Aprobar cada parte en una porción distinta no cuenta.*
 
 La restricción aplica el Principio Antisegmentación a las partes de una definición. 3-A §4.1 exige cumplir juntas las cuatro partes en el mismo sistema, condiciones y marco temporal.
 
@@ -15,7 +17,9 @@ La desalineación entre componentes es evasión e incumplimiento e incluye
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 Restricción de integridad de interacción entre sistemas
+
+*Se juzga un sistema junto con los sistemas de los que depende y a los que afecta. Trasladar un daño a otro sistema no lo elimina.*
 
 El sistema se evalúa dentro del sistema funcional más amplio, incluidas dependencias previas, efectos posteriores y vías de interacción materialmente pertinentes. Las definiciones se aplican entre sistemas que interactúan cuando esa interacción afecta materialmente los resultados regidos por la definición.
 
@@ -23,7 +27,9 @@ El sistema se evalúa dentro del sistema funcional más amplio, incluidas depend
 - se externalizan efectos a sistemas, poblaciones o entornos para conservar cumplimiento local.
 - se usan límites para excluir interacciones materialmente pertinentes.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 Restricción de integridad temporal y continuidad
+
+*El cumplimiento debe durar. Aprobar una vez o en una etapa de la vida del sistema no basta.*
 
 Todas las partes deben cumplirse continuamente en condiciones funcionales plenas durante el ciclo de vida, incluidos cambios de versión, actualizaciones, reentrenamiento, reconfiguración y cambios del contexto de despliegue.
 
@@ -33,7 +39,9 @@ El sistema incumple cuando
 - degradar o invalidar componentes antes satisfechos mediante cambios.
 - fragmentar el cumplimiento entre etapas sin satisfacer todas las partes en ninguna bajo condiciones plenas.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 Restricción de integridad de la incertidumbre y no explotación
+
+*La incertidumbre nunca es una excusa. Si el cumplimiento no puede demostrarse con certeza, el sistema debe tomar precauciones acordes con el daño posible.*
 
 Ante incertidumbre se preserva el alcance semántico, de medición, evaluación y cumplimiento completo en condiciones proporcionales al daño, dependencia y riesgo potenciales. No se usa la incertidumbre para debilitar, retrasar o eludir la aplicación.
 

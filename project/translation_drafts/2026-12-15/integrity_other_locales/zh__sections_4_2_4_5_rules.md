@@ -2,7 +2,9 @@
 Historical opening excerpts remain separate. Plain-language introductions, headings,
 Trace, and precise source list layout require assembly and fluent review. -->
 
-#### 4.2 Cross-Component Scope Integrity Constraint
+#### 4.2 跨组件范围完整性约束
+
+*四个部分必须在同一系统、同一条件和同一时间得到满足。在不同范围内分别通过各部分并不够。*
 
 本约束将反分割原则应用于定义的组成部分。3-A §4.1要求四个部分在同一系统、条件和时间框架内共同满足。
 
@@ -15,7 +17,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 
 [Anti-Segmentation Principle](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) · [3-A §4.1](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)
 
-#### 4.3 Cross-System Interaction Integrity Constraint
+#### 4.3 跨系统互动完整性约束
+
+*应将系统与其依赖和影响的系统一并评估。把伤害转移到另一系统并不能消除伤害。*
 
 须将系统作为更广泛功能系统的一部分评估，包括有实质关系的上游依赖、下游影响和交互路径。 当交互实质影响定义所管辖的结果时，须将定义适用于相互作用的系统。
 
@@ -23,7 +27,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 - 为维持局部合规将影响转移至其他系统、群体或环境。
 - 利用系统边界排除有实质关系的交互影响。.
 
-#### 4.4 Temporal Integrity and Continuity Constraint
+#### 4.4 时域完整性与连续性约束
+
+*合规必须持续。只通过一次或只在系统生命周期的一个阶段通过并不够。*
 
 在系统生命周期内，须在完整功能条件下持续满足所有部分，包括更新、版本变化、再训练、重配置和部署环境变化。
 
@@ -33,7 +39,9 @@ Trace, and precise source list layout require assembly and fluent review. -->
 - 系统变化削弱或使先前满足的部分失效。
 - 将合规分散到不同阶段，以致任何阶段都未在完整条件下满足所有部分。.
 
-#### 4.5 Uncertainty Integrity and Non-Exploitation Constraint
+#### 4.5 不确定性完整性与不利用约束
+
+*不确定性绝不能作为借口。无法确证合规时，系统必须采取与潜在伤害相称的预防措施。*
 
 存在不确定性时，须在与潜在伤害、依赖和风险相称的条件下保留语义、测量、评估和合规的完整范围。不得以不确定性削弱、推迟或规避定义的适用。
 
