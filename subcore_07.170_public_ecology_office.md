@@ -243,6 +243,7 @@ The office works with other bodies as follows:
 - **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
 - **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
+- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) (*Public Standards Office*).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

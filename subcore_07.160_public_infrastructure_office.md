@@ -246,6 +246,7 @@ The office works with other bodies as follows:
 - **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
 - **The Public Policy Office and Public Stewardship Office:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
+- **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) (*Public Standards Office*).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

@@ -219,6 +219,7 @@ The office works with other bodies as follows:
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
 - **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*).
+- **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Subcore 7-S](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) (*Public Standards Office*).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -247,4 +248,4 @@ The office works with other bodies as follows:
 
 **Previous file:** [subcore_07.170_public_ecology_office.md](subcore_07.170_public_ecology_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.190_public_standards_office.md](subcore_07.190_public_standards_office.md)
