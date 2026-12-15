@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1772
+# Archived doc_architecture move history: moves 1527–1775
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -518,3 +518,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and sixty-ninth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 10-B §9 (*Registrars and Backup Record Bodies*) holds, moved verbatim, CF-16.415 §7 Institutional and Local Registrars (§9.1), §8 Integrity Registrar (§9.2), §9 Backup Record Authority (§9.3), and §11 Backup Record Custodian (§9.4), with their seven-day silence-is-receipt clocks, funding, reporting, fallback and safeguards. A short plain-terms lead-in opens §9. CF-16.415 keeps pointers. Cites repointed in Chapters Five, Seven, Seventeen and Twenty-Two, Subcores 3-K, 3-L3, 3-N, 7-A, 10-B and 16-B, CF-16.435, CF-16.455, CI-6.205 and CI-6.215. Time-reference baseline refreshed. No rule changes in substance.
 
 **One thousand seven hundred and seventy-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 §4: the previous move put a full stop on the wrong Read with item; it is a semicolon again, since the list continues. No rule changes.
+
+**One thousand seven hundred and seventy-fifth move (Chapter Eight and Chapter Nine §3 diagrams: keep Constitutional track single-column; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, added invisible vertical alignment links (`C4 ~~~ C5`, and `C5 ~~~ C6` in Chapter Eight) inside the Constitutional track of [Chapter Nine §3](../core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Eight §3](../core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) so the later oversight boxes stack directly beneath `D` instead of drifting into a separate column to the right.

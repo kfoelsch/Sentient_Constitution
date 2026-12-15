@@ -210,7 +210,7 @@ Before each vote, the office applies three roll safeguards — fair registration
 
 <br>
 
-*In plain terms: the office runs every public vote by rules set before it starts, counts in public, compares a sample of ballots with the count by hand after every vote, and publishes everything anyone needs to check the result.*
+*In plain terms: the office runs every public vote by rules set before it starts, counts in public, validates every result using a published statistical sampling method to hand-check ballots before certifying the outcome, and publishes everything anyone needs to verify it.*
 
 The office runs every election, recall vote, and community referendum under these governing rules:
 
