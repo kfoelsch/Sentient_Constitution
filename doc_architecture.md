@@ -1755,4 +1755,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and ninetieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.445 checked: 3 cleanup items (a bare file name in §1 is now a named link to Chapter Sixteen; a Read with line in §4.1 that named the file itself was removed, with its empty Trace block; the top Read with now names CF-16.445 §5.2 for publication beside Subcore 17-B). Two stub headings that the previous move had renamed by mistake were restored to CF-16.445 §5.1 and §5.3. The migration candidate was carried out in the previous move. No rule changes.
 
+**One thousand seven hundred and ninety-fifth move (Subcore 3-L1 continuity definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to adoption, certification, and timing definitions. Corrected chapter-number references against the registry and linked Article XXXIII. No duty, authority, threshold, clock, or scope changed.
+
+
 **Next file:** [README.md](README.md)

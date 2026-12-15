@@ -193,3 +193,7 @@ Move 1791 applies the definition template to governance, authority-seat, and mar
 ### 3-K3 consistency pass (2026-12-14)
 
 Move 1793 applies the definition template to the general harm, forum, record, and standing entries. Chapter-number references and the Subcore 10-D unified-scale citation were corrected. Specialized entries remain for custodian review. Long-list and plain-wording advisories remain.
+
+### 3-L1 consistency pass (2026-12-14)
+
+Move 1795 applies the definition template to adoption, certification, and timing entries. Cleanup corrected chapter-number references and linked Article XXXIII. No change of meaning was selected. The focused list scan still flags long and inline lists, so plain-wording review and custodian confirmation remain pending.

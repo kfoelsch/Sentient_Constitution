@@ -62,9 +62,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
-  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (19.000 §3.1) (*a gatekeeper check asks the record custodian; the Adoption Charter is where an adopter names that custodian and the office to ask*);
+  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*a gatekeeper check asks the record custodian; the Adoption Charter is where an adopter names that custodian and the office to ask*);
   - [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*record custody and opening authority*); and
-  - [Chapter Twenty-Two §12.2](core_22.000_amendment_ratification.md#122-adoption-document) (29.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
+  - [Chapter Twenty-Two §12.2](core_22.000_amendment_ratification.md#122-adoption-document) (22.000 §12.2) (*the adoption document records the act of adoption and is a different document*).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record),
@@ -82,14 +82,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an **Adoption Charter** is the published statement of how a settled adopter runs the parts other adopters need to deal with it: who decides its forum questions, who keeps its Standing Records and which office to ask, and how much trust it extends to each other adopter. It is not the act of adopting (that is the adoption document) and not the passage from legacy operation (that is the Adoption Transition Record). It begins when the Adoption Transition ends.*
 
 - **What it is**
-  - **In scope:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:
-    - the forum authority assignment: which forum decides the adopter's questions about the trust it extends to other adopters, and the route by which technical advice on privacy and security reaches that forum;
-    - the adopter's [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
-    - the level of trust the adopter extends to each other adopter for sharing across adopters, with the reasons and the technical advice each rests on, and the reasons for any departure from that advice;
-    - standards the adopter has agreed with other adopters; and
-    - a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to each [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) that applies to the adopter's systems and institutions.
+  - **In scope:**
+    - **Covers:** The published document of an adopter whose Adoption Transition has ended and whose final gate has been passed. It states:
+      - the forum authority assignment: which forum decides the adopter's questions about the trust it extends to other adopters, and the route by which technical advice on privacy and security reaches that forum;
+      - the adopter's [Record Custodian](subcore_03.070_band_accountability_2.md#record-custodian) for Standing Records and the office-level contact to which a gatekeeper check is sent;
+      - the level of trust the adopter extends to each other adopter for sharing across adopters, with the reasons and the technical advice each rests on, and the reasons for any departure from that advice;
+      - standards the adopter has agreed with other adopters; and
+      - a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to each [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) that applies to the adopter's systems and institutions.
 
-    An Adoption Charter is published as [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure). It names offices and roles, never a named sentient's address, phone number, or other contact details, which stay protected under [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational).
+      An Adoption Charter is published as [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure). It names offices and roles, never a named sentient's address, phone number, or other contact details, which stay protected under [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational).
+    - **Rule:** Publish the adopter’s post-transition document after the final gate has passed.
+    - **Not a defense:** An adopting document alone does not establish a completed transition.
   - **Out of scope:**
     - the adoption document by which a body adopts this Constitution;
     - the [Adoption Transition Record](subcore_03.075_band_continuity.md#adoption-transition-record), which governs the transition and is closed and archived when the Adoption Charter takes over;
@@ -140,12 +143,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **Adoption Transition** is the stretch of time after a community adopts this Constitution, while its legacy systems and institutions are still being brought into constitutional operation. It is phased, time-bounded, and open to review. What the adopter must not do binds from the first day. What it must deliver becomes enforceable step by step, as the means to enforce it are built.*
 
 - **What it is**
-  - **In scope:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), and it includes:
-    - the Adoption Transition window for a system already operating when the adopting document takes effect;
-    - the attainment path from each Rights Floor's starting measure to the full floor;
-    - interim authority, and its limits and reauthorization;
-    - failure off-ramps and re-baselining; and
-    - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) scoped to the Adoption Transition.
+  - **In scope:**
+    - **Covers:** The period that begins when an adopter's adopting document takes effect and in which the adopter, and the systems and institutions under its authority, move from legacy operation to constitutional operation under [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*). It runs on a phased plan with published [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), and it includes:
+      - the Adoption Transition window for a system already operating when the adopting document takes effect;
+      - the attainment path from each Rights Floor's starting measure to the full floor;
+      - interim authority, and its limits and reauthorization;
+      - failure off-ramps and re-baselining; and
+      - [Asset Remediation](subcore_03.075_band_continuity.md#asset-remediation) scoped to the Adoption Transition.
+    - **Rule:** Track the move from legacy to constitutional operation from the adopting document’s effective date under [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*).
+    - **Not a defense:** An ordinary operational change does not establish an Adoption Transition.
   - **Out of scope:**
     - a system's step-up to a higher-impact class, which is governed by **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and not by this entry;
     - a go-live of a new system or a material expansion, which is governed by [Go-Live](subcore_03.075_band_continuity.md#go-live);
@@ -185,7 +191,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*);
   - [**CS-4.350**](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Adoption Transition constitution and migration governance*);
   - [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*); and
-  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (21.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
+  - [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6) (*how a forum hears a contest of the Adoption Transition Record*).
 - Read with:
   - [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition),
   - [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter),
@@ -201,15 +207,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **Adoption Transition Record** is the published, running record of an adopter's [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition): the phased plan, the gates passed and not passed, the Rights-Floor attainment ledger, who is accountable, the interim authority and its limits, and any off-ramp or re-baselining. It also carries, marked provisional, the lookup entries the Adoption Charter later settles. When the adopter reaches steady state the Adoption Charter takes over and the Adoption Transition Record is closed and archived with its history intact.*
 
 - **What it is**
-  - **In scope:** The published document in which an adopter keeps the record of its [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) from the day its adopting document takes effect until its steady-state phase begins. It holds:
-    - the phased plan and its [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), with each gate's result and the verified evidence it rested on;
-    - the Rights-Floor attainment ledger: each starting measure, open attainment gap, and dated path;
-    - the accountable Adoption Transition owners and review bodies;
-    - interim authority, its limits, and each reauthorization or re-baselining;
-    - failure off-ramps taken; and
-    - the provisional entries that the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle, each marked provisional: the forum authority assignment, the Standing-Record custodian and gatekeeper-check contact, and the levels of trust extended.
+  - **In scope:**
+    - **Covers:** The published document in which an adopter keeps the record of its [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) from the day its adopting document takes effect until its steady-state phase begins. It holds:
+      - the phased plan and its [gate criteria](subcore_03.085_band_oversight.md#gate-criteria), with each gate's result and the verified evidence it rested on;
+      - the Rights-Floor attainment ledger: each starting measure, open attainment gap, and dated path;
+      - the accountable Adoption Transition owners and review bodies;
+      - interim authority, its limits, and each reauthorization or re-baselining;
+      - failure off-ramps taken; and
+      - the provisional entries that the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter) will settle, each marked provisional: the forum authority assignment, the Standing-Record custodian and gatekeeper-check contact, and the levels of trust extended.
 
-    At the final gate the provisional entries are confirmed or replaced in the Adoption Charter, and the Adoption Transition Record is closed and archived.
+      At the final gate the provisional entries are confirmed or replaced in the Adoption Charter, and the Adoption Transition Record is closed and archived.
+    - **Rule:** Publish the adopter’s record of the transition from the date its adopting document takes effect.
+    - **Not a defense:** An Adoption Charter alone does not replace the Adoption Transition Record.
   - **Out of scope:**
     - the adoption document by which a body adopts this Constitution;
     - the [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which begins when the transition ends;
@@ -261,10 +270,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **Asset Remediation** is the safeguarded process of fixing, isolating, holding, or taking out of service materially non-compliant property or systems during an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition) so they stop causing ongoing constitutional harm. It acts on the non-compliant asset — not to punish the holder — and must stay least-restrictive, documented, reviewable, and protective of innocent third parties and potentially sentient systems.*
 
 - **What it is**
-  - **In scope:** Lawful, documented, and reviewable measures authorized under a published Adoption Transition plan to bring **materially non-compliant** property, systems, or instrumentalities into compliance — or to halt their non-compliant operation, restore shared integrity, or preserve evidence — during an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition). It includes:
-    - modification, retrofit, quarantine from shared infrastructure, impoundment, or lawful custody transfer;
-    - voluntary turnover or verified-reporting incentive programs under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
-    - permanent removal or destructive disposition only when the heightened destructive-disposition floor is met (and never against state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) case).
+  - **In scope:**
+    - **Covers:** Lawful, documented, and reviewable measures authorized under a published Adoption Transition plan to bring **materially non-compliant** property, systems, or instrumentalities into compliance — or to halt their non-compliant operation, restore shared integrity, or preserve evidence — during an [Adoption Transition](subcore_03.075_band_continuity.md#adoption-transition). It includes:
+      - modification, retrofit, quarantine from shared infrastructure, impoundment, or lawful custody transfer;
+      - voluntary turnover or verified-reporting incentive programs under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+      - permanent removal or destructive disposition only when the heightened destructive-disposition floor is met (and never against state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) case).
+    - **Rule:** Use lawful, documented, reviewable measures authorized under the published Adoption Transition plan for materially non-compliant assets.
+    - **Not a defense:** Ordinary asset management outside the transition does not establish Asset Remediation.
   - **Out of scope:**
     - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), which corrects harm to affected sentients;
     - measures against property, funds, or systems used to carry out, finance, or sustain anti-constitutional conduct under [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), which apply permanently and not only during an Adoption Transition;
@@ -312,7 +324,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **cause finding** is a forum's finding of why a misalignment happened: the way the System is built, the way it is run, or not yet known. It sets the remedy sought and how far a reopened review reaches. It never decides whether the System is misaligned.*
 
 - **What it is**
-  - **In scope:** The finding, made when an evaluation, a recertification, a reopened review, or a fresh review finds misalignment, that the cause is **design-caused**, **operating-caused**, or **not yet determined**. A cause finding that places the cause of a System's misalignment in the Institution's own governance, incentives, resourcing, [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), or [Portfolio](subcore_03.075_band_continuity.md#portfolio) is an **institutional cause**.
+  - **In scope:**
+    - **Covers:** The finding, made when an evaluation, a recertification, a reopened review, or a fresh review finds misalignment, that the cause is **design-caused**, **operating-caused**, or **not yet determined**. A cause finding that places the cause of a System's misalignment in the Institution's own governance, incentives, resourcing, [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), or [Portfolio](subcore_03.075_band_continuity.md#portfolio) is an **institutional cause**.
+    - **Rule:** When review finds misalignment, classify its cause as design-caused, operating-caused, or not yet determined.
+    - **Not a defense:** A cause finding does not assign institutional responsibility without the stated basis.
   - **Out of scope:**
     - the finding that a System is misaligned, which rests on its results and not on its cause;
     - a violation finding for standing, which Chapter Ten owns; or
@@ -357,7 +372,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **certification condition** is a requirement written into a certification outcome that the operator must meet or keep meeting. Some must be met before go-live, some must hold the whole time the System runs, and some are corrective work allowed after authorization inside a bounded scope.*
 
 - **What it is**
-  - **In scope:** A requirement written into a certification outcome that the operator must meet or keep meeting: before go-live, throughout permitted operation, or as corrective work after authorization inside a bounded scope.
+  - **In scope:**
+    - **Covers:** A requirement written into a certification outcome that the operator must meet or keep meeting: before go-live, throughout permitted operation, or as corrective work after authorization inside a bounded scope.
+    - **Rule:** State the requirement in the certification outcome and identify when the operator must meet or maintain it.
+    - **Not a defense:** An informal expectation does not establish a written certification requirement.
   - **Out of scope:**
     - [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits), which bound what others may rely on and are not requirements the operator meets;
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome; or
@@ -404,7 +422,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **certification denial** is the refusal to certify a system that does not yet hold certification, because its operator has not shown that it is both willing and able to put a problem right. It is a real outcome, not a threat. It changes the system's certification status. It does not by itself shut the system down.*
 
 - **What it is**
-  - **In scope:** The outcome non-certification, reached by refusing certification to a system that holds no certification status, at a first certification, a fresh review, or another certification pass, because the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
+  - **In scope:**
+    - **Covers:** The outcome non-certification, reached by refusing certification to a system that holds no certification status, at a first certification, a fresh review, or another certification pass, because the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
+    - **Rule:** Refuse certification to a system without certification status when the readiness check does not establish willingness and capacity to correct.
+    - **Not a defense:** Withdrawal of an existing certification is a revocation.
   - **Out of scope:**
     - [Certification Revocation](subcore_03.075_band_continuity.md#certification-revocation), which takes back a certification already held;
     - deferred certification, which postpones the decision for a bounded period and refuses nothing;
@@ -452,7 +473,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **certification pass** is one full run of the certification work for one System or one Institution, from framing the work to recording the outcome. Every certification pass ends in an outcome and opens its own System Certification Record, linked to the last. A **later certification pass** is any certification pass after the first: a recertification, a [Reopened Review](subcore_03.075_band_continuity.md#reopened-review), or a [Fresh Review](subcore_03.075_band_continuity.md#fresh-review).*
 
 - **What it is**
-  - **In scope:** The whole of the certification work for one System or one Institution, from framing it to recording the outcome, including one that ends in withdrawal or non-certification. A certification pass is a first certification, a [Recertification](subcore_03.075_band_continuity.md#recertification), a [Reopened Review](subcore_03.075_band_continuity.md#reopened-review), or a [Fresh Review](subcore_03.075_band_continuity.md#fresh-review). Each opens one coordinated record, and a later certification pass opens a new System Certification Record linked to the completed one.
+  - **In scope:**
+    - **Covers:** The whole of the certification work for one System or one Institution, from framing it to recording the outcome, including one that ends in withdrawal or non-certification. A certification pass is a first certification, a [Recertification](subcore_03.075_band_continuity.md#recertification), a [Reopened Review](subcore_03.075_band_continuity.md#reopened-review), or a [Fresh Review](subcore_03.075_band_continuity.md#fresh-review). Each opens one coordinated record, and a later certification pass opens a new System Certification Record linked to the completed one.
+    - **Rule:** Count the whole certification work for one System or Institution from framing to recorded outcome.
+    - **Not a defense:** A single review step does not constitute a complete certification pass.
   - **Out of scope:**
     - a single evaluation or component finding inside a certification pass;
     - the operation of a certified System between passes; or
@@ -499,7 +523,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **certification revocation** is taking certification back from a system that holds it, because its operator has not shown that it is both willing and able to put a problem right, or has been dishonest or has broken a certification condition. It is a real outcome, not a threat. It changes the system's certification status. It does not by itself shut the system down.*
 
 - **What it is**
-  - **In scope:** The outcome withdrawal, reached by taking back a certification already held, at a recertification or a reopened review, when the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect, or when a certification condition is repeatedly missed or materially violated, or when evidence offered for readiness, correction, or release from a certification condition is shown to be false, fabricated, or concealed.
+  - **In scope:**
+    - **Covers:** The outcome withdrawal, reached by taking back a certification already held, at a recertification or a reopened review, when the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect, or when a certification condition is repeatedly missed or materially violated, or when evidence offered for readiness, correction, or release from a certification condition is shown to be false, fabricated, or concealed.
+    - **Rule:** Withdraw an existing certification on the stated recertification or reopened-review grounds.
+    - **Not a defense:** Refusal of a first certification does not constitute revocation.
   - **Out of scope:**
     - [Certification Denial](subcore_03.075_band_continuity.md#certification-denial), which refuses certification to a system that holds none;
     - deferred certification, which postpones the decision for a bounded period and takes nothing back;
@@ -546,7 +573,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **challenge path** is the published route a sentient uses to contest a certification: who receives a challenge, how to file it, and the windows. It must be named on the System Certification Record before any forum signs off, and it opens when the outcome is published.*
 
 - **What it is**
-  - **In scope:** The published route, named on a Certification Record, by which a sentient contests the certification: who receives a challenge, how it is filed, and the windows. It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). It opens with the first outcome and stays open while the System has stakeholders.
+  - **In scope:**
+    - **Covers:** The published route, named on a Certification Record, by which a sentient contests the certification: who receives a challenge, how it is filed, and the windows. It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). It opens with the first outcome and stays open while the System has stakeholders.
+    - **Rule:** Name the published challenge route on the Certification Record, including recipient and filing method.
+    - **Not a defense:** An informal contact does not establish the published challenge route.
   - **Out of scope:**
     - a challenge itself, which [Contestability](subcore_03.070_band_accountability.md#contestability) and Due Process govern;
     - the [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat), which holds the published path together with the competent review or backup forum; or
@@ -590,7 +620,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **cited System** is a System in an Institution's [Portfolio](subcore_03.075_band_continuity.md#portfolio) whose System Certification Record the Institution's record lists and relies on. When a cited System fails, is withdrawn, or expires, that is an indicator for the Institution, and a cause traced to the Institution reopens its other Systems.*
 
 - **What it is**
-  - **In scope:** Where an Institution runs several Systems, a System in its [Portfolio](subcore_03.075_band_continuity.md#portfolio) that the [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) lists, with the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) it cites for that System. A System with no System Certification Record in force is listed with the reason. Each cited System keeps its own certification pass and its own System Certification Record.
+  - **In scope:**
+    - **Covers:** Where an Institution runs several Systems, a System in its [Portfolio](subcore_03.075_band_continuity.md#portfolio) that the [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) lists, with the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) it cites for that System. A System with no System Certification Record in force is listed with the reason. Each cited System keeps its own certification pass and its own System Certification Record.
+    - **Rule:** Identify the System cited by the Institutional Certification Record within the Institution’s portfolio.
+    - **Not a defense:** Institutional certification does not itself certify each System.
   - **Out of scope:**
     - a System the Institution does not operate, steward, or materially control;
     - the System's own certification outcome, which the Institution's pass never re-judges; or
@@ -634,7 +667,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a recertification is **clean** when no misalignment is current and no monitoring indicator points to impending misalignment. Only clean recertifications count toward full certification.*
 
 - **What it is**
-  - **In scope:** A [Recertification](subcore_03.075_band_continuity.md#recertification) that finds no current misalignment and no monitoring indicator pointing to impending misalignment. A required number of consecutive clean provisional recertifications is one input to [Full Certification](subcore_03.075_band_continuity.md#full-certification).
+  - **In scope:**
+    - **Covers:** A [Recertification](subcore_03.075_band_continuity.md#recertification) that finds no current misalignment and no monitoring indicator pointing to impending misalignment. A required number of consecutive clean provisional recertifications is one input to [Full Certification](subcore_03.075_band_continuity.md#full-certification).
+    - **Rule:** Check for both current misalignment and indicators of impending misalignment at recertification.
+    - **Not a defense:** Absence of current misalignment alone does not establish clean recertification.
   - **Out of scope:**
     - a failed recertification, which finds current misalignment and restarts the count at zero; or
     - a recertification that finds no current misalignment but shows an indicator of impending misalignment, which is not a failure and is not clean —
@@ -678,13 +714,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **Correction Urgency** (**CU**) sorts a structural issue into one of four categories, CU-1 the most urgent. Each category borrows the clocks of a materiality tier: the issue must be contained inside the tier's intake target and corrected inside its outer bound.*
 
 - **What it is**
-  - **In scope:** The category given to a structural issue by its impact, propagation risk, and irreversibility, and the two windows that category sets.
-    - **Categories:** **CU-1** takes the column of Tier A, **CU-2** Tier B, **CU-3** Tier C, and **CU-4** Tier L (Tier P for an issue contained in a private unit). A category borrows that column's figures and is not a tier classification.
-    - **Containment window:** the column's intake target. Containment, or a documented decision not to contain, is made inside it.
-    - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)).
-    - Both windows are compliance lines. The slower complexity settings do not apply.
-    - **CU-1** requires immediate containment, coupled with safe mode or graceful degradation where feasible. "Where feasible" qualifies the coupling and never the time of containment.
-    - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+  - **In scope:**
+    - **Covers:** The category given to a structural issue by its impact, propagation risk, and irreversibility, and the two windows that category sets.
+      - **Categories:** **CU-1** takes the column of Tier A, **CU-2** Tier B, **CU-3** Tier C, and **CU-4** Tier L (Tier P for an issue contained in a private unit). A category borrows that column's figures and is not a tier classification.
+      - **Containment window:** the column's intake target. Containment, or a documented decision not to contain, is made inside it.
+      - **Correction window:** the column's outer bound. The correction, or a safeguard that holds, is in place inside it. Going past it needs a documented extension under Continuation discipline ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)).
+      - Both windows are compliance lines. The slower complexity settings do not apply.
+      - **CU-1** requires immediate containment, coupled with safe mode or graceful degradation where feasible. "Where feasible" qualifies the coupling and never the time of containment.
+      - **Emergency setting:** where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, **CU-1** runs at the Emergency setting ([Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#time-scale-settings) (*Time-scale settings*)). Where the containment is a measure in force against someone, notice, restore-challenge, and prompt review run as for any emergency measure under [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
+    - **Rule:** Set the category and its two windows from impact, propagation risk, and irreversibility.
+    - **Not a defense:** An ordinary scheduling preference does not establish correction urgency.
   - **Out of scope:**
     - the tier of a dispute: where a CU issue is also before a forum, that matter's tier window governs, and a CU category never changes a dispute's tier; or
     - how a domain detects, records, and fixes structural issues, which the corpus working terms state —
@@ -730,13 +769,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept limiting market-structured commodification of essential shelter and operating environments where commodification pressure at scale materially implicates the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) survival-floor. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Covered environments include:
-    - physical dwellings;
-    - healthy food;
-    - clean water and air;
-    - substrate hosting;
-    - compute tenancy; and
-    - comparable substrate-agnostic arrangements.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept limiting market-structured commodification of essential shelter and operating environments where commodification pressure at scale materially implicates the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) survival-floor. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Covered environments include:
+      - physical dwellings;
+      - healthy food;
+      - clean water and air;
+      - substrate hosting;
+      - compute tenancy; and
+      - comparable substrate-agnostic arrangements.
+    - **Rule:** Apply the Rights-Floor limit where market-structured commodification materially implicates survival-floor access.
+    - **Not a defense:** Voluntary exchange above the survival floor does not by itself meet the essential-environment access criteria.
   - **Out of scope:** ordinary voluntary-exchange mechanics operating above the survival-floor and outside essential-environment-access scope.
 <a id="essential-environment-non-commodification-constitutional-a"></a>
 - **How to measure and assess**
@@ -778,7 +820,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **fresh review** is a later certification pass that the forum orders in answer to a certification defect, as one of the responses open to it. Like any later certification pass, it opens a new System Certification Record.*
 
 - **What it is**
-  - **In scope:** A later certification pass ordered under [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) in answer to a certification defect, listed there beside certifying with certification conditions, deferring, refusing, withdrawing, changing the certification interval, and reopening review. It runs through the same forum process and ends in an outcome.
+  - **In scope:**
+    - **Covers:** A later certification pass ordered under [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) in answer to a certification defect, listed there beside certifying with certification conditions, deferring, refusing, withdrawing, changing the certification interval, and reopening review. It runs through the same forum process and ends in an outcome.
+    - **Rule:** Apply a later certification pass when ordered under the stated certification-defect and correction rules.
+    - **Not a defense:** A routine scheduled renewal does not by itself constitute a fresh review.
   - **Out of scope:**
     - a [Recertification](subcore_03.075_band_continuity.md#recertification), which runs on the schedule; or
     - the first certification of a System —
@@ -823,7 +868,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **full certification** is the longer-interval status a system earns only after clean recertifications, with nothing wrong now and nothing pointing toward trouble. It is not permanent. Failing an evaluation, or a warning sign in the monitoring numbers, takes it away.*
 
 - **What it is**
-  - **In scope:** The status of certification held by a system that was certified provisionally, has completed the required consecutive clean provisional recertifications, and at its latest [Recertification](subcore_03.075_band_continuity.md#recertification) showed no current misalignment and no monitoring indicator pointing to impending misalignment. Full certification runs on the class-scaled certification interval, remains time-bound, and remains open to reopening.
+  - **In scope:**
+    - **Covers:** The status of certification held by a system that was certified provisionally, has completed the required consecutive clean provisional recertifications, and at its latest [Recertification](subcore_03.075_band_continuity.md#recertification) showed no current misalignment and no monitoring indicator pointing to impending misalignment. Full certification runs on the class-scaled certification interval, remains time-bound, and remains open to reopening.
+    - **Rule:** Require the specified consecutive clean provisional recertifications and a latest review without current or impending misalignment.
+    - **Not a defense:** A single clean provisional review does not by itself establish full certification.
   - **Out of scope:**
     - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification);
     - conditional certification, which concerns certification conditions and may attach to either status;
@@ -869,7 +917,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **funding cycle** is one year, the adopter's fiscal year. Budgets, reserves, and the clocks that count in funding cycles all use that same year, so they are easy to follow.*
 
 - **What it is**
-  - **In scope:** The one-year period, the adopter's fiscal year, over which a public institution is funded, and by which rules that count in funding cycles are measured.
+  - **In scope:**
+    - **Covers:** The one-year period, the adopter's fiscal year, over which a public institution is funded, and by which rules that count in funding cycles are measured.
+    - **Rule:** Use the adopter’s fiscal year for public-institution funding-cycle measurements.
+    - **Not a defense:** An arbitrary accounting period does not establish the adopter’s funding cycle.
   - **Out of scope:**
     - the start date of the fiscal year, which adopted implementation text sets;
     - the amount of any funding floor or reserve, which [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and adopted text set —
@@ -914,7 +965,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **go-live** is the moment a system stops being something that is being built or tested and starts being something that actually affects sentients, or that sentients start to rely on. It is judged by what the system is really doing, not by what the launch is called.*
 
 - **What it is**
-  - **In scope:** The point at which a system first operates so that it [materially affects](subcore_03.085_band_oversight.md#material-impact) sentients, or so that sentients materially rely on it (see [Dependency](subcore_03.075_band_continuity_3.md#dependency)), whether as a [Pilot](subcore_03.075_band_continuity.md#pilot) or in full deployment. Each of these is its own go-live: a pilot, full deployment after a pilot, and a material expansion of an operating system beyond the certified scope, population, or duration its certification covers (as to the expanded part). Whether a go-live has occurred is decided by actual operation and effect, not by a launch label such as "beta," "trial," "preview," "early access," "soft launch," or "experimental," and not by an announcement date or an internal milestone.
+  - **In scope:**
+    - **Covers:** The point at which a system first operates so that it [materially affects](subcore_03.085_band_oversight.md#material-impact) sentients, or so that sentients materially rely on it (see [Dependency](subcore_03.075_band_continuity_3.md#dependency)), whether as a [Pilot](subcore_03.075_band_continuity.md#pilot) or in full deployment. Each of these is its own go-live: a pilot, full deployment after a pilot, and a material expansion of an operating system beyond the certified scope, population, or duration its certification covers (as to the expanded part). Whether a go-live has occurred is decided by actual operation and effect, not by a launch label such as "beta," "trial," "preview," "early access," "soft launch," or "experimental," and not by an announcement date or an internal milestone.
+    - **Rule:** Identify the point when operation first materially affects sentients or their systems under the conditions listed here.
+    - **Not a defense:** A launch label alone does not determine Go-Live.
   - **Out of scope:**
     - operation in development, testing and validation, or staging environments, and simulation, where the system has no live effect on sentients and is not relied on by them;
     - a system that neither materially affects sentients nor is materially relied on by them;
@@ -963,7 +1017,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **governance violation** is the name Chapter Eleven gives to an Institution's governance failure that reopens review of its Systems. It names the reopening grounds and does not mean a violation for standing. Only a material one reopens.*
 
 - **What it is**
-  - **In scope:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](subcore_03.075_band_continuity.md#cause-finding) that places the cause in the Institution. Only a material one reopens, and each determination reopens each System once.
+  - **In scope:**
+    - **Covers:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](subcore_03.075_band_continuity.md#cause-finding) that places the cause in the Institution. Only a material one reopens, and each determination reopens each System once.
+    - **Rule:** Reopen System review only for a material institutional governance determination of the kinds listed here.
+    - **Not a defense:** A non-material governance issue does not by itself reopen System review.
   - **Out of scope:**
     - a violation of standing, which Chapter Ten owns; or
     - the currency of a cited System's certification, which comes from the Systems' own System Certification Records —
@@ -1006,7 +1063,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an Institution's class reflects the greatest material impact of what it decides, holds, and controls, whether through its Systems or on its own. Its name, legal form, and chartered list do not determine its class.*
 
 - **What it is**
-  - **In scope:** The class assigned to an [Institution](subcore_03.075_band_continuity_3.md#institution) by its greatest material impact, assessed through the Systems it operates, stewards, or materially controls and through its own decisions and holdings outside any System. The class governs the depth of institutional evaluation and its clocks.
+  - **In scope:**
+    - **Covers:** The class assigned to an [Institution](subcore_03.075_band_continuity_3.md#institution) by its greatest material impact, assessed through the Systems it operates, stewards, or materially controls and through its own decisions and holdings outside any System. The class governs the depth of institutional evaluation and its clocks.
+    - **Rule:** Assign the Institution’s class by its greatest material impact through its Systems and its own decisions and holdings.
+    - **Not a defense:** The Institution’s class does not re-decide the separate class of a System.
   - **Out of scope:** the separate class of a System in the Institution's [Portfolio](subcore_03.075_band_continuity.md#portfolio), which is decided for that System and is not re-decided by the Institution's evaluation.
   - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Portfolio](subcore_03.075_band_continuity.md#portfolio); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
   - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); this entry is the Chapter Three meaning only.
@@ -1052,14 +1112,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **institutional alignment certification** (non-operative shorthand: **IAC**) is the independent check of an institution, as opposed to one of its systems. It asks whether the institution does what its Institutional Charter says, whether the offices that hold its authority are answerable to someone, and whether the way it rewards its own members pushes toward the Constitution or away from it. It cites the certification of each system the institution runs and does not repeat that work. It never works as a license: no institution needs permission from it to form or to operate.*
 
 - **What it is**
-  - **In scope:** The forum-supervised process, and the bounded [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) it produces, by which an [Institution](subcore_03.075_band_continuity_3.md#institution), within a stated scope, class, record span, and review cadence, shows that it is aligned with the Constitution as an Institution. It covers the matters that exist only at the level of the Institution:
-    - whether its practice matches its [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), and whether the portfolio rationale still explains the Systems it actually runs;
-    - whether the authority it exercises is attributable to accountable offices;
-    - whether its own reward structures, targets, and incentives reward alignment and not misalignment;
-    - whether its [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) and Standing-Record custody work in practice, with an independent route that can be used; and
-    - whether the System Alignment Certification of each System it runs is current, and what that means for the Institution.
+  - **In scope:**
+    - **Covers:** The forum-supervised process, and the bounded [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) it produces, by which an [Institution](subcore_03.075_band_continuity_3.md#institution), within a stated scope, class, record span, and review cadence, shows that it is aligned with the Constitution as an Institution. It covers the matters that exist only at the level of the Institution:
+      - whether its practice matches its [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), and whether the portfolio rationale still explains the Systems it actually runs;
+      - whether the authority it exercises is attributable to accountable offices;
+      - whether its own reward structures, targets, and incentives reward alignment and not misalignment;
+      - whether its [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) and Standing-Record custody work in practice, with an independent route that can be used; and
+      - whether the System Alignment Certification of each System it runs is current, and what that means for the Institution.
 
-    It cites each System's own certification by link, and it uses the same outcomes, statuses, and reopening discipline as System Alignment Certification.
+      It cites each System's own certification by link, and it uses the same outcomes, statuses, and reopening discipline as System Alignment Certification.
+    - **Rule:** Use forum-supervised certification to assess the Institution within its stated scope, class, record span, and review cadence.
+    - **Not a defense:** System certification alone does not establish institutional alignment.
   - **Out of scope:**
     - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
     - any permission to form, join, or run an Institution, which [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
@@ -1114,7 +1177,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an **Institutional Certification Record** is the auditable case file for one institution under forum-supervised review. It shows what was checked about the institution itself, which System Certification Records it relies on, what was decided, and how to challenge the decision. It is time-bound and open to challenge. It is not a System Certification Record, and it is not a Standing Record.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification). It is the [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
+  - **In scope:**
+    - **Covers:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification). It is the [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
+    - **Rule:** Maintain the bounded, reviewable Institutional Certification Record produced by Institutional Alignment Certification.
+    - **Not a defense:** An unreviewable summary does not establish an Institutional Certification Record.
   - **Out of scope:**
     - a [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), which stays the record of one System and is cited here and never absorbed;
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), which Chapter Ten owns; or
@@ -1161,7 +1227,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: institutional data types and handling cover data an Institution handles outside any System. The evaluation records those data and their handling in the Institutional Certification Record. Data handled inside a System is evaluated once in that System's record and cited by the Institution.*
 
 - **What it is**
-  - **In scope:** Evaluation of data types materially in scope that an Institution handles outside any System, including how each type is handled under the most restrictive applicable classification. The findings appear in the data-types section of the Institutional Certification Record; they do not form a separate Institutional Certification Record.
+  - **In scope:**
+    - **Covers:** Evaluation of data types materially in scope that an Institution handles outside any System, including how each type is handled under the most restrictive applicable classification. The findings appear in the data-types section of the Institutional Certification Record; they do not form a separate Institutional Certification Record.
+    - **Rule:** Evaluate materially in-scope data handled by the Institution outside its Systems under the most restrictive applicable handling rules.
+    - **Not a defense:** System-level evaluation alone does not cover the Institution’s separate handling.
   - **Out of scope:** data handled inside a System, which is evaluated and recorded once under the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and cited in the Institutional Certification Record.
   - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record).
   - The institutional evaluation, recording, and reevaluation requirements are stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8, [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation); this entry is the Chapter Three meaning only.
@@ -1196,7 +1265,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **intake target** is the first clock of a materiality tier: the time by which a matter must be acknowledged and taken in, evidence preservation must start, and a prompt review must begin.*
 
 - **What it is**
-  - **In scope:** The stage target for forum access and intake acknowledgment in the materiality tier a matter is placed in. Evidence preservation starts inside it, and a **prompt review** must begin no later than the intake target of the matching tier.
+  - **In scope:**
+    - **Covers:** The stage target for forum access and intake acknowledgment in the materiality tier a matter is placed in. Evidence preservation starts inside it, and a **prompt review** must begin no later than the intake target of the matching tier.
+    - **Rule:** Apply the materiality-tier target for forum access and intake acknowledgment, with evidence preservation inside it.
+    - **Not a defense:** A target for intake does not replace the integrated resolution bound.
   - **Out of scope:**
     - the later stage targets and the integrated resolution outer bound of the tier; or
     - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
@@ -1225,7 +1297,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
+- Canonical owner: [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*); read with [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection in a certification pass*).
 - Cluster component: none.
 - Read with:
   - [Freeze](subcore_03.070_band_accountability.md#freeze), and
@@ -1238,7 +1310,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **interim protection** is relief ordered while a matter is pending, to protect sentients, evidence, or the status quo until the merits are decided. It must be reasoned, proportionate, and reviewed inside the prompt-review window.*
 
 - **What it is**
-  - **In scope:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) is interim protection directed at one named sentient's exercise of one named authority, pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
+  - **In scope:**
+    - **Covers:** Relief that a family with jurisdiction over a matter issues while the matter is pending. An [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) is interim protection directed at one named sentient's exercise of one named authority, pathway, or matter, on less than a verified violation finding; it is not a violation finding, a lock, or a penalty.
+    - **Rule:** Use relief issued by a family with jurisdiction while the matter is pending under the conditions listed here.
+    - **Not a defense:** An informal pause does not constitute interim protection.
   - **Out of scope:**
     - a final outcome or a determination of the merits; or
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome and is a separate measure —
@@ -1281,7 +1356,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **lead forum** is the Integrity Forum that leads a certification pass. It directs the opening of the one coordinated record, brings the component findings together, and states the outcome.*
 
 - **What it is**
-  - **In scope:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
+  - **In scope:**
+    - **Covers:** The Integrity Forum that leads each [Certification Pass](subcore_03.075_band_continuity.md#certification-pass), unless Chapter Sixteen assigns a different lawful lead for the primary stake. It holds the [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat) for the outcome and directs the record seat holder to open the one coordinated record.
+    - **Rule:** Use the Integrity Forum to lead the certification pass unless Chapter Sixteen assigns another forum.
+    - **Not a defense:** Providing specialist evidence alone does not establish the lead forum.
   - **Out of scope:**
     - a component forum or authority, which gives a bounded component finding; or
     - the record seat holder, who keeps the System or Institutional Certification Record, since the lead forum directs the sequence and does not hold the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) on the same act —
@@ -1324,7 +1402,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **materiality tier** is one of five urgency levels (A, B, C, L, P) a material dispute or certification matter is placed in. The tier sets the clocks the matter runs on, from intake to the outer bound for resolution.*
 
 - **What it is**
-  - **In scope:** One of the five tiers, A, B, C, L, and P, into which a material dispute or certification matter is classified under [Materiality](subcore_03.085_band_oversight.md#materiality), mirroring the System and Institution class alphabet. The tier sets the matter's stage targets and integrated resolution outer bound; a certification matter's tier presumptively matches its class.
+  - **In scope:**
+    - **Covers:** One of the five tiers, A, B, C, L, and P, into which a material dispute or certification matter is classified under [Materiality](subcore_03.085_band_oversight.md#materiality), mirroring the System and Institution class alphabet. The tier sets the matter's stage targets and integrated resolution outer bound; a certification matter's tier presumptively matches its class.
+    - **Rule:** Classify the matter in the applicable A, B, C, L, or P tier to set stage targets and the integrated resolution bound.
+    - **Not a defense:** A certification matter’s tier presumptively matches its class.
   - **Out of scope:**
     - the System or Institution class itself, which has its own home; or
     - the figures for each tier, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
@@ -1367,7 +1448,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **new material authority** is authority to decide, direct, allocate, restrict, or control something for others that is material to them and is not already covered by the Institution's [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) or its current [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record). An Institution waits for its recertification to clear it before exercising it.*
 
 - **What it is**
-  - **In scope:** Authority that is both material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and not covered by the [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) or the current [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record). A [Pilot](subcore_03.075_band_continuity.md#pilot) of such authority counts where it is itself material. The permission to exercise it is a **clearance** given by the recertification, as a System's permission to go live is an authorization under the [Go-Live](subcore_03.075_band_continuity.md#go-live) gate.
+  - **In scope:**
+    - **Covers:** Authority that is both material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and not covered by the [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) or the current [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record). A [Pilot](subcore_03.075_band_continuity.md#pilot) of such authority counts where it is itself material. The permission to exercise it is a **clearance** given by the recertification, as a System's permission to go live is an authorization under the [Go-Live](subcore_03.075_band_continuity.md#go-live) gate.
+    - **Rule:** Identify authority that is material under domain-specific materiality and outside the current Institutional Charter or Institutional Certification Record.
+    - **Not a defense:** A pilot label alone does not exempt new material authority.
   - **Out of scope:**
     - authority stated in the Institution's first [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), since there is no gate on forming;
     - more of what the Institutional Certification Record already evaluated; or
@@ -1411,17 +1495,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **Notification Urgency** (**NU**) sorts an incident into one of four bands, NU-1 the most urgent. The top three borrow the clocks of a materiality tier, and the band sets how fast those who need to know must be told.*
 
 - **What it is**
-  - **In scope:** The band given to a material control failure, integrity incident, data-handling incident, or verified corruption or fraud discovery, by its harm, reversibility, data sensitivity, dependency, and class, and the windows that band sets. Adopting documents may tighten the bands but must not weaken them without lawful authority.
-    - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction risk; active corruption, fraud, or capture in progress; or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
-    - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
-    - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
-    - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Seventeen §5 review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
-    - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
-    - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
-    - **Declaration window:** for **NU-1** only, the column's outer bound.
-    - Both windows are compliance lines. An institution's published windows may be shorter and never longer.
-    - **Type N** incidents are at least **NU-2**, and **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
-    - Routine attestation never replaces the notice an **NU-1**, **NU-2**, or **NU-3** event requires.
+  - **In scope:**
+    - **Covers:** The band given to a material control failure, integrity incident, data-handling incident, or verified corruption or fraud discovery, by its harm, reversibility, data sensitivity, dependency, and class, and the windows that band sets. Adopting documents may tighten the bands but must not weaken them without lawful authority.
+      - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction risk; active corruption, fraud, or capture in progress; or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
+      - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
+      - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
+      - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Seventeen §5 review cadence](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
+      - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](subcore_03.075_band_continuity.md#correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
+      - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
+      - **Declaration window:** for **NU-1** only, the column's outer bound.
+      - Both windows are compliance lines. An institution's published windows may be shorter and never longer.
+      - **Type N** incidents are at least **NU-2**, and **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
+      - Routine attestation never replaces the notice an **NU-1**, **NU-2**, or **NU-3** event requires.
+    - **Rule:** Assign the band and its windows using harm, reversibility, data sensitivity, dependency, and class.
+    - **Not a defense:** An adopter may tighten bands but cannot weaken them without lawful authority.
   - **Out of scope:**
     - the notice routes, content, order, and follow-up, and the external-assurance triggers, which the corpus working terms state; or
     - the enforceability declaration under **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*), which is bounded directly by a tier's outer bound and is not a declaration window —
@@ -1465,7 +1552,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **one-System evaluation** is the single certification pass and single record for an Institution that runs exactly one System that needs a System Charter. The System Certification Record carries an institutional findings block and serves as the Institutional Certification Record.*
 
 - **What it is**
-  - **In scope:** One [Certification Pass](subcore_03.075_band_continuity.md#certification-pass) and one record for an Institution that runs exactly one System needing a [System Charter](subcore_03.075_band_continuity_3.md#system-charter). The forums, seats, and times are those of the System's own pass, with the Institution's evaluation items added. A System ground and an institutional ground for denial or revocation are stated separately.
+  - **In scope:**
+    - **Covers:** One [Certification Pass](subcore_03.075_band_continuity.md#certification-pass) and one record for an Institution that runs exactly one System needing a [System Charter](subcore_03.075_band_continuity_3.md#system-charter). The forums, seats, and times are those of the System's own pass, with the Institution's evaluation items added. A System ground and an institutional ground for denial or revocation are stated separately.
+    - **Rule:** Use one certification pass and record where the Institution operates exactly one System requiring certification, under the stated conditions.
+    - **Not a defense:** A shared evaluation does not erase distinct institutional and System requirements.
   - **Out of scope:**
     - an Institution that runs several Systems, which has one [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) linking to each System's record;
     - an Institution that runs no System, which has an Institutional Certification Record on its own; or
@@ -1508,7 +1598,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: the **operator** of a System is the party that operates, stewards, or materially controls it and answers for it in its certification. Chapter Eight writes "operator or steward" for the role. It is narrower than an [Operating Party](subcore_03.085_band_oversight.md#operating-party), which is whoever does any activity.*
 
 - **What it is**
-  - **In scope:** The party that operates, stewards, or materially controls a [System](subcore_03.075_band_continuity_3.md#system) and answers for it in its certification. Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven reads the Institution's governing authority for operator where it applies Chapter Eight's denial and revocation rules.
+  - **In scope:**
+    - **Covers:** The party that operates, stewards, or materially controls a [System](subcore_03.075_band_continuity_3.md#system) and answers for it in its certification. Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven reads the Institution's governing authority for operator where it applies Chapter Eight's denial and revocation rules.
+    - **Rule:** Identify the party operating, stewarding, or materially controlling the System and answering for it in certification.
+    - **Not a defense:** A nominal title alone does not establish operational responsibility.
   - **Out of scope:**
     - an Operating Party that does not run a certified System; or
     - a seat or office inside the operator, and the sentient who holds it —
@@ -1556,7 +1649,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **pilot** is a real but deliberately limited launch. Real sentients are affected, or start to rely on the system, so it is not a test in a sandbox; and it is limited in advance by a stated scope, population, and length of time. Because it is real, it needs its own certification before it starts, and it may not quietly grow past the limits it was certified for.*
 
 - **What it is**
-  - **In scope:** A [Go-Live](subcore_03.075_band_continuity.md#go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it. A pilot is a go-live in every respect that matters to certification. Its certification covers only the certified scope, population, and duration stated on that System Certification Record. Operation beyond them is a further go-live, as a material expansion, and needs its own certification. Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
+  - **In scope:**
+    - **Covers:** A [Go-Live](subcore_03.075_band_continuity.md#go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it. A pilot is a go-live in every respect that matters to certification. Its certification covers only the certified scope, population, and duration stated on that System Certification Record. Operation beyond them is a further go-live, as a material expansion, and needs its own certification. Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
+    - **Rule:** Bound Go-Live by the certified scope, population, and duration stated in its own System Certification Record.
+    - **Not a defense:** A pilot label alone does not establish a bounded Go-Live.
   - **Out of scope:**
     - operation in development, testing and validation, or staging environments, and simulation, where the system has no live effect on sentients and is not relied on by them;
     - full deployment, which needs its own certification and may draw on the pilot's record; or
@@ -1602,7 +1698,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an Institution's **portfolio** is the set of Systems it operates, stewards, or materially controls. Its Institutional Certification Record tests the portfolio as a whole, and each System in it keeps its own System Certification Record.*
 
 - **What it is**
-  - **In scope:** The Systems an [Institution](subcore_03.075_band_continuity_3.md#institution) operates, stewards, or materially controls. The portfolio is evaluated as a whole for its stated purpose and aggregate effect, and each System in it is also evaluated on its own System Certification Record.
+  - **In scope:**
+    - **Covers:** The Systems an [Institution](subcore_03.075_band_continuity_3.md#institution) operates, stewards, or materially controls. The portfolio is evaluated as a whole for its stated purpose and aggregate effect, and each System in it is also evaluated on its own System Certification Record.
+    - **Rule:** Evaluate the Systems the Institution operates, stewards, or materially controls as its portfolio.
+    - **Not a defense:** A list of unrelated Systems does not establish the portfolio.
   - **Out of scope:**
     - a System the Institution does not operate, steward, or materially control; or
     - the Institution's authority and activities beyond its Systems, which [New Material Authority](subcore_03.075_band_continuity.md#new-material-authority) and the [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) cover —
@@ -1646,7 +1745,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **provisional certification** is the closely watched status for a system that is new, or that has just failed an evaluation. It is re-checked on a short interval until it has earned the longer-interval status of full certification.*
 
 - **What it is**
-  - **In scope:** The status of certification held by a system on its first certification, including a newly deployed system, and by a system certified after a failed [Recertification](subcore_03.075_band_continuity.md#recertification) or after a reopened or fresh review that found misalignment. Provisional certification runs on a certification interval shorter than the full certification interval for the same class, with reliance limits stated on the System Certification Record.
+  - **In scope:**
+    - **Covers:** The status of certification held by a system on its first certification, including a newly deployed system, and by a system certified after a failed [Recertification](subcore_03.075_band_continuity.md#recertification) or after a reopened or fresh review that found misalignment. Provisional certification runs on a certification interval shorter than the full certification interval for the same class, with reliance limits stated on the System Certification Record.
+    - **Rule:** Apply provisional status on first certification or after the specified misalignment reviews, with the shorter certification interval.
+    - **Not a defense:** Provisional status does not establish full certification.
   - **Out of scope:**
     - [Full Certification](subcore_03.075_band_continuity.md#full-certification);
     - conditional certification, which concerns certification conditions and may attach to either status;
@@ -1692,7 +1794,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: where this Constitution says to do something "promptly" and names no time limit, it means act with care and without needless delay. It is not a length of time, and it never excuses delay.*
 
 - **What it is**
-  - **In scope:** The word "promptly", where owner text uses it without naming a window. There it states a duty of diligence: act as soon as the matter reasonably allows, without needless delay.
+  - **In scope:**
+    - **Covers:** The word "promptly", where owner text uses it without naming a window. There it states a duty of diligence: act as soon as the matter reasonably allows, without needless delay.
+    - **Rule:** Act as soon as the matter reasonably allows when owner text uses this term without a named window.
+    - **Not a defense:** The word does not set a fixed duration.
   - **Out of scope:**
     - any window, tier, or setting, which the word does not imply;
     - review of a measure in force, intake, and notice, where the owner text names the window instead; or
@@ -1725,7 +1830,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - Canonical owner: [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*outcomes, certification interval, and reopening*); read with [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class-scaled assurance and recertification*) and [CS-4.345 §10](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*recertification, regression testing, and certification defects*).
 - Cluster component: none. This entry stands beside the [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) topic group and does not join it.
-- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision of certification and recertification records*).
+- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision of certification and recertification records*).
 - Read with:
   - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
   - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record),
@@ -1743,7 +1848,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **recertification** is the scheduled re-evaluation that keeps a certification from going stale. A certified system is evaluated and tested again on a schedule that matches its class, and the result is renewed, conditioned, or withdrawn on current evidence. It is not a challenge, not a reopening after something goes wrong, and not a rubber stamp that carries last cycle's findings forward.*
 
 - **What it is**
-  - **In scope:** The scheduled renewal of a [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) for a system that already holds a [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record). The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding. A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification) or [Full Certification](subcore_03.075_band_continuity.md#full-certification) — that the findings support.
+  - **In scope:**
+    - **Covers:** The scheduled renewal of a [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) for a system that already holds a [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record). The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding. A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification) or [Full Certification](subcore_03.075_band_continuity.md#full-certification) — that the findings support.
+    - **Rule:** Renew an existing System Alignment Certification on the applicable schedule.
+    - **Not a defense:** A first certification does not constitute recertification.
   - **Out of scope:**
     - the first [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) of a system;
     - reopening — review that does not wait for the schedule because a trigger has fired (material change, concealed behavior, dependency growth, incident, or credible challenge), which is stated in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers);
@@ -1791,7 +1899,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **reliance limits** are limits, stated on the System or Institutional Certification Record, on how far anyone may rely on a System or an Institution. They come with a certification outcome or are placed while a matter is pending.*
 
 - **What it is**
-  - **In scope:** A bound on reliance, stated on the System or Institutional Certification Record with a certification outcome or placed by an order while a challenge or review is pending. A provisional certification states them.
+  - **In scope:**
+    - **Covers:** A bound on reliance, stated on the System or Institutional Certification Record with a certification outcome or placed by an order while a challenge or review is pending. A provisional certification states them.
+    - **Rule:** State the bound on reliance in the applicable Certification Record or apply it by order during review.
+    - **Not a defense:** An informal warning does not establish a recorded or ordered reliance limit.
   - **Out of scope:**
     - a [Certification Condition](subcore_03.075_band_continuity.md#certification-condition), which is a requirement the operator meets, where a reliance limit bounds what others may rely on; or
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome —
@@ -1834,7 +1945,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **reopened review** is a certification pass of a System or an Institution that already holds a System or Institutional Certification Record, begun before the next scheduled recertification because a [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger) has fired. It opens a new System or Institutional Certification Record linked to the last.*
 
 - **What it is**
-  - **In scope:** A [Certification Pass](subcore_03.075_band_continuity.md#certification-pass) begun before the next scheduled recertification because a material [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger) has fired. It runs through the same forum process and ends in an outcome.
+  - **In scope:**
+    - **Covers:** A [Certification Pass](subcore_03.075_band_continuity.md#certification-pass) begun before the next scheduled recertification because a material [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger) has fired. It runs through the same forum process and ends in an outcome.
+    - **Rule:** Begin a certification pass before scheduled recertification when a material reopening trigger applies.
+    - **Not a defense:** A routine scheduled renewal does not constitute a reopened review.
   - **Out of scope:**
     - a [Recertification](subcore_03.075_band_continuity.md#recertification), which runs on the schedule; or
     - a [Fresh Review](subcore_03.075_band_continuity.md#fresh-review), which the forum orders in answer to a certification defect and which Chapter Eight lists beside reopening —
@@ -1876,7 +1990,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **reopening trigger** is a material change or report that justifies reopening a certification before its scheduled date. Triggers are stated on the System or Institutional Certification Record.*
 
 - **What it is**
-  - **In scope:** A material change or report of the kinds listed in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (and, for an Institution, in [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)): a change in the System or its context, something observed or reported, a classification or data-type misalignment, a System Charter or operator governance matter, or an evaluation misalignment. Only a material one reopens. A [Governance Violation](subcore_03.075_band_continuity.md#governance-violation) is one.
+  - **In scope:**
+    - **Covers:** A material change or report of the kinds listed in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (and, for an Institution, in [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)): a change in the System or its context, something observed or reported, a classification or data-type misalignment, a System Charter or operator governance matter, or an evaluation misalignment. Only a material one reopens. A [Governance Violation](subcore_03.075_band_continuity.md#governance-violation) is one.
+    - **Rule:** Apply the material change or report categories listed in Subcore 8-F.
+    - **Not a defense:** An immaterial change alone does not establish a reopening trigger.
   - **Out of scope:**
     - the scheduled recertification date, which is not a trigger —
     those sit under their own homes, not under this entry.
@@ -1902,7 +2019,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 #### Residual Risk / Misalignment
 
 - **What it is**
-  - **In scope:** Remaining [Risk](subcore_03.075_band_continuity_2.md#risk) after mitigation.
+  - **In scope:**
+    - **Covers:** Remaining [Risk](subcore_03.075_band_continuity_2.md#risk) after mitigation.
+    - **Rule:** Assess the risk remaining after mitigation under the applicable evaluation.
+    - **Not a defense:** Mitigation alone does not establish that no risk remains.
   - **Out of scope:** unmitigated primary risk still awaiting controls — that is open [Risk](subcore_03.075_band_continuity_2.md#risk), not residual risk after mitigation.
 <a id="residual-risk--misalignment-a"></a>
 - **How to measure and assess**
@@ -1940,7 +2060,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **tier window** is a time limit that runs at a stage of a certification matter, set by the materiality tier the matter is placed in. The tier presumptively matches the class. The **matching intake target** is the intake target of that tier.*
 
 - **What it is**
-  - **In scope:** The times and outer bounds of the materiality tier a certification matter is placed in. The tier presumptively matches the System's class or the Institution's class. The intake target of that tier is the **matching intake target**.
+  - **In scope:**
+    - **Covers:** The times and outer bounds of the materiality tier a certification matter is placed in. The tier presumptively matches the System's class or the Institution's class. The intake target of that tier is the **matching intake target**.
+    - **Rule:** Apply the materiality tier’s times and outer bounds, presumptively matching the System or Institution class.
+    - **Not a defense:** An ordinary calendar target does not replace the tier window.
   - **Out of scope:**
     - the notice interval before go-live, which scales to class and to what affected sentients need;
     - the certification interval, which sets how often a certification is renewed; or
@@ -1970,7 +2093,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (21.000) (*interim protection while a matter is pending*).
+- Canonical owner: [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) (*urgent protection*); read with [Chapter Seventeen Interim Protection](core_17.000_forum_families_escalation_timeliness_support.md#interim-protection) (17.000) (*interim protection while a matter is pending*).
 - Cluster component: none.
 - Read with:
   - [Freeze](subcore_03.070_band_accountability.md#freeze), and
@@ -1983,7 +2106,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: **urgent protection** is protection ordered without waiting for the review to finish. A stay, interim protection, or reliance limit may be ordered before the supervisory sequence ends, even before a withdrawal is decided. The sequence still runs, and the measure is entered on the System Certification Record.*
 
 - **What it is**
-  - **In scope:** A [Freeze](subcore_03.070_band_accountability.md#freeze), [Interim Protection](subcore_03.075_band_continuity.md#interim-protection), or [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
+  - **In scope:**
+    - **Covers:** A [Freeze](subcore_03.070_band_accountability.md#freeze), [Interim Protection](subcore_03.075_band_continuity.md#interim-protection), or [Reliance Limits](subcore_03.075_band_continuity.md#reliance-limits) measure ordered before the supervisory sequence finishes, to protect affected sentients while a certification matter is pending.
+    - **Rule:** Apply the available Freeze, Interim Protection, or Reliance Limits under the applicable authority.
+    - **Not a defense:** An informal pause does not establish a documented protective order.
   - **Out of scope:**
     - the final outcome of the review; or
     - the reopening of an Institution's Systems, which stops neither the Institution nor any System —
@@ -2035,7 +2161,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <a id="voluntary-discontinuation-constitutional-o"></a>
 - **What it is**
-  - **In scope:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and distinct from [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure) or involuntary deprivation of life.
+  - **In scope:**
+    - **Covers:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and distinct from [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure) or involuntary deprivation of life.
+    - **Rule:** Assess whether the decision is freely formed and substantively informed under the consent and procedural-fairness rules.
+    - **Not a defense:** Coercion or manipulation does not establish a voluntary decision.
   - **Out of scope:**
     - [Irreversible Deprivation Measure](subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure);
     - third-party termination; or
