@@ -35,7 +35,6 @@
 
 - [ ] Restore `project/translation_drafts/2026-11-11/ch12-standing-measurement/` from the custodian's backup; translations remain paused and this recovery is separate from English edits.
 
-- [ ] Write the corpus-institutions files that the Public Policy Office (Subcore 7-B) and Public Stewardship Office (Subcore 7-C) point to for their templates, including the form of the strategic-development list (carried 2026-11-24 from the closed core-reorganization item, 974th move).
 - [ ] Full review of Subcore 7-N public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).
 - [ ] Custodian review of the capacity-lock and care-lock vignettes, CJS-14.105 §10.13 and §10.14 (953rd move; carried 2026-11-24 from the closed capacity-locks item).
 

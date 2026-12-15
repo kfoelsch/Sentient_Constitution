@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Twenty §5 Strategy, Stewardship Direction, and Ecosystem Value](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*); [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
-> **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure.
+> **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure; the templates, register fields, list form, and submission procedure are in [CI-7.210](corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md) (*Public Stewardship Office templates and forms*).
 
 </details>
 

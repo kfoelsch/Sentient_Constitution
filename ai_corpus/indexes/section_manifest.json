@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T06:17:51+00:00",
+  "generated_at": "2026-12-15T06:44:17+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3010,22 +3010,23 @@
       ]
     },
     "corpus_institutions.md": {
-      "total_lines": 156,
+      "total_lines": 163,
       "sections": [
-        {"header":"Institutions","level":1,"line_start":1,"line_end":156,"anchor":null},
+        {"header":"Institutions","level":1,"line_start":1,"line_end":163,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":62,"anchor":null},
-        {"header":"Institutions Index","level":2,"line_start":63,"line_end":156,"anchor":null},
+        {"header":"Institutions Index","level":2,"line_start":63,"line_end":163,"anchor":null},
         {"header":"Registry","level":3,"line_start":65,"line_end":70,"anchor":null},
         {"header":"Boundary","level":3,"line_start":71,"line_end":77,"anchor":null},
         {"header":"Formation and Custody","level":3,"line_start":78,"line_end":84,"anchor":null},
         {"header":"Integrity and Procedure","level":3,"line_start":85,"line_end":91,"anchor":null},
         {"header":"Oversight and Participation","level":3,"line_start":92,"line_end":99,"anchor":null},
         {"header":"Resources and Coordination","level":3,"line_start":100,"line_end":107,"anchor":null},
-        {"header":"Failure and Adoption Transition","level":3,"line_start":108,"line_end":115,"anchor":null},
-        {"header":"Domain Interfaces — Care and Sentients","level":3,"line_start":116,"line_end":124,"anchor":null},
-        {"header":"Domain Interfaces — Markets, Commons, and Place","level":3,"line_start":125,"line_end":134,"anchor":null},
-        {"header":"Domain Interfaces — Knowledge","level":3,"line_start":135,"line_end":141,"anchor":null},
-        {"header":"Registry and Remedy","level":3,"line_start":142,"line_end":156,"anchor":null}
+        {"header":"Independent Body Templates","level":3,"line_start":108,"line_end":114,"anchor":null},
+        {"header":"Failure and Adoption Transition","level":3,"line_start":115,"line_end":122,"anchor":null},
+        {"header":"Domain Interfaces — Care and Sentients","level":3,"line_start":123,"line_end":131,"anchor":null},
+        {"header":"Domain Interfaces — Markets, Commons, and Place","level":3,"line_start":132,"line_end":141,"anchor":null},
+        {"header":"Domain Interfaces — Knowledge","level":3,"line_start":142,"line_end":148,"anchor":null},
+        {"header":"Registry and Remedy","level":3,"line_start":149,"line_end":163,"anchor":null}
       ]
     },
     "corpus_forum.md": {
@@ -3513,21 +3514,21 @@
       ]
     },
     "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md": {
-      "total_lines": 147,
+      "total_lines": 148,
       "sections": [
-        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":147,"anchor":null},
-        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":90,"line_end":117,"anchor":null},
-        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":118,"line_end":147,"anchor":null}
+        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":148,"anchor":null},
+        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":91,"line_end":118,"anchor":null},
+        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":119,"line_end":148,"anchor":null}
       ]
     },
     "corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md": {
-      "total_lines": 137,
+      "total_lines": 139,
       "sections": [
-        {"header":"CI-0.215: Compliance Mapping and Stable Registry","level":1,"line_start":1,"line_end":137,"anchor":null},
+        {"header":"CI-0.215: Compliance Mapping and Stable Registry","level":1,"line_start":1,"line_end":139,"anchor":null},
         {"header":"CI-0.215 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":56,"anchor":null},
         {"header":"CI-0.215 §2: Why the Compliance Map Exists","level":2,"line_start":57,"line_end":69,"anchor":null},
-        {"header":"CI-0.215 §3: Compliance Map","level":2,"line_start":70,"line_end":122,"anchor":null},
-        {"header":"Implementation Notes","level":2,"line_start":123,"line_end":137,"anchor":null}
+        {"header":"CI-0.215 §3: Compliance Map","level":2,"line_start":70,"line_end":124,"anchor":null},
+        {"header":"Implementation Notes","level":2,"line_start":125,"line_end":139,"anchor":null}
       ]
     },
     "corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md": {
@@ -3703,6 +3704,31 @@
         {"header":"CI-6.215 §1: Controls Declaration","level":2,"line_start":73,"line_end":100,"anchor":null},
         {"header":"CI-6.215 §2: External Assurance Triggers","level":2,"line_start":101,"line_end":117,"anchor":null},
         {"header":"CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B)","level":2,"line_start":118,"line_end":163,"anchor":null}
+      ]
+    },
+    "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md": {
+      "total_lines": 226,
+      "sections": [
+        {"header":"CI-7.205: Public Policy Office Templates and Forms","level":1,"line_start":1,"line_end":226,"anchor":null},
+        {"header":"CI-7.205 §1: Evaluation Template","level":2,"line_start":49,"line_end":90,"anchor":null},
+        {"header":"CI-7.205 §2: Sponsor's Impact Statement Template","level":2,"line_start":91,"line_end":112,"anchor":null},
+        {"header":"CI-7.205 §3: Intake Forms","level":2,"line_start":113,"line_end":158,"anchor":null},
+        {"header":"CI-7.205 §4: Constitutional Alignment Screening Finding","level":2,"line_start":159,"line_end":179,"anchor":null},
+        {"header":"CI-7.205 §5: Review After Adoption Template","level":2,"line_start":180,"line_end":202,"anchor":null},
+        {"header":"CI-7.205 §6: Published Settings","level":2,"line_start":203,"line_end":226,"anchor":null}
+      ]
+    },
+    "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md": {
+      "total_lines": 237,
+      "sections": [
+        {"header":"CI-7.210: Public Stewardship Office Templates and Forms","level":1,"line_start":1,"line_end":237,"anchor":null},
+        {"header":"CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template","level":2,"line_start":48,"line_end":85,"anchor":null},
+        {"header":"CI-7.210 §2: Long-Term Risk Register Fields","level":2,"line_start":86,"line_end":112,"anchor":null},
+        {"header":"CI-7.210 §3: Stewardship Guidance and Response Form","level":2,"line_start":113,"line_end":130,"anchor":null},
+        {"header":"CI-7.210 §4: Strategic-Development List Form","level":2,"line_start":131,"line_end":157,"anchor":null},
+        {"header":"CI-7.210 §5: Stewardship Plan and Progress Report Templates","level":2,"line_start":158,"line_end":188,"anchor":null},
+        {"header":"CI-7.210 §6: Review and Alignment Rating Record","level":2,"line_start":189,"line_end":211,"anchor":null},
+        {"header":"CI-7.210 §7: Submissions for Future Generations","level":2,"line_start":212,"line_end":237,"anchor":null}
       ]
     },
     "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {

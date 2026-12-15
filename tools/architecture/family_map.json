@@ -422,6 +422,24 @@
           ]
         },
         {
+          "id": "independent-body-templates",
+          "title": "Independent Body Templates",
+          "entries": [
+            {
+              "id": "CI-7.205",
+              "label": "CI-7.205: Public Policy Office Templates and Forms",
+              "file": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
+              "status": "active"
+            },
+            {
+              "id": "CI-7.210",
+              "label": "CI-7.210: Public Stewardship Office Templates and Forms",
+              "file": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
+              "status": "active"
+            }
+          ]
+        },
+        {
           "id": "failure",
           "title": "Failure and Adoption Transition",
           "entries": [

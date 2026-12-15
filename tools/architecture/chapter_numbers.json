@@ -2354,6 +2354,38 @@
       "pre_reorganization_2026_11_20": "CI-06215"
     },
     {
+      "old_id": "CI-7.205",
+      "original_file": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
+      "machine_id": "CI-07205",
+      "display_id": "CI-7.205",
+      "layer": "CI",
+      "core_home": "07",
+      "title": "public policy office templates forms",
+      "destination_file": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
+      "status": "active",
+      "machine_number": "07205",
+      "layer_digit": "2",
+      "legacy_file_label": "CI-7.205",
+      "legacy_section_ids": [],
+      "legacy_chapter_ids": []
+    },
+    {
+      "old_id": "CI-7.210",
+      "original_file": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
+      "machine_id": "CI-07210",
+      "display_id": "CI-7.210",
+      "layer": "CI",
+      "core_home": "07",
+      "title": "public stewardship office templates forms",
+      "destination_file": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
+      "status": "active",
+      "machine_number": "07210",
+      "layer_digit": "2",
+      "legacy_file_label": "CI-7.210",
+      "legacy_section_ids": [],
+      "legacy_chapter_ids": []
+    },
+    {
       "old_id": "CI-15",
       "original_file": "corpus_institutions/ci_15_neurodiversity_disability_justice_trauma_informed_participation.md",
       "machine_id": "CI-04220",
