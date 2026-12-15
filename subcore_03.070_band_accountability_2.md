@@ -354,7 +354,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-B trigger category.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
-  - **Depends on:** [Interested Party](subcore_03.070_band_accountability_2.md#interested-party); [Independence](subcore_03.070_band_accountability_2.md#independence).
+  - **Depends on:**
+    - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party)
+    - [Independence](subcore_03.070_band_accountability_2.md#independence)
 <a id="integrity-trigger-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether triggers were recognized, recorded, and investigated by an independent seat.
@@ -444,7 +446,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Apply the public-figure criteria listed here to the sentient’s standing in the matter.
     - **Not a defense:** Attention arising only from the matter at hand does not establish public-figure status.
   - **Out of scope:** A sentient known only within their own community, workplace, or field, or known to the public only because of the matter at hand.
-  - **Depends on:** [Primary Role](subcore_03.070_band_accountability_2.md#primary-role); [Covered Body](subcore_03.070_band_accountability_2.md#covered-body).
+  - **Depends on:**
+    - [Primary Role](subcore_03.070_band_accountability_2.md#primary-role)
+    - [Covered Body](subcore_03.070_band_accountability_2.md#covered-body)
 <a id="public-figure-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether the influence of those whose names carry weight was made visible.
@@ -505,7 +509,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - Independence is not indifference. An independent holder may hold views, work in the same field, or belong to the same community.
     - Which seats exist, who may hold them, and how a map places them are Chapter Six questions, not part of this definition.
     - "Independent term" and "semi-independent term" in this chapter are labels for how a definition stands. They do not use this meaning.
-  - **Depends on:** [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [Interested Party](subcore_03.070_band_accountability_2.md#interested-party).
+  - **Depends on:**
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
+    - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party)
 <a id="independence-a"></a>
 <a id="independent-a"></a>
 - **How to measure and assess**
@@ -867,7 +873,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Apply the definition to institutional seats exercising the listed authority over others.
     - **Not a defense:** Ordinary employment without such authority does not establish a Primary Role.
   - **Out of scope:** Ordinary employment that exercises no such authority, volunteer work, and one-off service drawn by lot for a single matter are not Primary Roles. A role held only as part of another Primary Role in the same institution, such as a committee seat within one's own assembly, is part of that role and not a second one.
-  - **Depends on:** [Governance](subcore_03.070_band_accountability_2.md#governance); [Institution](subcore_03.075_band_continuity_3.md#institution).
+  - **Depends on:**
+    - [Governance](subcore_03.070_band_accountability_2.md#governance)
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
 <a id="primary-role-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) — used to test whether an institution's published seat map marks which seats are Primary Roles from the authority each seat actually holds.

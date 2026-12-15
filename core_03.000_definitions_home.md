@@ -676,7 +676,10 @@ A dependent cluster adds a head before its members. The head says when the clust
       - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
-        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **checks:**
+          - [Contestability](subcore_03.070_band_accountability.md#contestability)
+          - [Auditability](subcore_03.085_band_oversight.md#auditability)
+          - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or

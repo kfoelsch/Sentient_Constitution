@@ -498,7 +498,10 @@ A constitution with many parts can be played off against itself: one rule cited 
       - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
       - **some requirements no framing may bypass:**
         - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
-        - **checks:** [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability); and
+        - **checks:**
+          - [Contestability](subcore_03.070_band_accountability.md#contestability)
+          - [Auditability](subcore_03.085_band_oversight.md#auditability)
+          - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability)
         - **independence:** functional independence and separation of duties.
     - **Not a defense:**
       - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
@@ -722,7 +725,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3); [Chapter Two §14.4.1 Integrated Reading](core_02.030_constitutional_interpretation.md#1441-integrated-reading) (2.030 §14.4.1); [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3).
-- Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Necessity](subcore_03.070_band_accountability.md#necessity).
+- Read with:
+  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
+  - [Necessity](subcore_03.070_band_accountability.md#necessity)
 
 </details>
 
@@ -970,7 +976,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-semi-independent)
-- Read with: [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment); [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+- Read with:
+  - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)
+  - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions)
 
 </details>
 
@@ -1007,7 +1015,9 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 - Downstream: Principles: [Chapter Two §19.5 Contingent claims, games of chance, and event-contract markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) (2.050 §19.5).
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-semi-independent)
-- Read with: [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment); [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage).
+- Read with:
+  - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment)
+  - [Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage](subcore_03.070_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)
 
 </details>
 
@@ -1257,7 +1267,9 @@ See **Anti-Segmentation Principle**.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim under incorporation and custody;
   - [14. Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (binding source identification).
 - Downstream: [Chapter Twenty-Four — Incorporation bridge](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
-- Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) and [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint).
+- Read with:
+  - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
+  - [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint)
 - Read with: [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*positive domain→owner map*, sections 6–11).
 
 </details>

@@ -81,7 +81,9 @@ Apply these questions together when assessing [Constitutional Efficiency](subcor
 The detailed how-to-measure rules live on each definition:
 
 - **Delivery:** [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-- **Waste:** [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) and [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty); and
+- **Waste:**
+  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden)
+  - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty)
 - **Lasting ability to deliver:** [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity).
 
 **What must hold:**

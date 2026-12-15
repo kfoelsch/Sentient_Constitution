@@ -150,7 +150,10 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and [Self-Determination](subcore_03.090_band_participation_2.md#self-determination).
+- Read with:
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
+  - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing)
+  - [Self-Determination](subcore_03.090_band_participation_2.md#self-determination)
 
 </details>
 
@@ -184,7 +187,10 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 
 - Downstream: Principles: [Article VI-A: Dignity and Equal Moral Standing](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing); [Article VI-C: Nondiscrimination](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
 - Cluster component: [*Nondiscrimination, Protected Characteristics, Dignity, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status](subcore_03.090_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)*
-- Read with: [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), [Self-Determination](subcore_03.090_band_participation_2.md#self-determination), [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
+- Read with:
+  - [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)
+  - [Self-Determination](subcore_03.090_band_participation_2.md#self-determination)
+  - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
 
 </details>
 

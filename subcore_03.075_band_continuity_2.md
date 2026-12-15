@@ -1033,7 +1033,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
-- Read with: [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Risk](subcore_03.075_band_continuity_2.md#risk), and [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity).
+- Read with:
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - [Risk](subcore_03.075_band_continuity_2.md#risk)
+  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
 
 </details>
 

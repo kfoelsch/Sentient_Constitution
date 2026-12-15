@@ -1050,7 +1050,9 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - a breakdown for which a more specific rule sets its own window; or
     - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution); [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier).
+  - **Depends on:**
+    - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
+    - [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier)
   - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
 <a id="class-repair-window-a"></a>
 - **How to measure and assess**
@@ -1680,7 +1682,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Canonical owner: [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) (systems); [Subcore 9-D §4.4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (institutions).
 - Forum routing: [Chapter Seventeen §3.5 Constitutional alignment certification and validation](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
-- Read with: [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution).
+- Read with:
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
+  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution)
 
 </details>
 
@@ -1795,7 +1800,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways)
-- Read with: [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation), [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+- Read with:
+  - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation)
+  - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness)
+  - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
 
 </details>
 

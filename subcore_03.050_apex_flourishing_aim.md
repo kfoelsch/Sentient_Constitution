@@ -121,8 +121,13 @@ Definitions under this aim inherit this aim's scope unless they expressly narrow
 
 **Other clusters that serve this aim.** They are not building blocks of Flourishing, so they are not listed above. Use one only for the matters its own definition covers:
 
-- **Participation:** [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status), [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), and [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability);
-- **Accountability:** [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) and [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation);
+- **Participation:**
+  - [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status)
+  - [Def.P2 *Binding Stakeholder Choice*](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice)
+  - [Def.P4 *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability)
+- **Accountability:**
+  - [Def.A1 *Collective Harm Boundary, Harm, and Harassment and Bullying*](subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
+  - [Def.A3 *Standing State, Contribution, and Violation*](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation)
 - **Oversight:** [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification); and
 - **Privacy:** [Def.C3 *Privacy (Informational)*](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head).
 

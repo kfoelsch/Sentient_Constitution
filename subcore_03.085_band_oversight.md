@@ -63,7 +63,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Risk](subcore_03.075_band_continuity_2.md#risk), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+- Read with:
+  - [Risk](subcore_03.075_band_continuity_2.md#risk)
+  - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture)
 
 </details>
 
@@ -111,7 +114,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
-- Read with: [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Transparency](subcore_03.085_band_oversight.md#transparency), and [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries).
+- Read with:
+  - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+  - [Transparency](subcore_03.085_band_oversight.md#transparency)
+  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries)
 
 </details>
 
@@ -152,8 +158,14 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Upstream: Principles: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Cluster component: [*Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - **what changes the required level:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
-  - **how to apply it:** [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity), [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
+  - **what changes the required level:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - **how to apply it:**
+    - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity)
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional)
 - Downstream: [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — class-scaled whole-system evaluation duty.
 
 </details>
@@ -267,8 +279,13 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - Downstream: Rights-Floor: **[Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*)**; **[Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*)**.
 - Canonical owner: this definition states what gate criteria are. The contents of any particular plan's criteria stay with that plan, and may not narrow this definition.
 - Read with:
-  - **what must pass:** [Gate](subcore_03.085_band_oversight.md#gate), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability); and
-  - **how it scales and can be reversed:** [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+  - **what must pass:**
+    - [Gate](subcore_03.085_band_oversight.md#gate)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+  - **how it scales and can be reversed:**
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
 
 </details>
 
@@ -505,8 +522,13 @@ Implication can exist without misalignment. Misalignment always implies material
   - **whole-system evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), for materiality and evaluation completeness;
   - **principles:** [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), where proportionality is read with material effects.
 - Read with:
-  - **effects:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality); and
-  - **classification:** [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **effects:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+  - **classification:**
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
 
 </details>
 
@@ -557,7 +579,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **main home in systems evaluation:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Cluster component: [the dependent cluster *Material Impact, Materiality, Classification-Scaled Governance, Oversight, and Capability Requirement*](subcore_03.085_band_oversight.md#materiality-impact-risk-and-proxy-integrity).
 - Read with:
-  - **effects and scope:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); and
+  - **effects and scope:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
   - **recording the determination:** [Auditability](subcore_03.085_band_oversight.md#auditability).
 
 </details>
@@ -842,7 +868,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Challenge route:** a finding that rests on this list is challenged on the route that already exists for it. This entry adds no office, forum, or fee.
     - **for a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
-    - **for an Institution:** [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification);
+    - **for an Institution:**
+      - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
+      - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)
     - **how it runs:** the challenger names a specific crossing, and the Operating Party answers with its written showing and reasons.
 
     Because one yes makes an Operating Party at least Class L, the route is kept light in six ways:
@@ -936,7 +964,9 @@ Implication can exist without misalignment. Misalignment always implies material
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
     2. Operating Parties run from one center of power are counted as one operation under Domain-Specific Materiality; and
     3. renaming, splitting, merging, or reincorporating the party leaves every duty that applied to it in place.
-  - **Secondary measure:** [Governance](subcore_03.070_band_accountability_2.md#governance) and [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+  - **Secondary measure:**
+    - [Governance](subcore_03.070_band_accountability_2.md#governance)
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
     - **use them here to ask:** who actually directs the party.
 
     **Secondary assessment:** alongside the primary assessment, identify any actor that directs the activity without being named as the party, and judge the party by where authority actually sits.
@@ -1996,7 +2026,11 @@ See **Anti-Segmentation Principle**.
     - rest on evidence detectable from outside, not on internal claims or inferred intent;
     - are sized to the system's impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - stay reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Tertiary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+  - **Tertiary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
     - **use them here to ask:** whether verification fails even though its methods are documented on paper.
 
     **Tertiary assessment:** alongside the primary and secondary assessments, spot verification that fails any of the conditions in the Rule, even when a channel exists on paper.

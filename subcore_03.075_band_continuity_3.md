@@ -133,8 +133,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Reach:** direct effects, indirect effects, and effects that cross systems; and
     - **Time and recovery:** delayed effects, cumulative effects, and recovery-capacity effects under [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity).
   - **Secondary measure:** co-measures that can defeat integrity claims even when local compliance appears satisfied:
-    - **Condition and continuity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint).
-    - **Harm and governance scale:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Materiality](subcore_03.085_band_oversight.md#materiality).
+    - **Condition and continuity:**
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+    - **Harm and governance scale:**
+      - [Harm](subcore_03.070_band_accountability_3.md#harm)
+      - [Risk](subcore_03.075_band_continuity_2.md#risk)
+      - [Materiality](subcore_03.085_band_oversight.md#materiality)
 
     **Secondary assessment:** Formal compliance, local mitigation, or offset accounting is not sufficient where aggregate effect materially degrades:
     - **System condition:** ecological function, resilience, or biodiversity; or
@@ -171,9 +177,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Owner floor: [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
-  - **Conditions and integrity:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-  - **Risk and continuity:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
-  - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+  - **Conditions and integrity:**
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+    - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+  - **Risk and continuity:**
+    - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
+    - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+  - **Adjacent recovery concepts:**
+    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+    - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
 
 </details>
 
@@ -215,9 +229,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - read with [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk) where civilization-scale pathways are credible; and
     - distinguish temporary disturbance with viable ecological recovery from locked-in ecological collapse.
   - **Secondary measure:** co-measures that can defeat recovery-capacity claims even when local restoration or systems-layer recovery appears satisfied:
-    - **Ecological conditions:** [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-    - **Long-horizon and system exposure:** [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk), [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
-    - **Adjacent recovery concepts:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing).
+    - **Ecological conditions:**
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+    - **Long-horizon and system exposure:**
+      - [Existential Risk](subcore_03.075_band_continuity_2.md#existential-risk)
+      - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - **Adjacent recovery concepts:**
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+      - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
 
     **Secondary assessment:** When evaluating the primary trace:
     - do not treat systems-layer [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing) or [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) as substitutes for ecological recovery capacity where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) applies;
@@ -275,7 +297,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - verification accessibility under **Article XVIII-C** (*Verification Accessibility*); and
       - a reduction only where another constitutional rule, implementation file, or adoption document requires it. Footprint accounting alone does not require anyone to cut their footprint.
     - **Not a defense:** local or nominal compliance, footprint branding, or single-metric reporting does not excuse obscuring material lifecycle or whole-system environmental burden.
-  - **Read with:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - **Read with:**
+    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
   - **Out of scope:**
     - ordinary local amenity metrics with no attributable lifecycle or [Dependency](subcore_03.075_band_continuity_3.md#dependency) burden; or
     - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) or [Sustainability](subcore_03.075_band_continuity_3.md#sustainability) as sibling concepts —
@@ -398,8 +422,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Cluster component: [Ecological Integrity, Footprint, and Sustainability](subcore_03.075_band_continuity_3.md#ecological-footprint-semi-independent).
 - Read with:
   - **Ecological conditions:**
-    - **Integrity and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) and [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity); and
-    - **Footprint and conditions:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint), [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+    - **Integrity and recovery:**
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
+    - **Footprint and conditions:**
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
   - **Community continuity:**
     - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity),
     - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and
@@ -442,10 +471,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - stewardship; and
     - disclosure.
   - **Secondary measure:** co-measures that can defeat intergenerational-responsibility claims even when present-horizon accounting appears satisfied:
-    - **Ecological condition and recovery:** [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity), and [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
-    - **Footprint and continuity:** [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) and [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
-    - **Community continuity and standing:** [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity), [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage), and [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing).
-    - **Assessment controls:** [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) and [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty).
+    - **Ecological condition and recovery:**
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Ecological Recovery Capacity](subcore_03.075_band_continuity_3.md#ecological-recovery-capacity)
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+    - **Footprint and continuity:**
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint)
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+    - **Community continuity and standing:**
+      - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity)
+      - [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage)
+      - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing)
+    - **Assessment controls:**
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility)
+      - [Materiality under Uncertainty](subcore_03.085_band_oversight.md#materiality-under-uncertainty)
 
     **Secondary assessment:** When evaluating the primary trace, require consistency with ecological integrity, recovery capacity, sustainability, cultural and heritage continuity, and materiality under uncertainty — including where future affected parties are not yet identified.
 <a id="intergenerational-responsibility-constitutional-c"></a>
