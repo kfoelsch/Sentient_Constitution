@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1733
+# Archived doc_architecture move history: moves 1714–1739
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -17,3 +17,9 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and thirty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-B pointer as two plain sentences, separating its owner statement from the limit on this Chapter Three entry. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 9 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and thirty-third move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** The System Certification Record Trace now separates the canonical record owner from the four supporting read-with references. All links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 8 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-seventh move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the canonical Subcore 4-A contents of the System Data Types Record from the Subcore 8-B and 8-F incorporation statement, and clarified that this entry provides only the Chapter Three meaning. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 4 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-eighth move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the canonical dual-axis contents of the System Classification Record from the Subcore 8-B and 8-F incorporation statement, and clarified the specific record and Chapter Three boundary. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 3 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-ninth move (Subcore 3-L2 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Data Types Record’s subject matter from its material-audited-information status in the In scope definition. Both existing statements remain unchanged in meaning. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 2 inline lists remaining in 3-L2.

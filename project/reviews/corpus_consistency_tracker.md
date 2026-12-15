@@ -90,7 +90,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 70 | [cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Done |  |
 | 71 | [cf_16.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_16.430_forum_forensic_analytical_support.md) | Done |  |
 | 72 | [cf_16.435_independent_investigative_service_prosecution_interface.md](../../corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md) | Done |  |
-| 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Not checked |  |
+| 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Done |  |
 | 74 | [cf_16.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) | Not checked |  |
 | 75 | [cf_16.450_forum_continuity.md](../../corpus_forum/cf_16.450_forum_continuity.md) | Not checked |  |
 | 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Not checked |  |
