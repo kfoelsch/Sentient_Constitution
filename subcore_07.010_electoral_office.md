@@ -75,7 +75,15 @@
 
 *In plain terms: whoever controls the voter list or the count can win without winning. So neither may sit with anyone who stands to gain.*
 
-The Constitution gives every sentient an equal and lasting vote, but a right to vote is only as good as the list it depends on and the count that follows. An incumbent who keeps the roll can quietly drop opponents' supporters; one who counts the ballots can shade the result; one who runs a lottery can pick who wins it. This Constitution also adds questions no older electoral system had to answer: when a new sentient has served its residence period, how many subjects a sentient that runs in many places is, and when a sentient whose status is still being decided joins the electorate. Those answers must be the same for everyone and visible to everyone. An independent office that keeps the roll, runs the vote and the draw, and publishes every step lets any sentient check that the result is the one the electorate chose.
+The Constitution gives every sentient an equal and lasting vote, but a right to vote is only as good as the list it depends on and the count that follows. An incumbent who keeps the roll can quietly drop opponents' supporters; one who counts the ballots can shade the result; one who runs a lottery can pick who wins it.
+
+This Constitution also raises questions no older electoral system had to handle:
+
+- when a newly created or newly arrived sentient finishes its residence period;
+- how to ensure a single sentient running across many places gets one vote rather than many, while a branch that becomes its own distinct sentient earns its own; and
+- how to count residence time for an entity whose sentience status is still under forum review, so it can join the electorate as soon as its status is confirmed.
+
+Those rules must apply equally to every kind of sentient and stay open to public view. An independent office that keeps the roll, runs the vote and the draw, and publishes every step lets any sentient check that the result is the one the electorate chose.
 
 **Grounded in:**
 
