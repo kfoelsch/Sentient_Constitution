@@ -144,10 +144,13 @@ The following limits also apply:
 *In plain terms: harm is a material worsening of a sentient's life, agency, functioning, or psychological health. Offense, discomfort, or disagreement alone is not harm without a material causal pathway to such effects.*
 
 - **What it is**
-  - **In scope:** Any effect that materially worsens survival, [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), functional integrity, or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm). This includes:
-    - acute trauma;
-    - long-term psychological destabilization; and
-    - materially harmful neglect.
+  - **In scope:**
+    - **Covers:** Any effect that materially worsens survival, [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), functional integrity, or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm). This includes:
+      - acute trauma;
+      - long-term psychological destabilization; and
+      - materially harmful neglect.
+    - **Rule:** Assess material worsening of the protected interests listed here.
+    - **Not a defense:** An ordinary inconvenience without material worsening does not establish harm.
   - **Out of scope:** Offense, discomfort, or disagreement alone, without a material causal pathway to worsened survival, wellbeing, agency, functioning, or psychological health.
 <a id="harm-a"></a>
 - **How to measure and assess**
@@ -183,15 +186,18 @@ The following limits also apply:
 *In plain terms: psychological harm is a material injury to how a sentient thinks, feels, relates, or exercises agency. Ordinary discomfort is not enough.*
 
 - **What it is**
-  - **In scope:** Material injury, destabilization, or worsening of a sentient's cognitive, emotional, or relational integrity caused by sentient or system behavior. Causes include:
-    - institutional process;
-    - coercion;
-    - manipulation;
-    - intimidation;
-    - neglect; and
-    - prolonged harmful conditions.
+  - **In scope:**
+    - **Covers:** Material injury, destabilization, or worsening of a sentient's cognitive, emotional, or relational integrity caused by sentient or system behavior. Causes include:
+      - institutional process;
+      - coercion;
+      - manipulation;
+      - intimidation;
+      - neglect; and
+      - prolonged harmful conditions.
 
-    Trauma and cumulative stress are included.
+      Trauma and cumulative stress are included.
+    - **Rule:** Assess material injury or destabilization of cognitive, emotional, or relational integrity.
+    - **Not a defense:** Ordinary disagreement alone does not establish material psychological harm.
   - **Out of scope:** Ordinary discomfort that does not materially affect protected conditions.
 <a id="psychological-harm-a"></a>
 - **How to measure and assess**
@@ -221,12 +227,15 @@ The following limits also apply:
 *In plain terms: irreversible harm is damage that cannot meaningfully be repaired in the time that matters for the affected sentients or systems.*
 
 - **What it is**
-  - **In scope:** Damage that cannot be meaningfully undone within the relevant timescale, including damage to:
-    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); or
-    - conditions that support a system.
+  - **In scope:**
+    - **Covers:** Damage that cannot be meaningfully undone within the relevant timescale, including damage to:
+      - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); or
+      - conditions that support a system.
 
-    Such damage implicates [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+      Such damage implicates [Reversibility](subcore_03.075_band_continuity_2.md#reversibility).
+    - **Rule:** Assess whether the damage can be meaningfully undone within the relevant timescale.
+    - **Not a defense:** Temporary effects alone do not establish irreversibility.
   - **Out of scope:** temporary, realistically recoverable injury within the relevant timescale.
 <a id="irreversible-harm-a"></a>
 - **How to measure and assess**
@@ -264,7 +273,7 @@ The following limits also apply:
   - [Animal Cruelty](subcore_03.070_band_accountability_3.md#animal-cruelty),
   - [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature),
   - [Subcore 10-D §4.2.2](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) (S10-D §4.2.2) (*conduct-character stack*), and
-  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*general standing locks*).
+  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*general standing locks*).
 
 </details>
 
@@ -273,12 +282,15 @@ The following limits also apply:
 *In plain terms: cruelty is treatment that makes someone suffer on purpose as the point of the treatment, or that piles on gratuitous or degrading suffering beyond what necessity and proportionality allow. Humiliation for its own sake is one form of that. Ordinary harm, fair consequences that hurt, and lawful restrictions are not automatically cruelty.*
 
 - **What it is**
-  - **In scope:** Treatment that:
-    - inflicts, designs, or continues suffering as an end in itself; or
-    - adds gratuitous or degrading suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow —
-    under the [Anti-Degrading-Process Principle (§3.3)](core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
-    Scope is [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class).
-  - **In scope — humiliation subtype:** Humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) is [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) when verified as suffering-as-end or as gratuitous / degrading infliction. Ordinary public accountability that is unpleasant or reputationally adverse is not humiliation for its own sake, and is not Cruelty on that basis alone.
+  - **In scope:**
+    - **Covers:** Treatment that:
+      - inflicts, designs, or continues suffering as an end in itself; or
+      - adds gratuitous or degrading suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow —
+      under the [Anti-Degrading-Process Principle (§3.3)](core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+      Scope is [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class).
+    - **Rule:** Apply the cruelty criteria and the relevant welfare protections listed here.
+      - **Humiliation subtype:** Humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) is [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) when verified as suffering-as-end or as gratuitous / degrading infliction. Ordinary public accountability that is unpleasant or reputationally adverse is not humiliation for its own sake, and is not Cruelty on that basis alone.
+    - **Not a defense:** A benign label does not excuse treatment that meets the cruelty criteria.
   - **Boundary — sibling §3.3 (*Anti-Degrading Process*) characters:** Spectacle used mainly to deter, retaliatory grievance, and comparable [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) degrading-process defects remain separately named under that principle. They may stack with [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) when the same verified facts also meet the suffering-as-end or gratuitous / degrading test; they are not automatic Cruelty subtypes.
   - **Out of scope:**
     - bare [Harm](subcore_03.070_band_accountability_3.md#harm) magnitude without suffering-as-end or gratuitous / degrading character;
@@ -338,13 +350,16 @@ The following limits also apply:
 *In plain terms: animal cruelty is cruelty to an animal. It is making an animal suffer for its own sake, or causing or allowing suffering beyond what necessity and proportionality allow. It includes neglect by anyone responsible for an animal's care. Farming, research, pest control, hunting, and veterinary care are not automatically cruelty, and they are not automatically excused either. Each has to pass the same necessity and proportionality test as everything else. Calling something legal, customary, or "just livestock" does not pass it.*
 
 - **What it is**
-  - **In scope:** [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), as defined, where the one who suffers is covered by the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor, by act or by omission, that:
-    - inflicts, designs, or continues suffering as an end in itself, including for entertainment, gratification, display, or contest;
-    - adds gratuitous suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow, including in how an animal is handled, confined, transported, used, or killed; or
-    - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness) where the failure was known or reasonably should have been known, and suffering results that [Necessity](subcore_03.070_band_accountability.md#necessity) does not justify.
-    "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
-  - **In scope — who:** Coverage follows the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
-  - **In scope — higher protection levels:** Where [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life), [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life), or [Sentient](subcore_03.090_band_participation_2.md#sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) and Chapter Four directly, and the more protective rule governs.
+  - **In scope:**
+    - **Covers:** [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), as defined, where the one who suffers is covered by the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor, by act or by omission, that:
+      - inflicts, designs, or continues suffering as an end in itself, including for entertainment, gratification, display, or contest;
+      - adds gratuitous suffering beyond what [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality) allow, including in how an animal is handled, confined, transported, used, or killed; or
+      - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness) where the failure was known or reasonably should have been known, and suffering results that [Necessity](subcore_03.070_band_accountability.md#necessity) does not justify.
+      "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
+    - **Rule:** Apply Cruelty to those covered by Animal Life.
+      - **Who:** Coverage follows the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
+      - **Higher protection levels:** Where [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life), [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life), or [Sentient](subcore_03.090_band_participation_2.md#sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) and Chapter Four directly, and the more protective rule governs.
+    - **Not a defense:** A substrate distinction alone does not remove the welfare floor.
   - **Boundary — not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
   - **Boundary — justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
   - **Out of scope:**
@@ -406,12 +421,15 @@ The following limits also apply:
 *In plain terms: harassment and bullying are unwanted acts or conditions that, through repetition, coordination, power, or severity, materially make a setting unsafe, degrading, or hard to participate in.*
 
 - **What it is**
-  - **In scope:** Unwanted conduct that:
-    - targets a sentient or shapes an environment;
-    - forms a material pattern; and
-    - degrades dignity, safety, equal standing or participation, wellbeing, rest, education, or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) in an associational, institutional, dependency, productive-activity, care, household, digital, or similar cooperative setting.
+  - **In scope:**
+    - **Covers:** Unwanted conduct that:
+      - targets a sentient or shapes an environment;
+      - forms a material pattern; and
+      - degrades dignity, safety, equal standing or participation, wellbeing, rest, education, or [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) in an associational, institutional, dependency, productive-activity, care, household, digital, or similar cooperative setting.
 
-    A pattern may come from repeated acts, coordinated conduct, misuse of a role, captive channels, designed conditions, or cumulative hostile-environment effects.
+      A pattern may come from repeated acts, coordinated conduct, misuse of a role, captive channels, designed conditions, or cumulative hostile-environment effects.
+    - **Rule:** Assess unwanted conduct against the material impact and pattern criteria listed here.
+    - **Not a defense:** Calling unwanted conduct ordinary interaction does not excuse a qualifying pattern.
   - **Out of scope:** ordinary one-off rudeness or isolated awkwardness without a material hostile-environment pattern.
 <a id="harassment-and-bullying-a"></a>
 - **How to measure and assess**
@@ -468,7 +486,10 @@ The following limits also apply:
 *In plain terms: freedom of action stops where conduct creates verifiable material harm to another sentient's protected interests or to shared constitutional conditions. Mere offense or preference does not cross this boundary.*
 
 - **What it is**
-  - **In scope:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XXII** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+  - **In scope:**
+    - **Covers:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) under **Article XXII** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+    - **Rule:** Freedom of action must yield where it causes verifiable harm to protected interests under the stated conditions.
+    - **Not a defense:** A claim of collective freedom does not override the protected interests.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](subcore_03.085_band_oversight.md#material-impact) pathway, is not collective harm.
 <a id="collective-harm-boundary-a"></a>
 - **How to measure and assess**
@@ -550,7 +571,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
+- Owner: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); read with [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
 - Read with:
   - [Primary-Stakes Routing](subcore_03.070_band_accountability_3.md#primary-stakes-routing),
   - [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record),
@@ -558,7 +579,7 @@ See **Anti-Segmentation Principle**.
   - [Merits Determination](subcore_03.070_band_accountability.md#merits-determination),
   - [Contestability](subcore_03.070_band_accountability.md#contestability);
   - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) and
-  - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md) (30.000) (*adopter enforceability and external legal authority, not defined here*).
+  - [Chapter Twenty-Three](core_23.000_expansion_supremacy.md) (23.000) (*adopter enforceability and external legal authority, not defined here*).
 
 </details>
 
@@ -567,10 +588,13 @@ See **Anti-Segmentation Principle**.
 *In plain terms: jurisdiction is a forum's authority to hear and decide a particular matter. This Constitution assigns it. A forum cannot claim it by caption, by a party's choice, or for convenience, and being skilled does not create it. A forum with jurisdiction can still fail on independence or capacity, and those failures are handled separately.*
 
 - **What it is**
-  - **In scope:** A forum's or forum family's authority to hear a matter and decide it, including the interim orders that go with deciding it, as [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
-    - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
-    - limited to the matter and the relief the assignment covers; and
-    - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.
+  - **In scope:**
+    - **Covers:** A forum's or forum family's authority to hear a matter and decide it, including the interim orders that go with deciding it, as [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
+      - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
+      - limited to the matter and the relief the assignment covers; and
+      - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.
+    - **Rule:** Determine the forum family’s authority to hear and decide the matter, including applicable interim orders.
+    - **Not a defense:** A case caption alone does not establish jurisdiction.
   - A question that Chapter Sixteen reserves to another forum family, or to Subcore 10-B, Subcore 10-F, or Chapter Fourteen, stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
   - **Out of scope:**
     - a forum's skill, capacity, or independence;
@@ -598,9 +622,9 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Owner:
-  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4); read with
-  - [Chapter Sixteen §4.4](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (21.000 §4.4),
-  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6), and
+  - [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4); read with
+  - [Chapter Sixteen §4.4](core_16.000_forum.md#44-mixed-stakes-and-routing-asymmetry) (16.000 §4.4),
+  - [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6), and
   - [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (17.000 §4).
 
 </details>
@@ -610,7 +634,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: route a case to the forum family responsible for what is really at stake, not the family favored by its title, the parties, or administrative convenience.*
 
 - **What it is**
-  - **In scope:** The rule that sends a matter to the forum family responsible for its main legal, remedial, safeguard, constitutional, or practical stake. The case caption, party preference, administrative convenience, and tactical framing do not control.
+  - **In scope:**
+    - **Covers:** The rule that sends a matter to the forum family responsible for its main legal, remedial, safeguard, constitutional, or practical stake. The case caption, party preference, administrative convenience, and tactical framing do not control.
+    - **Rule:** Route the matter by its main legal, remedial, safeguard, constitutional, or practical stake.
+    - **Not a defense:** The caption or parties alone do not determine the proper forum family.
   - **Out of scope:** ordinary intra-family docket assignment, clerk scheduling, or secondary-component referral when primary-stakes assignment under Chapter Twenty-One is not in dispute.
 <a id="primary-stakes-routing-a"></a>
 - **How to measure and assess**
@@ -640,7 +667,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Sentient Forums handle disputes between sentients about private or community duties, civil harm, restoration, or local norms when institutional power or constitutional validity is not the main question.*
 
 - **What it is**
-  - **In scope:** The forum family for sentient-versus-sentient disputes whose main stake concerns private or community obligations, civil harms, restoration, or local norms. It does not finally decide constitutional validity or, as the primary question, what an institution may or is charged to do.
+  - **In scope:**
+    - **Covers:** The forum family for sentient-versus-sentient disputes whose main stake concerns private or community obligations, civil harms, restoration, or local norms. It does not finally decide constitutional validity or, as the primary question, what an institution may or is charged to do.
+    - **Rule:** Route disputes whose primary stake concerns sentient, private, or community obligations under the criteria listed here.
+    - **Not a defense:** The presence of a sentient party alone does not determine the forum family.
   - **Out of scope:** institutional-mandate questions, constitutional-validity merits, or sole-path cases when Chapter Sixteen §4.4 (*Mixed Stakes and Routing Asymmetry*) requires Institutional or Integrity availability.
 <a id="forum-family-sentient-a"></a>
 - **How to measure and assess**
@@ -669,13 +699,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Technical Forums handle disputes whose main stake requires specialized rules for technical procedure, expert evidence, knowledge, standards, bounded uncertainty — or sentience-status determination on indicators.*
 
 - **What it is**
-  - **In scope:** The forum family, including specialized chambers or panels within other families, for matters whose main stake is:
-    - technical-governance procedure;
-    - expert-evidence standards;
-    - knowledge governance;
-    - standards stewardship;
-    - reducing bounded uncertainty that matters to adjudication or regulation; or
-    - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
+  - **In scope:**
+    - **Covers:** The forum family, including specialized chambers or panels within other families, for matters whose main stake is:
+      - technical-governance procedure;
+      - expert-evidence standards;
+      - knowledge governance;
+      - standards stewardship;
+      - reducing bounded uncertainty that matters to adjudication or regulation; or
+      - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
+    - **Rule:** Route matters with the technical primary stakes listed here to the appropriate technical family or specialized panel.
+    - **Not a defense:** Technical evidence alone does not determine the primary stake.
   - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Sixteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
 <a id="forum-family-technical-a"></a>
 - **How to measure and assess**
@@ -704,7 +737,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Institutional Forums handle disputes mainly about an institution's powers, duties, supervision, classifications, or compliance with its duties.*
 
 - **What it is**
-  - **In scope:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may do, what it must do, how it is supervised, how adopted documents classify it, or whether it met its institutional duties.
+  - **In scope:**
+    - **Covers:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may do, what it must do, how it is supervised, how adopted documents classify it, or whether it met its institutional duties.
+    - **Rule:** Route matters with institutional authority, duties, or supervision as the primary stake.
+    - **Not a defense:** An institution’s incidental presence alone does not determine the forum family.
   - **Out of scope:** purely private sentient-versus-sentient disputes with no necessary institutional party or institutional-duty stake.
 <a id="forum-family-institutional-a"></a>
 - **How to measure and assess**
@@ -733,7 +769,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Environment Forums handle disputes mainly about ecological integrity, environmental conditions, shared-system restoration, or environmental burdens.*
 
 - **What it is**
-  - **In scope:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, restoration or remediation of shared systems, attributable environmental burdens, or a pattern of ecological failure material to classification or Rights-Floor enforcement.
+  - **In scope:**
+    - **Covers:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, restoration or remediation of shared systems, attributable environmental burdens, or a pattern of ecological failure material to classification or Rights-Floor enforcement.
+    - **Rule:** Route matters with ecological integrity, restoration, or related environmental stakes as primary.
+    - **Not a defense:** An incidental environmental effect alone does not determine the forum family.
   - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Sixteen §4 (*Default Venue and Primary Stakes*).
 <a id="forum-family-environment-a"></a>
 - **How to measure and assess**
@@ -762,13 +801,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Integrity Forums handle disputes mainly about honest office, fair process, disclosure, conflicts, anti-capture duties, and system-wide integrity failures.*
 
 - **What it is**
-  - **In scope:** The forum family for disputes whose main stake is:
-    - integrity of office or process;
-    - contest pathways;
-    - disclosure;
-    - conflict rules;
-    - anti-capture duties; or
-    - a pattern of system-wide integrity failure across institutions.
+  - **In scope:**
+    - **Covers:** The forum family for disputes whose main stake is:
+      - integrity of office or process;
+      - contest pathways;
+      - disclosure;
+      - conflict rules;
+      - anti-capture duties; or
+      - a pattern of system-wide integrity failure across institutions.
+    - **Rule:** Route matters with integrity and related primary stakes as listed here.
+    - **Not a defense:** A generic integrity label does not establish the primary stake.
   - It applies where any of the following depends on that decision:
     - Subcore 10-D impact measurement;
     - a corresponding Chapter Fourteen anti-constitutional-misconduct designation; or
@@ -806,11 +848,14 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Constitutional Forums decide constitutional meaning and validity, constitutional questions for ruling, supremacy disputes, and structural remedies that change governance for classes of actors or systems.*
 
 - **What it is**
-  - **In scope:** The forum family that decides:
-    - constitutional validity and meaning;
-    - structural remedies that change governance for classes of actors or systems;
-    - questions for ruling from other families; and
-    - supremacy disputes where constitutional text alone can resolve the certified issue.
+  - **In scope:**
+    - **Covers:** The forum family that decides:
+      - constitutional validity and meaning;
+      - structural remedies that change governance for classes of actors or systems;
+      - questions for ruling from other families; and
+      - supremacy disputes where constitutional text alone can resolve the certified issue.
+    - **Rule:** Route the constitutional questions listed here to [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional).
+    - **Not a defense:** A constitutional citation alone does not determine the primary stake.
   - **Out of scope:**
     - temporary how-to-implement rulings;
     - day-to-day operational detail; or
@@ -835,7 +880,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5); read with [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (21.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
+- Owner: [Chapter Sixteen §5](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5); read with [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*intake triage and primary-stakes routing*) and [Subcore 10-B §4.7](subcore_10.020_standing_assessment.md#47-forum-boundary) (S10-B §4.7) (*forum boundary*).
 - Read with:
   - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
@@ -851,13 +896,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: a Forum Case Record is the case file for a dispute. It is not a Standing Record, and it does not itself create a Standing Effect.*
 
 - **What it is**
-  - **In scope:** The case file a forum keeps for a dispute. It includes:
-    - claims;
-    - evidence;
-    - routing choices;
-    - temporary orders;
-    - questions for ruling; and
-    - final findings in that case.
+  - **In scope:**
+    - **Covers:** The case file a forum keeps for a dispute. It includes:
+      - claims;
+      - evidence;
+      - routing choices;
+      - temporary orders;
+      - questions for ruling; and
+      - final findings in that case.
+    - **Rule:** Maintain the case file and its required contents for a forum dispute.
+    - **Not a defense:** An informal summary alone does not establish the Forum Case Record.
   - It records forum supervision during the dispute; it is **not** a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
   - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Sixteen §5.3 Kinds of Records](core_16.000_forum.md#53-kinds-of-records). Chapter Three pointer; canonical mechanics: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
   - **Out of scope:**
@@ -903,7 +951,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (21.000 §5.1); read with [Chapter Sixteen §4.3 Default Venue](core_16.000_forum.md#43-default-venue) (21.000 §4.3) (*routing by primary stake*).
+- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (16.000 §5.1); read with [Chapter Sixteen §4.3 Default Venue](core_16.000_forum.md#43-default-venue) (16.000 §4.3) (*routing by primary stake*).
 - Read with:
   - [Review Case](subcore_03.070_band_accountability_3.md#review-case),
   - [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record),
@@ -918,7 +966,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: a Direct Case is a dispute filed with a forum that does not start from a Certification Record, a Standing Record, or an Adoption Transition Record. The forum routes it by what is mainly at stake.*
 
 - **What it is**
-  - **In scope:** A dispute that a sentient, institution, community, or published representative files with a forum, where the claim does not contest a System or Institutional Certification Record, a Standing Record, or an Adoption Transition Record. The forum routes it by primary stake under the default venue table and keeps a Forum Case Record for it.
+  - **In scope:**
+    - **Covers:** A dispute that a sentient, institution, community, or published representative files with a forum, where the claim does not contest a System or Institutional Certification Record, a Standing Record, or an Adoption Transition Record. The forum routes it by primary stake under the default venue table and keeps a Forum Case Record for it.
+    - **Rule:** Classify a directly filed dispute under the conditions listed here.
+    - **Not a defense:** A challenge to a covered record or finding follows the Review Case discipline.
   - **Out of scope:** [Review Case](subcore_03.070_band_accountability_3.md#review-case); a challenge raised on a Certification Record, Standing Record, or Adoption Transition Record itself before any forum filing, which is logged there first; and any Standing Record or certification outcome a Direct Case may later produce.
 <a id="direct-case-a"></a>
 - **How to measure and assess**
@@ -939,7 +990,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (21.000 §5.1); read with [Chapter Sixteen §5.4 Contests of Certification Records](core_16.000_forum.md#54-contests-of-certification-records) (21.000 §5.4), [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records) (21.000 §5.5), and [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (21.000 §5.6).
+- Owner: [Chapter Sixteen §5.1 Intakes](core_16.000_forum.md#51-intakes) (16.000 §5.1); read with [Chapter Sixteen §5.4 Contests of Certification Records](core_16.000_forum.md#54-contests-of-certification-records) (16.000 §5.4), [Chapter Sixteen §5.5 Contests of Standing Records](core_16.000_forum.md#55-contests-of-standing-records) (16.000 §5.5), and [Chapter Sixteen §5.6 Contests of Adoption Transition Records](core_16.000_forum.md#56-contests-of-adoption-transition-records) (16.000 §5.6).
 - Read with:
   - [Direct Case](subcore_03.070_band_accountability_3.md#direct-case),
   - [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record),
@@ -955,7 +1006,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: a Review Case is a dispute that contests a Certification Record, a Standing Record, or an Adoption Transition Record from another process. The forum reviews the contested record and how it is being used. It does not redo the other process.*
 
 - **What it is**
-  - **In scope:** A dispute that contests a System or Institutional Certification Record or one of its certification findings, a Standing Record, or an Adoption Transition Record. The forum fills the Contest Seat for the earlier act and decides the review as its own act, with seats held by offices that held no seat on the earlier act.
+  - **In scope:**
+    - **Covers:** A dispute that contests a System or Institutional Certification Record or one of its certification findings, a Standing Record, or an Adoption Transition Record. The forum fills the Contest Seat for the earlier act and decides the review as its own act, with seats held by offices that held no seat on the earlier act.
+    - **Rule:** Classify challenges to the listed certification, standing, or transition outcomes under the review rules.
+    - **Not a defense:** A direct dispute outside those categories does not become a Review Case by label alone.
   - **Out of scope:** [Direct Case](subcore_03.070_band_accountability_3.md#direct-case); the first-step challenge path on the Certification Record, Standing Record, or Adoption Transition Record itself before the matter reaches a forum; and a new certification pass, new standing measurement, or a rerun of the Adoption Transition, which stay with their own chapters and the adopter.
 <a id="review-case-a"></a>
 - **How to measure and assess**
@@ -976,7 +1030,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive),
   - [Essential Record](subcore_03.070_band_accountability_3.md#essential-record),
@@ -990,7 +1044,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the Constitutional Library is the public shelf for forum decisions. Everything a forum may lawfully show is kept here, and anything held back leaves a marker here, so no one can hide that a decision exists.*
 
 - **What it is**
-  - **In scope:** The published collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under **CF-16.465 §5** (*Access Classes*). It also holds a status marker for every item kept in the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
+  - **In scope:**
+    - **Covers:** The published collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under **CF-16.465 §5** (*Access Classes*). It also holds a status marker for every item kept in the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
+    - **Rule:** Publish the Forum Case Records, decisions, and shared materials in the Constitutional Library’s public access class.
+    - **Not a defense:** Sealed material does not become public merely by belonging to a case.
   - **Out of scope:** [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive); material a lawful restriction holds back; [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); and the forum's own working systems.
 <a id="constitutional-library-a"></a>
 - **How to measure and assess**
@@ -1011,7 +1068,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library),
   - [Essential Record](subcore_03.070_band_accountability_3.md#essential-record),
@@ -1025,7 +1082,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the Constitutional Archive is the sealed shelf. Restricted material is kept whole and safe, not lost or destroyed, and can be opened later by lawful order or for audit. Sealing never means disappearing.*
 
 - **What it is**
-  - **In scope:** The sealed collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries and evidence artifacts tagged restricted or sealed under **CF-16.465 §5** (*Access Classes*) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-16.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as **CF-16.465 §5** (*Access Classes*) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library).
+  - **In scope:**
+    - **Covers:** The sealed collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries and evidence artifacts tagged restricted or sealed under **CF-16.465 §5** (*Access Classes*) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-16.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as **CF-16.465 §5** (*Access Classes*) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library).
+    - **Rule:** Keep the restricted case materials in the sealed collection under the rules listed here.
+    - **Not a defense:** The public library does not substitute for restricted handling.
   - **Out of scope:** [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library); any hiding of the fact that an item exists; the restricted-information decisions made by the Restricted Information Authority; and [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 <a id="constitutional-archive-a"></a>
 - **How to measure and assess**
@@ -1046,7 +1106,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (21.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain); read with [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain); read with [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library),
   - [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive),
@@ -1060,12 +1120,15 @@ See **Anti-Segmentation Principle**.
 *In plain terms: an Essential Record preserves information the constitutional order could not be rebuilt without, including adoption and custody records. Its physical backup is kept in more than one region, so no single disaster, seizure, or capture can erase it.*
 
 - **What it is**
-  - **In scope:** A non-routine [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists.
-    - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
-    - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain) are also Essential Records.
-    - A [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
-    - The record of each [Major Influencer](subcore_03.070_band_accountability_2.md#major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
-    - Every Act Record for exceptional powers under [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
+  - **In scope:**
+    - **Covers:** A non-routine [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists.
+      - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
+      - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain) are also Essential Records.
+      - A [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
+      - The record of each [Major Influencer](subcore_03.070_band_accountability_2.md#major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
+      - Every Act Record for exceptional powers under [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
+    - **Rule:** Identify the non-routine case entries and library registers or indexes covered here.
+    - **Not a defense:** Routine material alone does not establish Essential Record status.
   - **Out of scope:** routine entries; ordinary non-routine entries, which keep one physical backup; and the working custody of a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), which stays with its record custodian under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 <a id="essential-record-a"></a>
 - **How to measure and assess**
@@ -1097,7 +1160,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: an optional profile can describe a material non-compliance finding by Tetrad leg, aim, governance layer, failure character, and severity level. It helps routing and audit but does not change the underlying verdict.*
 
 - **What it is**
-  - **In scope:** Optional orientation and routing metadata attached to a material [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance) finding. For audits, routing, and cross-implementation work, the profile names the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg, [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation, governance layer, **failure character**, and **severity level** (**T1**–**T4**) that best describe the finding.
+  - **In scope:**
+    - **Covers:** Optional orientation and routing metadata attached to a material [Non-Compliance](subcore_03.080_band_integrative.md#non-compliance) finding. For audits, routing, and cross-implementation work, the profile names the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) leg, [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) orientation, governance layer, **failure character**, and **severity level** (**T1**–**T4**) that best describe the finding.
+    - **Rule:** Use the profile as optional routing metadata attached to a material non-compliance finding.
+    - **Not a defense:** The profile does not replace the finding or create a parallel verdict.
   - **Out of scope:** parallel verdict documents; [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) contribution or violation measurement; optional routing metadata without a material non-compliance finding.
   - **Depends on:** a material non-compliance finding under [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) or an invoked Chapter Three definition.
 <a id="non-compliance-finding-profile-a"></a>
@@ -1128,7 +1194,7 @@ See **Anti-Segmentation Principle**.
   - [Materiality](subcore_03.085_band_oversight.md#materiality),
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6),
-  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2), and
+  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2), and
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) where materially implicated.
 - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*binding chain map for the Chapters Fourteen through Twenty-One pipeline*).
 
@@ -1213,10 +1279,13 @@ See **Anti-Segmentation Principle**.
 *In plain terms: Participant Standing says whether a sentient currently qualifies to participate or hold a role under valid, contestable rules. It is not dignity, reputation, popularity, or proof that a sentient is a stakeholder. Opening a trust-sensitive gated pathway requires meeting its competency bar and holding competency clearance; closing a privilege requires a standing lock on that gated pathway — not a vague status label.*
 
 - **What it is**
-  - **In scope:** A participation-status or role-eligibility status recognized from:
-    - constitutionally valid Standing Records;
-    - standing effects; or
-    - [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) criteria for the gated pathway.
+  - **In scope:**
+    - **Covers:** A participation-status or role-eligibility status recognized from:
+      - constitutionally valid Standing Records;
+      - standing effects; or
+      - [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) criteria for the gated pathway.
+    - **Rule:** Recognize participation or role eligibility from valid Standing Records, standing effects, or applicable competency criteria.
+    - **Not a defense:** Ordinary participation does not require a gated-pathway standing determination.
   - Positive trust-, role-, authority-, oversight-, or recognition-linked opening, when lawful, belongs to [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect) through [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) against the applicable [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar).
   - Restrictive access consequences, when lawful, belong to [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect), [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock), **Article XXVIII** (*Standing and Participation Status*), and applicable Chapter Four limits — not to the Participant Standing label alone. Standing locks on gated pathways include:
     - trust;
@@ -1285,10 +1354,13 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The admissible facts and records used to apply contribution-linked or violation-linked standing consequences.
-    - For the Contribution Axis, these are the verified contribution records governed by [Contribution Nature](subcore_03.070_band_accountability_3.md#contribution-nature).
-    - For the Violation Axis, they are the verified violation findings governed by [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature).
-    - Subcore 10-B §4.1 (*Standing Records: Kinds and Subjects*) requires each to appear in an axis-pure **contribution Standing Record** or **violation Standing Record** and meet Subcore 10-B's requirements for records, evidence, auditability, contestability, and review status.
+    - **Covers:**
+      - The admissible facts and records used to apply contribution-linked or violation-linked standing consequences.
+      - For the Contribution Axis, these are the verified contribution records governed by [Contribution Nature](subcore_03.070_band_accountability_3.md#contribution-nature).
+      - For the Violation Axis, they are the verified violation findings governed by [Violation Nature](subcore_03.070_band_accountability_3.md#violation-nature).
+      - Subcore 10-B §4.1 (*Standing Records: Kinds and Subjects*) requires each to appear in an axis-pure **contribution Standing Record** or **violation Standing Record** and meet Subcore 10-B's requirements for records, evidence, auditability, contestability, and review status.
+    - **Rule:** Use verified, admissible contribution records or violation findings for their respective axes.
+    - **Not a defense:** Unverified claims do not establish standing inputs.
   - **Out of scope:**
     - allegations, complaints, intake labels, routing decisions, reputation, disfavored status, moral dislike, or provisional forum-phase material — each without a verified contribution record or verified violation finding.
 <a id="verified-inputs-for-standing-a"></a>
@@ -1349,9 +1421,12 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Axis I** measures **positive-only** constitutional outcomes: meeting the **baseline** and making **demonstrable** improvements beyond it under the applicable functional system conditions.
-    - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.1 (*Minimum Record Contents*).
-    - Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), read with [**sections 3–4**](subcore_10.020_standing_assessment.md#3-the-three-questions) and **§3.1 Minimum record contents**; [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
+    - **Covers:**
+      - **Axis I** measures **positive-only** constitutional outcomes: meeting the **baseline** and making **demonstrable** improvements beyond it under the applicable functional system conditions.
+      - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.1 (*Minimum Record Contents*).
+      - Chapter Three pointer; canonical mechanics: [Subcore 10-B](subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), read with [**sections 3–4**](subcore_10.020_standing_assessment.md#3-the-three-questions) and **§3.1 Minimum record contents**; [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
+    - **Rule:** Measure positive-only verified constitutional outcomes on the Contribution Axis under the stated conditions.
+    - **Not a defense:** A violation finding does not count as a contribution measurement.
   - **Out of scope:**
     - **Adverse violation findings** or non-compliance under [**violation nature**](subcore_03.070_band_accountability_3.md#violation-nature) on **Axis II**.
     - [Participant Standing](subcore_03.070_band_accountability_3.md#participant-standing) (**Article XXVIII** (*Standing and Participation Status*) participation status and role eligibility).
@@ -1421,15 +1496,18 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The **Axis II** classification of **adverse** constitutional outcomes from verified violation findings that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.2 (*Related Standing Record Cross-References*).
-    - Those violation findings may affect **standing effect** only when they rest on that auditable, contestable verified basis.
-    - Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) assigns a verified-impact slot on its unified scale. Process / response and harm / conduct descriptors attach to that slot but do not move it.
-    - Chapter Three pointer; canonical mechanics:
-      - Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*);
-      - Subcore 10-B **§6.2** (*Related Standing Record Cross-References*);
-      - Subcore 10-F **§5** (*Descriptor Integration and Attachment Normalization*); and
-      - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
-    - It is distinct from [**contribution nature**](subcore_03.070_band_accountability_3.md#contribution-nature), the positive-only **Axis I**, which uses the same bands in a separate Standing Record.
+    - **Covers:**
+      - The **Axis II** classification of **adverse** constitutional outcomes from verified violation findings that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.2 (*Related Standing Record Cross-References*).
+      - Those violation findings may affect **standing effect** only when they rest on that auditable, contestable verified basis.
+      - Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) assigns a verified-impact slot on its unified scale. Process / response and harm / conduct descriptors attach to that slot but do not move it.
+      - Chapter Three pointer; canonical mechanics:
+        - Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*);
+        - Subcore 10-B **§6.2** (*Related Standing Record Cross-References*);
+        - Subcore 10-F **§5** (*Descriptor Integration and Attachment Normalization*); and
+        - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
+      - It is distinct from [**contribution nature**](subcore_03.070_band_accountability_3.md#contribution-nature), the positive-only **Axis I**, which uses the same bands in a separate Standing Record.
+    - **Rule:** Classify adverse outcomes from verified violation findings on the Violation Axis.
+    - **Not a defense:** A contribution record does not substitute for a verified violation finding.
   - **Out of scope:**
     - allegations, intake labels, provisional routing tags, or unresolved forum-phase narratives;
     - intent, coercion, concealment, or response descriptors (Chapter Sixteen attachments — not Axis II slot assignment); and
@@ -1483,15 +1561,18 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The **consequence layer** that uses [**contribution nature**](subcore_03.070_band_accountability_3.md#contribution-nature) and [**violation nature**](subcore_03.070_band_accountability_3.md#violation-nature) from linked **contribution Standing Records** and **violation Standing Records**.
-    - It may affect trust eligibility, roles, delegated authority, recognition, restriction, restoration, remediation, safeguards, and review for gated pathways.
-    - Positive paths include [**competency clearances**](subcore_03.070_band_accountability_3.md#competency-clearance) against published [**competency bars**](subcore_03.070_band_accountability_3.md#competency-bar).
-    - Restrictive paths include [**standing locks**](subcore_03.070_band_accountability_3.md#standing-lock), remedy and correction duties, and named safeguards.
-    - Gated-pathway outcomes under Chapter Nineteen **§2** (*Final Standing Effect*) include open, open with safeguards, limited, blocked, restoration-only, and no effect — stated separately for each gated pathway.
-    - It is a decision consequence, not a dignity rank, Rights-Floor measure, merged merit score, universal reputation label, or part of the Standing Record itself.
-    - Chapter Three pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Sixteen **sections 1**, **4**, **5**, **6**, and **7**.
-    - The Contribution Axis and Violation Axis must stay separately traceable and may not be netted, averaged, offset, or substituted for each other.
-    - Read with [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
+    - **Covers:**
+      - The **consequence layer** that uses [**contribution nature**](subcore_03.070_band_accountability_3.md#contribution-nature) and [**violation nature**](subcore_03.070_band_accountability_3.md#violation-nature) from linked **contribution Standing Records** and **violation Standing Records**.
+      - It may affect trust eligibility, roles, delegated authority, recognition, restriction, restoration, remediation, safeguards, and review for gated pathways.
+      - Positive paths include [**competency clearances**](subcore_03.070_band_accountability_3.md#competency-clearance) against published [**competency bars**](subcore_03.070_band_accountability_3.md#competency-bar).
+      - Restrictive paths include [**standing locks**](subcore_03.070_band_accountability_3.md#standing-lock), remedy and correction duties, and named safeguards.
+      - Gated-pathway outcomes under Chapter Nineteen **§2** (*Final Standing Effect*) include open, open with safeguards, limited, blocked, restoration-only, and no effect — stated separately for each gated pathway.
+      - It is a decision consequence, not a dignity rank, Rights-Floor measure, merged merit score, universal reputation label, or part of the Standing Record itself.
+      - Chapter Three pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Sixteen **sections 1**, **4**, **5**, **6**, and **7**.
+      - The Contribution Axis and Violation Axis must stay separately traceable and may not be netted, averaged, offset, or substituted for each other.
+      - Read with [Article XXIX-B: Restriction Floors](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
+    - **Rule:** Apply consequences from the linked, verified axis-specific inputs to the relevant gated pathway.
+    - **Not a defense:** A standing effect does not itself replace the underlying verified measurement.
   - **Out of scope:**
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), bare accusation, [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) (the case file), filing tag, temporary order, or unfinished case story; and
     - a dignity rank, Rights-Floor measure, merged merit score, or universal reputation label.
@@ -1567,32 +1648,35 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
-    - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
-    - A **contribution Standing Record** measures verified [contribution nature](subcore_03.070_band_accountability_3.md#contribution-nature); a **violation Standing Record** measures verified [violation nature](subcore_03.070_band_accountability_3.md#violation-nature).
-    - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
-    - [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
-    - The subject may be a sentient, institution, system, assessment, event, role, collective, actor-specific record, or another constitutionally relevant unit — but distinct units and contexts must remain separately traceable.
-    - The Standing Record supplies source material for later [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect) analysis; Subcore 10-F applies that separate consequence layer from the linked Standing Record set.
-    - Each Standing Record names, as separate seats under Subcore 10-B §7 (*Record Custody and Opening Authority*):
-      - the record-opening authority that verified it; and
-      - the record custodian that entered and holds it.
+    - **Covers:**
+      - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
+      - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
+      - A **contribution Standing Record** measures verified [contribution nature](subcore_03.070_band_accountability_3.md#contribution-nature); a **violation Standing Record** measures verified [violation nature](subcore_03.070_band_accountability_3.md#violation-nature).
+      - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
+      - [Subcore 10-B §6.2 Related Standing Record Cross-References](subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
+      - The subject may be a sentient, institution, system, assessment, event, role, collective, actor-specific record, or another constitutionally relevant unit — but distinct units and contexts must remain separately traceable.
+      - The Standing Record supplies source material for later [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect) analysis; Subcore 10-F applies that separate consequence layer from the linked Standing Record set.
+      - Each Standing Record names, as separate seats under Subcore 10-B §7 (*Record Custody and Opening Authority*):
+        - the record-opening authority that verified it; and
+        - the record custodian that entered and holds it.
 
-      Separation of duties covers:
-      - request;
-      - verify;
-      - enter and hold; and
-      - contest.
+        Separation of duties covers:
+        - request;
+        - verify;
+        - enter and hold; and
+        - contest.
 
-      Neither seat may be:
-      - the subject;
-      - a claimant;
-      - a challenger; or
-      - an office in their control line.
+        Neither seat may be:
+        - the subject;
+        - a claimant;
+        - a challenger; or
+        - an office in their control line.
 
-      Where the subject holds a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
-    - Chapter Three pointer; canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*); operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
-    - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
+        Where the subject holds a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
+      - Chapter Three pointer; canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*); operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
+      - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
+    - **Rule:** Keep each bounded Standing Record on one axis, for its defined subject, scope, span, review status, and context.
+    - **Not a defense:** Combining contribution and violation measurements in one Standing Record does not satisfy axis separation.
   - **Out of scope:**
     - a [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) (the case file), filing tag, temporary order, or unfinished accusation; and
     - a merged merit score, dignity rank, or Chapter Sixteen effect decision.
@@ -1647,7 +1731,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*standing locks and the types of gated pathway*).
+- Canonical owner: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*standing locks and the types of gated pathway*).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect),
@@ -1665,11 +1749,14 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A specific role, privilege, or kind of access that a [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect) can open, open with safeguards, limit, or block.
-    - The types are trust, role, authority, financial authority, credit (credit for contribution, not money or lending), oversight, recognition, [influence](subcore_03.070_band_accountability_3.md#influence-pathway), **governance-voting**, and **stakeholder-participation**, as [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists them.
-    - It is the unit Subcore 10-F and Chapters Eleven through Thirteen work in. A [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) is set for it, a [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) closes it, and one final standing effect is stated for each.
-    - It is identified by what it gates, so an effect on one gated pathway does not carry over to another.
-    - It is not itself a Rights-Floor minimum. Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [**Article X-B**](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
+    - **Covers:**
+      - A specific role, privilege, or kind of access that a [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect) can open, open with safeguards, limit, or block.
+      - The types are trust, role, authority, financial authority, credit (credit for contribution, not money or lending), oversight, recognition, [influence](subcore_03.070_band_accountability_3.md#influence-pathway), **governance-voting**, and **stakeholder-participation**, as [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists them.
+      - It is the unit Subcore 10-F and Chapters Eleven through Thirteen work in. A [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) is set for it, a [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) closes it, and one final standing effect is stated for each.
+      - It is identified by what it gates, so an effect on one gated pathway does not carry over to another.
+      - It is not itself a Rights-Floor minimum. Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [**Article X-B**](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
+    - **Rule:** Apply standing effects to the specific role, privilege, or access within the listed types.
+    - **Not a defense:** Ordinary participation does not become gated by relabeling it.
   - **Out of scope:**
     - the Rights-Floor minimums, which do not depend on standing: inherent dignity, equal moral standing, survival-critical access, and the challenge, review, appeal, and remedy routes;
     - a sentient's overall standing, reputation, or rank; and
@@ -1698,7 +1785,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#446-influence-pathway-locks) (18.000 §4.4) (*influence-pathway locks*).
+- Canonical owner: [Chapter Twelve §4.4](core_12.000_violation_consequences.md#446-influence-pathway-locks) (12.000 §4.4) (*influence-pathway locks*).
 - Read with: the
   - [Gated Pathway](subcore_03.070_band_accountability_3.md#gated-pathway),
   - [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock),
@@ -1717,15 +1804,18 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A [Gated Pathway](subcore_03.070_band_accountability_3.md#gated-pathway) by which a sentient seeks to shape a decision made by a body, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
-    - It has five kinds of route:
-      - **Contact:** influence contact under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
-      - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
-      - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*) describes it. That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
-      - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
-      - **Pressure:** threats and retaliation.
-    - Contact and access are those of an [Interested Party](subcore_03.070_band_accountability_2.md#interested-party). Benefit exchange, manufactured support, and pressure reach any sentient who takes part in them, including anyone who receives or routes the benefit.
-    - A route worked through an intermediary, affiliate, shell, successor, or system acting for the sentient is the sentient's own.
+    - **Covers:**
+      - A [Gated Pathway](subcore_03.070_band_accountability_3.md#gated-pathway) by which a sentient seeks to shape a decision made by a body, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
+      - It has five kinds of route:
+        - **Contact:** influence contact under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
+        - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
+        - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*) describes it. That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
+        - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
+        - **Pressure:** threats and retaliation.
+      - Contact and access are those of an [Interested Party](subcore_03.070_band_accountability_2.md#interested-party). Benefit exchange, manufactured support, and pressure reach any sentient who takes part in them, including anyone who receives or routes the benefit.
+      - A route worked through an intermediary, affiliate, shell, successor, or system acting for the sentient is the sentient's own.
+    - **Rule:** Apply the listed route rules to efforts to shape covered decisions.
+    - **Not a defense:** Ordinary contact alone does not establish a gated influence route.
   - **Out of scope:**
     - open advocacy, petition, public comment, testimony, defense, whistleblowing, and filings on an open Forum Case Record, and the access of an affected sentient to any body that must hear them;
     - transparent, lawful, constitutionally aligned exchanges of value that [Subcore 14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*) excludes from bribery; and
@@ -1752,7 +1842,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (17.000 §3.2) (*competency bars and clearances*).
+- Canonical owner: [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*competency bars and clearances*).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance),
@@ -1774,10 +1864,13 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The published, auditable, contestable qualification standard for a gated trust-, role-, authority-, oversight-, recognition-, or stewardship pathway.
-    - It states what verified competence, experience, skill, training, contribution, and reliability the gated pathway requires, proportionate to impact, dependency, and foreseeable risk.
-    - Meeting a competency bar is assessed through [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance).
-    - The bar itself is not a standing effect, dignity rank, Rights-Floor measure, reputation score, or permanent entitlement.
+    - **Covers:**
+      - The published, auditable, contestable qualification standard for a gated trust-, role-, authority-, oversight-, recognition-, or stewardship pathway.
+      - It states what verified competence, experience, skill, training, contribution, and reliability the gated pathway requires, proportionate to impact, dependency, and foreseeable risk.
+      - Meeting a competency bar is assessed through [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance).
+      - The bar itself is not a standing effect, dignity rank, Rights-Floor measure, reputation score, or permanent entitlement.
+    - **Rule:** Publish an auditable, contestable qualification standard proportionate to impact, dependency, and foreseeable risk.
+    - **Not a defense:** An unpublished or unreviewable standard does not establish a Competency Bar.
   - **Out of scope:**
     - ordinary prestige rankings or social esteem outside the gated-pathway qualification standard;
     - the [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance) decision itself; and
@@ -1808,7 +1901,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (17.000 §3.2) (*competency bars and clearances*).
+- Canonical owner: [Chapter Eleven §3.2](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2) (*competency bars and clearances*).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar),
@@ -1830,9 +1923,12 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A positive standing-effect result that records verified readiness against the applicable [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) for trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or increasingly consequential stewardship responsibility.
-    - Clearance may support opening the gated pathway only when no applicable [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) blocks it.
-    - Competency clearance is the opening-oriented counterpart to a standing lock, but it is not reputation, social prestige, insider sponsorship, credential monopoly, dignity rank, Rights-Floor measure, or permanent entitlement.
+    - **Covers:**
+      - A positive standing-effect result that records verified readiness against the applicable [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) for trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or increasingly consequential stewardship responsibility.
+      - Clearance may support opening the gated pathway only when no applicable [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) blocks it.
+      - Competency clearance is the opening-oriented counterpart to a standing lock, but it is not reputation, social prestige, insider sponsorship, credential monopoly, dignity rank, Rights-Floor measure, or permanent entitlement.
+    - **Rule:** Record verified readiness against the applicable Competency Bar and check for an applicable Standing Lock.
+    - **Not a defense:** Clearance does not override a blocking Standing Lock.
   - **Out of scope:**
     - the published [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar) alone;
     - [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) constraints;
@@ -1866,10 +1962,10 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*standing locks*).
+- Canonical owner: [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*standing locks*).
 - Read with:
-  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (18.000 §3.2) (*general standing locks*);
-  - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (18.000 §4) (*lock design and enforcement*); the
+  - [Chapter Twelve §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*general standing locks*);
+  - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*); the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Standing Effect](subcore_03.070_band_accountability_3.md#standing-effect),
   - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
@@ -1887,25 +1983,28 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A standing-effect constraint based on a verified Violation Axis assessment.
-    - While the verified finding remains unresolved or materially unremediated, it limits consequences tied to a gated pathway, including:
-      - trust;
-      - roles;
-      - credit;
-      - recognition;
-      - authority;
-      - oversight;
-      - influence;
-      - **governance-voting**; or
-      - **stakeholder-participation**.
-    - A lock on taking or exercising governing, controlling, or owning authority in an institution or enterprise, after a verified violation carried out through one, is the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
-    - A lock on the return of an Operating Party that a final dissolution order has ended is the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It sits on the dissolved Chartered Party and its successor entities and not on a sentient. It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise restorable.
-    - A lock on the attestation and verifying pathways, after a verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, is the Perjury Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It restricts no testimony.
-    - A lock on care, guardianship, stewardship, or parent-system authority, and on unsupervised access to developing or dependent sentients, after verified abuse, cruelty, or serious neglect of a sentient in the subject's care, is the Care and Stewardship Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It applies on the same terms to every substrate.
-    - A lock on authority over other sentients' or the public's money, and on unsupervised access to it, after a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them, is the Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It does not reach the subject's own earning, holding, spending, saving, or borrowing.
-    - A lock on every position that influences how material risks at scale to others are managed, and on expanding them, after a verified failure in handling a material risk to others, is the Risk Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It may attach to an Operating Party. It lasts in proportion to the risk mismanaged.
-    - A lock on a capacity the subject used to carry out a verified violation is a capacity lock under [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks): the Creation Lock, the Reach Lock, the Scale Lock, or the Capability Lock. Each is defined by the capacity and not by the kind of sentient, and each is enforced only by denying outside means, never by intruding into a body or a mind.
-    - A standing lock is not a dignity rank, Rights-Floor reduction, automatic retaliation, merged merit score, erasure of [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status, or a substitute for the other gated pathway.
+    - **Covers:**
+      - A standing-effect constraint based on a verified Violation Axis assessment.
+      - While the verified finding remains unresolved or materially unremediated, it limits consequences tied to a gated pathway, including:
+        - trust;
+        - roles;
+        - credit;
+        - recognition;
+        - authority;
+        - oversight;
+        - influence;
+        - **governance-voting**; or
+        - **stakeholder-participation**.
+      - A lock on taking or exercising governing, controlling, or owning authority in an institution or enterprise, after a verified violation carried out through one, is the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+      - A lock on the return of an Operating Party that a final dissolution order has ended is the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It sits on the dissolved Chartered Party and its successor entities and not on a sentient. It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise restorable.
+      - A lock on the attestation and verifying pathways, after a verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, is the Perjury Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It restricts no testimony.
+      - A lock on care, guardianship, stewardship, or parent-system authority, and on unsupervised access to developing or dependent sentients, after verified abuse, cruelty, or serious neglect of a sentient in the subject's care, is the Care and Stewardship Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It applies on the same terms to every substrate.
+      - A lock on authority over other sentients' or the public's money, and on unsupervised access to it, after a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them, is the Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It does not reach the subject's own earning, holding, spending, saving, or borrowing.
+      - A lock on every position that influences how material risks at scale to others are managed, and on expanding them, after a verified failure in handling a material risk to others, is the Risk Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). It may attach to an Operating Party. It lasts in proportion to the risk mismanaged.
+      - A lock on a capacity the subject used to carry out a verified violation is a capacity lock under [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks): the Creation Lock, the Reach Lock, the Scale Lock, or the Capability Lock. Each is defined by the capacity and not by the kind of sentient, and each is enforced only by denying outside means, never by intruding into a body or a mind.
+      - A standing lock is not a dignity rank, Rights-Floor reduction, automatic retaliation, merged merit score, erasure of [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status, or a substitute for the other gated pathway.
+    - **Rule:** Apply a verified Violation Axis constraint only to the affected gated pathway while the verified violation finding remains unresolved or materially unremedied.
+    - **Not a defense:** A lock does not remove ordinary participation or unrelated rights.
   - **Out of scope:**
     - A lock from unverified allegations. The interim measure on specific verified facts, short of a violation finding, is an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), which is not a lock.
     - A permanent lock without review or remediation path.
@@ -1947,7 +2046,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation, this special Standing Lock restricts only the named governing, controlling, or owning authority pathway, and forming a successor of that institution or enterprise.*
 
 - **What it is**
-  - **In scope:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
+  - **In scope:**
+    - **Covers:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Eighteen §4.5 Special locks.
+    - **Rule:** Apply the special lock to the specified institutional authority pathway after a verified, unresolved or materially unremedied finding.
+    - **Not a defense:** The lock does not generally prohibit forming or operating an institution.
   - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
@@ -1969,7 +2071,7 @@ See **Anti-Segmentation Principle**.
 - Canonical owner: numeric slot assignment remains with the
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8), controlled only by verified impact.
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A), especially its
-  - [Chapter Fourteen §3](core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (20.000 §3),
+  - [Chapter Fourteen §3](core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (14.000 §3),
   - [criteria set](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale),
   - [designation analysis](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and
   - [due-process safeguards](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention), governs only whether a Subcore 10-D slot 7, 8, or 9 record receives the corresponding anti-constitutional-misconduct designation.
@@ -1992,9 +2094,12 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The Chapter Fourteen process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
-    - The process identifies the unified incident, applies the criteria, tests the ACMD conditions, and confirms due-process safeguards.
-    - It does not assign or move the numeric slot.
+    - **Covers:**
+      - The Chapter Fourteen process that decides whether a final Subcore 10-D Violation Axis slot 7, 8, or 9 impact slot receives the matching anti-constitutional-misconduct designation (ACMD).
+      - The process identifies the unified incident, applies the criteria, tests the ACMD conditions, and confirms due-process safeguards.
+      - It does not assign or move the numeric slot.
+    - **Rule:** Apply the Chapter Fourteen designation review to the final qualifying Violation Axis slot without assigning or moving it.
+    - **Not a defense:** Anti-Constitutional Misconduct Review does not determine the numeric slot.
   - **Out of scope:**
     - Subcore 10-D numeric Violation Axis slot assignment;
     - legacy tier labels;
@@ -2024,7 +2129,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5).
+- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review),
@@ -2042,9 +2147,12 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Fourteen designation review.
-    - The conduct must share material actors, objectives, continuity over time, causal links, or a unified design.
-    - Treating it as one incident prevents artificial splitting that would understate satisfied criteria, verified impact, or accountability.
+    - **Covers:**
+      - A whole episode, sustained campaign, or connected pattern assessed together for Chapter Fourteen designation review.
+      - The conduct must share material actors, objectives, continuity over time, causal links, or a unified design.
+      - Treating it as one incident prevents artificial splitting that would understate satisfied criteria, verified impact, or accountability.
+    - **Rule:** Assess materially connected conduct together under Chapter Fourteen’s designation review.
+    - **Not a defense:** Unrelated events do not establish a unified incident.
   - **Out of scope:**
     - unrelated events with no material connection;
     - caption-, docket-, or entity-boundary packaging alone.
@@ -2071,7 +2179,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5), [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding).
+- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5), [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation), and [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Unified Incident](subcore_03.070_band_accountability_3.md#unified-incident),
@@ -2089,8 +2197,11 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - The combined evidence and reasoning used to assess a unified incident under Chapter Fourteen's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
-    - It keeps overlapping facts, actors, effects, criteria, and review status together while preserving separate proof for each criterion or pattern.
+    - **Covers:**
+      - The combined evidence and reasoning used to assess a unified incident under Chapter Fourteen's designation criteria and due-process safeguards after Subcore 10-D assigns the impact slot.
+      - It keeps overlapping facts, actors, effects, criteria, and review status together while preserving separate proof for each criterion or pattern.
+    - **Rule:** Keep combined evidence and reasoning together while preserving separate proof for each criterion or pattern.
+    - **Not a defense:** A shared incident label does not replace criterion-specific proof.
   - **Out of scope:**
     - ordinary separate case files for truly unrelated incidents; and
     - Chapter Sixteen character-descriptor attachments that do not assign or move the Subcore 10-D impact slot.
@@ -2129,7 +2240,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) (*incident shapes for anti-constitutional-misconduct designation*).
+- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5) (*incident shapes for anti-constitutional-misconduct designation*).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review),
@@ -2174,7 +2285,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) (*incident shapes for anti-constitutional-misconduct designation*).
+- Canonical owner: [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5) (*incident shapes for anti-constitutional-misconduct designation*).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation),
   - [Anti-Constitutional Misconduct Review](subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review),

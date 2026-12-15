@@ -188,3 +188,7 @@ Move 1790 applies the definition template to the accountability entries and corr
 ### 3-K2 consistency pass (2026-12-14)
 
 Move 1791 applies the definition template to governance, authority-seat, and market-structure entries and corrects chapter-number references. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
+
+### 3-K3 consistency pass (2026-12-14)
+
+Move 1793 applies the definition template to the general harm, forum, record, and standing entries. Chapter-number references and the Subcore 10-D unified-scale citation were corrected. Specialized entries remain for custodian review. Long-list and plain-wording advisories remain.
