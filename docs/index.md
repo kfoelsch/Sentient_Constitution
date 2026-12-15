@@ -16,7 +16,7 @@ This GitHub Pages site is a **pointer**, not a second constitution. The front do
 | I want to… | Go here |
 |---|---|
 | Find what I need, whoever I am | [README: Quick Find](https://github.com/kfoelsch/Sentient_Constitution/blob/main/README.md#quick-find) |
-| Get oriented in 15 minutes, 45 minutes, or 2 hours | [Reading Paths](https://github.com/kfoelsch/Sentient_Constitution/blob/main/README.md#reading-paths) |
+| Get oriented in 5 minutes, 15 minutes, 45 minutes, or 2 hours | [Reading Paths](https://github.com/kfoelsch/Sentient_Constitution/blob/main/README.md#reading-paths) |
 | Get help: a system has harmed me and I can't find where to turn | [*I can't find the door*](https://github.com/kfoelsch/Sentient_Constitution/blob/main/implementation/adoption/easy_entry/E15_cannot_find_the_door.md) |
 | Get quick answers | [Common questions](https://github.com/kfoelsch/Sentient_Constitution/blob/main/implementation/FAQ.md) |
 | Understand how the whole thing fits together (about 40 minutes) | [Big-picture overview](https://github.com/kfoelsch/Sentient_Constitution/blob/main/guides/CONCEPTUAL_OVERVIEW.md) |

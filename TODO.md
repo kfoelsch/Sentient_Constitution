@@ -42,7 +42,7 @@
 
 Quick editorial tasks from December 12, 2026. See the [draft plan for everyday life and adoption](project/plans/everyday_life_and_adoption_2026-12-12.md) for the examples and trials.
 
-- [ ] Add a five-minute reading path and time it with a new reader.
+- [ ] Time the five-minute reading path with a new reader. The path is in the [README](README.md#reading-paths) (added 2026-12-15, 1845th move: about 700 words of prose, roughly 3 to 4 minutes at an adult reading pace, untimed).
 
 ### Process, system, and institution — potential follow-ups
 

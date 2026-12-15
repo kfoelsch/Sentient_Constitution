@@ -99,7 +99,7 @@ If any "cannot bind" row in the first-adopter kit's [scope honesty](implementati
 <a id="reading-paths"></a>
 ### Reading Paths
 
-The timed reading paths (15 minutes, 45 minutes, 2 hours) are in the [README](README.md#reading-paths). For adopters, add this page and [FIT_SITUATIONS.md](implementation/adoption/FIT_SITUATIONS.md) to whichever path you choose.
+The timed reading paths (5 minutes, 15 minutes, 45 minutes, 2 hours) are in the [README](README.md#reading-paths). For adopters, add this page and [FIT_SITUATIONS.md](implementation/adoption/FIT_SITUATIONS.md) to whichever path you choose.
 
 <a id="adopter-resources"></a>
 ## 7. Adopter Resources

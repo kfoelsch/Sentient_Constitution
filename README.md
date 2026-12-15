@@ -64,7 +64,8 @@ It is a *model* constitution. An organization (for example a cooperative, a rese
 
 You do not have to read everything. Pick the time you have; each path builds on the one before it.
 
-- **15 minutes:** this page's [What Is This?](#what-is-this) and [Is This in Effect?](#is-this-in-effect) sections, then [the model at the heart of the Preamble](core_00.000_preamble.md#the-model) (the four duties and two goals), then one [guide for an everyday situation](implementation/adoption/easy_entry/README.md#roster) that sounds like yours.
+- **5 minutes:** this page's [What Is This?](#what-is-this) and [Is This in Effect?](#is-this-in-effect) sections, then [which rights nobody has to earn](implementation/FAQ.md#11-which-rights-does-nobody-have-to-earn).
+- **15 minutes:** the 5-minute path, then [the model at the heart of the Preamble](core_00.000_preamble.md#the-model) (the four duties and two goals), then one [guide for an everyday situation](implementation/adoption/easy_entry/README.md#roster) that sounds like yours.
 - **45 minutes:** the 15-minute path, then [the whole Constitution in brief](guides/CONCEPTUAL_OVERVIEW.md#the-whole-constitution-in-brief) (one short entry per chapter), [Rights at a glance](doc_architecture/generated/rights_floor_sheet.md), [how duties are kept separate](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) so no one judges their own case, [how the processes connect](implementation/PROCESS_PIPELINES_READER.md), one [process guide](implementation/adoption/easy_entry/README.md#process-guides), and one [worked example](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a).
 - **2 hours:** the 45-minute path, then the [Big-picture overview](guides/CONCEPTUAL_OVERVIEW.md), then [Chapter Two, Part A](core_02.000_values_principles.md) (core values) and the [Rights Floor](core_04.000_rights_part_a.md) articles named in the guide you opened.
 
@@ -78,7 +79,7 @@ You do not have to read everything. Pick the time you have; each path builds on 
 
 | I want to… | Go here |
 |---|---|
-| Get oriented in 15 minutes, 45 minutes, or 2 hours | [Reading paths ↑](#reading-paths) |
+| Get oriented in 5 minutes, 15 minutes, 45 minutes, or 2 hours | [Reading paths ↑](#reading-paths) |
 | Get help: a system has harmed me and I can't find where to turn | [*I can't find the door*](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) |
 | Read the whole Constitution in brief, one short entry per chapter (about 15 minutes) | [The whole Constitution in brief](guides/CONCEPTUAL_OVERVIEW.md#the-whole-constitution-in-brief) |
 | Understand how the whole thing fits together (about 40 minutes, best after a first look) | [Big-picture overview](guides/CONCEPTUAL_OVERVIEW.md) |
