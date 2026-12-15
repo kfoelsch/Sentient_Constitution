@@ -610,7 +610,11 @@ See **Anti-Segmentation Principle**.
 <a id="jurisdiction-c"></a>
 - **What must hold**
   - A forum may hear and decide only the matters Chapter Sixteen assigns it, and only to the extent of that assignment. Chapter Sixteen's independent backup review applies when a forum would otherwise judge its own authority.
-  - **Primary failure:** a forum deciding or ordering beyond its assignment; claiming a matter by caption, party consent, funding incentive, or administrative convenience; ruling alone on a challenge to its own authority where backup review applies; or treating its skill or capacity as a substitute for assigned jurisdiction.
+  - **Primary failure:** any of these conditions applies
+    - a forum deciding or ordering beyond its assignment
+    - claiming a matter by caption, party consent, funding incentive, or administrative convenience
+    - ruling alone on a challenge to its own authority where backup review applies
+    - treating its skill or capacity as a substitute for assigned jurisdiction
 
 ---
 

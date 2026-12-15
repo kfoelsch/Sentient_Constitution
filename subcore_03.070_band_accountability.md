@@ -898,7 +898,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <a id="contestability-c"></a>
 - **What must hold**
   - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity_3.md#dependency), capture, or access interference makes them unusable; taking part is conditioned on waiving a protected right to challenge, audit, or standing; or independent review that a rule requires is skipped or suppressed.
+  - **Secondary failure:** any of these conditions applies
+    - Challenge pathways exist on paper, but [Dependency](subcore_03.075_band_continuity_3.md#dependency), capture, or access interference makes them unusable
+    - taking part is conditioned on waiving a protected right to challenge, audit, or standing
+    - independent review that a rule requires is skipped or suppressed
   - **Tertiary failure:** The system treats a challenge process as sufficient merely because it exists on paper, even when it is reasonably clear that the process does not work in practice ([Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)).
 
 ---
@@ -1968,7 +1971,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
     **Secondary assessment:** A reporter does not need to state the legal issue perfectly. Protection applies when the reporter had a reasonable basis and used a channel proportionate to the circumstances.
 <a id="protected-reporting-whistleblowing-c"></a>
 - **What must hold**
-  - **Primary failure:** Suppressing, burdening, burying, or refusing to receive Protected Reporting; treating Good Faith reporting as misconduct only because it exposes an institutional or system failure; or a protected-reporting label or channel that provides no real protection, or that is used to identify, expose, punish, intimidate, or otherwise retaliate against a reporter or anyone who supports the report.
+  - **Primary failure:** any of these conditions applies
+    - Suppressing, burdening, burying, or refusing to receive Protected Reporting
+    - treating Good Faith reporting as misconduct only because it exposes an institutional or system failure
+    - a protected-reporting label or channel that provides no real protection, or that is used to identify, expose, punish, intimidate, or otherwise retaliate against a reporter or anyone who supports the report
   - **Secondary failure:** Requiring silence as a condition of access to remedy when accountability, safety, or truth duties require disclosure.
 
 ---

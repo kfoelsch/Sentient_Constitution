@@ -680,8 +680,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force; whether an authority with an interest in the official record declined and routed it; and whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
 <a id="record-opening-authority-c"></a>
 - **What must hold**
-  - **Primary failure:** The official record's subject, a claimant, a challenger, or anyone in their Material Control Line acts as the authority; the authority also enters and holds the official record or hears the contest of an official record it authorized; or it authorizes a change without verifying the facts.
-  - **Secondary failure:** The authority is not named before it acts, or is named only by the party it checks; the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force; a conflicted authority does not decline and route; or the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls.
+  - **Primary failure:** any of these conditions applies
+    - The official record's subject, a claimant, a challenger, or anyone in their Material Control Line acts as the authority
+    - the authority also enters and holds the official record or hears the contest of an official record it authorized
+    - it authorizes a change without verifying the facts
+  - **Secondary failure:** any of these conditions applies
+    - The authority is not named before it acts, or is named only by the party it checks
+    - the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force
+    - a conflicted authority does not decline and route
+    - the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls
 
 ---
 
@@ -729,7 +736,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether the official record can be reconstructed without treating the recorder's statement as proof of the underlying merits, and whether a challenge can be marked and routed without alteration or suppression.
 <a id="record-seat-c"></a>
 - **What must hold**
-  - **Primary failure:** The Record Seat creates, changes, or enters a determination on its own judgment; records an unverified claim as an authorized determination; or is held by the Verify-or-Authorize Seat for the same act where separation is required.
+  - **Primary failure:** any of these conditions applies
+    - The Record Seat creates, changes, or enters a determination on its own judgment
+    - records an unverified claim as an authorized determination
+    - is held by the Verify-or-Authorize Seat for the same act where separation is required
   - **Secondary failure:** The official record lacks attribution, version integrity, preservation, required publication, challenge status, or a reconstructable link to the determination it records.
 
 ---
@@ -779,7 +789,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed with its full trail when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
 <a id="record-custodian-c"></a>
 - **What must hold**
-  - **Primary failure:** The custodian is the subject, a claimant, a challenger, or in their Material Control Line; it also verifies or hears the contest of the same official record; or it enters a version no authority authorized.
+  - **Primary failure:** any of these conditions applies
+    - The custodian is the subject, a claimant, a challenger, or in their Material Control Line
+    - it also verifies or hears the contest of the same official record
+    - it enters a version no authority authorized
   - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, the audit trail is lost in a transfer, the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
 
 ---
@@ -1001,8 +1014,15 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>
 - **What must hold**
-  - **Primary failure:** A materially binding act proceeds without an identifiable Act Record; the Act Record omits or obscures a required seat, authority, determination, material departure, clock, or challenge route; or a log, attestation, or unverified input is treated as the official determination.
-  - **Secondary failure:** The official trail is fragmented across records that are not attributable or reliably linked; conflicting versions cannot be resolved; a correction or challenge is detached from the affected version; or a process-specific record is used to narrow the Chapter Six minimum.
+  - **Primary failure:** any of these conditions applies
+    - A materially binding act proceeds without an identifiable Act Record
+    - the Act Record omits or obscures a required seat, authority, determination, material departure, clock, or challenge route
+    - a log, attestation, or unverified input is treated as the official determination
+  - **Secondary failure:** any of these conditions applies
+    - The official trail is fragmented across records that are not attributable or reliably linked
+    - conflicting versions cannot be resolved
+    - a correction or challenge is detached from the affected version
+    - a process-specific record is used to narrow the Chapter Six minimum
 
 ---
 
