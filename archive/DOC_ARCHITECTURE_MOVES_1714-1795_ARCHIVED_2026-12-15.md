@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1790
+# Archived doc_architecture move history: moves 1714–1795
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -59,3 +59,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and eighty-ninth move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-B *Stage Targets and Outer Bounds* (subcore_17.020_stage_targets_outer_bounds.md), attached to Chapter Seventeen §5. Its §3 and §4 are CF-16.445 §5.1 *Stage Targets and Outer Bounds* and §5.3 *Restricted-Evidence Timing*, moved verbatim because adopters may only shorten these clocks; §1 and §2 are new. CF-16.445 keeps stubs with pointers. About 58 cites across the core, the subcore, the corpus, guides, project files and the regression scenarios now point to the subcore. The time-window lockstep audit now reads the stage table from Subcore 17-B. The Article XXX-C Implementation line now names CF-16.445 §5 for the metrics. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. No rule changes.
 
 **One thousand seven hundred and ninetieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.445 checked: 3 cleanup items (a bare file name in §1 is now a named link to Chapter Sixteen; a Read with line in §4.1 that named the file itself was removed, with its empty Trace block; the top Read with now names CF-16.445 §5.2 for publication beside Subcore 17-B). Two stub headings that the previous move had renamed by mistake were restored to CF-16.445 §5.1 and §5.3. The migration candidate was carried out in the previous move. No rule changes.
+
+**One thousand seven hundred and ninety-fifth move (Subcore 3-L1 continuity definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to adoption, certification, and timing definitions. Corrected chapter-number references against the registry and linked Article XXXIII. No duty, authority, threshold, clock, or scope changed.

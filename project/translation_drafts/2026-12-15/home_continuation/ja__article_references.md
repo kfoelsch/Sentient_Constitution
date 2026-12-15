@@ -1,0 +1,18 @@
+<!-- AI-assisted unreviewed partial draft.
+English source: core_03.000_definitions_home.md
+Source SHA-256: 2ee0278904ea3a3c6c8d0f2cd9af4e9f83ce2fb8f483606c2fc6761761516aed
+Anchor: #2-why-definitions-have-one-home
+-->
+
+## English source excerpt
+
+```markdown
+- Chapter Four Articles:
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+```
+
+## Draft translation
+
+- [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) — 監査、透明性、独立検証
+- [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) — 比例的な理解可能性の権利

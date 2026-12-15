@@ -1,0 +1,7 @@
+<!-- AI-assisted partial draft; unreviewed. Source: subcore_03.030_burden_traceability_verification.md SHA-256: 045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1 -->
+
+**Partir da Carta do Sistema ou da Carta Institucional.** A observabilidade devida pelo sistema parte do que ele declara publicamente, sem se limitar a isso:
+- **Carta do Sistema:** o acesso deve alcançar toda atividade no escopo, toda dependência material declarada e o Registro de Tipos de Dados do Sistema indicado ([Capítulo Cinco §5.1](core_05.000_charters.md#51-what-a-system-charter-states), itens 3, 5 e 13).
+- **Carta Institucional:** o acesso deve alcançar os itens declarados pela própria instituição e cada Carta do Sistema que sua Carta Institucional abrange ([Capítulo Cinco §5.3](core_05.000_charters.md#53-what-an-institutional-charter-adds)).
+- **Assentos do Mapa de Papéis da Carta:** os titulares do Assento de Verificação ou Autorização e do Assento de Contestação nele nomeados estão entre as partes autorizadas que devem poder verificar o mapa de rastreabilidade ([Capítulo Cinco §6.1](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)).
+- **A redação não reduz o escopo:** um escopo mais estreito na Carta não reduz o que deve ser observável, pois a observabilidade acompanha o que o sistema realmente faz e o que dele depende ([Capítulo Cinco §9.2](core_05.000_charters.md#92-no-quiet-widening-of-scope)).
