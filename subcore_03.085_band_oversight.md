@@ -239,7 +239,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
     **Primary assessment:** confirm from the Act Record that:
     - the plan could not have advanced without a recorded decision against published criteria; and
     - the decision, its evidence, and its date are visible to those affected.
-  - **Secondary measure:** [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **Secondary measure:**
+    - [Gate Criteria](subcore_03.085_band_oversight.md#gate-criteria)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
 
     **Secondary assessment:** alongside the primary assessment, test whether:
     - affected stakeholders could challenge the gate decision; and
@@ -301,7 +304,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - each states its measure, threshold, owner, and independent verifier;
     - the evidence was verified by someone independent of the owner; and
     - affected stakeholders could comment on the criteria before adoption, and could see the evidence and the decision afterward.
-  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance).
+  - **Secondary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance)
 
     **Secondary assessment:** alongside the primary assessment, test whether:
     - the criteria are strict enough for the class and stake of what is moving; and
@@ -385,7 +391,10 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - reasons, uncertainty, and disagreement were published in a form others can challenge.
 
     For highest scrutiny, also confirm that every required element rests on clear, verified evidence, and that open doubt was counted against the act under review.
-  - **Secondary measure:** [Necessity](subcore_03.070_band_accountability.md#necessity), [Proportionality](subcore_03.070_band_accountability.md#proportionality), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **Secondary measure:**
+    - [Necessity](subcore_03.070_band_accountability.md#necessity)
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
 
     **Secondary assessment:** read those measures at the stricter setting this entry requires. Passing ordinary review does not show that heightened or highest scrutiny is passed.
 <a id="heightened-scrutiny-c"></a>
@@ -517,7 +526,10 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the threshold that Materiality applies.
 
     **Primary assessment:** ask whether the conditions can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk) when you look at the whole system, not just a slice.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality).
+  - **Secondary measure:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
     - **use them here to ask:** whether a finding that something is not material holds up, or whether the effects were split up or understated.
 
     **Secondary assessment:** alongside the primary assessment, ask whether effects that look small one by one would still look small taken together, including system-wide pathways under [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality).
@@ -972,7 +984,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - splitting;
     - avoiding aggregation; and
     - boundary games.
-  - **Secondary measure:** [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - **Secondary measure:**
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)
     - **use them here to ask:** whether materiality was manipulated, or gamed through proxies.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) that would hide effects that are material taken together.
@@ -1034,7 +1050,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - delayed effects;
     - cumulative effects; and
     - consequences across systems.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Risk](subcore_03.075_band_continuity_2.md#risk), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+  - **Secondary measure:**
+    - [Harm](subcore_03.070_band_accountability_3.md#harm)
+    - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
     - **use them here to ask:** whether looking only at pieces understates the effects.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and spread across systems that would change the material classification.
@@ -1090,7 +1110,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - rare but severe (tail) outcomes;
     - how fast [Harm](subcore_03.070_band_accountability_3.md#harm) can arrive; and
     - how irreversible that harm can be.
-  - **Secondary measure:** [Harm](subcore_03.070_band_accountability_3.md#harm), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
+  - **Secondary measure:**
+    - [Harm](subcore_03.070_band_accountability_3.md#harm)
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm)
+    - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)
     - **use them here to ask:** whether tail or systemic paths to harm were ignored.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) that would change the material-risk classification.
@@ -1137,7 +1161,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the cautious default for when materiality cannot be ruled out.
 
     **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) remains plausible.
-  - **Secondary measure:** [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint).
+  - **Secondary measure:**
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk)
+    - [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm)
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)
     - **use them here to ask:** whether the uncertainty calls for a cautious classification.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) that would call for a cautious default classification.
@@ -1217,7 +1245,11 @@ Implication can exist without misalignment. Misalignment always implies material
       - narrative substitution.
 
     A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from them.
-  - **Secondary measure:** [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint), and [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - **Secondary measure:**
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Materiality Integrity Constraint](subcore_03.085_band_oversight.md#materiality-integrity-constraint)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
     - **use them here to ask:** whether proxy integrity has failed even though the reported indicators look stable.
 
     **Secondary assessment:** alongside the primary assessment, and together with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Auditability](subcore_03.085_band_oversight.md#auditability), look for:
@@ -1282,7 +1314,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the signal that a protected condition has dropped.
 
     **Primary assessment:** when judging whether a protected condition has really dropped, include effects of scale and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity_2.md#risk).
-  - **Secondary measure:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - **Secondary measure:**
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)
+    - [Risk](subcore_03.075_band_continuity_2.md#risk)
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)
     - **use them here to ask:** whether proxies are hiding a decline.
 
     **Secondary assessment:** alongside the primary assessment, apply [Materiality](subcore_03.085_band_oversight.md#materiality) and [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) where metrics hide material degradation.
@@ -1411,7 +1447,12 @@ See **Anti-Segmentation Principle**.
     - **use it here to ask:** whether affected parties get decision-relevant clarity about function, limits, and risk, not volume, noise, or insider-only access.
 
     **Primary assessment:** compare what is disclosed with [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity_3.md#dependency).
-  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Verifiability](subcore_03.085_band_oversight.md#verifiability).
+  - **Secondary measure:**
+    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Verifiability](subcore_03.085_band_oversight.md#verifiability)
     - **use them here to ask:** whether transparency fails even though a lot is disclosed.
 
     **Secondary assessment:** alongside the primary assessment:
@@ -1521,7 +1562,12 @@ See **Anti-Segmentation Principle**.
       - its effects and alignment: stakeholder effects and constitutional compliance;
     - **substitutes that work:** lawful substitutes still support meaningful accountability and [Contestability](subcore_03.070_band_accountability.md#contestability); and
     - **free online:** the floor is freely available online wherever lawful publication infrastructure exists.
-  - **Secondary measure:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Contestability](subcore_03.070_band_accountability.md#contestability), [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure).
+  - **Secondary measure:**
+    - [Transparency](subcore_03.085_band_oversight.md#transparency)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure)
     - **use them here to ask:** whether the floor fails even though some public artifacts exist.
 
     **Secondary assessment:** alongside the primary assessment, look for:
@@ -1588,7 +1634,11 @@ See **Anti-Segmentation Principle**.
     - **use it here to ask:** whether evaluated systemic risk actually reaches the sentients who need it, not only whether an evaluation exists somewhere.
 
     **Primary assessment:** ask whether disclosure is timely, decision-relevant, and sized to material stake under [Transparency](subcore_03.085_band_oversight.md#transparency). Read it with [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation): disclosure without evaluation fails, and so does evaluation without disclosure.
-  - **Secondary measure:** [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity).
+  - **Secondary measure:**
+    - [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation)
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
     - **use them here to ask:** whether disclosure failed even though some wording about risk is on file.
 
     **Secondary assessment:** alongside the primary assessment, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from understanding it in time.
@@ -1654,7 +1704,10 @@ See **Anti-Segmentation Principle**.
       - paper controls;
       - emergency practice; or
       - claims no one can observe.
-  - **Secondary measure:** [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **Secondary measure:**
+    - [Verifiability](subcore_03.085_band_oversight.md#verifiability)
+    - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
     - **use them here to ask:** whether auditability failed even though some audit channel exists on paper.
 
     **Secondary assessment:** alongside the primary assessment:
@@ -2202,7 +2255,11 @@ This nested sub-block is the joint home for publication-conduct floors and inter
     - **what to judge:** the real effect on informed decision-making and on auditability;
     - **how hard to look:** scale scrutiny with [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk); and
     - **what to require:** honest methods, honest treatment of uncertainty, and revision when evidence contradicts earlier conclusions.
-  - **Secondary measure:** [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Materiality](subcore_03.085_band_oversight.md#materiality).
+  - **Secondary measure:**
+    - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Transparency](subcore_03.085_band_oversight.md#transparency)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
     - **use them here to ask:** whether truth fails even though formal disclosure exists.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), [Auditability](subcore_03.085_band_oversight.md#auditability), and [Transparency](subcore_03.085_band_oversight.md#transparency) that would defeat honest interpretation or verification.
@@ -2251,7 +2308,11 @@ This nested sub-block is the joint home for publication-conduct floors and inter
     - prestige;
     - scale; or
     - complexity.
-  - **Secondary measure:** [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), [Transparency](subcore_03.085_band_oversight.md#transparency), and [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **Secondary measure:**
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
+    - [Verifiability](subcore_03.085_band_oversight.md#verifiability)
+    - [Transparency](subcore_03.085_band_oversight.md#transparency)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
     - **use them here to ask:** whether integrity fails even though methods are formally documented.
 
     **Secondary assessment:** alongside the primary assessment, also check [Auditability](subcore_03.085_band_oversight.md#auditability), [Verifiability](subcore_03.085_band_oversight.md#verifiability), and [Contestability](subcore_03.070_band_accountability.md#contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
