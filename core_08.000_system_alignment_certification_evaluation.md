@@ -33,13 +33,14 @@ The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_sys
 
 ```mermaid
 flowchart TD
-  A[Classify the system] --> B[Evaluate required domains]
-  B --> C[Independent forum review]
-  C --> D[Disposition and any conditions]
-  D --> E[Verify notice and go-live prerequisites]
-  E --> F[Publish and maintain the System Certification Record]
-  F --> G[Monitor, challenge, and recertify]
-  G --> H[Reopen when a trigger applies]
+  A[Classify the system] --> B[Risk assessment and planning]
+  B --> C[Evaluate required domains]
+  C --> D[Independent forum review]
+  D --> E[Disposition and any conditions]
+  E --> F[Verify notice and go-live prerequisites]
+  F --> G[Publish and maintain the System Certification Record]
+  G --> H[Monitor, challenge, and recertify]
+  H --> I[Reopen when a trigger applies]
 ```
 
 The disposition may be full, provisional, or not certified under the applicable standards. Certification conditions required before go-live must be completed and independently verified. The forum procedure, outcomes, and go-live rules are in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).

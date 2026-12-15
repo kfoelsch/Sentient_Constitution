@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1708
+# Archived doc_architecture move history: moves 1527–1709
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -426,3 +426,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.255 checked: 3 cleanup items. The standard-measures line cited a stale "Chapter Fourteen §7.1 Separation of duties"; it now points to [Subcore 10-B §7.1 Separation of Duties](../subcore_10.020_standing_assessment.md#71-separation-of-duties), as Subcore 10-D §9 does. The Chapter Six §3 cite carries its real title (*Four-Seat Constitutional Requirement*), and the Subcore 10-B §7 cite gains its link. Checked against Subcore 10-D §9: the core already holds the floor-not-cap, forward-only and seat rules, so there are no migration candidates. No rule changes.
 
 **One thousand seven hundred and eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.260 checked: 1 cleanup item (a missing blank line that ran the closing read-with sentence into the role-map list). No migration candidates. No rule changes.
+
+**One thousand seven hundred and ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.265 checked: 3 cleanup items, one applied across the text. The pointer "**CS-8.305 (*System classification machinery*) and Subcore 8-A**" now bolds each code apart, in 61 places across the core, the subcore, the corpora and the generated plain-terms edition. In CI-4.265, the Chapter Four Articles are no longer nested under the Chapter Three definition, and the Apply paragraph no longer applies CJS-3.130 §17 twice. One custodian decision is pending, on whether the default open-licensing fee curve should move to the subcore. No rule changes.
