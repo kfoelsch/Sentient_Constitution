@@ -180,3 +180,7 @@ Move 1784 applies the definition template to the participation entries and corre
 ### 3-O2 consistency pass (2026-12-14)
 
 Move 1786 applies the definition template to the status, stakeholder-choice, and agency entries, corrects chapter-number references, and refreshes the Chapter Three worked examples. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
+
+### 3-K1 consistency pass (2026-12-14)
+
+Move 1790 applies the definition template to the accountability entries and corrects chapter-number references and the Article IX-C citation. Long-list and plain-wording advisories remain. Custodian confirmation is pending.

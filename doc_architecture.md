@@ -1755,4 +1755,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and eighty-ninth move (Beneficial owners and controlling entities in Chapter Five §5.3 Institutional Charters; custodian decision; 2026-12-14; committed).** At the custodian's direction, added **Beneficial owners and controlling entities** as a required item in [Chapter Five §5.3](core_05.000_charters.md#53-what-an-institutional-charter-adds) (*What an Institutional Charter Adds*) — requiring every Institution to disclose the real sentients who own or control it above a published materiality threshold, every parent, subsidiary, or affiliate inside its Material Control Line, and its key principals, kept current whenever control changes (with deliberate concealment flagged as a Subcore 4-B §3 integrity trigger) — and linked [Subcore 7-R §5](subcore_07.180_public_contracting_office.md#5-past-performance-ledger-and-new-entrant-fairness) (*Beneficial ownership and anti-phoenixing*) directly to Chapter Five §5.3.
 
+**One thousand seven hundred and ninetieth move (Subcore 3-K1 accountability definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the accountability definitions. Corrected numeric chapter references against the chapter registry and the Article IX-C publication citation. No duty, authority, threshold, clock, or scope changed.
+
+
 **Next file:** [README.md](README.md)
