@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1740
+# Archived doc_architecture move history: moves 1527–1742
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -470,3 +470,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and thirty-sixth move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Data Types Record’s canonical content owners from its two “read with” references. The owner scope, links, and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 5 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and fortieth move (Subcore 3-L2 consistency check; measure layout cleanup; custodian asked to continue; 2026-12-14; committed).** Laid out the four Risk Evaluation secondary co-measures as separate items and retained their shared explanation. The measurement tier remains unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 1 inline list remaining in 3-L2.
+
+**One thousand seven hundred and forty-first move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the Shared-System Capacity Trace’s two cluster-component pointers into distinct lines. The named groups and their links remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and forty-second move (Subcore 7-Q §2 plain-English sentence split; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, split a long packed sentence in [Subcore 7-Q §2](../subcore_07.170_public_ecology_office.md#2-why-the-public-ecology-office-exists) into two shorter, plain-English sentences contrasting heavy infrastructure with rapid-mobilization ecological restoration. No change of meaning.
