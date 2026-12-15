@@ -855,7 +855,9 @@ Each `*_00_registry_and_reading_rules.md` is a **registry annex** (identifier ru
 **Closing (immediately before the navigation footer):**
 
 9. **What to do now:** continue to the next file for this layer’s boundary (what it owns here vs what remains in the Constitution or other implementation folders). **CJS** may add that most readers need later sections only when cited — not the folder front to back.
-10. `---` then **`Next file:`** to the layer’s `*-1` scope file. **CJS** points **Next file:** at [cjs_reader_guide.md](corpus_joint_structure/cjs_reader_guide.md); that guide then points at `cjs_01_*`.
+10. `---` then **`Next file:`** to the layer’s `*-1` scope file. **CJS** points **One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
+
+**Next file:** at [cjs_reader_guide.md](corpus_joint_structure/cjs_reader_guide.md); that guide then points at `cjs_01_*`.
 
 **Do not** leave compatibility notes, authority boilerplate, edition stamps, or the full family index visible above the orientation stack. **Do not** treat `*_00` as the default next hop from the wrapper.
 

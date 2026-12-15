@@ -167,3 +167,7 @@ Noted for other files:
 Shared apex findings apply. File-specific: In scope defines the act of judging, not the aim (Preamble §1: sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency); Primary measure links no measurement family; the Continuity pairing rule sits in Primary assessment but not in Primary failure (3-E now has its mirror there); Constituents bullets pack the definition and its cluster with semicolons; "Other Flourishing-primary clusters" lead-in needs the 3-E wording, and its 8 items group by band; Read-with list of 10 to group; Out of scope to match 3-E; question whether Def.I1 Corpus and Authority Stack and Def.A2 Forum Families belong among Flourishing-primary clusters.
 
 Noted for the band-file phase: cluster Constitutional frame lines call Continuity and Integrative "legs" (Def.C1 to Def.C4, Def.I1), though Continuity is an aim and Integrative a band; Def.C3 and Def.C4 are Flourishing-primary but listed among the clusters that serve Continuity in 3-E.
+
+### 3-L4 continuation (2026-12-14)
+
+Move 1783 applies the definition template to the remaining likeness, stewardship, and trust-degradation entries. The source conditions and exclusions remain in place. Custodian sign-off remains pending.
