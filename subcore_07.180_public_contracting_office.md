@@ -123,7 +123,7 @@ The Public Contracting Office is an Independent Body and meets [Chapter Seven §
 
 <br>
 
-*In plain terms: material contracts are competed in the open using scoring rules published before bids open, small routine purchases stay fast on open price catalogs, and emergencies use pre-competed standby rosters rather than no-bid giveaways.*
+*In plain terms: big public contracts go through open bidding, with the rules for picking a winner published before anyone bids. Small everyday purchases stay quick by using open price lists. For emergencies, the office lines up vetted backup contractors ahead of time during calm periods instead of handing out rushed no-bid deals.*
 
 The office runs one open public bidding platform serving all public institutions, scaled by materiality so oversight never paralyzes routine or emergency operations:
 

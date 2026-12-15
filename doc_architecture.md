@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1735:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1735_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1735_ARCHIVED_2026-12-14.md) (base commit `7e4609c29`). Entries retain their original wording.
+**Historical moves 1527–1736:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1736_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1736_ARCHIVED_2026-12-14.md) (base commit `162042b01`). Entries retain their original wording.
 
 **Historical moves 1714–1733:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1733_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1733_ARCHIVED_2026-12-15.md) (base commit `65118ab`). Entries retain their original wording.
-
-**One thousand seven hundred and thirty-sixth move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Data Types Record’s canonical content owners from its two “read with” references. The owner scope, links, and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 5 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and thirty-seventh move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the canonical Subcore 4-A contents of the System Data Types Record from the Subcore 8-B and 8-F incorporation statement, and clarified that this entry provides only the Chapter Three meaning. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 4 inline lists remaining in 3-L2.
 
@@ -1754,5 +1752,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and eighty-fourth move (Subcore 3-O1 participation definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the participation definitions while retaining their existing scope, exclusions, and data-type notes. Corrected the LEQU unified-scale references to Subcore 10-D §8. Restored move 1783 to the move log after its entry was inserted into a navigation paragraph. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and eighty-fifth move (Subcore 7-R §4 plain-English callout rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the *In plain terms* callout in [Subcore 7-R §4](subcore_07.180_public_contracting_office.md#4-open-fair-bidding-and-materiality-tiers) into shorter, everyday English covering big contracts, small everyday purchases, and pre-vetted emergency backup contractors. No change of meaning.
 
 **Next file:** [README.md](README.md)
