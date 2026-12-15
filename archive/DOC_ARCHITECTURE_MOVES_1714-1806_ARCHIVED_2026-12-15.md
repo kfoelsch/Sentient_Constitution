@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1805
+# Archived doc_architecture move history: moves 1714–1806
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -81,3 +81,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and fourth move (Subcore 3-L3 failure list wording; custodian asked to continue; 2026-12-14; uncommitted).** Split the Charter Role Map, Constitutional Charter, and Charter Pointer failure clauses into individual items in Subcore 3-L3. This wording cleanup makes each failure visible without changing duties, authority, thresholds, clocks, or scope.
 
 **One thousand eight hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.455 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §6). The migration candidates were carried out in the previous move. No rule changes.
+
+**One thousand eight hundred and sixth move (Subcore 7-A §4 numbered subsections; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke [Subcore 7-A §4](../subcore_07.010_electoral_office.md#4-the-electorate-roll) (*The Electorate Roll*) into four numbered subsections: §4.1 (*Eligibility and Entries*), §4.2 (*Entries Not Yet Settled or Limited*), §4.3 (*Access and Corrections*), and §4.4 (*Voting and Safeguards*), and refreshed AI corpus indexes. Layout only; no change of meaning.
