@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1725
+# Archived doc_architecture move history: moves 1527–1726
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -454,3 +454,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and twenty-fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-20.205 checked: 20 cleanup items (six missing spaces after section tags; the file-level Upstream and Read with lists repaired, with Chapter Eleven named; the Quick orientation lines for §2 and §4 no longer repeat the Subcore 20-E link; the stale "Chapter Ten §7 Record custody and opening authority" now cites Subcore 10-B §7; nine blank lines before lists). The §6 seat catalog, the §7 issuer-of-last-resort and joint-practice rules, and the §9 private Primary Role registers are migration candidates and go to the custodian as decisions. No rule changes.
 
 **One thousand seven hundred and twenty-fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-0.405 and CF-0.410 checked: 11 cleanup items (four missing spaces after section tags; the old "Topic router (stable IDs)" title for CJS-0.105 §1 now reads "Cross-File Routing" in CF-0.405, CJS-0.105 and CS-0.305; a duplicate landing line and a stray "adopted implementation text" phrase dropped in CF-0.405; CF-0.410 now says forum families are defined in Chapter Seventeen, and that the system classes are in Subcore 8-A while CS holds the operations). No migration candidates. No rule changes.
+
+**One thousand seven hundred and twenty-sixth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-16.405 checked: 6 cleanup items (two topic-routing lines rejoined; a doubled "and" in §1; the §4 map now links Chapter Sixteen §4 instead of a bare file name; §5 now names Chapter Seventeen with Chapter Sixteen as the home of the forum families). Sweeps: 32 missing spaces after section tags in 14 CF files, and five more broken topic-routing lines rejoined in CF-16.410, CF-16.415, CF-16.470, CI-8.210 and CJS-24.110. The §8 Class C floor for forum chambers and the one-year attachment maximum are a migration candidate together with CI-8.210 §3.3. No rule changes.

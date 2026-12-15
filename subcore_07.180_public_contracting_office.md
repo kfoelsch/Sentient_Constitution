@@ -1,0 +1,250 @@
+<a id="subcore-7-r-public-contracting-office"></a>
+# SUBCORE 7-R: PUBLIC CONTRACTING OFFICE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-R**. It was added on 2026-12-14.
+>
+> **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+> **Read with:** [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*), [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
+> **Downstream:** adopted implementation text that sets materiality thresholds, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
+
+</details>
+
+<br>
+
+<a id="1-purpose-role-and-scope"></a>
+### 1. Purpose, Role, and Scope
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
+
+</details>
+
+<br>
+
+*In plain terms: spending offices and assemblies decide what the public needs to buy, and this independent office makes sure the bidding is open and fair. It keeps a public track record of how well past contractors actually performed on cost and quality, tracks real owners so bad firms cannot hide behind shell companies, keeps the door open for new small firms, and sets standard outcome-based contract incentives.*
+
+**Purpose:** The Public Contracting Office protects public purchasing from capture, bid-rigging, low-ball change-order gaming, and vendor lock-in by running open competitive bidding, maintaining a public beneficial-ownership and past-performance ledger, and publishing standard outcome-based contract incentive templates.
+
+**Role:** Subcore 7-R is the constitutional owner of **open public bidding rules**, the **public contractor beneficial-ownership and past-performance ledger**, and **standard outcome-based performance incentive templates** for public contracts. Where it sits:
+
+- **The duties it serves:**
+  - [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories) flags procurement capture as a core integrity trigger;
+  - [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) requires rewards to track real long-term outcomes rather than short-term proxies; and
+  - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) prevents durable vendor concentration and lock-in.
+- **What stays elsewhere:**
+  - adopting budgets and deciding what projects or services to fund belong to assemblies and authorized spending bodies under [Chapter Eighteen §3 What Assemblies Decide](core_18.000_assemblies.md#3-what-assemblies-decide);
+  - setting public employee pay belongs to the Public Compensation Office ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office));
+  - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
+  - auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+
+**Scope:** The office:
+
+- **Its work:**
+  - runs the open public bidding platform and enforces fair, non-tailored bid rules (§4 *Open Fair Bidding and Materiality Tiers*);
+  - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
+  - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
+- **Its bounds:**
+  - works within firm limits on its power (§7 *Limits on Its Power*);
+  - works with other bodies as an equal (§8 *Working with Other Bodies*); and
+  - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
+
+**Out of scope:** The office does not:
+
+- **Decide budgets or projects:** choose what public bodies buy or how much they spend;
+- **Unilaterally debar or sanction:** ban a contractor from bidding on its own say-so or impose fines; or
+- **Set private contracts:** dictate commercial terms between private parties.
+
+<a id="2-why-the-public-contracting-office-exists"></a>
+### 2. Why the Public Contracting Office Exists
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](core_07.000_independent_bodies.md#2-why-independent-bodies-exist); [Subcore 20-D](subcore_20.040_sortition_integrity.md#subcore-20-d-sortition-integrity) (*Sortition Integrity*).
+- Read with: [Subcore 7-N §2 Why the Public Compensation Office Exists](subcore_07.140_public_compensation_office.md#2-why-the-public-compensation-office-exists).
+
+</details>
+
+<br>
+
+*In plain terms: public contracting is one of the easiest places for corruption to hide. When every agency runs its own closed bidding, a contractor that overcharges or delivers shoddy work in one agency can win a new contract in another. One independent office keeps bidding open, tracks real cost and quality history across every agency, and ties contractor bonuses to lasting quality.*
+
+When each spending body runs its own procurement rules, specifications are easily tailored to favored vendors, low-ball bids are followed by costly change orders, and poor performance in one agency is invisible to another. Pure lowest-bid rules reward cutting corners, while unchecked subjective scoring invites political favoritism. Placing open bidding rules, a cross-agency contractor performance ledger, and standardized outcome-based incentives inside an Independent Body drawn by lot separates *what the public buys* from *how bids are competed and scored*.
+
+**Grounded in:**
+
+- Preamble:
+  - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): public money must reward honest delivery and never pay for overruns or defects;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
+- Chapter Two principles:
+  - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
+  - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
+- Chapter Four Articles:
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*);
+  - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*);
+  - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+
+<a id="3-independence-and-placement"></a>
+### 3. Independence and Placement
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- Read with: [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+
+</details>
+
+<br>
+
+*In plain terms: the office meets every Chapter Seven independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
+
+The Public Contracting Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+
+- **No vendor stakes:** no decision-maker, evaluator, or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in a bidding firm or its affiliates, and the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
+- **Not funded by bidders:** the office is funded solely on its protected public track, never from bidder filing fees, award commissions, or contractor payments.
+- **Competencies:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
+
+<a id="4-open-fair-bidding-and-materiality-tiers"></a>
+### 4. Open Fair Bidding and Materiality Tiers
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies).
+
+</details>
+
+<br>
+
+*In plain terms: material contracts are competed in the open using scoring rules published before bids open, small routine purchases stay fast on open price catalogs, and emergencies use pre-competed standby rosters rather than no-bid giveaways.*
+
+The office runs one open public bidding platform serving all public institutions, scaled by materiality so oversight never paralyzes routine or emergency operations:
+
+- **Anti-tailoring and open notice:** bid specifications must state functional and performance needs rather than brand names or tailored clauses designed to favor one vendor. Every material solicitation is published openly with equal access to questions and answers.
+- **Pre-published mechanical scoring:** before bids open, the office publishes the exact scoring weights combining bid price, lifecycle cost, verified past cost-and-quality performance, and technical compliance. Technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
+- **Three materiality tiers:**
+  - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
+  - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
+  - **Declared emergencies:** for emergencies under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+- **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
+
+<a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
+### 5. Past-Performance Ledger and New-Entrant Fairness
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) (*New teams and institutions*).
+
+</details>
+
+<br>
+
+*In plain terms: every contractor's real track record on cost overruns, deadlines, and build quality is public and follows its real owners so bad firms cannot rebrand under a shell company. At the same time, new firms are never locked out for lacking past public contracts.*
+
+The office maintains one cross-agency **Contractor Performance and Ownership Ledger**:
+
+- **Measured cost and quality history:** for every completed or active material public contract, the ledger publishes original bid price versus final cost, schedule adherence, independent durability and defect inspection results, warranty claims, and safety compliance.
+- **Beneficial ownership and anti-phoenixing:** every material bidder must disclose its beneficial owners, controlling entities, and key project principals. Past cost and quality scores follow those beneficial owners and principals across legal entities so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
+- **New-entrant fairness:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references. Where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Subcore 7-C §8.4 Basic Research](subcore_07.030_public_stewardship_office.md#84-basic-research) (*New teams and institutions*).
+- **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §9 (*Records, Audit, and Challenge*).
+
+<a id="6-performance-incentives-and-change-order-discipline"></a>
+### 6. Performance Incentives and Change-Order Discipline
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+- Read with: [Subcore 7-N §5 Outcome Rewards](subcore_07.140_public_compensation_office.md#5-outcome-rewards).
+
+</details>
+
+<br>
+
+*In plain terms: public contracts reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
+
+The office publishes standard outcome-based contract templates that public bodies apply across material contracts:
+
+- **Outcome-based performance incentives:** standard templates tie bonuses and deferred holdbacks to independently verified results — such as on-time delivery, defect-free durability after service begins, lifecycle energy or maintenance savings, and safe working conditions — never to volume of billing or speed that sacrifices safety.
+- **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
+- **Strict change-order accounting:** any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns not caused by a documented scope change ordered by the buying body reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger.
+
+<a id="7-limits-on-its-power"></a>
+### 7. Limits on Its Power
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Chapter Seventeen §3.5 Integrity Forums](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+
+</details>
+
+<br>
+
+*In plain terms: the office runs fair bidding and tracks contractor performance; it never decides what to build, never sets budgets, and never blacklists a vendor on its own.*
+
+The office's power is limited as follows:
+
+- **No policy or budget control:** it does not choose projects, set budgets, or override a buying body's lawful functional requirements, except to reject specifications that violate anti-tailoring, safety, or Rights-Floor rules (publishing its reasons).
+- **No unilateral debarment or sanctions:** it may not permanently bar a contractor from bidding or impose fines on its own authority. Suspected bid-rigging, fraud, shell-company concealment, or procurement capture is published as a report and referred to an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+<a id="8-working-with-other-bodies"></a>
+### 8. Working with Other Bodies
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
+- Read with: [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*); [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
+
+</details>
+
+<br>
+
+*In plain terms: every public buyer uses this office's bidding and performance ledger, while disclosure, audit, and compensation offices keep influence, costs, and incentives aligned.*
+
+The office works with other bodies as follows:
+
+- **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*) and [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*).
+- **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) (*Public Disclosure Office*).
+- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office) (*Public Compensation Office*).
+
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); [Subcore 20-A §3.1 Public Institutions: Yearly Report and Reporting Section](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Read with: [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications).
+
+</details>
+
+<br>
+
+*In plain terms: every solicitation, scoring formula, winning bid, change order, beneficial owner, and quality rating is public; only narrow trade secrets and personal data stay protected; and any bidder or sentient can challenge an unfair award or score.*
+
+**Records and data types:** under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*). Narrow verified proprietary technical methods submitted in a bid are protected as **Type F** (*Confidential Business and Functional Information*) without ever hiding price, ownership, hazards, or performance outcomes, and any personal data of individual sentients stays **Type I** (*Personal Data*).
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions* and [Subcore 20-A §3.1](subcore_20.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section)) covering total public contracting volume by materiality tier, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, integrity referrals, and the results of independent audits.
+
+**Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, or past-performance rating before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
+
+**Scaling:** a small adopter may share a Public Contracting Office and shared contractor performance ledger with other adopters under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), keeping each adopter's budgets, local participation, and challenge routes intact.
+
+---
+
+**Previous file:** [subcore_07.170_public_ecology_office.md](subcore_07.170_public_ecology_office.md)
+
+**Next file:** [core_08.000_system_alignment_certification_evaluation.md](core_08.000_system_alignment_certification_evaluation.md)

@@ -832,6 +832,20 @@
       "ordinal_name": "7-Q"
     },
     {
+      "old_id": "Subcore 7-R",
+      "original_file": "subcore_07.180_public_contracting_office.md",
+      "machine_id": "SUB-07180",
+      "display_id": "S7-R",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-R",
+      "destination_file": "subcore_07.180_public_contracting_office.md",
+      "status": "active",
+      "machine_number": "07180",
+      "layer_digit": "0",
+      "ordinal_name": "7-R"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",
