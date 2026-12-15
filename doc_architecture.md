@@ -855,8 +855,7 @@ Each `*_00_registry_and_reading_rules.md` is a **registry annex** (identifier ru
 **Closing (immediately before the navigation footer):**
 
 9. **What to do now:** continue to the next file for this layer’s boundary (what it owns here vs what remains in the Constitution or other implementation folders). **CJS** may add that most readers need later sections only when cited — not the folder front to back.
-10. `---` then **`Next file:`** to the layer’s `*-1` scope file. **CJS** points **One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
-
+10. `---` then **`Next file:`** to the layer’s `*-1` scope file. **CJS** points
 **Next file:** at [cjs_reader_guide.md](corpus_joint_structure/cjs_reader_guide.md); that guide then points at `cjs_01_*`.
 
 **Do not** leave compatibility notes, authority boilerplate, edition stamps, or the full family index visible above the orientation stack. **Do not** treat `*_00` as the default next hop from the wrapper.
@@ -1653,13 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1731:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1731_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1731_ARCHIVED_2026-12-14.md) (base commit `c82624aa1`). Entries retain their original wording.
+**Historical moves 1527–1735:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1735_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1735_ARCHIVED_2026-12-14.md) (base commit `7e4609c29`). Entries retain their original wording.
 
 **Historical moves 1714–1733:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1733_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1733_ARCHIVED_2026-12-15.md) (base commit `65118ab`). Entries retain their original wording.
-
-**One thousand seven hundred and thirty-fourth move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-F pointer in the System Certification Record entry to name what Subcore 8-F governs and clarify that this entry states only the Chapter Three meaning. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 7 inline lists remaining in 3-L2.
-
-**One thousand seven hundred and thirty-fifth move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Classification Record’s two canonical content owners from its two “read with” references. The links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 6 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and thirty-sixth move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Data Types Record’s canonical content owners from its two “read with” references. The owner scope, links, and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 5 inline lists remaining in 3-L2.
 
@@ -1755,5 +1750,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and eighty-first move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.435 §6 *Required Separations* (with §6.1 and §6.2) and §7 *No Self-Investigation* moved verbatim to new Subcore 6-A §6 *Investigation Roles and Required Separations* and §7 *No Self-Investigation*, because adopters cannot change them. CF-16.435 keeps stubs with pointers. Cites in Subcores 6-A, 9-D, 9-F, 10-B and 12-C, in CF-16.415, CF-16.465, CI-6.205, CJS-0.105, the steward entry doors and the operator notes now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
 
 **One thousand seven hundred and eighty-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.435 checked: 1 cleanup item (a Read with line that named the file itself was removed). The migration candidate was carried out in the previous move. No rule changes.
+
+**One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and eighty-fourth move (Subcore 3-O1 participation definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the participation definitions while retaining their existing scope, exclusions, and data-type notes. Corrected the LEQU unified-scale references to Subcore 10-D §8. Restored move 1783 to the move log after its entry was inserted into a navigation paragraph. No duty, authority, threshold, clock, or scope changed.
 
 **Next file:** [README.md](README.md)

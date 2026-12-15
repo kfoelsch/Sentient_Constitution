@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1731
+# Archived doc_architecture move history: moves 1527–1735
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -462,3 +462,7 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and twenty-eighth move (Subcore 3-L2 consistency check; list-layout cleanup; custodian asked to continue; 2026-12-14; committed).** Split the semi-independent cluster’s joint-invocation triggers, canonical-owner locations, and certification scope into sub-items. The existing three “wherever” contexts, owner assignments, Chapter Eight gate, and statement that SAC is not the sole auditing home remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review now has 48 long lists and 11 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and thirty-first move (Subcore 3-L2 consistency check; list-layout cleanup; custodian asked to continue; 2026-12-14; committed).** Split the System Alignment Certification rule’s audit-process status from its non-substitution rule. The six sibling audit modes and each mode’s separate owner remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review has 48 long lists and 10 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-fourth move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; committed).** Reworded the canonical Subcore 8-F pointer in the System Certification Record entry to name what Subcore 8-F governs and clarify that this entry states only the Chapter Three meaning. The cited contents and boundary remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 7 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and thirty-fifth move (Subcore 3-L2 consistency check; Trace layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated the System Classification Record’s two canonical content owners from its two “read with” references. The links and roles remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 48 long lists and 6 inline lists remaining in 3-L2.

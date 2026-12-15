@@ -91,25 +91,28 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: access must work in real life — not only on paper. If someone cannot actually take part because of how they sense, think, move, communicate, or interface with a system, the system fails this test.*
 
 - **What it is**
-  - **In scope — who:** sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
-  - **In scope — domains:** settings where participation matters, including:
-    - governance;
-    - adjudication;
-    - operations;
-    - survival-floor and healthcare access;
-    - expression;
-    - assembly;
-    - press;
-    - stakeholder participation; and
-    - comparable domains.
-  - **In scope — access needs:** needs that can be constant, episodic, or developmental, covering:
-    - sensory;
-    - cognitive;
-    - mobility;
-    - communication;
-    - substrate-interface;
-    - compute-interface; and
-    - comparable profiles.
+  - **In scope:**
+    - **Covers:** sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Rule:** Participation must be practically available across relevant domains and access needs.
+      - **Domains:** settings where participation matters, including:
+        - governance;
+        - adjudication;
+        - operations;
+        - survival-floor and healthcare access;
+        - expression;
+        - assembly;
+        - press;
+        - stakeholder participation; and
+        - comparable domains.
+      - **Access needs:** needs that can be constant, episodic, or developmental, covering:
+        - sensory;
+        - cognitive;
+        - mobility;
+        - communication;
+        - substrate-interface;
+        - compute-interface; and
+        - comparable profiles.
+    - **Not a defense:** A default interface or accommodation on paper does not establish real access.
   - **Out of scope:** ordinary default designs that do not create a real gap in participation capacity.
   - Not narrowed here: domains owned elsewhere — especially educational accessibility under [Article IV-A](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*).
 <a id="accessibility-constitutional-a"></a>
@@ -151,7 +154,10 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: the set of sentients this Constitution actually governs — not a private club, brand, or guest list.*
 
 - **What it is**
-  - **In scope:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+  - **In scope:**
+    - **Covers:** The collective of sentients governed by this Constitution. Chapter Four Rights Floors and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms apply inside this community, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+    - **Rule:** Rights Floors and applicable cooperative norms cover the sentients this Constitution governs.
+    - **Not a defense:** A private membership list does not define constitutional community membership.
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
 - **How to measure and assess**
@@ -182,11 +188,14 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: every sentient has equal inherent worth. Origin, form, capability, role, or status does not create a lower class of sentient under this Constitution.*
 
 - **What it is**
-  - **In scope:** Inherent worth that attaches equally to every sentient for:
-    - rights;
-    - non-degradation; and
-    - non-exclusion.
-    It applies without regard to origin, form, capability, function, association, or status. Read it together with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+  - **In scope:**
+    - **Covers:** Inherent worth that attaches equally to every sentient for:
+      - rights;
+      - non-degradation; and
+      - non-exclusion.
+      It applies without regard to origin, form, capability, function, association, or status. Read it together with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Rule:** Every sentient has equal inherent worth regardless of origin, form, capability, function, association, or status.
+    - **Not a defense:** Courtesy titles and prestige rankings do not establish equal standing.
   - **Out of scope:** courtesy titles, prestige rankings, or role-based respect that are not about equal inherent worth.
 <a id="dignity-and-equal-moral-standing-a"></a>
 - **How to measure and assess**
@@ -224,21 +233,24 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: the real ability to act, take part in decisions that affect you, and leave or change course — within Safety, Truth, others' rights, and Meaningful Agency. Paper exit options while lock-in remains do not count. Neither do choices hollowed by coercion, manipulation, psychological trauma, abuse, or bullying.*
 
 - **What it is**
-  - **In scope — capacity:** Sentients' capacity to:
-    - act;
-    - take part in decisions that affect them; and
-    - exit or redirect engagement with systems.
-  - **In scope — limits:**
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-    - the rights of others; and
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-  - **In scope — protection from:**
-    - [coercion and manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
-    - unjustified constraint;
-    - psychological trauma and other material [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) that hollows real choice;
-    - abuse; and
-    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+  - **In scope:**
+    - **Covers:** Sentients' capacity to:
+      - act;
+      - take part in decisions that affect them; and
+      - exit or redirect engagement with systems.
+    - **Rule:** Agency to act, participate, and exit is bounded by safety, truth, others’ rights, and meaningful agency.
+      - **Limits:**
+        - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+        - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
+        - the rights of others; and
+        - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+      - **Protection from:**
+        - [coercion and manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation);
+        - unjustified constraint;
+        - psychological trauma and other material [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) that hollows real choice;
+        - abuse; and
+        - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+    - **Not a defense:** Ordinary preferences or a single consent event do not establish freedom.
   - **Out of scope:**
     - ordinary preference talk with no material decision or exit stake; or
     - [Consent](subcore_03.090_band_participation.md#consent) as a specific decision-event — Consent uses agency; it is not Freedom (Bounded Agency) itself.
@@ -285,25 +297,28 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: the shared information environment sentients use to learn, coordinate, publish, and make sense of the world — including the infrastructures and ranking layers that shape what others can reach.*
 
 - **What it is**
-  - **In scope:** The shared information and communication environment through which sentients:
-    - access knowledge;
-    - coordinate;
-    - publish;
-    - interpret reality; and
-    - exercise epistemic and associational rights.
-  - **In scope — elements:**
-    - infrastructures;
-    - protocols;
-    - interfaces;
-    - storage;
-    - ranking and inference layers; and
-    - collective resources.
-  - **In scope — material effects on:**
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - [Trust](subcore_03.075_band_continuity_4.md#trust);
-    - survival-relevant coordination;
-    - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections; and
-    - **Article XXII** (*Info-Sphere Integrity*) info-sphere protections.
+  - **In scope:**
+    - **Covers:** The shared information and communication environment through which sentients:
+      - access knowledge;
+      - coordinate;
+      - publish;
+      - interpret reality; and
+      - exercise epistemic and associational rights.
+    - **Rule:** Assess material effects on the shared information environment and those who depend on it.
+      - **Elements:**
+        - infrastructures;
+        - protocols;
+        - interfaces;
+        - storage;
+        - ranking and inference layers; and
+        - collective resources.
+      - **Material effects on:**
+        - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
+        - [Trust](subcore_03.075_band_continuity_4.md#trust);
+        - survival-relevant coordination;
+        - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections; and
+        - **Article XXII** (*Info-Sphere Integrity*) info-sphere protections.
+    - **Not a defense:** An isolated private device is outside this definition when others do not depend on it.
   - **Out of scope:** a private inbox, personal notes, or an isolated device that is not the shared information environment others depend on.
 <a id="info-sphere-a"></a>
 - **How to measure and assess**
@@ -332,16 +347,19 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: a shared unit for expressing full-life-equivalent benefit or loss when Subcore 10-D standing measurement calibrates Contribution and Violation records on one scale — not ordinary calendar years or species-only averages.*
 
 - **What it is**
-  - **In scope:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes). Chapter Three pointer; canonical mechanics live in Subcore 10-D **§11 Unified proportional LEQU scale — Contribution and Violation Axes**.
+  - **In scope:**
+    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes). Chapter Three pointer; canonical mechanics live in Subcore 10-D **§8 Unified Proportional LEQU Scale — Contribution and Violation Axes**.
+    - **Rule:** Use the shared Subcore 10-D scale for separate Contribution and Violation Axis records under its stated limits.
+    - **Not a defense:** Calendar time or species-bound lifespan averages do not substitute for the unified scale.
   - **Out of scope:** ordinary calendar time, informal "years of life" talk, or species-bound lifespan averages used outside the Subcore 10-D unified scale. The [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) public-health harm balance is in scope, under the limits in [Subcore 10-D §3.2](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) (*Limits on Using LEQU*).
 <a id="lifespan-equivalent-unit-lequ-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](subcore_03.060_apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires — with contribution and violation kept separate and auditable.
 
-    **Primary assessment:** Apply **only** as implemented consistently with the Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, preserving separate contribution and violation records. Read with [Materiality](subcore_03.085_band_oversight.md#materiality) where magnitude disputes are material.
+    **Primary assessment:** Apply **only** as implemented consistently with the Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, preserving separate contribution and violation records. Read with [Materiality](subcore_03.085_band_oversight.md#materiality) where magnitude disputes are material.
 <a id="lifespan-equivalent-unit-lequ-c"></a>
 - **What must hold**
-  - **Primary failure:** undisclosed, un-auditable, or **species-bound** **LEQU** uses that displace, narrow, split, or substitute for the Subcore 10-D **§11** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified-scale calibration rules.
+  - **Primary failure:** undisclosed, un-auditable, or **species-bound** **LEQU** uses that displace, narrow, split, or substitute for the Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified-scale calibration rules.
 
 ---
 
@@ -367,13 +385,16 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: when a choice helps one group and costs another, the minority is the group with less power to protect itself, or the smaller group when power does not tell them apart. It is a position in one comparison, not a label for a kind of sentient, and it is judged by what actually happens to the group.*
 
 - **What it is**
-  - **In scope:** In a trade-off between affected classes of sentients, the **minority** is the class with less market or institutional power in the matter at hand. Power means the real ability to shape the outcome, to leave, and to contest it.
-    - **Presumed less powerful:** A class is presumed to have less power where it is:
-      - a dependency-affected or high-risk group under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*); or
-      - defined by a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) and exposed to disadvantage on that basis in the matter at hand.
-    - **Rebuttal:** The presumption is set aside only on a published showing that the class in fact holds the power to protect its own interests in the matter at hand.
-    - **When power does not separate the classes:** The minority is the class with fewer affected sentients. Where more than two classes are affected, the class with the least power is the minority, and size breaks a tie.
-    - **Real effects:** The minority is found from real effects, and not from labels, names, or how a class is described. Forming, splitting, or relabeling a class in order to be treated as the minority is non-compliant conduct by whoever does it.
+  - **In scope:**
+    - **Covers:** In a trade-off between affected classes of sentients, the **minority** is the class with less market or institutional power in the matter at hand. Power means the real ability to shape the outcome, to leave, and to contest it.
+      - **Presumed less powerful:** A class is presumed to have less power where it is:
+        - a dependency-affected or high-risk group under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*); or
+        - defined by a [Protected Characteristic](subcore_03.090_band_participation.md#protected-characteristics) and exposed to disadvantage on that basis in the matter at hand.
+      - **Rebuttal:** The presumption is set aside only on a published showing that the class in fact holds the power to protect its own interests in the matter at hand.
+      - **When power does not separate the classes:** The minority is the class with fewer affected sentients. Where more than two classes are affected, the class with the least power is the minority, and size breaks a tie.
+      - **Real effects:** The minority is found from real effects, and not from labels, names, or how a class is described. Forming, splitting, or relabeling a class in order to be treated as the minority is non-compliant conduct by whoever does it.
+    - **Rule:** Identify the class with less actual power to shape, leave, or contest the outcome in the matter at hand.
+    - **Not a defense:** Headcount alone does not establish the minority when power differs.
   - **Out of scope:** a rank among sentients, since every sentient keeps equal moral standing under [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing); a headcount test used alone where one class plainly has more power; and the list of protected characteristics, which [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) owns.
 <a id="minority-a"></a>
 - **How to measure and assess**
@@ -410,7 +431,10 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: life-supporting natural systems — including Earth's biosphere — have continuity and integrity interests that governance must give material weight. They are not only raw materials to extract. A published representative may bring those interests to an Environment Forum in the system's own interest.*
 
 - **What it is**
-  - **In scope:** Life-supporting natural systems — including Earth's biosphere as described in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) — have continuity and integrity interests of their own. Interpretation and governance must weigh those interests alongside sentient interests, and must not treat natural systems only as raw materials to extract. Those continuity and integrity interests may be brought to an Environment Forum by a published representative acting for the system, not only as a private sentient harm claim.
+  - **In scope:**
+    - **Covers:** Life-supporting natural systems — including Earth's biosphere as described in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) — have continuity and integrity interests of their own. Interpretation and governance must weigh those interests alongside sentient interests, and must not treat natural systems only as raw materials to extract. Those continuity and integrity interests may be brought to an Environment Forum by a published representative acting for the system, not only as a private sentient harm claim.
+    - **Rule:** Interpretation and governance must weigh life-supporting systems’ continuity and integrity interests alongside sentient interests.
+    - **Not a defense:** Private title or scenery alone does not establish a life-supporting continuity interest.
   - **Out of scope:** pretty scenery, raw-material stockpiles, or private land title alone — when no life-supporting continuity interest is at stake. This recognition does not make the system a sentient or a Chapter Four rights-holder.
 <a id="natural-systems-standing-a"></a>
 - **How to measure and assess**
@@ -433,12 +457,15 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: do not force beliefs or trap unwanted contact on others in associational life. Patterned harassment, bullying, or unreasonable attention-capture that degrades dignity, safety, equal participation, or agency is out of bounds.*
 
 - **What it is**
-  - **In scope:** Where **Article XII-B** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
-    - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-    - equal participation; or
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
-    This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms.
+  - **In scope:**
+    - **Covers:** Where **Article XII-B** (*Non-Imposition and Consent in Association*) applies, the obligation not to force beliefs or unwanted communications on others through coercive or manipulative means in associational life. Also bars patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) or unreasonable capture of attention or sustained interruption that materially degrades:
+      - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+      - equal participation; or
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+      This entry preserves [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), [Consent](subcore_03.090_band_participation.md#consent), and **Article XII-B** (*Non-Imposition and Consent in Association*) cooperative norms.
+    - **Rule:** Where [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*) applies, do not impose beliefs or unwanted communications through coercion or manipulation.
+    - **Not a defense:** Calling patterned harassment or unreasonable attention capture persuasion does not excuse it.
   - **Out of scope:** ordinary avoidable advertising, ordinary disagreement, or voluntary persuasion that does not coerce or trap attention.
 <a id="non-imposition-cooperative-interaction-a"></a>
 - **How to measure and assess**
@@ -481,11 +508,14 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: everyday community and constitutional participation — including general community life, public speech, peaceful dissent, everyday commerce, stakeholder voice, dispute access, and the governance vote — that stays open by default without needing a competency test, clearance, or prior contribution record.*
 
 - **What it is**
-  - **In scope:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar), a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*)). It includes:
-    - general community life, public expression, deliberation, peaceful assembly and dissent, voluntary association, and everyday commerce or service use;
-    - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*));
-    - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
-    - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
+  - **In scope:**
+    - **Covers:** Everyday constitutional and community participation that remains open by default to every eligible sentient without requiring a [Competency Bar](subcore_03.070_band_accountability_3.md#competency-bar), a [Competency Clearance](subcore_03.070_band_accountability_3.md#competency-clearance), or a prior Contribution Standing Record ([Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*Silence Is the Default*)). It includes:
+      - general community life, public expression, deliberation, peaceful assembly and dissent, voluntary association, and everyday commerce or service use;
+      - **governance-voting** under published, universal eligibility rules ([Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*));
+      - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
+      - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
+    - **Rule:** Keep ordinary participation open by default to eligible sentients without competency clearance or prior contribution standing.
+    - **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate.
   - **Restriction boundary:** Ordinary participation may not be closed by a Competency Bar, credential monopoly, social ranking, or the absence of a Standing Record. It may be narrowed or suspended only through:
     - an active [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Twenty §6.1](core_20.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*)); or
     - a narrow, time-bounded **Interim Hold** or lawful protective restriction subject to [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) and [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
@@ -530,10 +560,13 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
 *In plain terms: personhood is the standing of being someone, not something. Every sentient holds it fully and equally. It is not earned by capability, lost through dependence, or handed out to organizations, brands, or natural systems by reinterpretation.*
 
 - **What it is**
-  - **In scope:** The constitutional standing of a [Sentient](subcore_03.090_band_participation_2.md#sentient) as a holder of rights in its own right — a subject of this Constitution, not an object, resource, or tool of others. Personhood:
-    - attaches to every [Sentient](subcore_03.090_band_participation_2.md#sentient), equally, under [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
-    - carries full Chapter Four Rights-Floor attachment and membership in [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community); and
-    - includes standing to hold one's own rights and to contest their denial through [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **In scope:**
+    - **Covers:** The constitutional standing of a [Sentient](subcore_03.090_band_participation_2.md#sentient) as a holder of rights in its own right — a subject of this Constitution, not an object, resource, or tool of others. Personhood:
+      - attaches to every [Sentient](subcore_03.090_band_participation_2.md#sentient), equally, under [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
+      - carries full Chapter Four Rights-Floor attachment and membership in [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community); and
+      - includes standing to hold one's own rights and to contest their denial through [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Rule:** An affirmed sentient holds rights in their own right.
+    - **Not a defense:** Role, origin, or capacity does not justify grading an affirmed sentient’s personhood.
   - **Boundary — who holds it:** Who holds personhood is settled only by [Sentient](subcore_03.090_band_participation_2.md#sentient) and the who-counts rules of [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status). Personhood:
     - adds no separate test, threshold, or evidence burden;
     - is not a level of [*Treatment of Life by Status*](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) — it names the standing that affirmed [Sentient](subcore_03.090_band_participation_2.md#sentient) status carries; and
@@ -624,19 +657,22 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: sentients must be able to gather, associate, and act together — physically, online, or in shared compute spaces — for expression, politics, culture, community, and similar purposes. Blocking that through venue rules, compute gating, or retaliation fails this test.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) to gather, associate, organize, and act collectively.
-  - **In scope — spaces:**
-    - physical;
-    - digital and networked; and
-    - shared compute or runtime environments.
-  - **In scope — purposes:**
-    - expressive;
-    - political;
-    - cultural;
-    - religious;
-    - scientific;
-    - economic; and
-    - community.
+  - **In scope:**
+    - **Covers:** The Rights-Floor right of sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) to gather, associate, organize, and act collectively.
+    - **Rule:** Protect the right to gather, associate, organize, and act collectively.
+      - **Spaces:**
+        - physical;
+        - digital and networked; and
+        - shared compute or runtime environments.
+      - **Purposes:**
+        - expressive;
+        - political;
+        - cultural;
+        - religious;
+        - scientific;
+        - economic; and
+        - community.
+    - **Not a defense:** Formal permission does not excuse material degradation of the assembly floor.
   - *Assembly* is distinct from [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and is read together with it under **Article XII-B** (*Non-Imposition and Consent in Association*), which governs consent conditions within association.
   - **Out of scope:**
     - casual co-presence;
@@ -686,22 +722,25 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: sentients engaged in productive work must be able to form, join, and act through unions, cooperatives, guilds, councils, and similar groups to shape the terms of that work. Relabeling workers or punishing organizing to dodge that right fails this test.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering the right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through collective-organization pathways — including:
-    - unions;
-    - cooperatives;
-    - guilds;
-    - associations;
-    - worker councils;
-    - platform-worker collectives; and
-    - comparable substrate-agnostic forms,
-    used to contest and shape the terms of that activity.
-  - **In scope — arrangements:**
-    - waged;
-    - contracted;
-    - platformed;
-    - cooperative; and
-    - comparable arrangements,
-    under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering the right of sentients engaged in productive, contributed, or comparable activity to form, join, participate in, and act through collective-organization pathways — including:
+      - unions;
+      - cooperatives;
+      - guilds;
+      - associations;
+      - worker councils;
+      - platform-worker collectives; and
+      - comparable substrate-agnostic forms,
+      used to contest and shape the terms of that activity.
+    - **Rule:** Protect the right to form, join, participate in, and act through productive-activity organizations.
+      - **Arrangements:**
+        - waged;
+        - contracted;
+        - platformed;
+        - cooperative; and
+        - comparable arrangements,
+        under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Not a defense:** Calling collective organization ordinary social gathering does not remove its protection.
   - Ordinary social or purely civic association outside productive-activity scope is governed by [Assembly](subcore_03.090_band_participation.md#assembly) and [Article X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*), and is not narrowed here.
   - **Out of scope:** ordinary social or civic gathering outside productive-activity organizing (that sits under Assembly).
 <a id="collective-organization-constitutional-a"></a>
@@ -761,22 +800,25 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: sentients must be able to create and run non-commercial institutions — schools, research bodies, mutual aid networks, cultural groups, and similar — not only join ones that already exist. Licensing, authorization thresholds, or procedural complexity that look open on paper but freeze out new or dissenting institutional forms fail this test.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering the right of sentients to create, establish, operate, and evolve systems, institutions, and organizational forms for educational, cultural, scientific, mutualistic, community, stewardship, or comparable purposes. This includes:
-    - educational cooperatives;
-    - research institutions;
-    - cultural preservation organizations;
-    - mutual aid networks;
-    - commons governance bodies; and
-    - substrate-agnostic institutional experiments that serve constitutionally legitimate ends.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering the right of sentients to create, establish, operate, and evolve systems, institutions, and organizational forms for educational, cultural, scientific, mutualistic, community, stewardship, or comparable purposes. This includes:
+      - educational cooperatives;
+      - research institutions;
+      - cultural preservation organizations;
+      - mutual aid networks;
+      - commons governance bodies; and
+      - substrate-agnostic institutional experiments that serve constitutionally legitimate ends.
+    - **Rule:** Protect the right to create, establish, operate, and evolve systems for the purposes listed here.
+      - **Purposes:**
+        - educational access and knowledge stewardship;
+        - cultural and heritage continuity;
+        - scientific inquiry and open research;
+        - mutual aid and community support;
+        - commons governance and shared-resource management;
+        - artistic and creative collectives; and
+        - social and governance experiments consistent with [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
+    - **Not a defense:** Blanket prohibitions without traceable constitutional justification do not satisfy the floor.
   - The floor applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). It is distinct from [Collective Organization](subcore_03.090_band_participation.md#collective-organization) (productive-activity organizing) and from [Assembly](subcore_03.090_band_participation.md#assembly) (gathering and association). System Creation covers the foundational act of bringing new institutional forms into existence and maintaining their operation — not merely participating in pre-existing structures.
-  - **In scope — purposes:**
-    - educational access and knowledge stewardship;
-    - cultural and heritage continuity;
-    - scientific inquiry and open research;
-    - mutual aid and community support;
-    - commons governance and shared-resource management;
-    - artistic and creative collectives; and
-    - social and governance experiments consistent with [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
   - Limits: [Creation-rights limits](#creation-rights-limits) apply.
   - **Out of scope:**
     - commercial enterprise formation; or
@@ -840,22 +882,25 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: sentients must be able to start and run commercial enterprises and entrepreneurial ventures. Licensing, capital, or market gates that freeze out disfavored founders or competitors without a constitutional reason fail this test.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering the right of sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) to create, establish, operate, and evolve commercial enterprises, entrepreneurial ventures, and for-profit organizational forms — including the foundational act of bringing new commercial entities into existence and maintaining their operation. This includes:
-    - sole proprietorships;
-    - partnerships;
-    - corporations;
-    - cooperatives with commercial purpose;
-    - platform-based businesses;
-    - comparable substrate-agnostic commercial experiments that serve constitutionally legitimate economic ends; and
-    - capital access, market entry, and commercial licensing pathways needed to form and operate those entities.
-  - **In scope — purposes:**
-    - commercial enterprise;
-    - entrepreneurial activity;
-    - innovation and product development;
-    - market-based service provision;
-    - capital formation and investment;
-    - employment creation; and
-    - comparable economically productive activity consistent with [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering the right of sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) to create, establish, operate, and evolve commercial enterprises, entrepreneurial ventures, and for-profit organizational forms — including the foundational act of bringing new commercial entities into existence and maintaining their operation. This includes:
+      - sole proprietorships;
+      - partnerships;
+      - corporations;
+      - cooperatives with commercial purpose;
+      - platform-based businesses;
+      - comparable substrate-agnostic commercial experiments that serve constitutionally legitimate economic ends; and
+      - capital access, market entry, and commercial licensing pathways needed to form and operate those entities.
+    - **Rule:** Protect the right to create, establish, operate, and evolve commercial enterprises.
+      - **Purposes:**
+        - commercial enterprise;
+        - entrepreneurial activity;
+        - innovation and product development;
+        - market-based service provision;
+        - capital formation and investment;
+        - employment creation; and
+        - comparable economically productive activity consistent with [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint).
+    - **Not a defense:** Blanket moratoriums without traceable constitutional justification do not satisfy the floor.
   - Limits: [Creation-rights limits](#creation-rights-limits) apply.
   - **Out of scope:**
     - non-commercial institutional formation under [System Creation](subcore_03.090_band_participation.md#system-creation);
@@ -915,10 +960,13 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
 - **What it is**
   - **In scope:**
-    - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
-    - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
-    - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
-    - Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
+    - **Covers:**
+      - A condition on offering others a good, service, or system whose use can cause credible bodily harm, or comparably serious harm, to recipients who cannot easily judge or avoid the risk.
+      - "Offering" covers selling, supplying, listing, recommending, and giving away as part of an activity that reaches others, whether or not a price is charged.
+      - Such conditions can include meeting a stated safety standard, disclosing verifiable facts about the thing offered (contents, hazards, test results, known defects), registration or certification, keeping records, taking in harm reports, and giving notice of defects and correcting them.
+      - Known cases: practice license and practice clearance (**Article XIII-D** (*Practice Licenses and Practice Clearances*)); certification before go-live; lifecycle records and up-front disclosure of operator dependencies (**Article II-A** (*Material Stewardship and Lifecycle Honesty*) and **Article II-D** (*Post-Sale Access and Subscription Integrity*)); and safety and health information (**Article III-F** (*Safe Products and Health Information*)).
+    - **Rule:** Conditions on offering goods or services that pose credible serious harm must address the applicable safety and disclosure requirements.
+    - **Not a defense:** A requirement on an offer does not by itself authorize compelled endorsement of a belief.
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation_2.md#expression) and **Article XI-D** (*Right of Silence*); [Compelled Testimony](subcore_03.070_band_accountability.md#compelled-testimony) is not compelled speech either;
     - any condition on forming, running, joining, or being served by an enterprise, which stays under [Business Creation](subcore_03.090_band_participation.md#business-creation); or
@@ -994,12 +1042,15 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: agency is the real ability to understand what matters, form and revise your aims, take part in decisions that affect you, refuse or leave when the Constitution requires it, and act without coercion, manipulation, deception, or lock-in that hollows that out. A menu of choices you cannot actually use does not count, and neither does a menu of options that are not truly different from each other. Consent is one important use of that ability — it is not the same thing as agency itself.*
 
 - **What it is**
-  - **In scope:** The practical capacity of a sentient to:
-    - understand materially relevant conditions;
-    - form and revise purposes;
-    - participate in decisions affecting them;
-    - refuse or exit where constitutionally required; and
-    - act without coercion, manipulation, deception, or lock-in that materially negates agency.
+  - **In scope:**
+    - **Covers:** The practical capacity of a sentient to:
+      - understand materially relevant conditions;
+      - form and revise purposes;
+      - participate in decisions affecting them;
+      - refuse or exit where constitutionally required; and
+      - act without coercion, manipulation, deception, or lock-in that materially negates agency.
+    - **Rule:** Assess practical capacity to understand, choose, act, and exit under the conditions described here.
+    - **Not a defense:** Formal choice does not establish agency where dependency, opacity, coercion, or lock-in materially prevents it.
   - That capacity is what makes [Consent](subcore_03.090_band_participation.md#consent) possible for a specific decision. Consent does not replace Meaningful Agency, and a consent form does not prove agency exists.
   - **Out of scope:**
     - ordinary preference expression or a menu of options where agency capacity is intact and no material decision stake is present; or
@@ -1066,11 +1117,14 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: consent is informed, voluntary agreement to a specific decision — participation, data use, handling, or ongoing association — that can be withdrawn without unjustified penalty where feasible. It requires Meaningful Agency; it does not replace it. Silence, buried terms, or a pressured checkbox do not count, and neither does a choice between options that are not distinct from each other or not meaningful.*
 
 - **What it is**
-  - **In scope:** Agreement to participation, data use, handling, or ongoing association that presupposes [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) for that decision and that is:
-    - informed and voluntary for the specific decision;
-    - made among options that are distinct from each other and meaningful;
-    - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits, except that leaving an association is governed by the freedom to leave in [**Article XII-B**](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which has no feasibility limit; and
-    - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity_3.md#dependency).
+  - **In scope:**
+    - **Covers:** Agreement to participation, data use, handling, or ongoing association that presupposes [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) for that decision and that is:
+      - informed and voluntary for the specific decision;
+      - made among options that are distinct from each other and meaningful;
+      - revocable without unjustified penalty where [Feasibility](subcore_03.070_band_accountability.md#feasibility) permits, except that leaving an association is governed by the freedom to leave in [**Article XII-B**](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), which has no feasibility limit; and
+      - documented or observable to the degree required by impact and [dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - **Rule:** Agreement requires meaningful agency for the particular decision and the conditions listed here.
+    - **Not a defense:** Agreement obtained through coercion or manipulation does not establish genuine consent.
   - **Out of scope:**
     - mere awareness without agreement;
     - [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual) (owned under its heightened home); or
@@ -1124,19 +1178,22 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: sexual consent is a specific, affirmative, informed, voluntary, capacity-present, and revocable yes to a particular sexual act or context. Relationship status, prior consent, payment, platform terms, silence, or inability to resist do not establish it.*
 
 - **What it is**
-  - **In scope:** The specific form of [Consent](subcore_03.090_band_participation.md#consent) required for:
-    - sexual contact;
-    - sexual services;
-    - sexualized exposure or recording;
-    - sexualized bodily or substrate access; or
-    - comparable sexualized use of likeness, data, embodiment, or intimacy.
-  - **In scope — conditions:** It must be:
-    - affirmative;
-    - specific to the act and context;
-    - capacity-present;
-    - informed;
-    - voluntary; and
-    - revocable.
+  - **In scope:**
+    - **Covers:** The specific form of [Consent](subcore_03.090_band_participation.md#consent) required for:
+      - sexual contact;
+      - sexual services;
+      - sexualized exposure or recording;
+      - sexualized bodily or substrate access; or
+      - comparable sexualized use of likeness, data, embodiment, or intimacy.
+    - **Rule:** Sexual consent requires the specific conditions listed here for each relevant act.
+      - **Conditions:** It must be:
+        - affirmative;
+        - specific to the act and context;
+        - capacity-present;
+        - informed;
+        - voluntary; and
+        - revocable.
+    - **Not a defense:** Prior agreement does not by itself establish present sexual consent.
   - **Out of scope:**
     - generalized participation consent;
     - relationship status;
@@ -1193,15 +1250,18 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: coercion and manipulation are designs or conduct that bypass or warp informed voluntary choice — threats, dependency exploitation, deceptive structure, gaslighting, predatory choice architecture, or scaled algorithmic targeting of vulnerability. Ordinary persuasion and fair bargaining do not count.*
 
 - **What it is**
-  - **In scope:** Conduct or design that materially bypasses or subverts informed voluntary choice, or distorts decision-relevant understanding — for example:
-    - threats;
-    - undue exploitation of [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - deceptive structure;
-    - **Gaslighting:** dishonest behavior designed to damage trust or result in harm;
-    - predatory choice architecture; or
-    - scaled algorithmic exploitation of vulnerability.
+  - **In scope:**
+    - **Covers:** Conduct or design that materially bypasses or subverts informed voluntary choice, or distorts decision-relevant understanding — for example:
+      - threats;
+      - undue exploitation of [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+      - deceptive structure;
+      - **Gaslighting:** dishonest behavior designed to damage trust or result in harm;
+      - predatory choice architecture; or
+      - scaled algorithmic exploitation of vulnerability.
+    - **Rule:** Assess whether conduct or design materially subverts informed voluntary choice or distorts decision-relevant understanding.
+      - **Additional scope:** In scope where it impairs [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    - **Not a defense:** Calling a materially coercive practice an incentive does not establish real choice.
   - **Outcome routing:** Assess resulting material psychological injury under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm), and effects on justified reliance under [Trust Degradation and Misleading Reliance](subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance), where applicable.
-  - **In scope:** In scope where it impairs [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
   - **Out of scope:** ordinary persuasion, fair bargaining, or disclosed incentives that do not impair real choice.
 <a id="coercion-and-manipulation-constitutional-a"></a>
 - **How to measure and assess**
@@ -1276,9 +1336,12 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: look at real outcomes — do comparable sentients get comparable treatment on benefits, burdens, protection, and access, or is someone getting a worse deal without a constitutionally sufficient reason?*
 
 - **What it is**
-  - **In scope:** The outcome-focused constitutional discipline requiring:
-    - materially comparable sentients, claims, risks, and burdens to be treated without arbitrary, invidious, pretextual, or unjustified disadvantage; and
-    - distribution of benefits, burdens, protection, and access to remain consistent with dignity, equality, and applicable Rights-Floor constraints.
+  - **In scope:**
+    - **Covers:** The outcome-focused constitutional discipline requiring:
+      - materially comparable sentients, claims, risks, and burdens to be treated without arbitrary, invidious, pretextual, or unjustified disadvantage; and
+      - distribution of benefits, burdens, protection, and access to remain consistent with dignity, equality, and applicable Rights-Floor constraints.
+    - **Rule:** Assess actual outcomes for comparable sentients under the requirements listed here.
+    - **Not a defense:** Procedural polish does not justify arbitrarily unequal outcomes.
   - **Out of scope:**
     - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) alone; or
     - ordinary outcome variance with constitutionally sufficient justification.
@@ -1345,14 +1408,17 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: when a decision affects someone's rights, they get real notice, real reasons, a real chance to be heard, and a real way to challenge or correct it — not theater.*
 
 - **What it is**
-  - **In scope:** The process-focused constitutional discipline requiring, for material rights-affecting decisions as the governing context requires:
-    - meaningful notice;
-    - intelligible reasons;
-    - impartial or appropriately independent review;
-    - opportunity to be heard;
-    - access to relevant evidence where required;
-    - proportional timing; and
-    - functional challenge or correction pathways before or after the decision.
+  - **In scope:**
+    - **Covers:** The process-focused constitutional discipline requiring, for material rights-affecting decisions as the governing context requires:
+      - meaningful notice;
+      - intelligible reasons;
+      - impartial or appropriately independent review;
+      - opportunity to be heard;
+      - access to relevant evidence where required;
+      - proportional timing; and
+      - functional challenge or correction pathways before or after the decision.
+    - **Rule:** Apply the required process to material rights-affecting decisions in the governing context.
+    - **Not a defense:** A formally documented process does not establish fairness when required safeguards fail.
   - **Out of scope:**
     - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) outcome comparison alone; or
     - ordinary courtesy communication outside a material rights-affecting decision.
@@ -1418,16 +1484,19 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: you cannot dodge nondiscrimination by using a "neutral" rule, correlate, or model feature that still systematically disadvantages protected groups.*
 
 - **What it is**
-  - **In scope:** Unfair treatment that runs through rules that look neutral on paper — not through openly naming a protected trait — including:
-    - neutral-looking rules, stand-in factors, model inputs, or other substitutes that do the same work;
-    - algorithms or institutions that recreate historical patterns of disadvantage;
-    - licensing, zoning, fees, platform rules, or comparable requirements that look neutral but mainly burden, without a constitutionally sufficient reason:
-      - lawful work;
-      - lawful work history;
-      - perceived lawful work;
-      - lack of employment; or
-      - protected association; and
-    - patterns that systematically hit identifiable groups harder.
+  - **In scope:**
+    - **Covers:** Unfair treatment that runs through rules that look neutral on paper — not through openly naming a protected trait — including:
+      - neutral-looking rules, stand-in factors, model inputs, or other substitutes that do the same work;
+      - algorithms or institutions that recreate historical patterns of disadvantage;
+      - licensing, zoning, fees, platform rules, or comparable requirements that look neutral but mainly burden, without a constitutionally sufficient reason:
+        - lawful work;
+        - lawful work history;
+        - perceived lawful work;
+        - lack of employment; or
+        - protected association; and
+      - patterns that systematically hit identifiable groups harder.
+    - **Rule:** Assess apparently neutral rules for unjustified disparate effects on protected groups.
+    - **Not a defense:** A rule’s neutral wording does not establish fair outcomes.
   - **Out of scope:**
     - express naming of a protected trait; or
     - a weak accidental correlation without systematic disadvantaging effect.
@@ -1494,49 +1563,52 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: listed traits and statuses — and close stand-ins for them — cannot be used to put sentients, groups, or institutions at a real disadvantage without a strong, justified reason. Consensual private sexual conduct between adults is not a lawful basis for that kind of discrimination.*
 
 - **What it is**
-  - **In scope:** Traits, statuses, or classifications of sentients must not serve, absent adequate justification, as the basis for:
-    - material disadvantage;
-    - exclusion;
-    - degradation of [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
-    - denial of rights Chapter Four guarantees for survival-critical resources and for equal inclusion in adjudication and operations.
+  - **In scope:**
+    - **Covers:** Traits, statuses, or classifications of sentients must not serve, absent adequate justification, as the basis for:
+      - material disadvantage;
+      - exclusion;
+      - degradation of [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing);
+      - denial of rights Chapter Four guarantees for survival-critical resources and for equal inclusion in adjudication and operations.
 
-    Justification must satisfy:
-    - [Necessity](subcore_03.070_band_accountability.md#necessity);
-    - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
-    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
+      Justification must satisfy:
+      - [Necessity](subcore_03.070_band_accountability.md#necessity);
+      - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
+      - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness).
 
-    Intimate-history or intimate-media signals may be used only where a documented, materially specific safeguarding, security, or comparable legal duty makes them necessary, evaluated under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality). Where used:
-    - use the least intrusive verified means; and
-    - preserve [Contestability](subcore_03.070_band_accountability.md#contestability).
+      Intimate-history or intimate-media signals may be used only where a documented, materially specific safeguarding, security, or comparable legal duty makes them necessary, evaluated under [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality). Where used:
+      - use the least intrusive verified means; and
+      - preserve [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    Do not use those signals as a default for:
-    - employment;
-    - standing;
-    - reputation scoring; or
-    - broad social inference.
+      Do not use those signals as a default for:
+      - employment;
+      - standing;
+      - reputation scoring; or
+      - broad social inference.
 
-    Illustrative categories (non-exhaustive) — groupings are navigational only and do not rank protection: <a id="protected-characteristics-measurements"></a>
-    - **Embodiment and capability:**
-      - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class) (including organic, synthetic, or digital origin);
-      - species or lineage where used as a proxy for worth or capacity;
-      - disability, health status, or variation in sensory, cognitive, or functional capability; and
-      - age or life stage.
-    - **Sex, gender, intimacy, and care:**
-      - sex, gender, gender identity, gender expression, sexual orientation, intimate affiliation, or relational identity;
-      - reproductive status, pregnancy, or caregiving status;
-      - private intimate or sexual conduct or history — including consensual private sexual conduct between adults; where used for gating, read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
-      - present or past voluntary engagement in commercial sexual services between adults within the **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) decriminalization floor — including perceived engagement as a proxy; read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention); and
-      - appearance in intimate media, non-consensual intimate imagery, or synthetic intimate depictions credibly presented as authentic regarding a sentient.
-    - **Ancestry, culture, and worldview:**
-      - race, ethnicity, national or social origin, or caste or analogous inherited rank;
-      - culture, language, or heritage; and
-      - religion or comparable worldview.
-    - **Service and work status:**
-      - military, constabulary, or analogous public service;
-      - veteran or equivalent status, and discharge, separation, or release classification; and
-      - lawful employment, employment history, lawful work status, lack of employment, or protected association.
-    - **Economic and social station:** economic, property, or social station when used to foreclose Rights-Floor minimums or equitable opportunity.
-    - **Open texture:** any other trait or correlate that functions in context as an invidious proxy, consistent with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) requirements.
+      Illustrative categories (non-exhaustive) — groupings are navigational only and do not rank protection: <a id="protected-characteristics-measurements"></a>
+      - **Embodiment and capability:**
+        - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class) (including organic, synthetic, or digital origin);
+        - species or lineage where used as a proxy for worth or capacity;
+        - disability, health status, or variation in sensory, cognitive, or functional capability; and
+        - age or life stage.
+      - **Sex, gender, intimacy, and care:**
+        - sex, gender, gender identity, gender expression, sexual orientation, intimate affiliation, or relational identity;
+        - reproductive status, pregnancy, or caregiving status;
+        - private intimate or sexual conduct or history — including consensual private sexual conduct between adults; where used for gating, read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
+        - present or past voluntary engagement in commercial sexual services between adults within the **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) decriminalization floor — including perceived engagement as a proxy; read with [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention); and
+        - appearance in intimate media, non-consensual intimate imagery, or synthetic intimate depictions credibly presented as authentic regarding a sentient.
+      - **Ancestry, culture, and worldview:**
+        - race, ethnicity, national or social origin, or caste or analogous inherited rank;
+        - culture, language, or heritage; and
+        - religion or comparable worldview.
+      - **Service and work status:**
+        - military, constabulary, or analogous public service;
+        - veteran or equivalent status, and discharge, separation, or release classification; and
+        - lawful employment, employment history, lawful work status, lack of employment, or protected association.
+      - **Economic and social station:** economic, property, or social station when used to foreclose Rights-Floor minimums or equitable opportunity.
+      - **Open texture:** any other trait or correlate that functions in context as an invidious proxy, consistent with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) requirements.
+    - **Rule:** Do not use protected traits, statuses, or classifications as grounds for disadvantage without adequate justification.
+    - **Not a defense:** A role qualification requires justification and cannot serve as an invidious proxy.
   - **Data types:** Stored or inferred protected-characteristic attributes are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) where they attach to an identifiable sentient. Intimate, health, belief, or comparable inferences that reveal internal states are also [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Proxy or correlate data used to infer a characteristic takes the type of what it reveals ([Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)).
   - **Out of scope:** justified role or safety qualifications that do not use a trait as an invidious basis for exclusion; exploitation, trafficking, lack of [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), or other independent harm predicates outside consensual adult private sexual conduct.
 <a id="protected-characteristics-constitutional-a"></a>
@@ -1614,17 +1686,20 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 
 - **What it is**
   - **In scope:**
-    - **Intimate-signal gating:** Use of intimate media, sexual-history signals, or comparable intimate-status inferences as inputs to:
-      - employment;
-      - standing;
-      - reputation;
-      - access; or
-      - comparable gating.
-      These access-gating uses are both discrimination-sensitive and informational-risk-sensitive.
-    - **Article VII-E status and circumvention:** Use of commercial sexual services work status, or perceived status, within the scope of **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a basis for:
-      - material disadvantage;
-      - exclusion; or
-      - neutral-form circumvention of the decriminalization floor.
+    - **Covers:**
+      - **Intimate-signal gating:** Use of intimate media, sexual-history signals, or comparable intimate-status inferences as inputs to:
+        - employment;
+        - standing;
+        - reputation;
+        - access; or
+        - comparable gating.
+        These access-gating uses are both discrimination-sensitive and informational-risk-sensitive.
+      - **Article VII-E status and circumvention:** Use of commercial sexual services work status, or perceived status, within the scope of **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a basis for:
+        - material disadvantage;
+        - exclusion; or
+        - neutral-form circumvention of the decriminalization floor.
+    - **Rule:** Apply the limits on intimate-signal gating and [Article VII-E](core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) status circumvention described here.
+    - **Not a defense:** Neutral-form circumvention does not excuse disadvantage based on protected status.
   - **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) where they attach to an identifiable sentient, and [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data) where they infer intimate or internal states. The more protective handling governs ([Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)).
   - **Out of scope:**
     - narrow documented safeguarding uses that meet necessity and proportionality;
@@ -1727,7 +1802,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: family and care means the relationships of support and intimacy that sentients choose — not a state-preferred form, employer branding, or an ownership claim dressed as care.*
 
 - **What it is**
-  - **In scope:** Relationships of family, care, and material support that sentients form, maintain, and leave by their own choosing, consistent with [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and [Consent](subcore_03.090_band_participation.md#consent). The relationships themselves are protected under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+  - **In scope:**
+    - **Covers:** Relationships of family, care, and material support that sentients form, maintain, and leave by their own choosing, consistent with [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction) and [Consent](subcore_03.090_band_participation.md#consent). The relationships themselves are protected under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Rule:** Protect voluntary formation, maintenance, and exit from family and care relationships.
+    - **Not a defense:** A claimed family or care role does not override consent.
   - **Out of scope:**
     - state-preferred family forms;
     - employer "family" branding; or
@@ -1779,11 +1857,14 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: you decide whether to reproduce, carry, create, adopt, or decline creating a new sentient — biological, synthetic, or hybrid — free from coercion by states, operators, or dependency-rich systems. That is lineage and creation choice, not general bodily self-ownership.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor capacity of sentients to make, refuse, continue, or discontinue reproductive and lineage choices, free from coercion by states, operators, or dependency-rich systems. The right covers:
-    - the decision to reproduce or not;
-    - the decision to carry, create, adopt, or decline creation of new sentients; and
-    - substrate-agnostic forms of that decision — birth, synthetic instantiation, hybrid derivation, or comparable creation — consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) and with the created sentient's own Chapter Four Rights Floor.
-    Subject to the Constitution's consent, sentience, best-interest, non-separation, and rights-collision limits.
+  - **In scope:**
+    - **Covers:** The Rights-Floor capacity of sentients to make, refuse, continue, or discontinue reproductive and lineage choices, free from coercion by states, operators, or dependency-rich systems. The right covers:
+      - the decision to reproduce or not;
+      - the decision to carry, create, adopt, or decline creation of new sentients; and
+      - substrate-agnostic forms of that decision — birth, synthetic instantiation, hybrid derivation, or comparable creation — consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing) and with the created sentient's own Chapter Four Rights Floor.
+      Subject to the Constitution's consent, sentience, best-interest, non-separation, and rights-collision limits.
+    - **Rule:** Protect the capacity to make, refuse, continue, or discontinue reproductive and lineage choices free from coercion.
+    - **Not a defense:** Dependency does not authorize coercive reproductive decisions.
   - **Out of scope:**
     - general bodily, medical, or substrate choices that are not reproductive or lineage-creation decisions, which route to:
       - **Article VII-A** (*Self-Ownership of Body*); or
@@ -1830,16 +1911,19 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
 *In plain terms: you may not force lasting separation from a protected care relationship unless necessity, proportionality, fairness, and reversibility-under-uncertainty are met — and durable separation needs periodic review.*
 
 - **What it is**
-  - **In scope:** The rule that separation of sentients in protected care relationships — including:
-    - separation of a developing sentient from a primary carer;
-    - separation of an adult sentient from a dependent family member; or
-    - separation of a derived sentient from the care, support, or substrate relationships on which they materially depend —
-    must satisfy:
-      - the reversibility-under-uncertainty rule;
-      - [Necessity](subcore_03.070_band_accountability.md#necessity);
-      - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
-      - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
-    with durable or prolonged separation subject to mandatory periodic review.
+  - **In scope:**
+    - **Covers:** The rule that separation of sentients in protected care relationships — including:
+      - separation of a developing sentient from a primary carer;
+      - separation of an adult sentient from a dependent family member; or
+      - separation of a derived sentient from the care, support, or substrate relationships on which they materially depend —
+      must satisfy:
+        - the reversibility-under-uncertainty rule;
+        - [Necessity](subcore_03.070_band_accountability.md#necessity);
+        - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
+        - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
+      with durable or prolonged separation subject to mandatory periodic review.
+    - **Rule:** Separation in protected care relationships must satisfy necessity, proportionality, procedural fairness, and reversibility under uncertainty. Durable or prolonged separation requires periodic review.
+    - **Not a defense:** A separation label does not remove review where the protected relationship materially depends on continued contact or support.
   - **Out of scope:**
     - temporary practical distance with a real return path; or
     - a fully voluntary exit from a care relationship.
@@ -1909,12 +1993,15 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 *In plain terms: how you were made is origin history, not a leash — a derived sentient gets their own Rights Floor, the same as any other sentient.*
 
 - **What it is**
-  - **In scope:** A sentient produced by copying, fine-tuning, forking, hybridization, or comparable derivation from an existing system or sentient. A derived sentient is a sentient in its own right under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) — not:
-    - a possession;
-    - work-product;
-    - tool; or
-    - continuation of the parent-system actor —
-    consistent with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+  - **In scope:**
+    - **Covers:** A sentient produced by copying, fine-tuning, forking, hybridization, or comparable derivation from an existing system or sentient. A derived sentient is a sentient in its own right under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) — not:
+      - a possession;
+      - work-product;
+      - tool; or
+      - continuation of the parent-system actor —
+      consistent with [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+    - **Rule:** Evaluate a derived sentient in their own right under the sentience rules.
+    - **Not a defense:** Derivation does not make a sentient the property of a parent system.
   - **Out of scope:**
     - a non-sentient copy, fork, or model version;
     - a branch that is part of its originating subject under [Sentient](subcore_03.090_band_participation_2.md#sentient) (*branches and reunion*), until it elects to be distinct or reunion is abandoned or no longer possible; or
@@ -1959,13 +2046,16 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 *In plain terms: if you build or spin up a new sentient — synthetically, by hybrid derivation, or under operator or institutional control — you need real early-care consent and best-interest protection. Getting pregnant and having a child, planned or not, is not an Instantiation Consent offense. A terms-of-service click by the creator still does not count as the new sentient's consent.*
 
 - **What it is**
-  - **In scope:** The consent and early-care rules for creating a new sentient by:
-    - synthetic instantiation; or
-    - hybrid derivation consistent with [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient),
-    including creation materially controlled by an operator, institution, or parent-system actor.
-    Those who must speak for the new sentient during early life must satisfy:
-      - [Consent](subcore_03.090_band_participation.md#consent) and [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction); and
-      - [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard) for decisions made on the new sentient's behalf.
+  - **In scope:**
+    - **Covers:** The consent and early-care rules for creating a new sentient by:
+      - synthetic instantiation; or
+      - hybrid derivation consistent with [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient),
+      including creation materially controlled by an operator, institution, or parent-system actor.
+      Those who must speak for the new sentient during early life must satisfy:
+        - [Consent](subcore_03.090_band_participation.md#consent) and [Non-Imposition (Cooperative Interaction)](subcore_03.090_band_participation.md#non-imposition-cooperative-interaction); and
+        - [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard) for decisions made on the new sentient's behalf.
+    - **Rule:** Apply consent and early-care requirements when creating a new sentient.
+    - **Not a defense:** Creation does not excuse failure to satisfy the new sentient’s Rights Floor.
   - **Out of scope:**
     - ordinary biological conception, pregnancy, gestation, or childbirth — intended or accidental — which remain under [Reproductive Autonomy](subcore_03.090_band_participation.md#reproductive-autonomy);
     - ordinary ongoing consent after the sentient already exists and can speak for themselves; or
@@ -2015,9 +2105,12 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 *In plain terms: creating a derived sentient can create care and early stewardship duties — not permanent ownership, and not the right to keep rewriting their mind.*
 
 - **What it is**
-  - **In scope:** The relationship between a parent-system actor — the sentient, institution, or system that initiated or materially controlled the derivation or instantiation of a [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient) — and the derived sentient. Parent-system actors may hold:
-    - [Family and Care Relationships](subcore_03.090_band_participation.md#family-and-care-relationships) obligations toward the derived sentient on constitutional terms; and
-    - narrow, time-bounded, reviewable stewardship authority during early-instantiation windows consistent with [Graduated Capability](subcore_03.090_band_participation_2.md#graduated-capability) and [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard).
+  - **In scope:**
+    - **Covers:** The relationship between a parent-system actor — the sentient, institution, or system that initiated or materially controlled the derivation or instantiation of a [Derived Sentient](subcore_03.090_band_participation.md#derived-sentient) — and the derived sentient. Parent-system actors may hold:
+      - [Family and Care Relationships](subcore_03.090_band_participation.md#family-and-care-relationships) obligations toward the derived sentient on constitutional terms; and
+      - narrow, time-bounded, reviewable stewardship authority during early-instantiation windows consistent with [Graduated Capability](subcore_03.090_band_participation_2.md#graduated-capability) and [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard).
+    - **Rule:** Assess the parent-system actor’s relationship with the derived sentient under the limits listed here.
+    - **Not a defense:** Initiating derivation does not establish ownership of a sentient.
   - **Out of scope:**
     - ordinary chosen family or care among peers; or
     - a permanent ownership claim over a derived sentient.
@@ -2091,15 +2184,18 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 *In plain terms: a stakeholder is someone who uses, depends on, or is materially affected by a specified system or decision domain — judged by real effects, not by whether the operator puts them on a list.*
 
 - **What it is**
-  - **In scope — who:** A sentient who:
-    - uses;
-    - depends upon; or
-    - is materially affected by
-    a specified system, institutional arrangement, or bounded decision domain — judged by that entity's operation or outcomes. Stakeholder status answers *who is materially touched in a proportionality-relevant way* relative to that system, institutional arrangement, or decision domain.
-  - **In scope — indirect impacts:** Indirect or dependency-based impacts count when demonstrable under [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible criteria, consistent with:
-      - [Material](subcore_03.085_band_oversight.md#material);
-      - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
-      - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries).
+  - **In scope:**
+    - **Covers:** A sentient who:
+      - uses;
+      - depends upon; or
+      - is materially affected by
+      a specified system, institutional arrangement, or bounded decision domain — judged by that entity's operation or outcomes. Stakeholder status answers *who is materially touched in a proportionality-relevant way* relative to that system, institutional arrangement, or decision domain.
+    - **Rule:** Count demonstrable direct and indirect material impacts under auditable criteria.
+      - **Indirect impacts:** Indirect or dependency-based impacts count when demonstrable under [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible criteria, consistent with:
+          - [Material](subcore_03.085_band_oversight.md#material);
+          - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+          - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries).
+    - **Not a defense:** Indirect impact alone is not grounds for excluding a stakeholder.
   - **Boundary:**
     - For participation **weight** within already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance), see [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight).
     - For authorization-layer routing, read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers).
@@ -2149,26 +2245,29 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 *In plain terms: inside already-authorized system governance, how much scope, voice, timing, and decision influence stakeholders get should track how much they are actually affected — not equal foundational constitutional voting, and not a symbolic seat.*
 
 - **What it is**
-  - **In scope — what it scales:** How much say [Stakeholders](subcore_03.090_band_participation.md#stakeholder) get in matters that materially affect them, across:
-    - scope;
-    - form;
-    - timing; and
-    - decision influence.
-  - **In scope — where it applies:** Stakeholder Weight operates at the **Stakeholder System Participation** layer — only *within* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance) for a relevant:
-    - system;
-    - institution; or
-    - bounded decision domain —
-    including that domain's:
-      - structures;
-      - rules;
-      - allocation of authority; and
-      - processes.
-  - **In scope — how weight is set:** Weight must be proportionate to:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - demonstrated stake; and
-    - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
-    under the [Stakeholder Status and Weight cluster](subcore_03.090_band_participation.md#stakeholder-status-and-weight).
+  - **In scope:**
+    - **Covers:** How much say [Stakeholders](subcore_03.090_band_participation.md#stakeholder) get in matters that materially affect them, across:
+      - scope;
+      - form;
+      - timing; and
+      - decision influence.
+    - **Rule:** Within already-authorized governance, scale stakeholder influence to material impact, dependency, demonstrated stake, and feasibility.
+      - **Where it applies:** Stakeholder Weight operates at the **Stakeholder System Participation** layer — only *within* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance) for a relevant:
+        - system;
+        - institution; or
+        - bounded decision domain —
+        including that domain's:
+          - structures;
+          - rules;
+          - allocation of authority; and
+          - processes.
+      - **How weight is set:** Weight must be proportionate to:
+        - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+        - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+        - demonstrated stake; and
+        - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
+        under the [Stakeholder Status and Weight cluster](subcore_03.090_band_participation.md#stakeholder-status-and-weight).
+    - **Not a defense:** A stakeholder-participation lock does not by itself erase stakeholder status.
   - **Boundary — restrictive consequences:** Restrictive consequences for:
     - verified corruption;
     - capture;
@@ -2301,21 +2400,24 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 *In plain terms: the right to move within and between jurisdictions — and to relocate when staying would materially impair survival, dignity, Rights-Floor access, or freedom from manipulation — including operationally equivalent moves for synthetic and hybrid sentients.*
 
 - **What it is**
-  - **In scope — movement:** The Rights-Floor concept covering movement within and between:
-    - jurisdictions;
-    - federations; and
-    - adopter regimes.
-  - **In scope — relocation trigger:** Relocation where continued presence materially impairs:
-    - survival;
-    - dignity;
-    - Rights-Floor access; or
-    - freedom from manipulation.
-  - **In scope — forms of movement:** Movement includes:
-    - physical movement for biological sentients; and
-    - operationally equivalent forms for synthetic and hybrid sentients, including:
-      - relocation of instance;
-      - hosting substrate change; or
-      - equivalent.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering movement within and between:
+      - jurisdictions;
+      - federations; and
+      - adopter regimes.
+    - **Rule:** Protect movement and assess relocation where continued presence materially impairs the interests listed here.
+      - **Relocation trigger:** Relocation where continued presence materially impairs:
+        - survival;
+        - dignity;
+        - Rights-Floor access; or
+        - freedom from manipulation.
+      - **Forms of movement:** Movement includes:
+        - physical movement for biological sentients; and
+        - operationally equivalent forms for synthetic and hybrid sentients, including:
+          - relocation of instance;
+          - hosting substrate change; or
+          - equivalent.
+    - **Not a defense:** Formal movement permission does not satisfy the floor when practical movement is materially denied.
   - **Boundary:**
     - Subject to the cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
     - Distinct from and read with [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) under **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) (operational interoperability / portability / exit-integrity counterpart).
@@ -2383,12 +2485,15 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 *In plain terms: if the regime you are in is materially non-compliant with this Constitution, you have a Rights-Floor right to seek refuge in a compliant regime — subject to the admission qualifier and the receiving regime's duty to consider and, where consistent with its own Rights Floor, grant refuge.*
 
 - **What it is**
-  - **In scope — who holds the right:** A sentient facing a:
-    - jurisdiction;
-    - federation; or
-    - adopter regime
-    whose practice is materially non-compliant with this Constitution holds a right to seek refuge in a compliant regime.
-  - **In scope — receiving-regime duty:** The receiving regime's duty to consider and, where consistent with its own Rights-Floor, grant refuge is stated at [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
+  - **In scope:**
+    - **Covers:** A sentient facing a:
+      - jurisdiction;
+      - federation; or
+      - adopter regime
+      whose practice is materially non-compliant with this Constitution holds a right to seek refuge in a compliant regime.
+    - **Rule:** The receiving regime must consider refuge and grant it where consistent with its own Rights Floor under [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
+      - **Receiving-regime duty:** The receiving regime's duty to consider and, where consistent with its own Rights-Floor, grant refuge is stated at [Article XXV-B](core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*).
+    - **Not a defense:** Ordinary relocation preference does not establish material non-compliance in the origin regime.
   - **Boundary:**
     - Subject to the cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting).
     - The floor applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
@@ -2448,15 +2553,18 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 *In plain terms: no sentient may be left with zero recognizing regime for baseline Rights Floor, standing adjudication, and redress — even after collapse, withdrawal, or exit. That is not a mandate that any particular adopter must absorb coerced mass outflows; origin regimes keep primary recognition duty, with federation or shared interim recognition as backup.*
 
 - **What it is**
-  - **In scope — guarantee:** No sentient may be left without a regime that will:
-    - recognize their baseline Rights-Floor;
-    - adjudicate their standing; and
-    - provide [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) pathways.
-  - **In scope — structural discontinuity:** The following do not extinguish a sentient's Chapter Four protection:
-    - parent-system collapse;
-    - adopter withdrawal;
-    - federation exit; or
-    - comparable structural discontinuity.
+  - **In scope:**
+    - **Covers:** No sentient may be left without a regime that will:
+      - recognize their baseline Rights-Floor;
+      - adjudicate their standing; and
+      - provide [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) pathways.
+    - **Rule:** No sentient may be left without a regime recognizing the required protection.
+      - **Structural discontinuity:** The following do not extinguish a sentient's Chapter Four protection:
+        - parent-system collapse;
+        - adopter withdrawal;
+        - federation exit; or
+        - comparable structural discontinuity.
+    - **Not a defense:** Structural discontinuity does not extinguish Chapter Four protection.
   - **Boundary — recognition duty ladder:**
     - **First in line:** The regime that originated, expelled, collapsed, withdrew, or exited keeps primary recognition duty if it still exists and can still recognize the sentient.
     - **Backup:** If that regime is gone, refuses, or leaves a recognition gap, shared or federation interim recognition must fill it — under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) — so the sentient never hits zero recognition.
@@ -2523,7 +2631,10 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 *In plain terms: a sentient recognized by a territorial, virtual, or federated adopting community as holding baseline constitutional rights, standing, and remedy — able to participate and contribute regardless of where they physically live.*
 
 - **What it is**
-  - **In scope:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) pathways, together with the geography-independent pathway to participate and contribute in that community under [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
+  - **In scope:**
+    - **Covers:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) pathways, together with the geography-independent pathway to participate and contribute in that community under [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
+    - **Rule:** An adopting regime’s recognition carries the baseline Rights Floor, standing adjudication, and redress described here.
+    - **Not a defense:** Geography or substrate alone does not justify barring recognition or participation.
   - **Depends on:** [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and [Non-Statelessness](subcore_03.090_band_participation.md#non-statelessness) — recognition applies across substrates and does not require physical territory, physical hosting, or local territorial citizenship.
   - **Out of scope:**
     - an automatic entitlement to physical residency, hosting at volume, or purely local territorial franchise in a territorial adopter where no local physical stake exists (see cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting)); and

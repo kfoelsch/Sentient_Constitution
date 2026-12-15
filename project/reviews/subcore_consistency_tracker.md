@@ -171,3 +171,7 @@ Noted for the band-file phase: cluster Constitutional frame lines call Continuit
 ### 3-L4 continuation (2026-12-14)
 
 Move 1783 applies the definition template to the remaining likeness, stewardship, and trust-degradation entries. The source conditions and exclusions remain in place. Custodian sign-off remains pending.
+
+### 3-O1 consistency pass (2026-12-14)
+
+Move 1784 applies the definition template to the participation entries and corrects the LEQU scale references to Subcore 10-D §8. The existing exclusions, data classifications, and boundary notes remain. Long-list and plain-wording advisories remain for review. Custodian confirmation is pending.
