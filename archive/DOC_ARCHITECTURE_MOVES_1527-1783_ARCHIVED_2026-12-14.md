@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1782
+# Archived doc_architecture move history: moves 1527–1783
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -536,3 +536,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and eighty-first move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.435 §6 *Required Separations* (with §6.1 and §6.2) and §7 *No Self-Investigation* moved verbatim to new Subcore 6-A §6 *Investigation Roles and Required Separations* and §7 *No Self-Investigation*, because adopters cannot change them. CF-16.435 keeps stubs with pointers. Cites in Subcores 6-A, 9-D, 9-F, 10-B and 12-C, in CF-16.415, CF-16.465, CI-6.205, CJS-0.105, the steward entry doors and the operator notes now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
 
 **One thousand seven hundred and eighty-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.435 checked: 1 cleanup item (a Read with line that named the file itself was removed). The migration candidate was carried out in the previous move. No rule changes.
+
+**One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.

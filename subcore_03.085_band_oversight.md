@@ -83,6 +83,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
         - repeated interaction;
       - **scale:** high-scale deployment by volume, concurrency, or reach where behavior or effects can differ from small-scale or lab use; and
       - **strategy:** adaptive or intentional misuse.
+    - **Rule:** Evaluate these conditions where they are relevant, especially where omitting them understates Risk or hides System Capture.
   - **Out of scope:** this entry does not govern:
     - ordinary benign use;
     - ideal-lab testing; or
@@ -539,6 +540,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** conditions that can produce meaningful [Material Impact](subcore_03.085_band_oversight.md#material-impact) or [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    - **Rule:** Include conditions that the Materiality test would treat as material.
   - **Out of scope:** this entry does not govern:
     - trivia;
     - cosmetic details; or
@@ -703,6 +705,7 @@ Implication can exist without misalignment. Misalignment always implies material
         - [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) sets out that rule, and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) defines the classes.
         - An Operating Party that is below every line stays Class P, where a System Charter or Institutional Charter is voluntary.
         - A member acting alone does not make the Operating Party covered.
+    - **Rule:** Above a domain’s line, its duties attach. Crossing the line does not gate forming or operating an Operating Party, subject to the narrow limits below.
     - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and whose acts and effects stay among them.
       - **beyond it:** effects that reach others, or that others rely on; and
       - **not a private unit:** ordinary community activity open to others, which the domain questions test.
@@ -1005,6 +1008,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **What it is**
   - **In scope:**
     - **Covers:** a ban on making materiality look smaller by manipulating [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), aggregation, or classification, contrary to [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity).
+    - **Rule:** Do not use structural manipulation to treat effects that are material together as immaterial.
   - **Out of scope:** this entry does not govern:
     - ordinary disagreement about materiality; or
     - honest clarification of a boundary that does not shrink effects that are material taken together, whether by splitting, aggregation games, or reclassification.
@@ -1070,6 +1074,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - how far they reach;
       - how large they are; and
       - how severe they are.
+    - **Rule:** Assess Material Impact by actual reach, size, and severity. Material impacts must trigger the applicable classification, oversight, and transparency constraints.
   - **Out of scope:** this entry does not govern:
     - attention, visibility, or paperwork significance with no stake in reach, size, or severity; or
     - analysis of future risk, which belongs to [Material Risk](subcore_03.085_band_oversight.md#material-risk).
@@ -1131,6 +1136,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - how likely it is;
       - how fast it can arrive; and
       - how hard it is to undo.
+    - **Rule:** Distinguish harm that has already occurred from future risk. Address and constrain material risk under Safety, Risk, and Classification-Scaled Governance.
   - **Out of scope:** this entry does not govern:
     - speculative worry without a plausible path to harm; or
     - [Harm](subcore_03.070_band_accountability_3.md#harm) that has already happened, which belongs to Harm and [Material Impact](subcore_03.085_band_oversight.md#material-impact).
@@ -1344,6 +1350,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
       - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity); or
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
+    - **Rule:** Treat material degradation as material under Materiality.
   - **Out of scope:** this entry does not govern changes that do not meaningfully reduce safety, epistemic integrity, or meaningful agency, such as:
     - trivial dips in operational metrics or system throughput;
     - planned maintenance; or

@@ -201,6 +201,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - regenerate;
       - restore functional continuity; and
       - sustain sentient survival.
+    - **Rule:** Do not present irreversible loss of ecological recovery capacity as an ordinary localized impact.
     - **Recovery domains:** the regeneration processes on which [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity) depends, including:
       - biodiversity, soil, and water;
       - climate stability and habitat connectivity; and

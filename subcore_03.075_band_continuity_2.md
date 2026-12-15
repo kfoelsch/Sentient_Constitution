@@ -636,6 +636,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - likelihood of harm;
       - speed of onset or escalation; and
       - severity of harm if realized.
+    - **Rule:** Assessment must include Risk where it is materially implicated.
   - **Out of scope:**
     - speculative worry without assessed likelihood, speed, and severity of harm;
     - harm already realized (assess under [Harm](subcore_03.070_band_accountability_3.md#harm), not as open risk).
@@ -761,6 +762,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation;
       - sustained viability of supporting systems and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; and
       - conditions that materially affect these states, directly or indirectly, through system interactions, dependencies, or environments.
+    - **Rule:** A system satisfies **Wellbeing** only if it preserves or improves the Ontological conditions under full functional system conditions.
   - **Out of scope:** ordinary mood, satisfaction, or engagement talk with no material continuity stake for sentients or the systems they depend on.
 <a id="wellbeing-measurements"></a>
 <a id="wellbeing-a"></a>
@@ -798,7 +800,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <a id="wellbeing-c"></a>
 - **What must hold**
-  - A system satisfies **Wellbeing** only if it preserves or improves the Ontological conditions under full functional system conditions.
   - **Primary failure:** claiming wellbeing without being able to show it in what sentients actually experience, across the whole system in real operating conditions — including:
     - paper wellbeing;
     - reputation scores; or
@@ -989,6 +990,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - intended and disclosed degradation paths;
       - safe-failure preference under uncertainty; and
       - proportionate restoration that preserves the Chapter Four Rights Floor.
+    - **Rule:** Automatic recovery must preserve the root-cause obligation, evidence, the Rights Floor, the pre-fault limits on authority, Contestability, and audit channels.
   - **Depends on** these constitutive bounds — recovery outside them is not Self-Healing within the meaning of this Constitution:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
@@ -1053,6 +1055,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - systems;
       - components; or
       - institutions.
+    - **Rule:** Systems must identify, prevent, or mitigate cascading pathways that System Boundary Integrity or dependency mapping should reveal.
   - **Out of scope:** an isolated fault that is:
     - contained to one system;
     - without dependency-linked spread; and
@@ -1113,6 +1116,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - collapse of critical layers supporting sentient life;
       - failures of coordination around [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
       - rare paths that are unlikely to occur, but would cause catastrophic harm if they did.
+    - **Rule:** Governance, classification-scaled governance, transparency, and safety analysis must not ignore or materially understate credible existential pathways.
   - **Out of scope:** harm that does not threaten civilization-scale or survival-critical layers, including:
     - ordinary localized harm;
     - reversible operational incidents; and
@@ -1451,6 +1455,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
         - the Chapter Four Rights Floor;
         - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
         - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    - **Rule:** Do not impose or maintain avoidable burden where a less burdensome option satisfies the same constitutional outcomes.
   - **Out of scope:**
     - ordinary transaction costs;
     - costs required by proportionate audit;
