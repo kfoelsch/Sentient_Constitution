@@ -1754,4 +1754,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and seventy-eighth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to Leisure and Rest, Creative Work Attribution, Training-Data Use, and Anti-Displacement Floor. The rest gloss now reflects the right of every sentient under Article III-E. Existing scope limits and assessment requirements remain. No duty, authority, threshold, clock, or scope changed.
 
+**One thousand seven hundred and seventy-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.425 checked: 2 cleanup items (a doubled title gloss after CJS-3.135 in §4.3; the §4.3 Read with list no longer nests under a "References" label). No migration candidates: the §5.8 family-level capture rules implement Chapter Sixteen §6.4 and Chapter Seventeen, and the §4 certification mechanics implement Subcores 8-A to 8-D. No rule changes.
+
 **Next file:** [README.md](README.md)
