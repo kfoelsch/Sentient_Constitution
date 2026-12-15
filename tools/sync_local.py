@@ -109,27 +109,37 @@ def clear_stale_locks(root: Path, *, max_age_minutes: float = DEFAULT_LOCK_AGE_M
     """Step 0. Returns (messages, blocking): ``blocking`` names locks too young to clear safely."""
     gdir = git_dir(root)
     now = time.time() if now is None else now
-    say: list[str] = []
+    done: list[tuple[str, str]] = []  # (action, ".git/<path> (<age> min old)")
     blocking: list[str] = []
     for lock in find_locks(gdir):
         rel = lock.relative_to(gdir).as_posix()
-        age = (now - lock.stat().st_mtime) / 60
-        if age < max_age_minutes:
-            blocking.append(f".git/{rel} ({age:.0f} min old)")
+        label = f".git/{rel} ({(now - lock.stat().st_mtime) / 60:.0f} min old)"
+        if (now - lock.stat().st_mtime) / 60 < max_age_minutes:
+            blocking.append(label)
             continue
         if dry_run:
-            say.append(f"would clear stale lock .git/{rel} ({age:.0f} min old)")
+            done.append(("would clear", label))
             continue
         try:
             lock.unlink()
-            say.append(f"deleted stale lock .git/{rel} ({age:.0f} min old)")
+            done.append(("deleted", label))
         except OSError:
             dest_dir = gdir / STALE_LOCK_DIR
             dest_dir.mkdir(exist_ok=True)
-            dest = dest_dir / f"{rel.replace('/', '__')}-{int(now)}"
-            lock.rename(dest)
-            say.append(f"moved stale lock .git/{rel} ({age:.0f} min old) to .git/{STALE_LOCK_DIR}/ "
-                       "(deleting is not allowed in this shell)")
+            lock.rename(dest_dir / f"{rel.replace('/', '__')}-{int(now)}")
+            done.append(("moved", label))
+    moved_note = f" (deleting is not allowed in this shell, so moved into .git/{STALE_LOCK_DIR}/)"
+    if len(done) > 5:
+        verb = "would clear" if dry_run else "cleared"
+        note = moved_note if any(action == "moved" for action, _ in done) else ""
+        return [f"{verb} {len(done)} stale git lock files older than {max_age_minutes:g} min, "
+                f"for example {done[0][1]}{note}"], blocking
+    say = []
+    for action, label in done:
+        if action == "moved":
+            say.append(f"moved stale lock {label}{moved_note}")
+        else:
+            say.append(f"{action} stale lock {label}")
     return say, blocking
 
 
