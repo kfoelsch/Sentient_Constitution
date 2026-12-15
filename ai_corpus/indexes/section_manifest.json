@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T05:15:04+00:00",
+  "generated_at": "2026-12-15T06:17:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2588,19 +2588,19 @@
       ]
     },
     "subcore_11.010_recency_competency_clearance.md": {
-      "total_lines": 410,
+      "total_lines": 411,
       "sections": [
-        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":410,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
+        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":411,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
         {"header":"3. Currentness Calculation","level":3,"line_start":66,"line_end":115,"anchor":"#3-currentness-calculation"},
-        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":116,"line_end":410,"anchor":"#4-competency-bars-and-clearances-in-detail"},
+        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":116,"line_end":411,"anchor":"#4-competency-bars-and-clearances-in-detail"},
         {"header":"4.1 What a Bar Requires","level":4,"line_start":142,"line_end":165,"anchor":"#41-what-a-bar-requires"},
         {"header":"4.2 Guarding against Gatekeeping","level":4,"line_start":166,"line_end":193,"anchor":"#42-guarding-against-gatekeeping"},
         {"header":"4.3 Continuity, Retesting, and Capacity Change","level":4,"line_start":194,"line_end":208,"anchor":"#43-continuity-retesting-and-capacity-change"},
         {"header":"4.4 What the Clearance Record Must Say","level":4,"line_start":209,"line_end":226,"anchor":"#44-what-the-clearance-record-must-say"},
-        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":227,"line_end":304,"anchor":"#45-practice-licenses-and-practice-clearances"},
-        {"header":"4.6 Practice License, Practice Clearance, and Joint Professional Practice","level":4,"line_start":305,"line_end":410,"anchor":"#46-practice-license-practice-clearance-and-joint-professional-practice"}
+        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":227,"line_end":305,"anchor":"#45-practice-licenses-and-practice-clearances"},
+        {"header":"4.6 Practice License, Practice Clearance, and Joint Professional Practice","level":4,"line_start":306,"line_end":411,"anchor":"#46-practice-license-practice-clearance-and-joint-professional-practice"}
       ]
     },
     "subcore_12.010_special_locks.md": {
