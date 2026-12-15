@@ -123,7 +123,12 @@ Independent Definitions meta rules live in [core_03.000_definitions_home.md](cor
     - "general access" patterns that lean on defaults without producing real participation capacity;
     - accommodations that exist on paper but cannot be reached in practice; and
     - selective [Materiality](subcore_03.085_band_oversight.md#materiality) arguments used to scale accommodation below the participation floor.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Dependency](subcore_03.075_band_continuity_3.md#dependency) — related tests. A system can still fail accessibility under these even when formal accommodations exist on paper.
+  - **Secondary measure:** These are related tests. A system can still fail accessibility under them even when formal accommodations exist on paper.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
 
     **Secondary assessment:** When checking the primary answer, match how strong the duty is to what is at stake ([Materiality](subcore_03.085_band_oversight.md#materiality)) and how hard it is to leave or work around the system ([Dependency](subcore_03.075_band_continuity_3.md#dependency)). Check whether accommodations are designed in ways that discriminate under [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact). Whoever claims compliance must prove sentients can actually take part.
 <a id="accessibility-constitutional-c"></a>
@@ -1069,7 +1074,12 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - coercion or manipulation is absent;
     - processes are accessible; and
     - review is meaningful.
-  - **Secondary measure:** [Consent](subcore_03.090_band_participation.md#consent), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) — co-measures that can defeat agency even when formal choice menus exist.
+  - **Secondary measure:** These factors can defeat agency even when formal choices exist.
+    - [Consent](subcore_03.090_band_participation.md#consent)
+    - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in)
 
     **Secondary assessment:** When checking the primary answer, include [Dependency](subcore_03.075_band_continuity_3.md#dependency), [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation), [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in), and [Contestability](subcore_03.070_band_accountability.md#contestability) pathways that would hollow agency.
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) — where engagement, utilization, or acceptance metrics substitute for substantive agency.
@@ -1358,7 +1368,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - selective enforcement;
     - exclusion by cost or convenience; and
     - Rights-Floor degradation hidden behind neutral language.
-  - **Secondary measure:** [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) — co-measures that can defeat fairness even when formal classifications appear neutral.
+  - **Secondary measure:** These factors can defeat fairness even when formal classifications appear neutral.
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
 
     **Secondary assessment:** When evaluating the primary trace, compare like cases in light of:
     - dependency;
@@ -1430,7 +1444,11 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - obtain review.
 
     **Primary assessment:** Assess whether those capacities hold in practice for the decision at issue.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Contestability](subcore_03.070_band_accountability.md#contestability), [Due Process](subcore_03.070_band_accountability.md#due-process), and [Auditability](subcore_03.085_band_oversight.md#auditability) — co-measures that can defeat process even when formal steps exist.
+  - **Secondary measure:** These factors can defeat fair process even when formal steps exist.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Due Process](subcore_03.070_band_accountability.md#due-process)
+    - [Auditability](subcore_03.085_band_oversight.md#auditability)
 
     **Secondary assessment:** When evaluating the primary trace, scale process to:
     - material impact;
@@ -1513,7 +1531,10 @@ Operational mechanics — registration, [System Charter](subcore_03.075_band_con
     - proxy discrimination through correlates or model features; and
     - replication of historical disadvantage.
     Do not treat the absence of an expressly named trait as sufficient where observable group-pattern effects or functional equivalents indicate protected-status burdening.
-  - **Secondary measure:** [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness), [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics), and [Materiality](subcore_03.085_band_oversight.md#materiality) — co-measures that scale nondiscrimination obligations.
+  - **Secondary measure:** These measures scale nondiscrimination obligations.
+    - [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness)
+    - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics)
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
 
     **Secondary assessment:** When evaluating the primary trace, detect neutral-form rules that mainly burden lawful work or protected association without constitutionally sufficient justification, including:
     - licensing;
