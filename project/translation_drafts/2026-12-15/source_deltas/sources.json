@@ -1,0 +1,23 @@
+[
+  {
+    "source": "subcore_03.010_definition_structure.md",
+    "baseline": "da1576d8d",
+    "baseline_sha256": "6e488274511782344a06015ecd65acff99333f3ff12ddaeaceb68118d117e2a0",
+    "current_sha256": "82b22b97f8ea0c20b7be38249887a3ef2328c9f313fd7c13705f9028f918fc89",
+    "diff": "subcore_03.010_definition_structure.diff"
+  },
+  {
+    "source": "subcore_03.020_definition_integrity.md",
+    "baseline": "da1576d8d",
+    "baseline_sha256": "16668b35e47635750f5f97dd804a1a54d1af59511dfe45509f8c0e4495d83cd3",
+    "current_sha256": "a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f",
+    "diff": "subcore_03.020_definition_integrity.diff"
+  },
+  {
+    "source": "subcore_03.030_burden_traceability_verification.md",
+    "baseline": "da1576d8d",
+    "baseline_sha256": "32693eb4cbeae61f0a2a9b33c6c6d1024414c7179812be050babc4b36d5dc20a",
+    "current_sha256": "045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1",
+    "diff": "subcore_03.030_burden_traceability_verification.diff"
+  }
+]
