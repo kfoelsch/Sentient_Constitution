@@ -1757,4 +1757,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand eight hundred and third move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.455 §3 *Temporary Quorum and Provisional Authority*, §5 *Capture-Sensitive Fallback Operation* and §6 *Family-Capture Fallback Operation* moved verbatim to Subcore 17-C §6 to §8, because adopters cannot relax them. CF-16.455 keeps stubs with pointers, and §4 on naming fallback venues stays there. Subcore 17-C §1 and its placement note now name the new sections, and so does the Chapter Seventeen reader guidance. Cites in Chapter Seventeen §5.2, Subcore 10-B, CJS-24.110 and the regression scenarios now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
 
+**One thousand eight hundred and fourth move (Subcore 3-L3 failure list wording; custodian asked to continue; 2026-12-14; uncommitted).** Split the Charter Role Map, Constitutional Charter, and Charter Pointer failure clauses into individual items in Subcore 3-L3. This wording cleanup makes each failure visible without changing duties, authority, thresholds, clocks, or scope.
+
 **Next file:** [README.md](README.md)

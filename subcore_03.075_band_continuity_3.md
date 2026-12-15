@@ -1754,7 +1754,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="constitutional-charter-c"></a>
 - **What must hold**
   - A governing body's authority rests on a Constitutional Charter, or on another documented legitimacy mechanism, whose assent is recorded and whose rules can be checked.
-  - **Primary failure:** treating silence, mere usage, or branding as assent; or offering a System Charter or Institutional Charter as if it authorized a body to govern.
+  - **Primary failure:**
+    - Treating silence, mere usage, or branding as assent.
+    - Offering a System Charter or Institutional Charter as authority for a body to govern.
   - **Secondary failure:** assent that is unrecorded or cannot be verified, or a Constitutional Charter with no working path to challenge, renew, or replace the authorization.
 
 ---
@@ -1834,7 +1836,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - placing the verify-or-authorize, record, or contest seat inside the control line of the party whose act it is;
     - letting that party change those seat placements alone; or
     - treating an entry that is dead, stale, or inconsistent with a competency clearance or standing lock as authority for an act.
-  - **Secondary failure:** an undated or unattributed change; a seat moved on a pending act without a recorded reason; an unplaced seat left unlogged; or a map that is overdue for review.
+  - **Secondary failure:**
+    - A change is undated or unattributed.
+    - A seat moves on a pending act without a recorded reason.
+    - An unplaced seat goes unlogged.
+    - The map is overdue for review.
 
 ---
 
@@ -1892,8 +1898,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="charter-pointer-c"></a>
 - **What must hold**
   - A Charter Pointer reaches the current published version of what it names. A dead or stale Charter Pointer counts as a missing item.
-  - **Primary failure:** relying on a dead or stale Charter Pointer as the statement of a required item in a System Charter or Institutional Charter; or offering that text as a substitute for the rules it points to.
-  - **Secondary failure:** a Charter Pointer so general that a reader cannot tell which document or provision it names; or one that scheduled review does not revisit.
+  - **Primary failure:**
+    - Relying on a dead or stale Charter Pointer for a required item in a System Charter or Institutional Charter.
+    - Offering the pointer text as a substitute for the rules it identifies.
+  - **Secondary failure:**
+    - A Charter Pointer is too general to identify the document or provision.
+    - Scheduled review does not revisit the pointer.
 
 ---
 

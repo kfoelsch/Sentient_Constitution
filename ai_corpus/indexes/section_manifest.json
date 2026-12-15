@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T03:17:00+00:00",
+  "generated_at": "2026-12-15T03:18:11+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1328,13 +1328,13 @@
       ]
     },
     "subcore_03.075_band_continuity_3.md": {
-      "total_lines": 2350,
+      "total_lines": 2360,
       "sections": [
-        {"header":"SUBCORE 3-L3: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 2","level":1,"line_start":2,"line_end":2350,"anchor":"#subcore-3-l3-continuity-definitions"},
+        {"header":"SUBCORE 3-L3: CONTINUITY DEFINITIONS — SEMI-INDEPENDENT TERMS, PART 2","level":1,"line_start":2,"line_end":2360,"anchor":"#subcore-3-l3-continuity-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":25,"line_end":36,"anchor":null},
         {"header":"2. Why These Continuity Terms Are Defined","level":3,"line_start":37,"line_end":53,"anchor":null},
         {"header":"Continuity: Semi-Independent Terms","level":3,"line_start":54,"line_end":56,"anchor":"#continuity-semi-independent-terms-part-two"},
-        {"header":"Continuity: Semi-Independent Terms — Part 2","level":3,"line_start":57,"line_end":2350,"anchor":"#ecological-footprint-semi-independent"},
+        {"header":"Continuity: Semi-Independent Terms — Part 2","level":3,"line_start":57,"line_end":2360,"anchor":"#ecological-footprint-semi-independent"},
         {"header":"Ecological Integrity, Footprint, and Sustainability","level":4,"line_start":61,"line_end":85,"anchor":"#ecological-integrity-footprint-and-sustainability-semi-independent"},
         {"header":"Ecological Integrity","level":4,"line_start":86,"line_end":160,"anchor":"#ecological-integrity-constitutional"},
         {"header":"Ecological Recovery Capacity","level":4,"line_start":161,"line_end":239,"anchor":"#ecological-recovery-capacity-constitutional"},
@@ -1363,17 +1363,17 @@
         {"header":"Institution","level":4,"line_start":1507,"line_end":1567,"anchor":"#process-c"},
         {"header":"System Charter","level":4,"line_start":1568,"line_end":1646,"anchor":"#system-charter"},
         {"header":"Institutional Charter","level":4,"line_start":1647,"line_end":1715,"anchor":"#institutional-charter"},
-        {"header":"Constitutional Charter","level":4,"line_start":1716,"line_end":1763,"anchor":"#constitutional-charter"},
-        {"header":"Charter Role Map","level":4,"line_start":1764,"line_end":1842,"anchor":"#charter-role-map"},
-        {"header":"Charter Pointer","level":4,"line_start":1843,"line_end":1901,"anchor":"#charter-pointer"},
-        {"header":"Chartered Party","level":4,"line_start":1902,"line_end":1963,"anchor":"#chartered-party"},
-        {"header":"Systemic Lock-In","level":4,"line_start":1964,"line_end":2021,"anchor":"#systemic-lock-in"},
-        {"header":"Survival-Floor Continuity: Bodily Maintenance, Occupancy, and Environment","level":4,"line_start":2022,"line_end":2041,"anchor":"#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster"},
-        {"header":"Bodily-Maintenance Access","level":4,"line_start":2042,"line_end":2101,"anchor":"#bodily-maintenance-access-constitutional"},
-        {"header":"Occupancy Continuity","level":4,"line_start":2102,"line_end":2174,"anchor":"#occupancy-continuity-constitutional"},
-        {"header":"Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage","level":4,"line_start":2175,"line_end":2192,"anchor":"#indigenous-continuity-language-culture-heritage-semi-independent"},
-        {"header":"Indigenous Continuity","level":4,"line_start":2193,"line_end":2275,"anchor":"#indigenous-continuity-constitutional"},
-        {"header":"Language, Culture, and Heritage","level":4,"line_start":2276,"line_end":2350,"anchor":"#language-culture-and-heritage-constitutional"}
+        {"header":"Constitutional Charter","level":4,"line_start":1716,"line_end":1765,"anchor":"#constitutional-charter"},
+        {"header":"Charter Role Map","level":4,"line_start":1766,"line_end":1848,"anchor":"#charter-role-map"},
+        {"header":"Charter Pointer","level":4,"line_start":1849,"line_end":1911,"anchor":"#charter-pointer"},
+        {"header":"Chartered Party","level":4,"line_start":1912,"line_end":1973,"anchor":"#chartered-party"},
+        {"header":"Systemic Lock-In","level":4,"line_start":1974,"line_end":2031,"anchor":"#systemic-lock-in"},
+        {"header":"Survival-Floor Continuity: Bodily Maintenance, Occupancy, and Environment","level":4,"line_start":2032,"line_end":2051,"anchor":"#safe-conditions-occupancy-continuity-and-environmental-preconditions-cluster"},
+        {"header":"Bodily-Maintenance Access","level":4,"line_start":2052,"line_end":2111,"anchor":"#bodily-maintenance-access-constitutional"},
+        {"header":"Occupancy Continuity","level":4,"line_start":2112,"line_end":2184,"anchor":"#occupancy-continuity-constitutional"},
+        {"header":"Community-Anchored Continuity: Indigenous, Language, Culture, and Heritage","level":4,"line_start":2185,"line_end":2202,"anchor":"#indigenous-continuity-language-culture-heritage-semi-independent"},
+        {"header":"Indigenous Continuity","level":4,"line_start":2203,"line_end":2285,"anchor":"#indigenous-continuity-constitutional"},
+        {"header":"Language, Culture, and Heritage","level":4,"line_start":2286,"line_end":2360,"anchor":"#language-culture-and-heritage-constitutional"}
       ]
     },
     "subcore_03.075_band_continuity_4.md": {
