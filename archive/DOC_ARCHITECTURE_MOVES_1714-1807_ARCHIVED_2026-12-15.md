@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1806
+# Archived doc_architecture move history: moves 1714–1807
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -83,3 +83,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.455 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §6). The migration candidates were carried out in the previous move. No rule changes.
 
 **One thousand eight hundred and sixth move (Subcore 7-A §4 numbered subsections; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke [Subcore 7-A §4](../subcore_07.010_electoral_office.md#4-the-electorate-roll) (*The Electorate Roll*) into four numbered subsections: §4.1 (*Eligibility and Entries*), §4.2 (*Entries Not Yet Settled or Limited*), §4.3 (*Access and Corrections*), and §4.4 (*Voting and Safeguards*), and refreshed AI corpus indexes. Layout only; no change of meaning.
+
+**One thousand eight hundred and seventh move (Subcore 7-A §1 and §4 governance-tier roll clarification; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, clarified "keeps one electorate roll for each tier" in [Subcore 7-A §4](../subcore_07.010_electoral_office.md#4-the-electorate-roll) (and its scope bullet in §1) to spell out "one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — ... so there are no duplicate or competing voter lists for the same tier of elections." No change of meaning.
