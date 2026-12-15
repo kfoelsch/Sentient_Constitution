@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1780
+# Archived doc_architecture move history: moves 1527–1781
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -530,3 +530,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and seventy-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.425 checked: 2 cleanup items (a doubled title gloss after CJS-3.135 in §4.3; the §4.3 Read with list no longer nests under a "References" label). No migration candidates: the §5.8 family-level capture rules implement Chapter Sixteen §6.4 and Chapter Seventeen, and the §4 certification mechanics implement Subcores 8-A to 8-D. No rule changes.
 
 **One thousand seven hundred and eightieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.430 checked: 1 cleanup item (a Read with line that named the file itself now names CI-6.215 §3). No migration candidates. No rule changes.
+
+**One thousand seven hundred and eighty-first move (Subcore 3-L4 consistency check, definition layout cleanup, custodian asked to continue, 2026-12-14, committed).** Applied Covers, Rule, and Not a defense to Privacy, Protected Internal-State Boundary, Identity Data Protection, Surveillance Boundary, Trust, and Trustworthiness. The statements follow the existing scope, handling rules, and failure conditions. No duty, authority, threshold, clock, or scope changed.

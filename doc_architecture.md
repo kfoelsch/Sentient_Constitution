@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1780:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1780_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1780_ARCHIVED_2026-12-14.md) (base commit `036edd105`). Entries retain their original wording.
+**Historical moves 1527–1781:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1781_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1781_ARCHIVED_2026-12-14.md) (base commit `cef0b9c44`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and eighty-first move (Subcore 3-L4 consistency check, definition layout cleanup, custodian asked to continue, 2026-12-14, committed).** Applied Covers, Rule, and Not a defense to Privacy, Protected Internal-State Boundary, Identity Data Protection, Surveillance Boundary, Trust, and Trustworthiness. The statements follow the existing scope, handling rules, and failure conditions. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and eighty-first move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** CF-16.435 §6 *Required Separations* (with §6.1 and §6.2) and §7 *No Self-Investigation* moved verbatim to new Subcore 6-A §6 *Investigation Roles and Required Separations* and §7 *No Self-Investigation*, because adopters cannot change them. CF-16.435 keeps stubs with pointers. Cites in Subcores 6-A, 9-D, 9-F, 10-B and 12-C, in CF-16.415, CF-16.465, CI-6.205, CJS-0.105, the steward entry doors and the operator notes now point to the subcore. The CF section glosses for the moved sections were removed. No rule changes.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and twenty-sixth move (Subcore 7-A §5 public auditable Type O ROM requirement; custodian decision; 2026-12-14; committed).** At the custodian's direction, specified in [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Machines*) that the long-term ROM-only voting hardware's ROM image, source code, and hardware design must be public and fully auditable as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications), and refreshed AI corpus indexes.
 
 **One thousand eight hundred and twenty-seventh move (Subcore 3 linked list layout, custodian asked to continue, 2026-12-14, uncommitted).** Separated packed lists of links in the apex, band definitions, and Trace sections into individual items. Retained the labels, groupings, link targets, and order. Refreshed the Chapter Three worked example from its canonical home in 3-M. The assessment and compliance requirements remain unchanged.
+
+**One thousand eight hundred and twenty-eighth move (Subcore 7-A §5 numbered subsections 5.1–5.4; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) into four numbered subsections: §5.1 (*Before and During the Vote*), §5.2 (*Counting and Results*), §5.3 (*Checking the Result*), and §5.4 (*Emergencies*), and refreshed AI corpus indexes. Layout only; no change of meaning.
 
 **Next file:** [README.md](README.md)
