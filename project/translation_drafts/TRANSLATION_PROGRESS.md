@@ -9,6 +9,24 @@ slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
 process. All passes are paused as of 2026-12-15 at the custodian's request.
 
+## Required evaluation for each source
+
+Before updating a translation, compare the current English source with the
+English revision pinned by each available translation. Record both revisions or
+hashes, the locales and coverage, and the changed-text estimate. Separate
+wording changes from moved passages and link-only changes. Check whether the
+old translation actually covers the unchanged passages and whether its links
+can be mapped reliably.
+
+Estimate the work for reuse and for a fresh draft. Include reading the old
+translation, checking alignment, repairing links, and reviewing the result.
+Choose remapping, selective reuse with new drafting, or fresh translation for
+each file. Record the choice and reason here before starting the pass. Use
+measured input and output token usage when available and label estimates as
+estimates. Missing source pins or uncertain alignment favor a fresh draft.
+Reevaluate when the English source changes materially. The two-source limit
+and the pause on drafting remain in effect.
+
 ## Checkpoint
 
 The comparison snapshot was `1a14f0806`. Historical draft pins remain in each
@@ -59,6 +77,17 @@ standing measurement, a fresh draft from current English may use fewer total
 tokens. For the Definitions Home directory and stable prose, preserve verified
 material and use deterministic link routing where possible. A small controlled
 pilot with recorded input/output usage would establish actual savings.
+
+The checkpoint choices below are provisional until the current source and
+locale coverage are checked again.
+
+| English source | Preferred approach | Reason |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse and link repair | Low changed-line share at the comparison snapshot. The source changed again afterward. |
+| `subcore_03.010_definition_structure.md` | Selective reuse and new drafting | Partial aligned drafts exist; check remaining sections and links. |
+| `subcore_03.020_definition_integrity.md` | Selective reuse and new drafting | Substantial changes make passage-level checks important. |
+| `subcore_03.030_burden_traceability_verification.md` | Selective reuse and new drafting | Passage drafts exist, with only two partial assemblies. |
+| `subcore_10.040_standing_measurement.md` | Evaluate a fresh draft first | High changed-line share and incomplete historical coverage increase alignment cost. |
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1796
+# Archived doc_architecture move history: moves 1714–1797
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -63,3 +63,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and ninety-fifth move (Subcore 3-L1 continuity definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to adoption, certification, and timing definitions. Corrected chapter-number references against the registry and linked Article XXXIII. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and ninety-sixth move (Subcore 7-A §2 plain-English clarification and paragraph split; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, split the opening paragraph of [Subcore 7-A §2](../subcore_07.010_electoral_office.md#2-why-the-electoral-office-exists) (*Why the Electoral Office Exists*) into two paragraphs and clarified the three novel electoral questions (residence period completion, one vote for a multi-location sentient vs. a distinct branch, and tracking residence time while sentience status is under forum review) in plain English. No change of meaning.
+
+**One thousand seven hundred and ninety-seventh move (Subcore 3 reference-list and failure wording cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Expanded packed dependency links in 3-K1, 3-K2, and 3-L1 into individual items. Split the Adoption Charter and Adoption Transition Record secondary-failure clauses into readable items. This is layout and wording only. No duty, authority, threshold, clock, or scope changed.
