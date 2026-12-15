@@ -879,7 +879,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="operating-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether the party that does the activity is the party the test is put to.
+    - **use it here to ask:** whether the group or organization actually carrying out the activity is the one being tested for duties — rather than a front, shell, or bystander.
 
     **Primary assessment:** identify the Operating Party by what it actually does, decides, holds, and affects, not by its label, size, or legal form, and test whether:
     1. each act or activity is attributed to the party that takes it in its own name or sets it up to be taken;
