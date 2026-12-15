@@ -1754,4 +1754,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and seventieth move (Chapter Eight and Chapter Nine §3 two-track diagrams: restore vertical TB house style; custodian decision; 2026-12-14; committed).** At the custodian's direction, switched the two-track Mermaid swimlane diagrams in [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) back to vertical `flowchart TB` (default VIS-CHART-ORIENT-04 house style, removing the `LR` exception notes) while keeping the wrapped labels, independent risk assessment, stakeholder objections, defect loops, and Standing Records boundary.
 
+**One thousand seven hundred and seventy-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 checked: 3 cleanup items (the §3 and §3.3 Read with lists no longer list the file itself; the §4 Read with list ends with a full stop). The §4.5 review-body assignment and Constitutional Review Panel are a migration candidate and go to the custodian as a decision. No rule changes.
+
 **Next file:** [README.md](README.md)
