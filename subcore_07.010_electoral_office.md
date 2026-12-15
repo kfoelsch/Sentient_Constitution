@@ -42,7 +42,7 @@
 **Scope:** The office:
 
 - **The vote:**
-  - keeps the electorate roll for every tier ([§4 The Electorate Roll](#4-the-electorate-roll));
+  - keeps the electorate roll for every governance tier (such as local, regional, and national) ([§4 The Electorate Roll](#4-the-electorate-roll));
   - draws the voting areas, and runs elections, recall votes, and community referendums, and counts, audits, and certifies their results ([§5 Running and Counting Votes](#5-running-and-counting-votes));
 - **Money and lots:**
   - keeps the selection-funding disclosure register and compares each gift with the caps ([§6 Selection-Funding Register](#6-selection-funding-register));
@@ -148,7 +148,7 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
 
 *In plain terms: the roll lists everyone who may vote and no one else. You can see your own entry, fix a mistake, and challenge a refusal, and the rules for who counts are the same for every kind of sentient.*
 
-The office keeps one electorate roll for each tier, applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written.
+The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
 
 <a id="41-eligibility-and-entries"></a>
 #### 4.1 Eligibility and Entries

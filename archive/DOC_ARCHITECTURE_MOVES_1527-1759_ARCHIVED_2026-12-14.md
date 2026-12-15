@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1758
+# Archived doc_architecture move history: moves 1527–1759
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -496,3 +496,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and fifty-seventh move (Subcore 3-L2 consistency check; record-field grouping; custodian asked to continue; 2026-12-14; committed).** Grouped the System Data Types Record’s required fields under scope and classification, access and lifecycle controls, attribution and review, and disclosure and certified coverage. All fields, subfields, and references remain. No duty, authority, threshold, clock, or scope changed. The focused scan still flags 32 long lists and 0 inline lists; this grouped record-field list remains flagged for review.
 
 **One thousand seven hundred and fifty-eighth move (Subcore 3-L2 consistency check; assessment-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Self-Healing’s assessment dimensions under detection and containment, safe operation and restoration, and visibility and accountable authority. All nine dimensions and their links remain. No duty, authority, threshold, clock, or scope changed. The focused scan now reports 31 long lists and 0 inline lists in 3-L2.
+
+**One thousand seven hundred and fifty-ninth move (Chapter Eight §3 certification sequence diagram: add risk assessment and planning; custodian decision; 2026-12-14; committed).** At the custodian's direction, updated the Mermaid diagram in [Chapter Eight §3](../core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) (*Certification Sequence*) to add a `Risk assessment and planning` step between `Classify the system` and `Evaluate required domains`.
