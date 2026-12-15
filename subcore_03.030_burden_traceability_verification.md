@@ -222,7 +222,10 @@ Section 5 requires observability. **Security, misuse-prevention, and adversarial
 **Systems must:**
 - apply the **least-restrictive** limit that still addresses foreseeable risk, including exploitation, circumvention, or systemic harm, using methods proportionate to system impact, dependency, and risk
 - preserve the **maximum achievable** independent audit, verification, and challenge rights
-- ensure any limit is **materially necessary**, **proportionate**, **narrowly scoped**, **auditable**, and **non-pretextual**; its justification and scope must be **independently verifiable**; it must be **time-limited** where feasible
+- ensure any limit meets all of these requirements:
+  - it is **materially necessary**, **proportionate**, **narrowly scoped**, **auditable**, and **non-pretextual**
+  - its justification and scope are **independently verifiable**
+  - it is **time-limited** where feasible
 - keep **independent validation** independent of the system or actor asserting compliance
 
 **Systems must not:**
