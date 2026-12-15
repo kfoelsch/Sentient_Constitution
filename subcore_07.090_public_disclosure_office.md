@@ -243,7 +243,7 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
+<br>
 
 *In plain terms: a party that spends heavily or keeps a team working to influence the bodies that decide for others is a major influencer. Its full record is kept as an Essential Record, with backups in several regions, so that no one can make it disappear.*
 
@@ -274,7 +274,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability_3.md#essential-record). Its physical backup is held as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](subcore_03.070_band_accountability_3.md#essential-record). Its physical backup is held as [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §11 (*Records, Audit, and Challenge*).
 

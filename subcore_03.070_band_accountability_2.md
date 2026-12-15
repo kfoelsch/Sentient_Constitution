@@ -380,7 +380,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Upstream: [Subcore 7-I §7.1 Who Is a Major Influencer](subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), which sets the thresholds.
 - Downstream:
   - [Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); and
-  - **CF-16.465 §7.1** (*Retention Classes and Physical Backup*), which lists the major-influencer record among the Essential Records.
+  - [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), which lists the major-influencer record among the Essential Records.
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](subcore_03.070_band_accountability_2.md#interested-party),

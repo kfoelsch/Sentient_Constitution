@@ -1030,7 +1030,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [Subcore 17-D §5 Constitutional Library and Constitutional Archive](subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive),
   - [Essential Record](subcore_03.070_band_accountability_3.md#essential-record),
@@ -1045,7 +1045,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under **CF-16.465 §5** (*Access Classes*). It also holds a status marker for every item kept in the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
+    - **Covers:** The published collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries, decisions, reasoned records, and shared standards that carry the public-facing access class under [Subcore 17-D §3 Access Classes](subcore_17.040_forum_record_retention_custody.md#3-access-classes). It also holds a status marker for every item kept in the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive). A custodian independent of the forum family that made the entries keeps it, and it holds the physical backup of the public non-routine entries.
     - **Rule:** Publish the Forum Case Records, decisions, and shared materials in the Constitutional Library’s public access class.
     - **Not a defense:** Sealed material does not become public merely by belonging to a case.
   - **Out of scope:** [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive); material a lawful restriction holds back; [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); and the forum's own working systems.
@@ -1068,7 +1068,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [CF-16.465 §7.2 Constitutional Library and Constitutional Archive](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-72-constitutional-library-and-constitutional-archive).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7); read with [Subcore 17-D §5 Constitutional Library and Constitutional Archive](subcore_17.040_forum_record_retention_custody.md#5-constitutional-library-and-constitutional-archive).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library),
   - [Essential Record](subcore_03.070_band_accountability_3.md#essential-record),
@@ -1083,7 +1083,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The sealed collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries and evidence artifacts tagged restricted or sealed under **CF-16.465 §5** (*Access Classes*) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-16.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as **CF-16.465 §5** (*Access Classes*) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library).
+    - **Covers:** The sealed collection of [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entries and evidence artifacts tagged restricted or sealed under [Subcore 17-D §3 Access Classes](subcore_17.040_forum_record_retention_custody.md#3-access-classes) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-16.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [Subcore 17-D §3 Access Classes](subcore_17.040_forum_record_retention_custody.md#3-access-classes) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library).
     - **Rule:** Keep the restricted case materials in the sealed collection under the rules listed here.
     - **Not a defense:** The public library does not substitute for restricted handling.
   - **Out of scope:** [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library); any hiding of the fact that an item exists; the restricted-information decisions made by the Restricted Information Authority; and [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) custody under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
@@ -1106,7 +1106,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain); read with [CF-16.465 §7.1 Retention Classes and Physical Backup](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-71-retention-classes-and-physical-backup).
+- Owner: [Chapter Sixteen §5.7 Keeping Forum Case Records](core_16.000_forum.md#57-keeping-forum-case-records) (16.000 §5.7) and [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain); read with [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup).
 - Read with:
   - [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library),
   - [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive),
@@ -1121,7 +1121,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A non-routine [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), whose loss the constitutional order could not repair, as **CF-16.465 §7.1** (*Retention Classes and Physical Backup*) lists.
+    - **Covers:** A non-routine [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record) entry, or a register or index of the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library) or [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), whose loss the constitutional order could not repair, as [Subcore 17-D §4 Retention Classes and Physical Backup](subcore_17.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) lists.
       - Every [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record) is also an Essential Record.
       - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain) are also Essential Records.
       - A [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.

@@ -1291,6 +1291,20 @@
       "ordinal_name": "12-B"
     },
     {
+      "old_id": "Subcore 17-D",
+      "original_file": "subcore_17.040_forum_record_retention_custody.md",
+      "machine_id": "SUB-17040",
+      "display_id": "S17-D",
+      "layer": "SUBCORE",
+      "core_home": "17",
+      "title": "17-D",
+      "destination_file": "subcore_17.040_forum_record_retention_custody.md",
+      "status": "active",
+      "machine_number": "17040",
+      "layer_digit": "0",
+      "ordinal_name": "17-D"
+    },
+    {
       "old_id": "Subcore 17-C",
       "original_file": "subcore_17.030_forum_continuity.md",
       "machine_id": "SUB-17030",

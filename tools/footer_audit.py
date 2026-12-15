@@ -115,6 +115,7 @@ CORE_CHAIN = (
     "subcore_17.010_shared_technical_standards.md",
     "subcore_17.020_stage_targets_outer_bounds.md",
     "subcore_17.030_forum_continuity.md",
+    "subcore_17.040_forum_record_retention_custody.md",
     "core_18.000_assemblies.md",
     "subcore_18.010_taxation.md",
     "core_19.000_enforcement.md",

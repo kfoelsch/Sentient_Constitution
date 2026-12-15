@@ -727,14 +727,6 @@
     },
     {
       "file": "subcore_07.090_public_disclosure_office.md",
-      "heading": "7. Major Influencers",
-      "owners": [
-        "CF-16.465 §7.1"
-      ],
-      "why": "Subcore files have no Core home of their own; the physical backup of each major-influencer record as an Essential Record is carried out in the forum records-and-forms file."
-    },
-    {
-      "file": "subcore_07.090_public_disclosure_office.md",
       "heading": "4. What It Collects",
       "owners": [
         "CJS-3.110"
