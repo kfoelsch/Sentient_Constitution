@@ -93,7 +93,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Done |  |
 | 74 | [cf_16.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) | Done |  |
 | 75 | [cf_16.450_forum_continuity.md](../../corpus_forum/cf_16.450_forum_continuity.md) | Done |  |
-| 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Not checked |  |
+| 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Done |  |
 | 77 | [cf_16.460_emergency_adjudication.md](../../corpus_forum/cf_16.460_emergency_adjudication.md) | Not checked |  |
 | 78 | [cf_16.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) | Not checked |  |
 | 79 | [cf_16.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) | Not checked |  |

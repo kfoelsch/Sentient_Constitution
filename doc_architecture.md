@@ -1759,4 +1759,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand eight hundred and fourth move (Subcore 3-L3 failure list wording; custodian asked to continue; 2026-12-14; uncommitted).** Split the Charter Role Map, Constitutional Charter, and Charter Pointer failure clauses into individual items in Subcore 3-L3. This wording cleanup makes each failure visible without changing duties, authority, thresholds, clocks, or scope.
 
+**One thousand eight hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.455 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §6). The migration candidates were carried out in the previous move. No rule changes.
+
 **Next file:** [README.md](README.md)
