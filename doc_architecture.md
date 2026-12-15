@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1784:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1784_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1784_ARCHIVED_2026-12-14.md) (base commit `5d6ec24b1`). Entries retain their original wording.
+**Historical moves 1527–1785:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1785_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1785_ARCHIVED_2026-12-14.md) (base commit `ad5b6ab3f`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and eighty-fifth move (Subcore 7-R §4 plain-English callout rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the *In plain terms* callout in [Subcore 7-R §4](subcore_07.180_public_contracting_office.md#4-open-fair-bidding-and-materiality-tiers) into shorter, everyday English covering big contracts, small everyday purchases, and pre-vetted emergency backup contractors. No change of meaning.
 
 **One thousand seven hundred and eighty-sixth move (Subcore 3-O2 status and agency definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the sentience, stakeholder-choice, agency, and developing-sentient entries. Corrected Chapter Sixteen and Chapter Twenty numeric references and refreshed the Chapter Three worked examples from their canonical homes. No duty, authority, threshold, clock, or scope changed.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and thirty-first move (Subcore 3 definition rule labels, custodian asked to continue, 2026-12-14, uncommitted).** Added Rule lines to 14 definitions in 3-L2, 3-L3, and 3-N using their existing failure conditions and measurement requirements. Kept the existing conditions and scope limits.
 
 **One thousand eight hundred and thirty-second move (Custodian sign-off on Subcore 7-A Electoral Office; custodian decision; 2026-12-14; committed).** Recorded custodian sign-off on [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*) in `tools/architecture/custodian_signoff.json`.
+
+**One thousand eight hundred and thirty-third move (Subcore 3 review status and Self-Healing wording, custodian asked to continue, 2026-12-14, uncommitted).** Clarified that the root-cause obligation stays open when recovery closes a defective condition, as the existing failure rule requires. Updated the review tracker with the cleanup status and the certification reopening question for custodian sign-off. No duties or scope changed.
 
 **Next file:** [README.md](README.md)

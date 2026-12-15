@@ -990,7 +990,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - intended and disclosed degradation paths;
       - safe-failure preference under uncertainty; and
       - proportionate restoration that preserves the Chapter Four Rights Floor.
-    - **Rule:** Automatic recovery must preserve the root-cause obligation, evidence, the Rights Floor, the pre-fault limits on authority, Contestability, and audit channels.
+    - **Rule:** Automatic recovery must not mask the root cause, suppress evidence, silently narrow the Rights Floor, expand authority beyond pre-fault limits, or bypass Contestability or audit channels. If recovery closes a defective condition, keep the root-cause obligation open.
   - **Depends on** these constitutive bounds — recovery outside them is not Self-Healing within the meaning of this Constitution:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
