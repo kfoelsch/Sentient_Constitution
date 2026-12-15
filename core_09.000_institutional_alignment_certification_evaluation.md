@@ -32,29 +32,28 @@ Forum seats, roles, and sequence are in [Subcore 9-C](subcore_09.030_institution
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart TB
-  subgraph Inst["Institution"]
-    direction TB
-    I1["Classify institution and identify its systems"]
-    I2["Assess risk and plan safeguards"]
-    I3["Operate within stated limits and report material changes"]
+flowchart LR
+  %% VIS-CHART-ORIENT-04 exception: two-track horizontal swimlanes to avoid crossing handoff arrows
+  subgraph Inst["Institution (may form and operate without certification)"]
+    direction LR
+    I1["1. Classify institution<br/>and list its systems"]
+    I2["2. Assess risk and<br/>plan safeguards"]
+    I3["3. Operate within certified limits<br/>and report material changes"]
   end
   subgraph Con["Constitutional Forums and Oversight"]
-    direction TB
-    C1["Verify class and evaluate institutional requirements"]
-    C2["Independent forum review"]
-    C3["Record outcome and publish Institutional Certification Record"]
-    C4["Review new authority or material changes"]
-    C5["Reopen affected system certification when required"]
+    direction LR
+    C1["A. Verify class and<br/>independent risk assessment"]
+    C2["B. Evaluate requirements and<br/>verify risk disclosure"]
+    C3["C. Independent forum review<br/>and stakeholder objections"]
+    C4["D. Record outcome and publish<br/>Institutional Certification Record"]
+    C5["E. Review new authority<br/>or material changes"]
+    C6["F. Reopen affected system<br/>certification when required"]
   end
-  I1 --> I2
-  I2 --> C1
-  C1 --> C2
-  C2 --> C3
-  C3 --> I3
-  I3 --> C4
-  C4 --> C5
-  C5 -.->|Reopen review| I2
+
+  I1 --> I2 --> C1 --> C2 --> C3 --> C4
+  C4 -->|Certified scope| I3 --> C5 --> C6
+  C4 -.->|Not certified: correct and resubmit| I2
+  C6 -.->|Reopen review| I2
 ```
 
 The institution's status, the scope of any certified authority, and the interaction with system certification follow the specific outcome rules; this chapter does not make institutional certification a precondition to formation or continued operation.
