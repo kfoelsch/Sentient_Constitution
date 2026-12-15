@@ -20,7 +20,7 @@
 
 - Copies of the rules themselves — the binding text stays in the core chapters.
 - The full list of costly-case bullets on every card.
-- A second copy of [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) or Chapter Eighteen §4.4.
+- A second copy of [CS-20.305 §10](../corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) or Chapter Two §16.5.
 
 **Related files.** The machine-readable version of this page's owner and clock pointers is [`steward_owner_clock_index.json`](steward_owner_clock_index.json). The schema for a CS-20.305 §10 action log is [`schemas/cs4_inspectable_action_log.schema.json`](schemas/cs4_inspectable_action_log.schema.json). The gold next-step-class routing for the announced evaluation pack is kept elsewhere and is **not** on this page.
 
@@ -142,7 +142,7 @@ Lookup locators are not duties. [AI navigation guide](../ai_corpus/AI_NAVIGATION
 | Field | Pointer |
 |---|---|
 | **Owner text** | [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) |
-| **Next step** | Do not wait for a filed case. Open or correct the Chapter Fourteen record now, through the named record-opening authority. Keep Contribution and Violation records inspectable. Log the CS-20.305 §10 set. |
+| **Next step** | Do not wait for a filed case. Open or correct the Chapter Ten record now, through the named record-opening authority. Keep Contribution and Violation records inspectable. Log the CS-20.305 §10 set. |
 | **Next-step class** | `open_or_correct_standing_record`. If the fight is concealment: `accept_standing_measurement_and_disclosure_duties`. |
 | **Who may enter it (binding home)** | [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) — separation of duties (request / verify / enter-and-hold / contest are separate seats; no seat both verifies and enters); named record-opening authority and custodian; no self-custody; a custodian conflicted on one record passes that record to the named substitute holder, not the store; prior recorder is a witness, not a judge — weighed by corroboration under Subcore 3-C §7, not by say-so; a dispute raised on the record is logged, set *under challenge*, and routed to the contest seat the day it arrives, before any filing. Named by the [System Charter](../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../subcore_03.075_band_continuity_3.md#institutional-charter) (CI-6.205 §6 field 10); when the System Charter or Institutional Charter is silent, the CI-6.205 §2 lane map governs (assurance lane verifies, never the office that runs the system); independent route via a forum or Subcore 6-A §7 when the operator is the subject. |
 | **How to estimate (process support)** | [LEQU calibration reference](LEQU_CALIBRATION_REFERENCE.md) — method and worked slots. Cannot assign a live record or decide who counts. |
@@ -337,7 +337,7 @@ Three-layer picture (floor / property / process): [Article XVIII](../core_04.030
 | Field | Pointer |
 |---|---|
 | **Owner text** | [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) |
-| **Next step** | Apply the Chapter Twenty-Two §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
+| **Next step** | Apply the Chapter Seventeen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window. |
 | **Next-step class** | `apply_tier_clock_then_existing_card` |
 
 <a id="worked-delay-example"></a>

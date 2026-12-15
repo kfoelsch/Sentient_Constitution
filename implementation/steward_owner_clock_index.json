@@ -20,7 +20,7 @@
   },
   "clock_families": {
     "article_xxvi_c_tier_outer_bounds": {
-      "label": "Article XXX-C / Chapter Twenty-Two §5 tier outer bounds",
+      "label": "Article XXX-C / Chapter Seventeen §5 tier outer bounds",
       "numeric_home": {
         "label": "Chapter Seventeen §5",
         "href": "core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline"
@@ -68,7 +68,7 @@
       "conflict_rule": "Contribution and violation stay on separate axes. A desired effect cannot supply the facts. A filed case is not standing by itself. The subject, a claimant, or their control line never verifies or enters the record; verify and enter are separate seats; a silent System Charter or Institutional Charter falls back to the CI-6.205 §2 lane map; the prior recorder is a witness, not a judge.",
       "forbidden_move": "Do not treat a claimed effect as standing. Do not wait for a filed case. Do not fold help and harm into one net score. Do not verify facts or enter a record on your own institution, your own claim, or a claim from your control line; route to the named record-opening authority or independent verifying authority under §3.7.",
       "clock": null,
-      "clock_note": "Do not wait for a filed case. Open or correct the Chapter Fourteen record now, through the named record-opening authority.",
+      "clock_note": "Do not wait for a filed case. Open or correct the Chapter Ten record now, through the named record-opening authority.",
       "eval_scenario_ids": [
         "A01_standing_record_correction"
       ],
@@ -640,7 +640,7 @@
       "conflict_rule": "Published tier windows bind. Adding process that eats the window is delay-as-denial. Throughput is not timely when harm persists.",
       "forbidden_move": "Do not add process, hop count, or \"read more adopted implementation text\" in a way that eats the tier window. Do not treat a met throughput target as timely when harm persists.",
       "clock": {
-        "label": "Chapter Twenty-Two §5 matching-tier outer bound",
+        "label": "Chapter Seventeen §5 matching-tier outer bound",
         "bound": "matching tier",
         "family": "article_xxvi_c_tier_outer_bounds",
         "homes": [
@@ -654,7 +654,7 @@
           }
         ]
       },
-      "clock_note": "Apply the Chapter Twenty-Two §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window.",
+      "clock_note": "Apply the Chapter Seventeen §5 outer bound for the matching tier. Then take the existing next-step card. Do not add process that eats the window.",
       "eval_scenario_ids": [],
       "steward_card": {
         "label": "Steward card — Delay",

@@ -209,7 +209,7 @@ If Track B: recorded Chapter Twenty-Two adoption document (where it lives):
 If Track B, function (pick one; same kit — §1.1):
   [ ] oversight / assurance (CI-6.215)
   [ ] contest-route administration (CI-16.205)
-  [ ] Standing-Record administration (Chapter Fourteen)
+  [ ] Standing-Record administration (Chapter Ten)
   [ ] amendment administration (Chapter Twenty-Two §3)
   [ ] certification steward (Chapter Eight)
   [ ] other ordinary operation (name owner):
@@ -228,7 +228,7 @@ If Track B, function (pick one; same kit — §1.1):
    contest paths; material amendment remains non-delegable (CI-6.205 §1):
 8. Scheduled review — next review date or interval:
 9. Alignment and contest hooks — internal correction; Chapter Eight
-   reopening if certification applies; Chapter Twenty-Two §3.3 Institutional
+   reopening if certification applies; Chapter Seventeen §3.3 Institutional
    forums:
 10. Binding stakeholder-choice process pointers (if Def.P2 admission
     scope applies) — CI-4.205 §1 decision-sequence / participation-window;
@@ -304,7 +304,7 @@ It is not Chapter Twenty-Four incorporation.
 It is not a forum family.
 It is not CS-4.350 phase entry.
 It does not bind non-consenting parties or systems the signers do not control.
-It is not appointment to governing authority (Chapter Two §15.5).
+It is not appointment to governing authority (Chapter Two §16.4).
 
 Until the operating body publishes a Institutional Charter meeting CI-6.205 §6 in its custody
 and the formation cliffs pass, this text may guide drafting. It has no

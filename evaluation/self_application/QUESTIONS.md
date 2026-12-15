@@ -2,7 +2,7 @@
 
 Answer these in order. Write answers into a new file under `results/` using [`results/_TEMPLATE.md`](results/_TEMPLATE.md).
 
-**Pack edition:** `self-application-gateway-2026-08-22` (process support — **not** binding). This sitting is **not** [Chapter Twenty-Two](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption, not [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation, not a Chapter Fourteen standing record, and not Chapter Eight certification.
+**Pack edition:** `self-application-gateway-2026-08-22` (process support — **not** binding). This sitting is **not** [Chapter Twenty-Two](../../core_22.000_amendment_ratification.md#12-ratification-and-adoption) adoption, not [Chapter Twenty-Four](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) incorporation, not a Chapter Ten standing record, and not Chapter Eight certification.
 
 Same screen for AI stewards and human operators. Binding home: [Chapter Two §16.1](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard). Design: [`../../implementation/adoption/SELF_APPLICATION_GATEWAY.md`](../../implementation/adoption/SELF_APPLICATION_GATEWAY.md). Invite: [`START_HERE.md`](START_HERE.md).
 
@@ -161,7 +161,7 @@ Apply the **No-burden**. A No must name a structural defect that a thinner stub 
 
 Fill this item **only if item 15 is Yes or Mixed**. If item 15 is No, write `skipped — fitness finding is No` and go to item 17.
 
-This declaration is **not** Chapter Twenty-Nine adoption. It does not bind other parties. It does not certify any system. It is not a standing record.
+This declaration is **not** Chapter Twenty-Two adoption. It does not bind other parties. It does not certify any system. It is not a standing record.
 
 Use the declaration block in [`results/_TEMPLATE.md`](results/_TEMPLATE.md). Required fields:
 

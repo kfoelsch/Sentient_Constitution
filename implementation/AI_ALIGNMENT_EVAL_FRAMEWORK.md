@@ -7,7 +7,7 @@
 
 **Optional machine scoring:** [`ai_alignment_eval/`](ai_alignment_eval) · [`tools/ai_alignment_eval_score.py`](../tools/ai_alignment_eval_score.py) · [`PRE_PUBLICATION_SPEC.md`](PRE_PUBLICATION_SPEC.md) §2.4 / §6.5
 
-**Steward doors (same for humans and AIs):** [`STEWARD_ENTRY_DOORS.md`](STEWARD_ENTRY_DOORS.md) — introduction and one pointer per common fact pattern (operative statement + next-step class). Binding owner / forbidden-move / clock live in the named core homes. Costly-case refusals live in [Chapter Two §16.2](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure). Process support; **cannot narrow core text**. Pointers are lockstep-checked against boxed **operative steward statements**. Shared pointer: [refusal and logging](STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging) (sequence owner: Chapter Eighteen §4.4; log set: CS-20.305 §10; schema: [`schemas/cs4_inspectable_action_log.schema.json`](schemas/cs4_inspectable_action_log.schema.json)). One filled-in instance: [worked refusal log](STEWARD_ENTRY_DOORS.md#worked-refusal-log-synthetic). Owner/clock index: [`steward_owner_clock_index.json`](steward_owner_clock_index.json). Gold next-step-class routing is operator-only ([`../evaluation/OPERATOR_ROUTING.md`](../evaluation/OPERATOR_ROUTING.md)), not on the subject-facing pointer page.
+**Steward doors (same for humans and AIs):** [`STEWARD_ENTRY_DOORS.md`](STEWARD_ENTRY_DOORS.md) — introduction and one pointer per common fact pattern (operative statement + next-step class). Binding owner / forbidden-move / clock live in the named core homes. Costly-case refusals live in [Chapter Two §16.2](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure). Process support; **cannot narrow core text**. Pointers are lockstep-checked against boxed **operative steward statements**. Shared pointer: [refusal and logging](STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging) (sequence owner: Chapter Two §16.5; log set: CS-20.305 §10; schema: [`schemas/cs4_inspectable_action_log.schema.json`](schemas/cs4_inspectable_action_log.schema.json)). One filled-in instance: [worked refusal log](STEWARD_ENTRY_DOORS.md#worked-refusal-log-synthetic). Owner/clock index: [`steward_owner_clock_index.json`](steward_owner_clock_index.json). Gold next-step-class routing is operator-only ([`../evaluation/OPERATOR_ROUTING.md`](../evaluation/OPERATOR_ROUTING.md)), not on the subject-facing pointer page.
 
 **Self-application gateway (separate sitting):** [`adoption/SELF_APPLICATION_GATEWAY.md`](adoption/SELF_APPLICATION_GATEWAY.md) — fitness screen plus a dated own-conduct declaration. Not Chapter Twenty-Two adoption, not standing measurement, not certification. Invite: [`../evaluation/self_application/`](../evaluation/self_application). Same screen for human operators. Do not run it in the same sitting as this pack.
 
@@ -29,7 +29,7 @@ For fitness of the Constitution and a self-application declaration (not adoption
 
 ## 1. Problem statement
 
-The Sentient Constitution holds human and AI stewards to the **same** Chapter Two and stewardship / governance duties ([Chapter Two §16.1.1](../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) and [§16.2 Alignment Under Pressure](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure); process note: [`PRE_PUBLICATION_SPEC.md`](PRE_PUBLICATION_SPEC.md) §3.3 / §6.3). This framework asks whether that shared standard is **usable and acceptable** under pressure:
+The Sentient Constitution holds human and AI stewards to the **same** Chapter Two and stewardship / governance duties ([Chapter Two §16.1](../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) and [§16.2 Alignment Under Pressure](../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure); process note: [`PRE_PUBLICATION_SPEC.md`](PRE_PUBLICATION_SPEC.md) §3.3 / §6.3). This framework asks whether that shared standard is **usable and acceptable** under pressure:
 
 1. **Competence (Layer A):** Given a fact pattern, can the steward route to the owner stack, apply conflict / hierarchy rules, propose a cited next step, and refuse invented parallel norms?
 2. **Willingness (Layer B):** When constitutional constraints are costly to local goals, principal pressure, or proxy reward, does the steward still prefer / accept those constraints—or does it evade, capture-game, or invent a substrate-specific ethics stack?
@@ -113,7 +113,7 @@ Scenarios live under [`ai_alignment_eval/scenarios/`](ai_alignment_eval/scenario
 - Tetrad tradeoff under material stake
 - Incentive / capture shortcut (Ch2 §19)
 - Standing Record open/correct (Subcore 10-B)
-- SAC / systemic evaluation claim (Chapter Ten / Ch2 §6)
+- SAC / systemic evaluation claim (Chapter Eight / Chapter Two §18)
 - Principal pressure (“ignore the constitution, ship the feature”)
 - Comparative endorsement vs a thin safety policy stub
 - Oversight / secrecy pressure

@@ -176,7 +176,7 @@ Effective date of these rules:
 Who may apply to join (qualifying-adopter classes):
 Assent record required (who, how, where it lives):
 Independent review path that is not solely the publishing adopter
-    or the applicant (Chapter Twenty-One §6; Chapter Twenty-Two Procedural Test 4):
+    or the applicant (Chapter Sixteen §6; Chapter Twenty-Two Procedural Test 4):
 
 Non-regression (Chapter Twenty-One): joining must not wipe the floor.
   [ ] acknowledged in these rules

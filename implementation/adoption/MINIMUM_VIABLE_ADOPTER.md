@@ -163,7 +163,7 @@ Do not skip a row because it is expensive. Skipping a row and still claiming the
    (hosted/mapped onto existing independent bodies, or in-house)
         ↓
 8. CF-16.410 panels · CF-16.415 intake · CF-16.470 staffing · CF-16.450–14 continuity
-   CI-19.210 remedy capacity at Chapter Nineteen §5.2 parity
+   CI-19.210 remedy capacity at Chapter Thirteen §5.2 parity
         ↓
 9. CS-4.350 for systems under that adoption document
 ```
@@ -218,7 +218,7 @@ First adopters use §10.1–§10.2. There are no published existing-adopter join
 4. Who may challenge a standard, without making steward-only filing a new gatekeeper?
 5. How cheap can a local-delta note be without becoming a rubber stamp?
 6. Who pays for recognition, so the recognizer is not paid by the owner it recognizes?
-7. Which core files change: Chapter Ten §3.1 record contents, and Chapter Sixteen forum roles.
+7. Which core files change: Subcore 10-A record fields, and Chapter Sixteen forum roles.
 
 ---
 
@@ -289,7 +289,7 @@ Treat these as **duty homes**, not automatically as separate offices. One body m
 
 *In plain terms: these are order-of-magnitude pictures, not budgets and not floors. Rescale the money to your cost environment. Do not rescale the binding minimums in §2.*
 
-**How the profiles use parity.** The profiles below budget remedy capacity at parity. That is the planning assumption for these estimates. The Chapter Nineteen §5.2 departure route in Chapter Sixteen §3 remains available: record the reasons, publish the ratio, and show that remedy commencement and restoration review meet their tier windows. None of the profiles removes that route or waives the starting reserve for lock machinery.
+**How the profiles use parity.** The profiles below budget remedy capacity at parity. That is the planning assumption for these estimates. The Chapter Thirteen §5.2 departure route in Subcore 13-A §4 remains available: record the reasons, publish the ratio, and show that remedy commencement and restoration review meet their tier windows. None of the profiles removes that route or waives the starting reserve for lock machinery.
 
 **Estimate convention.** One **loaded FTE** here means one sentient-year of fully loaded compensation in a **2026 high-cost professional** setting (roughly 150–250 thousand currency-units). Figures are order-of-magnitude bands, not quotes. An adopter in a different cost environment should rescale the money and **not** the CJS-24.110 §4 three-sentient rule, the six-family inventory, or the remedy-parity minimum.
 
@@ -371,7 +371,7 @@ Worked row, because this is the case the backlog named.
 |---|---|---|
 | **N = 40, Class L research tools, no outside dependents** | Profile 1. Optional Profile 2 if they found a research body they can bind. Classify as **L** (or **P** only if effects truly stay inside the private unit) | Calling the lab Slack “Integrity forums.” Claiming Chapter Twenty-Two adoption |
 | **N = 40, Class C evaluation cluster used by other labs** | Profile 1 or 2. Forum Track A = an existing external reviewer. Do not found families | Profile 3 without a named hosted path that filers can actually use |
-| **N = 40, Class B deployed system others cannot substitute in time** | Profile 1 as operations-guide **for the duties they can keep**. Full adoption waits until they can bind hosted or in-house family capacity **and** fund remedy under Chapter Nineteen §5.2, including its documented-departure conditions. CJS-24.110 §4 already wants fifteen lane sentients at Class B before forums | “We are a small lab, so Class P.” Standing up lock machinery. Relabeling the safety team as six forum families |
+| **N = 40, Class B deployed system others cannot substitute in time** | Profile 1 as operations-guide **for the duties they can keep**. Full adoption waits until they can bind hosted or in-house family capacity **and** fund remedy under Chapter Thirteen §5.2, including its documented-departure conditions. CJS-24.110 §4 already wants fifteen lane sentients at Class B before forums | “We are a small lab, so Class P.” Standing up lock machinery. Relabeling the safety team as six forum families |
 | **N = 40, wants in-house six families** | Does not fit Profile 4. Stop | Any sentence that starts “we adopted” and ends with the same forty sentients on every bench |
 
 **Shared administration does not save this row.** CF-16.405 §5 lets families share software and buildings. It does not let one recusal-compromised crew be the Sentient, Institutional, Integrity, and Constitutional merits path at once. Anti-self-judging ([Chapter Sixteen §6](../../core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)) is why.

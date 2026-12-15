@@ -43,7 +43,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.2.1 Certifying a system
 
-- **Where:** [Chapters Eight](../subcore_08.020_system_alignment_certification_evaluation.md), [Nine](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md), [Ten](../subcore_08.060_system_alignment_certification_records_recertification.md), [Subcores 8-A](../subcore_08.010_system_classification.md), [9-A](../subcore_08.030_certification_seats_forum_roles_sequence.md), [10-A](../subcore_08.050_system_certification_record_contents.md).
+- **Where:** [Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md), [Subcores 8-A](../subcore_08.010_system_classification.md), [8-B](../subcore_08.020_system_alignment_certification_evaluation.md), [8-C](../subcore_08.030_certification_seats_forum_roles_sequence.md), [8-D](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md), [8-E](../subcore_08.050_system_certification_record_contents.md), [8-F](../subcore_08.060_system_alignment_certification_records_recertification.md).
 - **What happens:** A system is classed, evaluated against its System Charter, reviewed by the forums, recorded, and recertified on a cycle set by its class.
 - **Principles that bear most:**
   - [Chapter Two §5.1](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (decisions rest on evidence and keep a record of it);
@@ -55,7 +55,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.2.2 Certifying an institution
 
-- **Where:** [Chapters Eleven](../subcore_09.020_institutional_alignment_certification_evaluation.md), [Twelve](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md), [Thirteen](../subcore_09.060_institutional_alignment_certification_records_recertification.md), [Subcores 11-A](../subcore_09.010_institution_class_evaluation_items.md), [12-A](../subcore_09.030_institutional_certification_seats_sequence_readiness.md), [13-A](../subcore_09.050_new_material_authority_system_reopening.md).
+- **Where:** [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md), [Subcores 9-A](../subcore_09.010_institution_class_evaluation_items.md), [9-B](../subcore_09.020_institutional_alignment_certification_evaluation.md), [9-C](../subcore_09.030_institutional_certification_seats_sequence_readiness.md), [9-D](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md), [9-E](../subcore_09.050_new_material_authority_system_reopening.md), [9-F](../subcore_09.060_institutional_alignment_certification_records_recertification.md).
 - **What happens:** The same path for an institution, which also answers for the systems it runs and reopens them when its authority changes.
 - **Principles that bear most:**
   - [Chapter Two §5.1](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) (decisions rest on evidence and keep a record of it);
@@ -68,7 +68,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.3.1 Recording and weighing what happened (standing)
 
-- **Where:** [Chapters Fourteen](../subcore_10.020_standing_assessment.md), [Fifteen](../subcore_10.040_standing_measurement.md), [Sixteen](../subcore_10.060_standing_integration.md), [Seventeen](../core_11.000_contribution_consequences.md), [Eighteen](../core_12.000_violation_consequences.md), [Nineteen](../core_13.000_final_effect_restoration_enforcement.md), [Subcores 14-A to 19-A](../subcore_10.010_standing_record_event_types_fields_custody.md).
+- **Where:** [Chapter Ten](../core_10.000_standing_assessment.md) with [Subcores 10-A to 10-F](../subcore_10.010_standing_record_event_types_fields_custody.md), [Chapter Eleven](../core_11.000_contribution_consequences.md) with [Subcore 11-A](../subcore_11.010_recency_competency_clearance.md), [Chapter Twelve](../core_12.000_violation_consequences.md) with [Subcores 12-A to 12-C](../subcore_12.010_special_locks.md), [Chapter Thirteen](../core_13.000_final_effect_restoration_enforcement.md) with [Subcore 13-A](../subcore_13.010_cross_adopter_checks_remedy_durability.md).
 - **What happens:** Three questions in order: what happened (a Standing Record), how good or bad it was (a slot on the LEQU scale), and what follows (recognition, remedy, locks, and restoration).
 - **Principles that bear most:**
   - [Chapter Two §15.4](../core_02.040_stewardship_capacity_principles.md#154-document-at-action) (record a binding act when it happens);
@@ -80,7 +80,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.3.2 Designating anti-constitutional misconduct
 
-- **Where:** [Chapters Twenty](../core_14.000_misconduct_designation.md), [Subcore 14-A — Twenty-One](../subcore_14.010_misconduct_pattern_applications.md).
+- **Where:** [Chapter Fourteen](../core_14.000_misconduct_designation.md), [Subcore 14-A](../subcore_14.010_misconduct_pattern_applications.md).
 - **What happens:** Only at Violation Axis slot 7 or above, on the Standing Record, with carve-outs for good-faith drafting, dissent, protest, journalism, and protected reporting.
 - **Principles that bear most:**
   - [Chapter Two §3.1.3](../core_02.000_values_principles.md#313-fair-treatment) (same rules, given reasons, and a review);
@@ -92,7 +92,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.1 Bringing and deciding a forum case
 
-- **Where:** [Chapters Sixteen](../core_16.000_forum.md), [Seventeen](../core_17.000_forum_families_escalation_timeliness_support.md), [Subcores 22-A](../subcore_16.010_forum_intake_default_venue.md), [22-B](../subcore_16.020_forum_case_seats_contest_routing.md).
+- **Where:** [Chapters Sixteen](../core_16.000_forum.md) and [Seventeen](../core_17.000_forum_families_escalation_timeliness_support.md), [Subcores 16-A](../subcore_16.010_forum_intake_default_venue.md), [16-B](../subcore_16.020_forum_case_seats_contest_routing.md), [17-A to 17-D](../subcore_17.010_shared_technical_standards.md).
 - **What happens:** A matter is filed free of charge, routed by its primary stakes to one forum family, heard inside the window for its tier, and decided with published reasons.
 - **Principles that bear most:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity) (access paths must be usable in practice);
@@ -104,7 +104,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.4.2 Enforcing an outcome
 
-- **Where:** [Chapters Twenty-Four](../core_19.000_enforcement.md), [Twenty-Six](../subcore_19.010_special_enforcement.md), [Subcore 19-B](../subcore_19.020_special_enforcement_procedure.md).
+- **Where:** [Chapter Nineteen](../core_19.000_enforcement.md), [Subcores 19-A](../subcore_19.010_special_enforcement.md), [19-B](../subcore_19.020_special_enforcement_procedure.md), [19-C](../subcore_19.030_domestic_violence_and_coercive_control.md), [19-D](../subcore_19.040_violence_risk_and_survivor_safeguards.md).
 - **What happens:** An outcome is served, carried out by the least restrictive step that works, and reviewed. Special enforcement covers capture and resistance.
 - **Principles that bear most:**
   - [Chapter Two §7.1](../core_02.000_values_principles.md#71-limitation-discipline) (a restriction must be needed, proved, proportionate, and overseen);
@@ -127,7 +127,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.5.2 Authorizing and steering a governing authority
 
-- **Where:** [Chapter Twenty](../core_20.000_governance.md), [Subcores 27-A to 27-F](../subcore_20.010_governance_disclosure.md).
+- **Where:** [Chapter Twenty](../core_20.000_governance.md), [Subcores 20-A to 20-G](../subcore_20.010_governance_disclosure.md).
 - **What happens:** Authority comes from a legitimate selection, can be recalled, sets stewardship direction in public, and answers the independent offices.
 - **Principles that bear most:**
   - [Chapter Two §17.3](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (the actor is never the independent check on its own act);
@@ -140,7 +140,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.1 Changing the Constitution
 
-- **Where:** [Chapters Twenty-One](../core_21.000_non_regression.md), [Twenty-Nine](../core_22.000_amendment_ratification.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md).
+- **Where:** [Chapter Twenty-One](../core_21.000_non_regression.md), [Subcore 21-A](../subcore_21.010_non_regression_determinations.md), [Chapter Twenty-Two](../core_22.000_amendment_ratification.md).
 - **What happens:** Anyone may propose. A change must pass the substantive non-regression test, decided by the Constitutional Forum, and the three procedural tests.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties);
@@ -150,7 +150,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 #### 1.6.2 Expanding, ranking against other law, and incorporating
 
-- **Where:** [Chapters Twenty-Three](../core_23.000_expansion_supremacy.md), [Thirty-One](../core_24.000_incorporation.md).
+- **Where:** [Chapters Twenty-Three](../core_23.000_expansion_supremacy.md) and [Twenty-Four](../core_24.000_incorporation.md).
 - **What happens:** Protection may be added freely; these chapters set how this Constitution sits beside other legal orders and how an adopter incorporates it.
 - **Principles that bear most:**
   - [Chapter Two §14.1](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (relabeling or rerouting an act does not escape its duties); and
