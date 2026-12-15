@@ -1653,11 +1653,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1720:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1720_ARCHIVED_2026-12-14.md) (base commit `00f3912d0`). Entries retain their original wording.
 
-**Historical moves 1714–1714:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md) (base commit `ba4cff0`). Entries retain their original wording.
-
-**One thousand seven hundred and twenty-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.205 checked: 6 cleanup items (five extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence ladder is a migration candidate together with CI-12.210 and goes to the custodian as a decision. Enforcement item 7 already matches the custodian's CI-4.215 decision: clawback follows an individualized finding with notice and a hearing. No rule changes.
-
-**One thousand seven hundred and twenty-second move (Subcore 3-L2 consistency check; link-label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Checked the three Chapter Sixteen references in the System Certification Record and System Classification Record traces against the Chapter Sixteen source. Corrected the parenthetical chapter number from 21.000 to 16.000 in each. No duty, authority, threshold, clock, or scope changed. The focused list review continues: 48 long lists and 13 inline lists remain in 3-L2.
+**Historical moves 1714–1722:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md) (base commit `7620bdf`). Entries retain their original wording.
 
 **One thousand seven hundred and twenty-third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.210 checked: 2 cleanup items (the file-level Read with list flattened from malformed part groupings into one list with the two topic-routing lines beside it; §7 now names Subcore 13-A §4 as the home of the full remedy-parity funding rules). The §7 parity rules already sit in Chapter Twelve §3.4, Chapter Thirteen §5.2 and Subcore 13-A §4, so nothing moves. No rule changes.
 
@@ -1755,5 +1751,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and seventieth move (Chapter Eight and Chapter Nine §3 two-track diagrams: restore vertical TB house style; custodian decision; 2026-12-14; committed).** At the custodian's direction, switched the two-track Mermaid swimlane diagrams in [Chapter Eight §3](core_08.000_system_alignment_certification_evaluation.md#3-certification-sequence) and [Chapter Nine §3](core_09.000_institutional_alignment_certification_evaluation.md#3-certification-sequence) back to vertical `flowchart TB` (default VIS-CHART-ORIENT-04 house style, removing the `LR` exception notes) while keeping the wrapped labels, independent risk assessment, stakeholder objections, defect loops, and Standing Records boundary.
 
 **One thousand seven hundred and seventy-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 checked: 3 cleanup items (the §3 and §3.3 Read with lists no longer list the file itself; the §4 Read with list ends with a full stop). The §4.5 review-body assignment and Constitutional Review Panel are a migration candidate and go to the custodian as a decision. No rule changes.
+
+**One thousand seven hundred and seventy-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 §4: the previous move put a full stop on the wrong Read with item; it is a semicolon again, since the list continues. No rule changes.
 
 **Next file:** [README.md](README.md)
