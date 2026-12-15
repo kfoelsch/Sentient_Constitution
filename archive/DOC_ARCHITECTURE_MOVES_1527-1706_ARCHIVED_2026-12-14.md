@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1705
+# Archived doc_architecture move history: moves 1527–1706
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -420,3 +420,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.240 checked: 1 cleanup item (bold markup on the CS-8.305 and Subcore 8-A pointer). Checked against **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*): the core already holds the record-relief duty and the anti-circumvention rule, so there are no migration candidates. The tracker also records CI-0.205 to CI-4.235 as done (the tracker update had missed CI rows), CI-4.235 with no changes, and CI-4.215 as checked with a decision pending. No rule changes.
 
 **One thousand seven hundred and fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.250 checked: 3 cleanup items, and the same fix swept across the CI and CF folders. A section's Trace Read with list no longer cites the section itself, in 31 places across 7 CI and 7 CF files. CI-4.245 was checked with no changes. No migration candidates. No rule changes.
+
+**One thousand seven hundred and sixth move (CONSISTENCY-CHECK-01; custodian decision 2026-12-14; committed).** CI-4.215 pay consequences now follow the split in [Subcore 7-N §6 Deferred Rewards](../subcore_07.140_public_compensation_office.md#6-deferred-rewards). §4 says a published rule may reduce rewards not yet paid, including after verified continuity sabotage, willful negligence in continuity planning, or severe control failure; forfeiture or recovery of pay already received is ordered only by a forum under Chapter Twelve, including [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and the institution publishes how it carries out the order. §1 no longer labels continuity sabotage as anti-constitutional misconduct; it routes the conduct for verification under Subcores 3-A to 3-C and leaves the misconduct question to Chapter Fourteen. The orientation lines match.

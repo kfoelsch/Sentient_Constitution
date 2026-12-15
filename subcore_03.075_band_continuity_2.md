@@ -1209,11 +1209,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Treat as downstream of stewardship and governance discipline, not as a license for scale, throughput, or concentration. Apply the following for component tests:
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold);
-    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
+    **Primary assessment:** Treat as downstream of stewardship and governance discipline, not as a license for scale, throughput, or concentration. Apply these outcome component tests:
+    - Outcome measures:
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
+      - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold); and
+      - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
     - Subcore 3-C traceability of definitions to results.
   - Capacity claims fail regardless of nominal scale where they rest on:
     - domination;
