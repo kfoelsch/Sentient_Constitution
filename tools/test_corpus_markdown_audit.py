@@ -275,5 +275,37 @@ class GlossItalicClosedTests(unittest.TestCase):
         self.assertEqual(check_gloss_italic_closed(lines, "f.md"), [])
 
 
+class UnintendedIndentedCodeBlockTests(unittest.TestCase):
+    def test_flags_four_space_list_after_column_zero_table(self) -> None:
+        from corpus_markdown_audit import check_unintended_indented_code_block
+
+        lines = [
+            "| Domain: | Ecology |",
+            "| :--- | :--- |",
+            "| **Owners** | **Article I** |",
+            "",
+            "    - **Note:** this renders as a code block in CommonMark.",
+        ]
+        findings = check_unintended_indented_code_block(lines, "f.md")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("MD-INDENT-CODE-01", findings[0])
+
+    def test_allows_nested_list_and_fenced_code(self) -> None:
+        from corpus_markdown_audit import check_unintended_indented_code_block
+
+        lines = [
+            "- **Outer:**",
+            "  - **Middle:**",
+            "",
+            "    - **Inner:** still inside the outer list.",
+            "",
+            "```markdown",
+            "",
+            "    - **Example:** inside fenced code.",
+            "```",
+        ]
+        self.assertEqual(check_unintended_indented_code_block(lines, "f.md"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
