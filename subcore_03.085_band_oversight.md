@@ -475,7 +475,7 @@ An audit that can choose what to look at, or a system that can decide what is ma
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the heightened-scrutiny test.
   - **Secondary failure:** stretching [Good Faith](subcore_03.070_band_accountability.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
-  - **Tertiary failure:** using credentials, institutional status, or ordinary commercial speech as the test for journalism, when no newsgathering, investigation, or publication functioning as journalism is present.
+  - **Tertiary failure:** misapplying the test for journalism in either direction — denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title, or stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
 
 ---
 
