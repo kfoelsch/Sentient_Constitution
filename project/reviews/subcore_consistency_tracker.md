@@ -197,3 +197,7 @@ Move 1793 applies the definition template to the general harm, forum, record, an
 ### 3-L1 consistency pass (2026-12-14)
 
 Move 1795 applies the definition template to adoption, certification, and timing entries. Cleanup corrected chapter-number references and linked Article XXXIII. No change of meaning was selected. The focused list scan still flags long and inline lists, so plain-wording review and custodian confirmation remain pending.
+
+### Subcore 3 packed-list cleanup (2026-12-14)
+
+Move 1797 separates 17 packed dependency-reference lists in 3-K1, 3-K2, and 3-L1 and splits two adoption failure lists into individual items. Remaining long-list flags include already structured lists and linked citations that need individual review.

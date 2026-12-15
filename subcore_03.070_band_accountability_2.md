@@ -257,7 +257,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
   - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three meaning only.
-  - **Depends on:** [Materiality](subcore_03.085_band_oversight.md#materiality); [Dependency](subcore_03.075_band_continuity_3.md#dependency); [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+  - **Depends on:**
+    - [Materiality](subcore_03.085_band_oversight.md#materiality)
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+    - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line)
 <a id="interested-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](subcore_03.040_apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a body identified who has a material stake in a matter and kept those parties out of the checking seats.

@@ -115,7 +115,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - **Primary failure:**
     - offering an Adoption Charter as proof of adoption, of certification, or that the Adoption Transition is complete; or
     - publishing a named sentient's contact details in place of an office or role contact.
-  - **Secondary failure:** an Adoption Charter that is unpublished, unfindable, dead, or stale (not confirmed within the Adoption Charter review interval of [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)); a named custodian or contact that does not answer inside the check-answer window; entries that contradict a Charter Role Map; a level of trust extended without published reasons; or a departure from technical advice without written reasons.
+  - **Secondary failure:**
+    - The Adoption Charter is unpublished, unfindable, dead, or stale because it was not confirmed within the Adoption Charter review interval of [Chapter Twenty-Two §12.4 Adoption Transition Record and Adoption Charter](core_22.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
+    - The named custodian or contact does not answer inside the check-answer window.
+    - Entries contradict a Charter Role Map.
+    - The level of trust extended lacks published reasons.
+    - A departure from technical advice lacks written reasons.
   - **Tertiary failure:** using the level of trust extended to refuse a lawful gatekeeper check, or to widen disclosure beyond [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 
 ---
@@ -241,7 +246,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - presenting provisional entries as settled, or letting them run on after the final gate without a published Adoption Charter;
     - using the Adoption Transition Record to postpone a duty that already binds, or to treat an open attainment gap as a defense to violation of a restraint duty; or
     - closing the Adoption Transition Record without the hand-over, so that no published document names the custodian and contact.
-  - **Secondary failure:** an Adoption Transition Record that is out of date; a gate passed with no evidence recorded; a ledger entry with no starting measure or dated path; or provisional entries that outlast their stated period.
+  - **Secondary failure:**
+    - The Adoption Transition Record is out of date.
+    - A gate passes with no evidence recorded.
+    - A ledger entry has no starting measure or dated path.
+    - Provisional entries outlast their stated period.
   - **Tertiary failure:** archiving the Adoption Transition Record in a way that erases or hides the history of the transition.
 
 ---
@@ -333,7 +342,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a violation finding for standing, which Chapter Ten owns; or
     - a defense that the design looks sound, offered against results that are in fact misaligned —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+  - **Depends on:**
+    - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
   - The three causes, their limits, and their effect on the count of clean recertifications are stated in [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment); the effect on an Institution is stated in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three meaning only.
 <a id="cause-finding-a"></a>
 - **How to measure and assess**
@@ -381,7 +393,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome; or
     - a recommendation with no consequence for the outcome —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification); [Full Certification](subcore_03.075_band_continuity.md#full-certification); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **Depends on:**
+    - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification)
+    - [Full Certification](subcore_03.075_band_continuity.md#full-certification)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
   - The three kinds, what each certification condition must name, and the verification before go-live are stated in [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate); the consequence of a certification condition missed twice or materially violated is stated in [Subcore 8-D §4.4 Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation); this entry is the Chapter Three meaning only.
 <a id="certification-condition-a"></a>
 - **How to measure and assess**
@@ -482,7 +497,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - the operation of a certified System between passes; or
     - the outcome itself, which a certification pass ends in and does not equal —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Lead Forum](subcore_03.075_band_continuity.md#lead-forum); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+  - **Depends on:**
+    - [Lead Forum](subcore_03.075_band_continuity.md#lead-forum)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
   - The order of the work is stated in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence), and the new record for each later certification pass in [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three meaning only.
 <a id="certification-pass-a"></a>
 - **How to measure and assess**
@@ -629,7 +647,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - the System's own certification outcome, which the Institution's pass never re-judges; or
     - the one-System evaluation, where the Institution and its System share one certification pass and one System Certification Record —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Portfolio](subcore_03.075_band_continuity.md#portfolio); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **Depends on:**
+    - [Portfolio](subcore_03.075_band_continuity.md#portfolio)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
   - The cited System entries are stated in [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and the effect of a cited System's failure, withdrawal, or expiry in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three meaning only.
 <a id="cited-system-a"></a>
 - **How to measure and assess**
@@ -675,7 +696,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a failed recertification, which finds current misalignment and restarts the count at zero; or
     - a recertification that finds no current misalignment but shows an indicator of impending misalignment, which is not a failure and is not clean —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Recertification](subcore_03.075_band_continuity.md#recertification); [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification); [Full Certification](subcore_03.075_band_continuity.md#full-certification).
+  - **Depends on:**
+    - [Recertification](subcore_03.075_band_continuity.md#recertification)
+    - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification)
+    - [Full Certification](subcore_03.075_band_continuity.md#full-certification)
   - The count and the requirements for full certification are stated in [Subcore 8-F §4.3.1 The Two Statuses](subcore_08.060_system_alignment_certification_records_recertification.md#431-the-two-statuses); this entry is the Chapter Three meaning only.
 <a id="clean-recertification-a"></a>
 - **How to measure and assess**
@@ -828,7 +852,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Recertification](subcore_03.075_band_continuity.md#recertification), which runs on the schedule; or
     - the first certification of a System —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Reopened Review](subcore_03.075_band_continuity.md#reopened-review); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **Depends on:**
+    - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
+    - [Reopened Review](subcore_03.075_band_continuity.md#reopened-review)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
   - The choice among these responses is stated in [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), and the new System Certification Record in [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three meaning only.
 <a id="fresh-review-a"></a>
 - **How to measure and assess**
@@ -1025,7 +1052,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a violation of standing, which Chapter Ten owns; or
     - the currency of a cited System's certification, which comes from the Systems' own System Certification Records —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Reopened Review](subcore_03.075_band_continuity.md#reopened-review); [Cited System](subcore_03.075_band_continuity.md#cited-system); [Cause Finding](subcore_03.075_band_continuity.md#cause-finding); [Institution](subcore_03.075_band_continuity_3.md#institution).
+  - **Depends on:**
+    - [Reopened Review](subcore_03.075_band_continuity.md#reopened-review)
+    - [Cited System](subcore_03.075_band_continuity.md#cited-system)
+    - [Cause Finding](subcore_03.075_band_continuity.md#cause-finding)
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
   - The reopening grounds, the materiality filter, and the notice are stated in [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems); this entry is the Chapter Three meaning only.
 <a id="governance-violation-a"></a>
 - **How to measure and assess**
@@ -1068,7 +1099,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Rule:** Assign the Institution’s class by its greatest material impact through its Systems and its own decisions and holdings.
     - **Not a defense:** The Institution’s class does not re-decide the separate class of a System.
   - **Out of scope:** the separate class of a System in the Institution's [Portfolio](subcore_03.075_band_continuity.md#portfolio), which is decided for that System and is not re-decided by the Institution's evaluation.
-  - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Portfolio](subcore_03.075_band_continuity.md#portfolio); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+  - **Depends on:**
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
+    - [Portfolio](subcore_03.075_band_continuity.md#portfolio)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
   - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); this entry is the Chapter Three meaning only.
 <a id="institution-class-a"></a>
 - **How to measure and assess**
@@ -1129,7 +1163,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - forum-to-forum referral and sending for ruling under Chapter Sixteen; or
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter); [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
+  - **Depends on:**
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
+    - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter)
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification)
   - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); this entry is the Chapter Three meaning only.
 <a id="institutional-alignment-certification-a"></a>
 - **How to measure and assess**
@@ -1232,7 +1269,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Rule:** Evaluate materially in-scope data handled by the Institution outside its Systems under the most restrictive applicable handling rules.
     - **Not a defense:** System-level evaluation alone does not cover the Institution’s separate handling.
   - **Out of scope:** data handled inside a System, which is evaluated and recorded once under the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and cited in the Institutional Certification Record.
-  - **Depends on:** [Institution](subcore_03.075_band_continuity_3.md#institution); [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record).
+  - **Depends on:**
+    - [Institution](subcore_03.075_band_continuity_3.md#institution)
+    - [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record)
   - The institutional evaluation, recording, and reevaluation requirements are stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8, [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation); this entry is the Chapter Three meaning only.
 <a id="institutional-data-types-and-handling-a"></a>
 - **How to measure and assess**
@@ -1364,7 +1405,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a component forum or authority, which gives a bounded component finding; or
     - the record seat holder, who keeps the System or Institutional Certification Record, since the lead forum directs the sequence and does not hold the [Record Seat](subcore_03.070_band_accountability_2.md#record-seat) on the same act —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Record Seat](subcore_03.070_band_accountability_2.md#record-seat); [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat).
+  - **Depends on:**
+    - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
+    - [Record Seat](subcore_03.070_band_accountability_2.md#record-seat)
+    - [Verify-or-Authorize Seat](subcore_03.070_band_accountability_2.md#verify-or-authorize-seat)
   - The lead forum's steps are stated in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence); its place among the four seats is stated in [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification); this entry is the Chapter Three meaning only.
 <a id="lead-forum-a"></a>
 - **How to measure and assess**
@@ -1457,7 +1501,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - more of what the Institutional Certification Record already evaluated; or
     - a new System, which goes live on its own certification, unless it also gives the Institution authority that the Institutional Certification Record does not cover —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
+  - **Depends on:**
+    - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
+    - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)
   - What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) and [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority); the wait is stated in **Article XIII-C** (*Recertification for New Material Authority*); this entry is the Chapter Three meaning only.
 <a id="new-material-authority-a"></a>
 - **How to measure and assess**
@@ -1561,7 +1608,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - an Institution that runs no System, which has an Institutional Certification Record on its own; or
     - the cascade from a System's certification beyond its rules 1 and 2, which are the only rules of it that apply here —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+  - **Depends on:**
+    - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
+    - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record)
   - The one-System case is stated in [Subcore 9-B §2.1 Who Is Certified](subcore_09.020_institutional_alignment_certification_evaluation.md#21-who-is-certified), and the denial and revocation grounds in [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution); this entry is the Chapter Three meaning only.
 <a id="one-system-evaluation-a"></a>
 - **How to measure and assess**
@@ -1907,7 +1957,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Certification Condition](subcore_03.075_band_continuity.md#certification-condition), which is a requirement the operator meets, where a reliance limit bounds what others may rely on; or
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which postpones or blocks an action or outcome —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); [Certification Condition](subcore_03.075_band_continuity.md#certification-condition).
+  - **Depends on:**
+    - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
+    - [Certification Condition](subcore_03.075_band_continuity.md#certification-condition)
   - The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits), the limits during a contest in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain), and the bar on go-live in [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate); this entry is the Chapter Three meaning only.
 <a id="reliance-limits-a"></a>
 - **How to measure and assess**
@@ -1953,7 +2006,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Recertification](subcore_03.075_band_continuity.md#recertification), which runs on the schedule; or
     - a [Fresh Review](subcore_03.075_band_continuity.md#fresh-review), which the forum orders in answer to a certification defect and which Chapter Eight lists beside reopening —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Certification Pass](subcore_03.075_band_continuity.md#certification-pass); [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger); [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+  - **Depends on:**
+    - [Certification Pass](subcore_03.075_band_continuity.md#certification-pass)
+    - [Reopening Trigger](subcore_03.075_band_continuity.md#reopening-trigger)
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record)
   - The triggers and the new System Certification Record are stated in [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three meaning only.
 <a id="reopened-review-a"></a>
 - **How to measure and assess**

@@ -1300,7 +1300,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
     - the [Challenge Path](subcore_03.075_band_continuity.md#challenge-path), which is the published route a challenge travels, or the challenge itself, which [Contestability](subcore_03.070_band_accountability.md#contestability) governs; or
     - a finding that the official record is wrong, which only a decision on the challenge can reach —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Contestability](subcore_03.070_band_accountability.md#contestability); [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat); [Record Integrity](subcore_03.070_band_accountability.md#record-integrity).
+  - **Depends on:**
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat)
+    - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity)
   - How a challenge is logged, marked, and routed is stated in [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); this entry is the Chapter Three meaning only.
 <a id="under-challenge-a"></a>
 - **How to measure and assess**
