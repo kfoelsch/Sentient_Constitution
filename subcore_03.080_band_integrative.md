@@ -142,7 +142,7 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Downstream: Principles: [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers); [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Owner floor:
-  - [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (27.000); and
+  - [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); and
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
   - within this Subcore:
@@ -216,7 +216,7 @@ A constitution with many parts can be played off against itself: one rule cited 
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); and
   - [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Owner floor:
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (27.000 §6.1), which supplies the *political-equality floor for foundational constitutional choice* and the *durable political-voice floor*; and
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1), which supplies the *political-equality floor for foundational constitutional choice* and the *durable political-voice floor*; and
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Read with:
   - [Constitutional Contract Layer](subcore_03.080_band_integrative.md#constitutional-contract-layer),
@@ -281,8 +281,8 @@ A constitution with many parts can be played off against itself: one rule cited 
 
 - Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
 - Owner floor:
-  - [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (27.000 §3);
-  - [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1);
+  - [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (20.000 §3);
+  - [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (20.000 §3.1);
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Read with:
@@ -764,7 +764,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3); [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3); [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
-- Read with: [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness), [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and [Chapter Twenty-Three §5.2 Stricter External Protections](core_23.000_expansion_supremacy.md#52-stricter-external-protections) (30.000 §5.2).
+- Read with: [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness), [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and [Chapter Twenty-Three §5.2 Stricter External Protections](core_23.000_expansion_supremacy.md#52-stricter-external-protections) (23.000 §5.2).
 
 </details>
 
@@ -1154,7 +1154,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 
 - Downstream: Principles: [Chapter Two §19.4 Misalignment Correction and Capture Response](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) (2.050 §19.4).
 - Cluster component: [Incentive Alignment, Proxy Integrity, and Contingent Settlement](subcore_03.080_band_integrative.md#incentive-alignment-semi-independent)
-- Read with: [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment); [Misalignment Detection](subcore_03.080_band_integrative.md#misalignment-detection); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) (18.000 §4.4.2).
+- Read with: [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment); [Misalignment Detection](subcore_03.080_band_integrative.md#misalignment-detection); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2).
 
 </details>
 
@@ -1256,7 +1256,7 @@ See **Anti-Segmentation Principle**.
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim under incorporation and custody;
   - [14. Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (binding source identification).
-- Downstream: [Chapter Twenty-Four — Incorporation bridge](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (31.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
+- Downstream: [Chapter Twenty-Four — Incorporation bridge](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*which adopted **implementation text** text is binding, edition pinning, custody chain, and anti-drift discipline*).
 - Read with: [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) and [Constitutional Constraint](subcore_03.080_band_integrative.md#constitutional-constraint).
 - Read with: [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*positive domain→owner map*, sections 6–11).
 
@@ -1321,9 +1321,9 @@ See **Anti-Segmentation Principle**.
 - Downstream:
   - [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (2.030 §14) (integrated reading and last-resort hierarchy);
   - [Chapter Two §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*single conflict procedure, including incorporation layer*);
-  - [Chapter Twenty-Three — Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (30.000);
-  - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (31.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
-- Downstream: [Chapter Four — Owner Non-Relocation](core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (28.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the core.
+  - [Chapter Twenty-Three — Internal Hierarchy for Adopters](core_23.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (23.000);
+  - [Chapter Twenty-Four](core_24.000_incorporation.md#chapter-twenty-four-incorporation-bridge) (24.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
+- Downstream: [Chapter Four — Owner Non-Relocation](core_04.000_rights_part_a.md#22-owner-non-relocation) (4.000); [Chapter Twenty-One §7 Work This Chapter Leaves to Other Chapters](core_21.000_non_regression.md#7-work-this-chapter-leaves-to-other-chapters) (21.000 §7) (*owner non-relocation applied locally*); chapter opening owner statements across the core.
 - Read with:
   - which text and which owner:
     - [Corpus](subcore_03.080_band_integrative.md#corpus);

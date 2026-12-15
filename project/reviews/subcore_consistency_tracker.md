@@ -206,3 +206,7 @@ Move 1797 separates 17 packed dependency-reference lists in 3-K1, 3-K2, and 3-L1
 ### 3-L3 and 3-K3 definition follow-up (2026-12-14)
 
 Move 1800 applies the definition template to the remaining general 3-L3 entries and two general incident entries in 3-K3. Specialized 3-K3 entries remain for custodian review. Long-list and plain-wording advisories remain.
+
+### Subcore 3 chapter-reference follow-up (2026-12-14)
+
+Move 1801 corrects 14 numeric chapter labels in 3-M, 3-N, 3-O1, and 3-O2 against the chapter registry. Custodian confirmation remains pending for the checked files.

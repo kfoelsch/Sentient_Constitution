@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1752:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1752_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1752_ARCHIVED_2026-12-14.md) (base commit `9e0ed2098`). Entries retain their original wording.
+**Historical moves 1527–1753:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1753_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1753_ARCHIVED_2026-12-14.md) (base commit `227723984`). Entries retain their original wording.
 
 **Historical moves 1714–1751:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1751_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1751_ARCHIVED_2026-12-15.md) (base commit `1f1c737`). Entries retain their original wording.
-
-**One thousand seven hundred and fifty-third move (Subcore 3-L2 consistency check; rule grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped System Alignment Certification’s Rule statements under audit role, separate audit custody and System Certification Record contents, and constitutional aims. The sibling audit modes and all existing duties remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 39 long lists and 0 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and fifty-fourth move (Subcore 3-L2 consistency check; Trace grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the Shared-System Capacity, Constitutional Efficiency, and Avoidable Burden “Read with” pointers by stewardship, capacity, constraints, and measurement roles. All references remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 36 long lists and 0 inline lists remaining in 3-L2.
 
@@ -1754,5 +1752,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand seven hundred and ninety-ninth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.450 checked: 1 cleanup item (a split CS-4.345 §8 cite in §10 is now one named link). The migration candidates were carried out in the previous move. No rule changes.
 
 **One thousand eight hundredth move (Subcore 3-L3 and 3-K3 definition cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to the remaining dependency, System, System Charter, Institutional Charter, and continuity definitions in 3-L3 and the two general incident definitions in 3-K3. Preserved existing source conditions and exclusions. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand eight hundred and first move (Subcore 3 chapter-reference labels; custodian asked to continue; 2026-12-14; uncommitted).** Corrected 14 numeric chapter labels in 3-M, 3-N, 3-O1, and 3-O2 against the chapter registry. Links and source wording remain unchanged. This is a citation cleanup with no change to duties, authority, thresholds, clocks, or scope.
 
 **Next file:** [README.md](README.md)

@@ -341,8 +341,8 @@ An audit that can choose what to look at, or a system that can decide what is ma
     - [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*); and
     - [Article XXVI-B](core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*); and
   - **formal decisions:**
-    - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (20.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*); and
-    - [Chapter Twenty-Two §4](core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (29.000 §4) (*Heightened Review for Rights-Affecting Changes*).
+    - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6) (*Violation Axis Slot 7–9 Anti-Constitutional Designation*); and
+    - [Chapter Twenty-Two §4](core_22.000_amendment_ratification.md#4-heightened-review-for-rights-affecting-changes) (22.000 §4) (*Heightened Review for Rights-Affecting Changes*).
 
 </details>
 

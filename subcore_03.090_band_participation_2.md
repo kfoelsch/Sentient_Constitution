@@ -1686,7 +1686,7 @@ See **Anti-Segmentation Principle**.
   - [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*judged by present ability, whether it grows or falls*), and
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (27.000 §6.1) no-age-proxy discipline.
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1) no-age-proxy discipline.
 - Boundary: this entry is the scaling rule for how a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) takes part and exercises rights. It does not define who counts as developing, and it does not replace [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard) for decisions made about them.
 </details>
 

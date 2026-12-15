@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1752
+# Archived doc_architecture move history: moves 1527–1753
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -484,3 +484,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and forty-ninth move (Subcore 3-L2 consistency check; Trace grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the System Certification Record, System Classification Record, and System Data Types Record “Read with” pointers by process, record scope, assurance, attribution, and standing roles. All ten, eleven, and ten references remain present with their original targets. No duty, authority, threshold, clock, or scope changed. The focused list review had 45 long lists and 0 inline lists remaining in 3-L2.
 
 **One thousand seven hundred and fifty-second move (Subcore 3-L2 consistency check; measurement and failure-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Risk Evaluation’s read-with pointers and the Wellbeing definition’s read-with references, secondary co-measures, and secondary failure conditions by topic. All items and links remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 40 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-third move (Subcore 3-L2 consistency check; rule grouping cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped System Alignment Certification’s Rule statements under audit role, separate audit custody and System Certification Record contents, and constitutional aims. The sibling audit modes and all existing duties remain unchanged. No duty, authority, threshold, clock, or scope changed. The focused list review had 39 long lists and 0 inline lists remaining in 3-L2.
