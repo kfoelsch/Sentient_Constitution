@@ -317,7 +317,7 @@ The assigned forums must give affected sentients practicable, accessible ways to
 Every submission made during review goes into one **review submissions log**, kept by the record seat holder as part of the System Certification Record. The log works this way:
 
 - **Sending and logging:**
-  - **Where to send a submission:** to the record seat holder or to any assigned forum. A forum that receives one passes it to the record seat holder inside the [matching intake target](subcore_03.075_band_continuity.md#tier-window) ([CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*)).
+  - **Where to send a submission:** to the record seat holder or to any assigned forum. A forum that receives one passes it to the record seat holder inside the [matching intake target](subcore_03.075_band_continuity.md#tier-window) ([Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
   - **What the record seat holder does:** it logs the submission with its date, its source, and the forum it bears on. It tells the submitter it was received, sends it to that forum, and later enters what the forum did with it.
 - **Fair handling:**
   - **No gatekeeping:** the record seat holder does not judge a submission's relevance or weight, and may not refuse, drop, or delay it.

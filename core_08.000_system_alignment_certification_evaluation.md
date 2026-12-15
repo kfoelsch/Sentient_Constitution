@@ -32,14 +32,32 @@ The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_sys
 ### 3. Certification Sequence
 
 ```mermaid
-flowchart TD
-  A[Classify the system] --> B[Evaluate required domains]
-  B --> C[Independent forum review]
-  C --> D[Disposition and any conditions]
-  D --> E[Verify notice and go-live prerequisites]
-  E --> F[Publish and maintain the System Certification Record]
-  F --> G[Monitor, challenge, and recertify]
-  G --> H[Reopen when a trigger applies]
+flowchart TB
+  subgraph Sys["System and Operator"]
+    direction TB
+    S1["1. Classify system<br/>and submit evidence"]
+    S2["2. Assess risk and<br/>plan safeguards"]
+    S3["3. Complete notice and<br/>go-live prerequisites"]
+    S4["4. Operate, monitor,<br/>and respond to incidents"]
+  end
+  subgraph Con["Constitutional Forums and Oversight"]
+    direction TB
+    C1["A. Verify class and<br/>independent risk assessment"]
+    C2["B. Evaluate domains and<br/>verify risk disclosure"]
+    C3["C. Independent forum review<br/>and stakeholder objections"]
+    C4["D. Issue disposition and<br/>certification conditions"]
+    C5["E. Verify prerequisites and<br/>publish Certification Record"]
+    C6["F. Hear challenges,<br/>recertify, or reopen"]
+    C4 ~~~ C5
+    C5 ~~~ C6
+  end
+  ST[["Chapter Ten: Standing Records<br/>(verified inputs only)"]]
+
+  S1 --> S2 --> C1 --> C2 --> C3 --> C4
+  C4 -->|Certified| S3 --> C5 --> S4 --> C6
+  C4 -.->|Not certified:<br/>hold go-live and fix| S2
+  C6 -.->|Recertify or reopen| S2
+  C5 -.->|Verified inputs only| ST
 ```
 
 The disposition may be full, provisional, or not certified under the applicable standards. Certification conditions required before go-live must be completed and independently verified. The forum procedure, outcomes, and go-live rules are in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).
@@ -54,6 +72,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.160_public_infrastructure_office.md](subcore_07.160_public_infrastructure_office.md)
+**Previous file:** [subcore_07.190_public_standards_office.md](subcore_07.190_public_standards_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

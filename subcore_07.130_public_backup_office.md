@@ -105,6 +105,7 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 - **Lent staff answer to the work:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
 - **No stake:** no member is lent to an institution in which they hold a [material stake](core_00.000_preamble.md#material-stake), or to a matter in which they have a conflict under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.
+- **Competency gate:** the gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
 
 <a id="4-general-reserve-capacity"></a>
 ### 4. General Reserve Capacity
@@ -251,7 +252,9 @@ The office works with other bodies as follows:
 
 *In plain terms: the office shows what it did, what it cost, and how ready it is, and anyone affected can challenge it.*
 
-**Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient. It reports each year.
+**Records:** the office publishes its capacity, its reserve corps size by field, its lending and handovers, their costs, its training numbers and results, and the results of independent audits, without identifying any sentient.
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering reserve corps readiness by field, open cross-training numbers and outcomes, every lending call and public-function handover with its cause, cost, and duration, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). An institution, a trainee, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 

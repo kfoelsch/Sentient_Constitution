@@ -2,7 +2,7 @@
   "rule": "TIME-LOCK-01",
   "note": "Where the tier windows are owned, and every copy that must follow them. Numbers live in the owners, never here. Add a copy here when a section quotes the tier figures; the audit reads the owners and rebuilds the copy.",
   "sources": {
-    "stage_table": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md",
+    "stage_table": "subcore_17.020_stage_targets_outer_bounds.md",
     "outer_bounds": "core_17.000_forum_families_escalation_timeliness_support.md"
   },
   "tables": [
@@ -19,7 +19,7 @@
   ],
   "phrases": [
     { "file": "core_17.000_forum_families_escalation_timeliness_support.md" },
-    { "file": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md" },
+    { "file": "subcore_17.020_stage_targets_outer_bounds.md" },
     { "file": "guides/CONCEPTUAL_OVERVIEW.md" }
   ]
 }

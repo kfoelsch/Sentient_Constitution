@@ -5,6 +5,8 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. Until 2026-11-21 its text was in Chapter Twenty-One: §3 was the intake table of §5.1 (*Intakes*), §4 was the body of §5.2 (*Seats in a Forum Case*), and §§5–7 were the bodies of §§5.4–5.6 (*Contests of Certification Records*, *of Standing Records*, and *of Adoption Transition Records*). Chapter Sixteen, which replaced Chapter Twenty-One, keeps one line for each guarantee and links the full text here.
 >
+> On 2026-12-15 its §9 was added from §5 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
+>
 > **Upstream:** [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 16-A](subcore_16.010_forum_intake_default_venue.md#subcore-16-a-forum-intake-and-default-venue) (*forum intake and default venue*).
 > **Downstream:** [CF-16.420](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-16.415](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
@@ -27,7 +29,7 @@
 
 *In plain terms: Chapter Sixteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
-Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, and the full rules for contesting a Standing Record or an Adoption Transition Record. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+Subcore 16-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers. [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 <details>
@@ -191,7 +193,7 @@ A Standing-Record contest is a [Review Case](subcore_03.070_band_accountability_
 
 - **Raising a challenge:**
   - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (*Challenge Received on the Standing Record*); the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
-  - Where the record-opening authority was a Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
+  - Where the record-opening authority was a Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
   - A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
     - **Wrong or incomplete:**
       - wrong;
@@ -252,7 +254,7 @@ A contest of an [Adoption Transition Record](subcore_03.075_band_continuity.md#a
 Who hears the contest:
 
 - A contest of an enforcement-readiness declaration is decided by a party independent of the ledger owner ([**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*)).
-- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*) decides the contest, and this section applies from the time a forum is ready.
+- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Subcore 4-C §11.4 Interim Enforcement of Restraint Duties](subcore_04.090_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties) decides the contest, and this section applies from the time a forum is ready.
 - The forum is chosen under **section 4**, so no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision or declaration holds a seat on the review.
 
 Routing follows the real issue in the contest:
@@ -276,6 +278,81 @@ The forum's job is to review the contested decision or entry and the way it is b
 The forum must **not** set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Seventeen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
 **Adoption Charter entries:** A contest of an entry in an adopter's [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
+
+<a id="8-review-body-assignment-and-the-constitutional-review-panel"></a>
+### 8. Review-Body Assignment and the Constitutional Review Panel
+
+*In plain terms: every adopter publishes who hears each kind of appeal. Constitutional questions go to the Constitutional Forums, and a manifest constitutional error in a Constitutional Forum ruling goes to a separately formed Constitutional Review Panel that fixes only that error.*
+
+This section sets who reviews a forum decision. The outcomes a review body may order, and the records of appeal and secondary review, are in **CF-16.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*).
+
+**Review-body assignment.** Adopting documents must publish which body hears each appeal, secondary review, emergency review, and manifest-constitutional-error review. The assignment must identify the reviewer by forum family, panel type, appointing or selection method, and independence safeguards. Unless a more specific constitutional rule controls:
+
+- ordinary party-bound appeals may be heard by a conflict-screened appellate or secondary-review panel within the same forum family, if that panel did not participate in the challenged decision and has authority to correct material error;
+- high-impact, Rights-Floor, constitutional, structurally precedential, or hard-to-reverse determinations must be reviewed by a meaningfully independent secondary-review body, ordinarily in the same forum family when an independent panel can be constituted;
+- constitutional-meaning, constitutional-validity, supremacy, action-beyond-lawful-authority, or class-wide structural-remedy issues must be sent for ruling or appealed to the **Constitutional** forum family, subject to [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*) and [Chapter Seventeen §4](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Escalation and Questions for Ruling*);
+- manifest constitutional error in a non-Constitutional Forum ruling is reviewed by the forum family that would have had lawful authority over the controlling constitutional issue, with **Constitutional** forums deciding constitutional meaning, validity, supremacy, and class-wide structural remedy;
+- manifest constitutional error in a **Constitutional** forum ruling is reviewed by a specially constituted **Constitutional Review Panel** that is structurally separate from the originating panel, has no overlapping decision-makers, and is selected under published rotation, recusal, and conflict-screening rules sufficient to prevent the originating body or appointing chain from controlling the review;
+- where the claimed error is capture, conflict, recusal failure, biased panel participation, evidence-control dependency, retaliation, or the forum judging its own integrity violation, reviewer assignment follows **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) anti-self-judging and backup-routing rules before any merits review proceeds; and
+- where no independent same-family reviewer can lawfully be constituted in time to prevent material harm, backup routing, sending a question for ruling, emergency adjudication, or external assurance must be used only to the extent needed to preserve a lawful and contestable merits review.
+
+**Constitutional Review Panel staffing and status.** The **Constitutional Review Panel** for manifest constitutional error is a special review panel inside the **Constitutional** forum family. It is not a seventh forum family, not a permanent superior forum over all other families, and not an ordinary merits adjudicative layer. Each adopting system must maintain, under **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), a published **constitutional-review reserve roster** sufficient to form that panel on short notice. The roster must:
+
+- be selected through a published, auditable, multi-source appointment, rotation, or sortition-compatible method that prevents durable control by the originating panel, a single appointing authority, an interested institution, or a stakeholder bloc;
+- include only adjudicators who satisfy Constitutional Forum competence requirements, including competence in constitutional interpretation, authority-stack analysis, Rights-Floor review, remedy limits, and forum-family routing;
+- include enough reserve and substitute members to survive foreseeable recusal, incapacity, emergency, and capture-sensitive cases without repeatedly returning to the same small cadre;
+- exclude any member of the originating panel, anyone who materially participated in the challenged ruling, and anyone in a dependency, supervisory, appointment, disciplinary, or promotion chain that would make review functionally controlled by the originating body;
+- apply the disclosure, recusal, panel-formation, inability-to-form, and backup-activation rules in **CF-16.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review;
+- use independent clerical, records, accessibility, and forensic-support arrangements where ordinary Constitutional Forum administration is materially implicated in the challenged error; and
+- publish a panel-formation record identifying the roster source, selection method, recusals, substitutions, competence basis, independence safeguards, and any reason emergency or reduced-panel procedures were used.
+
+Adopting documents may use Constitutional Forum members, reserve Constitutional adjudicators, qualified retired or former Constitutional adjudicators, qualified cross-region Constitutional adjudicators, or other adjudicators who independently satisfy the Constitutional Forum competence and independence requirement. Cross-family adjudicators may serve only if they meet that requirement and if their service does not transfer constitutional-meaning authority out of the **Constitutional** forum family. Technical, Institutional, Environment, Sentient, or Integrity expertise may be supplied through questions for ruling, specialist assistance, or component findings, but those roles do not vote on the constitutional disposition unless the member is lawfully seated as a Constitutional review-panel adjudicator.
+
+**Relationship to other forums.** The Constitutional Review Panel reviews only the manifest constitutional-error question and remedies necessary to prevent the challenged ruling from hardening unlawfully. It may freeze, suspend, narrow, vacate, remand, send a question for ruling, or state a corrected constitutional rule within that limited review. It must not:
+
+- retry ordinary facts, credibility, sanctions, technical standards, ecological merits, institutional mandate, alignment certification, or other primary-stakes questions assigned to another forum family, except to the extent a constitutional floor makes the challenged disposition unlawful;
+- displace another forum family's lawful jurisdiction after the constitutional error is corrected;
+- convert specialist evidence or component findings into general constitutional doctrine without the publication, decision, and disposition-effect records required by **CF-16.420 §3** (*Disposition-Effect Categories and Record Labels*) and Chapter Sixteen;
+- retain supervision over implementation except for compliance milestones necessary to effectuate its freeze, remand, vacatur, correction, or restoration order; or
+- use manifest-error review to bypass **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) where the real issue is capture, recusal failure, retaliation, evidence-control dependency, or self-judging.
+
+Other forum families must treat the Constitutional Review Panel's constitutional holding, freeze, and remand instructions as binding within the disposition-effect category assigned on the Forum Case Record. They retain authority over their assigned component or merits questions unless the panel's constitutional ruling lawfully narrows, vacates, or remands that action.
+
+**No general portfolio.** The Constitutional Review Panel's standing responsibilities are limited to maintaining readiness, deciding assigned manifest-constitutional-error reviews, issuing necessary interim preservation orders, sending or receiving component questions for ruling needed for that review, publishing reasons and disposition-effect labels, and reporting anonymized or structural recurrence patterns to the proper forum-governance or integrity channel. It must not issue advisory opinions, initiate cases on its own, supervise other forum families generally, manage system alignment, conduct discipline, set ordinary technical standards, or become a routine appellate layer for disagreement with lawful Constitutional Forum judgments.
+
+Finality, exhaustion, or disposition-effect labeling must not be used to avoid the reviewer assigned above. A request for manifest-constitutional-error review must identify the controlling constitutional floor, authority-stack conflict, Rights-Floor violation, or impossible reading alleged. Mere disagreement with weighing, credibility, remedy choice, or ordinary legal interpretation does not trigger this lane unless the Forum Case Record shows a non-frivolous material basis that the ruling cannot lawfully harden under this Constitution.
+
+<a id="9-shared-administration-and-objective-assignment-safeguards"></a>
+### 9. Shared Administration and Objective Assignment Safeguards
+
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
+
+- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
+- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
+- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
+- [Forum Family, Technical](subcore_03.070_band_accountability_3.md#forum-family-technical) · [O](subcore_03.070_band_accountability_3.md#forum-family-technical) · [M](subcore_03.070_band_accountability_3.md#forum-family-technical-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-technical-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-technical-c)
+
+</details>
+
+<br>
+
+*In plain terms: shared administration can save resources, but assignment must remain objective and independent.*
+
+Adopting systems may share buildings, clerks, technology, records systems, libraries, and other administrative services across families only if shared administration does not compromise independence or routing integrity.
+
+Where more than one forum, region, or chamber can hear a matter, assignment and internal distribution rules must be:
+
+- published in advance;
+- based on objective and reviewable criteria;
+- resistant to manipulation for preferred outcomes, preferred judges, or partisan concentration;
+- auditable after the fact.
+
+Internal administrative convenience must not become a covert routing mechanism that defeats primary-stakes allocation or anti-self-judging protections.
 
 ---
 

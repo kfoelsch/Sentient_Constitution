@@ -597,7 +597,7 @@ Adopters must maintain documented, auditable, and challengeable role definitions
 - set participation terms; or
 - release evidence.
 
-The seat types and boundaries are fixed in **CI-20.205 §6** (*Seat catalog*), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
+The seat types and boundaries are fixed in [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries), which a local role definition instantiates and may not enlarge. Constitutional duties must not depend on single points of sentient-level failure.
 
 Staffing and backup scale with the class of the system, through class-scaled lane staffing and competency-redundancy interlocks:
 

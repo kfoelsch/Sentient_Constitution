@@ -146,7 +146,7 @@ A violation of the gift and funding rules of [§6 Gifts, Apparent Conflicts, and
 - [Institutional Design, Separation of Powers, and Authority Custody](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)
 - [Procedure Integrity, Contestability, and Secondary Review](corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md#ci-16205-procedure-integrity-contestability-and-secondary-review)
 - [Cross-Institution Coordination and Escalation](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation)
-- [Institutional Accountability and Sanctions](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
 - [Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)
 
 </details>

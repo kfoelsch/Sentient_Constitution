@@ -104,7 +104,7 @@ This section says which outcomes must be carried out and from what moment they b
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Institutional Accountability and Sanctions](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions)
+- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
 - [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity)
 
 </details>

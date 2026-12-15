@@ -51,8 +51,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 ---
 
-### Continuity: Dependent Clusters
-
 <a id="continuity-dependent-clusters"></a>
 ### Continuity: Dependent Clusters
 
@@ -64,11 +62,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — survival-floor and economic continuity.
 - Flourishing measurement: serves Flourishing measurement family **survival-floor access** family under the [Constitutional Aim Decomposition](subcore_03.050_apex_flourishing_aim.md#constitutional-aim-decomposition); **Continuity** aim remains primary for long-horizon economic and survival-floor continuity.
 - Chapter Two basis: Chapter Two §14.1, Chapter Two §14.1, Chapter Two §14.1, §19.1 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Collective Organization](subcore_03.090_band_participation.md#collective-organization),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
   - [Privacy (Informational) — peer-level cluster head](subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head),
@@ -160,20 +158,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering substantive adequacy of compensation for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether that activity is:
-    - waged;
-    - contracted;
-    - platformed;
-    - cooperative; or
-    - comparable in function.
-
-    Compensation must:
-    - reach substantive adequacy for participation and wellbeing;
-    - track [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) across comparable activity; and
-    - not operate as a coercion or dependency-pressure vector; and
-    - be paid in exchangeable form — not in scrip, company or platform credit, or other closed currency — as stated in **Article III-C** (*Labor and Economic Floor*).
-
-    Rooted in the **Article III-C** (*Labor and Economic Floor*) labor and economic floor; read on top of (not as a substitute for) the **Article III-A** (*Survival*) survival floor.
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept of substantive compensation adequacy for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether the activity is:
+      - waged;
+      - contracted;
+      - platformed;
+      - cooperative; or
+      - comparable in function.
+    - **Rule:** under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), compensation must:
+      - reach substantive adequacy for participation and wellbeing;
+      - track [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) across comparable activity;
+      - not operate as a coercion or dependency-pressure vector; and
+      - be paid in exchangeable form, without scrip, company or platform credit, or other closed currency.
+    - **Not a defense:** satisfaction of the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor or [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration alone does not satisfy this entry.
   - **Out of scope:** ordinary voluntary exchange for goods or services outside sentient-productive-activity scope; or the **Article III-A** (*Survival*) survival floor alone when fair compensation for productive activity is not the question.
 <a id="fair-compensation-constitutional-a"></a>
 - **How to measure and assess**
@@ -184,7 +181,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) to distributional effects; and
     - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) to dependency-pressure analysis.
 
-    Survival-floor satisfaction alone, and [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration satisfaction alone, do not satisfy this entry.
   - **Secondary measure:** co-measures that can defeat compensation adequacy even where contractual terms are met:
     - [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions);
     - [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest);
@@ -239,12 +235,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: every sentient has the right to work in conditions where they are genuinely protected from foreseeable harm — not just on paper, but in reality. This applies whether the worker is human, synthetic, or any other substrate. Box-checking safety programs that leave sentients actually exposed don't count.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept protecting sentients from foreseeable harm while they work, contribute, or participate in productive activity. The protection must be substantive rather than formal, and is read consistently with:
-    - the hard [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requirement;
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), where mistakes must remain capable of being undone; and
-    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where conditions are degraded or exploited rather than ideal.
-
-    It applies equally to all sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether performing the activity or affected by it.
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept protecting sentients from foreseeable harm while they work, contribute, or participate in productive activity. It applies equally under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether sentients perform the activity or are affected by it.
+    - **Rule:** protection must be substantive and is read consistently with:
+      - the hard [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requirement;
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), where mistakes must remain capable of being undone; and
+      - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where conditions are degraded or exploited rather than ideal.
+    - **Not a defense:** general safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Out of scope:** general system safety outside productive-activity conditions — that sits under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) and related homes, not this labor-floor entry.
 <a id="safe-conditions-constitutional-a"></a>
 - **How to measure and assess**
@@ -256,7 +253,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - whether risk burdens fall disproportionately on groups defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies; and
     - whether framings contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) are used to narrow safety requirements for some sentients.
 
-    General safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Secondary measure:** co-measures that can defeat safe conditions even where nominal safety programs exist:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Harm](subcore_03.070_band_accountability_3.md#harm);
@@ -311,15 +307,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 <br>
 
-*In plain terms: every working sentient has a right to real time off — enough rest and recuperation to stay healthy, maintain their agency, and participate fully in life. Productivity demands that exhaust sentients don't satisfy this floor.*
+*In plain terms: every sentient has a right to enough rest and recuperation to preserve agency, wellbeing, and participation. This applies whatever the source of the demand on their time.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering sentients' entitlement to rest, recuperation, and non-productive time sufficient to preserve:
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing); and
-    - participation capacity.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Stated in Rights-Floor terms rather than fixed quantitative units; the substantive floor is participation-capacity preservation.
+  - **In scope:**
+    - **Covers:** sentients' entitlement to rest, recuperation, and non-productive time sufficient to preserve:
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)
+      - [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing)
+      - participation capacity.
+    - **Rule:** under [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*), compensation and productivity requirements must not defeat this right. It applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across substrates. The floor protects participation capacity without fixed quantitative units.
+    - **Not a defense:** formal rest provision does not satisfy the floor when participation capacity fails.
   - **Out of scope:** ordinary contractual rest terms, schedules, and similar workplace mechanics that actually leave the sentient able to preserve participation capacity — this entry does not rewrite those day-to-day arrangements.
 <a id="leisure-and-rest-constitutional-a"></a>
 - **How to measure and assess**
@@ -379,17 +376,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: your likeness is how others recognize you — your appearance and your voice, whether recorded, edited, or generated. This entry is the home for what "likeness" means across the Constitution, and for how depicting someone in reporting or documentary work interacts with their control over it.*
 
 - **What it is**
-  - **In scope — likeness:** A sentient's **likeness** is any depiction of that sentient's appearance, voice, or comparable identity-bearing features that is recognizably identifiable as that sentient, whether the depiction is:
-    - recorded or captured;
-    - edited, reconstructed, or composited; or
-    - generated or synthetic and credibly presented as, or reasonably taken to be, that sentient.
+  - **In scope:**
+    - **Covers:** A sentient's **likeness** is any depiction of that sentient's appearance, voice, or comparable identity-bearing features that is recognizably identifiable as that sentient, whether the depiction is:
+      - recorded or captured;
+      - edited, reconstructed, or composited; or
+      - generated or synthetic and credibly presented as, or reasonably taken to be, that sentient.
 
-    For a sentient without a fixed physical form, appearance includes the avatar, interface presentation, or other form by which that sentient is recognized. This entry is the canonical home for **likeness** as used in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) and elsewhere in this corpus.
-  - **In scope — publication interface:** The interaction between publication and recognizably identifiable likeness or voice, including:
-    - depiction of a sentient in documentary, reporting, or comparable factual framing;
-    - synthetic or generated depiction held out as authentic; and
-    - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
-  - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data).
+      For a sentient without a fixed physical form, appearance includes the avatar, interface presentation, or other form by which that sentient is recognized. This entry is the canonical home for **likeness** as used in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) and elsewhere in this corpus.
+    - **Rule:** Under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*), recognizable likeness uses require consent unless they qualify as factual reporting or proportionate documentary evidence. The exception must remain tied to an accurate account of observable events and satisfy Good Faith and Truth.
+      - **Publication interface:** The interaction between publication and recognizably identifiable likeness or voice, including:
+        - depiction of a sentient in documentary, reporting, or comparable factual framing;
+        - synthetic or generated depiction held out as authentic; and
+        - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
+      - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data).
+    - **Not a defense:** A synthetic depiction held out as authentic, deceptive editing, or unrelated identity-linked reuse does not qualify as factual reporting.
   - **Out of scope:**
     - non-identifiable generic imagery or anonymized depiction that cannot reasonably identify a sentient;
     - coincidental resemblance that is not presented as, and would not reasonably be taken to be, a particular sentient;
@@ -451,14 +451,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept addressing the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is:
-    - used;
-    - reproduced;
-    - adapted;
-    - transformed; or
-    - incorporated into derivative output by systems or other sentients.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion). Attribution is a substantive traceability interest from derivative output back to upstream creator-work, not a specific format; structured attribution — direct, aggregate, or inventory-based — is permitted where the substantive traceability function survives.
+  - **In scope:**
+    - **Covers:** the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is:
+      - used
+      - reproduced
+      - adapted
+      - transformed
+      - incorporated into derivative output by systems or other sentients.
+    - **Rule:** attribution must preserve substantive traceability from derivative output to the creator's work. Direct, aggregate, or inventory-based attribution is permitted where that traceability survives. The rule applies under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across substrates.
+    - **Not a defense:** a credit line or aggregate credit that defeats substantive traceability does not satisfy attribution.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) attribution duties do not apply; or
     - anonymous aggregates not traced to specific creators —
@@ -510,18 +511,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 ##### Training-Data Use
 
 - **What it is**
-  - **In scope:** Use of sentient-produced work as training data for generative, analytical, or comparable systems, read with **[Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*)** and this cluster. Covered material includes work that is:
-    - creative or expressive;
-    - personal;
-    - experiential;
-    - otherwise identifiable to the sentient who produced it; or
-    - pooled or aggregated from such work.
-
-    Because sentients own their own data under **[Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)**, the following duties apply jointly — including when the work is pooled or aggregated with other sentients' data:
-    - [Consent](subcore_03.090_band_participation.md#consent);
-    - experiential-data discipline under **Article IX-B** (*Experiential and Derived Data Rights*);
-    - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational); and
-    - [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution).
+  - **In scope:**
+    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster. Covered material includes work that is:
+      - creative or expressive
+      - personal
+      - experiential
+      - otherwise identifiable to the sentient who produced it
+      - pooled or aggregated from such work.
+    - **Rule:** sentients own their data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*). These duties apply jointly, including when work is pooled with other sentients' data:
+      - [Consent](subcore_03.090_band_participation.md#consent)
+      - experiential-data discipline under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)
+      - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational)
+      - [Creative Work Attribution](subcore_03.075_band_continuity_4.md#creative-work-attribution).
+    - **Not a defense:** pooling or labeling identifiable work as non-personal does not remove applicable consent and attribution duties.
   - **Data types:** Covered interaction-derived information is [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or
@@ -591,19 +593,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: when automation or generative systems take work away from sentients at population scale, those sentients must get real mitigation — pay, transition support, credit for their work, and a share in the value created — not slogans about productivity or innovation. Looking only at one company or one platform does not settle the question.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept governing deployment of generative, automation, or comparable systems that produce material displacement of sentient labor at population scale. Displacement is material when, at population scale, it degrades:
-    - volume of available work;
-    - compensation;
-    - attribution; or
-    - ability to sustain livelihood.
-
-    Where deployment-scale displacement foreseeably degrades the sustainability of sentient labor — creative, analytical, service, or comparable — for an affected population, mitigation must be substantive:
-    - compensation regimes;
-    - transition support;
-    - attribution or licensing structures; and
-    - participation in derived value.
-
-    Substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept governing deployment of generative, automation, or comparable systems that materially displace sentient labor at population scale. Displacement is material when it degrades:
+      - volume of available work
+      - compensation
+      - attribution
+      - ability to sustain livelihood.
+    - **Rule:** where deployment-scale displacement foreseeably degrades the sustainability of creative, analytical, service, or comparable sentient labor for an affected population, mitigation must be substantive. It includes:
+      - compensation regimes
+      - transition support
+      - attribution or licensing structures
+      - participation in derived value.
+      The rule applies across substrates under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Not a defense:** aggregate productivity claims and nominal mitigation do not satisfy the floor when affected sentients lose the protections above.
   - **Out of scope:** voluntary individual job change or ordinary career transition with no population-scale labor displacement.
 <a id="anti-displacement-floor-constitutional-a"></a>
 - **How to measure and assess**
@@ -652,11 +654,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: integrative with **Accountability** where review and correction duties apply.
 - Continuity disambiguation: Constitutional **Continuity** aim — durable governance discipline.
 - Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Shared-System Capacity](subcore_03.075_band_continuity_2.md#shared-system-capacity),
   - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
@@ -752,14 +754,17 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** The principle-layer orientation of systems, institutions, and authorized actors toward preserving, over time:
-    - constitutional alignment;
-    - repair capacity;
-    - [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding); and
-    - long-horizon consequences, including:
-      - ecological;
-      - intergenerational; and
-      - **Continuity**-aim effects under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+  - **In scope:**
+    - **Covers:** The principle-layer orientation of systems, institutions, and authorized actors toward preserving, over time:
+      - constitutional alignment;
+      - repair capacity;
+      - [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding); and
+      - long-horizon consequences, including:
+        - ecological;
+        - intergenerational; and
+        - **Continuity**-aim effects under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+    - **Rule:** Stewardship considers long-horizon constitutional alignment, repair capacity, and distributed understanding.
+    - **Not a defense:** Short-horizon operational management alone does not establish stewardship when no long-horizon alignment or Continuity stake is involved.
   - **Out of scope:** short-horizon operational management with no long-horizon alignment or Continuity-aim stake under this stewardship duty.
 <a id="stewardship-constitutional-a"></a>
 - **How to measure and assess**
@@ -822,31 +827,34 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope — facet and purpose:** The community-facing facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): workable opportunities for materially affected sentients to learn how shared systems that affect them operate, with understanding scaled by:
-    - [Materiality](subcore_03.085_band_oversight.md#materiality); and
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency) —
+  - **In scope:**
+    - **Covers:** The community-facing facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): workable opportunities for materially affected sentients to learn how shared systems that affect them operate, with understanding scaled by:
+      - [Materiality](subcore_03.085_band_oversight.md#materiality); and
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency) —
 
-    supporting:
-    - informed participation;
-    - stewardship; and
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
-  - **In scope — access:** Proportionate, structured access to how shared systems that materially affect sentients operate, covering:
-    - purposes;
-    - constraints;
-    - uncertainties; and
-    - materially relevant effects.
-  - **In scope — supply:** What [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) must supply to make that access workable:
-    - documentation;
-    - education;
-    - [Transparency](subcore_03.085_band_oversight.md#transparency);
-    - role pathways; and
-    - comprehensibility stewardship.
+      supporting:
+      - informed participation;
+      - stewardship; and
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Rule:** Under [Chapter Two §15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding), access must be workable and proportionate to materiality and dependency.
+      - **Access:** Proportionate, structured access to how shared systems that materially affect sentients operate, covering:
+        - purposes;
+        - constraints;
+        - uncertainties; and
+        - materially relevant effects.
+      - **Supply:** What [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) must supply to make that access workable:
+        - documentation;
+        - education;
+        - [Transparency](subcore_03.085_band_oversight.md#transparency);
+        - role pathways; and
+        - comprehensibility stewardship.
 
-    The obligation stands whether or not every sentient uses every path.
-  - **In scope — online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](subcore_03.085_band_oversight.md#transparency) and [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
-  - **In scope — what the access supports:**
-    - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability); and
-    - the **oversight** leg — auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large process among sibling audit modes.
+        The obligation stands whether or not every sentient uses every path.
+      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](subcore_03.085_band_oversight.md#transparency) and [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
+      - **What the access supports:**
+        - the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability); and
+        - the **oversight** leg — auditing under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large process among sibling audit modes.
+    - **Not a defense:** Disclosure alone does not establish workable learning. Internal expertise alone does not establish access for materially affected sentients.
   - **Out of scope:**
     - every sentient mastering every subsystem — understanding scales with [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity_3.md#dependency) instead;
     - [Transparency](subcore_03.085_band_oversight.md#transparency) disclosure alone when workable learning is not the claim; or
@@ -912,25 +920,28 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope — facet and purpose:** The organizational facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): organizations and shared systems **learn** — a core requirement of the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
-  - **In scope — requirements:** The following, which support repair and adaptation:
-    - feedback loops;
-    - documented correction;
-    - strategy alignment; and
-    - retention of competence.
-  - **In scope — Tetrad:** Carries the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs through institutional learning that keeps competence, feedback, and scrutiny pathways live rather than static.
-  - **In scope — measured monitoring:** Where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](subcore_03.085_band_oversight.md#verifiability) read with [Auditability](subcore_03.085_band_oversight.md#auditability):
-    - **structured monitoring of variation over time** is one proportionate way to implement those feedback loops;
-    - that monitoring must be paired with **documented investigation and correction** when indicators warrant; and
-    - **statistical process control** is a well-known implementation pattern for that discipline, not a universal requirement.
-  - **In scope — scale and presentation:** The discipline is scaled to:
-    - [Materiality](subcore_03.085_band_oversight.md#materiality);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - [Necessity](subcore_03.070_band_accountability.md#necessity);
-    - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
-    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) —
+  - **In scope:**
+    - **Covers:** The organizational facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): organizations and shared systems **learn** — a core requirement of the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+    - **Rule:** Under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development), organizations must support learning through feedback, correction, strategy alignment, and retained competence.
+      - **Requirements:** The following, which support repair and adaptation:
+        - feedback loops;
+        - documented correction;
+        - strategy alignment; and
+        - retention of competence.
+      - **Tetrad:** Carries the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs through institutional learning that keeps competence, feedback, and scrutiny pathways live rather than static.
+      - **Measured monitoring:** Where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](subcore_03.085_band_oversight.md#verifiability) read with [Auditability](subcore_03.085_band_oversight.md#auditability):
+        - **structured monitoring of variation over time** is one proportionate way to implement those feedback loops;
+        - that monitoring must be paired with **documented investigation and correction** when indicators warrant; and
+        - **statistical process control** is a well-known implementation pattern for that discipline, not a universal requirement.
+      - **Scale and presentation:** The discipline is scaled to:
+        - [Materiality](subcore_03.085_band_oversight.md#materiality);
+        - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+        - [Necessity](subcore_03.070_band_accountability.md#necessity);
+        - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
+        - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden) —
 
-    and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+        and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+    - **Not a defense:** A single monitoring method, including statistical process control, is not universally required.
   - **Out of scope:**
     - community understanding of how shared systems operate — that sits under [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding);
     - the duty of materially influential actors to govern strategy, incentives, and long-horizon consequences — that sits under [Strategic Stewardship Obligation](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation); or
@@ -1004,13 +1015,16 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope — throughline:** The connection between the two facets of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding) (what a community can check) and [Institutional Development](subcore_03.075_band_continuity_4.md#institutional-development) (what an institution can honestly learn from) both depend on shared systems being open enough to inspect, not just described.
-  - **In scope — aspiration:** Shared systems should **aspire** — consistent with those two facets and with [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role)'s own auditability duty, subject to that duty's scope and limits stated in [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) — to:
-    - **open** hardware and software;
-    - **open** operational and governance processes; and
-    - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](subcore_03.070_band_accountability.md#contestability).
-  - **In scope — grounding:** The aspiration serves the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), as the alternative to opaque lock-in by default.
-  - **In scope — presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability), read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+  - **In scope:**
+    - **Covers:** The connection between the two facets of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding) (what a community can check) and [Institutional Development](subcore_03.075_band_continuity_4.md#institutional-development) (what an institution can honestly learn from) both depend on shared systems being open enough to inspect, not just described.
+    - **Rule:** Shared systems should aspire to openness and interoperability within the limits of safety, truth, justified confidentiality, and security.
+      - **Aspiration:** Shared systems should **aspire** — consistent with those two facets and with [Chapter Two §16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role)'s own auditability duty, subject to that duty's scope and limits stated in [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) — to:
+        - **open** hardware and software;
+        - **open** operational and governance processes; and
+        - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](subcore_03.070_band_accountability.md#contestability).
+      - **Grounding:** The aspiration serves the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), as the alternative to opaque lock-in by default.
+      - **Presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability), read with [Article XX](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+    - **Not a defense:** Openness does not override those limits or replace disclosure and interoperability duties.
   - **Out of scope:**
     - ranking openness above [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), justified confidentiality, or security constraints — those limits control, as [Security-Sensitive Disclosure Balance](subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance) states;
     - proportionate understanding keyed to [Materiality](subcore_03.085_band_oversight.md#materiality) and [Dependency](subcore_03.075_band_continuity_3.md#dependency) — that sits under [Distributed Understanding](subcore_03.075_band_continuity_4.md#distributed-understanding); or
@@ -1064,15 +1078,18 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** The duty of systems, institutions, operators, and stewards with material or durable influence to govern, in a way that preserves constitutional alignment over time, which includes:
-    - strategy;
-    - incentives;
-    - resources;
-    - dependencies;
-    - ecological effects;
-    - safety risks;
-    - Rights-Floor impacts; and
-    - long-horizon consequences.
+  - **In scope:**
+    - **Covers:** The duty of systems, institutions, operators, and stewards with material or durable influence to govern, in a way that preserves constitutional alignment over time, which includes:
+      - strategy;
+      - incentives;
+      - resources;
+      - dependencies;
+      - ecological effects;
+      - safety risks;
+      - Rights-Floor impacts; and
+      - long-horizon consequences.
+    - **Rule:** Actors with material or durable influence must govern strategy and its consequences to preserve constitutional alignment over time.
+    - **Not a defense:** Ordinary short-horizon planning without material or durable influence does not establish this obligation.
   - **Out of scope:** ordinary short-horizon operational planning with no material or durable influence stake under this stewardship duty.
 <a id="strategic-stewardship-obligation-constitutional-a"></a>
 - **How to measure and assess**
@@ -1128,13 +1145,16 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** A material governance pattern that optimizes:
-    - immediate metrics;
-    - convenience;
-    - institutional self-protection; or
-    - transient stability —
+  - **In scope:**
+    - **Covers:** A material governance pattern that optimizes:
+      - immediate metrics;
+      - convenience;
+      - institutional self-protection; or
+      - transient stability —
 
-    at the foreseeable expense of medium- or long-horizon constitutional alignment, the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), or Rights-Floor integrity.
+      at the foreseeable expense of medium- or long-horizon constitutional alignment, the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), or Rights-Floor integrity.
+    - **Rule:** The pattern must materially favor near-term aims at a foreseeable expense to longer-horizon alignment, Continuity, or Rights-Floor integrity.
+    - **Not a defense:** Time-bounded emergency action with restoration does not alone establish this failure.
   - **Out of scope:**
     - time-bounded emergency action under Emergency and Contingency with restoration; and
     - ordinary near-term operations that do not foreseeably sacrifice medium- or long-horizon constitutional alignment.
@@ -1187,23 +1207,26 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** A material failure of:
-    - stewardship;
-    - strategy;
-    - incentive design;
-    - monitoring;
-    - correction;
-    - disclosure; or
-    - governance responsibility —
+  - **In scope:**
+    - **Covers:** A material failure of:
+      - stewardship;
+      - strategy;
+      - incentive design;
+      - monitoring;
+      - correction;
+      - disclosure; or
+      - governance responsibility —
 
-    that foreseeably permits:
-    - constitutional misalignment;
-    - Rights-Floor degradation;
-    - ecological harm;
-    - safety risk;
-    - truth degradation;
-    - capture; or
-    - avoidable systemic harm.
+      that foreseeably permits:
+      - constitutional misalignment;
+      - Rights-Floor degradation;
+      - ecological harm;
+      - safety risk;
+      - truth degradation;
+      - capture; or
+      - avoidable systemic harm.
+    - **Rule:** The failure must be material and foreseeably permit one or more of the harms listed above.
+    - **Not a defense:** Documentation or committee form cannot establish functional stewardship when material failure remains.
   - **Out of scope:**
     - ordinary reversible operational error corrected inside the tier-appropriate window under Review and Correction Duty; and
     - mere strategy disagreement without a foreseeable causal pathway to constitutional misalignment or Rights-Floor harm.
@@ -1238,7 +1261,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3); [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (periodic revalidation / misalignment detection).
-- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways);
@@ -1247,17 +1270,20 @@ See **Anti-Segmentation Principle**.
   - [System Capture](subcore_03.075_band_continuity_3.md#system-capture),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), and Subcores 3-A to 3-C (traceability, observability, verification) as referenced in
-  - [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+  - [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
 
 </details>
 
 <br>
 
 - **What it is**
-  - **In scope:** The duty to periodically revalidate strategy and stewardship claims against observable outcomes and to revise them — within time-bounded correction windows scaled to [material stake](core_00.000_preamble.md#material-stake) — when evidence shows:
-    - constitutional misalignment;
-    - capture pressure; or
-    - material under-performance.
+  - **In scope:**
+    - **Covers:** The duty to periodically revalidate strategy and stewardship claims against observable outcomes and to revise them — within time-bounded correction windows scaled to [material stake](core_00.000_preamble.md#material-stake) — when evidence shows:
+      - constitutional misalignment;
+      - capture pressure; or
+      - material under-performance.
+    - **Rule:** Revalidate strategy and stewardship claims against observable outcomes periodically. Revise them within correction windows scaled to the material stake when evidence shows misalignment, capture pressure, or material underperformance.
+    - **Not a defense:** A one-time launch review or unrevised claims contradicted by outcomes do not satisfy periodic revalidation.
   - **Out of scope:**
     - one-time launch review without periodic revalidation; and
     - published strategy or stewardship claims left unrevised after outcomes contradict stated alignment.
@@ -1292,7 +1318,7 @@ See **Anti-Segmentation Principle**.
   - [Article IX](core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*likeness, experiential data, and publication rights*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*agency and freedom from manipulation*);
   - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
-- Read with: Apply
+- Read with:
   - [Consent](subcore_03.090_band_participation.md#consent),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),
   - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing),
@@ -1304,7 +1330,7 @@ See **Anti-Segmentation Principle**.
   - [Surveillance Boundary](subcore_03.075_band_continuity_4.md#surveillance-boundary), and **
   - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where Type H, Type I, Type N, Type S, Type Y, or comparable handling is implicated.
 
-- Constitutional frame: **Continuity** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Cross-leg note: integrative with **Participation** and **Oversight**.
 - Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
@@ -1340,17 +1366,10 @@ See **Anti-Segmentation Principle**.
 ##### Privacy (Informational)
 
 - **What it is**
-  - **In scope:** The constitutional protection of information that is:
-    - personal;
-    - relational;
-    - experiential;
-    - behavioral;
-    - likeness;
-    - metadata;
-    - internal-state-adjacent; or
-    - comparable —
-
-    against collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access without adequate authority and safeguards.
+  - **In scope:**
+    - **Covers:** constitutional protection for personal, relational, experiential, behavioral, likeness, metadata, internal-state-adjacent, and comparable information.
+    - **Rule:** collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access requires adequate authority and safeguards.
+    - **Not a defense:** availability, observability, platform possession, or prior disclosure does not grant blanket permission. Indirect inference and aggregation do not remove privacy duties.
   - **Data types:** Each category above is typed under [Subcore 4-A §12](subcore_04.070_data_types.md#12-data-classifications) (*Data Classifications*). Where more than one type fits, the most protective governs ([Subcore 4-A §3](subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)):
     - personal — **Type I** where it concerns an identified or reasonably identifiable sentient;
     - relational and metadata — **Type I** where personal; non-personal system history may be **Type H**;
@@ -1405,17 +1424,10 @@ See **Anti-Segmentation Principle**.
 ##### Protected Internal-State Boundary
 
 - **What it is**
-  - **In scope:** The boundary protecting a sentient's internal states that are:
-    - cognitive;
-    - emotional;
-    - motivational;
-    - memory;
-    - preference;
-    - identity;
-    - volitional; or
-    - comparable —
-
-    from extraction, compelled disclosure, inference, reconstruction, publication, coercive use, or operational bypass without the specific authority and safeguards required by the Constitution and incorporated handling rules.
+  - **In scope:**
+    - **Covers:** a sentient's cognitive, emotional, motivational, memory, preference, identity, volitional, and comparable internal states.
+    - **Rule:** extraction, compelled disclosure, inference, reconstruction, publication, coercive use, and operational bypass require the specific authority and safeguards set by the Constitution and incorporated handling rules.
+    - **Not a defense:** security framing or proxy inference does not authorize access to protected internal states without the required safeguards and contestability.
   - **Out of scope:**
     - ordinary external behavior observation that does not extract, compel, infer, or reconstruct protected internal states; and
     - voluntary self-expression without compelled extraction.
@@ -1451,8 +1463,10 @@ See **Anti-Segmentation Principle**.
 ##### Identity Data Protection
 
 - **What it is**
-  - **In scope:** The restriction on using personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) in a way that links it to an identity, to expose or reconstruct internal and cognitive data (**Type N**), including by inferring internal states from identity-linked signals.
-  - **Core constraint:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+  - **In scope:**
+    - **Covers:** use of personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) linked to an identity, to expose or reconstruct internal and cognitive data (**Type N**). This includes inference from identity-linked signals.
+    - **Rule:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+    - **Not a defense:** a claim of domain separation does not satisfy the rule while identity-linked signals still feed internal-state inference, scoring, or reconstruction.
   - **Out of scope:** ordinary identity or credential use that does not link to, infer, or reconstruct Type N internal states.
 <a id="identity-data-protection-a"></a>
 - **How to measure and assess**
@@ -1472,12 +1486,10 @@ See **Anti-Segmentation Principle**.
 ##### Surveillance Boundary
 
 - **What it is**
-  - **In scope:** The constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient:
-    - agency;
-    - association;
-    - privacy;
-    - internal state; or
-    - Rights-Floor access.
+  - **In scope:**
+    - **Covers:** the constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient agency, association, privacy, internal state, or Rights-Floor access.
+    - **Rule:** blanket, covert, indefinite, or dependency-backed monitoring that materially impairs privacy, internal-state protection, consent, expression, association, or meaningful agency must satisfy necessity, proportionality, minimization, and contestability requirements.
+    - **Not a defense:** security or productivity framing does not authorize reconstruction of protected internal states contrary to [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary).
   - **Data types:** Logs, measurements, and monitoring information are [**Type I**](subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where they concern an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history); monitoring that infers or reconstructs internal states is [**Type N**](subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **I** or **N** type, and non-personal system history keeps its **H** type, when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
   - **Out of scope:**
     - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
@@ -1526,9 +1538,9 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** leg; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
+- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](core_00.000_preamble.md#material-stake) via [Materiality](subcore_03.085_band_oversight.md#materiality).
 - Chapter Two basis: §7, §19.1, §14 (see [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
-- Read with: Apply
+- Read with:
   - [Transparency](subcore_03.085_band_oversight.md#transparency),
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -1595,7 +1607,10 @@ See **Anti-Segmentation Principle**.
 <br>
 
 - **What it is**
-  - **In scope:** Reliance grounded exclusively in demonstrated trustworthiness.
+  - **In scope:**
+    - **Covers:** reliance grounded exclusively in demonstrated [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
+    - **Rule:** justified reliance requires the joint evidence and compliance assessment in Trustworthiness.
+    - **Not a defense:** reputation, history, scale, or endorsement alone does not establish justified reliance.
   - **Out of scope:** reputation, history, scale, or endorsement as social or commercial facts not offered as the basis for justified reliance.
 <a id="trust-a"></a>
 - **How to measure and assess**
@@ -1636,15 +1651,18 @@ See **Anti-Segmentation Principle**.
 
 <a id="trustworthiness-o"></a>
 - **What it is**
-  - **In scope:** Reliability of system behavior relative to stated properties — demonstrated through observable, verifiable conduct over time across normal, degraded, and stressed conditions — sufficient to justify [Trust](subcore_03.075_band_continuity_4.md#trust). Trustworthiness encompasses:
-    - evidentiary basis grounded in observable behavior and [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
-    - psychological safety conditions enabling [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - transparent, auditable, and contestable methodology;
-    - class-scaled assessment for non-**Class P** systems;
-    - informed consent and non-coercive participation pathways;
-    - defined scope boundaries for justified reliance;
-    - continuous behavioral revalidation; and
-    - incentive alignment sustaining rather than degrading reliability.
+  - **In scope:**
+    - **Covers:** reliability of system behavior relative to stated properties, demonstrated through observable and verifiable conduct over time across normal, degraded, and stressed conditions, sufficient to justify [Trust](subcore_03.075_band_continuity_4.md#trust).
+    - **Rule:** assess the following together where materially relevant:
+      - evidentiary basis grounded in observable behavior and [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
+      - psychological safety conditions enabling [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
+      - transparent, auditable, and contestable methodology;
+      - class-scaled assessment for non-**Class P** systems;
+      - informed consent and non-coercive participation pathways;
+      - defined scope boundaries for justified reliance;
+      - continuous behavioral revalidation; and
+      - incentive alignment sustaining rather than degrading reliability.
+    - **Not a defense:** prior performance, reputation, or unverifiable intent alone cannot replace current independent evidence.
   - **Out of scope:** reputation, scale, endorsement, or history as social or commercial facts not offered as demonstrated reliability for justified reliance.
 <a id="trustworthiness-a"></a>
 - **How to measure and assess**
@@ -1711,28 +1729,31 @@ See **Anti-Segmentation Principle**.
 
 <a id="trust-degradation-and-misleading-reliance-o"></a>
 - **What it is**
-  - **In scope:** Evaluation conditions in which material reliance is at stake for decisions, continued participation, or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), where that reliance rests on represented:
-    - capability;
-    - risk;
-    - intent;
-    - limits;
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - [standing](subcore_03.070_band_accountability_3.md#participant-standing); or
-    - cross-implementation assurance.
-  - **In scope — included contexts:** contexts where trust degradation is reasonably detectable, or where prevention of misleading reliance is required, including:
-    - subscription;
-    - billing;
-    - system, standing, or risk classification that others rely on;
-    - compliance claims, certifications, or attestations;
-    - gated pathways that gate access, privilege, or eligibility;
-    - stewardship claims and published stewardship posture; and
-    - adjudication-support systems or records that shape reliance on outcomes.
-  - **In scope — observable pattern families used to detect trust erosion:**
-    - misrepresentation of capability, risk, or intent;
-    - inconsistency between behavior and disclosed function;
-    - accumulation of unresolved failures, inaccuracies, or harms;
-    - erosion of ability to verify, challenge, or exit; and
-    - material omission needed for informed understanding.
+  - **In scope:**
+    - **Covers:** Evaluation conditions in which material reliance is at stake for decisions, continued participation, or [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional), where that reliance rests on represented:
+      - capability;
+      - risk;
+      - intent;
+      - limits;
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+      - [standing](subcore_03.070_band_accountability_3.md#participant-standing); or
+      - cross-implementation assurance.
+    - **Rule:** Assess material reliance using evidence of representation, behavior, omissions, verification, challenge, dependency, exit, and correction together.
+      - **Included contexts:** contexts where trust degradation is reasonably detectable, or where prevention of misleading reliance is required, including:
+        - subscription;
+        - billing;
+        - system, standing, or risk classification that others rely on;
+        - compliance claims, certifications, or attestations;
+        - gated pathways that gate access, privilege, or eligibility;
+        - stewardship claims and published stewardship posture; and
+        - adjudication-support systems or records that shape reliance on outcomes.
+      - **Observable pattern families used to detect trust erosion:**
+        - misrepresentation of capability, risk, or intent;
+        - inconsistency between behavior and disclosed function;
+        - accumulation of unresolved failures, inaccuracies, or harms;
+        - erosion of ability to verify, challenge, or exit; and
+        - material omission needed for informed understanding.
+    - **Not a defense:** Ordinary disappointment, disclosed uncertainty, and fair marketing without misrepresentation do not establish misleading reliance.
   - **Out of scope:**
     - ordinary disappointment;
     - disclosed uncertainty; and

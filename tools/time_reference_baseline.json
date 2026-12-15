@@ -111,48 +111,8 @@
       "snippet": "*In plain terms: if power runs on a term or stretch between real votes, the written rules should say whether the community can end it early—"
     },
     {
-      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::duration::86252930a7cf",
-      "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), with one calendar year treated as the ordinary maximu"
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::0611efa5d411",
-      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::5f1e95668667",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::718d600cc6a4",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
-    },
-    {
-      "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::de8f6ef99d28",
-      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::1f24f5b20505",
-      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::40c90d93d8dc",
-      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::754f7e4f1952",
-      "snippet": "Those outer bounds implement [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 d"
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::895a8e06d4f8",
-      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::ad88a551471f",
-      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
-    },
-    {
-      "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::duration::b590baa8728b",
-      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
+      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::duration::2a0b93e15028",
+      "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), within the one-year ordinary maximum for a rotating s"
     },
     {
       "key": "corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md::vague::94477bea6beb",
@@ -163,16 +123,20 @@
       "snippet": "*In plain terms: Performance is measured by what an affected party can actually do: find out where the matter stands, reach a forum without "
     },
     {
-      "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::duration::2e27c304e582",
-      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
-    },
-    {
       "key": "corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::duration::f8660c92a7ca",
       "snippet": "It says where each floor started, where it is now, where it must be and by when, which scopes it is already enforceable for, how the numbers"
     },
     {
       "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::duration::943bd780aa0e",
       "snippet": "CI-6.215 §1 — routine controls attestation plus urgency-scaled incident notice when something breaks (violations, corruption, control failur"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::08792d41cf8c",
+      "snippet": "Class A — the one-year ordinary maximum and its external-assurance condition are in [Subcore 6-A §3.5 Bounds Every Adopter Keeps], part of t"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::7b244b9a34fe",
+      "snippet": "For Class C, one calendar year is a suggested ordinary maximum; for Class B, publish minimum and maximum terms; for Class A, the bound is se"
     },
     {
       "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::duration::d352d0b658b4",
@@ -271,6 +235,34 @@
       "snippet": "Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of three year"
     },
     {
+      "key": "subcore_04.090_adoption_transition_architecture.md::duration::2e27c304e582",
+      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::92277e26d6ee",
+      "snippet": "*In plain terms: every forum chamber is treated as at least Class C, and in a Class A body a rotating member ordinarily serves no more than "
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::ad9621bf347a",
+      "snippet": "Forum chambers, rotating spells: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::0611efa5d411",
+      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::5f1e95668667",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::718d600cc6a4",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::de8f6ef99d28",
+      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
+    },
+    {
       "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",
       "snippet": "| 6 | About 16–80 years | Major Stewardship-Positive Contribution — major verified benefit approaching one LEQU. | Major Constitutional Impa"
     },
@@ -309,6 +301,30 @@
     {
       "key": "subcore_11.010_recency_competency_clearance.md::duration::cf2c20419d9b",
       "snippet": "After 50 years, a contribution remains in the historical record but supplies no current clearance weight."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::1f24f5b20505",
+      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::40c90d93d8dc",
+      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::754f7e4f1952",
+      "snippet": "Those outer bounds implement [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 d"
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::895a8e06d4f8",
+      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::ad88a551471f",
+      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
+    },
+    {
+      "key": "subcore_17.020_stage_targets_outer_bounds.md::duration::b590baa8728b",
+      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
     }
   ]
 }

@@ -389,6 +389,6 @@ Rights and standing consequences are real only when sentients can invoke them, v
 
 *Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
-**Previous file:** [subcore_12.020_protective_containment_and_stasis.md](subcore_12.020_protective_containment_and_stasis.md)
+**Previous file:** [subcore_12.030_consequence_orders_dissolution.md](subcore_12.030_consequence_orders_dissolution.md)
 
 **Next file:** [subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)

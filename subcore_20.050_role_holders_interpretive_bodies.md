@@ -27,7 +27,7 @@
 
 *In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
 
-Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**. Staffing depth, periodic review, each institution's role map, the seat catalog, and practice licenses stay in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+Subcore 20-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)). The seat catalog is in [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries) and practice licenses are in [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice). Staffing depth, periodic review, and each institution's role map stay in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 
 ### 2. Why These Rules Are the Same for Every Adopter
 <details>
@@ -114,6 +114,35 @@ These composition controls apply to bodies that interpret the Constitution under
   - Members must disclose material conflicts and recuse where impartiality is reasonably contested.
   - Members remain subject to challenge for non-disclosure, bias, capture risk, or dependency-linked influence.
   - Repeated or strategic recusal abuse is non-compliant and triggers corrective or removal review.
+
+<a id="5-private-primary-roles-registers-thresholds-and-vacating-a-seat"></a>
+### 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
+  - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
+- Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](subcore_03.070_band_accountability_2.md#primary-role); [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line).
+</details>
+
+<br>
+
+*In plain terms: large institutions publish which of their seats carry real power and who holds them, along with those holders' other such seats. Adopters publish the thresholds the rules use. Auditors check the registers, and a seat held in violation is vacated only after a forum finds the violation.*
+
+This section sets the mechanics for the principle in Chapter Two §17.9 (*Private Primary Roles*).
+
+- **Seat register:** each Institution of Class C or higher publishes, and keeps current:
+  - which of its seats are Primary Roles, classed from the authority each seat actually holds;
+  - who holds each one; and
+  - each holder's other Primary Roles in Institutions of Class C or higher, any public Primary Role, and the date any public Primary Role ended within the private seat cooling-off period.
+- **Rivals:** markets and shares are found as for the market concentration threshold under **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline*). Where an adopter has set no threshold for a market, the default of Chapter Two §17.9 (*Private Primary Roles*) applies: a combined share of ten percent.
+- **Material dependence:** an adopter publishes when a lender, funder, or supplier is one an institution materially depends on. Until it does, the dependence is material where losing that lender, funder, or supplier would stop or materially impair a core function before a replacement could be found.
+- **Caps:** an adopter that sets lower caps publishes them with its reasons.
+- **Checking:** the institution's independent auditor checks the seat register as part of the disclosure audits under Chapter Two §17.7 (*Disclosure and Recusal*). Where there is no such auditor, or it is conflicted, the Public Audit Office checks it as auditor of last resort. An auditor that finds a possible violation reports it to the institution, the seat holder, and the forum.
+- **Choosing a seat:** a sentient's choice within the seat choice period is published in the seat registers of the institutions concerned. A seat that is given up is filled under the institution's own rules.
+- **Vacating a seat:** where a forum finds a violation, the later-taken seat is vacated on the date the violation finding becomes final. Where the seats were taken at the same time, the violation finding names the seat to be vacated after hearing the sentient's choice.
 
 ---
 

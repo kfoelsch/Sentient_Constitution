@@ -180,4 +180,4 @@ Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
 **Previous file:** [subcore_12.010_special_locks.md](subcore_12.010_special_locks.md)
 
-**Next file:** [core_13.000_final_effect_restoration_enforcement.md](core_13.000_final_effect_restoration_enforcement.md)
+**Next file:** [subcore_12.030_consequence_orders_dissolution.md](subcore_12.030_consequence_orders_dissolution.md)

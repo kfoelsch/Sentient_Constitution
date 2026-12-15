@@ -196,7 +196,7 @@ As an oversight mechanism, certification is one especially large audit process u
 - It may integrate the results of sibling audit modes, and it does not absorb or replace them. Each keeps its own owner, named in the [sibling audit modes map](corpus_joint_structure/cjs_03.115_audit_process.md#sibling-audit-modes-owner-map) of the audit process home:
   - **Data and classification audits:**
     - System Data Types Record audits under **Subcore 4-A** (*Data Types*)
-    - System Classification Record audits under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*)
+    - System Classification Record audits under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
   - **Stewardship and lifecycle audits:**
     - steward assurance reviews under **CS-20.305** (*Critical system stewardship*)
     - continuous audit under **CS-4.345** (*System lifecycle*) ACA

@@ -398,7 +398,7 @@ Two rules keep routing honest:
 
 Operational requirements — including **published intake classes**, attributable intake records, independence and **contest** expectations, and review of **contested** routing inside the **intake target** — are stated in **CF-16.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
-**Initial access** to each forum family must come inside the **intake target** of the matching tier ([CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage targets and outer bounds*)) and be contestable enough that:
+**Initial access** to each forum family must come inside the **intake target** of the matching tier ([Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) and be contestable enough that:
 - primary-stakes routing under this section remains meaningful;
 - transfer, consolidation, certification, and backup discipline under **section 6** and **Chapter Seventeen section 4** are not nullified by delay or by opaque threshold sorting.
 

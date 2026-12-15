@@ -993,7 +993,7 @@ This Article sets out the rights-collision procedure and the place of restorativ
 
 </details>
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Stage Targets and Outer Bounds](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Metric Registry and Reporting Taxonomy](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-5-metric-registry-and-reporting-taxonomy).
 
 *In plain terms: constitutional problem resolution is a coordination and restoration system — quick, efficient, and just — not a warehouse where harm sits for years. Material disputes must move on bounded clocks through intake, verification, standing measurement, integration, and remedy. Moving quickly is not an excuse to skip fact-checking, punish the wrong party, offer a fix that does not fit the harm, or cut off challenge and appeal.*
 

@@ -186,7 +186,7 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
     - [Subcore 8-F §4 Recertification and Reopening](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4), including [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) and [Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion);
     - [Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection) (S8-D §3.2.3) and [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
   - **Timing and charters:**
-    - **CF-16.445 §5.1** (*Stage Targets and Outer Bounds*);
+    - [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds);
     - [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment) (5.000 §9);
   - **Evasion and structure:**
     - [Subcore 3-B §3 Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B §3) and [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns);
@@ -197,7 +197,7 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
   - [Recertification](subcore_03.075_band_continuity.md#recertification);
   - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification);
   - [Full Certification](subcore_03.075_band_continuity.md#full-certification);
-  - **CF-16.435 §7** (*no self-investigation*).
+  - [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
 
 </details>
 

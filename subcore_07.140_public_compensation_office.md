@@ -108,6 +108,7 @@ The Public Compensation Office is an Independent Body and meets [Chapter Seven �
 - **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, or a seat or staff role in, a body whose pay schedule they are setting. The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies after leaving.
 - **Not paid by those it pays:** no part of the office's funding comes from fees or charges on the bodies whose pay it sets.
+- **Competency gate:** the gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
 
 <a id="4-public-pay-schedule"></a>
 ### 4. Public Pay Schedule
@@ -262,7 +263,9 @@ The office works with other bodies as follows:
 
 *In plain terms: everything about public pay is public except what would identify a sentient, and anyone affected can challenge it.*
 
-**Records:** the office publishes the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, totals of deferred rewards held and paid, and the results of independent audits, without identifying any sentient. Each role holder may see their own account in full. It reports each year.
+**Records:** the office publishes the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, totals of deferred rewards held and paid, and the results of independent audits, without identifying any sentient. Each role holder may see their own account in full.
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, totals of deferred rewards held, adjusted, and paid, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). A role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
 

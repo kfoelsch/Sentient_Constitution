@@ -786,15 +786,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: how much a sentient or system relies on another for survival, function, stability, or participation — including chains and one-way dependencies that are hard to see or hard to leave.*
 
 - **What it is**
-  - **In scope:** The extent to which a sentient or system relies on another system for:
-    - survival;
-    - function;
-    - stability; or
-    - participation.
+  - **In scope:**
+    - **Covers:** The extent to which a sentient or system relies on another system for:
+      - survival;
+      - function;
+      - stability; or
+      - participation.
 
-    A core input to [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). Includes relationships with these features:
-    - **Structure and balance:** relationships may be direct or indirect, chained across multiple systems, or asymmetric, where one side relies far more than the other.
-    - **Visibility and exit:** relationships may be non-transparent or hard to see, or hard to leave because of lock-in or the absence of a viable exit path.
+      A core input to [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance). Includes relationships with these features:
+      - **Structure and balance:** relationships may be direct or indirect, chained across multiple systems, or asymmetric, where one side relies far more than the other.
+      - **Visibility and exit:** relationships may be non-transparent or hard to see, or hard to leave because of lock-in or the absence of a viable exit path.
+    - **Rule:** Assess actual reliance on another system for the functions listed here.
+    - **Not a defense:** A nominal connection alone does not establish material dependency.
   - **Out of scope:**
     - mere coexistence;
     - optional convenience; or
@@ -860,17 +863,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: taking from shared infrastructure that others also need — money, goods, services, labor, compute, connectivity, shared information, or capacity — without putting back enough to keep it working. It asks who benefits from shared foundations and who pays to sustain them, not what a system does with data.*
 
 - **What it is**
-  - **In scope:** Drawing shared resource flows from infrastructure or foundational dependencies that other systems or sentients also rely on, without returning [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support) adequate to keep that shared substrate working. Those flows include:
-    - money, fees, and public funding;
-    - goods and services supplied through the shared substrate;
-    - labor, including maintenance, upkeep, and support work, and source capacity;
-    - compute and connectivity;
-    - information that is itself a shared foundation others rely on, such as a shared registry, directory, or reference dataset, counted for who maintains it and who pays for it and not for how data about sentients is handled; and
-    - other shared resource flows.
+  - **In scope:**
+    - **Covers:** Drawing shared resource flows from infrastructure or foundational dependencies that other systems or sentients also rely on, without returning [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support) adequate to keep that shared substrate working. Those flows include:
+      - money, fees, and public funding;
+      - goods and services supplied through the shared substrate;
+      - labor, including maintenance, upkeep, and support work, and source capacity;
+      - compute and connectivity;
+      - information that is itself a shared foundation others rely on, such as a shared registry, directory, or reference dataset, counted for who maintains it and who pays for it and not for how data about sentients is handled; and
+      - other shared resource flows.
 
-    Includes draw that is:
-    - direct, or routed through intermediaries, vendors, or affiliated systems; and
-    - shifted onto others, where upkeep, outage-response, or participation costs move onto systems or sentients relying on the same substrate.
+      Includes draw that is:
+      - direct, or routed through intermediaries, vendors, or affiliated systems; and
+      - shifted onto others, where upkeep, outage-response, or participation costs move onto systems or sentients relying on the same substrate.
+    - **Rule:** Return proportionate support when drawing shared flows from infrastructure or foundational dependencies others rely on.
+    - **Not a defense:** Access to shared infrastructure alone does not satisfy the support obligation.
   - **Out of scope:**
     - data access, data use, sale to external parties, targeted advertising, and profiling, which are governed by [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational) and the Chapter Four privacy and info-sphere protections and evaluated under [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
     - extraction of protected internal states, which is governed by [Protected Internal-State Boundary](subcore_03.075_band_continuity_4.md#protected-internal-state-boundary);
@@ -933,25 +939,28 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: when a system keeps drawing value from shared foundations other sentients or systems depend on, it must put enough back — in real, traceable resources — to keep those foundations running, auditable, and repairable. A one-time grant or a press release is not support.*
 
 - **What it is**
-  - **In scope:** Systems that materially benefit from shared infrastructure or foundational dependencies and must return documented, auditable resource flows adequate to sustain those dependencies':
-    - continued function;
-    - integrity;
-    - auditability;
-    - contestability; and
-    - long-term sustainability.
+  - **In scope:**
+    - **Covers:** Systems that materially benefit from shared infrastructure or foundational dependencies and must return documented, auditable resource flows adequate to sustain those dependencies':
+      - continued function;
+      - integrity;
+      - auditability;
+      - contestability; and
+      - long-term sustainability.
 
-    Adequacy is evaluated under [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Proportionality](subcore_03.070_band_accountability.md#proportionality), and scaled to:
-    - criticality of the shared or foundational dependency, shown by its [Subcore 8-B — system class](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) where one is assigned;
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency) asymmetry between extracting and supporting systems;
-    - substitutability of the relied-on function;
-    - availability of alternatives to it;
-    - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) where material; and
-    - long-term [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
+      Adequacy is evaluated under [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) and [Proportionality](subcore_03.070_band_accountability.md#proportionality), and scaled to:
+      - criticality of the shared or foundational dependency, shown by its [Subcore 8-B — system class](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) where one is assigned;
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency) asymmetry between extracting and supporting systems;
+      - substitutability of the relied-on function;
+      - availability of alternatives to it;
+      - [Ecological Footprint](subcore_03.075_band_continuity_3.md#ecological-footprint) where material; and
+      - long-term [Sustainability](subcore_03.075_band_continuity_3.md#sustainability).
 
-    This entry is the support **Article V-B** (*Cross-System Fairness and Sustainability*) requires of systems that extract from shared foundations. It does not prescribe:
-    - equal splits;
-    - fixed percentages; or
-    - a single funding model.
+      This entry is the support **Article V-B** (*Cross-System Fairness and Sustainability*) requires of systems that extract from shared foundations. It does not prescribe:
+      - equal splits;
+      - fixed percentages; or
+      - a single funding model.
+    - **Rule:** Return documented, auditable resource flows adequate to sustain shared dependencies from which a system materially benefits.
+    - **Not a defense:** A nominal contribution does not establish adequate support.
   - **Out of scope:**
     - ordinary commercial exchange above the survival floor; and
     - exchange outside shared-infrastructure or foundational-dependency scope.
@@ -1036,11 +1045,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: effects that come from how systems interact and depend on each other — not from one part looked at alone.*
 
 - **What it is**
-  - **In scope:** Effects arising from system interactions and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships, including effects that arise from:
-    - interaction between two or more components;
-    - dependency-linked propagation across systems;
-    - feedback between components and their dependencies; and
-    - accumulation of individually sub-threshold effects.
+  - **In scope:**
+    - **Covers:** Effects arising from system interactions and [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships, including effects that arise from:
+      - interaction between two or more components;
+      - dependency-linked propagation across systems;
+      - feedback between components and their dependencies; and
+      - accumulation of individually sub-threshold effects.
+    - **Rule:** Assess effects arising from system interactions and dependency relationships.
+    - **Not a defense:** An isolated effect alone does not establish a systemic interaction.
   - **Out of scope:**
     - single-component effects with no interaction; and
     - effects without dependency-linked propagation across systems.
@@ -1104,11 +1116,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: when interactions make the total impact bigger than adding up each piece on its own — so looking only at parts understates what is at stake.*
 
 - **What it is**
-  - **In scope:** [Material Impact](subcore_03.085_band_oversight.md#material-impact) exceeding the sum of individual effects due to interaction, including amplification arising from:
-    - propagation across [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships;
-    - feedback loops between components;
-    - threshold crossings reached only in combination; and
-    - concurrent effects that reinforce one another.
+  - **In scope:**
+    - **Covers:** [Material Impact](subcore_03.085_band_oversight.md#material-impact) exceeding the sum of individual effects due to interaction, including amplification arising from:
+      - propagation across [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships;
+      - feedback loops between components;
+      - threshold crossings reached only in combination; and
+      - concurrent effects that reinforce one another.
+    - **Rule:** Assess whether interaction amplifies material impact beyond the sum of individual effects.
+    - **Not a defense:** Adding independent impacts alone does not establish amplification.
   - **Out of scope:** cases where adding up each separate impact is enough, because interaction does not make the total material effect larger than that sum.
 <a id="systemic-materiality-a"></a>
 - **How to measure and assess**
@@ -1169,10 +1184,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="capture-of-resolution-pathways"></a>
 
 - **What it is**
-  - **In scope:** Control or bias from concentrated incentives or power that distorts:
-    - [Governance](subcore_03.070_band_accountability_2.md#governance);
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **In scope:**
+    - **Covers:** Control or bias from concentrated incentives or power that distorts:
+      - [Governance](subcore_03.070_band_accountability_2.md#governance);
+      - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Rule:** Assess whether concentrated power or incentives distort the functions listed here.
+    - **Not a defense:** Disclosed legitimate authority without distortion does not establish capture.
   - **Named form — Capture of Resolution Pathways:** Concentrated incentives, control, or privileged information bias the actors, processes, data feeds, or authorities that decide Contingent Claim settlements or similar rights-relevant outcomes. These decision-makers are called “outcome-resolution sources” in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets). Ordinary market competition, disclosed advocacy, or non-controlling participation without such bias is out of scope.
   - **Out of scope:** ordinary concentrated influence, or disclosed legitimate authority that does not distort governance, oversight, contestability, or outcome-resolution sources.
 <a id="system-capture-a"></a>
@@ -1241,17 +1259,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: do not wait for capture to show up. Where concentrated power or incentives could twist the rules, build the foreseeable safeguards first — separate checkers from actors, keep more than one way to challenge, and make hidden control auditable — scaled to what is actually at stake.*
 
 - **What it is**
-  - **In scope:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](subcore_03.075_band_continuity_3.md#system-capture) of:
-    - [Governance](subcore_03.070_band_accountability_2.md#governance);
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **In scope:**
+    - **Covers:** The duty to install and keep in force foreseeable structural safeguards that prevent [System Capture](subcore_03.075_band_continuity_3.md#system-capture) of:
+      - [Governance](subcore_03.070_band_accountability_2.md#governance);
+      - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional); or
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
-    Safeguards are foreseeable when [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) would identify the capture pathway under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), scaled to [material stake](core_00.000_preamble.md#material-stake). Where that duty is met, Anti-Capture includes:
-    - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
-    - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection));
-    - disclosing beneficial control and influence routes in an [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible form;
-    - keeping [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) from letting rewards buy the referee; and
-    - keeping contest and independent review real, including the interpretive-body floors in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+      Safeguards are foreseeable when [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) would identify the capture pathway under [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), scaled to [material stake](core_00.000_preamble.md#material-stake). Where that duty is met, Anti-Capture includes:
+      - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
+      - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection));
+      - disclosing beneficial control and influence routes in an [Auditability](subcore_03.085_band_oversight.md#auditability)-compatible form;
+      - keeping [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) from letting rewards buy the referee; and
+      - keeping contest and independent review real, including the interpretive-body floors in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+    - **Rule:** Install and keep in force foreseeable structural safeguards against System Capture.
+    - **Not a defense:** A safeguard on paper alone does not establish an effective anti-capture duty.
   - **Out of scope:**
     - detecting or labeling capture that has already taken hold — that is [System Capture](subcore_03.075_band_continuity_3.md#system-capture);
     - after-the-fact correction once capture is verified — that is [Chapter Two §19.4 Misalignment Correction and Capture Response](core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) and [Review and Correction Duty](subcore_03.075_band_continuity_4.md#review-and-correction-duty);
@@ -1320,10 +1341,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 #### System
 
 - **What it is**
-  - **In scope:** A structured set of components producing effects on sentients, environment(s), or other systems, including:
-    - technical components;
-    - organizational components; and
-    - [Governance](subcore_03.070_band_accountability_2.md#governance) components.
+  - **In scope:**
+    - **Covers:** A structured set of components producing effects on sentients, environment(s), or other systems, including:
+      - technical components;
+      - organizational components; and
+      - [Governance](subcore_03.070_band_accountability_2.md#governance) components.
+    - **Rule:** Identify the structured components and the effects they produce within the functional boundary.
+    - **Not a defense:** A component label alone does not establish a system boundary.
   - **Out of scope:**
     - unstructured ad-hoc activity; and
     - named entities without a structured set of components producing effects on sentients, environments, or other systems.
@@ -1355,10 +1379,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 #### System Boundaries
 
 - **What it is**
-  - **In scope:** Functional scope defined by [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity_3.md#dependency), covering:
-    - actors and processes that materially contribute to system effects;
-    - dependencies the system relies on or supplies; and
-    - effects that reach sentients, environments, or other systems.
+  - **In scope:**
+    - **Covers:** Functional scope defined by [Material Impact](subcore_03.085_band_oversight.md#material-impact) and [Dependency](subcore_03.075_band_continuity_3.md#dependency), covering:
+      - actors and processes that materially contribute to system effects;
+      - dependencies the system relies on or supplies; and
+      - effects that reach sentients, environments, or other systems.
+    - **Rule:** Draw the functional boundary using material impact and dependency.
+    - **Not a defense:** An administrative boundary alone does not establish the functional scope.
   - **Out of scope:**
     - org-chart lines; and
     - legal-entity borders that exclude material impacts and dependencies from functional scope.
@@ -1387,10 +1414,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 #### System Boundary Integrity
 
 - **What it is**
-  - **In scope:** Accuracy and stability of [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) definition, requiring that the drawn boundary is:
-    - auditable;
-    - stable over time; and
-    - contestable by materially affected parties.
+  - **In scope:**
+    - **Covers:** Accuracy and stability of [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) definition, requiring that the drawn boundary is:
+      - auditable;
+      - stable over time; and
+      - contestable by materially affected parties.
+    - **Rule:** Keep the drawn functional boundary accurate and stable under the tests listed here.
+    - **Not a defense:** A convenient boundary does not justify excluding material effects.
   - **Out of scope:** boundary drawings that:
     - silently shift;
     - cannot be audited; or
@@ -1443,10 +1473,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Process** is a repeatable way a duty actually gets carried out: the steps, decisions, records, deadlines, and handoffs. It is judged as part of the system it runs in. It does not get its own class or its own certification.*
 
 - **What it is**
-  - **In scope:** A repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty or a function that affects sentients is carried out. A sequence is a Process when it passes all three of these tests:
-    1. it repeats, or is meant to repeat, for like cases;
-    2. it has a defined start and end, or a defined output; and
-    3. someone can be named who performs each step, and a process record shows that it ran.
+  - **In scope:**
+    - **Covers:** A repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty or a function that affects sentients is carried out. A sequence is a Process when it passes all three of these tests:
+      1. it repeats, or is meant to repeat, for like cases;
+      2. it has a defined start and end, or a defined output; and
+      3. someone can be named who performs each step, and a process record shows that it ran.
+    - **Rule:** Apply all three tests to a repeatable sequence carrying out a duty or function affecting sentients.
+    - **Not a defense:** A sequence that fails the tests does not establish a Process under this definition.
   - **Out of scope:**
     - one-off or ad-hoc action with no repeatable sequence;
     - a standard or value that a Process must meet, such as [Due Process](subcore_03.070_band_accountability.md#due-process) or [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness);
@@ -1490,7 +1523,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Business Creation](subcore_03.090_band_participation.md#business-creation),
   - [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), and
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action).
-- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Twenty](core_20.000_governance.md) (27.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [CI-12.210](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution) (*Institutional failure and dissolution*) (dissolution), not in this entry.
+- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Twenty](core_20.000_governance.md) (20.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) (dissolution), not in this entry.
 
 </details>
 
@@ -1499,10 +1532,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an **Institution** is a lasting holder of authority, such as an office, agency, organization, or forum. It keeps its mandate when its occupants change. What counts is what it actually decides and who answers for it, not what it calls itself or how it is incorporated.*
 
 - **What it is**
-  - **In scope:** A durable holder of authority or of an organized role, which continues when its occupants change. An Operating Party is an Institution when it passes all three of these tests:
-    1. it outlasts any single occupant, because offices, mandate, or membership carry on through turnover;
-    2. it holds a defined mandate, authority, or stewarded resource that it uses to decide, act, or hold something for or over others; and
-    3. an accountable office or steward can be identified for what it does, including a successor when it is reorganized.
+  - **In scope:**
+    - **Covers:** A durable holder of authority or of an organized role, which continues when its occupants change. An Operating Party is an Institution when it passes all three of these tests:
+      1. it outlasts any single occupant, because offices, mandate, or membership carry on through turnover;
+      2. it holds a defined mandate, authority, or stewarded resource that it uses to decide, act, or hold something for or over others; and
+      3. an accountable office or steward can be identified for what it does, including a successor when it is reorganized.
+    - **Rule:** Apply the three tests to an enduring holder of authority or organized role.
+    - **Not a defense:** A change of occupants does not by itself end the Institution.
   - **Out of scope:**
     - a one-time or ad-hoc group with no continuing mandate or offices;
     - a [System](subcore_03.075_band_continuity_3.md#system), which is a set of components in operation. An Institution may run Systems but is not one;
@@ -1566,17 +1602,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **System Charter** is the published statement of what one system is for and what it is allowed to do. Where binding stakeholder decisions will stick inside that chartered scope, the System Charter must point to the published process rules — it does not replace them. Scope can change, but not silently — amendments and scheduled review keep the paper matched to real behavior. A System Charter is not a shield against impact-based classification or full-boundary evaluation. When an institution runs only one system, its System Charter is also its Institutional Charter, so one document covers both.*
 
 - **What it is**
-  - **In scope:** The published, amendable scope document for one [System](subcore_03.075_band_continuity_3.md#system), including a business or other stewarded organizational form that is itself a System. A System Charter states:
-    - claimed purpose;
-    - in-scope activities;
-    - material out-of-scope limits;
-    - affected communities or dependencies where material;
-    - amendment authority;
-    - the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to the published document that is the Charter Role Map;
-    - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability_3.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
-    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
+  - **In scope:**
+    - **Covers:** The published, amendable scope document for one [System](subcore_03.075_band_continuity_3.md#system), including a business or other stewarded organizational form that is itself a System. A System Charter states:
+      - claimed purpose;
+      - in-scope activities;
+      - material out-of-scope limits;
+      - affected communities or dependencies where material;
+      - amendment authority;
+      - the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to the published document that is the Charter Role Map;
+      - the **record-opening authority** and **record custodian** for [Standing Records](subcore_03.070_band_accountability_3.md#standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](subcore_03.075_band_continuity_3.md#chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
+      - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](subcore_03.075_band_continuity_3.md#charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
 
-    Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
+      Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter): one document covers both. It supports institutional creation under [System Creation](subcore_03.090_band_participation.md#system-creation) and [Business Creation](subcore_03.090_band_participation.md#business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters). Adopt, amend, and supervise mechanics route to [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend) and [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise) under [Chapter Twenty-Four](core_24.000_incorporation.md) incorporation discipline.
+    - **Rule:** Publish and maintain the amendable scope document for one System with the contents listed here.
+    - **Not a defense:** A descriptive label alone does not establish a System Charter.
   - **Out of scope:**
     - an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which gathers the System Charters of an Institution that runs more than one System and states why it runs them;
     - a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), the founding document of a political community; or
@@ -1638,12 +1677,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: an **Institutional Charter** is the published statement of what an institution runs and why. It holds the System Charter of every system the institution runs, and it explains why the institution runs those particular systems. An institution with only one system has no separate Institutional Charter: its System Charter covers both the system and the institution.*
 
 - **What it is**
-  - **In scope:** The published, amendable scope document of an [Institution](subcore_03.075_band_continuity_3.md#institution), including a business or comparable stewarded organizational form that is itself an Institution, that operates, stewards, or materially controls more than one [System](subcore_03.075_band_continuity_3.md#system), or no System that needs a [System Charter](subcore_03.075_band_continuity_3.md#system-charter). An Institutional Charter states:
-    - the Institution's own purpose, in-scope activities, out-of-scope limits, amendment authority, [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), and Standing-Record custody, as listed for a System Charter;
-    - every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) that resolves to the current published version; and
-    - the **portfolio rationale**: why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share.
+  - **In scope:**
+    - **Covers:** The published, amendable scope document of an [Institution](subcore_03.075_band_continuity_3.md#institution), including a business or comparable stewarded organizational form that is itself an Institution, that operates, stewards, or materially controls more than one [System](subcore_03.075_band_continuity_3.md#system), or no System that needs a [System Charter](subcore_03.075_band_continuity_3.md#system-charter). An Institutional Charter states:
+      - the Institution's own purpose, in-scope activities, out-of-scope limits, amendment authority, [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), and Standing-Record custody, as listed for a System Charter;
+      - every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) that resolves to the current published version; and
+      - the **portfolio rationale**: why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share.
 
-    The Institutional Charter supports institutional creation under [Business Creation](subcore_03.090_band_participation.md#business-creation) by making the whole portfolio of operated scope reviewable without narrowing that floor. An Institutional Charter is required at Class L or higher and voluntary at Class P. The duty to publish one, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters).
+      The Institutional Charter supports institutional creation under [Business Creation](subcore_03.090_band_participation.md#business-creation) by making the whole portfolio of operated scope reviewable without narrowing that floor. An Institutional Charter is required at Class L or higher and voluntary at Class P. The duty to publish one, its minimum contents, and its amendment and review rules are stated in [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters).
+    - **Rule:** Publish and maintain the amendable scope document for an Institution meeting the portfolio conditions listed here.
+    - **Not a defense:** A System Charter does not replace a required Institutional Charter.
   - **Out of scope:**
     - a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) that stands alone for an Institution with one System;
     - a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), the founding document of a political community; or
@@ -1677,14 +1719,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
-- Downstream: [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (27.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
+- Downstream: [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (20.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
 - Read with:
   - [Documented Legitimacy Mechanism](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism),
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
   - [Institution](subcore_03.075_band_continuity_3.md#institution),
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
   - [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter).
-- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which a body adopts this Constitution ([Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) (29.000 §12)).
+- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which a body adopts this Constitution ([Chapter Twenty-Two §12 Ratification and Adoption](core_22.000_amendment_ratification.md#12-ratification-and-adoption) (22.000 §12)).
 
 </details>
 
@@ -1693,7 +1735,10 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Constitutional Charter** is the founding document by which a political community authorizes those who govern it. It answers "by what right does this body govern?" A System Charter or Institutional Charter answers a different question: "what does this system or institution say it does?"*
 
 - **What it is**
-  - **In scope:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism). A treaty or compact that does the same work between member bodies is read the same way.
+  - **In scope:**
+    - **Covers:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism). A treaty or compact that does the same work between member bodies is read the same way.
+    - **Rule:** Record assent when adopting the document that founds the community or authorizes its governing authority.
+    - **Not a defense:** An ordinary operating document does not establish a Constitutional Charter.
   - **Out of scope:**
     - a [System Charter](subcore_03.075_band_continuity_3.md#system-charter), an [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), or an [Adoption Charter](subcore_03.075_band_continuity.md#adoption-charter);
     - the document by which a body adopts this Constitution; or
@@ -1709,7 +1754,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="constitutional-charter-c"></a>
 - **What must hold**
   - A governing body's authority rests on a Constitutional Charter, or on another documented legitimacy mechanism, whose assent is recorded and whose rules can be checked.
-  - **Primary failure:** treating silence, mere usage, or branding as assent; or offering a System Charter or Institutional Charter as if it authorized a body to govern.
+  - **Primary failure:**
+    - Treating silence, mere usage, or branding as assent.
+    - Offering a System Charter or Institutional Charter as authority for a body to govern.
   - **Secondary failure:** assent that is unrecorded or cannot be verified, or a Constitutional Charter with no working path to challenge, renew, or replace the authorization.
 
 ---
@@ -1730,7 +1777,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*),
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*), and
-  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
 - Read with:
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
@@ -1746,7 +1793,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Auditability](subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](subcore_03.070_band_accountability.md#contestability).
-- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*), not in this entry. The mechanics of keeping the map current live in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
+- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries), not in this entry. The mechanics of keeping the map current live in [CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
 
 </details>
 
@@ -1755,14 +1802,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Charter Role Map** is the published list, kept with a System Charter or Institutional Charter, of who may hold which seat in the work it covers. For each seat it names the offices that may hold it, the stewards now authorized, and who steps in when a holder is absent or conflicted. It changes by dated version, so what was true when an act was taken can still be shown. It never lets a party pick its own checker.*
 
 - **What it is**
-  - **In scope:** The published, versioned placement of seats, named in or kept with a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (or published on its own, where a Class P adopter chooses to publish one), for the materially binding acts taken within the chartered scope. For each seat it states:
-    - the acts and scope for which the seat placement applies;
-    - the offices or roles eligible to hold the seat, and the stewards currently authorized to hold them;
-    - every permitted merged-hosting arrangement and its independence safeguard;
-    - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
-    - the version, the effective date, and the change history.
+  - **In scope:**
+    - **Covers:** The published, versioned placement of seats, named in or kept with a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (or published on its own, where a Class P adopter chooses to publish one), for the materially binding acts taken within the chartered scope. For each seat it states:
+      - the acts and scope for which the seat placement applies;
+      - the offices or roles eligible to hold the seat, and the stewards currently authorized to hold them;
+      - every permitted merged-hosting arrangement and its independence safeguard;
+      - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
+      - the version, the effective date, and the change history.
+    - **Rule:** Publish versioned seat placements and the information listed here for materially binding acts within the chartered scope.
+    - **Not a defense:** An unversioned role list does not establish a Charter Role Map.
   - **Out of scope:**
-    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*);
+    - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries);
     - an organization chart, staff directory, or list of titles that places no seat;
     - the standards for qualifying a steward, which the map records the results of but does not set; and
     - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Sixteen, so the map does not choose them.
@@ -1786,7 +1836,11 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - placing the verify-or-authorize, record, or contest seat inside the control line of the party whose act it is;
     - letting that party change those seat placements alone; or
     - treating an entry that is dead, stale, or inconsistent with a competency clearance or standing lock as authority for an act.
-  - **Secondary failure:** an undated or unattributed change; a seat moved on a pending act without a recorded reason; an unplaced seat left unlogged; or a map that is overdue for review.
+  - **Secondary failure:**
+    - A change is undated or unattributed.
+    - A seat moves on a pending act without a recorded reason.
+    - An unplaced seat goes unlogged.
+    - The map is overdue for review.
 
 ---
 
@@ -1800,9 +1854,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) (*what a System Charter or Institutional Charter may point to, and the duty that each pointer resolve*);
-  - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (27.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
+  - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
-  - **CF-16.415 §7** (*Institutional and Local Registrars*) (*the completeness check that each pointer resolves*).
+  - [Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars) (*the completeness check that each pointer resolves*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#system-boundaries-integrity-and-exit).
 - Read with:
   - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
@@ -1820,11 +1874,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Charter Pointer** is the reference a System Charter or Institutional Charter uses to name another published document or provision instead of copying it. It has to lead a reader to the current published version. One that leads nowhere, or to an old version, counts as a missing item.*
 
 - **What it is**
-  - **In scope:** A reference carried in a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) that names another published document or provision whose substance the System Charter or Institutional Charter does not itself carry. It includes a pointer to:
-    - the published document that is the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), where the map is not kept in the System Charter or Institutional Charter itself;
-    - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, the published decision-sequence, weighting, and rights-collision-record rules;
-    - a System Charter that an Institutional Charter holds by reference and does not set out in full; and
-    - the classification and stewardship provisions the System Charter or Institutional Charter relies on.
+  - **In scope:**
+    - **Covers:** A reference carried in a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) that names another published document or provision whose substance the System Charter or Institutional Charter does not itself carry. It includes a pointer to:
+      - the published document that is the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), where the map is not kept in the System Charter or Institutional Charter itself;
+      - where [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) admission scope applies, the published decision-sequence, weighting, and rights-collision-record rules;
+      - a System Charter that an Institutional Charter holds by reference and does not set out in full; and
+      - the classification and stewardship provisions the System Charter or Institutional Charter relies on.
+    - **Rule:** Name the published document or provision whose substance the System Charter or Institutional Charter does not carry.
+    - **Not a defense:** A reference to unpublished material does not establish a Charter Pointer.
   - **Out of scope:**
     - pointers, read-with routing, and express cross-references that drafting practice uses between owner layers, which the non-relocation rule in [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) governs;
     - the substance of the document pointed to, which stays with its owner home; and
@@ -1841,8 +1898,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <a id="charter-pointer-c"></a>
 - **What must hold**
   - A Charter Pointer reaches the current published version of what it names. A dead or stale Charter Pointer counts as a missing item.
-  - **Primary failure:** relying on a dead or stale Charter Pointer as the statement of a required item in a System Charter or Institutional Charter; or offering that text as a substitute for the rules it points to.
-  - **Secondary failure:** a Charter Pointer so general that a reader cannot tell which document or provision it names; or one that scheduled review does not revisit.
+  - **Primary failure:**
+    - Relying on a dead or stale Charter Pointer for a required item in a System Charter or Institutional Charter.
+    - Offering the pointer text as a substitute for the rules it identifies.
+  - **Secondary failure:**
+    - A Charter Pointer is too general to identify the document or provision.
+    - Scheduled review does not revisit the pointer.
 
 ---
 
@@ -1875,13 +1936,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: a **Chartered Party** is a system or an institution that has published a System Charter or Institutional Charter, or that Chapter Five requires to. Chapter Five uses the one term so it does not have to say "system or institution" every time. A Class P [Operating Party](subcore_03.085_band_oversight.md#operating-party) that has not published one is not a Chartered Party, and becomes one the day it publishes. Using the term does not add a duty. The duties come from the chapter and from the party's class.*
 
 - **What it is**
-  - **In scope:** A [System](subcore_03.075_band_continuity_3.md#system) or an [Institution](subcore_03.075_band_continuity_3.md#institution), named from the side of the System Charter or Institutional Charter it holds or must hold, that:
-    - has published a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), including a Class P one that published voluntarily; or
-    - must publish one, because it is Class L or higher or because its operator asserts constitutional compliance for it.
+  - **In scope:**
+    - **Covers:** A [System](subcore_03.075_band_continuity_3.md#system) or an [Institution](subcore_03.075_band_continuity_3.md#institution), named from the side of the System Charter or Institutional Charter it holds or must hold, that:
+      - has published a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), including a Class P one that published voluntarily; or
+      - must publish one, because it is Class L or higher or because its operator asserts constitutional compliance for it.
 
-    A business or other stewarded organizational form that is itself a System is a Chartered Party. So is an Institution that runs more than one System, which holds their System Charters in its Institutional Charter.
+      A business or other stewarded organizational form that is itself a System is a Chartered Party. So is an Institution that runs more than one System, which holds their System Charters in its Institutional Charter.
+    - **Rule:** Identify the System or Institution that holds or must hold the applicable System Charter or Institutional Charter under the conditions listed here.
+    - **Not a defense:** A name alone does not establish a chartered party.
   - **Out of scope:**
-    - a Class P [Operating Party](subcore_03.085_band_oversight.md#operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*) on a verified trigger carrying the required risk finding;
+    - a Class P [Operating Party](subcore_03.085_band_oversight.md#operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) on a verified trigger carrying the required risk finding;
     - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party;
     - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself;
     - a political community that adopts a [Constitutional Charter](subcore_03.075_band_continuity_3.md#constitutional-charter), which is a different document; and
@@ -1927,10 +1991,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** A condition in which exit, switching, or corrective action is practically foreclosed or disproportionately costly relative to [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Material Impact](subcore_03.085_band_oversight.md#material-impact), such that any of the following is materially negated:
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
-    - informed [Consent](subcore_03.090_band_participation.md#consent); or
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - **In scope:**
+    - **Covers:** A condition in which exit, switching, or corrective action is practically foreclosed or disproportionately costly relative to [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Material Impact](subcore_03.085_band_oversight.md#material-impact), such that any of the following is materially negated:
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency);
+      - informed [Consent](subcore_03.090_band_participation.md#consent); or
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Rule:** Assess practical barriers to exit, switching, or correction relative to dependency and material impact.
+    - **Not a defense:** Ordinary switching costs alone do not establish material lock-in.
   - **Out of scope:**
     - ordinary switching costs that remain practicable; and
     - voluntary stickiness without foreclosure of exit, switching, or corrective action.
@@ -1996,15 +2063,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across materially relevant bodies and substrates. The floor covers:
-    - preventive care;
-    - acute care;
-    - chronic care;
-    - maintenance care;
-    - mental-health care; and
-    - processing and substrate maintenance for synthetic sentients.
+  - **In scope:**
+    - **Covers:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) across materially relevant bodies and substrates. The floor covers:
+      - preventive care;
+      - acute care;
+      - chronic care;
+      - maintenance care;
+      - mental-health care; and
+      - processing and substrate maintenance for synthetic sentients.
 
-    The floor is structurally parallel to the food, water, and shelter access floors of **Article III-A** (*Survival*).
+      The floor is structurally parallel to the food, water, and shelter access floors of **Article III-A** (*Survival*).
+    - **Rule:** Provide the affirmative access floor for services necessary to preserve life, function, and dignity without substrate exclusion.
+    - **Not a defense:** Elective services unrelated to those interests do not establish this floor.
   - **Out of scope:** elective services unrelated to preserving life, function, or dignity.
 <a id="bodily-maintenance-access-constitutional-a"></a>
 - **How to measure and assess**
@@ -2065,18 +2135,21 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering procedural and substantive stability of essential shelter and operating-environment relationships. Covered arrangements include:
-    - physical dwelling;
-    - substrate hosting;
-    - compute tenancy; and
-    - comparable substrate-agnostic arrangements for synthetic and hybrid sentients.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering procedural and substantive stability of essential shelter and operating-environment relationships. Covered arrangements include:
+      - physical dwelling;
+      - substrate hosting;
+      - compute tenancy; and
+      - comparable substrate-agnostic arrangements for synthetic and hybrid sentients.
 
-    Eviction, displacement, or termination of a covered relationship must:
-    - be based on a concrete, case-specific reason about that sentient under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness);
-    - reach the sentient with meaningful notice and contest opportunity; and
-    - satisfy [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
+      Eviction, displacement, or termination of a covered relationship must:
+      - be based on a concrete, case-specific reason about that sentient under [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness);
+      - reach the sentient with meaningful notice and contest opportunity; and
+      - satisfy [Necessity](subcore_03.070_band_accountability.md#necessity) and [Proportionality](subcore_03.070_band_accountability.md#proportionality).
 
-    Occupancy Continuity also encompasses environments that are safe, clean, and pleasant to the senses — free from hazards, contamination, and conditions that materially degrade sensory experience or bodily integrity.
+      Occupancy Continuity also encompasses environments that are safe, clean, and pleasant to the senses — free from hazards, contamination, and conditions that materially degrade sensory experience or bodily integrity.
+    - **Rule:** Protect procedural and substantive stability of essential shelter and operating-environment relationships.
+    - **Not a defense:** An ordinary exchange outside essential shelter does not establish the protected relationship.
   - **Out of scope:**
     - ordinary voluntary relocation initiated by the sentient; and
     - ordinary modifications within a continuing essential-environment relationship.
@@ -2160,18 +2233,21 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering community-level continuity for communities with durable historical connection to particular territory, ecosystem, or comparable substrate-context, where that connection is materially implicated in community continuity. Covered continuity domains are:
-    - language;
-    - cultural practice;
-    - governance practice; and
-    - knowledge transmission, including community-custodial traditional, ecological, and technical knowledge.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept covering community-level continuity for communities with durable historical connection to particular territory, ecosystem, or comparable substrate-context, where that connection is materially implicated in community continuity. Covered continuity domains are:
+      - language;
+      - cultural practice;
+      - governance practice; and
+      - knowledge transmission, including community-custodial traditional, ecological, and technical knowledge.
 
-    The floor is:
-    - community-anchored — distinct from but complementary to the individual-level protections of [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage);
-    - substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); and
-    - capability-functional — triggered by material implication of community continuity, not by a category label.
+      The floor is:
+      - community-anchored — distinct from but complementary to the individual-level protections of [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Language, Culture, and Heritage](subcore_03.075_band_continuity_3.md#language-culture-and-heritage);
+      - substrate-agnostic under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion); and
+      - capability-functional — triggered by material implication of community continuity, not by a category label.
 
-    Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Four](core_24.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
+      Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Four](core_24.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
+    - **Rule:** Protect community continuity where a durable historical connection to territory, ecosystem, or comparable substrate-context is materially implicated.
+    - **Not a defense:** A connection without a material continuity stake does not alone establish this floor.
   - **Out of scope:**
     - individual nondiscrimination claims alone;
     - deciding historical land title in this Constitution, historical territorial adjudication, or restitution mandates; and
@@ -2231,19 +2307,22 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four nondiscrimination discipline, covering:
-    - language;
-    - cultural affiliation;
-    - heritage;
-    - traditions; and
-    - comparable cultural-identity characteristics.
+  - **In scope:**
+    - **Covers:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four nondiscrimination discipline, covering:
+      - language;
+      - cultural affiliation;
+      - heritage;
+      - traditions; and
+      - comparable cultural-identity characteristics.
 
-    Protection extends to:
-    - language use, including minority and heritage languages;
-    - cultural practice and observance;
-    - heritage transmission across generations;
-    - participation in the shared systems that sustain cultural and heritage continuity; and
-    - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+      Protection extends to:
+      - language use, including minority and heritage languages;
+      - cultural practice and observance;
+      - heritage transmission across generations;
+      - participation in the shared systems that sustain cultural and heritage continuity; and
+      - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Rule:** Apply the Chapter Four nondiscrimination discipline to the cultural-identity characteristics listed here.
+    - **Not a defense:** A general preference without a protected-characteristic stake does not establish this floor.
   - **Out of scope:**
     - the community-anchored [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity) floor (distinct entry); and
     - ordinary content preference unrelated to protected-characteristic language, culture, or heritage burdens.

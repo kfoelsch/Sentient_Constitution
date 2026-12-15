@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 19-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 19-A](subcore_19.010_special_enforcement.md#subcore-19-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
-> **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
+> **Downstream:** [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
 
 </details>
 
@@ -120,7 +120,7 @@ A seizure respects the claims of others, profits no one who carries it out, and 
 Two further rules govern assets that are hidden or moved, and assets held by institutions.
 
 - **Hidden and moved assets:** look-through and anti-evasion steps follow [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) and [Chapter Nineteen §6 Refusal, Stalling, and Evasion](core_19.000_enforcement.md#6-refusal-stalling-and-evasion).
-- **Institutions:** for institutional sanctions, [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*) applies, read with this section.
+- **Institutions:** for institutional sanctions, [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) applies, read with this section.
 
 <a id="4-potential-violence-and-force"></a>
 ### 4. Potential Violence and Force

@@ -110,7 +110,7 @@ The Public Consular and Treaty Office is an Independent Body and meets [Chapter 
 
 - **Outside the diplomatic chain of command:** its decision-makers and consular officers sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of the national executive and its foreign ministry. Where consular desks share physical embassy premises abroad for safety or cost, their consular case files, credential issuance, and case decisions remain strictly under this office's authority and data-custody controls.
 - **No executive override:** neither the national executive nor any ambassador may instruct the office to withhold a credential, delay consular assistance, or omit a treaty or conflict record from the register.
-- **Competencies:** its competency gate covers consular law, international agreements, privacy and exposure-risk protection, and neutral record custody.
+- **Competency gate:** its competency gate covers consular law, international agreements, privacy and exposure-risk protection, and neutral record custody.
 
 <a id="4-consular-protection-and-travel-credentials"></a>
 ### 4. Consular Protection and Travel Credentials
@@ -234,6 +234,8 @@ The office works with other bodies as follows:
 *In plain terms: the treaty register and service totals are public, individual consular files stay private, and anyone denied a credential or consular help can challenge it.*
 
 **Records:** the office publishes the Treaty and External-Obligations Register, external-law conflict summaries, yearly compliance reports, aggregate consular assistance and credential-processing figures, and independent audit results, without identifying any individual sentient.
+
+**Yearly report:** each reporting year, the office publishes a plain-language report (and presents it in open public session under Chapter Seven §3 *Open decisions*) covering registered treaties and operational-annex review counts, observed treaty compliance and Chapter Twenty-Three external-law conflict mitigations, aggregate consular assistance and credential-processing service levels, and the results of independent audits.
 
 **Audit and challenge:** independent audit and challenge follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Audit and challenge*). Any sentient denied a travel or identity credential, refused consular assistance, or affected by an omission or error in the register may challenge the office's act or delay before an [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) (or a [Sentient Forum](core_17.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) where urgent individual protection is at stake).
 

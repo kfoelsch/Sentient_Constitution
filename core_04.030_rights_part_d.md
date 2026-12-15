@@ -866,7 +866,7 @@ For **Class A, Class B, and Class C** systems, a change that widens a system's i
   - participants are told about changes that materially affect them — to what they can do, what they hold, or the rules they play or work under — no later than when the change takes effect (a public change log is usually enough);
   - a bad change can be reversed or fixed quickly;
   - a change does not take away something participants have earned or built up — such as progress, standing, items of value, or reputation — without notice and a way to raise a dispute; and
-  - a change that would push the system's effects beyond its bounded scope, or make participants depend on it in ways that are hard to walk away from, triggers re-evaluation of its class under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*). Until that review is done, the change follows the rules for the higher class.
+  - a change that would push the system's effects beyond its bounded scope, or make participants depend on it in ways that are hard to walk away from, triggers re-evaluation of its class under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*). Until that review is done, the change follows the rules for the higher class.
 - **Ways to undo (all classes):** Systems must have ways to undo harm, in proportion to how much harm they could do. These include:
   - rolling back;
   - containing; and

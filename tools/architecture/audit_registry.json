@@ -1161,6 +1161,12 @@
       "run": "auto",
       "writes": false
     },
+    "custodian-signoff-audit": {
+      "category": "hygiene",
+      "run": "auto",
+      "writes": false,
+      "note": "CUSTODIAN-SIGNOFF-01: advisory report of custodian-signed-off vs unsigned files and lines across core, subcore, and corpus"
+    },
     "data-type-description-audit": {
       "category": "links",
       "run": "auto",

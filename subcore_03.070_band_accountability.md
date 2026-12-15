@@ -80,7 +80,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: testimony or answers a sentient is made to give, rather than chooses to give. It is about facts, not beliefs, so it is not compelled speech. It may be required only where the duties to give facts allow it, and only with the protections of the right of silence.*
 
 - **What it is**
-  - **In scope:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+  - **In scope:**
+    - **Covers:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+    - **Rule:** Required testimony carries the immunity specified by [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+    - **Not a defense:** An official duty to answer does not remove the immunity.
   - **Out of scope:**
     - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](subcore_03.090_band_participation_2.md#expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
@@ -109,7 +112,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5),
   - [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard), and
   - [§16.2 Alignment under Pressure](core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure);
-  - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (18.000 §4.4) (*Duty to resist — violation rule and standing effects*);
+  - [Chapter Twelve §4.4](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4) (*Duty to resist — violation rule and standing effects*);
   - [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action) (*Inspectable, attributable action — minimum record of a refusal*).
 - Read with:
   - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
@@ -124,7 +127,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when someone with real authority or control is told to do something unlawful or unconstitutional, they refuse. "I was told to" is not a defense, and an offer by whoever gives the order to take the blame does not lift the duty. It binds human and AI stewards alike, and it does not reach an instruction that is merely disliked.*
 
 - **What it is**
-  - **In scope:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct. No instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty. Resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
+  - **In scope:**
+    - **Covers:** The duty of a sentient exercising material stewardship or operational authority, with material capacity to refuse, contest, document, or escalate, to resist an instruction that requires unlawful or unconstitutional conduct. No instruction, order, policy, or contract requiring that conduct is a valid compliance defense, and a principal's statement that they will take responsibility does not transfer the duty. Resistance is proportionate and in good faith, uses [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) and forum routes where they apply, and keeps contest routes open.
+    - **Rule:** A materially capable steward or operator must resist instructions requiring unlawful or unconstitutional conduct.
+    - **Not a defense:** An instruction, contract, or principal’s offer to accept responsibility does not excuse compliance.
   - **Out of scope:** an instruction that is merely unwelcome, inconvenient, or disliked for its tone or timing; and a role with no material capacity to refuse, contest, document, or escalate.
 <a id="duty-to-resist-a"></a>
 - **How to measure and assess**
@@ -160,7 +166,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: whether something required — an action, alternative, safeguard, or exit path — can actually be done in the real system, not just on paper. Saying "we can't" needs real proof; convenience or cost alone is not enough.*
 
 - **What it is**
-  - **In scope:** Whether a required action, alternative, safeguard, or exit path is practically achievable for the affected parties and systems when the system is running as a whole. The test applies even when sentients disagree about feasibility — including where [Dependency](subcore_03.075_band_continuity_3.md#dependency) or [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) makes a formal alternative empty in practice.
+  - **In scope:**
+    - **Covers:** Whether a required action, alternative, safeguard, or exit path is practically achievable for the affected parties and systems when the system is running as a whole. The test applies even when sentients disagree about feasibility — including where [Dependency](subcore_03.075_band_continuity_3.md#dependency) or [Systemic Lock-In](subcore_03.075_band_continuity_3.md#systemic-lock-in) makes a formal alternative empty in practice.
+    - **Rule:** Assess practical achievability for affected parties and systems under actual operating conditions.
+    - **Not a defense:** An unsupported infeasibility claim or omission of material alternatives does not satisfy Necessity.
   - **Out of scope:** theoretical possibility talk with no required action, alternative, safeguard, or exit at stake.
 <a id="feasibility-a"></a>
 - **How to measure and assess**
@@ -189,7 +198,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: honestly trying to follow the facts and applicable rules when publishing, taking part in an audit, or cooperating with oversight. Sincerity does not excuse deliberate deception, reckless disregard for truth, or fake compliance.*
 
 - **What it is**
-  - **In scope:** Honest purpose in the constitutional settings where Good Faith is required: publication under **Article IX** (*Likeness, Experiential Data, and Publication Rights*)-C (*Truthful Publication and High-Impact Publication Limits*), participation in audits, and cooperation with [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional). It means sincerely trying to align conduct with stated facts, applicable rules, and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity). It excludes deliberate deception, reckless indifference to falsehood, and compliance used as a pretext.
+  - **In scope:**
+    - **Covers:** Honest purpose in the constitutional settings where Good Faith is required: publication under [**Article IX-C**](core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) (*Truthful Publication and High-Impact Publication Limits*), participation in audits, and cooperation with [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional). It means sincerely trying to align conduct with stated facts, applicable rules, and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity). It excludes deliberate deception, reckless indifference to falsehood, and compliance used as a pretext.
+    - **Rule:** Require honest purpose and conduct in the constitutional settings listed here.
+    - **Not a defense:** A Good Faith label is insufficient where conduct involves material falsehood, reckless disregard, or sham compliance.
   - **Out of scope:** ordinary social courtesy without constitutional conduct stake in publication, audit, or oversight.
 <a id="good-faith-a"></a>
 - **How to measure and assess**
@@ -220,7 +232,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when several lawful options remain, choose the one expected to cause the least total harm across affected sentients, connected systems, and both near- and long-term timeframes.*
 
 - **What it is**
-  - **In scope:** After applying binding [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), and system-wide requirements, more than one compliant option may remain. Choose the option that minimizes total [Harm](subcore_03.070_band_accountability_3.md#harm) across sentients, systems, and all relevant timeframes.
+  - **In scope:**
+    - **Covers:** After applying binding [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency), and system-wide requirements, more than one compliant option may remain. Choose the option that minimizes total [Harm](subcore_03.070_band_accountability_3.md#harm) across sentients, systems, and all relevant timeframes.
+    - **Rule:** After binding constraints apply, select the available compliant option with the least total harm.
+    - **Not a defense:** A harm-minimization label does not justify a more harmful compliant choice.
   - **Out of scope:** ordinary preference among options when no material harm tradeoff remains after binding constraints.
 <a id="harm-minimization-tradeoff-selection-a"></a>
 - **How to measure and assess**
@@ -257,7 +272,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a restriction is necessary only when no less-restrictive option would still prevent the harm or risk in the real system. Habit, operator convenience, or cost alone does not prove necessity.*
 
 - **What it is**
-  - **In scope:** A constraint is allowed only when no less-restrictive alternative exists that would still prevent the material harm or systemic risk under the full conditions of the working system. This test must remain consistent with [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency).
+  - **In scope:**
+    - **Covers:** A constraint is allowed only when no less-restrictive alternative exists that would still prevent the material harm or systemic risk under the full conditions of the working system. This test must remain consistent with [Freedom (Bounded Agency)](subcore_03.090_band_participation.md#freedom-bounded-agency).
+    - **Rule:** Allow a constraint only if no less restrictive alternative prevents the material harm or systemic risk under actual conditions.
+    - **Not a defense:** Operational habit alone does not justify a rights burden.
   - **Out of scope:** ordinary operational preference or habit talk with no constraint or rights burden at stake.
 <a id="necessity-a"></a>
 - **How to measure and assess**
@@ -301,7 +319,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: restrictions and governance must match the seriousness and likelihood of the harm. Too much control and too little control can both fail this test, and greater power requires stronger accountability and oversight.*
 
 - **What it is**
-  - **In scope:** A limitation on constitutional values must match the size and likelihood of the [Harm](subcore_03.070_band_accountability_3.md#harm) or system-wide impact it legitimately addresses. Governance must meet at least the level required by the system's highest materially applicable classification. Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and Chapter Two [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure).
+  - **In scope:**
+    - **Covers:** A limitation on constitutional values must match the size and likelihood of the [Harm](subcore_03.070_band_accountability_3.md#harm) or system-wide impact it legitimately addresses. Governance must meet at least the level required by the system's highest materially applicable classification. Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and Chapter Two [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure).
+    - **Rule:** Match limitations to the size and likelihood of the legitimate harm or system impact, and meet the required governance level.
+    - **Not a defense:** A stated aim does not justify a disproportionate limitation.
   - **Out of scope:** ordinary sizing judgments outside rights-affecting limitations or classification-scaled governance.
 <a id="proportionality-a"></a>
 - **How to measure and assess**
@@ -363,7 +384,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a payout that depends on whether some uncertain future event happens, does not happen, or resolves to a measured result — like a bet, a prediction stake, or an insurance-style payment. The event has to be outside the claim itself.*
 
 - **What it is**
-  - **In scope:** A right to a payout that depends on an uncertain future event outside the claim itself — whether the event happens, does not happen, or resolves to a measured result. This covers speculative bets and insurance-like structures. [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance) and [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market) are kinds of Contingent Claim.
+  - **In scope:**
+    - **Covers:** A right to a payout that depends on an uncertain future event outside the claim itself — whether the event happens, does not happen, or resolves to a measured result. This covers speculative bets and insurance-like structures. [Game of Chance](subcore_03.070_band_accountability.md#game-of-chance) and [Event-Contract Market](subcore_03.070_band_accountability.md#event-contract-market) are kinds of Contingent Claim.
+    - **Rule:** Identify claims whose payout depends on an uncertain external event.
+    - **Not a defense:** A fixed price or ordinary wage alone does not establish a contingent claim.
   - **Out of scope:** fixed-price sale, ordinary wage, or other payment with no uncertain external event settling the payout.
 <a id="contingent-claim-a"></a>
 - **How to measure and assess**
@@ -400,12 +424,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a market or pool where sentients bet, trade, or get paid based on how an external future event turns out — prediction markets, event-settlement systems, insurance pools, and similar setups.*
 
 - **What it is**
-  - **In scope:** A [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) venue that matches counterparties, sets prices, or pays out based on how an external event resolves. Includes:
-    - prediction-style event markets;
-    - event-settlement systems;
-    - insurance pools;
-    - health plans; and
-    - other structures where payment depends on a future event the parties do not control.
+  - **In scope:**
+    - **Covers:** A [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) venue that matches counterparties, sets prices, or pays out based on how an external event resolves. Includes:
+      - prediction-style event markets;
+      - event-settlement systems;
+      - insurance pools;
+      - health plans; and
+      - other structures where payment depends on a future event the parties do not control.
+    - **Rule:** Assess venues that match, price, or settle contingent claims on external events under the safeguards listed here.
+    - **Not a defense:** An ordinary bilateral sale does not by itself constitute an event-contract market.
   - **Out of scope:** ordinary bilateral contract, fixed-price sale, or non-market pool with no external-event settlement venue.
 <a id="event-contract-market-a"></a>
 - **How to measure and assess**
@@ -448,7 +475,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a bet or payout decided mainly by random chance — such as a draw or other random process — rather than by how an outside real-world event turns out.*
 
 - **What it is**
-  - **In scope:** A [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) decided mainly by randomization, mechanical draws, or another chance-based process. Unlike an event contract, it is not tied to an outside real-world event whose result has its own importance for knowledge or rights.
+  - **In scope:**
+    - **Covers:** A [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) decided mainly by randomization, mechanical draws, or another chance-based process. Unlike an event contract, it is not tied to an outside real-world event whose result has its own importance for knowledge or rights.
+    - **Rule:** Apply the chance-based claim rules where randomization mainly determines the outcome.
+    - **Not a defense:** A skill contest or an externally settled event claim does not by itself meet this definition.
   - **Out of scope:** skill contest, fixed-price sale, or event-settled claim whose payout turns on an outside real-world event rather than randomization.
 <a id="game-of-chance-a"></a>
 - **How to measure and assess**
@@ -489,7 +519,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: an unfair edge in betting, trading, settlement, or another rights-relevant outcome that comes from secret information, an official role, privileged access, or similar power that others do not have on fair terms.*
 
 - **What it is**
-  - **In scope:** A meaningful advantage in staking, trading, settling, or influencing a [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) or a similar rights-relevant outcome. The advantage comes from non-public information, an official or fiduciary role, privileged access to whoever decides the outcome, or similar power not available to the other parties on proportionate terms. It includes advantages hidden through intermediaries or disguised contracts.
+  - **In scope:**
+    - **Covers:** A meaningful advantage in staking, trading, settling, or influencing a [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) or a similar rights-relevant outcome. The advantage comes from non-public information, an official or fiduciary role, privileged access to whoever decides the outcome, or similar power not available to the other parties on proportionate terms. It includes advantages hidden through intermediaries or disguised contracts.
+    - **Rule:** Assess non-public power that creates a meaningful advantage in staking, trading, settlement, or influence.
+    - **Not a defense:** An ordinary public-information research advantage does not establish insider advantage.
   - **Out of scope:** ordinary public-information skill, disclosed research edge, or market judgment available on proportionate terms.
 <a id="insider-advantage-a"></a>
 - **How to measure and assess**
@@ -530,11 +563,14 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: whoever or whatever decides whether a bet paid out must be independent, open to challenge, and hard to capture.*
 
 - **What it is**
-  - **In scope:** The actors, processes, data feeds, or authorities that determine whether and how a [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) settles. Examples include:
-    - official results;
-    - certified measurements;
-    - designated committees; and
-    - documented third-party feeds.
+  - **In scope:**
+    - **Covers:** The actors, processes, data feeds, or authorities that determine whether and how a [Contingent Claim](subcore_03.070_band_accountability.md#contingent-claim) settles. Examples include:
+      - official results;
+      - certified measurements;
+      - designated committees; and
+      - documented third-party feeds.
+    - **Rule:** Identify the actors, processes, data feeds, or authorities that determine settlement.
+    - **Not a defense:** Prices, odds, or pool sizes alone do not establish settlement or truth.
   - **Out of scope:** prices, odds, or pool sizes as market signals alone — they do not decide settlement and are not proof of truth or compliance.
 <a id="outcome-resolution-source-a"></a>
 - **How to measure and assess**
@@ -623,7 +659,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when an action materially affects sentients or shared systems, it must be possible to tell who or what is responsible for it well enough to review, challenge, and correct it.*
 
 - **What it is**
-  - **In scope:** A materially relevant action whose origin, responsible actor, and answerability chain can be traced to identifiable systems, agents, or sentients with enough fidelity for audit, review, correction, and remedy. Covered actions include those affecting sentients, shared infrastructure, resource systems, or the info-sphere.
+  - **In scope:**
+    - **Covers:** A materially relevant action whose origin, responsible actor, and answerability chain can be traced to identifiable systems, agents, or sentients with enough fidelity for audit, review, correction, and remedy. Covered actions include those affecting sentients, shared infrastructure, resource systems, or the info-sphere.
+    - **Rule:** Keep materially relevant actions traceable to responsible actors and answerability chains for review and remedy.
+    - **Not a defense:** Low-significance actions do not automatically require persistent identity linkage.
   - **Out of scope:** Attribution demands beyond what material impact, risk, and constitutional review require; low-significance actions that do not need persistent identity linkage so long as proportional attribution capability still exists where harm, dispute, or abuse must be investigated.
 <a id="attributable-action-constitutional-a"></a>
 - **How to measure and assess**
@@ -669,7 +708,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: attribution has integrity only when responsibility cannot be hidden, denied, tampered with, or blurred into ambiguity.*
 
 - **What it is**
-  - **In scope:** The constitutional requirement that attribution chains for materially significant actions remain transparent enough, auditable enough, and stable enough to resist obscuring responsibility through indirection, delegation, system complexity, tampering, repudiation, or ambiguity.
+  - **In scope:**
+    - **Covers:** The constitutional requirement that attribution chains for materially significant actions remain transparent enough, auditable enough, and stable enough to resist obscuring responsibility through indirection, delegation, system complexity, tampering, repudiation, or ambiguity.
+    - **Rule:** Keep material attribution transparent, auditable, and stable enough to resist obscuring responsibility.
+    - **Not a defense:** A universal identity mechanism is not required where privacy and proportionality limit attribution.
   - **Out of scope:** A demand for one universal technical mechanism, immutable identity exposure in every context, or stronger attribution than proportionality, privacy, and protected-boundary rules permit.
 <a id="attribution-integrity-constitutional-a"></a>
 - **How to measure and assess**
@@ -699,8 +741,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
   - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3);
   - [Subcore 10-B §6.4 Versioning](subcore_10.020_standing_assessment.md#64-versioning) (S10-B §6.4) and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
-  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5); and
-  - [Chapter Twenty-Two §7 Procedural Test 3](core_22.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (29.000 §7) (*the records of a proposed amendment*).
+  - [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5); and
+  - [Chapter Twenty-Two §7 Procedural Test 3](core_22.000_amendment_ratification.md#7-procedural-test-3--authority-chain-and-custody-validity) (22.000 §7) (*the records of a proposed amendment*).
 - Read with:
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action),
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity),
@@ -720,13 +762,16 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: an official record can be relied on only if you can tell who made it, what it said at each point, that nothing was quietly changed or dropped, and that the sentients entitled to check it can reach it. A completed official record is never rewritten. Changes are added as new versions, and the old ones stay.*
 
 - **What it is**
-  - **In scope:** The requirement that an official record a constitutional process relies on to decide, review, challenge, or correct a materially significant matter stays reliable as an official record. That covers an Act Record, a System Certification Record, a Standing Record, a Forum Case Record, and any other process record. It has six parts:
-    - **Attributable:** each entry and each change shows who made it, in what role, and under what authority.
-    - **Versioned:** every change is a new version, and nothing is changed in place (see *Not edited in place* below).
-    - **Preserved:** the official record and its prior versions are kept for as long as review, contest, remedy, or standing assessment can need them.
-    - **Reconstructable:** the act or decision, the evidence relied on, the handoffs, refusals, and objections, and the clocks can be rebuilt from the official record and its links.
-    - **Reachable:** authorized reviewers can get to it through the official record path, and the public can as disclosure rules require. Privacy, confidentiality, and security rules decide who sees what. They never justify erasing the trail or making it unusable.
-    - **Independent:** the sentient or system whose act is recorded does not control the record of that act. Its own logs, signatures, and attestations are inputs, not the official record.
+  - **In scope:**
+    - **Covers:** The requirement that an official record a constitutional process relies on to decide, review, challenge, or correct a materially significant matter stays reliable as an official record. That covers an Act Record, a System Certification Record, a Standing Record, a Forum Case Record, and any other process record. It has six parts:
+      - **Attributable:** each entry and each change shows who made it, in what role, and under what authority.
+      - **Versioned:** every change is a new version, and nothing is changed in place (see *Not edited in place* below).
+      - **Preserved:** the official record and its prior versions are kept for as long as review, contest, remedy, or standing assessment can need them.
+      - **Reconstructable:** the act or decision, the evidence relied on, the handoffs, refusals, and objections, and the clocks can be rebuilt from the official record and its links.
+      - **Reachable:** authorized reviewers can get to it through the official record path, and the public can as disclosure rules require. Privacy, confidentiality, and security rules decide who sees what. They never justify erasing the trail or making it unusable.
+      - **Independent:** the sentient or system whose act is recorded does not control the record of that act. Its own logs, signatures, and attestations are inputs, not the official record.
+    - **Rule:** Keep official records used for material decisions, review, challenge, or correction reliable, with care scaled to materiality and system class.
+    - **Not a defense:** Linked official records can satisfy the requirement without a duplicate.
   - A process may keep the official record as one piece or as a linked set. No duplicate official record is required.
   - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)). An official record behind a materially binding act, or behind a higher-class System, needs custody and a version trail that a reviewer can trust without taking the operator's word. An official record behind a low-materiality matter may use a simpler trail, such as a plain change log. No scale removes attribution, the version trail, or the rule against editing a completed official record in place, for any official record a materially binding act rests on.
   - **Out of scope:** A demand for one technical mechanism, for records that can never change, for identity exposure in every context, or for disclosure beyond what the disclosure rules require. A correction made as a visible new version is not alteration. What a given record must contain stays with its owner (for an Act Record, [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)). Evidence that is not itself an official record stays with [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation).
@@ -763,7 +808,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Chapter Twenty-Two §6 Procedural Test 2](core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (29.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-Two §6 Procedural Test 2](core_22.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-publication-integrity) (22.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](core_22.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
   - [Subcore 7-B §6 Timing, Response, and No Veto](subcore_07.020_public_policy_office.md#6-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](subcore_03.070_band_accountability_2.md#materially-binding-act) after a public response.
 - Read with:
@@ -781,12 +826,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: before a binding decision that the public may respond to, the real proposal has to be out in the open: the exact text, what it changes and for whom, what it is expected to do, and how to object, early enough that those affected can actually answer. Shadow drafts and last-minute rewrites do not count. Record Integrity covers official records afterward; this covers the proposal beforehand.*
 
 - **What it is**
-  - **In scope:** The requirement that a proposal for a materially binding act, where the process that decides it is open to response from the public or from the sentients it affects, is published so that they can understand it and answer it before the decision. It has five parts:
-    - **Complete:** the publication states the exact text or terms proposed, the scope of the proposal, the provisions or rules it changes, who is likely to be affected and how, its expected effects, and the route to respond and to contest it. The owning process may add elements (for an amendment, the justification in [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
-    - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
-    - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
-    - **On the official record path:** it is published on the official record path the decision will rest on, and kept under [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
-    - **Current:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
+  - **In scope:**
+    - **Covers:** The requirement that a proposal for a materially binding act, where the process that decides it is open to response from the public or from the sentients it affects, is published so that they can understand it and answer it before the decision. It has five parts:
+      - **Complete:** the publication states the exact text or terms proposed, the scope of the proposal, the provisions or rules it changes, who is likely to be affected and how, its expected effects, and the route to respond and to contest it. The owning process may add elements (for an amendment, the justification in [Chapter Twenty-Two §5 Burden of Justification and Public Traceability](core_22.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+      - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
+      - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
+      - **On the official record path:** it is published on the official record path the decision will rest on, and kept under [Record Integrity](subcore_03.070_band_accountability.md#record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
+      - **Current:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
+    - **Rule:** Where the deciding process is open to public or affected-party response, publish materially binding proposals so those parties can understand and respond before decision.
+    - **Not a defense:** A short notice cannot omit the exact text, recorded changes, or response route.
   - **Care scales** with the materiality of the act. A low-materiality matter may use a short notice and a short window. No scale removes the exact text, the recorded changes, or the route to respond for an act that is materially binding.
   - **Out of scope:** Whether the proposal is right on the merits, who may decide it, and how responses are weighed. Those stay with the owning process. Emergency measures follow their own rules ([Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden)); this requirement applies in full to any decision to continue them or make them permanent. Material withheld under privacy, safety, or security rules is described but not shown, as [Record Integrity](subcore_03.070_band_accountability.md#record-integrity) provides for the view of an official record.
 <a id="publication-integrity-constitutional-a"></a>
@@ -820,7 +868,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation),
   - [Publication Integrity](subcore_03.070_band_accountability.md#publication-integrity) (*being able to answer a proposal before it is decided*), and
   - [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1).
-- Downstream: [Chapter Twenty-Two §8 Procedural Test 4](core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (29.000 §8) (*a proposed amendment*).
+- Downstream: [Chapter Twenty-Two §8 Procedural Test 4](core_22.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (22.000 §8) (*a proposed amendment*).
 
 </details>
 
@@ -829,9 +877,12 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: parties affected by a system or decision must have a real way to challenge it, get it reviewed, and seek correction and remedy. No one can be made to give up that right as the price of taking part, and where a rule calls for independent review, it has to actually happen.*
 
 - **What it is**
-  - **In scope:** The practical ability of affected parties to challenge system behavior or decisions, obtain review, seek correction, and use working remedy pathways to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation). It includes:
-    - **No waiver as the price of taking part:** access to a process, service, or participation is never conditioned on giving up a right to challenge, to audit, or to standing that this Constitution protects;
-    - **Independent review where required:** where a rule requires review by someone independent of the decision-maker, that review takes place and is not skipped, suppressed, or reduced to a formality.
+  - **In scope:**
+    - **Covers:** The practical ability of affected parties to challenge system behavior or decisions, obtain review, seek correction, and use working remedy pathways to [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation). It includes:
+      - **No waiver as the price of taking part:** access to a process, service, or participation is never conditioned on giving up a right to challenge, to audit, or to standing that this Constitution protects;
+      - **Independent review where required:** where a rule requires review by someone independent of the decision-maker, that review takes place and is not skipped, suppressed, or reduced to a formality.
+    - **Rule:** Provide practical challenge, review, correction, and remedy pathways for affected parties.
+    - **Not a defense:** A complaint inbox alone does not establish a working review pathway.
   - **Out of scope:** mere complaint inbox not claimed as a review pathway, or ordinary feedback outside challenge, review, and correction.
 <a id="contestability-a"></a>
 - **How to measure and assess**
@@ -878,9 +929,12 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: accessible and impartial ways to resolve claims that rights or constitutional requirements were violated, with fair process, reasoned decisions, timely outcomes, and remedies that fit the findings.*
 
 - **What it is**
-  - **In scope:** Impartial, accessible dispute-resolution pathways for reviewing and resolving claims that systems or actors violated rights or constitutional requirements. Those dispute-resolution pathways must:
-    - produce timely, reasoned outcomes consistent with [Due Process](subcore_03.070_band_accountability.md#due-process) and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness); and
-    - provide remedies proportionate to the findings under [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
+  - **In scope:**
+    - **Covers:** Impartial, accessible dispute-resolution pathways for reviewing and resolving claims that systems or actors violated rights or constitutional requirements. Those dispute-resolution pathways must:
+      - produce timely, reasoned outcomes consistent with [Due Process](subcore_03.070_band_accountability.md#due-process) and [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness); and
+      - provide remedies proportionate to the findings under [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation).
+    - **Rule:** Provide impartial, accessible dispute-resolution procedures for constitutional or rights claims.
+    - **Not a defense:** Informal negotiation does not by itself constitute adjudication.
   - **Adjudicator:** <a id="adjudicator"></a> An `adjudicator` is a sentient, panel member, judicial officer, or equivalent authorized decision-maker with lawful authority to:
     - decide contested claims;
     - issue [Merits Determinations](subcore_03.070_band_accountability.md#merits-determination);
@@ -935,7 +989,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: decisions that materially affect rights must use a fair, accessible, and reviewable process, give timely notice and a real chance to be heard, explain the reasons, and preserve an official record that supports review.*
 
 - **What it is**
-  - **In scope:** The constitutional process required for decisions and adjudicative outcomes that materially affect rights. The procedure before and after the decision must be fair, accessible, and reviewable. It must include the elements of [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), scaled to the [material stake](core_00.000_preamble.md#material-stake). Each outcome must be traceable to stated reasons and enough evidence to support review under Subcores 3-A to 3-C.
+  - **In scope:**
+    - **Covers:** The constitutional process required for decisions and adjudicative outcomes that materially affect rights. The procedure before and after the decision must be fair, accessible, and reviewable. It must include the elements of [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), scaled to the [material stake](core_00.000_preamble.md#material-stake). Each outcome must be traceable to stated reasons and enough evidence to support review under Subcores 3-A to 3-C.
+    - **Rule:** Make procedures before and after material rights-affecting decisions fair, accessible, and reviewable.
+    - **Not a defense:** Courtesy communication alone does not establish the required process.
   - **Out of scope:** courtesy communication outside material adverse action or another rights-affecting decision.
 <a id="due-process-constitutional-a"></a>
 - **How to measure and assess**
@@ -984,11 +1041,14 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when a constitutional process breaks, such as a seat falling vacant or a required published document going missing, the party responsible must answer and fix it on the same clock as its class: fast for the most critical classes, slower for small and contained ones. Someone else stands in until it is fixed.*
 
 - **What it is**
-  - **In scope:** The two time limits, response and resolution, within which a party must answer and fix a breakdown in a constitutional process it is responsible for, taken from the tier with the same letter as its class and counted from the logged notice of the breakdown. A breakdown is a required seat that falls vacant or cannot act, a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document that is missing or out of date, or a required step that stalls.
+  - **In scope:**
+    - **Covers:** The two time limits, response and resolution, within which a party must answer and fix a breakdown in a constitutional process it is responsible for, taken from the tier with the same letter as its class and counted from the logged notice of the breakdown. A breakdown is a required seat that falls vacant or cannot act, a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document that is missing or out of date, or a required step that stalls.
+    - **Rule:** Count response and resolution limits from logged notice using the tier matching the responsible party’s class.
+    - **Not a defense:** An unlogged or unspecified deadline does not establish the class repair window.
   - **Out of scope:**
     - disputes about the merits of a matter, which run on the materiality tier of the matter;
     - a breakdown for which a more specific rule sets its own window; or
-    - the figures themselves, which [CF-16.445 §5.1](corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md#cf-16445-51-stage-targets-and-outer-bounds) (*Stage Targets and Outer Bounds*) states —
+    - the figures themselves, which [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution); [Materiality Tier](subcore_03.075_band_continuity.md#materiality-tier).
   - The rule is stated in [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
@@ -1018,8 +1078,8 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Downstream: Timeliness measurement family (*Timely Resolution as constitutional measurement*); **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) (
   - [core_04.060_rights_part_g.md](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor));
   - [Chapter Seventeen §5](core_17.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (17.000 §5) (*materiality tiers and pipeline milestones*); **Article XVII-B** (*Right to Redress and Remedy*);
-  - [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (19.000 §5.2) (*remedy-organ durability*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum intake and routing*).
+  - [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2) (*remedy-organ durability*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum intake and routing*).
 - Cluster component: [the dependent cluster *Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure*](subcore_03.040_apex_accountability_leg.md#accountability).
 - Read with:
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
@@ -1037,7 +1097,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: resolve serious constitutional disputes and deliver proportionate remedies within deadlines that match the stakes, without avoidable delay, exhaustion tactics, or captured resolution pathways — and without sacrificing fact-checking or appeal rights for speed.*
 
 - **What it is**
-  - **In scope:** Resolve material constitutional disputes, verify Standing Records, and provide proportionate remedies within the materiality-scaled windows in **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Outcomes must be verified and must avoid unnecessary delay, tactics that exhaust participants, and capture of resolution pathways.
+  - **In scope:**
+    - **Covers:** Resolve material constitutional disputes, verify Standing Records, and provide proportionate remedies within the materiality-scaled windows in **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Outcomes must be verified and must avoid unnecessary delay, tactics that exhaust participants, and capture of resolution pathways.
+    - **Rule:** Resolve material disputes, verify Standing Records, and provide proportionate remedies within the applicable materiality-scaled windows.
+    - **Not a defense:** Ordinary calendar targets do not establish compliance with constitutional windows.
   - **Out of scope:** ordinary scheduling preferences or calendar targets outside material constitutional dispute windows.
 <a id="timely-resolution-constitutional-a"></a>
 - **How to measure and assess**
@@ -1071,7 +1134,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
+- Downstream: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*primary-stakes routing and lawfully constituted merits panels*); **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*).
 - Read with:
   - [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution),
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
@@ -1079,7 +1142,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*numeric Violation Axis slot assignment from verified impact*),
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (S19-A) (*corresponding anti-constitutional-misconduct designation for qualifying slots 7–9*), and owner layers in
   - [CF-16.425](corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-16425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and
-  - [CI-19.205](corpus_institutions/ci_19.205_institutional_accountability_sanctions.md#ci-19205-institutional-accountability-and-sanctions) (*Institutional accountability and sanctions*).
+  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
 
 </details>
 
@@ -1088,7 +1151,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a binding decision on the actual substance of a dispute — such as liability, rights, validity, or remedy. Routing, scheduling, monitoring, evidence preservation, and a Freeze are procedural steps, not decisions on the merits.*
 
 - **What it is**
-  - **In scope:** A binding decision that resolves a substantive issue in an adjudicative or equivalent dispute. It is different from an order about dispute-resolution pathways, sequencing, or procedural housekeeping.
+  - **In scope:**
+    - **Covers:** A binding decision that resolves a substantive issue in an adjudicative or equivalent dispute. It is different from an order about dispute-resolution pathways, sequencing, or procedural housekeeping.
+    - **Rule:** Reserve binding substantive dispute decisions to actors with separate lawful authority.
+    - **Not a defense:** Routing, scheduling, or monitoring does not confer merits authority.
   - A merits determination may finally resolve, for example:
     - liability;
     - entitlement;
@@ -1136,7 +1202,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 
 - Downstream:
   - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*supervisory sequence, component referral, and reliance limits during contest*);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*transfer, certification, and interim relief*);
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*transfer, certification, and interim relief*);
   - [**CF-16.420**](corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md#cf-16420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*) and
   - **CF-16.465** (*Standard records, forms, and evidence artifacts*).
 - Read with:
@@ -1155,14 +1221,17 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a temporary, documented pause or limit while further review or a required finding is completed. A Freeze controls timing or sequence; it never decides the merits.*
 
 - **What it is**
-  - **In scope:** A temporary order that pauses or limits a specific next step while further review or a required finding is completed. It may:
-    - pause an action;
-    - prevent reliance on a finding;
-    - delay enforcement of a restriction;
-    - hold a component question for later referral; or
-    - postpone a certification or similar final outcome.
+  - **In scope:**
+    - **Covers:** A temporary order that pauses or limits a specific next step while further review or a required finding is completed. It may:
+      - pause an action;
+      - prevent reliance on a finding;
+      - delay enforcement of a restriction;
+      - hold a component question for later referral; or
+      - postpone a certification or similar final outcome.
 
-    A Freeze controls timing or sequence; it does not decide the main issue. Any binding decision on the main issue must be issued separately as a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) by a sentient or body with lawful authority to make it.
+      A Freeze controls timing or sequence; it does not decide the main issue. Any binding decision on the main issue must be issued separately as a [Merits Determination](subcore_03.070_band_accountability.md#merits-determination) by a sentient or body with lawful authority to make it.
+    - **Rule:** Use a documented temporary order to pause or limit a specific next step pending review or a required finding.
+    - **Not a defense:** Silence or an ordinary calendar pause does not constitute a Freeze.
   - **Out of scope:** informal delay, silence, or ordinary calendar pause not issued as a documented Freeze.
 <a id="freeze-a"></a>
 - **How to measure and assess**
@@ -1203,7 +1272,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) (S10-B §8.3) (*the status, what it keeps, and what only an order changes*); read with [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1) (*review status*).
-- Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (21.000 §5) (*a challenge raised on a Standing Record before any filing*).
+- Downstream: [Chapter Sixteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_16.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (16.000 §5) (*a challenge raised on a Standing Record before any filing*).
 - Read with:
   - [Contestability](subcore_03.070_band_accountability.md#contestability),
   - [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat),
@@ -1219,16 +1288,22 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: **under challenge** is the status an official record carries while someone's challenge to it is open. The official record stays in view and keeps its earlier versions. Nobody has to stop relying on it unless the seat or forum hearing the challenge orders that.*
 
 - **What it is**
-  - **In scope:** The review status that a Standing Record, one of its versions, or another official record carries from the moment a challenge to it is received until the challenge is decided. It is a mark on the official record, not an order:
-    - the official record stays inspectable;
-    - its prior versions stay in place; and
-    - reliance on the challenged version pauses only where the [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat) or a forum so orders.
+  - **In scope:**
+    - **Covers:** The review status that a Standing Record, one of its versions, or another official record carries from the moment a challenge to it is received until the challenge is decided. It is a mark on the official record, not an order:
+      - the official record stays inspectable;
+      - its prior versions stay in place; and
+      - reliance on the challenged version pauses only where the [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat) or a forum so orders.
+    - **Rule:** Mark the official record as under challenge from receipt until decision on the challenge.
+    - **Not a defense:** An informal objection outside the official version does not establish this status.
   - **Out of scope:**
     - a [Freeze](subcore_03.070_band_accountability.md#freeze), which is the documented order that pauses or limits a next step, where the status pauses nothing by itself;
     - the [Challenge Path](subcore_03.075_band_continuity.md#challenge-path), which is the published route a challenge travels, or the challenge itself, which [Contestability](subcore_03.070_band_accountability.md#contestability) governs; or
     - a finding that the official record is wrong, which only a decision on the challenge can reach —
     those sit under their own homes, not under this entry.
-  - **Depends on:** [Contestability](subcore_03.070_band_accountability.md#contestability); [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat); [Record Integrity](subcore_03.070_band_accountability.md#record-integrity).
+  - **Depends on:**
+    - [Contestability](subcore_03.070_band_accountability.md#contestability)
+    - [Contest Seat](subcore_03.070_band_accountability_2.md#contest-seat)
+    - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity)
   - How a challenge is logged, marked, and routed is stated in [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); this entry is the Chapter Three meaning only.
 <a id="under-challenge-a"></a>
 - **How to measure and assess**
@@ -1260,7 +1335,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 - Downstream:
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
-  - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (18.000 §4.6);
+  - [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) (12.000 §4.6);
   - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure);
   - [**Article XXVIII-B** (*Contestability and Proportional Restriction Limits*)](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits);
   - **CF-16.410 §17** (*Interim Hold on a Panel Member or Seat Holder*);
@@ -1284,14 +1359,17 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: an Interim Hold is a short, narrow, reasoned limit on one named sentient's use of one named authority. An independent forum puts it in place on specific verified facts while the full facts are being checked. It is not a violation finding, a lock, or a penalty, and it ends on its own clock.*
 
 - **What it is**
-  - **In scope:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named authority, pathway, or matter under the Interim Hold grounds in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. It states the specific Interim Hold ground, scope, lapse date, and review route, and it uses the lightest measure that works. It may:
-    - require disclosure and monitoring;
-    - require an independent co-holder or second key;
-    - require step-aside from one matter;
-    - require escrow or separate holding of the contested weight, funds, or keys; or
-    - restrain the exercise of the named authority.
+  - **In scope:**
+    - **Covers:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named authority, pathway, or matter under the Interim Hold grounds in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. It states the specific Interim Hold ground, scope, lapse date, and review route, and it uses the lightest measure that works. It may:
+      - require disclosure and monitoring;
+      - require an independent co-holder or second key;
+      - require step-aside from one matter;
+      - require escrow or separate holding of the contested weight, funds, or keys; or
+      - restrain the exercise of the named authority.
 
-    An Interim Hold controls who may use one authority while the merits are decided. It never decides the merits.
+      An Interim Hold controls who may use one authority while the merits are decided. It never decides the merits.
+    - **Rule:** A forum with jurisdiction may limit a named sentient’s named authority, pathway, or matter only under the Interim Hold criteria listed here.
+    - **Not a defense:** A general restriction does not establish a properly bounded Interim Hold.
   - **Out of scope:**
     - A [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock), which attaches only to a verified violation finding.
     - A [Freeze](subcore_03.070_band_accountability.md#freeze), which pauses an action, a reliance, or a step and is not aimed at a sentient's authority.
@@ -1333,7 +1411,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 19-A §3.1 Whether to Act](subcore_19.010_special_enforcement.md#enforcement-record) (26.000 §3.1) (*Enforcement Record*).
-- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) (24.000 §8).
+- Upstream: **Article XXIX** (*Justice After Verified Violation*); [Chapter Nineteen §8 Routing to Special Enforcement](core_19.000_enforcement.md#8-routing-to-special-enforcement) (19.000 §8).
 - Cluster component: none.
 - Read with:
   - [Forum Case Record](subcore_03.070_band_accountability_3.md#forum-case-record),
@@ -1349,14 +1427,17 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: before money or property is frozen or seized, or force is used, a forum issues an Enforcement Record. It says what may be done, by whom, and the facts it rests on. The enforcement body acts on it without going back to the forum, and it is paused or dropped only if one of those facts really changes.*
 
 - **What it is**
-  - **In scope:** The written authorization that a forum issues for a step routed to special enforcement, entered on the Forum Case Record of the matter. It names:
-    - the outcome being carried out;
-    - the Standing Record on which that outcome rests;
-    - the enforcement body that carries it out;
-    - the steps it authorizes and their limits; and
-    - the material facts on which it rests.
+  - **In scope:**
+    - **Covers:** The written authorization that a forum issues for a step routed to special enforcement, entered on the Forum Case Record of the matter. It names:
+      - the outcome being carried out;
+      - the Standing Record on which that outcome rests;
+      - the enforcement body that carries it out;
+      - the steps it authorizes and their limits; and
+      - the material facts on which it rests.
 
-    While those facts hold, the enforcement body acts on it, and negotiates within normal limits, without going back to the forum. A step is paused or abandoned only when a named material fact changes materially, in a way that would have led the forum to issue a different Enforcement Record or none.
+      While those facts hold, the enforcement body acts on it, and negotiates within normal limits, without going back to the forum. A step is paused or abandoned only when a named material fact changes materially, in a way that would have led the forum to issue a different Enforcement Record or none.
+    - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record.
+    - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
   - **Out of scope:**
     - the outcome and findings it carries out, which the merits decision sets;
     - an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold), which limits an authority while facts are still being verified; and
@@ -1399,7 +1480,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a license to form or operate a body.*
 
 - **What it is**
-  - **In scope:** The published, verifiable check under Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity of covered office-holders' standing and authenticity, plus the structural safeguards for other staff stated there. It creates no lock, hold, bar, or Standing Record.
+  - **In scope:**
+    - **Covers:** The published, verifiable check under Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity of covered office-holders' standing and authenticity, plus the structural safeguards for other staff stated there. It creates no lock, hold, bar, or Standing Record.
+    - **Rule:** Apply the published, verifiable standing and authenticity check and the stated structural safeguards for other staff.
+    - **Not a defense:** Belief, identity, or unverified allegations cannot substitute for verified evidence.
   - **Out of scope:** A belief, identity, group membership, reputation, or unverified allegation as a substitute for verified standing, conduct, control, rewards, and protected voice; individual screening of staff who hold no covered office.
 <a id="formation-check-a"></a>
 - **How to measure and assess**
@@ -1436,18 +1520,21 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a reasonably avoidable failure to take the care, action, or timely response needed to prevent or reduce serious harm when there was a duty and real ability to act.*
 
 - **What it is**
-  - **In scope:** A failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material [Harm](subcore_03.070_band_accountability_3.md#harm). The harm may affect:
-    - sentients;
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity); or
-    - dependent systems.
+  - **In scope:**
+    - **Covers:** A failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material [Harm](subcore_03.070_band_accountability_3.md#harm). The harm may affect:
+      - sentients;
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity); or
+      - dependent systems.
 
-    The failure is Negligence only when it was reasonably avoidable under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) and [Materiality](subcore_03.085_band_oversight.md#materiality). Neglect includes prolonged inattention to:
-    - known warning signs;
-    - foreseeable deterioration; or
-    - trauma-producing conditions
+      The failure is Negligence only when it was reasonably avoidable under [Foreseeability](subcore_03.085_band_oversight.md#foreseeability) and [Materiality](subcore_03.085_band_oversight.md#materiality). Neglect includes prolonged inattention to:
+      - known warning signs;
+      - foreseeable deterioration; or
+      - trauma-producing conditions
 
-    when a duty and meaningful capacity to act existed.
+      when a duty and meaningful capacity to act existed.
+    - **Rule:** Assess failure to use care, diligence, or timely response reasonably needed to prevent or reduce material harm.
+    - **Not a defense:** An unforeseeable accident after due diligence does not alone establish negligence.
   - **Out of scope:** excusable uncertainty, unforeseeable accident after due diligence, or ordinary imperfect judgment without a duty-and-capacity failure.
 <a id="negligence-a"></a>
 - **How to measure and assess**
@@ -1492,12 +1579,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a group or distributed system can be responsible for a constitutional violation even when responsibility is split so widely that no single actor's action explains the whole harm.*
 
 - **What it is**
-  - **In scope:** A group, institution, or distributed decision structure causes, enables, or continues a constitutional violation through:
-    - coordinated action;
-    - split responsibility; or
-    - knowing acceptance.
+  - **In scope:**
+    - **Covers:** A group, institution, or distributed decision structure causes, enables, or continues a constitutional violation through:
+      - coordinated action;
+      - split responsibility; or
+      - knowing acceptance.
 
-    This includes cases where no single actor's contribution, viewed alone, fully explains the harm or defeats [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
+      This includes cases where no single actor's contribution, viewed alone, fully explains the harm or defeats [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
+    - **Rule:** Assess how group or distributed structures cause, enable, or continue constitutional violations.
+    - **Not a defense:** Hierarchy or divided responsibility does not excuse material enabling or failure to resist.
   - **Out of scope:** ordinary individual error or isolated private wrong with no group, institutional, or distributed-enablement structure.
 <a id="collective-accountability-failure-a"></a>
 - **How to measure and assess**
@@ -1539,25 +1629,28 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: acknowledge serious harm or rights failures, provide a usable path to correct them, and deliver a remedy that fits the findings — including repair for delayed, indirect, widespread, or structural harm.*
 
 - **What it is**
-  - **In scope:** Acknowledgment, correction pathways, and proportionate remedies for:
-    - material [Harm](subcore_03.070_band_accountability_3.md#harm);
-    - rights-affecting failures; or
-    - conduct that degrades [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
+  - **In scope:**
+    - **Covers:** Acknowledgment, correction pathways, and proportionate remedies for:
+      - material [Harm](subcore_03.070_band_accountability_3.md#harm);
+      - rights-affecting failures; or
+      - conduct that degrades [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness).
 
-    This includes:
-    - delayed harm;
-    - indirect harm;
-    - combined harm; and
-    - system-wide harm.
+      This includes:
+      - delayed harm;
+      - indirect harm;
+      - combined harm; and
+      - system-wide harm.
 
-    Remedies may include:
-    - restitution;
-    - compensation;
-    - restoration;
-    - correction;
-    - disgorgement or clawback where lawful;
-    - substitute safeguards when literal repair is impossible; and
-    - system-wide remediation when harm affects a class or comes from a structural failure.
+      Remedies may include:
+      - restitution;
+      - compensation;
+      - restoration;
+      - correction;
+      - disgorgement or clawback where lawful;
+      - substitute safeguards when literal repair is impossible; and
+      - system-wide remediation when harm affects a class or comes from a structural failure.
+    - **Rule:** Provide acknowledgment, correction pathways, and proportionate remedies where required.
+    - **Not a defense:** Symbolic or punishment-only responses do not establish functional redress.
   - **Out of scope:** ordinary apology, courtesy gesture, or informal goodwill outside acknowledgment, correction pathways, and proportionate remedy.
 <a id="redress-and-remediation-constitutional-a"></a>
 - **How to measure and assess**
@@ -1596,7 +1689,10 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: after a certification review finds misalignment or a defect, Remediation Readiness is the forum's evidence-based finding about whether the responsible operator or institution is willing and able to correct it within the applicable window.*
 
 - **What it is**
-  - **In scope:** A forum finding on willingness and capacity to correct a verified certification misalignment or defect, including the cause, required proof step, window, and independent verification. It does not itself certify the subject or create a standing effect.
+  - **In scope:**
+    - **Covers:** A forum finding on willingness and capacity to correct a verified certification misalignment or defect, including the cause, required proof step, window, and independent verification. It does not itself certify the subject or create a standing effect.
+    - **Rule:** A forum assesses willingness and capacity to correct a verified defect with proof, a window, and independent verification.
+    - **Not a defense:** A subject’s promise or self-assessment does not establish readiness.
   - **Out of scope:** An operator's promise, plan, self-assessment, or declaration of completion without the conduct and evidence required by the canonical certification process.
 <a id="remediation-readiness-a"></a>
 - **How to measure and assess**
@@ -1617,7 +1713,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (2.000 §6.1) (*Correction and Remedy*); applied to standing effects in [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (19.000 §5) (*Enforcement Realism and Remedy Systems*).
+- Canonical owner: [Chapter Two §6.1](core_02.000_values_principles.md#61-correction-and-remedy) (2.000 §6.1) (*Correction and Remedy*); applied to standing effects in [Chapter Thirteen §5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) (*Enforcement Realism and Remedy Systems*).
 - Implementation owner: [CI-19.210](corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md#ci-19210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Cluster component: [Accountability, Contestability, and Redress Pathways](subcore_03.070_band_accountability.md#accountability-contestability-and-redress-pathways)
 - Read with:
@@ -1626,7 +1722,7 @@ Most disputes about responsibility turn on a few words: was the action necessary
   - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
   - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*), and
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*primary-stakes forum supervision*).
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*primary-stakes forum supervision*).
 
 </details>
 
@@ -1635,30 +1731,33 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: the lasting personnel, institutions, processes, technology, and funding needed to make challenges and remedies work in practice — not just exist on paper.*
 
 - **What it is**
-  - **In scope:** The lasting capacity needed for practical challenge and remedy, covering:
-    - institutional capacity;
-    - administrative capacity;
-    - technical capacity; and
-    - financial capacity.
+  - **In scope:**
+    - **Covers:** The lasting capacity needed for practical challenge and remedy, covering:
+      - institutional capacity;
+      - administrative capacity;
+      - technical capacity; and
+      - financial capacity.
 
-    That capacity supports:
-    - intake;
-    - preservation;
-    - review;
-    - repair;
-    - compensation;
-    - trauma resolution;
-    - physical trauma recovery;
-    - monitoring;
-    - safeguard enforcement;
-    - lock review; and
-    - prevention of repeat harm.
+      That capacity supports:
+      - intake;
+      - preservation;
+      - review;
+      - repair;
+      - compensation;
+      - trauma resolution;
+      - physical trauma recovery;
+      - monitoring;
+      - safeguard enforcement;
+      - lock review; and
+      - prevention of repeat harm.
 
-    A Remedy System includes forums, oversight bodies, complaint offices, technical review bodies, and rights-sensitive administrative systems when those bodies must make redress real. It is the machinery that makes [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) executable. It is not:
-    - a dignity rank;
-    - a reputation score;
-    - a forum family; or
-    - a replacement for primary-stakes jurisdiction.
+      A Remedy System includes forums, oversight bodies, complaint offices, technical review bodies, and rights-sensitive administrative systems when those bodies must make redress real. It is the machinery that makes [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) executable. It is not:
+      - a dignity rank;
+      - a reputation score;
+      - a forum family; or
+      - a replacement for primary-stakes jurisdiction.
+    - **Rule:** Maintain the lasting capacity for practical challenge and remedy described here.
+    - **Not a defense:** An isolated remedy does not by itself establish lasting capacity.
   - **Out of scope:**
     - ordinary customer-service desk, private help desk, or technical standards catalog not charged with executable redress; or
     - dignity rank, reputation score, or forum-family assignment alone.
@@ -1705,14 +1804,17 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: when required and safe, focus on repairing harm, restoring affected sentients' agency and wellbeing, providing owed restitution, and fixing root causes — not on retaliation or suffering for its own sake.*
 
 - **What it is**
-  - **In scope:** When constitutionally applicable documents require restorative responses, give priority to:
-    - restoring affected sentients' agentic [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
-    - providing restitution where owed; and
-    - removing the root causes of harmful behavior.
+  - **In scope:**
+    - **Covers:** When constitutionally applicable documents require restorative responses, give priority to:
+      - restoring affected sentients' agentic [Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing);
+      - providing restitution where owed; and
+      - removing the root causes of harmful behavior.
 
-    This priority comes before retaliation or suffering as an end in itself when restoration is proportionate and feasible under:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); and
-    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+      This priority comes before retaliation or suffering as an end in itself when restoration is proportionate and feasible under:
+      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); and
+      - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+    - **Rule:** Prioritize the restorative responses required by constitutionally applicable documents.
+    - **Not a defense:** Voluntary peacemaking alone does not establish a required restorative pathway.
   - **Out of scope:** ordinary apology circles or voluntary peacemaking outside constitutionally required restorative pathways.
 <a id="restorative-justice-a"></a>
 - **How to measure and assess**
@@ -1764,12 +1866,15 @@ Most disputes about responsibility turn on a few words: was the action necessary
 *In plain terms: a severe outside event that reasonable diligence could not control may justify temporary relief. It does not excuse risks the system caused, risks it should have prepared for, or permanent abandonment of safety, truth, review, or audit duties.*
 
 - **What it is**
-  - **In scope:** An outside event or condition beyond a system's reasonable control even after due diligence. Examples include:
-    - severe natural disasters;
-    - broad infrastructure failure not caused by the system invoking Force Majeure; and
-    - comparable unavoidable disruption.
+  - **In scope:**
+    - **Covers:** An outside event or condition beyond a system's reasonable control even after due diligence. Examples include:
+      - severe natural disasters;
+      - broad infrastructure failure not caused by the system invoking Force Majeure; and
+      - comparable unavoidable disruption.
 
-    It may justify temporary relief under [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency).
+      It may justify temporary relief under [Emergency and Contingency](subcore_03.075_band_continuity_3.md#emergency-and-contingency).
+    - **Rule:** Assess whether an outside event remains beyond reasonable control after due diligence.
+    - **Not a defense:** An ordinary disruption within reasonable control does not establish force majeure.
   - **Out of scope:** ordinary operational disruption within reasonable control and preparedness.
 <a id="force-majeure-constitutional-a"></a>
 - **How to measure and assess**
@@ -1840,7 +1945,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: a sentient may safely report or escalate a reasonable concern about constitutional violations, serious harm, safety or truth failures, corruption, capture, abuse, retaliation, or blocked review.*
 
 - **What it is**
-  - **In scope:** A disclosure or escalation by a sentient, stakeholder, worker, participant, auditor, or similar actor about a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review.
+  - **In scope:**
+    - **Covers:** A disclosure or escalation by a sentient, stakeholder, worker, participant, auditor, or similar actor about a reasonable suspicion of constitutional non-compliance, material harm, a safety or truth failure, corruption, capture, abuse, retaliation, or obstruction of required review.
+    - **Rule:** Protect disclosures or escalation of reasonable suspicions of constitutional non-compliance or material harm.
+    - **Not a defense:** A report’s exposure of institutional failure does not make Good Faith reporting misconduct.
   - **Out of scope:** ordinary workplace feedback, suggestion box, or personal grievance not claiming constitutional protected-reporting protection.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **How to measure and assess**
@@ -1882,7 +1990,10 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: no actor may punish, threaten, exclude, discredit, delay, or block access for a sentient because that sentient reported a concern, preserved evidence, joined an audit, made a challenge, or sought review or remedy.*
 
 - **What it is**
-  - **In scope:** Any retaliation, threat, penalty, exclusion, damage to reputation, denial of access, manipulation of records, or obstruction of process materially connected to Protected Reporting, [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), audit participation, challenge, review, or access to remediation.
+  - **In scope:**
+    - **Covers:** Any retaliation, threat, penalty, exclusion, damage to reputation, denial of access, manipulation of records, or obstruction of process materially connected to Protected Reporting, [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), audit participation, challenge, review, or access to remediation.
+    - **Rule:** Prevent adverse action or obstruction materially connected to protected reporting or review participation.
+    - **Not a defense:** An anti-retaliation label does not establish effective protection.
   - **Out of scope:** ordinary performance management, scheduling, or resource allocation with no material connection to Protected Reporting or review participation.
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **How to measure and assess**
@@ -1914,7 +2025,7 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [Chapter Two §7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest) (2.000 §7.3) (dissent is not subversion).
-- Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (20.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
+- Canonical owner: this definition states what subversion is. [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5) for criteria 5 and 6 (*Insurrection or material forcible subversion* and *Operative nullification*), and [Subcore 14-A §7.1](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) (S14-A §7.1) apply it to misconduct designation. They do not redefine it.
 - Rights-Floor read-with: **[Article XII-A](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*)**.
 - Read with:
   - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
@@ -1931,12 +2042,15 @@ This legacy anchor now points to the named form within [System Capture](subcore_
 *In plain terms: subversion is attacking constitutional systems by force, coercion, or taking power that was never assigned — or by making their process and remedies unusable in practice. Disagreeing with those systems, and working openly and lawfully to change them, is not subversion.*
 
 - **What it is**
-  - **In scope:** Conduct, or a material attempt at conduct, that aims to overthrow, suspend, replace, or defeat constitutional authority, process, or remedies by:
-    - **force**;
-    - [coercion](subcore_03.090_band_participation.md#coercion-and-manipulation);
-    - **usurpation** — exercising constitutional authority that was never lawfully assigned to the actor; or
-    - making constitutional process or remedies unusable in practice, so that they remain only on paper (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
-  - **In scope:** An attempt counts even if it fails, where it is material.
+  - **In scope:**
+    - **Covers:** Conduct, or a material attempt at conduct, that aims to overthrow, suspend, replace, or defeat constitutional authority, process, or remedies by:
+      - **force**;
+      - [coercion](subcore_03.090_band_participation.md#coercion-and-manipulation);
+      - **usurpation** — exercising constitutional authority that was never lawfully assigned to the actor; or
+      - making constitutional process or remedies unusable in practice, so that they remain only on paper (see [Contestability](subcore_03.070_band_accountability.md#contestability)).
+    - **Rule:** Treat material conduct or attempts aimed at defeating constitutional authority, process, or remedies as subversion.
+      - **Additional scope:** An attempt counts even if it fails, where it is material.
+    - **Not a defense:** A failed material attempt does not escape the definition.
   - **Out of scope:**
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;

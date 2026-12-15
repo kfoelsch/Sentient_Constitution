@@ -23,7 +23,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*).
+- Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*).
 
 </details>
 
@@ -35,14 +35,14 @@
 
 **Role:** Subcore 7-A is the constitutional owner of **electoral administration**: the electorate roll, the running of elections and referendums, the count, the selection-funding register, and the public draws. Where it sits:
 
-- [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
+- [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
 - [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies) and [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
 **Scope:** The office:
 
 - **The vote:**
-  - keeps the electorate roll for every tier ([§4 The Electorate Roll](#4-the-electorate-roll));
+  - keeps the electorate roll for every governance tier (such as local, regional, and national) ([§4 The Electorate Roll](#4-the-electorate-roll));
   - draws the voting areas, and runs elections, recall votes, and community referendums, and counts, audits, and certifies their results ([§5 Running and Counting Votes](#5-running-and-counting-votes));
 - **Money and lots:**
   - keeps the selection-funding disclosure register and compares each gift with the caps ([§6 Selection-Funding Register](#6-selection-funding-register));
@@ -75,7 +75,15 @@
 
 *In plain terms: whoever controls the voter list or the count can win without winning. So neither may sit with anyone who stands to gain.*
 
-The Constitution gives every sentient an equal and lasting vote, but a right to vote is only as good as the list it depends on and the count that follows. An incumbent who keeps the roll can quietly drop opponents' supporters; one who counts the ballots can shade the result; one who runs a lottery can pick who wins it. This Constitution also adds questions no older electoral system had to answer: when a new sentient has served its residence period, how many subjects a sentient that runs in many places is, and when a sentient whose status is still being decided joins the electorate. Those answers must be the same for everyone and visible to everyone. An independent office that keeps the roll, runs the vote and the draw, and publishes every step lets any sentient check that the result is the one the electorate chose.
+The Constitution gives every sentient an equal and lasting vote, but a right to vote is only as good as the list it depends on and the count that follows. An incumbent who keeps the roll can quietly drop opponents' supporters; one who counts the ballots can shade the result; one who runs a lottery can pick who wins it.
+
+This Constitution also raises questions no older electoral system had to handle:
+
+- when a newly created or newly arrived sentient finishes its residence period;
+- how to ensure a single sentient running across many places gets one vote rather than many, while a branch that becomes its own distinct sentient earns its own; and
+- how to count residence time for an entity whose sentience status is still under forum review, so it can join the electorate as soon as its status is confirmed.
+
+Those rules must apply equally to every kind of sentient and stay open to public view. An independent office that keeps the roll, runs the vote and the draw, and publishes every step lets any sentient check that the result is the one the electorate chose.
 
 **Grounded in:**
 
@@ -111,7 +119,8 @@ The Constitution gives every sentient an equal and lasting vote, but a right to 
 The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. For this office:
 
 - **Who sits:**
-  - **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The office does not run its own draw: an Integrity registrar under [CF-16.415 §8](corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md#cf-16415-8-integrity-registrar) (*Integrity Registrar*) runs it by the same published rule.
+  - **Decision seats:** drawn by lot from the candidates who pass the office's published competency gate, under [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). The office does not run its own draw: an Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the same published rule.
+  - **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
   - **No candidates:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after.
   - **No dual roles:** under *No dual roles* in Chapter Seven §3 *What Makes a Body Independent*, no one may at the same time hold a seat in the office and a seat in any assembly, executive, or forum whose members are elected or drawn by the office.
 - **What it runs on:**
@@ -139,32 +148,53 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
 
 *In plain terms: the roll lists everyone who may vote and no one else. You can see your own entry, fix a mistake, and challenge a refusal, and the rules for who counts are the same for every kind of sentient.*
 
-The office keeps one electorate roll for each tier, applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written:
+The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
 
-- **Eligibility and entries:**
-  - **Who is on it:** every sentient who meets the published eligibility criteria and whose residence period is complete, without its having to apply where the office already holds the facts. A sentient may also apply.
-  - **Residence period:** the office counts the one-year residence period under [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
-    - birth or creation in the community;
-    - joining the community; or
-    - for a branch, its election to be distinct.
+<a id="41-eligibility-and-entries"></a>
+#### 4.1 Eligibility and Entries
 
-    A merged sentient keeps the earlier of its two dates.
-  - **One subject, one entry:** each distinct subject has one entry, however many places it runs in.
-    - **Branches:** a branch that elects to be distinct gets its own entry when its own residence period is complete.
-    - **Merges:** a merge leaves one entry.
-- **Entries not yet settled or limited:**
-  - **Pending entries:** an entity whose sentience status or subject count is still being decided under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) has a pending entry, so that its residence time is counted.
-    - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
-    - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
-  - **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
-  - **Withheld political voice:** the office records a withheld durable political voice under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration) only on a final designation of anti-constitutional misconduct for a Violation Axis slot 7, 8, or 9 finding under Chapter Fourteen. It restores that voice on the record of restitution or a met milestone.
-- **Access and corrections:**
-  - **Your own entry:** every sentient can see its own entry and the facts it rests on at any time, free of charge, and can ask for a correction. A correction is decided within the **roll correction period**, which is fourteen days, or three days when asked for within the thirty days before a vote.
-  - **No silent removal:** no entry is removed or suspended without notice to the sentient, with the reason and the route to contest it. Removals in bulk are barred: each removal rests on a fact about that sentient.
-- **Voting and safeguards:**
-  - **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
-  - **Privacy:** the roll is personal data under *Information handling and privacy* in Chapter Seven §3 *What Makes a Body Independent*. The office publishes counts by tier, area, and kind of sentient, never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
-  - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
+The roll records every eligible sentient under one published rule set:
+
+- **Who is on it:** every sentient who meets the published eligibility criteria and whose residence period is complete, without its having to apply where the office already holds the facts. A sentient may also apply.
+- **Residence period:** the office counts the one-year residence period under [Subcore 20-C §6 Joining the Electorate](subcore_20.030_voting_entitlement.md#6-joining-the-electorate), including time before adoption. It publishes the method once, for every kind of sentient, and applies no other waiting period. The period runs from:
+  - birth or creation in the community;
+  - joining the community; or
+  - for a branch, its election to be distinct.
+
+  A merged sentient keeps the earlier of its two dates.
+- **One subject, one entry:** each distinct subject has one entry, however many places it runs in.
+  - **Branches:** a branch that elects to be distinct gets its own entry when its own residence period is complete.
+  - **Merges:** a merge leaves one entry.
+
+<a id="42-entries-not-yet-settled-or-limited"></a>
+#### 4.2 Entries Not Yet Settled or Limited
+
+The office records forum-decided pending statuses, locks, and restorations without deciding status or counts itself:
+
+- **Pending entries:** an entity whose sentience status or subject count is still being decided under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) has a pending entry, so that its residence time is counted.
+  - **When it becomes active:** on the day the status and count are settled and the residence period is complete.
+  - **Who decides:** the forum. The office never decides a status or a count itself. It records what the forum decides.
+- **Standing locks:** the office records a [standing lock](core_12.000_violation_consequences.md#41-definition-and-attachment) on the governance-voting pathway under [Subcore 20-C §3 Governance-Voting Entitlement](subcore_20.030_voting_entitlement.md#3-governance-voting-entitlement), and its lifting, only on the record of the forum decision that sets or lifts it, on the day it takes effect.
+- **Withheld political voice:** under [Subcore 20-C §8 Durable Political-Voice Floor and Restoration](subcore_20.030_voting_entitlement.md#8-durable-political-voice-floor-and-restoration), a sentient's foundational voting rights (*durable political voice*) may be paused only for the gravest violations — a final forum designation of anti-constitutional misconduct at Violation Axis slot 7, 8, or 9 under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*Anti-Constitutional Misconduct Designation*). The office never decides this itself:
+  - **When it pauses:** the office marks the roll only when it receives that final forum ruling.
+  - **When it restores:** the office restores full voting status on the day it receives the forum's official confirmation that required restitution is complete — or that approved partial or conditional restoration milestones have been met where full repayment is impossible despite good-faith effort.
+
+<a id="43-access-and-corrections"></a>
+#### 4.3 Access and Corrections
+
+Every sentient can inspect its own roll entry, ask for corrections, and contest any removal:
+
+- **Your own entry:** every sentient can see its own entry and the facts it rests on at any time, free of charge, and can ask for a correction. A correction is decided within the **roll correction period**, which is fourteen days, or three days when asked for within the thirty days before a vote.
+- **No silent removal:** no entry is removed or suspended without notice to the sentient, with the reason and the route to contest it. Removals in bulk are barred: each removal rests on a fact about that sentient.
+
+<a id="44-voting-and-safeguards"></a>
+#### 4.4 Voting and Safeguards
+
+Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:
+
+- **Closing the roll:** the roll for a vote closes no earlier than the **roll closing period** before it, which is fourteen days. A sentient wrongly left off may still vote by a provisional ballot that is counted once its entitlement is confirmed.
+- **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §12 Data Classifications](subcore_04.070_data_types.md#12-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
+- **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 20-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
 
 <a id="5-running-and-counting-votes"></a>
 
@@ -180,9 +210,15 @@ The office keeps one electorate roll for each tier, applying [Chapter Twenty §6
 
 <br>
 
-*In plain terms: the office runs every public vote by rules set before it starts, counts in public, compares a sample of ballots with the count by hand after every vote, and publishes everything anyone needs to check the result.*
+*In plain terms: the office runs every public vote by rules set before it starts, counts in public, validates every result using a published statistical sampling method to hand-check ballots before certifying the outcome, and publishes everything anyone needs to verify it.*
 
-The office runs every election, recall vote, and community referendum under [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-referendums) and [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession), using the method published in advance under [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality):
+The office runs every election, recall vote, and community referendum under these governing rules:
+
+- **Community referendums:** [Chapter Eighteen §7 Community Referendums](core_18.000_assemblies.md#7-community-referendums);
+- **Elections and recalls:** [Chapter Twenty §3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](core_20.000_governance.md#323-contested-selection-opposition-protection-and-peaceful-succession); and
+- **Pre-published voting methods:** [Subcore 20-F §3 Records, Gates, and Method Neutrality](subcore_20.060_binding_collective_choice.md#3-records-gates-and-method-neutrality).
+
+How each vote is run:
 
 - **Before and during the vote:**
   - **Voting areas:** where a vote is counted by area, the office draws the area lines by the rule published under [Chapter Twenty §6.2 Records, Gates, and Method Neutrality](core_20.000_governance.md#62-records-gates-and-method-neutrality), before the vote is called, and publishes the lines with the reasons for them. The lines can be challenged like any other act of the office (§8 Records, Accuracy, and Challenge).

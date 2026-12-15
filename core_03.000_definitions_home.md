@@ -800,16 +800,19 @@ See **Anti-Segmentation Principle**.
 *In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
 
 - **What it is**
-  - **In scope:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
-    - system;
-    - institution; or
-    - bounded decision domain,
-    the process must provide a published, transparent, and auditable sequence for:
-      - affected-party participation;
-      - representation;
-      - contestability; and
-      - any proportional influence.
-      The sequence must not substitute ad hoc power for recorded process.
+  - **In scope:**
+    - **Covers:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+      - system;
+      - institution; or
+      - bounded decision domain,
+      the process must provide a published, transparent, and auditable sequence for:
+        - affected-party participation;
+        - representation;
+        - contestability; and
+        - any proportional influence.
+        The sequence must not substitute ad hoc power for recorded process.
+    - **Rule:** Apply the decision-resolution requirements when material disagreement requires a binding choice within authorized governance.
+    - **Not a defense:** An informal preference poll does not establish a binding choice.
   - **Out of scope:**
     - informal straw polls;
     - unilateral operator decrees; or
@@ -852,12 +855,15 @@ See **Anti-Segmentation Principle**.
 *In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
 
 - **What it is**
-  - **In scope:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - **standing**; or
-    - similar factors.
-    These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+  - **In scope:**
+    - **Covers:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+      - **standing**; or
+      - similar factors.
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+    - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
+    - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
   - **Out of scope:**
     - foundational constitutional choice equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
@@ -886,13 +892,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.*
 
 - **What it is**
-  - **In scope:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-    - constitutional Rights Floors;
-    - protections; or
-    - structural duties —
-    the **Stakeholder System Participation** record discipline read together with:
-    - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-    - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+  - **In scope:**
+    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
+      - constitutional Rights Floors;
+      - protections; or
+      - structural duties —
+      the **Stakeholder System Participation** record discipline read together with:
+      - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.
+    - **Not a defense:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
   - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;

@@ -60,6 +60,7 @@
 <br>
 
 Core home: 24
+
 This file is the joint-structure implementation home for **CJS-24.110** (*Specific joint interlocks and shared abstractions*), including **CJS-24.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*), and **CJS-24.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
 
 *In plain terms: this is the joint-structure adopted implementation text in [Corpus](../subcore_03.080_band_integrative.md#corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Twenty](../core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
@@ -129,7 +130,7 @@ The composition rule itself (the hybrid mix, home-based members as a minority, a
 
 Institutional alternatives must also meet **CI-8.210 §3.2** (*Authority composition*), including published substitute capture safeguards and the independent assurance or review required for Class A and Class B scope.
 
-For a forum's emergency departure, apply [CF-16.450 §5 Activation Triggers](../corpus_forum/cf_16.450_forum_continuity.md#cf-16450-5-activation-triggers), [CF-16.455 §3 Temporary Quorum and Provisional Authority](../corpus_forum/cf_16.455_fallback_operation.md#cf-16455-3-temporary-quorum-and-provisional-authority), and [CF-16.460 Emergency adjudication](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication), including independent review during emergency mode and restoration and reconciliation. Retrospective review and disclosure remain governed by [Article XXX-A Retrospective Review and Disclosure](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure); restrictions must meet [Article XXIX-B Restriction Floors](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors). Where constitutional-system continuity is implicated, apply [CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-8-governance-continuity-crisis-communications-and-exercises-high-impact-systems).
+For a forum's emergency departure, apply [Subcore 17-C §4 Activation Triggers](../subcore_17.030_forum_continuity.md#4-activation-triggers), [Subcore 17-C §6 Temporary Quorum and Provisional Authority](../subcore_17.030_forum_continuity.md#6-temporary-quorum-and-provisional-authority), and [CF-16.460 Emergency adjudication](../corpus_forum/cf_16.460_emergency_adjudication.md#cf-16460-emergency-adjudication), including independent review during emergency mode and restoration and reconciliation. Retrospective review and disclosure remain governed by [Article XXX-A Retrospective Review and Disclosure](../core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure); restrictions must meet [Article XXIX-B Restriction Floors](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors). Where constitutional-system continuity is implicated, apply [CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-8-governance-continuity-crisis-communications-and-exercises-high-impact-systems).
 
 ### CJS-24.110 §1.2 Attachment Publication
 
@@ -194,13 +195,8 @@ Trust claims must remain consistent with [Chapter Two §14.4.4 Combined Satisfac
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §16.6 Portable Competence](../core_02.040_stewardship_capacity_principles.md#166-portable-competence) (2.040 §16.6) (*the principle this subsection carries out*).
-- Read with: **CJS-24.110 §4** (*Class-Scaled Lane Staffing and Competency Redundancy*); **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
-- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in
-  - **CJS-0.105 §1** (*Cross-File Routing*); primary owners
-  - **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*),
-  - **CI-20.205** (*Appointment, Competency, Rotation, and Removal*),
-  - **CI-4.215** (*Resource Stewardship and Incentive Integrity*),
-  - **CI-16.210** (*Cross-Institution Coordination and Escalation*).
+- Read with: **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
+- Topic routing (mandatory read-with): **CJS-R18** (*Class-scaled lane staffing and competency redundancy for materially bin…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CI-6.205** (*Institutional Design, Separation of Powers, and Authority Custody*), **CI-20.205** (*Appointment, Competency, Rotation, and Removal*), **CI-4.215** (*Resource Stewardship and Incentive Integrity*), **CI-16.210** (*Cross-Institution Coordination and Escalation*).
 
 </details>
 

@@ -52,49 +52,49 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 32 | [cs_08.320_system_alignment_certification_illustrations.md](../../corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) | Done |  |
 | 33 | [cs_20.305_critical_system_stewardship.md](../../corpus_systems/cs_20.305_critical_system_stewardship.md) | Done |  |
 | 34 | [corpus_institutions.md](../../corpus_institutions.md) | Done |  |
-| 35 | [ci_00.205_registry_and_reading_rules.md](../../corpus_institutions/ci_00.205_registry_and_reading_rules.md) | Not checked |  |
-| 36 | [ci_00.210_scope_purpose_legitimacy_interface.md](../../corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md) | Not checked |  |
-| 37 | [ci_00.215_compliance_mapping_stable_registry.md](../../corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md) | Not checked |  |
-| 38 | [ci_04.205_transparency_participation_accessible_pathways.md](../../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md) | Not checked |  |
-| 39 | [ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md](../../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md) | Not checked |  |
-| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Not checked |  |
-| 41 | [ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md](../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) | Not checked |  |
-| 42 | [ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md](../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) | Not checked |  |
-| 43 | [ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md](../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) | Not checked |  |
-| 44 | [ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md](../../corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md) | Not checked |  |
-| 45 | [ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md](../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md) | Not checked |  |
-| 46 | [ci_04.245_relational_coercive_control_intimate_power_anti_domination.md](../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) | Not checked |  |
-| 47 | [ci_04.250_community_life_voluntary_association_non_instrumental_time.md](../../corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md) | Not checked |  |
-| 48 | [ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Not checked |  |
-| 49 | [ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md](../../corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md) | Not checked |  |
-| 50 | [ci_04.265_innovation_reward_disclosure_anti_enclosure.md](../../corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md) | Not checked |  |
-| 51 | [ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md](../../corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md) | Not checked |  |
-| 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Not checked |  |
+| 35 | [ci_00.205_registry_and_reading_rules.md](../../corpus_institutions/ci_00.205_registry_and_reading_rules.md) | Done |  |
+| 36 | [ci_00.210_scope_purpose_legitimacy_interface.md](../../corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md) | Done |  |
+| 37 | [ci_00.215_compliance_mapping_stable_registry.md](../../corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md) | Done |  |
+| 38 | [ci_04.205_transparency_participation_accessible_pathways.md](../../corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md) | Done |  |
+| 39 | [ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md](../../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md) | Done |  |
+| 40 | [ci_04.215_resource_stewardship_incentive_integrity.md](../../corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md) | Done | Malus and clawback aligned with Subcore 7-N (custodian, 2026-12-14) |
+| 41 | [ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md](../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) | Done |  |
+| 42 | [ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md](../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) | Done |  |
+| 43 | [ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md](../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) | Done |  |
+| 44 | [ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md](../../corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md) | Done |  |
+| 45 | [ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md](../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md) | Done |  |
+| 46 | [ci_04.245_relational_coercive_control_intimate_power_anti_domination.md](../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) | Done |  |
+| 47 | [ci_04.250_community_life_voluntary_association_non_instrumental_time.md](../../corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md) | Done |  |
+| 48 | [ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md](../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Done |  |
+| 49 | [ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md](../../corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md) | Done |  |
+| 50 | [ci_04.265_innovation_reward_disclosure_anti_enclosure.md](../../corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md) | Done | Default fee curve kept in CI-4.265 (custodian, 2026-12-14) |
+| 51 | [ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md](../../corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md) | Done |  |
+| 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Done | Attainment-ledger rules moved to Subcore 4-C §11 (custodian, 2026-12-14) |
 | 53 | [ci_06.205_institutional_design_separation_of_powers.md](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) | Not checked |  |
-| 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Not checked |  |
-| 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Not checked |  |
-| 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Not checked |  |
-| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Not checked |  |
-| 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Not checked |  |
-| 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Not checked |  |
-| 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Not checked |  |
-| 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Not checked |  |
-| 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Not checked |  |
+| 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
+| 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |
+| 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Done |  |
+| 57 | [ci_12.210_institutional_failure_dissolution.md](../../corpus_institutions/ci_12.210_institutional_failure_dissolution.md) | Checked | Migration candidate: consequence and dissolution procedure (with CI-19.205), card to follow |
+| 58 | [ci_16.205_procedure_integrity_contestability_secondary_review.md](../../corpus_institutions/ci_16.205_procedure_integrity_contestability_secondary_review.md) | Done |  |
+| 59 | [ci_16.210_cross_institution_coordination_escalation.md](../../corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md) | Done |  |
+| 60 | [ci_19.205_institutional_accountability_sanctions.md](../../corpus_institutions/ci_19.205_institutional_accountability_sanctions.md) | Checked | Migration candidate with CI-12.210: consequence ladder and dissolution, card to follow |
+| 61 | [ci_19.210_remedy_systems_institutional_redress_capacity.md](../../corpus_institutions/ci_19.210_remedy_systems_institutional_redress_capacity.md) | Done |  |
+| 62 | [ci_20.205_appointment_competency_rotation_removal.md](../../corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md) | Done | Moved: §6 to Subcore 6-A §5, §7 to Subcore 11-A §4.6, §9 to Subcore 20-E §5 |
 | 63 | [corpus_forum.md](../../corpus_forum.md) | Done |  |
-| 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Not checked |  |
-| 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Not checked |  |
-| 66 | [cf_16.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Not checked |  |
-| 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Not checked |  |
-| 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Not checked |  |
-| 69 | [cf_16.420_appeal_secondary_review_exhaustion_pathways.md](../../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md) | Not checked |  |
-| 70 | [cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Not checked |  |
-| 71 | [cf_16.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_16.430_forum_forensic_analytical_support.md) | Not checked |  |
-| 72 | [cf_16.435_independent_investigative_service_prosecution_interface.md](../../corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md) | Not checked |  |
-| 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Not checked |  |
-| 74 | [cf_16.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) | Not checked |  |
-| 75 | [cf_16.450_forum_continuity.md](../../corpus_forum/cf_16.450_forum_continuity.md) | Not checked |  |
-| 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Not checked |  |
+| 64 | [cf_00.405_registry_and_reading_rules.md](../../corpus_forum/cf_00.405_registry_and_reading_rules.md) | Done |  |
+| 65 | [cf_00.410_scope_authority_boundary_rules.md](../../corpus_forum/cf_00.410_scope_authority_boundary_rules.md) | Done |  |
+| 66 | [cf_16.405_forum_formation_chamber_structure.md](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md) | Done | §8 Class C floor and one-year maximum moved to Subcore 6-A §3.5 |
+| 67 | [cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md](../../corpus_forum/cf_16.410_panel_formation_disclosure_recusal_bench_constitution.md) | Done |  |
+| 68 | [cf_16.415_routing_operations_transfer_certification_representative_treatment.md](../../corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md) | Done | Migration candidates: §9 Backup Record Authority and §11 Backup Record Custodian (Subcore 10-B §7 relies on them), with the seven-day registrar clocks in §7 and §8 and the §10 restricted-information clock |
+| 69 | [cf_16.420_appeal_secondary_review_exhaustion_pathways.md](../../corpus_forum/cf_16.420_appeal_secondary_review_exhaustion_pathways.md) | Done | §4.5 review-body assignment and Constitutional Review Panel moved to Subcore 16-B §8 |
+| 70 | [cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md](../../corpus_forum/cf_16.425_integrity_safeguards_anti_capture_anti_self_judging.md) | Done |  |
+| 71 | [cf_16.430_forum_forensic_analytical_support.md](../../corpus_forum/cf_16.430_forum_forensic_analytical_support.md) | Done |  |
+| 72 | [cf_16.435_independent_investigative_service_prosecution_interface.md](../../corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md) | Done |  |
+| 73 | [cf_16.440_technical_specialist_forums_specialist_chambers.md](../../corpus_forum/cf_16.440_technical_specialist_forums_specialist_chambers.md) | Done |  |
+| 74 | [cf_16.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_16.445_performance_backlog_publication_accessibility.md) | Done |  |
+| 75 | [cf_16.450_forum_continuity.md](../../corpus_forum/cf_16.450_forum_continuity.md) | Done |  |
+| 76 | [cf_16.455_fallback_operation.md](../../corpus_forum/cf_16.455_fallback_operation.md) | Done |  |
 | 77 | [cf_16.460_emergency_adjudication.md](../../corpus_forum/cf_16.460_emergency_adjudication.md) | Not checked |  |
-| 78 | [cf_16.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) | Not checked |  |
-| 79 | [cf_16.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) | Not checked |  |
-| 80 | [cf_16.475_sentience_status_record.md](../../corpus_forum/cf_16.475_sentience_status_record.md) | Not checked |  |
+| 78 | [cf_16.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md) | Done |  |
+| 79 | [cf_16.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md) | Done |  |
+| 80 | [cf_16.475_sentience_status_record.md](../../corpus_forum/cf_16.475_sentience_status_record.md) | Done |  |

@@ -8,7 +8,7 @@
 > - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record); independence from the actor and the actor's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); published lane and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
 > - **Constitutional lanes:** [Subcore 6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-constitutional-lanes) (*Constitutional Lanes*), attached to this chapter, states the required lanes the seats are hosted in and how a lane map is assessed.
-> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*), and [CI-20.205 §6](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
+> - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-lanes) (*Functional Separation Lanes*), and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
 > - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Sixteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
 >
 > Reading order: §1 purpose and scope → §2 why the jobs are separated → §3 Four-Seat Requirement → §4 independence and conflicts → §5 wrong-seat routing → §6 published placement, substitutes, and delegation → §7 proportional scaling → §8 emergencies → §9 Act Records and handoffs → §10 downstream application.
@@ -106,7 +106,7 @@ The chapter's sections cover:
 
 The standard independence requirements for a body named as an Independent Body are in [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), *Independent Bodies*.
 
-**Out of scope:** This chapter does not apply to a Class P Operating Party. Its acts stay inside its [private unit](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit), a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and an Operating Party whose acts others must follow or may rely on as settled is at least Class L under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*). A sole sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a Materially Binding Act.
+**Out of scope:** This chapter does not apply to a Class P Operating Party. Its acts stay inside its [private unit](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit), a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and an Operating Party whose acts others must follow or may rely on as settled is at least Class L under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*). A sole sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a Materially Binding Act.
 
 <a id="2-why-the-jobs-are-separated"></a>
 ### 2. Why the Jobs Are Separated
@@ -163,7 +163,7 @@ This subsection explains the reasons for the number four. It is non-operative: t
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§1](#1-purpose-role-and-scope); [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3); [Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1).
-- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [CI-20.205 §6](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-6-seat-catalog--process-role-archetypes-and-operational-boundaries) (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+- Downstream: [§4](#4-independence-conflict-and-control-lines) through [§10](#10-relationship-to-later-processes); [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [§7](#7-proportional-scaling-and-merged-hosting) for the only permitted merged-hosting path.
 </details>
 
@@ -286,7 +286,7 @@ Independence is not satisfied by a second signature, a nominal committee, an int
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines).
-- Downstream: [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); [CI-20.205 §6 shared seat rules](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules).
+- Downstream: [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules).
 - Read with: [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5).
 </details>
 
@@ -486,7 +486,7 @@ A sentient or small practice of Class L or higher may place its seats with a hos
 - **Any work:** This route is open for all of the practice's acts, whether or not they need a practice license or practice clearance, so a practice with both kinds of work can use one host for all of it.
 - **The same rules:** The rules in [§7.3 Seats Held in Common](#73-seats-held-in-common) apply to the host and the practice, including the host's independence from the practice, the four seats and an independent route for the host's own acts, published admission limits, and the rule for a member that leaves.
 - **Listed acts:** For an act listed for a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*), the host's standards also come from a technical forum finding, the host checks that each practitioner holds the license or clearance, and a public host of last resort admits any holder. For other work, the host admits and refuses only under the admission limits in [§7.3 Seats Held in Common](#73-seats-held-in-common), and it may not write competence criteria that keep a sentient out of work the Constitution does not gate.
-- **The host's added duties:** **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) states the host's added duties and the safeguards against capture.
+- **The host's added duties:** [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) states the host's added duties and the safeguards against capture.
 - **Meets the requirement:** Joining a host this way meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement) for the acts the host's documents cover.
 
 <a id="75-informal-and-community-work"></a>
@@ -518,7 +518,7 @@ The more harm that could follow and the more others depend on the work, the hard
   - [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) (17.000 §5.1)
   - [default interim posture](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Downstream: incident, containment, release, continuation, and post-event review processes in designated implementation text.
-- Read with: [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [CI-20.205 §6 Seat Catalog — Process-Role Archetypes and Operational Boundaries](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- Read with: [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional), [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>
 
 <br>
@@ -561,7 +561,7 @@ None of the following is by itself an emergency:
   - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
   - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
   - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity).
-- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [CI-20.205 §6 shared seat rules](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
+- Downstream: [CS-20.305 §10 inspectable attributable action](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-103-inspectable-attributable-action); [Subcore 6-A §5 shared seat rules](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); every process record governed by §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Read with: [§5 Wrong-Seat Routing](#5-wrong-seat-routing) and [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7).
 </details>
 

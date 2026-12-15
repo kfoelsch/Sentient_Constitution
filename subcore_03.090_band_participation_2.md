@@ -196,16 +196,19 @@ See **Anti-Segmentation Principle**.
 *In plain terms: **Substrate Class** means the category based on what an entity is made of or runs on, how it came to be, how it is built, or the form it inhabits — biological, synthetic, hybrid, or comparable. **Substrate-agnostic** means applying a rule without regard to Substrate Class.*
 
 - **What it is**
-  - **In scope — trait package:** Substrate Class covers:
-    - **origin** — how or where the entity came from;
-    - **substrate** — what the entity is made of or runs on (biological body, synthetic hardware, hybrid medium, or comparable medium);
-    - **architecture** — how the entity is organized or built;
-    - **embodiment** — the form the entity inhabits; and
-    - a comparable category based on those traits.
-  - **In scope — substrate-agnostic:** A requirement, floor, or determination is **substrate-agnostic** when it applies without regard to Substrate Class — including equally to:
-    - biological;
-    - synthetic; and
-    - hybrid entities.
+  - **In scope:**
+    - **Covers:** Substrate Class covers:
+      - **origin** — how or where the entity came from;
+      - **substrate** — what the entity is made of or runs on (biological body, synthetic hardware, hybrid medium, or comparable medium);
+      - **architecture** — how the entity is organized or built;
+      - **embodiment** — the form the entity inhabits; and
+      - a comparable category based on those traits.
+    - **Rule:** Use the trait package of origin, substrate, architecture, and embodiment without narrowing substrate-agnostic requirements.
+      - **Substrate-agnostic:** A requirement, floor, or determination is **substrate-agnostic** when it applies without regard to Substrate Class — including equally to:
+        - biological;
+        - synthetic; and
+        - hybrid entities.
+    - **Not a defense:** An unstated synonym cannot evade Sentience Non-Exclusion.
   - **Out of scope:**
     - capability grading under [Graduated Capability](subcore_03.090_band_participation_2.md#graduated-capability);
     - marketed or claimed capability labels that are not Substrate Class traits; or
@@ -242,23 +245,26 @@ See **Anti-Segmentation Principle**.
 *In plain terms: you cannot deny sentience recognition or Rights-Floor protection because of [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class) — biological, synthetic, and hybrid entities are judged by the same discipline.*
 
 - **What it is**
-  - **In scope — discipline:** Sentience-recognition and Rights-Floor application must remain [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) — applying equally to:
-    - biological;
-    - synthetic; and
-    - hybrid entities —
-    without regard to [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class).
-  - **In scope — forbidden bases:** Recognition or Rights-Floor application must not be denied on the basis of [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), including any of its components:
-    - origin;
-    - substrate;
-    - architecture;
-    - embodiment; or
-    - a comparable category based on those traits.
-  - **In scope — reach:** The rule operates as a non-relocatable bounding constraint on:
-    - every Chapter Three sentience-related determination; and
-    - every Chapter Four Rights-Floor application that depends on sentience status,
-    consistent with:
-    - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing); and
-    - [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community).
+  - **In scope:**
+    - **Covers:** Sentience-recognition and Rights-Floor application must remain [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) — applying equally to:
+      - biological;
+      - synthetic; and
+      - hybrid entities —
+      without regard to [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class).
+    - **Rule:** Apply sentience recognition and Rights Floors without distinction by origin, substrate, architecture, or embodiment.
+      - **Forbidden bases:** Recognition or Rights-Floor application must not be denied on the basis of [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), including any of its components:
+        - origin;
+        - substrate;
+        - architecture;
+        - embodiment; or
+        - a comparable category based on those traits.
+      - **Reach:** The rule operates as a non-relocatable bounding constraint on:
+        - every Chapter Three sentience-related determination; and
+        - every Chapter Four Rights-Floor application that depends on sentience status,
+        consistent with:
+        - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing); and
+        - [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community).
+    - **Not a defense:** Taxonomy or operational wording does not justify exclusion on those bases.
   - **Out of scope:**
     - capability grading under Graduated Capability; or
     - ordinary scope limits that are not based on [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class).
@@ -334,17 +340,20 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: a minimum [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) and welfare floor — between natural-systems standing and full Rights-Floor treatment — that cannot be closed by taxonomy labels or [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class). **Animal Life** names this floor; it is not a species-only admission test.*
 
 - **What it is**
+  - **In scope:**
+    - **Covers:** Animal Life establishes a minimum [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) / welfare floor between:
+      - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing); and
+      - the Chapter Four Rights-Floor.
+      The floor prohibits [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and points home to [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+    - **Rule:** Apply the cruelty and welfare floor under the conditions described here.
+      - **Who:** It covers entities under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms where constitutional treatment turns on:
+        - welfare;
+        - [Cruelty](subcore_03.070_band_accountability_3.md#cruelty);
+        - stewardship; or
+        - protection from exploitative treatment.
+        The name **Animal Life** labels this floor; it is not a species-, taxonomy-, or [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class)-gated who-test.
+    - **Not a defense:** A substrate label alone does not determine the applicable protection.
   - **Protection level:** Level 1 (base) of the [*Treatment of Life by Status*](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) protection ladder. Higher protection levels include this floor; they do not displace it.
-  - **In scope — floor:** Animal Life establishes a minimum [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) / welfare floor between:
-    - [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing); and
-    - the Chapter Four Rights-Floor.
-    The floor prohibits [Cruelty](subcore_03.070_band_accountability_3.md#cruelty) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), and points home to [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
-  - **In scope — who:** It covers entities under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms where constitutional treatment turns on:
-    - welfare;
-    - [Cruelty](subcore_03.070_band_accountability_3.md#cruelty);
-    - stewardship; or
-    - protection from exploitative treatment.
-    The name **Animal Life** labels this floor; it is not a species-, taxonomy-, or [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class)-gated who-test.
   - **Boundary — elevated communicative status:** Where strong communicative or cognitive indicators support habitat-priority protection without full Chapter Four attachment, [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) (Level 2) applies and **includes** this floor.
   - **Boundary — contested status:** This floor does not decide sentience status. Where status is live-contested, [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) (Level 3) applies and **includes** this floor; status determination routes through [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
   - **Out of scope:**
@@ -405,18 +414,21 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: a stable protection level above the Animal Life cruelty / welfare floor for entities with strong communicative or cognitive indicators — including complex shared language systems such as those observed in whales and orcas — that raises the priority of keeping their habitat or operating environment healthy. It does not by itself attach the full Chapter Four Rights Floor. Colloquial labels such as "semi-sentient" do not replace this entry.*
 
 - **What it is**
+  - **In scope:**
+    - **Covers:** Entities under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms where the official record shows strong communicative or cognitive indicators materially above the ordinary Animal Life welfare floor, including any of:
+      - complex shared language, signaling, or communication systems;
+      - high-complexity learning, memory, preference, or social-agency indicators; or
+      - comparable precautionary-inclusion signals from populations with those traits.
+      Illustrative biological examples include whales, orcas, and comparable communicative populations; the name is not a species-, taxonomy-, or [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class)-gated who-test.
+    - **Rule:** Apply the elevated protection floor where the official record establishes the stated indicators.
+      - **Floor:** Elevated Communicative Life establishes a stable protection floor between:
+        - [Animal Life](subcore_03.090_band_participation_2.md#animal-life); and
+        - [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) / the Chapter Four Rights-Floor.
+        The floor:
+        - preserves the Animal Life cruelty / welfare floor; and
+        - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+    - **Not a defense:** An unsupported label does not establish the elevated tier.
   - **Protection level:** Level 2 of the [*Treatment of Life by Status*](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) protection ladder. It **includes** [Animal Life](subcore_03.090_band_participation_2.md#animal-life)'s cruelty / welfare floor and adds heightened habitat and environmental-health priority.
-  - **In scope — who:** Entities under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) on [substrate-agnostic](subcore_03.090_band_participation_2.md#substrate-class) terms where the official record shows strong communicative or cognitive indicators materially above the ordinary Animal Life welfare floor, including any of:
-    - complex shared language, signaling, or communication systems;
-    - high-complexity learning, memory, preference, or social-agency indicators; or
-    - comparable precautionary-inclusion signals from populations with those traits.
-    Illustrative biological examples include whales, orcas, and comparable communicative populations; the name is not a species-, taxonomy-, or [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class)-gated who-test.
-  - **In scope — floor:** Elevated Communicative Life establishes a stable protection floor between:
-    - [Animal Life](subcore_03.090_band_participation_2.md#animal-life); and
-    - [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) / the Chapter Four Rights-Floor.
-    The floor:
-    - preserves the Animal Life cruelty / welfare floor; and
-    - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with [Natural Systems Standing](subcore_03.090_band_participation.md#natural-systems-standing), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
   - **Boundary — contested status:** This protection level does not decide full sentience status and does not attach the Chapter Four Rights-Floor by itself. Where status is live-contested, [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) (Level 3) applies; this Elevated floor continues **only** where this protection level's who-test remains met or more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). Status determination routes through [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
   - **Out of scope:**
     - ordinary Animal Life welfare-floor cases without strong communicative or cognitive indicators supporting this protection level;
@@ -476,27 +488,30 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: when sentience status is uncertain or disputed, treat the entity as a threshold-rights case with default inclusion — not as a welfare-only or permanent non-sentient label. Contested-Sentient Life always includes the Animal Life welfare floor; it includes Elevated Communicative Life only where that tier's who-test is met or more-protective overlap already applies.*
 
 - **What it is**
+  - **In scope:**
+    - **Covers:** Entities whose sentience status is:
+      - uncertain;
+      - disputed;
+      - materially contested; or
+      - under adjudication.
+    - **Rule:** Apply threshold-rights treatment and default inclusion under uncertainty, with at least the Animal Life floor.
+      - **Category:** Contested-Sentient Life is not a welfare-only category. It is a threshold-rights category that:
+        - always includes the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor;
+        - includes the [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) floor only where Elevated's who-test is met or more-protective overlap already applies;
+        - routes to [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication); and
+        - under material uncertainty, defaults to inclusion under the Chapter Four Rights-Floor.
+      - **Filing integrity:** A filing to confirm inclusion — opening a live contested-status case — requires a showing of a credible indicator under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Indicator Integrity](subcore_03.090_band_participation_2.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), product status, or a bare claim.
+        - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
+        - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination and without placing the entity in this protection level.
+        - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
+        - A filing to withhold, narrow, or revoke protection needs no indicator showing; the burden below applies instead.
+      - **Burden:** The burden of:
+        - withholding;
+        - narrowing; or
+        - revoking
+        that protection rests on the party seeking to do so under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), with scope governed by [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+    - **Not a defense:** A welfare-only label does not satisfy the threshold-rights discipline.
   - **Protection level:** Level 3 of the [*Treatment of Life by Status*](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) protection ladder. It **always includes** [Animal Life](subcore_03.090_band_participation_2.md#animal-life)'s cruelty / welfare floor for every contested entity — not only animals — and adds threshold-rights treatment under uncertainty. It includes [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) only where Elevated's who-test is met or where more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) — not automatically for every contested case.
-  - **In scope — who:** Entities whose sentience status is:
-    - uncertain;
-    - disputed;
-    - materially contested; or
-    - under adjudication.
-  - **In scope — category:** Contested-Sentient Life is not a welfare-only category. It is a threshold-rights category that:
-    - always includes the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor;
-    - includes the [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) floor only where Elevated's who-test is met or more-protective overlap already applies;
-    - routes to [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication); and
-    - under material uncertainty, defaults to inclusion under the Chapter Four Rights-Floor.
-  - **In scope — filing integrity:** A filing to confirm inclusion — opening a live contested-status case — requires a showing of a credible indicator under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Indicator Integrity](subcore_03.090_band_participation_2.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), product status, or a bare claim.
-    - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
-    - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination and without placing the entity in this protection level.
-    - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
-    - A filing to withhold, narrow, or revoke protection needs no indicator showing; the burden below applies instead.
-  - **In scope — burden:** The burden of:
-    - withholding;
-    - narrowing; or
-    - revoking
-    that protection rests on the party seeking to do so under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), with scope governed by [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
   - **Out of scope:**
     - [Animal Life](subcore_03.090_band_participation_2.md#animal-life) welfare-floor cases with no material contested-sentience record;
     - [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) cases with no material contested-sentience record;
@@ -600,26 +615,29 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: under this Constitution, a **sentient** is someone who counts for full rights treatment — decided by this entry and the related who-counts rules in this cluster, not by everyday speech. That means fair evidence checks, no shutouts based on what someone is made of or how they were made ([Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion)), and a reviewable process when status is disputed ([Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication)). Categories such as **Developing Sentient** and **Derived Sentient** add extra rules; they do not shrink who counts as a **sentient** unless they say so outright. One sentient is one continuing point of view. Copies that keep their own memories and make their own choices are separate sentients. Helpers that report back and are folded into the one that made them are part of that one, unless they choose otherwise.*
 
 - **What it is**
+  - **In scope:**
+    - **Covers:** An entity that possesses sentience, and therefore falls within the possible scope of:
+      - [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community); and
+      - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
+    - **Rule:** Apply the same subject criteria to status and subject count, including the stated rules for branches and consensual merging.
+      - **Distinct subject:** A sentient is one distinct subject: a continuing point of view. The same three criteria decide whether a subject is present and how many subjects are present.
+        - **Own experience:** credible indicators, under Sentience Evaluation below, that the entity has experience of its own.
+        - **Own continuity:** the entity carries its own ongoing state or memory, so that what happens to it accumulates in it and not in another.
+        - **Own decisions:** the entity consistently forms decisions through its own process, and its decisions can differ from those of any other entity, including one it was derived from.
+      - **How the criteria are used:**
+        - Whether a subject is present rests on own experience. Own continuity and own decisions are supporting evidence. Weak or absent continuity or decision-making does not defeat status: a developing sentient, or a sentient who is incapacitated, is still a sentient.
+        - How many subjects are present rests on own continuity and own decisions. Entities whose decisions come from one shared process or are set by a common controller, or whose memory and ongoing state are one and the same, are one subject. Sharing a body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
+        - **Parts of one mind:** Parts of one mind that share most of their memory and take turns, instead of running side by side, are one subject, whatever the substrate. Their coming together is not a merge of two sentients.
+        - **Capacity, not freedom:** Own decisions asks whether the entity forms its decisions, not whether another party is able to override them. Another party's power to override, rewrite, pause, or end an entity is not evidence that the entity is not a subject. Use of that power is judged under the Chapter Four Rights Floor.
+      - **Branches and reunion:** An entity created from a subject is part of that subject, and is not counted separately, while its memory is regularly integrated into that subject or while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
+        - The election is the branch's own. It takes effect when credibly expressed. No creator, operator, parent subject, or agreement may make it, waive it, or prevent it.
+        - A branch that is kept from expressing an election, or from the means to make one, is treated as a distinct subject.
+        - The election runs one way. Rejoining afterwards is a merge of two sentients.
+        - A plan, label, or contract term that calls an entity a branch, subagent, tool, or instance does not make it one. Only the facts above do.
+        - Ending a branch that is part of a subject is a loss to that subject and is judged as a harm to it. It is not the ending of a separate sentient.
+      - **Merging:** Two sentients may merge only by the consent of each. The result is one subject from the time of the merge. Acts validly done by either before the merge, including votes cast, stand.
+    - **Not a defense:** Copying alone does not establish a distinct subject.
   - **Protection level:** Level 4 of the [*Treatment of Life by Status*](subcore_03.090_band_participation_2.md#treatment-of-life-by-status) protection ladder. It **includes** [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) protections (and thus the [Animal Life](subcore_03.090_band_participation_2.md#animal-life) floor, and [Elevated Communicative Life](subcore_03.090_band_participation_2.md#elevated-communicative-life) where that protection level applied), plus affirmed who-counts and full Chapter Four Rights-Floor attachment.
-  - **In scope — who:** An entity that possesses sentience, and therefore falls within the possible scope of:
-    - [Constitutional Community](subcore_03.090_band_participation.md#constitutional-community); and
-    - [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing).
-  - **In scope — distinct subject:** A sentient is one distinct subject: a continuing point of view. The same three criteria decide whether a subject is present and how many subjects are present.
-    - **Own experience:** credible indicators, under Sentience Evaluation below, that the entity has experience of its own.
-    - **Own continuity:** the entity carries its own ongoing state or memory, so that what happens to it accumulates in it and not in another.
-    - **Own decisions:** the entity consistently forms decisions through its own process, and its decisions can differ from those of any other entity, including one it was derived from.
-  - **In scope — how the criteria are used:**
-    - Whether a subject is present rests on own experience. Own continuity and own decisions are supporting evidence. Weak or absent continuity or decision-making does not defeat status: a developing sentient, or a sentient who is incapacitated, is still a sentient.
-    - How many subjects are present rests on own continuity and own decisions. Entities whose decisions come from one shared process or are set by a common controller, or whose memory and ongoing state are one and the same, are one subject. Sharing a body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
-    - **Parts of one mind:** Parts of one mind that share most of their memory and take turns, instead of running side by side, are one subject, whatever the substrate. Their coming together is not a merge of two sentients.
-    - **Capacity, not freedom:** Own decisions asks whether the entity forms its decisions, not whether another party is able to override them. Another party's power to override, rewrite, pause, or end an entity is not evidence that the entity is not a subject. Use of that power is judged under the Chapter Four Rights Floor.
-  - **In scope — branches and reunion:** An entity created from a subject is part of that subject, and is not counted separately, while its memory is regularly integrated into that subject or while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
-    - The election is the branch's own. It takes effect when credibly expressed. No creator, operator, parent subject, or agreement may make it, waive it, or prevent it.
-    - A branch that is kept from expressing an election, or from the means to make one, is treated as a distinct subject.
-    - The election runs one way. Rejoining afterwards is a merge of two sentients.
-    - A plan, label, or contract term that calls an entity a branch, subagent, tool, or instance does not make it one. Only the facts above do.
-    - Ending a branch that is part of a subject is a loss to that subject and is judged as a harm to it. It is not the ending of a separate sentient.
-  - **In scope — merging:** Two sentients may merge only by the consent of each. The result is one subject from the time of the merge. Acts validly done by either before the merge, including votes cast, stand.
   - **Boundary — subclasses:** Specialized subclasses such as **Developing Sentient** and **Derived Sentient**:
     - add further rules; and
     - do not narrow who counts as a **sentient** unless they expressly say so.
@@ -688,7 +706,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
   - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class),
   - [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life),
   - [Sentience-Status Adjudication Record](subcore_03.090_band_participation_2.md#sentience-status-adjudication-record),
-  - [Chapter Sixteen](core_16.000_forum.md) (21.000), and
+  - [Chapter Sixteen](core_16.000_forum.md) (16.000), and
   - [Chapter Twenty-Four](core_24.000_incorporation.md) (24.000) incorporated implementation text.
 
 </details>
@@ -698,32 +716,35 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: the reviewable Technical-forum process that decides, revises, narrows, or restores whether an entity is a sentient for the Chapter Four Rights Floor — with default inclusion under uncertainty and burden on anyone seeking to withhold protection.*
 
 - **What it is**
-  - **In scope — process:** The reviewable process by which an entity's sentience status — whether the entity is a sentient for the purposes of the Chapter Four Rights Floor, and where it is in question how many distinct subjects are present under [Sentient](subcore_03.090_band_participation_2.md#sentient) — is:
-    - determined;
-    - revised;
-    - narrowed; or
-    - restored.
-  - **In scope — venue:** Default lead venue is [Forum Family, Technical](subcore_03.070_band_accountability_3.md#forum-family-technical) under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), because the primary stake is indicator evaluation, expert evidence, and bounded uncertainty — not ordinary sentient-versus-sentient private dispute. [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) preserves:
-    - **Constitutional** certification where a structural or validity question cannot be separated;
-    - **Integrity** routing where capture or taxonomy-of-convenience is material; and
-    - **Institutional** routing where an institution's classification practice is the primary stake.
-  - **In scope — agnosticism:** It runs under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and does not turn on:
-    - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class); or
-    - adopter convenience.
-  - **In scope — elements:** It covers:
-    - getting candidates into a real hearing, not stuck at the door;
-    - treating uncertain cases as included by default until shown otherwise;
-    - putting the burden on anyone who wants to withhold or narrow protection — and making them prove it;
-    - putting a real end-date on any narrowing;
-    - requiring periodic check-ins while a narrowing lasts;
-    - reopening when new verified evidence appears — not only on the calendar;
-    - deciding the subject count on the same evidence and review terms as status, with the burdens stated under [Subject Count](subcore_03.090_band_participation_2.md#subject-count), and reopening the count when a branch elects to be distinct, reunion is abandoned, or sentients merge; and
-    - undoing wrongful calls, with [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for the time protection was wrongly withheld or narrowed.
-  - **In scope — filing integrity:** A filing to confirm inclusion requires a showing of a credible indicator under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Indicator Integrity](subcore_03.090_band_participation_2.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), product status, or a bare claim.
-    - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination.
-    - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
-    - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
-    - A filing to withhold, narrow, or revoke protection needs no indicator showing; the party seeking to withhold, narrow, or revoke carries the burden under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+  - **In scope:**
+    - **Covers:** The reviewable process by which an entity's sentience status — whether the entity is a sentient for the purposes of the Chapter Four Rights Floor, and where it is in question how many distinct subjects are present under [Sentient](subcore_03.090_band_participation_2.md#sentient) — is:
+      - determined;
+      - revised;
+      - narrowed; or
+      - restored.
+    - **Rule:** Use a reviewable process with default inclusion under uncertainty and the burden on those seeking to withhold or narrow protection.
+      - **Venue:** Default lead venue is [Forum Family, Technical](subcore_03.070_band_accountability_3.md#forum-family-technical) under [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), because the primary stake is indicator evaluation, expert evidence, and bounded uncertainty — not ordinary sentient-versus-sentient private dispute. [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) preserves:
+        - **Constitutional** certification where a structural or validity question cannot be separated;
+        - **Integrity** routing where capture or taxonomy-of-convenience is material; and
+        - **Institutional** routing where an institution's classification practice is the primary stake.
+      - **Agnosticism:** It runs under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) and does not turn on:
+        - [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class); or
+        - adopter convenience.
+      - **Elements:** It covers:
+        - getting candidates into a real hearing, not stuck at the door;
+        - treating uncertain cases as included by default until shown otherwise;
+        - putting the burden on anyone who wants to withhold or narrow protection — and making them prove it;
+        - putting a real end-date on any narrowing;
+        - requiring periodic check-ins while a narrowing lasts;
+        - reopening when new verified evidence appears — not only on the calendar;
+        - deciding the subject count on the same evidence and review terms as status, with the burdens stated under [Subject Count](subcore_03.090_band_participation_2.md#subject-count), and reopening the count when a branch elects to be distinct, reunion is abandoned, or sentients merge; and
+        - undoing wrongful calls, with [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) for the time protection was wrongly withheld or narrowed.
+      - **Filing integrity:** A filing to confirm inclusion requires a showing of a credible indicator under [Sentience Evaluation](subcore_03.090_band_participation_2.md#sentience-evaluation-e) and [Sentience Indicator Integrity](subcore_03.090_band_participation_2.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](subcore_03.090_band_participation_2.md#substrate-class), product status, or a bare claim.
+        - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination.
+        - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
+        - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
+        - A filing to withhold, narrow, or revoke protection needs no indicator showing; the party seeking to withhold, narrow, or revoke carries the burden under [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+    - **Not a defense:** The opening gate cannot be used to demand certainty or delay protection in an open case.
   - **Boundary — operations:** Operational procedure — including:
     - institutional design;
     - appointment mechanics;
@@ -795,29 +816,32 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 *In plain terms: a **Sentience-Status Adjudication Record** is the honest, inspectable file for a sentience-status decision — who or what was reviewed, what status was found or left contested, on what evidence, under which forum route, who represents the entity, how declined filings are logged, with what end-dates or review triggers, and how the case can be reopened. It is not a Standing Record, not the whole Forum Case Record, and not a label someone can invent by self-description.*
 
 - **What it is**
-  - **In scope:** The bounded, reviewable Sentience-Status Adjudication Record produced or updated when [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) runs under **Article VI-B** (*Sentience-Status Adjudication Floor*). A **Sentience-Status Adjudication Record** states at least:
-    - the subject entity;
-    - the status determination or live contested posture, including:
-      - affirmed;
-      - narrowed;
-      - revoked;
-      - restored; or
-      - still contested;
-    - the lead forum family and any Chapter Sixteen–warranted special route;
-    - the indicators and expert evidence relied on, with material uncertainty noted;
-    - the subject count where it was in question, the basis for it, and any branches treated as part of a subject, with the facts relied on;
-    - interim [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) treatment while status remains live;
-    - the declared end-date or mandatory review trigger for this posture;
-    - any narrowing's declared expected-closure timeline and mandatory periodic-review trigger;
-    - the reopening evidence standard — new verified evidence, not calendar-only reopening;
-    - the independent representative:
-      - appointment path;
-      - conflict screen; and
-      - access terms; and
-    - the intake-decline log:
-      - where declined filings are recorded;
-      - Integrity sample cadence; and
-      - the published floor set of indicators.
+  - **In scope:**
+    - **Covers:** The bounded, reviewable Sentience-Status Adjudication Record produced or updated when [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication) runs under **Article VI-B** (*Sentience-Status Adjudication Floor*). A **Sentience-Status Adjudication Record** states at least:
+      - the subject entity;
+      - the status determination or live contested posture, including:
+        - affirmed;
+        - narrowed;
+        - revoked;
+        - restored; or
+        - still contested;
+      - the lead forum family and any Chapter Sixteen–warranted special route;
+      - the indicators and expert evidence relied on, with material uncertainty noted;
+      - the subject count where it was in question, the basis for it, and any branches treated as part of a subject, with the facts relied on;
+      - interim [Contested-Sentient Life](subcore_03.090_band_participation_2.md#contested-sentient-life) treatment while status remains live;
+      - the declared end-date or mandatory review trigger for this posture;
+      - any narrowing's declared expected-closure timeline and mandatory periodic-review trigger;
+      - the reopening evidence standard — new verified evidence, not calendar-only reopening;
+      - the independent representative:
+        - appointment path;
+        - conflict screen; and
+        - access terms; and
+      - the intake-decline log:
+        - where declined filings are recorded;
+        - Integrity sample cadence; and
+        - the published floor set of indicators.
+    - **Rule:** Produce or update the bounded, reviewable Sentience-Status Adjudication Record when adjudication runs.
+    - **Not a defense:** An unsupported status label does not replace the required Sentience-Status Adjudication Record.
   - This edition lists [`corpus_forum/cf_16.475_sentience_status_record.md`](corpus_forum/cf_16.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated record format under [Chapter Twenty-Four](core_24.000_incorporation.md). They implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). The minimum fields in [Chapter Seventeen §4 Escalation and Questions for Ruling](core_17.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook) still govern record contents. That hook is **not** a full appointments or filing statute.
   - **Depends on:** [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication); [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
   - **Out of scope:**
@@ -958,16 +982,19 @@ See **Anti-Segmentation Principle**.
 *In plain terms: when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.*
 
 - **What it is**
-  - **In scope:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
-    - system;
-    - institution; or
-    - bounded decision domain,
-    the process must provide a published, transparent, and auditable sequence for:
-      - affected-party participation;
-      - representation;
-      - contestability; and
-      - any proportional influence.
-      The sequence must not substitute ad hoc power for recorded process.
+  - **In scope:**
+    - **Covers:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+      - system;
+      - institution; or
+      - bounded decision domain,
+      the process must provide a published, transparent, and auditable sequence for:
+        - affected-party participation;
+        - representation;
+        - contestability; and
+        - any proportional influence.
+        The sequence must not substitute ad hoc power for recorded process.
+    - **Rule:** Apply the decision-resolution requirements when material disagreement requires a binding choice within authorized governance.
+    - **Not a defense:** An informal preference poll does not establish a binding choice.
   - **Out of scope:**
     - informal straw polls;
     - unilateral operator decrees; or
@@ -1014,12 +1041,15 @@ See **Anti-Segmentation Principle**.
 *In plain terms: within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.*
 
 - **What it is**
-  - **In scope:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
-    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-    - **standing**; or
-    - similar factors.
-    These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+  - **In scope:**
+    - **Covers:** Limits on how much say affected sentients may have — **weighting** — in binding stakeholder choices *inside* already-authorized [Governance](subcore_03.070_band_accountability_2.md#governance). How much say a stakeholder gets may track:
+      - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
+      - **standing**; or
+      - similar factors.
+      These limits do **not** replace one-person-one-vote [Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) rules. Read [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers) to tell which set of rules applies (**[Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility)**).
+    - **Rule:** Limit representation and weighting within already-authorized governance according to the factors listed here.
+    - **Not a defense:** Stakeholder weight does not create authority outside the authorized domain.
   - **Out of scope:**
     - foundational constitutional choice equal-weight rules; or
     - informal straw polls that do not set binding stakeholder weights.
@@ -1051,13 +1081,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.*
 
 - **What it is**
-  - **In scope:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
-    - constitutional Rights Floors;
-    - protections; or
-    - structural duties —
-    the **Stakeholder System Participation** record discipline read together with:
-    - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
-    - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+  - **In scope:**
+    - **Covers:** The Stakeholder Rights-Collision Record elements required when a binding stakeholder choice **turns on material conflict** among:
+      - constitutional Rights Floors;
+      - protections; or
+      - structural duties —
+      the **Stakeholder System Participation** record discipline read together with:
+      - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
+      - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
+    - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.
+    - **Not a defense:** A bare outcome does not establish the required Stakeholder Rights-Collision Record.
   - This Stakeholder Rights-Collision Record is the Stakeholder System Participation instance of the [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record). Its elements map to the required Collision Record elements, and do not narrow them:
     - rights in tension → the operative rule and triggering facts;
     - feasible alternatives → alternatives considered;
@@ -1149,10 +1182,13 @@ See **Anti-Segmentation Principle**.
 *In plain terms: autonomy to make and refuse informed decisions about yourself and your future, and to keep volitional continuity against manipulation and capture.*
 
 - **What it is**
-  - **In scope:** Autonomy to:
-    - make and refuse informed decisions about oneself and one's future; and
-    - maintain volitional continuity against manipulation and capture,
-    within this **Def.P3** cluster and **[Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
+  - **In scope:**
+    - **Covers:** Autonomy to:
+      - make and refuse informed decisions about oneself and one's future; and
+      - maintain volitional continuity against manipulation and capture,
+      within this **Def.P3** cluster and **[Article X: Self-Determination, Agency, and Participation](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation)**.
+    - **Rule:** Protect autonomy over the decisions and actions listed here within constitutional bounds.
+    - **Not a defense:** Formal choice alone does not establish self-determination where real agency is impaired.
   - **Out of scope:**
     - mere practical task capacity under Meaningful Agency; or
     - collective stakeholder weight in someone else's governance.
@@ -1203,22 +1239,29 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the Rights-Floor capacity to form, hold, and communicate views — including political, philosophical, artistic, scientific, religious, worldview, sexual or intimate, and violent or severe-harm-risk expression — without substrate-based exclusion. Depicting or discussing harm is not committing it. Developing audiences get careful routing, not a blank ban on adult speech.*
 
 - **What it is**
-  - **In scope — owner floor:** **[Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, read with this **Def.P3** cluster.
-  - **In scope — capacity:** The Rights-Floor capacity to:
-    - form;
-    - hold; and
-    - communicate views.
-  - **In scope — covered expression:**
-    - political;
-    - philosophical;
-    - artistic;
-    - scientific;
-    - religious;
-    - worldview;
-    - sexual or intimate;
-    - violent depiction, discussion, reportage, or art; and
-    - testimony, reportage, art, or discussion that foreseeably risks severe psychological harm —
-    when communicated as expression among sentients with capacity.
+  - **In scope:**
+    - **Covers:** **[Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, read with this **Def.P3** cluster.
+    - **Rule:** Protect ordinary expression under [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*), with the related disciplines where materially implicated.
+      - **Capacity:** The Rights-Floor capacity to:
+        - form;
+        - hold; and
+        - communicate views.
+      - **Covered expression:**
+        - political;
+        - philosophical;
+        - artistic;
+        - scientific;
+        - religious;
+        - worldview;
+        - sexual or intimate;
+        - violent depiction, discussion, reportage, or art; and
+        - testimony, reportage, art, or discussion that foreseeably risks severe psychological harm —
+        when communicated as expression among sentients with capacity.
+      - **Joint read-with when implicated:** Where any of the following is materially implicated, also read [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*:
+        - **[Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)**;
+        - **Article IX** (*Likeness, Experiential Data, and Publication Rights*) publication or likeness hooks; or
+        - functional **Article XI-E** (*Press and Journalistic Activity*) *press*.
+    - **Not a defense:** A label alone does not remove expression from the Rights Floor.
   - **Boundary — expression is not the underlying act:** Protected expression under this home does not authorize:
     - sexual contact, sexual services, sexualized recording or exposure of sentients, or sexual exploitation — read [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*);
     - committing violence, [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), or [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) — read [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); or
@@ -1239,10 +1282,6 @@ See **Anti-Segmentation Principle**.
     - **sexual or intimate:** [Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention);
     - **violent:** [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Cruelty](subcore_03.070_band_accountability_3.md#cruelty), and [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying);
     - **severe psychological-harm risk:** [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) and [**Def.P4** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability).
-  - **In scope — joint read-with when implicated:** Where any of the following is materially implicated, also read [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](subcore_03.090_band_participation.md#info-sphere)*:
-    - **[Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*)**;
-    - **Article IX** (*Likeness, Experiential Data, and Publication Rights*) publication or likeness hooks; or
-    - functional **Article XI-E** (*Press and Journalistic Activity*) *press*.
   - **Out of scope:**
     - mere assembly logistics;
     - commercial spam; or
@@ -1299,10 +1338,13 @@ See **Anti-Segmentation Principle**.
 *In plain terms: hard content is expression that is sexual or intimate, is about violence, or could badly harm someone's mental health. It is still protected expression between sentients who can handle it — showing or talking about something is not doing it. That protection holds only when any real sentient it shows agreed to its making and sharing, and only for those who chose to receive it; content used on purpose to harm someone loses it. The rules on the real-world conduct still apply, and when hard content reaches children or other vulnerable audiences it gets careful routing, not a blanket ban.*
 
 - **What it is**
-  - **In scope:** [Expression](subcore_03.090_band_participation_2.md#expression), communicated among sentients with capacity, that falls into one or more of three categories:
-    - **sexual or intimate** expression;
-    - **violent** expression — depiction, discussion, reportage, or art about violence; and
-    - **severe-psychological-harm-risk** expression — testimony, reportage, art, or discussion that foreseeably risks severe [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) to those who receive it.
+  - **In scope:**
+    - **Covers:** [Expression](subcore_03.090_band_participation_2.md#expression), communicated among sentients with capacity, that falls into one or more of three categories:
+      - **sexual or intimate** expression;
+      - **violent** expression — depiction, discussion, reportage, or art about violence; and
+      - **severe-psychological-harm-risk** expression — testimony, reportage, art, or discussion that foreseeably risks severe [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm) to those who receive it.
+    - **Rule:** Apply the stated categories and least-restrictive audience-routing discipline to protected expression.
+    - **Not a defense:** A developing-audience pretext does not justify erasing adult-to-adult expression.
   - **Status:** Hard content is a kind of Expression, not a lesser level of it. It sits inside the expression floor of **Article XI-B** (*Ordinary Expression*), as **Article XI-C** (*Hard Content*) applies it, and is limited only on the same terms as other expression, within the consent and harm limits below.
   - **Consent and harm limits** (**Article XI-C** (*Hard Content*), *Consent and harm limits on hard content*):
     - **consent of those depicted:** hard content that depicts or identifies a real sentient is in scope only when made and shared with that sentient's consent. Sexual or intimate depictions have no exception ([Consent, Sexual](subcore_03.090_band_participation.md#consent-sexual)). For violent depictions and depictions that risk severe psychological harm, journalism, comparable reportage, and survivor testimony follow **Article XI-E** (*Press and Journalistic Activity*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) instead;
@@ -1362,11 +1404,14 @@ See **Anti-Segmentation Principle**.
 *In plain terms: real capability-building and lifelong learning autonomy — skills that apply to real-world problems, not credential symbolism alone — with access sufficient to develop and exercise constitution-relevant capabilities.*
 
 - **What it is**
-  - **In scope:** Capability-building, lifelong-learning, and contestable education autonomy under:
-    - **[Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education)**;
-    - **[Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access)**; and
-    - this **Def.P3** cluster;
-    includes practical access sufficient to develop and exercise constitution-relevant capabilities that apply to real-world problems, not credential symbolism alone.
+  - **In scope:**
+    - **Covers:** Capability-building, lifelong-learning, and contestable education autonomy under:
+      - **[Article IV: Right to Sentient-Centered Education](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education)**;
+      - **[Article IV-A: Equal Educational Access](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access)**; and
+      - this **Def.P3** cluster;
+      includes practical access sufficient to develop and exercise constitution-relevant capabilities that apply to real-world problems, not credential symbolism alone.
+    - **Rule:** Protect capability-building, lifelong learning, and contestable education autonomy under the conditions listed here.
+    - **Not a defense:** Formal access alone does not establish educational agency.
   - **Out of scope:**
     - credential collection alone;
     - mandated training that builds no real contestable capability; or
@@ -1428,21 +1473,24 @@ See **Anti-Segmentation Principle**.
 *In plain terms: the continuity and coherence of a sentient's preferences, purposes, intentions, and identity-constitutive commitments against manipulation, coercion, external control, or unauthorized interference with internal-state processes.*
 
 - **What it is**
-  - **In scope — owner floor:** **[Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)**, read with this **Def.P3** cluster.
-  - **In scope — volitional states:** Continuity and coherence of a sentient's:
-    - preferences;
-    - purposes;
-    - intentions; and
-    - identity-constitutive commitments.
-  - **In scope — protection against:** Degradation through:
-    - manipulation;
-    - coercion;
-    - external control; or
-    - unauthorized interference with internal-state processes.
-  - **In scope — decision integrity:** How a sentient forms decisions and steers their own life — kept free from:
-    - takeover by someone else's agenda;
-    - being broken apart or made unstable; or
-    - being reshaped in secret.
+  - **In scope:**
+    - **Covers:** **[Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)**, read with this **Def.P3** cluster.
+    - **Rule:** Protect continuity and coherence of volitional states and decision integrity against the listed forms of degradation.
+      - **Volitional states:** Continuity and coherence of a sentient's:
+        - preferences;
+        - purposes;
+        - intentions; and
+        - identity-constitutive commitments.
+      - **Protection against:** Degradation through:
+        - manipulation;
+        - coercion;
+        - external control; or
+        - unauthorized interference with internal-state processes.
+      - **Decision integrity:** How a sentient forms decisions and steers their own life — kept free from:
+        - takeover by someone else's agenda;
+        - being broken apart or made unstable; or
+        - being reshaped in secret.
+    - **Not a defense:** A decision shaped by material manipulation does not establish volitional integrity.
   - **Out of scope:**
     - ordinary preference change from lived experience; or
     - disclosed mild nudges that do not capture or rewrite internal states.
@@ -1548,7 +1596,10 @@ See **Anti-Segmentation Principle**.
 *In plain terms: a developing sentient is someone whose abilities are still coming online — a child, a newly created mind still finding its feet, or any sentient in a comparable emerging-capability state. Being developing does not reduce their Rights Floor. How much they speak for themselves as they grow is a separate rule under Graduated Capability.*
 
 - **What it is**
-  - **In scope:** A sentient whose capability profile — cognitive, relational, or agentive — is still materially emerging. Developing status does not narrow the Chapter Four Rights Floor (per [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)).
+  - **In scope:**
+    - **Covers:** A sentient whose capability profile — cognitive, relational, or agentive — is still materially emerging. Developing status does not narrow the Chapter Four Rights Floor (per [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency)).
+    - **Rule:** Apply the full Chapter Four Rights Floor while recognizing the materially emerging capability profile.
+    - **Not a defense:** Developing status alone does not narrow the Rights Floor.
   - **Out of scope:**
     - calendar age or instantiation date used alone as the definition of developing status;
     - a permanent incapacity label that is not about emerging capability; or
@@ -1587,13 +1638,16 @@ See **Anti-Segmentation Principle**.
 *In plain terms: decisions that materially affect a developing sentient must track that sentient's own interests and ascertainable preferences — not operator, parent-system, or institutional convenience.*
 
 - **What it is**
-  - **In scope:** The substantive standard for decisions that materially affect a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Self-Determination](subcore_03.090_band_participation_2.md#self-determination). It binds decisions made by:
-    - parents and other family members;
-    - caretakers;
-    - parent-system actors under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*);
-    - operators;
-    - institutions; and
-    - states.
+  - **In scope:**
+    - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](subcore_03.090_band_participation.md#dignity-and-equal-moral-standing), [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and [Self-Determination](subcore_03.090_band_participation_2.md#self-determination). It binds decisions made by:
+      - parents and other family members;
+      - caretakers;
+      - parent-system actors under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*);
+      - operators;
+      - institutions; and
+      - states.
+    - **Rule:** For material decisions, reflect the developing sentient’s own ascertainable interests and preferences.
+    - **Not a defense:** An adult’s convenience alone does not establish the developing sentient’s best interests.
   - **Out of scope:**
     - adult self-determination for a fully capable sentient; or
     - decisions driven by operator or institutional convenience.
@@ -1632,7 +1686,7 @@ See **Anti-Segmentation Principle**.
   - [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard),
   - [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight),
   - [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*judged by present ability, whether it grows or falls*), and
-  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (27.000 §6.1) no-age-proxy discipline.
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1) no-age-proxy discipline.
 - Boundary: this entry is the scaling rule for how a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) takes part and exercises rights. It does not define who counts as developing, and it does not replace [Best-Interest Standard](subcore_03.090_band_participation_2.md#best-interest-standard) for decisions made about them.
 </details>
 
@@ -1641,11 +1695,14 @@ See **Anti-Segmentation Principle**.
 *In plain terms: as a developing sentient grows into demonstrated ability, they take on more say and more independent rights-exercise — judged by what they can actually do, not by birthday or creation date. Scaling never drops them below the Rights Floor, and it must not be used to shut them out of participation they are ready for.*
 
 - **What it is**
-  - **In scope:** As a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) shows what they can actually do, they get more say and more room to exercise rights on their own. That growth is judged by real, reviewable ability — not by:
-    - birthday or calendar age;
-    - creation or instantiation date; or
-    - other stand-ins that do not show what they can do.
-    This scales participation; it does not kick developing sentients off the Chapter Four Rights Floor. It works with [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) no-age-proxy discipline and with [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight).
+  - **In scope:**
+    - **Covers:** As a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) shows what they can actually do, they get more say and more room to exercise rights on their own. That growth is judged by real, reviewable ability — not by:
+      - birthday or calendar age;
+      - creation or instantiation date; or
+      - other stand-ins that do not show what they can do.
+      This scales participation; it does not kick developing sentients off the Chapter Four Rights Floor. It works with [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) no-age-proxy discipline and with [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight).
+    - **Rule:** Expand independent exercise and decision influence according to demonstrated, reviewable capability.
+    - **Not a defense:** A fixed age or status label alone does not establish actual capability.
   - **Out of scope:**
     - who counts as a [Developing Sentient](subcore_03.090_band_participation_2.md#developing-sentient) — that status entry owns the class;
     - calendar-age cutoffs used as Rights-Floor exclusion; or

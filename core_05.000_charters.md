@@ -129,10 +129,10 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [Chapter Two §17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
   - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability).
-- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class and certification depth*); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*the class of an Institution*); **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) for the class catalog.
+- Downstream: [§5](#5-what-system-and-institutional-charters-must-state); [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*class and certification depth*); [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*the class of an Institution*); **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) for the class catalog.
 - Read with:
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
-  - **CF-16.415 §7** (*Institutional and Local Registrars*);
+  - [Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*Classification-linked institutional obligations*);
   - [Chapter Three System Charter](subcore_03.075_band_continuity_3.md#system-charter) (S3-L3);
   - [Chapter Three Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) (S3-L3);
@@ -178,7 +178,7 @@ A System of Class L or higher must publish and maintain a [System Charter](subco
 - **Businesses and comparable forms:** A business or other stewarded organizational form publishes whichever of the System Charter or Institutional Charter applies to it as a System, as an Institution, or as an Institution that operates a covered System. Its legal form does not change the answer.
 - **Joint professional practice:** A sentient or small practice of Class L or higher may meet this section for the acts a host's documents cover by adopting a host's System Charter or Institutional Charter and Charter Role Map:
   - **What is adopted:** By reference, the System Charter or Institutional Charter and Charter Role Map of a host in a joint professional practice, which must cover the practice's acts, whether or not they need a practice license or practice clearance.
-  - **Adoption notice:** The one-page notice that **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) describes.
+  - **Adoption notice:** The one-page notice that [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) describes.
   - **Class:** The practice stays the class its own acts give it.
 
 ##### 3.1.1 A Scope Document Kept Under Another Name
@@ -204,7 +204,7 @@ The class of the Chartered Party decides whether publishing is required or a cho
 
 An Operating Party is Class P only while its activity stays below the line in every one of the nine domains of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), which in practice means its acts and effects stay inside its [private unit](subcore_03.085_band_oversight.md#domain-specific-materiality-private-unit):
 
-- **Crossing a line:** Crossing the line in any one domain makes it at least Class L under **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*), whatever its size or what it calls itself.
+- **Crossing a line:** Crossing the line in any one domain makes it at least Class L under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), whatever its size or what it calls itself.
 - **Staying below every line:** It stays Class P however many members it has.
 - **Those inside:** Class P also depends on those inside it. Anyone inside who notices the Operating Party crossing a line has a duty to report it, and the report is protected ([Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality)).
 
@@ -238,7 +238,7 @@ A covered System or Institution publishes its [System Charter](subcore_03.075_ba
 - **One that already operates:** at its next classification review or certification, or within the resolution window after a request under [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing), whichever comes first. It is in default until it does.
   - **Which certification:** For a System, its System Alignment Certification. For an Institution, its institutional alignment certification under [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running). Its first-certification window, under [Subcore 9-B §2.3 Window for the First Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#23-window-for-the-first-certification), is never a requirement for publishing the Institutional Charter or for operating.
 - **The formation check:** It also completes the formation check in [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity) at the same moment.
-- **Where it is lodged:** It lodges the System Charter or Institutional Charter, with its Charter Role Map and formation check statement, with the Institutional registrar, or with the local registrar where its activity and the sentients it affects are local (**CF-16.415 §7** (*Institutional and Local Registrars*)):
+- **Where it is lodged:** It lodges the System Charter or Institutional Charter, with its Charter Role Map and formation check statement, with the Institutional registrar, or with the local registrar where its activity and the sentients it affects are local ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)):
   - **What the registrar does:** It checks that nothing required is missing and gives a dated receipt.
   - **What the registrar never does:** It never grants permission and never rules on class or content.
   - **A late or missing receipt:** It never stops the Chartered Party from operating.
@@ -258,12 +258,12 @@ Two windows run from the request: the response window and the resolution window.
 | Class C, Tier C | 4 calendar days | 30 calendar days |
 | Class L, Tier L | 8 calendar days | 60 calendar days |
 
-The figures come from **CF-16.445 §5.1** (*Stage targets and outer bounds*), which governs if they differ. A Chartered Party that disputes its class is counted at the Tier of the more critical of the class it holds on its System Classification Record and any class that the asker or the forum shows on a prima facie basis, until the question is settled. A Chartered Party that holds no class on record, or holds Class P while its class is in question, is counted at Tier C.
+The figures come from [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), which governs if they differ. A Chartered Party that disputes its class is counted at the Tier of the more critical of the class it holds on its System Classification Record and any class that the asker or the forum shows on a prima facie basis, until the question is settled. A Chartered Party that holds no class on record, or holds Class P while its class is in question, is counted at Tier C.
 
 The windows work like this:
 
-- **Response window:** The Chartered Party responds inside the response window, which is the intake target of the matching tier in **CF-16.445 §5.1** (*Stage targets and outer bounds*), counted from the request. It publishes the System Charter or Institutional Charter, or gives the date by which it will, or points to the one it has already published, or answers that it is below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and gives the written showing that entry requires.
-- **Resolution window:** The System Charter or Institutional Charter is due inside the resolution window, which is the outer bound of the matching tier in **CF-16.445 §5.1** (*Stage targets and outer bounds*), counted from the request, with the formation check statement that goes with it ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)). A Chartered Party with no independent seat yet files the statement as a declaration with its evidence, as that section provides.
+- **Response window:** The Chartered Party responds inside the response window, which is the intake target of the matching tier in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), counted from the request. It publishes the System Charter or Institutional Charter, or gives the date by which it will, or points to the one it has already published, or answers that it is below every line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and gives the written showing that entry requires.
+- **Resolution window:** The System Charter or Institutional Charter is due inside the resolution window, which is the outer bound of the matching tier in [Subcore 17-B §3 Stage Targets and Outer Bounds](subcore_17.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), counted from the request, with the formation check statement that goes with it ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)). A Chartered Party with no independent seat yet files the statement as a declaration with its evidence, as that section provides.
 - **An Operating Party that says it is below the line:** The request is then also a classification challenge on the route in that entry's *Challenge route*:
   - **Running the window:** The resolution window keeps running while the challenge is pending.
   - **Challenge extension:** If the forum with jurisdiction judges the challenge review-worthy, the due date is extended, and a new resolution window starts when the challenge is decided. The forum decides the challenge inside the outer bound of the matching tier.
@@ -304,8 +304,8 @@ flowchart TB
     D{"§7 Does the formation check pass?"}
     F["§8 A holder fails the formation check<br/><br/>Fix the failure, not the Chartered Party:<br/>replace the holder, or fix the cause<br/>A short window to answer,<br/>a longer one to resolve it"]
     W{"§8 Is the resolution window still open?"}
-    R[["CI-12.210 and CI-19.205 — Structural review<br/><br/>Only a forum decides<br/>Lightest step that protects others<br/><br/>Outside this chapter"]]
-    E[["CI-12.210 and CI-19.205 — Contract below Class L, or dissolve<br/><br/>Dissolution only as a last step<br/>§7.5 A dissolved Chartered Party may<br/>not return while the lock stands<br/><br/>Outside this chapter"]]
+    R[["Subcore 12-C — Structural review<br/><br/>Only a forum decides<br/>Lightest step that protects others<br/><br/>Chapter Twelve subcore"]]
+    E[["Subcore 12-C — Contract below Class L, or dissolve<br/><br/>Dissolution only as a last step<br/>§7.5 A dissolved Chartered Party may<br/>not return while the lock stands<br/><br/>Chapter Twelve subcore"]]
     Q -->|"Yes"| C
     Q -->|"No"| P
     P -.->|"Becomes material, or claims compliance — §3"| C
@@ -403,7 +403,7 @@ This limit applies when a forum with jurisdiction has ordered an [Interim Hold](
 A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
 
 - A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
-- A dissolved Chartered Party: a final dissolution order under **CI-12.210 §4** (*Dissolution*) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
+- A dissolved Chartered Party: a final dissolution order under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
 
 None of the three gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
 
@@ -485,7 +485,7 @@ A System Charter states, in plain language that affected sentients and auditors 
 4. **Out-of-scope limits:** the material activities, authorities, and domains it is not authorized to exercise.
 5. **Affected communities and dependencies:** who relies on the Chartered Party, and which systems or infrastructure it depends on or gates, where material.
    - **Not an opt-out:** Leaving a group off this list does not take it out of scope. A sentient the Chartered Party materially affects keeps every Rights Floor protection whether or not the document names it, and a list narrower than the real reliance is read against the real reliance.
-6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-8.305 (*System classification machinery*) and Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
+6. **Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](subcore_03.075_band_continuity_3.md#charter-pointer) to **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) and **CS-20.305** (*Critical system stewardship*) where they apply.
 7. **Charter Role Map:** the [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map), or a Charter Pointer to the published document that is the Charter Role Map ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
 8. **Binding stakeholder-choice Charter Pointers:**
    - **When it applies:** when a real disagreement among affected sentients requires a binding stakeholder choice inside the system. [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice) calls this its admission scope.
@@ -517,6 +517,7 @@ An Institutional Charter states items 1 to 12 of [§5.1 What a System Charter St
 
 - **The System Charters:** Every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a Charter Pointer that resolves to the current published version.
 - **The portfolio rationale:** Why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share. A System with no stated reason is a missing item.
+- **Beneficial owners and controlling entities:** The real sentients who own or control the Institution above a published materiality threshold, every parent, subsidiary, or affiliate inside its [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line), and its key principals, kept current whenever control changes. Shell layers, nominees, or intermediaries never excuse omitting who actually owns or controls the Institution; omitting them is a missing item and, where deliberate, an integrity trigger under [Subcore 4-B §3 Integrity Trigger Categories](subcore_04.080_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
 **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) may require more and sets the formation template, but it may not drop an item above.
 
@@ -528,7 +529,7 @@ This subsection says what a System Charter or Institutional Charter may claim wh
 - **The limit:** If an act requires a practice license or practice clearance, a System Charter or Institutional Charter can't list it as something the Chartered Party does, and the Chartered Party can't do it, unless every sentient who performs it either holds the license or clearance or works as a learner under a supervisor who does.
 - **Until then:** The System Charter or Institutional Charter lists the act under item 4 ([§5.1 What a System Charter States](#51-what-a-system-charter-states)) as out of scope.
 - **If claimed without a holder:** It is a missing item to log and fix, and it does not stop the Chartered Party from forming, publishing, or carrying on its other work.
-- **Where to look:** [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits) says where the requirement comes from, and **CI-20.205 §7** (*Practice License, Practice Clearance, and Joint Professional Practice*) holds the entries and the host check.
+- **Where to look:** [§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits) says where the requirement comes from, and [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice) holds the entries and the host check.
 
 <a id="55-scaling"></a>
 #### 5.5 Scaling
@@ -565,7 +566,7 @@ Some parts of a System Charter or Institutional Charter scale with class and som
   - [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7);
   - **CI-6.205 §2** (*Functional Separation Lanes*);
   - **CI-20.205 §5** (*Authorized Roles and Accountability Chains*);
-  - **CI-20.205 §6** (*Seat Catalog — Process-Role Archetypes and Operational Boundaries*).
+  - [Subcore 6-A §5 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#5-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Read with: [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line); [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 </details>
 
@@ -632,7 +633,7 @@ The map can change in two ways, and each has its own route:
 - **Who holds a seat now:** Changing the current holder is an update, not an amendment. It is done by publishing a new dated version of the map.
   - **Notice and a chance to contest:** For the record seat, the contest seat, and any verify-or-authorize seat the map places, the new version takes effect only after notice and a chance to contest. Notice goes at once to the subject, each claimant, and each challenger on every open Standing Record the seat touches.
   - **Where a contest goes:** A contest goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not only to the path the System Charter or Institutional Charter names for amendments, and a pending contest holds the change back: the current holder stays in the seat.
-  - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+  - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
     - The tests have one objective: the seat must be held by a body that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
     - The new holder must therefore sit outside the [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
   - **An empty seat:** A seat that is actually empty is handled under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records), not by this provision.
@@ -656,9 +657,9 @@ Operator Standing Records are records about the Chartered Party, its chartered s
 
 Where the System Charter or Institutional Charter names no route (a gap under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records)), these defaults apply:
 
-- **Record-opening authority:** The Backup Record Authority under **CF-16.415 §9** (*Backup Record Authority*) is the default.
-- **Custodian:** The Backup Record Custodian under **CF-16.415 §11** (*Backup Record Custodian*) is the default. It also holds the Standing Record where the named custodian cannot act.
-- **Who may be named, and the tests:** Who may be named to these seats, and the tests each holder must pass, are in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+- **Record-opening authority:** The Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority) is the default.
+- **Custodian:** The Backup Record Custodian under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian) is the default. It also holds the Standing Record where the named custodian cannot act.
+- **Who may be named, and the tests:** Who may be named to these seats, and the tests each holder must pass, are in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
 
 <a id="662-stakeholder-standing-records"></a>
 ##### 6.6.2 Stakeholder Standing Records
@@ -667,7 +668,7 @@ Stakeholder Standing Records are records about the sentients and institutions th
 
 - **The Chartered Party's stake:** It may be the one making a claim or an accusation in these Standing Records.
 - **Its own offices:** They may hold a seat on a Standing Record only if the Chartered Party has no stake in that Standing Record. If it has a stake, the Standing Record goes to an office outside the Chartered Party's control, or to independent verification.
-- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)), or to a forum, as [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No Self-Custody*) provides.
+- **If none is named and the Chartered Party has a stake:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)), or to a forum, as [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No Self-Custody*) provides.
 - **Naming offices is optional:** The map may name offices for these Standing Records ahead of time, but it doesn't have to, and a map that names none is still valid.
 
 <a id="67-gaps-in-the-map-for-operator-standing-records"></a>
@@ -689,10 +690,10 @@ A map with gaps makes the System Charter or Institutional Charter invalid. The m
 
 Until the gap is resolved, no one may perform the function of the unfilled seat except by the route below. A Standing Record made any other way for the affected scope is not valid.
 
-- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) to verify and the Backup Record Custodian (**CF-16.415 §11** (*Backup Record Custodian*)) to hold, or to a forum instead, so nobody's record waits on the Chartered Party's repair ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *No self-custody*).
+- **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) to verify and the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) to hold, or to a forum instead, so nobody's record waits on the Chartered Party's repair ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *No self-custody*).
 - **When custody goes back:** The Backup Record Authority and Backup Record Custodian keep handling the Standing Record until all three of these have happened. Then custody goes back to the named holders.
   - **All seats are filled:** Every seat the map requires has a named holder again.
-  - **The holders pass the tests:** The Backup Record Authority or a forum confirms that each holder passes the tests in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10.
+  - **The holders pass the tests:** The Backup Record Authority or a forum confirms that each holder passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
   - **Notice and a chance to contest have run:** The notice and chance to contest in [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders) have been completed.
 
 <a id="673-if-events-remove-the-last-qualified-substitute"></a>
@@ -701,7 +702,7 @@ Until the gap is resolved, no one may perform the function of the unfilled seat 
 If something nobody could have foreseen leaves one of those seats without a qualified holder, the Chartered Party gets the usual response window and resolution window ([§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)).
 
 - **Emergency substitution:** It is allowed only for a seat that is actually empty, and it is temporary.
-- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum confirms that it passes the tests in **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
+- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) or a forum confirms that it passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat) and the independence tests in [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid), and the Chartered Party carries the burden of showing that.
 - **When the substitution lapses:** An emergency substitute is a stopgap. It ends when its check window ends, unless it has by then become a regular holder change under [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders).
   - **Who sets the window:** The System Charter or Institutional Charter sets the length of that window, but it can't be longer than the maximum for your Tier.
   - **The maximums:** 7 days for Tier A, 14 for Tier B, 30 for Tier C, and 60 for Tier L (the resolution windows in the [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing) table).
@@ -715,7 +716,7 @@ The same clock applies to certification seats. If the map does not name who star
 
 - **What the institution can do:**
   - **Keep operating and keep certifying:** The **CI-6.205 §2** (*Functional Separation Lanes*) lane map places the seat in the meantime, so no certification pass stops.
-  - **Fix the defect:** It places the seat by a dated amendment of the map. It has the usual response window and resolution window (**CI-12.210 §3** (*Notice, Response, and Resolution*), [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)), counted from the logged notice of the gap.
+  - **Fix the defect:** It places the seat by a dated amendment of the map. It has the usual response window and resolution window ([Subcore 12-C §5 Notice, Response, and Resolution](subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution), [§3.6 If a System Charter or Institutional Charter Is Missing](#36-if-a-system-charter-or-institutional-charter-is-missing)), counted from the logged notice of the gap.
 - **What the institution cannot do:**
   - **Use the gap to stop a certification:** An unplaced certification seat is never a reason to pause, delay, or block a certification pass.
   - **Leave the gap open past the resolution window:** If the seat is still unplaced when that window ends, the System Charter or Institutional Charter is invalid on the same terms as for a gap in the Standing-Record entries ([§6.7.1 When a Gap Exists and How It Is Logged](#671-when-a-gap-exists-and-how-it-is-logged)).
@@ -871,7 +872,7 @@ A holder may be identified by office and dated Role Map version where naming wou
 
 - **Verification:**
   - The standing facts are verified by the record-opening authority and the record custodian the Charter Role Map names ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)).
-  - The governing authority does not verify the authenticity of its own members, and a holder does not verify its own check: where the covered office is itself a seat in the map, the formation check is made by the Backup Record Authority (**CF-16.415 §9** (*Backup Record Authority*)) or a forum.
+  - The governing authority does not verify the authenticity of its own members, and a holder does not verify its own check: where the covered office is itself a seat in the map, the formation check is made by the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority)) or a forum.
   - Where a Chartered Party is small and no independent seat is yet in place, the statement is a declaration with its evidence, and it is verified at the Chartered Party's first certification.
   - Being unverified for that interval is never a bar to forming or operating.
 - **False statement:**
@@ -936,8 +937,7 @@ The formation check is kept in proportion to what it protects:
 - Downstream:
   - [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (S9-D §4.5);
   - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - **CI-12.210** (*Institutional failure and dissolution*);
-  - **CI-19.205** (*Institutional accountability and sanctions*);
+  - [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*);
   - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 - Read with: [Interim Hold](subcore_03.070_band_accountability.md#interim-hold); [Freeze](subcore_03.070_band_accountability.md#freeze); [Subcore 20-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_20.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
@@ -1024,8 +1024,8 @@ When the standing check or the authenticity check finds that the holder of a cov
 If a failure is still not resolved when the resolution window ends:
 
 - **Not stopped:** The Chartered Party is not stopped, and the miss is a finding in its next certification.
-- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under **CI-12.210** (*Institutional failure and dissolution*) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
-- **The ladder:** That review follows the ladder in **CI-12.210** (*Institutional failure and dissolution*) and **CI-19.205** (*Institutional accountability and sanctions*), each step only where the lighter measures cannot protect the Constitution's obligations:
+- **Referral:** Where the failure still stands after the resolution window and a reasonable chance to resolve it in good faith, the lead forum refers it as realignment resistance, which opens structural review under [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*) and **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
+- **The ladder:** That review follows the ladder in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*), each step only where the lighter measures cannot protect the Constitution's obligations:
   - directed correction;
   - constrained authority;
   - a contraction order that returns the Chartered Party to below Class L;

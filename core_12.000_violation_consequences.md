@@ -6,6 +6,7 @@
 >
 > - **Constitutional owner (joint with Chapters Ten, Eleven, and Thirteen):** what follows from a verified violation Standing Record. Chapter Twelve decides remedy, correction, safeguards, and locks from that violation Standing Record alone; contribution is not an input to them, except that help given after the violation can count as restitution ([§3.1.2 Remedy](#312-remedy)).
 > - **Anti-relocation rule:** Chapter Twelve does not restate the decision order in Subcore 10-F, the contribution rules in Chapter Eleven, or the final standing effect in Chapter Thirteen. Anti-constitutional-misconduct designation criteria stay in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> - **Consequence orders against a Chartered Party:** opening a consequence matter, the findings before any order, the ladder from directed correction to receivership, dissolution, and review and enforcement of every order are in [Subcore 12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) (*Consequence Orders and Dissolution*).
 
 </details>
 

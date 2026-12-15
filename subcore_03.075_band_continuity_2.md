@@ -60,9 +60,18 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
-- **Joint invocation:** wherever certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions is at issue; wherever a material-impact [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) is required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and wherever a material-impact [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) is required under Subcore 4-A (*Data Types*).
-- **Scope:** where joint invocation is met, the Continuity home for the Chapter Eight gate that checks whether a [System](subcore_03.075_band_continuity_3.md#system) is constitutionally aligned before sentients rely on it at scale, including the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and the Subcore 4-A (*Data Types*) [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) that certification must incorporate when SAC runs. Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) remain).
-- **Canonical owner:** process, record contents, supervisory sequence, contestability chain, and the Standing-Record bridge are stated in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); System Classification Record dual-axis contents, disclosure, challenge, and reclassification live in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; System Data Types Record contents, disclosure, challenge, and retyping live in **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; these entries provide the Chapter Three meanings only.
+- **Joint invocation:**
+  - wherever certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions is at issue;
+  - wherever a material-impact [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) is required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and
+  - wherever a material-impact [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) is required under Subcore 4-A (*Data Types*).
+- **Scope:** where joint invocation is met, this is the Continuity home for the Chapter Eight gate that checks whether a [System](subcore_03.075_band_continuity_3.md#system) is constitutionally aligned before sentients rely on it at scale. The gate incorporates:
+  - the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record); and
+  - the Subcore 4-A (*Data Types*) [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) when SAC runs.
+  Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](subcore_03.085_band_oversight.md#auditability) remain).
+- **Canonical owner:**
+  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) states the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge;
+  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** own System Classification Record dual-axis contents, disclosure, challenge, and reclassification; and
+  - **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** own System Data Types Record contents, disclosure, challenge, and retyping. These entries provide the Chapter Three meanings only.
 - **Cluster boundary:** [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
@@ -84,33 +93,37 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, **participation**, and **timeliness**; [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (primary) and **Continuity**; scales with [material stake](core_00.000_preamble.md#material-stake).
-- Canonical owner: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*process, record contents, supervisory sequence, and Standing-Record bridge*); read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+- Constitutional frame:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): **oversight**, **accountability**, **participation**, and **timeliness**.
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): **Flourishing** (primary) and **Continuity**.
+  - Review scales with [material stake](core_00.000_preamble.md#material-stake).
+- Canonical owner: [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) owns the process, record contents, supervisory sequence, and Standing-Record bridge. Read it with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Implementation owner: [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*), including the sibling audit modes owner map.
 - Downstream:
-  - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision*);
-  - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
-  - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) and
-  - [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
+  - **Process and records:**
+    - [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B);
+    - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision*).
+  - **Rights and shared-resource floors:**
+    - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*survival-essential access floor where certification gates delivery or continued operation*);
+    - [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*); and
+    - [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
 - Read with:
-  - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
-  - [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
-  - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness),
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
-  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and
-  - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - **Certification Records and oversight:**
+    - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - **Forum, contestability, and standing:**
+    - [Dependency and Cross-System Support](subcore_03.075_band_continuity_3.md#dependency-and-cross-system-support) where shared-infrastructure reliance or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource stewardship is materially implicated;
+    - [Contestability](subcore_03.070_band_accountability.md#contestability) and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution);
+    - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing) and [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - **Continuity and system structure:**
+    - [Trustworthiness](subcore_03.075_band_continuity_4.md#trustworthiness);
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+  - **Classification implementation and continuing review:**
+    - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**;
+    - [Recertification](subcore_03.075_band_continuity.md#recertification).
 
 </details>
 
@@ -129,23 +142,27 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - deployment; or
       - material fulfillment of or release from certification conditions.
     - **Rule:**
-      - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); it does not absorb or replace sibling audit modes, including:
-        - System Data Types Record audits;
-        - System Classification Record audits;
-        - steward assurance reviews;
-        - continuous audit;
-        - complexity audits; and
-        - claim verification;
-      - each sibling audit mode keeps its own owner;
-      - the process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification;
-      - it supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
-        - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
-        - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies; and
-      - it supports **Continuity** through:
-        - class-scaled recertification;
-        - regression testing where required;
-        - misalignment reopening; and
-        - non-regressive review.
+      - Audit role:
+        - as an oversight mechanism, SAC is one especially large audit process under [Auditability](subcore_03.085_band_oversight.md#auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
+        - SAC does not absorb or replace these sibling audit modes:
+          - System Data Types Record audits;
+          - System Classification Record audits;
+          - steward assurance reviews;
+          - continuous audit;
+          - complexity audits; and
+          - claim verification.
+      - Separate audit custody and required System Certification Record contents:
+        - each sibling audit mode keeps its own owner; and
+        - the process must produce or verify a [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) and a [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) and include each in the System Certification Record for every materially impactful certification.
+      - Constitutional aims:
+        - it supports **Flourishing** by verifying that systems materially affecting sentients preserve wellbeing, agency, and [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors, including:
+          - survival-essential access under **Article III-A** (*Survival*) where deployment, operation, or continued reliance would supply, gate, or sustain food, water, shelter, operating-environment, or comparable substrate-agnostic essentials; and
+          - resource allocation under **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) where operation or continued reliance materially allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies; and
+        - it supports **Continuity** through:
+          - class-scaled recertification;
+          - regression testing where required;
+          - misalignment reopening; and
+          - non-regressive review.
     - **Not a defense:** vendor attestation, internal sign-off, a reputation score, or a permanent permission slip does not substitute for the forum-supervised Chapter Eight process.
   - **Depends on:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) — constitutive operating frame. Certification:
     - supplies **oversight** and **accountability** verification;
@@ -158,7 +175,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - reputation score; or
     - permanent permission slip —
     ordinary operator artifacts, not the forum-supervised Chapter Eight process.
-  - Canonical process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge are stated in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); this entry is the Chapter Three meaning only.
+  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is canonical for the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge. This entry provides the Chapter Three meaning only.
 <a id="system-alignment-certification-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -209,24 +226,29 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner:
-  - [Subcore 8-F — §3 — System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*minimum contents and record integrity*); read with
-  - [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (S8-B §6) (*Rights-Floor non-substitution*),
-  - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*forum process, supervisory sequence, and contestability chain*),
-  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*outcomes, reopening, and non-evasion*), and
+  - [Subcore 8-F — §3 — System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*minimum contents and record integrity*).
+- Read with:
+  - [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (S8-B §6) (*Rights-Floor non-substitution*);
+  - [Subcore 8-D §3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process) (S8-D §3) (*forum process, supervisory sequence, and contestability chain*);
+  - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (*outcomes, reopening, and non-evasion*); and
   - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (*Standing-Record bridge*).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
-- Downstream: [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) (*forum supervision and reopening*).
+- Downstream: [Subcore 10-B — Standing Records and verified-input gate](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) (*forum supervision and reopening*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record),
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing),
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record),
-  - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication), and
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter), and
-  - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - Certification process:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [Recertification](subcore_03.075_band_continuity.md#recertification).
+  - Record and system scope:
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record); and
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter).
+  - Assurance and challenge:
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Auditability](subcore_03.085_band_oversight.md#auditability).
+  - Standing and sentience status:
+    - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing);
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record); and
+    - [Sentience Status Adjudication](subcore_03.090_band_participation_2.md#sentience-status-adjudication).
 
 </details>
 
@@ -257,7 +279,7 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), standing effect, or merged merit score; or
     - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) alone —
     those sit under their own homes or as components, not as this full record.
-  - Canonical record contents, integrity, supervisory sequence, Standing-Record bridge, and reopening triggers are stated in [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record); this entry is the Chapter Three meaning only.
+  - [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) is canonical for record contents and integrity, supervisory sequence, the Standing-Record bridge, and reopening triggers. This entry provides the Chapter Three meaning only.
 <a id="system-certification-record-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -265,19 +287,25 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     **Primary assessment:** Evaluate whether:
     1. the System Certification Record is scope-bound, time-bound, and contestable under Chapter Ten;
     2. the System Certification Record states, as Chapter Eight requires:
-       - system identity;
-       - scope;
-       - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) (or its required dual-axis contents) under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation);
-       - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) (or its required contents) under Subcore 4-A (*Data Types*) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
-       - risk-evaluation and risk-disclosure findings where systemic risk is in scope under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) — stated on this System Certification Record, not as a separate named risk-disclosure record;
-       - ecological footprint evaluation where material;
-       - cross-system resource stewardship evaluation under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) where the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) materiality trigger applies;
-       - technical and stakeholder review components;
-       - supervisory sequence;
-       - outcome;
-       - reliance limits;
-       - certification interval; and
-       - contestability chain and named contestability paths under [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
+       - Identity and scope:
+         - system identity;
+         - scope;
+         - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) (or its required dual-axis contents), with:
+           - dual-axis contents under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and
+           - incorporation into certification evaluated under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation); and
+         - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) (or its required contents) under Subcore 4-A (*Data Types*) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
+       - Domain evaluations:
+         - risk-evaluation and risk-disclosure findings where systemic risk is in scope under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) — stated on this System Certification Record, not as a separate named risk-disclosure record;
+         - ecological footprint evaluation where material; and
+         - cross-system resource stewardship evaluation under [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) where the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) materiality trigger applies;
+       - Process review:
+         - technical and stakeholder review components; and
+         - supervisory sequence;
+       - Outcome and reliance:
+         - outcome;
+         - reliance limits;
+         - certification interval; and
+         - contestability chain and named contestability paths under [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
     3. where a Chapter Eight evaluation was required by an applicable materiality trigger, the System Certification Record states the actual findings from that evaluation — not section titles or checkmarks alone — under [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents); and
     4. the System Certification Record remains separately traceable from Standing Records and standing effects.
 <a id="system-certification-record-constitutional-c"></a>
@@ -309,25 +337,30 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical content owner: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** (*dual-axis contents, disclosure, challenge, and reclassification*); read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+- Canonical content owners: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** govern dual-axis contents, disclosure, challenge, and reclassification.
+- Read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Canonical incorporation owner: [Subcore 8-B — §3 — System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) and [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*when System Alignment Certification runs*).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) and
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification);
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
-  - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
-  - [Risk](subcore_03.075_band_continuity_2.md#risk);
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
-  - [Auditability](subcore_03.085_band_oversight.md#auditability);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - The System Certification Record and related files:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record).
+  - Classification basis:
+    - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
+    - [Material Impact](subcore_03.085_band_oversight.md#material-impact);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Risk](subcore_03.075_band_continuity_2.md#risk).
+  - System boundaries and representation:
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries); and
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter).
+  - Review and accountability:
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
@@ -354,7 +387,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) text alone; or
     - vendor attestation, internal sign-off, or self-label —
     those sit under their own homes or as ordinary operator artifacts, not as this dual-axis classification record.
-  - Canonical dual-axis contents, disclosure, challenge, and reclassification are stated in CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); incorporation into System Certification Records is stated in [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents); this entry is the Chapter Three meaning only.
+  - CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) state the canonical dual-axis contents, disclosure, challenge, and reclassification.
+  - [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) state how the System Classification Record is incorporated into System Certification Records. This entry provides the Chapter Three meaning only.
 <a id="system-classification-record-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -386,24 +420,29 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical content owner: **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*type inventory, handling posture, disclosure, challenge, and retyping*); read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+- Canonical content owners: **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** govern the type inventory, handling posture, disclosure, challenge, and retyping.
+- Read with [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 - Canonical incorporation owner: [Subcore 8-B — §4.4 — Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) and [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*when System Alignment Certification runs*).
 - Cluster component: [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](subcore_03.075_band_continuity_2.md#system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record).
 - Downstream:
   - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record);
-  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000) and
+  - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) and
   - **CF-16.425 §4** (*Constitutional Alignment Certification and Review*).
 - Read with:
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification);
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
-  - [Auditability](subcore_03.085_band_oversight.md#auditability);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability);
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
-  - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action);
-  - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
-  - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
+  - Certification and classification:
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification); and
+    - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record).
+  - Oversight and challenge:
+    - [Auditability](subcore_03.085_band_oversight.md#auditability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure).
+  - Attribution:
+    - [Attributable Action](subcore_03.070_band_accountability.md#attributable-action); and
+    - [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity).
+  - System scope and standing:
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
+    - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries); and
+    - [Standing Record](subcore_03.070_band_accountability_3.md#standing-record).
 
 </details>
 
@@ -413,18 +452,22 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*); the System Data Types Record is **material audited information** — data that auditing processes require.
+    - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*).
+    - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
       - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+                    - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
+                    - classification rationale for ambiguous or multi-type data.
+                  - **Access and lifecycle controls:**
       - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
-      - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**;
-      - classification rationale for ambiguous or multi-type data;
       - separation and cross-domain-linkage controls relied on;
-      - retention and lifecycle posture;
+                    - retention and lifecycle posture; and
+                  - **Attribution and review:**
       - attribution capability sufficient to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-      - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes);
-      - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
+                    - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes); and
+                  - **Disclosure and certified coverage:**
+                    - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
       - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers certified scope:
         - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) fields relied on;
         - boundary findings; and
@@ -437,7 +480,8 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) text alone; or
     - vendor attestation, internal sign-off, or self-label —
     those sit under their own homes or as ordinary operator artifacts, not as this data-types record.
-  - Canonical type inventory, handling posture, disclosure, challenge, and retyping are stated in Subcore 4-A (*Data Types*); incorporation into System Certification Records is stated in [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) and [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents); this entry is the Chapter Three meaning only.
+  - Subcore 4-A (*Data Types*) is canonical for the type inventory, handling posture, disclosure, challenge, and retyping.
+  - Incorporation into System Certification Records is stated in [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) and [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents). This entry provides the Chapter Three meaning only.
 <a id="system-data-types-record-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -633,14 +677,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Safety, harm, and risk as constitutional measurement*); Principles: [4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint); [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) (S8-B §4.2.1) (*SAC risk-evaluation half of the evaluation-and-disclosure bridge*); [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record*).
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Read with:
-  - [Risk](subcore_03.075_band_continuity_2.md#risk),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-  - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [Material Risk](subcore_03.085_band_oversight.md#material-risk),
-  - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability),
-  - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure), and
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
+  - Risk pathways:
+    - [Risk](subcore_03.075_band_continuity_2.md#risk);
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
+  - Safety and material stakes:
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk); and
+    - [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+  - Disclosure and certification:
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure); and
+    - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
 
 </details>
 
@@ -661,7 +708,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Dependency](subcore_03.075_band_continuity_3.md#dependency);
     - time horizons; and
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
-  - **Secondary measure:** [Risk](subcore_03.075_band_continuity_2.md#risk), [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Materiality](subcore_03.085_band_oversight.md#materiality), and [Material Risk](subcore_03.085_band_oversight.md#material-risk) — co-measures that can defeat evaluation when risk pathways or stakes are ignored.
+  - **Secondary measure:** co-measures:
+    - [Risk](subcore_03.075_band_continuity_2.md#risk);
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+    - [Materiality](subcore_03.085_band_oversight.md#materiality); and
+    - [Material Risk](subcore_03.085_band_oversight.md#material-risk).
+    These co-measures can defeat evaluation when risk pathways or stakes are ignored.
 
     **Secondary assessment:** When checking the primary answer, ask whether evaluation depth matches material stake under [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance) and [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
 <a id="risk-evaluation-c"></a>
@@ -683,12 +735,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Downstream: Flourishing measurement family (*Wellbeing as constitutional measurement*); Principles: [3. Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim.
 - Cluster component: [Chapter Three *Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing*](subcore_03.075_band_continuity_2.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing) (S3-L2)
 - Read with:
-  - [Harm](subcore_03.070_band_accountability_3.md#harm),
-  - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm),
-  - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying),
-  - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-  - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency), and
-  - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - Harm and hostile conditions:
+    - [Harm](subcore_03.070_band_accountability_3.md#harm);
+    - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+  - System relations and surroundings:
+    - [Dependency](subcore_03.075_band_continuity_3.md#dependency); and
+    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions).
+  - Agency:
+    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 
 </details>
 
@@ -719,13 +774,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
       - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and participation; and
       - supporting [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships.
   - **Secondary measure:** co-measures for the primary trace:
-    - [Harm](subcore_03.070_band_accountability_3.md#harm);
-    - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm);
-    - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying);
-    - [Risk](subcore_03.075_band_continuity_2.md#risk);
-    - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency); and
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - Harm and hostile conditions:
+      - [Harm](subcore_03.070_band_accountability_3.md#harm);
+      - [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
+      - [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying).
+    - Operating conditions and system relations:
+      - [Risk](subcore_03.075_band_continuity_2.md#risk);
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions); and
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency).
+    - Agency:
+      - [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency).
 
     **Secondary assessment:** When evaluating the primary trace, include each secondary co-measure where materially implicated, including:
     - emotional, social, or relational effects under [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); and
@@ -746,12 +804,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - reputation scores; or
     - aggregate indicators offered as the wellbeing condition itself.
   - **Secondary failure:** preserving or improving proxy or aggregate indicators while:
-    - materially degrading sentient-experienced conditions under the Ontological component;
-    - materially degrading [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or participation;
-    - materially degrading [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships;
-    - materially degrading [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
-    - incurring material [Harm](subcore_03.070_band_accountability_3.md#harm) or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); or
-    - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions.
+    - degrading lived conditions and agency:
+      - materially degrading sentient-experienced conditions under the Ontological component; or
+      - materially degrading [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) or participation;
+    - degrading system relations and surroundings:
+      - materially degrading [Dependency](subcore_03.075_band_continuity_3.md#dependency) relationships; or
+      - materially degrading [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions);
+    - causing harm or hostile conditions:
+      - incurring material [Harm](subcore_03.070_band_accountability_3.md#harm) or [Psychological Harm](subcore_03.070_band_accountability_3.md#psychological-harm); or
+      - permitting patterned [Harassment and Bullying](subcore_03.070_band_accountability_3.md#harassment-and-bullying) that materially degrades those conditions.
   - **Tertiary failure:**
     - treating proxy satisfaction as dispositive where [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) is reasonably observable; or
     - refusing correction after divergence between reported wellbeing and constitutional outcomes.
@@ -942,15 +1003,9 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - epistemic degradation under [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); and
     - an incentive-alignment defect under [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment).
   - **Evaluation covers:**
-    - detection latency;
-    - containment scope;
-    - graceful-degradation paths;
-    - safe-failure preference;
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) of recovery actions;
-    - observability of recovery attempts (including suppressed attempts);
-    - [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) propagation;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) for recovery decisions; and
-    - autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - **Detection and containment:** detection latency; containment scope; and [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) propagation.
+    - **Safe operation and restoration:** graceful-degradation paths; safe-failure preference; and [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) of recovery actions.
+    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts); [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) for recovery decisions; and autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) and [Contestability](subcore_03.070_band_accountability.md#contestability).
   - Incorporated implementation text must not narrow this constitutional requirement.
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**
@@ -1118,15 +1173,20 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9); [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) through [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling).
-- Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity); [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality).
+- Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity).
+- Cluster component: [Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity](subcore_03.070_band_accountability.md#proportionality).
 - Read with:
-  - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship),
-  - [Governance](subcore_03.070_band_accountability_2.md#governance),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold),
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), and
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+  - Stewardship and governance:
+    - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship); and
+    - [Governance](subcore_03.070_band_accountability_2.md#governance).
+  - Capacity and efficiency:
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Concentration and measurement:
+    - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold); and
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Constitutional aims:
+    - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
 </details>
 
@@ -1146,11 +1206,12 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](subcore_03.045_apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Treat as downstream of stewardship and governance discipline, not as a license for scale, throughput, or concentration. Apply the following for component tests:
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold);
-    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence); and
+    **Primary assessment:** Treat as downstream of stewardship and governance discipline, not as a license for scale, throughput, or concentration. Apply these outcome component tests:
+    - Outcome measures:
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
+      - [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold); and
+      - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
     - Subcore 3-C traceability of definitions to results.
   - Capacity claims fail regardless of nominal scale where they rest on:
     - domination;
@@ -1190,12 +1251,15 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Stewardship integration: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), where materially impactful governance responsibility, burden reduction, review, or correction is at issue.
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection), and
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Capacity and burden:
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden).
+  - Proportionality and harm selection:
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection).
+  - Outcome integrity:
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
 
 </details>
 
@@ -1353,13 +1417,16 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 - Stewardship integration: [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), where materially impactful governance responsibility, burden reduction, review, or correction is at issue.
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Proportionality](subcore_03.070_band_accountability.md#proportionality),
-  - [Necessity](subcore_03.070_band_accountability.md#necessity),
-  - [Feasibility](subcore_03.070_band_accountability.md#feasibility),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency), and
-  - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
+  - Feasibility constraints:
+    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+    - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+    - [Feasibility](subcore_03.070_band_accountability.md#feasibility).
+  - Burden and capacity reduction:
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection);
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Outcome integrity:
+    - [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence).
 
 </details>
 
@@ -1394,12 +1461,14 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 
     **Who carries the work:** Compare what the system handles with what each affected sentient must do before and after the change. Include work transferred to other sentients, including unpaid helpers. Account separately for the materials, infrastructure, and energy used. A transfer alone does not establish a reduction in [Avoidable Burden](#avoidable-burden).
   - **Secondary measure:** other measures that distinguish required cost from avoidable cost:
-    - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
-    - [Necessity](subcore_03.070_band_accountability.md#necessity);
-    - [Feasibility](subcore_03.070_band_accountability.md#feasibility);
-    - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty);
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+    - Decision constraints:
+      - [Proportionality](subcore_03.070_band_accountability.md#proportionality);
+      - [Necessity](subcore_03.070_band_accountability.md#necessity); and
+      - [Feasibility](subcore_03.070_band_accountability.md#feasibility).
+    - Burden and capacity measures:
+      - [Burden-Reduction Duty](subcore_03.075_band_continuity_2.md#burden-reduction-duty);
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
 
     **Secondary assessment:** When evaluating the primary trace, test whether any of the following would preserve the same constitutional outcomes with less burden:
     - simplification;
@@ -1437,16 +1506,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (tradeoff principles).
-- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (27.000 §5).
+- Owner floor: [Chapter Twenty §5](core_20.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (20.000 §5).
 - Cluster component: [the dependent cluster *Proportionality, Necessity, Feasibility, Avoidable Burden, Burden-Reduction Duty, Constitutional Efficiency, Harm Minimization (Tradeoff Selection), and Productive Capacity*](subcore_03.070_band_accountability.md#proportionality)
 - Read with:
-  - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden),
-  - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), and
-  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
+  - Capacity and burden:
+    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
+    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+  - Harm and challenge:
+    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
+    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - Safety and truth:
+    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint); and
+    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint).
 
 </details>
 
@@ -1478,11 +1550,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - unclear routing; or
     - obsolete steps.
   - **Secondary measure:** other measures that bound how burden reduction may be pursued:
-    - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
-    - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity);
-    - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency);
-    - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
-    - [Contestability](subcore_03.070_band_accountability.md#contestability).
+    - Capacity and burden:
+      - [Avoidable Burden](subcore_03.075_band_continuity_2.md#avoidable-burden);
+      - [Productive Capacity](subcore_03.075_band_continuity_2.md#productive-capacity); and
+      - [Constitutional Efficiency](subcore_03.075_band_continuity_2.md#constitutional-efficiency).
+    - Harm and review:
+      - [Harm Minimization (Tradeoff Selection)](subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection); and
+      - [Contestability](subcore_03.070_band_accountability.md#contestability).
 
     **Secondary assessment:** When evaluating the primary trace, distinguish burden reduction from:
     - Rights-Floor erosion;

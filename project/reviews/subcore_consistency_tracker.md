@@ -45,7 +45,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 9 | 3-I | [subcore_03.065_apex_timeliness_leg.md](../../subcore_03.065_apex_timeliness_leg.md) | Done 2026-12-11 (move 1529; custodian signed off) |  |
 | 10 | 3-J | [subcore_03.068_apex_constitutional_performance.md](../../subcore_03.068_apex_constitutional_performance.md) | Done 2026-12-11 (moves 1531–1532; custodian signed off; re-lettered from 3-O) |  |
 | 11 | 3-K | [subcore_03.070_band_accountability.md](../../subcore_03.070_band_accountability.md) | Split 2026-12-14 (move 1627; 3-K1–3-K3); not checked | Large: consistency review follows the split and mechanical pass |
-| 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Split 2026-12-14 (move 1626; 3-L1–3-L4); consistency pass in progress | 3-L2: fixed split labels and duplicate heading; moved implementation pointers; all 18 In scope entries now have Covers; grouped three topic lists; focused list review (50 long lists and 15 inline lists remain). 3-L3: corrected ecological cluster owner floors and anchor routing; applied Covers, Rule, and Not a defense to five ecological definitions using Articles I-A to I-D and XVIII-C; moved CS-4.335 to Implementation owner; corrected four §5.1 chapter labels and trace Owner floor placement; aligned continuation wording with §5.1 reauthorization; applied the template to Emergency and Contingency, Constitutional Emergency, Stakeholder Emergency, and Emergency Pre-Deliberation Action using existing Chapters Seventeen and Twenty rules; grouped Dependency relationship features by structure/balance and visibility/exit; grouped the Ecological Integrity Trace, assessment, co-measures, outcomes, and failure indicators; grouped Ecological Recovery Capacity Trace, causal pathways, and co-measures; grouped Ecological Footprint and Sustainability Trace links by role; grouped Intergenerational Responsibility ecology, co-measures, and failure lists. Focused list review is at 61 long lists and 25 inline lists and continues. |
+| 12 | 3-L | [subcore_03.075_band_continuity.md](../../subcore_03.075_band_continuity.md) | Split 2026-12-14 (move 1626; 3-L1–3-L4); consistency pass in progress | 3-L2: fixed split labels and duplicate heading; moved implementation pointers; all 18 In scope entries now have Covers; grouped three topic lists; move 1717 grouped the System Alignment Certification Trace links and corrected the Chapter Sixteen locator; 1722 corrected three Chapter Sixteen parenthetical labels from 21.000 to 16.000; 1728 split the semi-independent joint-invocation, scope, and canonical-owner packed bullets into sub-items; 1731 separated SAC’s audit-process status from its non-substitution rule; 1732 replaced the packed canonical-process pointer sentence with two plain sentences; 1733 separated the canonical owner from supporting references; 1734 clarified the canonical Subcore 8-F pointer and Chapter Three boundary; 1735 separated the System Classification Record’s canonical owners from read-with references; 1736 separated the System Data Types Record’s canonical content owners from read-with references; 1737 separated canonical Subcore 4-A content from the Subcore 8-B/8-F incorporation note; 1738 separated the System Classification Record owner statement from its incorporation note; 1739 separated the System Data Types Record subject from its material-audited-information status; 1740 split Risk Evaluation secondary co-measures into items; 1741 separated Shared-System Capacity cluster-component pointers; 1749 grouped the System Certification, System Classification, and System Data Types Record read-with references by topic; 1751 grouped System Certification Record assessment fields by topic; 1752 grouped Risk Evaluation and Wellbeing read-with, co-measure, and failure lists by topic; 1753 grouped System Alignment Certification Rule statements by role; 1754 grouped Shared-System Capacity, Constitutional Efficiency, and Avoidable Burden Trace pointers by topic; 1755 grouped Avoidable Burden and Burden-Reduction Duty measures and read-with references; 1756 separated Shared-System Capacity outcome measures from traceability; 1757 grouped System Data Types Record required fields into four topics; 1758 grouped Self-Healing assessment dimensions into three topics; 1765 corrected the Burden-Reduction Duty Chapter Twenty label; focused list review (31 long lists and 0 inline lists remain). 3-L3: 1767 corrected four Chapter Twenty and Twenty-Two numbering labels; corrected ecological cluster owner floors and anchor routing; applied Covers, Rule, and Not a defense to five ecological definitions using Articles I-A to I-D and XVIII-C; moved CS-4.335 to Implementation owner; corrected four §5.1 chapter labels and trace Owner floor placement; aligned continuation wording with §5.1 reauthorization; applied the template to Emergency and Contingency, Constitutional Emergency, Stakeholder Emergency, and Emergency Pre-Deliberation Action using existing Chapters Seventeen and Twenty rules; grouped Dependency relationship features by structure/balance and visibility/exit; grouped the Ecological Integrity Trace, assessment, co-measures, outcomes, and failure indicators; grouped Ecological Recovery Capacity Trace, causal pathways, and co-measures; grouped Ecological Footprint and Sustainability Trace links by role; grouped Intergenerational Responsibility ecology, co-measures, and failure lists. Focused list review is at 61 long lists and 25 inline lists and continues. 3-L4: 1768 corrected two Chapter Twenty §5 labels; 1773 removed a duplicate heading and corrected the Continuity frame and Read with labels; 1774 applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. 1778 applied the template to Leisure and Rest, Creative Work Attribution, Training-Data Use, and Anti-Displacement Floor and clarified the rest gloss. 1781 applied the template to four privacy definitions and to Trust and Trustworthiness. Consistency review continues. |
 | 13 | 3-M | [subcore_03.080_band_integrative.md](../../subcore_03.080_band_integrative.md) | Checked 2026-12-14 (move 1630; cleanup applied; custodian confirmation pending) | Compared with the core, the rest of the subcore, and implementation files; no meaning change identified. Mechanical list flags reviewed; real grouped items were split and implementation references routed. |
 | 14 | 3-N | [subcore_03.085_band_oversight.md](../../subcore_03.085_band_oversight.md) | Checked 2026-12-14 (move 1631; cleanup applied; custodian confirmation pending) | Compared with core, the rest of Subcore 3, and implementation corpora. Materiality ownership wording clarified against 3-M. In scope template gaps and list flags recorded for follow-up. |
 | 15 | 3-O | [subcore_03.090_band_participation.md](../../subcore_03.090_band_participation.md) | Split 2026-12-14 (move 1628; 3-O1–3-O2); not checked | Large: consistency review follows the split and mechanical pass |
@@ -88,10 +88,15 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 50 | 11-A | [subcore_11.010_recency_competency_clearance.md](../../subcore_11.010_recency_competency_clearance.md) | Done |  |
 | 51 | 12-A | [subcore_12.010_special_locks.md](../../subcore_12.010_special_locks.md) | Done |  |
 | 52 | 12-B | [subcore_12.020_protective_containment_and_stasis.md](../../subcore_12.020_protective_containment_and_stasis.md) | Done |  |
+| 52a | 12-C | [subcore_12.030_consequence_orders_dissolution.md](../../subcore_12.030_consequence_orders_dissolution.md) | Done | Added 2026-12-14 from CI-12.210 and CI-19.205 |
 | 53 | 13-A | [subcore_13.010_cross_adopter_checks_remedy_durability.md](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | Done |  |
 | 54 | 14-A | [subcore_14.010_misconduct_pattern_applications.md](../../subcore_14.010_misconduct_pattern_applications.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
 | 55 | 16-A | [subcore_16.010_forum_intake_default_venue.md](../../subcore_16.010_forum_intake_default_venue.md) | Done |  |
 | 56 | 16-B | [subcore_16.020_forum_case_seats_contest_routing.md](../../subcore_16.020_forum_case_seats_contest_routing.md) | Done |  |
+| 56a | 17-A | [subcore_17.010_shared_technical_standards.md](../../subcore_17.010_shared_technical_standards.md) | Done | Added 2026-12-15 from CF-16.440 |
+| 56b | 17-B | [subcore_17.020_stage_targets_outer_bounds.md](../../subcore_17.020_stage_targets_outer_bounds.md) | Done | Added 2026-12-15 from CF-16.445 |
+| 56c | 17-C | [subcore_17.030_forum_continuity.md](../../subcore_17.030_forum_continuity.md) | Done | Added 2026-12-15 from CF-16.450 |
+| 56d | 17-D | [subcore_17.040_forum_record_retention_custody.md](../../subcore_17.040_forum_record_retention_custody.md) | Done | Added 2026-12-15 from CF-16.465 |
 | 57 | 18-A | [subcore_18.010_taxation.md](../../subcore_18.010_taxation.md) | Done |  |
 | 58 | 19-A | [subcore_19.010_special_enforcement.md](../../subcore_19.010_special_enforcement.md) | Done | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 59 | 19-B | [subcore_19.020_special_enforcement_procedure.md](../../subcore_19.020_special_enforcement_procedure.md) | Done |  |
@@ -166,3 +171,43 @@ Noted for other files:
 Shared apex findings apply. File-specific: In scope defines the act of judging, not the aim (Preamble §1: sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency); Primary measure links no measurement family; the Continuity pairing rule sits in Primary assessment but not in Primary failure (3-E now has its mirror there); Constituents bullets pack the definition and its cluster with semicolons; "Other Flourishing-primary clusters" lead-in needs the 3-E wording, and its 8 items group by band; Read-with list of 10 to group; Out of scope to match 3-E; question whether Def.I1 Corpus and Authority Stack and Def.A2 Forum Families belong among Flourishing-primary clusters.
 
 Noted for the band-file phase: cluster Constitutional frame lines call Continuity and Integrative "legs" (Def.C1 to Def.C4, Def.I1), though Continuity is an aim and Integrative a band; Def.C3 and Def.C4 are Flourishing-primary but listed among the clusters that serve Continuity in 3-E.
+
+### 3-L4 continuation (2026-12-14)
+
+Move 1783 applies the definition template to the remaining likeness, stewardship, and trust-degradation entries. The source conditions and exclusions remain in place. Custodian sign-off remains pending.
+
+### 3-O1 consistency pass (2026-12-14)
+
+Move 1784 applies the definition template to the participation entries and corrects the LEQU scale references to Subcore 10-D §8. The existing exclusions, data classifications, and boundary notes remain. Long-list and plain-wording advisories remain for review. Custodian confirmation is pending.
+
+### 3-O2 consistency pass (2026-12-14)
+
+Move 1786 applies the definition template to the status, stakeholder-choice, and agency entries, corrects chapter-number references, and refreshes the Chapter Three worked examples. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
+
+### 3-K1 consistency pass (2026-12-14)
+
+Move 1790 applies the definition template to the accountability entries and corrects chapter-number references and the Article IX-C citation. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
+
+### 3-K2 consistency pass (2026-12-14)
+
+Move 1791 applies the definition template to governance, authority-seat, and market-structure entries and corrects chapter-number references. Long-list and plain-wording advisories remain. Custodian confirmation is pending.
+
+### 3-K3 consistency pass (2026-12-14)
+
+Move 1793 applies the definition template to the general harm, forum, record, and standing entries. Chapter-number references and the Subcore 10-D unified-scale citation were corrected. Specialized entries remain for custodian review. Long-list and plain-wording advisories remain.
+
+### 3-L1 consistency pass (2026-12-14)
+
+Move 1795 applies the definition template to adoption, certification, and timing entries. Cleanup corrected chapter-number references and linked Article XXXIII. No change of meaning was selected. The focused list scan still flags long and inline lists, so plain-wording review and custodian confirmation remain pending.
+
+### Subcore 3 packed-list cleanup (2026-12-14)
+
+Move 1797 separates 17 packed dependency-reference lists in 3-K1, 3-K2, and 3-L1 and splits two adoption failure lists into individual items. Remaining long-list flags include already structured lists and linked citations that need individual review.
+
+### 3-L3 and 3-K3 definition follow-up (2026-12-14)
+
+Move 1800 applies the definition template to the remaining general 3-L3 entries and two general incident entries in 3-K3. Specialized 3-K3 entries remain for custodian review. Long-list and plain-wording advisories remain.
+
+### Subcore 3 chapter-reference follow-up (2026-12-14)
+
+Move 1801 corrects 14 numeric chapter labels in 3-M, 3-N, 3-O1, and 3-O2 against the chapter registry. Custodian confirmation remains pending for the checked files.

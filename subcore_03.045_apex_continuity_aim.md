@@ -78,9 +78,17 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
 - **What it is**
   - **In scope:** Long-horizon stability, sustainability, resilience, and ecological wellbeing for sentients and the life-supporting systems they depend on. Systems are judged against this aim through the building blocks and measurement families in [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
   - **Depends on:** the themes named in [Preamble §1 The Model](core_00.000_preamble.md#continuity). Each term's detailed scope and how-to-measure rules live on its own definition; start from [Constitutional Aim Decomposition](#constitutional-aim-decomposition):
-    - **stability and resilience:** [Stewardship](subcore_03.075_band_continuity_4.md#stewardship) and [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing);
-    - **sustainability and ecology:** [Sustainability](subcore_03.075_band_continuity_3.md#sustainability), [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity), [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions), and [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility); and
-    - **shared foundations:** [Dependency](subcore_03.075_band_continuity_3.md#dependency) and [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support).
+    - **stability and resilience:**
+      - [Stewardship](subcore_03.075_band_continuity_4.md#stewardship)
+      - [Self-Healing](subcore_03.075_band_continuity_2.md#self-healing)
+    - **sustainability and ecology:**
+      - [Sustainability](subcore_03.075_band_continuity_3.md#sustainability)
+      - [Ecological Integrity](subcore_03.075_band_continuity_3.md#ecological-integrity)
+      - [Environmental Preconditions](subcore_03.075_band_continuity_2.md#environmental-preconditions)
+      - [Intergenerational Responsibility](subcore_03.075_band_continuity_3.md#intergenerational-responsibility)
+    - **shared foundations:**
+      - [Dependency](subcore_03.075_band_continuity_3.md#dependency)
+      - [Proportionate Cross-System Support](subcore_03.075_band_continuity_3.md#proportionate-cross-system-support)
   - **Out of scope:**
     - [Indigenous Continuity](subcore_03.075_band_continuity_3.md#indigenous-continuity), unless the text expressly brings it in; and
     - what the other Continuity definitions set for themselves, namely the scope of each term and its measures, and how the aim is put into practice, which the implementation files set.
