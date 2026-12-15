@@ -179,7 +179,33 @@ LEQU के हर उपयोग पर ये सीमाएँ लागू
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: hi__section_6_plain.md; unreviewed. -->
+
+यह खंड दो अलग अक्षों पर नौ-नौ स्थानों के नाम और प्रभाव का माप बताता है। योगदान अक्ष सत्यापित लाभ और उल्लंघन अक्ष सत्यापित उल्लंघन दर्ज करता है। समान संख्या अक्षों को नहीं मिलाती और मदद से हानि की भरपाई नहीं होती। §8 का पैमाना आनुपातिक LEQU प्रभाव से स्थान देता है।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: hi__section_6_1_plain.md; unreviewed. -->
+
+तालिका दोनों अक्षों के नौ स्थानों के प्रदर्शन नाम साथ दिखाती है। स्थान निर्धारण §8 के अनुसार होता है।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: hi__section_6_2_plain.md; unreviewed. -->
+
+प्रभाव केवल गिनती से नहीं मापा जाता। एक पर गहरा प्रभाव कई पर सतही प्रभाव से अधिक हो सकता है। संख्या, गहराई, संवेदनशीलता, अवधि, टिकाऊपन, विस्तार और संवैधानिक चरित्र साथ आँकें।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/hi__section_7_opening.md; unreviewed. -->
 

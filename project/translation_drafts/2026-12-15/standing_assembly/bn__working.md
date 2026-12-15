@@ -179,7 +179,33 @@ LEQU ব্যবহারের সময় নিম্নলিখিত স
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: bn__section_6_plain.md; unreviewed. -->
+
+এই অংশে পৃথক দুই অক্ষে নয়টি করে স্লটের নাম ও প্রভাবের মাপ ব্যাখ্যা করা হয়েছে। অবদান অক্ষ যাচাইকৃত উপকার আর লঙ্ঘন অক্ষ যাচাইকৃত লঙ্ঘন লেখে। একই নম্বর অক্ষ দুটিকে মেলায় না বা সাহায্য দিয়ে ক্ষতি পুষিয়ে দেয় না। §8 আনুপাতিক LEQU প্রভাবে স্লট দেয়।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: bn__section_6_1_plain.md; unreviewed. -->
+
+সারণি নয়টি স্লটের দুই অক্ষের প্রদর্শন নাম পাশাপাশি দেখায়। স্লট নির্ধারণ §8 অনুযায়ী হয়।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: bn__section_6_2_plain.md; unreviewed. -->
+
+শুধু মাথাগুনে প্রভাব মাপা যায় না। একজনের গভীর উপকার বা ক্ষতি অনেকের অগভীর প্রভাবের চেয়ে গুরুত্বপূর্ণ হতে পারে। সংখ্যা, গভীরতা, দুর্বলতা, সময়, স্থায়িত্ব, বিস্তার ও সাংবিধানিক চরিত্র একসঙ্গে বিচার করুন।
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/bn__section_7_opening.md; unreviewed. -->
 

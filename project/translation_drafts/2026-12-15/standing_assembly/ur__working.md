@@ -179,7 +179,33 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: ur__section_6_plain.md; unreviewed. -->
+
+یہ حصہ دو الگ محوروں پر نو نو مقامات کے نام اور اثر کی پیمائش بتاتا ہے۔ شراکت کا محور تصدیق شدہ فائدہ اور خلاف ورزی کا محور تصدیق شدہ خلاف ورزیاں درج کرتا ہے۔ ایک نمبر محوروں کو نہیں ملاتا اور مدد نقصان کا ازالہ نہیں کرتی۔ §8 متناسب LEQU اثر سے مقام طے کرتا ہے۔
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: ur__section_6_1_plain.md; unreviewed. -->
+
+جدول دونوں محوروں کے نو مقامات کے نمائشی نام ساتھ دکھاتا ہے۔ مقام §8 کے مطابق طے ہوتا ہے۔
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: ur__section_6_2_plain.md; unreviewed. -->
+
+صرف تعداد سے اثر نہیں ناپا جاتا۔ ایک پر گہرا اثر بہت سے لوگوں پر سطحی اثر سے اہم ہو سکتا ہے۔ تعداد، گہرائی، کمزوری، مدت، پائیداری، پھیلاؤ اور آئینی نوعیت کو ساتھ جانچیں۔
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ur__section_7_opening.md; unreviewed. -->
 

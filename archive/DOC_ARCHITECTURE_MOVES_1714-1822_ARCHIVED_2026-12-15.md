@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1821
+# Archived doc_architecture move history: moves 1714–1822
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -115,3 +115,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.470 checked: 2 cleanup items (a Trace whose only line named the file itself was removed from §3; a stale CF-16.420 §4.5 cite in the moved reserve text now names Subcore 16-B §8, done in the previous move). The migration candidates were carried out in the previous move. No rule changes.
 
 **One thousand eight hundred and twenty-first move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.475 checked: 2 cleanup items (the Read with link to the forum records file now names CF-16.465; the §2 Grounded in list now uses the standard nested form). No migration candidates: the minimum record fields already sit in Chapter Seventeen §4. No rule changes.
+
+**One thousand eight hundred and twenty-second move (Subcore 7-A §5 plain-terms statistical sampling mention; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, updated the *In plain terms* callout of [Subcore 7-A §5](../subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) to explicitly mention validating every result using a published statistical sampling method to hand-check ballots before certifying the outcome. No change of meaning.

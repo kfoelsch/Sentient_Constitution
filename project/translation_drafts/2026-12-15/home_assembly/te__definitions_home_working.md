@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed te candidate for opening and section 1. -->
+# మూడవ అధ్యాయం: ప్రాథమిక నిర్వచనాలు
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">సంకలనంలో స్థానం (అమలు చేయనిది): ఫైల్ నిర్మాణం, పఠన నియమాలు</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> ఈ ఫైల్ **చేతన జీవుల రాజ్యాంగంలో భాగం**. మిగిలిన ప్రధాన పాఠ్యంతో ఒకే పాఠ్యంగా చదివినప్పుడే ఇది **బద్ధం చేస్తుంది**. ఇందులో **మూడవ అధ్యాయం, భాగం అ** ఉన్నాయి — పాఠకులకు మార్గదర్శనం, స్వతంత్ర నిర్వచనాలు మరియు ఆధారిత సమూహాల నియమాలు, అక్షరక్రమ సూచికతో రాజ్యాంగ దిక్సూచి, ఉదాహరణలుగా రెండు పూర్తి నిర్వచనాలు.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">పాఠకుల మార్గదర్శనం (అమలు చేయనిది): పఠన క్రమం, సరళ భాషలో గమనిక</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> సరళ భాషలో: ఉన్నత స్థాయి విలువలు, దిశ కోసం **రెండవ అధ్యాయం**, నిర్వచనాల నిర్మాణం, సమగ్రత, ధృవీకరణ ప్రక్రియల కోసం **ఉపాధ్యాయాలు 3-A నుండి 3-C**, ప్రాథమిక హక్కుల కనీస పరిమితి కోసం **నాలుగవ అధ్యాయం** చదవండి. వివరణ, తనిఖీ, తీర్పు ప్రక్రియల్లో పదాల ఖచ్చితత్వం కోసం తిరిగి ఈ అధ్యాయానికి రండి. (**పద్నాలుగవ అధ్యాయం** *దుష్ప్రవర్తన*, **పదవ అధ్యాయం** *Standing* సహా ఇతర అధ్యాయాలు వాటి స్వంత పఠన మార్గాల్లో వర్తిస్తాయి. అవి నాలుగవ అధ్యాయంలోని హక్కుల పరిమితికి గానీ 3-A నుండి 3-C ఉపాధ్యాయాల్లోని నిర్వచన ప్రక్రియలకు గానీ ప్రత్యామ్నాయం కావు.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+**ప్రాథమిక నిర్వచనాలకు**, వాటిలో **అధికార స్థాయుల క్రమం మరియు అంతర్గత శ్రేణి**, **పాఠ్య సంకలనం** సహా, మూడవ అధ్యాయం రాజ్యాంగపరమైన అధికారిక స్థానం.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. ఉద్దేశం, పాత్ర, పరిధి
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*సరళంగా చెప్పాలంటే: ఈ అధ్యాయం నిఘంటువు. నిర్వచించిన ప్రతి పదానికి ఒక అధికారిక స్థానం ఉంది. తరువాతి అధ్యాయాలు ఆ పదాలను వర్తింపజేస్తాయి, వాటిని మౌనంగా తిరిగి నిర్వచించవు.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**ఉద్దేశం:** అధికార స్థాయుల క్రమం మరియు అంతర్గత శ్రేణి, పాఠ్య సంకలనం సహా ప్రతి ప్రాథమిక పదానికి అర్థం ఏమిటో, దాని ఏకైక అధికారిక స్థానం ఎక్కడో మూడవ అధ్యాయం చెబుతుంది (**విభాగం 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**పాత్ర:** ఈ అధ్యాయం నిర్వచన నిర్మాణంలోని పేర్ల పొర. ఇతర పొరలు ఉపయోగించే పదాలను ఇది కలిగి ఉంది:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- దీని ఉపాధ్యాయం ప్రక్రియలను అందిస్తుంది, వాటిని ఈ అధ్యాయం స్థిరమైనవిగా స్వీకరిస్తుంది:
+  - [ఉపాధ్యాయం 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) ప్రతి నిర్వచనం ఎలా నిర్మించబడుతుందో చెబుతుంది;
+  - [ఉపాధ్యాయం 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) వర్తించే నిర్వచనాన్ని నెరవేర్చకపోవడం అంటే ఏమిటో చెబుతుంది; మరియు
+  - [ఉపాధ్యాయం 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) అనుసరణను ఎవరు, ఎలా నిరూపించాలో చెబుతుంది.
+- ఉపాధ్యాయాలు 3-D నుండి 3-O వరకు ప్రతి నిర్వచనాన్ని పూర్తిగా కలిగి ఉన్నాయి. ప్రతి లక్ష్యం, అంశానికి ఒక ప్రధాన ఫైల్ (3-D నుండి 3-I), రాజ్యాంగ పనితీరు కొలతల కుటుంబానికి ఒక ప్రధాన ఫైల్ (3-J), ప్రతి శ్రేణికి ఒక ఫైల్ (3-K నుండి 3-O) ఉన్నాయి. అవి [దిక్సూచిలో](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) జాబితా చేయబడ్డాయి. ఈ అధ్యాయం వాటి అవలోకనాన్ని అందిస్తుంది.
+- తరువాతి అధ్యాయాలు, అమలు పాఠ్యాలు మూడవ అధ్యాయంలోని పదాలను **విభాగం 2** నియమం ప్రకారం వర్తింపజేస్తాయి.
+- [నాలుగవ అధ్యాయం](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) హక్కుల కనీస పరిమితిని కలిగి ఉంది. హక్కుల కోసం దాన్ని చదివి, వివరణ, తనిఖీ, తీర్పుల్లో పదాల ఖచ్చితత్వం కోసం ఇక్కడికి తిరిగి రండి.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+మరో అధ్యాయం మూడవ అధ్యాయంలోని నిర్వచనాన్ని ఉపయోగించినప్పుడు దాన్ని ఎలా నెరవేర్చాలో రెండు నియమాలు నిర్ణయిస్తాయి:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- స్వతంత్ర నిర్వచనాన్ని ఉపయోగించినప్పుడు దాని అస్తిత్వ, కొలత, మదింపు, అనుసరణ భాగాలన్నిటినీ పూర్తిగా నెరవేర్చాలి (**విభాగం 3**).
+- ఆధారిత సమూహంలోని సభ్యులను కలిపి నెరవేర్చాలి. మిగిలినవాటిని దాటవేయడానికి ఏ సభ్యుడినీ ఉపయోగించలేరు (**విభాగం 4**).
 
-**Chapter scope:** The chapter covers:
+**అధ్యాయ పరిధి:** ఇందులో ఉన్నవి:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- అధికారిక స్థానం, పునరావృతం చేయకూడదనే నియమం (**విభాగం 2**);
+- స్వతంత్ర నిర్వచనాల నియమాలు (**విభాగం 3**), ఆధారిత సమూహాల నియమాలు (**విభాగం 4**);
+- నిర్వచనాలు, రుజువు ఎలా పనిచేస్తాయో ప్రతి హామీకి ఒక పంక్తిలో వివరణ, పూర్తి నియమాలు అధ్యాయంలోని ఉపాధ్యాయ ఫైళ్లలో (**విభాగం 5**);
+- ప్రతి నిర్వచనం స్థానం తెలిపే అక్షరక్రమ సూచికతో దిక్సూచి, నిర్వచనాల పటం (**విభాగం 6**); మరియు
+- ప్రతి నిర్వచనం నిర్మాణానికి పూర్తి ఉదాహరణలుగా ఒక స్వతంత్ర నిర్వచనం, ఒక ఆధారిత సమూహం (**విభాగం 7**, అధ్యాయం చివర).
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

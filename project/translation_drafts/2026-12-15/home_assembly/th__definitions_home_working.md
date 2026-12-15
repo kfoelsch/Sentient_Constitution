@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed th candidate for opening and section 1. -->
+# บทที่สาม: คำนิยามพื้นฐาน
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">ตำแหน่งในประมวล (ไม่มีผลบังคับ): โครงสร้างไฟล์และกฎการอ่าน</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> ไฟล์นี้เป็น **ส่วนหนึ่งของรัฐธรรมนูญของสิ่งมีสำนึกรู้** และ **มีผลผูกพันเมื่ออ่านร่วมกับ** ส่วนแกนหลักที่เหลือเป็นข้อความเดียวเท่านั้น ไฟล์นี้มี **บทที่สาม ส่วน ก** ได้แก่ แนวทางสำหรับผู้อ่าน กฎสำหรับคำนิยามอิสระและกลุ่มที่ขึ้นต่อกัน เข็มทิศรัฐธรรมนูญพร้อมสารบัญตามตัวอักษร และคำนิยามฉบับเต็มสองรายการเป็นตัวอย่าง
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">แนวทางสำหรับผู้อ่าน (ไม่มีผลบังคับ): ลำดับการอ่านและคำอธิบายภาษาง่าย</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> อ่าน **บทที่สอง** เพื่อเข้าใจคุณค่าและทิศทางระดับภาพรวม อ่าน **บทข้อย่อย 3-A ถึง 3-C** เพื่อเข้าใจกลไกโครงสร้าง ความสมบูรณ์ และการตรวจสอบคำนิยาม และอ่าน **บทที่สี่** เพื่อเข้าใจฐานขั้นต่ำของสิทธิพื้นฐาน จากนั้นกลับมาที่บทนี้เพื่อใช้คำอย่างแม่นยำในการตีความ การตรวจประเมิน และการวินิจฉัย (บทอื่น รวมทั้ง **บทที่สิบสี่** *การประพฤติมิชอบ* และ **บทที่สิบ** *Standing* ใช้ตามเส้นทางการอ่านของตนเอง บทเหล่านั้นไม่ใช้แทนฐานสิทธิในบทที่สี่หรือกลไกคำนิยามในบทข้อย่อย 3-A ถึง 3-C)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+บทที่สามเป็นที่ตั้งตามรัฐธรรมนูญของ **คำนิยามพื้นฐาน** รวมทั้ง **ลำดับชั้นอำนาจและลำดับภายใน** และ **ประมวลข้อความ**
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. วัตถุประสงค์ บทบาท และขอบเขต
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*กล่าวอย่างง่าย: บทนี้คือพจนานุกรม คำที่นิยามแต่ละคำมีที่ตั้งทางการเพียงแห่งเดียว บทต่อมาใช้คำเหล่านั้นโดยไม่เปลี่ยนนิยามอย่างเงียบ ๆ*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**วัตถุประสงค์:** บทที่สามตอบว่าคำพื้นฐานแต่ละคำหมายถึงอะไร รวมทั้งลำดับชั้นอำนาจและลำดับภายใน และประมวลข้อความ ตลอดจนที่ตั้งทางการแห่งเดียวของแต่ละคำ (**ส่วน 2**)
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**บทบาท:** บทนี้เป็นชั้นการตั้งชื่อในโครงสร้างคำนิยาม และเก็บคำที่ชั้นอื่นนำไปใช้:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- บทข้อย่อยของบทนี้ให้กลไกที่บทนี้ถือว่าคงที่:
+  - [บทข้อย่อย 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) อธิบายโครงสร้างของคำนิยามแต่ละรายการ;
+  - [บทข้อย่อย 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) อธิบายความหมายของการไม่ปฏิบัติตามคำนิยามที่ใช้บังคับ และ
+  - [บทข้อย่อย 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) อธิบายว่าใครต้องพิสูจน์การปฏิบัติตามและพิสูจน์อย่างไร
+- บทข้อย่อย 3-D ถึง 3-O เก็บคำนิยามแต่ละรายการไว้ครบถ้วน มีไฟล์หลักหนึ่งไฟล์ต่อจุดมุ่งหมายและองค์ประกอบ (3-D ถึง 3-I) ไฟล์หลักสำหรับกลุ่มการวัดผลการดำเนินงานตามรัฐธรรมนูญ (3-J) และไฟล์หนึ่งต่อแต่ละแถบ (3-K ถึง 3-O) ตามรายการใน [เข็มทิศ](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) บทนี้ให้ภาพรวม
+- บทต่อมาและข้อความการนำไปใช้ใช้คำของบทที่สามตามกฎใน **ส่วน 2**
+- [บทที่สี่](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) มีฐานขั้นต่ำของสิทธิ อ่านเพื่อสิทธิเหล่านั้น แล้วกลับมาที่นี่เพื่อความแม่นยำของคำในการตีความ การตรวจประเมิน และการวินิจฉัย
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+กฎสองข้อกำกับว่าบทอื่นต้องปฏิบัติตามคำนิยามของบทที่สามอย่างไรเมื่อเรียกใช้:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- เมื่อเรียกใช้คำนิยามอิสระ ต้องปฏิบัติให้ครบทั้งส่วนภววิทยา การวัด การประเมิน และการปฏิบัติตาม (**ส่วน 3**)
+- ต้องปฏิบัติตามสมาชิกของกลุ่มที่ขึ้นต่อกันร่วมกัน และใช้สมาชิกใดเพื่อข้ามส่วนที่เหลือไม่ได้ (**ส่วน 4**)
 
-**Chapter scope:** The chapter covers:
+**ขอบเขตของบท:** บทนี้ครอบคลุม:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- กฎที่ตั้งทางการและการไม่ทำซ้ำ (**ส่วน 2**)
+- กฎสำหรับคำนิยามอิสระ (**ส่วน 3**) และกลุ่มที่ขึ้นต่อกัน (**ส่วน 4**)
+- วิธีที่คำนิยามและการพิสูจน์ทำงาน โดยมีหนึ่งบรรทัดต่อหลักประกัน พร้อมกฎเต็มในไฟล์บทข้อย่อยของบทนี้ (**ส่วน 5**)
+- เข็มทิศและแผนที่คำนิยามพร้อมสารบัญตามตัวอักษรที่ระบุตำแหน่งคำนิยามแต่ละรายการ (**ส่วน 6**) และ
+- คำนิยามฉบับเต็มสองรายการ ได้แก่ คำนิยามอิสระหนึ่งรายการและกลุ่มที่ขึ้นต่อกันหนึ่งกลุ่ม เพื่อเป็นตัวอย่างโครงสร้างทั้งหมดของคำนิยาม (**ส่วน 7** ท้ายบท)
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

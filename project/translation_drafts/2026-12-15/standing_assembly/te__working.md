@@ -179,7 +179,33 @@ LEQU ఉపయోగించిన ప్రతిసారీ ఈ పరిమ
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: te__section_6_plain.md; unreviewed. -->
+
+ఈ విభాగం రెండు వేరు అక్షాల్లో తొమ్మిది చొప్పున స్థానాలకు పేర్లు ఇచ్చి ప్రభావ కొలతను వివరిస్తుంది. సహకార అక్షం ధృవీకరించిన లాభాన్ని, ఉల్లంఘన అక్షం ధృవీకరించిన ఉల్లంఘనలను నమోదు చేస్తాయి. ఒకే సంఖ్య అక్షాలను కలపదు, సహాయంతో హానిని భర్తీ చేయదు. §8 నిష్పత్తి LEQU ప్రభావంతో స్థానాన్ని నిర్ణయిస్తుంది.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: te__section_6_1_plain.md; unreviewed. -->
+
+పట్టిక రెండు అక్షాల తొమ్మిది స్థానాల ప్రదర్శన పేర్లను పక్కపక్కన చూపుతుంది. స్థానం §8 ప్రకారం నిర్ణయిస్తారు.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: te__section_6_2_plain.md; unreviewed. -->
+
+సంఖ్యతో మాత్రమే ప్రభావాన్ని కొలవరు. ఒకరిపై లోతైన ప్రభావం అనేకరిపై పైపై ప్రభావం కంటే ముఖ్యమవచ్చు. సంఖ్య, లోతు, బలహీనత, వ్యవధి, నిలకడ, వ్యాప్తి, రాజ్యాంగ స్వభావం కలిపి అంచనా వేయండి.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/te__section_7_opening.md; unreviewed. -->
 

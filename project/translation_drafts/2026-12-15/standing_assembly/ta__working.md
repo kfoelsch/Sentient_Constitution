@@ -179,7 +179,33 @@ LEQU பயன்படுத்தும் போதெல்லாம் இ�
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: ta__section_6_plain.md; unreviewed. -->
+
+இந்தப் பிரிவு இரண்டு தனி அச்சுகளில் தலா ஒன்பது இடங்களைப் பெயரிட்டு தாக்க அளவை விளக்குகிறது. பங்களிப்பு அச்சு சரிபார்க்கப்பட்ட நன்மையையும் மீறல் அச்சு சரிபார்க்கப்பட்ட மீறல்களையும் பதிவு செய்கின்றன. ஒரே எண் அச்சுகளை இணைக்காது, உதவி தீங்கை ஈடுசெய்யாது. §8 விகிதாசார LEQU தாக்கத்தால் இடத்தை வழங்குகிறது.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: ta__section_6_1_plain.md; unreviewed. -->
+
+அட்டவணை இரு அச்சுகளின் ஒன்பது இடப் பெயர்களையும் அருகருகே காட்டுகிறது. இடம் §8 படி தீர்மானிக்கப்படுகிறது.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: ta__section_6_2_plain.md; unreviewed. -->
+
+எண்ணிக்கை மட்டும் தாக்கத்தை அளவிடாது. ஒருவரின் ஆழமான தாக்கம் பலரின் மேலோட்டமான தாக்கத்தை விட முக்கியமாகலாம். எண்ணிக்கை, ஆழம், பாதிப்புக்குள்ளாகும் தன்மை, காலம், நீடிப்பு, பரப்பு, அரசியலமைப்புத் தன்மை ஆகியவற்றை ஒன்றாக மதிப்பிடுங்கள்.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ta__section_7_opening.md; unreviewed. -->
 

@@ -97,8 +97,9 @@ def other(locale):
         label(section)
         parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
         gap(section)
-    for section in ("6",):
+    for section, name in (("6", "section_6_plain"), ("6.1", "section_6_1_plain"), ("6.2", "section_6_2_plain")):
         label(section)
+        parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
         gap(section)
     add("section_7_opening", read("section_7_opening"))
     add("sections_7_1_7_3_limits", read("sections_7_1_7_3_limits"))

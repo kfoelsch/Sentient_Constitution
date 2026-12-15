@@ -179,7 +179,33 @@ Les tableaux des domaines figurent dans 10-C §4.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: fr__section_6_plain.md; unreviewed. -->
+
+Cette section nomme neuf positions sur chacun de deux axes séparés et explique la mesure de l’impact. L’axe contribution consigne les bénéfices vérifiés et l’axe violation les violations vérifiées. Un numéro commun ne fusionne pas les axes et ne compense pas le préjudice par l’aide. §8 attribue les positions selon l’impact LEQU proportionnel.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: fr__section_6_1_plain.md; unreviewed. -->
+
+Le tableau présente côte à côte les noms des neuf positions des deux axes. L’attribution relève du §8.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: fr__section_6_2_plain.md; unreviewed. -->
+
+Le nombre seul ne mesure pas l’impact. Un effet profond sur une personne peut dépasser un effet superficiel sur plusieurs. Évaluez ensemble nombre, profondeur, vulnérabilité, durée, durabilité, portée et caractère constitutionnel.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/fr__section_7_opening.md; unreviewed. -->
 

@@ -262,5 +262,15 @@ meaning. All candidates remain unreviewed and unpublished.
 Source comparisons are unchanged. Drafts are unreviewed and unpublished, and
 structural checks do not establish semantic fidelity.
 
+## Slot grammar and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Thai and Telugu opening and §1 candidates, bringing coverage to 14 locales. | Five locales lack full opening and §1 candidates. Mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §6, §6.1 and §6.2 introductions for the 13 non-Group-B locales. | Slot labels, scaling table, detailed shared method, risk and Trace remain open, as do earlier gaps. |
+
+These candidates remain unreviewed and unpublished. Historical changed-line
+estimates remain unchanged.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

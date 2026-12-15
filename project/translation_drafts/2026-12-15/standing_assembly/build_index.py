@@ -103,6 +103,9 @@ def build():
     for locale in LOCALES:
         for section, group_b, other, gap in ROWS:
             names = group_b if locale in GROUP_B else other
+            if locale in SECTION4_LOCALES and section in ("6", "6.1", "6.2"):
+                names = [f"assembly:section_{section.replace('.', '_')}_plain"]
+                gap = "Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open."
             if locale in SECTION4_LOCALES and section in ("5.1", "5.2"):
                 names = [f"assembly:section_{section.replace('.', '_')}_catalog"]
                 gap = "Catalog routing prose only. Check links, domain names, and full source wording."

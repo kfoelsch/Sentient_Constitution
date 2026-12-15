@@ -179,7 +179,33 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: ar__section_6_plain.md; unreviewed. -->
+
+يمنح هذا القسم أسماء موحدة لتسع خانات على كل من محورين منفصلين ويشرح قياس الأثر. يسجل محور المساهمة المنفعة المثبتة ويسجل محور المخالفة المخالفات المثبتة. اشتراك الرقم لا يدمج المحورين ولا يعوض الضرر بالمنفعة. يحدد مقياس §8 الموحد الخانة بحسب أثر LEQU النسبي.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: ar__section_6_1_plain.md; unreviewed. -->
+
+يعرض الجدول أسماء الخانات التسع على المحورين للمقارنة في العرض فقط. يحدد §8 الخانة.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: ar__section_6_2_plain.md; unreviewed. -->
+
+لا يقاس الأثر بعدد الكائنات وحده. قد يكون أثر عميق على واحد أهم من أثر سطحي على كثيرين. تقيم الأعداد والعمق والهشاشة والمدة والديمومة والامتداد والطابع الدستوري معاً.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ar__section_7_opening.md; unreviewed. -->
 

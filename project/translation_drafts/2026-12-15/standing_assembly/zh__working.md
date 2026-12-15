@@ -179,7 +179,33 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: zh__section_6_plain.md; unreviewed. -->
+
+本节为两个独立轴各九个位置统一命名并解释影响测量。贡献轴记录已核实利益，违规轴记录已核实违规。相同编号不合并两轴，也不以帮助抵消损害。§8按比例LEQU影响分配位置。
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: zh__section_6_1_plain.md; unreviewed. -->
+
+表格并列显示两轴九个位置的名称。位置分配依§8进行。
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: zh__section_6_2_plain.md; unreviewed. -->
+
+影响不能仅按人数衡量。对一人的深刻影响可能比对多人的浅层影响更重要。应综合评估数量、深度、脆弱性、持续时间、耐久性、范围和宪法性质。
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/zh__section_7_opening.md; unreviewed. -->
 

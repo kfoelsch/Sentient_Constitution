@@ -179,7 +179,33 @@ Tablolar 10-C §4’tedir.
 
 ### [6. Slot Grammar and Shared Scaling](../../../../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (English source heading)
 
-> **Gap / review needed (§6):** Slot grammar introduction; verify Trace and headings.
+<!-- Draft: tr__section_6_plain.md; unreviewed. -->
+
+Bu bölüm iki ayrı eksende dokuzar konuma tutarlı adlar verir ve etkinin nasıl ölçüldüğünü açıklar. Katkı ekseni doğrulanmış faydayı, ihlal ekseni doğrulanmış ihlalleri kaydeder. Aynı numara eksenleri birleştirmez ve yardımla zararı dengelemez. §8 orantılı LEQU etkisine göre konum atar.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.1 Table 1 — Slot Display Labels](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels) (English source heading)
+
+<!-- Draft: tr__section_6_1_plain.md; unreviewed. -->
+
+Tablo iki eksenin dokuz konumunun gösterim adlarını yan yana verir. Atama §8 uyarınca yapılır.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+
+### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
+
+<!-- Draft: tr__section_6_2_plain.md; unreviewed. -->
+
+Etki yalnızca kişi sayısıyla ölçülmez. Bir kişi üzerindeki derin etki, çok kişi üzerindeki yüzeysel etkiden önemli olabilir. Sayı, derinlik, kırılganlık, süre, kalıcılık, erişim ve anayasal niteliği birlikte değerlendirin.
+
+[§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
+
+> **Gap / review needed (§6.2):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/tr__section_7_opening.md; unreviewed. -->
 
