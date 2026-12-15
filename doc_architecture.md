@@ -1756,4 +1756,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand eight hundred and sixteenth move (Subcore 3-A and 3-C citation and wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Corrected the short labels on Subcore 3-N citations in Subcores 3-A and 3-C. Split the measure and proxy divergence requirements in Subcore 3-A into separate items. No duties or their scope changed.
 
+**One thousand eight hundred and seventeenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.465 checked: 1 cleanup item (a bare Chapter Sixteen mention in §4 is now a named link to Chapter Sixteen §4). The migration candidates were carried out in the previous move. No rule changes.
+
 **Next file:** [README.md](README.md)
