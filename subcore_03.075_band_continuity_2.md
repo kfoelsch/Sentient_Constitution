@@ -457,14 +457,17 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - **Rule:** the System Data Types Record states:
       - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
       - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-A §11.3](subcore_04.070_data_types.md#113-collection-notice-and-deletion) (*Collection notice and deletion*) gives affected sentients;
+                    - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
+                    - classification rationale for ambiguous or multi-type data.
+                  - **Access and lifecycle controls:**
       - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
-      - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**;
-      - classification rationale for ambiguous or multi-type data;
       - separation and cross-domain-linkage controls relied on;
-      - retention and lifecycle posture;
+                    - retention and lifecycle posture; and
+                  - **Attribution and review:**
       - attribution capability sufficient to support [Attributable Action](subcore_03.070_band_accountability.md#attributable-action) and [Attribution Integrity](subcore_03.070_band_accountability.md#attribution-integrity);
-      - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes);
-      - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
+                    - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes); and
+                  - **Disclosure and certified coverage:**
+                    - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
       - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) covers certified scope:
         - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) fields relied on;
         - boundary findings; and

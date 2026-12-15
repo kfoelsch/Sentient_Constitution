@@ -1651,9 +1651,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1706:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1706_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1706_ARCHIVED_2026-12-14.md) (base commit `445e3edd5`). Entries retain their original wording.
-
-**One thousand seven hundred and seventh move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.255 checked: 3 cleanup items. The standard-measures line cited a stale "Chapter Fourteen §7.1 Separation of duties"; it now points to [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties), as Subcore 10-D §9 does. The Chapter Six §3 cite carries its real title (*Four-Seat Constitutional Requirement*), and the Subcore 10-B §7 cite gains its link. Checked against Subcore 10-D §9: the core already holds the floor-not-cap, forward-only and seat rules, so there are no migration candidates. No rule changes.
+**Historical moves 1527–1707:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1707_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1707_ARCHIVED_2026-12-14.md) (base commit `7b8b17f76`). Entries retain their original wording.
 
 **One thousand seven hundred and eighth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-4.260 checked: 1 cleanup item (a missing blank line that ran the closing read-with sentence into the role-map list). No migration candidates. No rule changes.
 
@@ -1751,5 +1749,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and fifty-fifth move (Subcore 3-L2 consistency check; measurement-list grouping; custodian asked to continue; 2026-12-14; committed).** Grouped Avoidable Burden’s secondary measures and Burden-Reduction Duty’s read-with and secondary-measure references into decision constraints, capacity measures, outcome integrity, and review roles. All links remain present. No duty, authority, threshold, clock, or scope changed. The focused list review had 33 long lists and 0 inline lists remaining in 3-L2.
 
-**One thousand seven hundred and fifty-sixth move (Subcore 3-L2 consistency check; assessment layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Separated Shared-System Capacity outcome measures from the Subcore 3-C traceability requirement while retaining all four measures and the trace link. No duty, authority, threshold, clock, or scope changed. The focused list review has 32 long lists and 0 inline lists remaining in 3-L2.
+**One thousand seven hundred and fifty-sixth move (Subcore 3-L2 consistency check; assessment layout cleanup; custodian asked to continue; 2026-12-14; committed).** Separated Shared-System Capacity outcome measures from the Subcore 3-C traceability requirement while retaining all four measures and the trace link. No duty, authority, threshold, clock, or scope changed. The focused list review had 32 long lists and 0 inline lists remaining in 3-L2.
+
+**One thousand seven hundred and fifty-seventh move (Subcore 3-L2 consistency check; record-field grouping; custodian asked to continue; 2026-12-14; uncommitted).** Grouped the System Data Types Record’s required fields under scope and classification, access and lifecycle controls, attribution and review, and disclosure and certified coverage. All fields, subfields, and references remain. No duty, authority, threshold, clock, or scope changed. The focused scan still flags 32 long lists and 0 inline lists; this grouped record-field list remains flagged for review.
 **Next file:** [README.md](README.md)
