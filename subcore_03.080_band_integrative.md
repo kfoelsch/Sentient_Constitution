@@ -140,7 +140,10 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers); [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+- Downstream:
+  - Principles:
+    - [Preamble §3.2 governance-layer discipline](core_00.000_preamble.md#32-governance-layers)
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Owner floor:
   - [Chapter Twenty: Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000); and
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
@@ -279,7 +282,10 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7); [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
 - Owner floor:
   - [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) (20.000 §3);
   - [Chapter Twenty §3.1 Mechanism Families, Auditability, and Pluralism](core_20.000_governance.md#31-mechanism-families-auditability-and-pluralism) (20.000 §3.1);
@@ -477,7 +483,10 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1); [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
+    - [Article XXXII-B](core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
   - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
@@ -595,7 +604,10 @@ A constitution with many parts can be played off against itself: one rule cited 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*); [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
+- Downstream:
+  - Principles:
+    - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5) (*the minimum contents of the Constitutional Collision Record*)
+    - [Article XXX-B](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) (*Rights-Collision Procedure and Restorative Alignment*).
 - Read with:
   - what the Collision Record documents:
     - [Constitutional Collision](subcore_03.080_band_integrative.md#constitutional-collision);
@@ -666,7 +678,10 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2); [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2)
+    - [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
 - Read with:
   - the protections derived information may reach:
     - [Privacy (Informational)](subcore_03.075_band_continuity_4.md#privacy-informational);
@@ -724,7 +739,11 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3); [Chapter Two §14.4.1 Integrated Reading](core_02.030_constitutional_interpretation.md#1441-integrated-reading) (2.030 §14.4.1); [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3).
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3)
+    - [Chapter Two §14.4.1 Integrated Reading](core_02.030_constitutional_interpretation.md#1441-integrated-reading) (2.030 §14.4.1)
+    - [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3).
 - Read with:
   - [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy)
   - [Proportionality](subcore_03.070_band_accountability.md#proportionality)
@@ -769,7 +788,11 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3); [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3); [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution) (2.030 §14.3)
+    - [Chapter Two §14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (2.030 §14.4.3)
+    - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4).
 - Read with: [Abstract Strictness](subcore_03.080_band_integrative.md#abstract-strictness), [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy), and [Chapter Twenty-Three §5.2 Stricter External Protections](core_23.000_expansion_supremacy.md#52-stricter-external-protections) (23.000 §5.2).
 
 </details>
@@ -1329,7 +1352,10 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [14. Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation); [20. Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (Authority Stack vs Internal Hierarchy read-with Chapter Two).
+- Downstream:
+  - Principles:
+    - [14. Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)
+    - [20. Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (Authority Stack vs Internal Hierarchy read-with Chapter Two).
 - Downstream:
   - [Chapter Two — §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (2.030 §14) (integrated reading and last-resort hierarchy);
   - [Chapter Two §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*single conflict procedure, including incorporation layer*);
@@ -1462,7 +1488,10 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: [Chapter Two §2.1 Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (2.000 §2.1); [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12).
+- Upstream:
+  - Principles:
+    - [Chapter Two §2.1 Non-Negotiable Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (2.000 §2.1)
+    - [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12).
 - Read with:
   - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
   - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint),

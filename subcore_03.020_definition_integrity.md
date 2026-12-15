@@ -77,7 +77,10 @@ Systems rarely say they are ignoring a rule. More often they keep the words and 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Upstream:
+  - Principles:
+    - [Subcore 3-A, §3 — Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3)
+    - [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Downstream:
   - [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
@@ -134,7 +137,11 @@ This section does not define evaluation standards, evidence sufficiency, or burd
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Weakening Defeats a Definition](subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Upstream:
+  - Principles:
+    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](#3-definition-integrity-and-anti-evasion-constraints)
+    - [Subcore 3-A, §4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4)
+    - [Subcore 3-A, §4.2 Weakening Defeats a Definition](subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Downstream:
   - within this Subcore:
     - the type catalogs in [§4.1](#41-common-evasion-patterns) through [§4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);

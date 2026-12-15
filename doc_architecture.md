@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1781:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1781_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1781_ARCHIVED_2026-12-14.md) (base commit `de0721e3b`). Entries retain their original wording.
+**Historical moves 1527–1782:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1782_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1782_ARCHIVED_2026-12-14.md) (base commit `99cbc2c19`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and eighty-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.435 checked: 1 cleanup item (a Read with line that named the file itself was removed). The migration candidate was carried out in the previous move. No rule changes.
 
 **One thousand seven hundred and eighty-third move (Subcore 3-L4 definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the remaining likeness, stewardship, and trust-degradation entries. Preserved the original scope distinctions, conditions, exclusions, and source links. No duty, authority, threshold, clock, or scope changed.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and twenty-eighth move (Subcore 7-A §5 numbered subsections 5.1–5.4; layout only; custodian decision; 2026-12-14; committed).** At the custodian's request, broke [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) into four numbered subsections: §5.1 (*Before and During the Vote*), §5.2 (*Counting and Results*), §5.3 (*Checking the Result*), and §5.4 (*Emergencies*), and refreshed AI corpus indexes. Layout only; no change of meaning.
 
 **One thousand eight hundred and twenty-ninth move (Subcore 3 accountability failure lists, custodian asked to continue, 2026-12-14, uncommitted).** Split nine packed failure statements in 3-K1, 3-K2, and 3-K3 into separate alternatives. Separated the two primary failure conditions in 3-L3 as well. The existing failure conditions remain unchanged.
+
+**One thousand eight hundred and thirtieth move (Subcore 3 trace list layout, custodian asked to continue, 2026-12-14, uncommitted).** Separated references in packed principle traces and the examples of Commercial Compliance in 3-O1. Retained the source labels, references, and order. Refreshed the Chapter Three worked example and removed the resolved reference-density baseline entry. No duties or scope changed.
 
 **Next file:** [README.md](README.md)

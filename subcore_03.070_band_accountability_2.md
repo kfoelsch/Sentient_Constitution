@@ -1033,7 +1033,11 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6) (*the common-form counterweight*); [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (non-concentration / subsidiarity read-with); [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (centralization justification).
+- Downstream:
+  - Principles:
+    - [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6) (*the common-form counterweight*)
+    - [Chapter Two §9.1 Productive Capacity (Instrumental Good)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (non-concentration / subsidiarity read-with)
+    - [12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality) (centralization justification).
 - Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Governance](subcore_03.070_band_accountability_2.md#governance),
@@ -1086,7 +1090,11 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces); [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6); [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity).
+- Downstream:
+  - Principles:
+    - [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) (2.050 §17.5) (stable, inspectable interfaces)
+    - [Chapter Two §17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) (2.050 §17.6)
+    - [Article XXIV: Interoperability, Portability, and Exit Integrity](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity).
 - Read with:
   - [Decentralization](subcore_03.070_band_accountability_2.md#decentralization),
   - [Necessity](subcore_03.070_band_accountability.md#necessity),
