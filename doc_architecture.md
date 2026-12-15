@@ -1651,11 +1651,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1717:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1717_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1717_ARCHIVED_2026-12-14.md) (base commit `4b3d165c8`). Entries retain their original wording.
+**Historical moves 1527–1718:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1718_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1718_ARCHIVED_2026-12-14.md) (base commit `9c5d05418`). Entries retain their original wording.
 
 **Historical moves 1714–1714:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1714_ARCHIVED_2026-12-15.md) (base commit `ba4cff0`). Entries retain their original wording.
-
-**One thousand seven hundred and eighteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-8.210 checked: 6 cleanup items. The file-level Read with list drops five self-references and gains Subcore 6-A §3. The composition cites in §3.2 now point straight to [Subcore 6-A §3 Composition of Delegated Binding Bodies](subcore_06.010_constitutional_lanes.md#3-composition-of-delegated-binding-bodies) and its §3.2, where the rules have lived since move 1675, instead of to CJS-24.110 §1 and §1.1, which now only point there. No rule changes.
 
 **One thousand seven hundred and nineteenth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-12.210 checked: 4 cleanup items (three extra blank lines before headings; a repeat of the Upstream CJS-0.105 §1 entry dropped from Read with). The consequence and dissolution procedure in §1 to §4 is a migration candidate together with CI-19.205 and goes to the custodian as a decision. No rule changes.
 
@@ -1752,6 +1750,8 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and sixty-sixth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 6-A §3.5 (*Bounds Every Adopter Keeps*) holds, moved verbatim, the Class C floor for every forum chamber and its one-year ordinary maximum for a rotating spell (from CF-16.405 §8), and the Class A one-year expected maximum with its external-assurance condition (from CI-8.210 §3.3). The Class B and Class C guidance stays in CI-8.210 §3.3, which §3.5 names. CF-16.405 §8 and CI-8.210 §3.3 keep pointers. Time-reference baseline refreshed. No rule changes in substance.
 
-**One thousand seven hundred and sixty-seventh move (Subcore 3-L3 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Corrected three Chapter Twenty labels from 27.000 to 20.000 and one Chapter Twenty-Two label from 29.000 to 22.000, matching the chapter numbering register. Links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
+**One thousand seven hundred and sixty-seventh move (Subcore 3-L3 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; committed).** Corrected three Chapter Twenty labels from 27.000 to 20.000 and one Chapter Twenty-Two label from 29.000 to 22.000, matching the chapter numbering register. Links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and sixty-eighth move (Subcore 3-L4 consistency check; chapter label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Corrected the two Chapter Twenty §5 labels from 27.000 to 20.000 in the Stewardship trace, matching the chapter numbering register. The links and section references remain unchanged. No duty, authority, threshold, clock, or scope changed.
 
 **Next file:** [README.md](README.md)
