@@ -1756,4 +1756,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand eight hundred and nineteenth move (Subcore 3 apex dependency lists, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked dependencies on separate lines in the Accountability, Continuity, Oversight, Participation, and Timeliness head definitions. Kept their existing groups and references. No duties or scope changed.
 
+**One thousand eight hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.470 checked: 2 cleanup items (a Trace whose only line named the file itself was removed from §3; a stale CF-16.420 §4.5 cite in the moved reserve text now names Subcore 16-B §8, done in the previous move). The migration candidates were carried out in the previous move. No rule changes.
+
 **Next file:** [README.md](README.md)

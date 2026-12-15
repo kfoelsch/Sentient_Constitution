@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T04:21:58+00:00",
+  "generated_at": "2026-12-15T04:24:02+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4043,19 +4043,19 @@
       ]
     },
     "corpus_forum/cf_16.470_staffing_reserve_capacity_structural_records.md": {
-      "total_lines": 343,
+      "total_lines": 337,
       "sections": [
-        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":343,"anchor":null},
+        {"header":"CF-16.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":337,"anchor":null},
         {"header":"CF-16.470 §1 Purpose, Role, and Scope","level":2,"line_start":58,"line_end":82,"anchor":null},
         {"header":"CF-16.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":83,"line_end":96,"anchor":null},
-        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":97,"line_end":204,"anchor":null},
-        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":144,"line_end":204,"anchor":null},
-        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":205,"line_end":210,"anchor":null},
-        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":211,"line_end":216,"anchor":null},
-        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":217,"line_end":245,"anchor":null},
-        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":246,"line_end":273,"anchor":null},
-        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":274,"line_end":309,"anchor":null},
-        {"header":"Relationship to Existing Files","level":2,"line_start":310,"line_end":343,"anchor":null}
+        {"header":"CF-16.470 §3 Composition and Competence Requirements","level":2,"line_start":97,"line_end":198,"anchor":null},
+        {"header":"CF-16.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":138,"line_end":198,"anchor":null},
+        {"header":"CF-16.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":199,"line_end":204,"anchor":null},
+        {"header":"CF-16.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":205,"line_end":210,"anchor":null},
+        {"header":"CF-16.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":211,"line_end":239,"anchor":null},
+        {"header":"CF-16.470 §7 Structural Review and Revision Cadence","level":2,"line_start":240,"line_end":267,"anchor":null},
+        {"header":"CF-16.470 §8 Required Structural Records and Artifacts","level":2,"line_start":268,"line_end":303,"anchor":null},
+        {"header":"Relationship to Existing Files","level":2,"line_start":304,"line_end":337,"anchor":null}
       ]
     },
     "corpus_forum/cf_16.475_sentience_status_record.md": {
