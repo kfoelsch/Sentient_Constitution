@@ -230,7 +230,10 @@ How each vote is run:
 - **Checking the result:**
   - **Audit after every vote:** before a result is certified, the office compares a random sample of ballots with the count, by a published risk-limiting method, and widens the sample until the method's confidence is met. The sample, the method, and the findings are published.
   - **Count data anyone can verify:** the office publishes the ballot and tally data the count rests on, in a form that lets anyone redo it without revealing any sentient's vote, as Chapter Twenty §6.2 *Records, Gates, and Method Neutrality*, under *Verifiable outcomes* requires.
-  - **Machines:** any software or device used to record or count votes is published for inspection, leaves a paper or other durable trail that any sentient can inspect, and is tested by an outside reviewer before each use.
+  - **Machines:** any software or device used to record or count votes must meet strict hardware and verification safeguards:
+    - **Open, durable, and independently tested:** its design and code are published for inspection, it leaves a paper or other durable trail that any sentient can inspect, and an outside reviewer tests it before each use;
+    - **Non-networked and verified before and after every vote:** voting and counting machines must be non-networked (air-gapped, with no wireless or external network hardware) and run verified software installations whose cryptographic hashes are verified before polls open and re-verified after polls close; and
+    - **Long-term ROM-only architecture:** adopters must move toward read-only (ROM-only) ballot-marking and counting hardware carrying only enough volatile memory (RAM) to hold a single ballot until it is printed, with no persistent writable storage.
 - **Emergencies:** where an emergency under [Chapter Eighteen §8 Emergencies](core_18.000_assemblies.md#8-emergencies) may make a fair election impossible in an area, the office, not the executive, certifies whether it is, publishes its reasons, and sets the new date within the limits of that section.
 
 <a id="6-selection-funding-register"></a>

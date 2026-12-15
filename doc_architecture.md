@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1776:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1776_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1776_ARCHIVED_2026-12-14.md) (base commit `c69aa5f76`). Entries retain their original wording.
+**Historical moves 1527–1777:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1777_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1777_ARCHIVED_2026-12-14.md) (base commit `9573e08d1`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and seventy-seventh move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 16-B §8 (*Review-Body Assignment and the Constitutional Review Panel*) holds, moved verbatim from CF-16.420 §4.5, the review-body assignment list, the Constitutional Review Panel staffing and status, its relationship to other forums, its limited portfolio, and the rule that finality or labeling cannot avoid the assigned reviewer. A short lead-in names CF-16.420 §4.5 for outcomes and records, which stay in the corpus; "required by this section" now names CF-16.420 §3. CF-16.420 §4.5 keeps a pointer, and Article XXXI-B now cites Subcore 16-B §8. No rule changes in substance.
 
 **One thousand seven hundred and seventy-eighth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to Leisure and Rest, Creative Work Attribution, Training-Data Use, and Anti-Displacement Floor. The rest gloss now reflects the right of every sentient under Article III-E. Existing scope limits and assessment requirements remain. No duty, authority, threshold, clock, or scope changed.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and twenty-second move (Subcore 7-A §5 plain-terms statistical sampling mention; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, updated the *In plain terms* callout of [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) to explicitly mention validating every result using a published statistical sampling method to hand-check ballots before certifying the outcome. No change of meaning.
 
 **One thousand eight hundred and twenty-third move (Subcore 3-N measurement list wording, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked secondary measures in 16 entries on separate lines. The measures, their order, and the accompanying assessment rules remain unchanged.
+
+**One thousand eight hundred and twenty-fourth move (Subcore 7-A §5 voting machine air-gap, pre/post verification, and ROM-only target; custodian decision; 2026-12-14; committed).** At the custodian's direction, strengthened **Machines** in [Subcore 7-A §5](subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) to require that voting and counting machines be non-networked (air-gapped, no wireless or external network hardware), run verified software installations re-verified both before polls open and after polls close, and move long-term toward read-only (ROM-only) hardware with only enough volatile RAM to hold a single ballot until printed and no persistent writable storage.
 
 **Next file:** [README.md](README.md)
