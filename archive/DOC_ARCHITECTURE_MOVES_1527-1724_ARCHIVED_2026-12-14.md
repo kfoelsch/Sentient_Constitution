@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1723
+# Archived doc_architecture move history: moves 1527–1724
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -450,3 +450,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-16.205 and CI-16.210 checked: 1 cleanup item, swept across the corpora. In 24 corpus files the "Core home" line ran straight into the next paragraph; a blank line now separates them. No migration candidates; CI-16.210's limits already moved to Subcore 16-A §8 on 2026-11-20. No rule changes.
 
 **One thousand seven hundred and twenty-third move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-19.210 checked: 2 cleanup items (the file-level Read with list flattened from malformed part groupings into one list with the two topic-routing lines beside it; §7 now names Subcore 13-A §4 as the home of the full remedy-parity funding rules). The §7 parity rules already sit in Chapter Twelve §3.4, Chapter Thirteen §5.2 and Subcore 13-A §4, so nothing moves. No rule changes.
+
+**One thousand seven hundred and twenty-fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-20.205 checked: 20 cleanup items (six missing spaces after section tags; the file-level Upstream and Read with lists repaired, with Chapter Eleven named; the Quick orientation lines for §2 and §4 no longer repeat the Subcore 20-E link; the stale "Chapter Ten §7 Record custody and opening authority" now cites Subcore 10-B §7; nine blank lines before lists). The §6 seat catalog, the §7 issuer-of-last-resort and joint-practice rules, and the §9 private Primary Role registers are migration candidates and go to the custodian as decisions. No rule changes.

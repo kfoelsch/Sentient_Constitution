@@ -158,20 +158,19 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 <br>
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept covering substantive adequacy of compensation for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether that activity is:
-    - waged;
-    - contracted;
-    - platformed;
-    - cooperative; or
-    - comparable in function.
-
-    Compensation must:
-    - reach substantive adequacy for participation and wellbeing;
-    - track [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) across comparable activity; and
-    - not operate as a coercion or dependency-pressure vector; and
-    - be paid in exchangeable form — not in scrip, company or platform credit, or other closed currency — as stated in **Article III-C** (*Labor and Economic Floor*).
-
-    Rooted in the **Article III-C** (*Labor and Economic Floor*) labor and economic floor; read on top of (not as a substitute for) the **Article III-A** (*Survival*) survival floor.
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept of substantive compensation adequacy for productive, contributed, or comparable activity under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether the activity is:
+      - waged;
+      - contracted;
+      - platformed;
+      - cooperative; or
+      - comparable in function.
+    - **Rule:** under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), compensation must:
+      - reach substantive adequacy for participation and wellbeing;
+      - track [Substantive Fairness](subcore_03.090_band_participation.md#substantive-fairness) across comparable activity;
+      - not operate as a coercion or dependency-pressure vector; and
+      - be paid in exchangeable form, without scrip, company or platform credit, or other closed currency.
+    - **Not a defense:** satisfaction of the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor or [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration alone does not satisfy this entry.
   - **Out of scope:** ordinary voluntary exchange for goods or services outside sentient-productive-activity scope; or the **Article III-A** (*Survival*) survival floor alone when fair compensation for productive activity is not the question.
 <a id="fair-compensation-constitutional-a"></a>
 - **How to measure and assess**
@@ -182,7 +181,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) and [Protected Characteristic Proxying and Disparate Impact](subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact) to distributional effects; and
     - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) and [Meaningful Agency](subcore_03.090_band_participation.md#meaningful-agency) to dependency-pressure analysis.
 
-    Survival-floor satisfaction alone, and [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration satisfaction alone, do not satisfy this entry.
   - **Secondary measure:** co-measures that can defeat compensation adequacy even where contractual terms are met:
     - [Safe Conditions](subcore_03.075_band_continuity_4.md#safe-conditions);
     - [Leisure and Rest](subcore_03.075_band_continuity_4.md#leisure-and-rest);
@@ -237,12 +235,13 @@ Continuity duties reach into dependency, risk, records, charters, certification,
 *In plain terms: every sentient has the right to work in conditions where they are genuinely protected from foreseeable harm — not just on paper, but in reality. This applies whether the worker is human, synthetic, or any other substrate. Box-checking safety programs that leave sentients actually exposed don't count.*
 
 - **What it is**
-  - **In scope:** The Rights-Floor concept protecting sentients from foreseeable harm while they work, contribute, or participate in productive activity. The protection must be substantive rather than formal, and is read consistently with:
-    - the hard [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requirement;
-    - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), where mistakes must remain capable of being undone; and
-    - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where conditions are degraded or exploited rather than ideal.
-
-    It applies equally to all sentients under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether performing the activity or affected by it.
+  - **In scope:**
+    - **Covers:** the Rights-Floor concept protecting sentients from foreseeable harm while they work, contribute, or participate in productive activity. It applies equally under [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion), whether sentients perform the activity or are affected by it.
+    - **Rule:** protection must be substantive and is read consistently with:
+      - the hard [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requirement;
+      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility), where mistakes must remain capable of being undone; and
+      - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where conditions are degraded or exploited rather than ideal.
+    - **Not a defense:** general safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Out of scope:** general system safety outside productive-activity conditions — that sits under [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) and related homes, not this labor-floor entry.
 <a id="safe-conditions-constitutional-a"></a>
 - **How to measure and assess**
@@ -254,7 +253,6 @@ Continuity duties reach into dependency, risk, records, charters, certification,
     - whether risk burdens fall disproportionately on groups defined by [Protected Characteristics](subcore_03.090_band_participation.md#protected-characteristics) or their material proxies; and
     - whether framings contrary to [Sentience Non-Exclusion](subcore_03.090_band_participation_2.md#sentience-non-exclusion) are used to narrow safety requirements for some sentients.
 
-    General safety-law compliance claims do not satisfy this entry where they do not demonstrate actual protection.
   - **Secondary measure:** co-measures that can defeat safe conditions even where nominal safety programs exist:
     - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
     - [Harm](subcore_03.070_band_accountability_3.md#harm);

@@ -1651,11 +1651,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1723:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1723_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1723_ARCHIVED_2026-12-14.md) (base commit `3a51b8202`). Entries retain their original wording.
+**Historical moves 1527–1724:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1724_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1724_ARCHIVED_2026-12-14.md) (base commit `2cb7c68fd`). Entries retain their original wording.
 
 **Historical moves 1714–1722:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1722_ARCHIVED_2026-12-15.md) (base commit `7620bdf`). Entries retain their original wording.
-
-**One thousand seven hundred and twenty-fourth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CI-20.205 checked: 20 cleanup items (six missing spaces after section tags; the file-level Upstream and Read with lists repaired, with Chapter Eleven named; the Quick orientation lines for §2 and §4 no longer repeat the Subcore 20-E link; the stale "Chapter Ten §7 Record custody and opening authority" now cites Subcore 10-B §7; nine blank lines before lists). The §6 seat catalog, the §7 issuer-of-last-resort and joint-practice rules, and the §9 private Primary Role registers are migration candidates and go to the custodian as decisions. No rule changes.
 
 **One thousand seven hundred and twenty-fifth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-14; committed).** CF-0.405 and CF-0.410 checked: 11 cleanup items (four missing spaces after section tags; the old "Topic router (stable IDs)" title for CJS-0.105 §1 now reads "Cross-File Routing" in CF-0.405, CJS-0.105 and CS-0.305; a duplicate landing line and a stray "adopted implementation text" phrase dropped in CF-0.405; CF-0.410 now says forum families are defined in Chapter Seventeen, and that the system classes are in Subcore 8-A while CS holds the operations). No migration candidates. No rule changes.
 
@@ -1752,6 +1750,8 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and seventy-second move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.420 §4: the previous move put a full stop on the wrong Read with item; it is a semicolon again, since the list continues. No rule changes.
 
-**One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
+**One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; committed).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and seventy-fourth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. Retained the existing requirements, exceptions, links, and assessment limits; moved the existing statements on insufficient compliance into Not a defense. No duty, authority, threshold, clock, or scope changed.
 
 **Next file:** [README.md](README.md)
