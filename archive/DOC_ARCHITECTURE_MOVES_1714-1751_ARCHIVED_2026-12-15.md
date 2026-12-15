@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1746
+# Archived doc_architecture move history: moves 1714–1751
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,7 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and forty-fifth move (archive-link and history recovery; 2026-12-14; committed).** Restored the missing archived move 1693 from the shared work log and pointed the historical-moves entry to the generated archive through move 1694. This preserves the recorded move history; no corpus duties or meanings changed.
 
 **One thousand seven hundred and forty-sixth move (Custodian sign-off progress report in make audit-report; custodian decision; 2026-12-14; committed).** At the custodian's request, added a simple advisory custodian sign-off report (`make custodian-signoff-audit`, `tools/custodian_signoff_audit.py`) backed by `tools/architecture/custodian_signoff.json` and wired into `Makefile`, `tools/architecture/audit_registry.json`, and `tools/architecture/audit_scope_registry.json` (scope `corpus`). It reports signed-off vs. unsigned file and line counts and percentages across Core, Subcore, Corpus, and Total, and emits a one-line `ADVISORY: SIGN-OFF:` summary inside every `make audit-report` and `make preflight` run. Initialized the ledger with all core files except SAC (`core_08.000_system_alignment_certification_evaluation.md`) and IAC (`core_09.000_institutional_alignment_certification_evaluation.md`), plus Subcores 7-O, 7-P, and 7-Q signed off in session.
+
+**One thousand seven hundred and fiftieth move (archive-history recovery; 2026-12-14; committed).** Restored the missing archived move 1698 from the shared work log and updated the historical-moves pointer to the regenerated archive through move 1700. This preserves the recorded move history; no corpus duties or meanings changed.
+
+**One thousand seven hundred and fifty-first move (Subcore 3-L2 consistency check; assessment layout cleanup; custodian asked to continue; 2026-12-14; committed).** Grouped the System Certification Record assessment contents into four topics: identity and scope, domain evaluations, process review, and outcome and reliance. All original fields and cited requirements remain. No duty, authority, threshold, clock, or scope changed. The focused list review had 44 long lists remaining in 3-L2.
