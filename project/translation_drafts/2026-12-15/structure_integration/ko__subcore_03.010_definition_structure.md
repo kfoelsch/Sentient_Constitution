@@ -47,7 +47,7 @@ Subcore 3-A는 **정의 구조와 구성요소 정렬**을 다루는 헌법상 �
 ### 1. 목적, 역할 및 범위
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -165,7 +165,7 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 M은 독자용 제목 **�
 #### 3.3 평가 구성요소(A) — 어떻게 평가해야 하는가
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
   - 원칙:
@@ -240,7 +240,7 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 ### 4. 정의 무결성 요건
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위: [§3 정의 구성요소와 공동 충족](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - 하위:
@@ -309,7 +309,7 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 ### 5. 정의 스택 전체의 정합성
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위:
   - 원칙:
@@ -333,6 +333,6 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**이전 파일:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**다음 파일:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

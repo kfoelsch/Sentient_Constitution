@@ -94,7 +94,7 @@
 
 ---
 
-<a id="chapter-five-foundational-definitions"></a>
+<a id="chapter-three-foundational-definitions"></a>
 
 <a id="4-dependent-cluster-rules"></a>
 ### 스테이징 추가 — §4 종속 클러스터 규칙
@@ -158,7 +158,7 @@
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 독립 정의: 우회 금지(No-Bypass)
 
-[우회 금지](../../../../subcore_03.080_band_integrative.md#no-bypass)는 가장 짧은 독립 정의 중 하나다. 정본은 [Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions)이다.
+[우회 금지](../../../../subcore_03.080_band_integrative.md#no-bypass)는 가장 짧은 독립 정의 중 하나다. 정본은 [Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions)이다.
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -201,13 +201,13 @@
         - **independence:** 기능적 독립과 직무 분리.
     - **항변이 되지 않는 것:**
       - **repackaging:** 같은 행위의 명칭, 경로, 소유자(행위를 수행하거나 부담하는 공급자, 협력자 또는 다른 시스템 포함), 법정, 문서 또는 시기를 바꾸거나 특별 절차로 포장하는 것.
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** 비상사태를 선언하거나 채택 전환을 계획하는 것.
-        - **a legal or administrative label:** 행위를 이행 세부 사항, 보관 이전, 인증, 계약, 지위상 결과 또는 조직 개편이라 부르는 것.
-        - **a practical justification:** 시간이나 비용 절약, 혁신, 대규모 작업 또는 행정 편의를 위해 행위가 필요하다고 말하는 것.
+      - **행위를 특별한 것으로 부르기:** 아래 방식이나 유사한 방식으로 행위를 설명해도 면책되지 않는다. 그 조치 자체가 이 헌법을 따를 때만 허용된다.
+        - **비상사태 또는 전환:** 비상사태를 선언하거나 채택 전환을 계획하는 것.
+        - **법적 또는 행정적 명칭:** 행위를 이행 세부 사항, 보관 이전, 인증, 계약, 지위상 결과 또는 조직 개편이라 부르는 것.
+        - **실용적 정당화:** 시간이나 비용 절약, 혁신, 대규모 작업 또는 행정 편의를 위해 행위가 필요하다고 말하는 것.
   - **범위 밖:** 행위에 대한 모든 헌법상 요건이 계속 적용되는 한 방법, 경로 또는 시기에 관한 일상적 선택.
 - **측정 및 평가 방법**
-  - **주요 측정:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **주요 측정:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* 명칭, 경로, 소유자, 포럼, 문서 또는 시기가 바뀐 뒤에도 실질적으로 같은 행위가 모든 헌법상 요건을 지니는지 묻는다.
 
     **주요 평가:** 포장된 행위와 그 실질을 비교한다. 행위가 하는 일은 그대로인데 통상적 표현에서는 적용될 요건이 선택된 표현에서는 적용되지 않으면 우회한 것으로 본다.
 - **충족 조건**

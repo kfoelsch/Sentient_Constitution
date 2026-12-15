@@ -47,7 +47,7 @@ Subcore 3-A adalah pemilik konstitusional **struktur definisi dan keselarasan ko
 ### 1. Tujuan, Peran, dan Lingkup
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -164,7 +164,7 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan M de
 #### 3.3 Komponen Penilaian (A) — Cara Menilainya
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu:
   - Prinsip:
@@ -239,7 +239,7 @@ Setiap entri definisi dalam Subcore 3-D sampai 3-O wajib memuat persyaratan C de
 ### 4. Persyaratan Integritas Definisi
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu: [§3 Komponen Definisi dan Pemenuhan Bersama](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - Hilir:
@@ -304,7 +304,7 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
 ### 5. Konsistensi di Seluruh Tumpukan Definisi
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Penelusuran</span></strong></summary>
 
 - Hulu:
   - Prinsip:
@@ -328,6 +328,6 @@ Bagian-bagian definisi harus tetap konsisten di seluruh:
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**Berkas sebelumnya:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**Berkas berikutnya:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

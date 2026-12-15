@@ -161,7 +161,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 Uma definição independente: No-Bypass
 
-[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) é uma das definições independentes mais curtas. Seu lar canônico é [Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions).
+[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) é uma das definições independentes mais curtas. Seu lar canônico é [Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions).
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -204,13 +204,13 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
         - **independence:** independência funcional e separação de deveres.
     - **Não constitui defesa:**
       - **repackaging:** mudar o rótulo, a rota, o titular (inclusive fornecedor, parceiro ou outro sistema que execute ou suporte o ato), o foro, documento ou momento do mesmo ato, ou apresentá-lo como processo especial; ou
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** declarar uma emergência ou planejar uma Transição de Adoção;
-        - **a legal or administrative label:** chamar o ato de detalhe de implementação, transferência de custódia, certificação, contrato, consequência de condição ou reestruturação institucional; ou
-        - **a practical justification:** dizer que o ato é necessário para poupar tempo ou dinheiro, inovar, operar em escala ou facilitar a administração.
+      - **chamar o ato de algo especial:** Descrever o ato de uma das maneiras abaixo, ou de modo semelhante, não o isenta. O passo só é permitido se ele próprio seguir esta Constituição.
+        - **emergência ou transição:** declarar uma emergência ou planejar uma Transição de Adoção;
+        - **rótulo jurídico ou administrativo:** chamar o ato de detalhe de implementação, transferência de custódia, certificação, contrato, consequência de condição ou reestruturação institucional; ou
+        - **justificativa prática:** dizer que o ato é necessário para poupar tempo ou dinheiro, inovar, operar em escala ou facilitar a administração.
   - **Fora do escopo:** escolhas cotidianas de como, por qual canal ou quando agir, desde que todas as exigências constitucionais do ato continuem aplicáveis.
 - **Como medir e avaliar**
-  - **Medida primária:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **Medida primária:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use para perguntar se o mesmo ato substantivo ainda carrega cada requisito constitucional após mudar o rótulo, a rota, o titular, o foro, o documento ou o momento.
 
     **Avaliação primária:** Compare o ato enquadrado com sua natureza substantiva. Uma exigência é contornada se se aplicaria no enquadramento comum e não se aplica no escolhido, sem mudança no que o ato faz.
 - **O que deve valer**

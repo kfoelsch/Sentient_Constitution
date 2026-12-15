@@ -1,0 +1,15 @@
+<!-- Current-source excerpts only. AI-assisted, unreviewed. Full definitions, Trace and remaining fields need localization. -->
+
+<!-- §7.1 No-Bypass: descriptions that do not excuse an act -->
+
+- 紧急情况或过渡：宣布紧急状态或规划采纳过渡。
+- 法律或行政标签：将行为称为实施细节、保管权转移、认证、合同、地位后果或机构重组。
+- 实际理由：声称行为可节省时间或金钱、促进创新或规模化工作，或更易管理。
+
+<!-- §7.1 primary assessment -->
+
+将行为的包装与其实质比较。若行为未变，要求在普通描述下适用却在所选描述下不适用，即构成绕过。
+
+<!-- §7.2 canonical home and owner floor -->
+
+本集群的规范归属是参与子核心3-O。第二十章§6.3规定复合要求的治理底线。 [3-O](../../../../subcore_03.090_band_participation.md#subcore-3-o-participation-definitions) · [§6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)

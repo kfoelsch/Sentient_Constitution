@@ -71,3 +71,25 @@ The latest §7 pass localizes the two remaining introductions, reopening
 instruction, applicability label and Article XXX-B / §12.3 qualification.
 Article terminology and the precise scope of the translated instructions
 remain subject to independent fluent review.
+
+## Canonical routing and compass pass
+
+Corrected the six No-Bypass example home references to Subcore 3-M and the
+Chapter Three anchor. Localized changed No-Bypass descriptions and assessment
+instructions, the §6 measurement-family paragraph, and seven directory labels.
+Other mixed-language fields and semantic link review remain. All drafts
+require independent fluent review.
+
+## English directory routing supplement
+
+The shared [routing manifest](../home_integration/directory_routing_english.json)
+maps missing §6 anchors and exact English-label matches to current canonical
+source paths. Its `locales` entries list both categories for each locale.
+The `routes` labels are English and are not proposed translations. Exact
+English-label matches can include shared names; other labels remain unverified
+historical candidates. The supplement leaves all existing drafts unchanged.
+
+Rebuild with `python3 project/translation_drafts/2026-12-15/home_integration/build_directory_routing.py`
+or add `--check` to verify the manifest and current source anchor targets.
+The supplement supplies navigation only and does not establish semantic
+fidelity or authorize synchronization.

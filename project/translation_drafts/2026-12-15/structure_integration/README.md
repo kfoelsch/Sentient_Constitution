@@ -21,3 +21,16 @@ requires independent fidelity and terminology review.
 ## Entry scope check
 
 §3.4 now specifies each definition entry in Subcores 3-D to 3-O. §5 Foreseeability link labels were localized. These changes remain unreviewed.
+
+## Trace and navigation routing
+
+The six partial drafts now have provisional localized Trace headings and
+previous/next labels. Their source targets are unchanged. Explanations and
+some external titles remain English and require fluent review.
+
+[English Trace routes](trace_routes_english.json) supplies the four canonical
+Trace widgets and previous/next targets for all 19 locales. Targets are relative
+to the repository root, including fragment identifiers. This is a routing
+reference only. It does not supply translated prose or establish that a localized
+widget has been integrated. Run `python3 build_trace_routes.py --check` from
+this directory to verify the source hash and file targets.

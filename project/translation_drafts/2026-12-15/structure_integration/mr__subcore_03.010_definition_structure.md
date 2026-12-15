@@ -47,7 +47,7 @@ Subcore 3-A ही **व्याख्या संरचना आणि घ�
 ### 1. उद्देश, भूमिका आणि व्याप्ती
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -164,7 +164,7 @@ Subcore 3-D ते 3-O मधील प्रत्येक व्याख्�
 #### 3.3 Assessment घटक (A) — मूल्यांकन कसे करावे
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
   - तत्त्वे:
@@ -239,7 +239,7 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
 ### 4. व्याख्या-अखंडतेची आवश्यकता
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ: [§3 व्याख्या घटक आणि संयुक्त पूर्तता](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - पुढील संदर्भ:
@@ -304,7 +304,7 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
 ### 5. व्याख्या-स्तरभर सुसंगती
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ:
   - तत्त्वे:
@@ -328,6 +328,6 @@ Compliance घटक (C) संज्ञा पूर्ण होण्या�
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**मागील फाइल:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**पुढील फाइल:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

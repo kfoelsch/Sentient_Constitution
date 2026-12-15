@@ -11,7 +11,7 @@
 | **Participation** | Опора Тетрады | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | Опора Тетрады | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
 
-**Файл семейства измерений.** [Subcore 3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**Файл семейства измерений.** [3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) — Субкор 3-J содержит семейство измерений конституционной результативности. Он служит обеим целям, не является звеном Тетрады и не содержит собственных определений. Измеряемые им определения находятся в 3-L.
 
 **Файлы полос.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 

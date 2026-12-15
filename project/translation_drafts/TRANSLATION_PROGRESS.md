@@ -160,5 +160,19 @@ traceability. The estimates do not measure actual token use.
 All drafts remain unreviewed. Structural link checks cannot establish semantic
 fidelity. Published translations remain unchanged.
 
+## Home and standing continuation, 2026-12-15
+
+The passes began at `99c260951`. Definitions Home retains the selective-reuse
+approach at 17% changed normalized lines. Standing measurement favors fresh
+drafting at 65%. These are historical source comparisons, not measured usage.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) and [other locales](2026-12-15/home_other_locales/README.md) have reference and example updates. The [English routing supplement](2026-12-15/home_integration/directory_routing_english.json) maps missing or English-label entries to current targets. | Localize missing labels and example fields. Validate meaning and linked titles. English routes are not translations. |
+| `subcore_03.010_definition_structure.md` | [Trace routing](2026-12-15/structure_integration/trace_routes_english.json) and provisional Group B navigation labels supplement the selective-reuse drafts. | Localize English Trace explanations and external labels. Other-locale Trace integration and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) and [other locales](2026-12-15/standing_other_locales/README.md) have fresh §7–11 excerpts. §11 owner/effect cells remain English. | Complete §8 chart and table text, §11 mapping tables and earlier gaps. Reconcile excerpts and review terminology. |
+
+All drafts remain unreviewed. No published translations changed.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

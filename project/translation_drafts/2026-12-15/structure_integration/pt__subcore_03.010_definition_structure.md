@@ -47,7 +47,7 @@ O Subcore 3-A é o local constitucional que detém a **estrutura das definiçõe
 ### 1. Finalidade, Papel e Escopo
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -165,7 +165,7 @@ Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos
 #### 3.3 Componentes de Avaliação (A) — Como Deve Ser Avaliado
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem:
   - Princípios:
@@ -240,7 +240,7 @@ Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos
 ### 4. Requisito de Integridade da Definição
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - Destino:
@@ -261,7 +261,7 @@ Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos
 
 <a id="41-core-integrity-conditions"></a>
 #### 4.1 Condições centrais de integridade
-Cada definição deve permanecer coesa ao ser aplicada. As partes conectadas exigidas por [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) devem:
+Cada definição deve permanecer coesa ao ser aplicada. As partes conectadas exigidas por [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction) devem:
 
 - continuar concordando entre si;
 - ser todas satisfeitas juntas; satisfazer apenas uma ou duas não basta;
@@ -307,7 +307,7 @@ Uma leitura razoável que enfraqueça salvaguardas, estreite a verificação ou 
 ### 5. Consistência em Toda a Pilha de Definições
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem:
   - Princípios:
@@ -331,6 +331,6 @@ As partes de uma definição devem permanecer consistentes em todos os seguintes
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**Arquivo anterior:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**Próximo arquivo:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1811
+# Archived doc_architecture move history: moves 1714–1812
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -95,3 +95,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and tenth move (Subcore 3-B and 3-C wording cleanup, custodian asked to continue, 2026-12-14, uncommitted).** Separated procedural and formal reduction examples and the honest-error record rules in Subcore 3-B. Put the requirements for limits on disclosure, audit, or verification on separate lines in Subcore 3-C. The requirements and their scope remain unchanged.
 
 **One thousand eight hundred and eleventh move (Subcore 7-A §4.4 lead-in sentence rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the lead-in sentence of [Subcore 7-A §4.4](../subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Voting and Safeguards*) into natural plain English ("Before each vote, the office applies three roll safeguards — fair registration cutoffs, personal privacy, and reporting suspected attempts to pad the roll:"). No change of meaning.
+
+**One thousand eight hundred and twelfth move (Subcore 7-A §4.4 Privacy data types; custodian decision; 2026-12-14; committed).** At the custodian's request, named the explicit [Subcore 4-A §12 Data Classifications](../subcore_04.070_data_types.md#12-data-classifications) data types in [Subcore 7-A §4.4](../subcore_07.010_electoral_office.md#44-voting-and-safeguards) (*Privacy*): **Type I** (*Personal Data*) for the electorate roll and **Type O** (*Open Public Oversight Baseline Disclosure Data*) for published aggregate counts, and refreshed AI corpus indexes.

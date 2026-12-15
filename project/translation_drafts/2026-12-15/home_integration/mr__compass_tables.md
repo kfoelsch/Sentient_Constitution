@@ -11,7 +11,7 @@
 | **Participation** | टेट्राडचे अंग | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | टेट्राडचे अंग | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
 
-**मापन कुटुंब फाइल.** [Subcore 3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**मापन कुटुंब फाइल.** [3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) — उपसंविधान 3-J मध्ये घटनात्मक कामगिरीचे मापन कुटुंब आहे. ते दोन्ही उद्देशांना सेवा देते, चतुष्टयाचा भाग नाही आणि त्याच्या स्वतःच्या व्याख्या नाहीत. ते मोजत असलेल्या व्याख्या 3-L मध्ये आहेत.
 
 **पट्टा फाइल.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 

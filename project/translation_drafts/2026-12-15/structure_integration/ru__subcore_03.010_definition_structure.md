@@ -47,7 +47,7 @@ Subcore 3-A — конституционный владелец **структу
 ### 1. Цель, роль и сфера действия
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -165,7 +165,7 @@ Subcore 3-A — конституционный владелец **структу
 #### 3.3 Компоненты оценки (A) — как это должно оцениваться
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
   - Принципы:
@@ -240,7 +240,7 @@ Subcore 3-A — конституционный владелец **структу
 ### 4. Требование целостности определения
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие: [§3 Компоненты определения и совместное выполнение](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - Нижестоящие:
@@ -309,7 +309,7 @@ Subcore 3-A — конституционный владелец **структу
 ### 5. Согласованность всего стека определений
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Вышестоящие:
   - Принципы:
@@ -333,6 +333,6 @@ Subcore 3-A — конституционный владелец **структу
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**Предыдущий файл:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**Следующий файл:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

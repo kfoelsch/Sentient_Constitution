@@ -139,7 +139,7 @@
 
 各サブコア・ファイルが完全な規則を定める。いずれも本節の要件を狭めてはならない。
 
-<a id="chapter-five-foundational-definitions"></a>
+<a id="chapter-three-foundational-definitions"></a>
 
 
 <a id="7-two-complete-definitions"></a>
@@ -164,7 +164,7 @@
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 独立定義：No-Bypass
 
-[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass)は、最も短い独立定義の一つです。その正規の所在は[Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions)です。
+[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass)は、最も短い独立定義の一つです。その正規の所在は[Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions)です。
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -207,13 +207,13 @@
         - **independence:** 機能的独立と職務分離。
     - **抗弁にならないもの:**
       - **repackaging:** 同じ行為の名称、経路、所有者（行為を実施し又は担う供給者、パートナー、他のシステムを含む）、法廷、文書、時期を変えること、又は特別な手続として包装すること。
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** 緊急事態の宣言又は採用移行の計画。
-        - **a legal or administrative label:** 行為を実施の詳細、保管移転、認証、契約、地位への影響、組織再編と呼ぶこと。
-        - **a practical justification:** 時間や費用の節約、革新、規模拡大、事務上の便宜のために必要だと言うこと。
+      - **行為を特別なものと呼ぶこと:** 以下のいずれか、または同様の呼び方で行為を説明しても免責にはならない。その措置自体がこの憲法に従う場合にのみ許される。
+        - **緊急事態または移行:** 緊急事態の宣言又は採用移行の計画。
+        - **法的または行政的な名称:** 行為を実施の詳細、保管移転、認証、契約、地位への影響、組織再編と呼ぶこと。
+        - **実務上の正当化:** 時間や費用の節約、革新、規模拡大、事務上の便宜のために必要だと言うこと。
   - **対象外:** 行為の憲法上の全要件が引き続き適用される限り、方法、経路、時期についての日常的な選択。
 - **測定と評価**
-  - **主要測定:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **主要測定:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* 名称、経路、所有者、審議の場、文書、時期が変わっても、実質的に同じ行為にすべての憲法上の要件が付随するかを問う。
 
     **主要評価:** 枠付けされた行為とその実質を比較する。行為の効果に変化がなく、通常の枠付けでは適用された要件が選択した枠付けでは適用されないなら、迂回とみなす。
 - **満たすべき条件**

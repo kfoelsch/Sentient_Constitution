@@ -47,7 +47,7 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 ### 1. 目的、役割、範囲
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流:
   - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
@@ -165,7 +165,7 @@ Subcore 3-D から 3-O の各定義項目では、M は読者向けの **測定�
 #### 3.3 評価構成要素（A）— どのように評価すべきか
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流:
   - 原則:
@@ -240,7 +240,7 @@ Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）�
 ### 4. 定義の完全性要件
 <!-- English source navigation; localization pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流: [§3 定義の構成要素と共同充足](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
 - 下流:
@@ -261,7 +261,7 @@ Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）�
 
 <a id="41-core-integrity-conditions"></a>
 #### 4.1 完全性の中核条件
-適用時に、各定義は一体性を保たなければなりません。[§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) が求める結びついた部分は、次の条件を満たさなければなりません。
+適用時に、各定義は一体性を保たなければなりません。[§3 定義の構成要素と同時充足](#3-definition-components-and-joint-satisfaction) が求める結びついた部分は、次の条件を満たさなければなりません。
 
 - 互いに整合していること。
 - すべてを同時に満たすこと。一つか二つだけ満たしても不十分です。
@@ -307,7 +307,7 @@ Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）�
 ### 5. 定義スタック全体の整合性
 <!-- Trace and definition links use English labels pending localization. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流:
   - 原則:
@@ -331,6 +331,6 @@ Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）�
 
 ---
 
-**Previous file:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+**前のファイル:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
 
-**Next file:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)
+**次のファイル:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

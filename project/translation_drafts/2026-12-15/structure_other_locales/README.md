@@ -51,3 +51,12 @@ the rule that failure and measure layers need not correspond. The existing
 opening excerpts precede these continuations. Headings, Trace widgets and
 navigation remain to be integrated and reviewed. Verify historical provenance,
 terminology and semantic fidelity before any synchronization.
+
+## Trace and navigation reference
+
+For these 13 excerpt locales, the shared
+[English Trace routes](../structure_integration/trace_routes_english.json)
+records the current source widgets for §§1, 3.3, 4 and 5 and the previous/next
+file targets. Resolve targets from the repository root. These English-only
+references still need localized labels, explanations and integration into each
+locale. No translated Trace or complete file is claimed here.

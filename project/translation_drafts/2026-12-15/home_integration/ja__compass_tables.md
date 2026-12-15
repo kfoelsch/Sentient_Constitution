@@ -11,7 +11,7 @@
 | **Participation** | テトラッドの脚 | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | テトラッドの脚 | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
 
-**測定ファミリーファイル.** [Subcore 3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**測定ファミリーファイル.** [3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) — サブコア3-Jは憲法上の実績の測定ファミリーを収めます。両目的に仕え、四柱の一つではなく、独自の定義を持ちません。測定対象の定義は3-Lにあります。
 
 **帯域ファイル.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 

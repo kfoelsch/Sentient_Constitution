@@ -139,7 +139,7 @@ Jaminan ini berlaku bagi setiap definisi dan setiap klaim kepatuhan menurut Kons
 
 Setiap berkas subcore memuat aturan lengkapnya. Tidak satu pun boleh mempersempit ketentuan pada bagian ini.
 
-<a id="chapter-five-foundational-definitions"></a>
+<a id="chapter-three-foundational-definitions"></a>
 
 
 <a id="7-two-complete-definitions"></a>
@@ -164,7 +164,7 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 Definisi Mandiri: No-Bypass
 
-[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) adalah salah satu definisi mandiri yang paling singkat. Tempat kanonisnya adalah [Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions).
+[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) adalah salah satu definisi mandiri yang paling singkat. Tempat kanonisnya adalah [Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions).
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -207,13 +207,13 @@ Klaster dependen menambahkan kepala sebelum para anggotanya. Kepala tersebut men
         - **independence:** independensi fungsional dan pemisahan tugas.
     - **Bukan pembelaan:**
       - **repackaging:** mengubah label, jalur, pemilik (termasuk pemasok, mitra, atau sistem lain yang melakukan atau menanggung tindakan), forum, dokumen, atau waktu tindakan yang sama, atau mengemasnya sebagai proses khusus; atau
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** menyatakan keadaan darurat atau merencanakan Transisi Adopsi;
-        - **a legal or administrative label:** menyebut tindakan sebagai rincian implementasi, pemindahan penguasaan, sertifikasi, kontrak, konsekuensi status, atau restrukturisasi lembaga; atau
-        - **a practical justification:** mengatakan tindakan diperlukan untuk menghemat waktu atau uang, berinovasi, bekerja dalam skala besar, atau sekadar lebih mudah dikelola.
+      - **menyebut tindakan itu sebagai sesuatu yang khusus:** Menyebut tindakan dengan salah satu cara di bawah ini, atau cara serupa, tidak membebaskannya. Langkah itu hanya diperbolehkan jika langkah itu sendiri mengikuti Konstitusi ini.
+        - **darurat atau transisi:** menyatakan keadaan darurat atau merencanakan Transisi Adopsi;
+        - **label hukum atau administratif:** menyebut tindakan sebagai rincian implementasi, pemindahan penguasaan, sertifikasi, kontrak, konsekuensi status, atau restrukturisasi lembaga; atau
+        - **alasan praktis:** mengatakan tindakan diperlukan untuk menghemat waktu atau uang, berinovasi, bekerja dalam skala besar, atau sekadar lebih mudah dikelola.
   - **Di luar lingkup:** pilihan sehari-hari tentang cara, jalur, atau waktu melakukan sesuatu, selama semua persyaratan konstitusional tindakan itu tetap berlaku.
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **Ukuran utama:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Gunakan untuk menanyakan apakah tindakan substantif yang sama tetap memikul setiap persyaratan konstitusional setelah label, jalur, pemilik, forum, dokumen, atau waktunya berubah.
 
     **Penilaian utama:** Bandingkan tindakan sebagaimana dibingkai dengan hakikat tindakannya. Persyaratan dianggap dielakkan jika berlaku pada pembingkaian biasa tetapi tidak pada pembingkaian pilihan, sementara tindakan itu tidak berubah.
 - **Yang harus berlaku**

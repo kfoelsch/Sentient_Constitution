@@ -160,7 +160,7 @@
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 Независимое определение: No-Bypass
 
-[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) — одно из самых коротких независимых определений. Его канонический источник — [Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions).
+[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) — одно из самых коротких независимых определений. Его канонический источник — [Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions).
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -203,13 +203,13 @@
         - **independence:** функциональная независимость и разделение обязанностей.
     - **Не является защитой:**
       - **repackaging:** сменить название, маршрут, владельца (включая поставщика, партнера или другую систему, выполняющую или несущую действие), форум, документ или время того же действия либо оформить его как особый процесс;
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** объявить чрезвычайное положение или планировать Переход к принятию;
-        - **a legal or administrative label:** назвать действие деталью реализации, передачей хранения, сертификацией, договором, последствием статуса или перестройкой учреждения;
-        - **a practical justification:** сказать, что действие нужно для экономии времени или денег, новаторства, работы в масштабе или удобства управления.
+      - **называть действие чем-то особым:** Описание действия одним из указанных ниже или сходным образом не освобождает от требований. Шаг разрешен лишь тогда, когда сам следует этой Конституции.
+        - **чрезвычайная ситуация или переход:** объявить чрезвычайное положение или планировать Переход к принятию;
+        - **юридическое или административное обозначение:** назвать действие деталью реализации, передачей хранения, сертификацией, договором, последствием статуса или перестройкой учреждения;
+        - **практическое обоснование:** сказать, что действие нужно для экономии времени или денег, новаторства, работы в масштабе или удобства управления.
   - **Вне сферы действия:** повседневный выбор способа, канала или времени действия, пока все конституционные требования к нему продолжают действовать.
 - **Как измерять и оценивать**
-  - **Основное измерение:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **Основное измерение:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Проверяйте, сохраняются ли за тем же действием все конституционные требования после смены названия, маршрута, владельца, форума, документа или времени.
 
     **Основная оценка:** Сравните оформление действия с его существом. Требование считается обойденным, если при обычном описании оно применялось бы, а при выбранном не применяется, хотя действие не изменилось.
 - **Что должно выполняться**

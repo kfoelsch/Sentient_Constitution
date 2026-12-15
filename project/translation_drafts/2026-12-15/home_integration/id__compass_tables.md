@@ -11,7 +11,7 @@
 | **Participation** | Kaki Tetrad | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | Kaki Tetrad | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
 
-**Berkas rumpun pengukuran.** [Subcore 3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**Berkas keluarga pengukuran.** [3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) — Subcore 3-J memuat keluarga pengukuran Kinerja Konstitusional. Berkas ini melayani kedua tujuan, bukan kaki Tetrad, dan tidak memiliki definisi sendiri; definisi yang diukurnya berada di Subcore 3-L.
 
 **Berkas pita.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 

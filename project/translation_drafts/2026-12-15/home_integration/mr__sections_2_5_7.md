@@ -94,7 +94,7 @@
 
 ---
 
-<a id="chapter-five-foundational-definitions"></a>
+<a id="chapter-three-foundational-definitions"></a>
 
 <a id="4-dependent-cluster-rules"></a>
 ### स्टेजिंग भर — §4 अवलंबित समूहांचे नियम
@@ -157,7 +157,7 @@
 <a id="71-an-independent-definition-no-bypass"></a>
 #### 7.1 स्वतंत्र व्याख्या: No-Bypass
 
-[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) ही सर्वात लहान स्वतंत्र व्याख्यांपैकी एक आहे. तिचे अधिकृत ठिकाण [Subcore 3-L](../../../../subcore_03.080_band_integrative.md#subcore-3-l-integrative-definitions) आहे.
+[No-Bypass](../../../../subcore_03.080_band_integrative.md#no-bypass) ही सर्वात लहान स्वतंत्र व्याख्यांपैकी एक आहे. तिचे अधिकृत ठिकाण [Subcore 3-M](../../../../subcore_03.080_band_integrative.md#subcore-3-m-integrative-definitions) आहे.
 
 <!-- ch3-example:start subcore_03.080_band_integrative.md#no-bypass #### No-Bypass -->
 <!-- Partial localization. Remaining English sentences and link labels require translation and fidelity review. -->
@@ -200,13 +200,13 @@
         - **independence:** कार्यात्मक स्वातंत्र्य आणि कर्तव्यांची विभागणी.
     - **बचाव ठरत नाही:**
       - **repackaging:** त्याच कृतीचे नाव, मार्ग, मालक (कृती करणारा किंवा वाहणारा पुरवठादार, भागीदार किंवा दुसरी प्रणाली यांसह), मंच, दस्तऐवज किंवा वेळ बदलणे किंवा विशेष प्रक्रिया म्हणून मांडणे;
-      - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
-        - **an emergency or a transition:** आणीबाणी घोषित करणे किंवा स्वीकार संक्रमणाचे नियोजन करणे;
-        - **a legal or administrative label:** कृतीला अंमलबजावणीचा तपशील, ताबा हस्तांतरण, प्रमाणन, करार, स्थितीचा परिणाम किंवा संस्थात्मक पुनर्रचना म्हणणे;
-        - **a practical justification:** वेळ किंवा पैसा वाचवण्यासाठी, नवकल्पनेसाठी, मोठ्या प्रमाणावर कामासाठी किंवा प्रशासन सोपे करण्यासाठी कृती आवश्यक असल्याचे सांगणे.
+      - **कृतीला विशेष नाव देणे:** खालील किंवा तत्सम वर्णनामुळे कृतीला सूट मिळत नाही. पाऊल स्वतः या संविधानाचे पालन करत असेल तरच ते अनुमत आहे.
+        - **आणीबाणी किंवा संक्रमण:** आणीबाणी घोषित करणे किंवा स्वीकार संक्रमणाचे नियोजन करणे;
+        - **कायदेशीर किंवा प्रशासकीय नाव:** कृतीला अंमलबजावणीचा तपशील, ताबा हस्तांतरण, प्रमाणन, करार, स्थितीचा परिणाम किंवा संस्थात्मक पुनर्रचना म्हणणे;
+        - **व्यावहारिक समर्थन:** वेळ किंवा पैसा वाचवण्यासाठी, नवकल्पनेसाठी, मोठ्या प्रमाणावर कामासाठी किंवा प्रशासन सोपे करण्यासाठी कृती आवश्यक असल्याचे सांगणे.
   - **व्याप्तीबाहेर:** कृतीच्या सर्व घटनात्मक आवश्यकता लागू असताना पद्धत, मार्ग किंवा वेळ यांबाबतचे रोजचे निर्णय.
 - **मोजमाप व मूल्यमापन कसे करावे**
-  - **प्राथमिक मोजमाप:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether the same substantive act still carries every constitutional requirement after its label, route, owner, forum, document, or timing has changed.
+  - **प्राथमिक मोजमाप:** [Accountability measurement family](../../../../subcore_03.040_apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* नाव, मार्ग, मालक, मंच, दस्तऐवज किंवा वेळ बदलल्यावरही त्याच मूळ कृतीला प्रत्येक घटनात्मक अट लागू राहते का हे विचारा.
 
     **प्राथमिक मूल्यमापन:** मांडलेली कृती आणि तिचे वास्तविक स्वरूप यांची तुलना करा. कृतीचे परिणाम न बदलता साध्या मांडणीत लागू होणारी आवश्यकता निवडलेल्या मांडणीत लागू न झाल्यास ती टाळली असे मानावे.
 - **काय पूर्ण झाले पाहिजे**

@@ -11,7 +11,7 @@
 | **Participation** | 테트라드의 다리 | [3-H](../../../../subcore_03.060_apex_participation_leg.md#subcore-3-h-participation-tetrad-leg) | [subcore_03.060_apex_participation_leg.md](../../../../subcore_03.060_apex_participation_leg.md) |
 | **Timeliness** | 테트라드의 다리 | [3-I](../../../../subcore_03.065_apex_timeliness_leg.md#subcore-3-i-timeliness-tetrad-leg) | [subcore_03.065_apex_timeliness_leg.md](../../../../subcore_03.065_apex_timeliness_leg.md) |
 
-**측정 계열 파일.** [Subcore 3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) holds the Constitutional Performance measurement family. It serves both aims, is not a Tetrad leg, and holds no definitions of its own; the definitions it measures sit in Subcore 3-L.
+**측정 계열 파일.** [3-J](../../../../subcore_03.068_apex_constitutional_performance.md#subcore-3-j-constitutional-performance-measurement-family) — 하위 코어 3-J는 헌법적 성과 측정 계열을 담는다. 두 목적에 기여하며 사분체의 한 축이 아니고 자체 정의도 없다. 측정 대상 정의는 3-L에 있다.
 
 **띠 파일.** Each band file holds full definitions: independent terms, semi-independent terms, and dependent clusters.
 

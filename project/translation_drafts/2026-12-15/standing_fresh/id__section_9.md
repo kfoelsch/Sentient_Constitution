@@ -1,0 +1,15 @@
+<!-- Unreviewed fresh draft. Source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. English headings and link labels pending review. -->
+
+### 9. Standard Contribution Measures
+
+Implementasi yang disahkan boleh menerbitkan ukuran kontribusi standar, yaitu estimasi bawaan Pertanyaan 2 berupa LEQU, cakupan, dan deskriptor jalur manfaat untuk kinerja terverifikasi tugas berulang pada cakupan tertentu. Contohnya pengambilan sampah di ruas tertentu, pemulihan saluran air, petak pemulihan lahan, atau rotasi pemeliharaan. Standar membuat pengelolaan rutin terlihat dan layak diulang tanpa estimasi khusus tiap kejadian.
+
+Standar hanya berlaku setelah Pertanyaan 1 memverifikasi tugas, cakupan dan subjek yang disebut. Standar tidak menggantikan verifikasi. Standar adalah batas bawah kinerja standar, bukan batas atas. Metode lebih baik, hasil lebih tahan lama, beban eksternal lebih kecil, atau manfaat lebih luas atau dalam diukur menurut dampak aktual §6.2. Kinerja yang terbukti kurang cakupan atau daya tahannya diukur menurut yang terverifikasi, bukan label.
+
+Tinjau menurut jadwal terbit dan tetapkan ulang dasar saat efisiensi meningkat agar standar mengikuti biaya dan hasil kini. Revisi berlaku ke depan; catatan terbuka mempertahankan dasar menurut 10-B §6.4 kecuali dasar itu salah saat dicatat. Revisi harus berbukti, diterbitkan, dan dapat digugat. Jangan menekan pengakuan kelas pekerjaan, komunitas atau kelompok, atau menurunkan standar lebih cepat dari peningkatan efisiensi terverifikasi.
+
+Standar tidak menciptakan kuota, kewajiban melakukan, atau penghalang kompetensi menurut Bab Sebelas §3.2. Prinsip diam sebagai bawaan 10-B §4.2 berlaku dan orang yang tidak pernah melakukan tugas tidak memiliki catatan karenanya. Kantor penetap atau perevisi memegang fungsi kebijakan 10-B §7.1, terpisah dari kantor verifikasi dan pihak yang pengakuannya diukur.
+
+Standar tidak boleh mengesampingkan §8, Bab Dua atau Lantai Hak Bab Empat. Metode rujukan dan jadwal contoh dalam LEQU_CALIBRATION_REFERENCE.md hanya mendukung proses dan tidak dapat menetapkan catatan aktif.
+
+[10-B §6.5](../../../../subcore_10.020_standing_assessment.md#65-implementation-tools) · [10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) · [§6.2](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) · [10-B §6.4](../../../../subcore_10.020_standing_assessment.md#64-versioning) · [10-B §4.2](../../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default) · [10-B §7.1](../../../../subcore_10.020_standing_assessment.md#71-separation-of-duties) · [Chapter Eleven §3.2](../../../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) · [Chapter Two §3.2](../../../../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) · [Chapter Two §19](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [LEQU reference](../../../../implementation/LEQU_CALIBRATION_REFERENCE.md)

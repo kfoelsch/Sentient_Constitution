@@ -44,3 +44,26 @@ Twelve locales now have new AI-assisted plain-language lines for §§7.1–7.2
 from current English. These are unreviewed and require fluent review. Full
 canonical fields, Trace, and links remain outstanding. Spanish §7.2 retains
 the historical line; Spanish §7.1 remains open.
+
+## Current-source proof, compass and example pass
+
+The 13 locales have new §5 proof-rule drafts, the §2 local-label amendment
+condition, §6 compass prose, seven additional directory labels and selected
+§7 No-Bypass conditions and stakeholder owner-floor references. The new
+directory labels are provisional translations. The inventory removes only
+those seven anchors from the unmatched list. Remaining labels, complete
+example fields, Trace, table localization and semantic link review remain open.
+
+## English directory routing supplement
+
+The shared [routing manifest](../home_integration/directory_routing_english.json)
+maps missing §6 anchors and exact English-label matches to current canonical
+source paths. Its `locales` entries list both categories for each locale.
+The `routes` labels are English and are not proposed translations. Exact
+English-label matches can include shared names; other labels remain unverified
+historical candidates. The supplement leaves all existing drafts unchanged.
+
+Rebuild with `python3 project/translation_drafts/2026-12-15/home_integration/build_directory_routing.py`
+or add `--check` to verify the manifest and current source anchor targets.
+The supplement supplies navigation only and does not establish semantic
+fidelity or authorize synchronization.
