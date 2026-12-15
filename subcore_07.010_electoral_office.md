@@ -23,7 +23,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates).
-- Read with: [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*).
+- Read with: [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) (*Voting Entitlement*).
 
 </details>
 
@@ -35,7 +35,7 @@
 
 **Role:** Subcore 7-A is the constitutional owner of **electoral administration**: the electorate roll, the running of elections and referendums, the count, the selection-funding register, and the public draws. Where it sits:
 
-- [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
+- [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
 - [Chapter Eighteen](core_18.000_assemblies.md#chapter-eighteen-assemblies) and [Chapter Twenty §3 Authorization and Legitimacy of Governing Authority](core_20.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
@@ -148,7 +148,7 @@ The office is an Independent Body and meets [Chapter Seven §3 What Makes a Body
 
 *In plain terms: the roll lists everyone who may vote and no one else. You can see your own entry, fix a mistake, and challenge a refusal, and the rules for who counts are the same for every kind of sentient.*
 
-The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
+The office keeps one single, unified electorate roll (voter list) for each governance tier — such as local, regional, and national — applying [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility) and [Subcore 20-C Voting Entitlement](subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement) as written, so there are no duplicate or competing voter lists for the same tier of elections.
 
 <a id="41-eligibility-and-entries"></a>
 #### 4.1 Eligibility and Entries

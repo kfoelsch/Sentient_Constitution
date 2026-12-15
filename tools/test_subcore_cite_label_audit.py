@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for SUBCORE-CITE-01 (cites into subcore files say "Subcore N-X")."""
+"""Tests for SUBCORE-CITE-01 (Subcore N-X label) and SUBCORE-CITE-02 (title required)."""
 
 from __future__ import annotations
 
@@ -10,9 +10,11 @@ from subcore_cite_label_audit import scan_text
 LABELS = {
     "subcore_08.050_system_certification_record_contents.md": "Subcore 8-E",
     "subcore_04.050_data_types.md": "Subcore 4-A",
+    "subcore_20.030_voting_entitlement.md": "Subcore 20-C",
 }
 T10 = "subcore_08.050_system_certification_record_contents.md#3-x"
 T4 = "subcore_04.050_data_types.md#10133-reserved-rights"
+T20 = "subcore_20.030_voting_entitlement.md#subcore-20-c-voting-entitlement"
 
 
 class SubcoreCiteLabelTests(unittest.TestCase):
@@ -53,6 +55,27 @@ class SubcoreCiteLabelTests(unittest.TestCase):
 
     def test_flags_unknown_subcore_file(self) -> None:
         self.assertEqual(len(self._scan("[x](subcore_99.010_unknown.md)")), 1)
+
+    # SUBCORE-CITE-02: title required on bare file-level subcore links
+    def test_flags_bare_subcore_link_without_title(self) -> None:
+        findings = self._scan(f"Applying [Subcore 20-C]({T20}) as written.")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("SUBCORE-CITE-02", findings[0])
+
+    def test_flags_bare_subcore_link_with_lowercase_note(self) -> None:
+        findings = self._scan(f"Applying [Subcore 20-C]({T20}) (*voting rules*) as written.")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("SUBCORE-CITE-02", findings[0])
+
+    def test_accepts_subcore_title_in_link_text(self) -> None:
+        self.assertEqual(self._scan(f"Applying [Subcore 20-C Voting Entitlement]({T20}) as written."), [])
+        self.assertEqual(self._scan(f"Applying [Subcore 20-C — Voting Entitlement]({T20}) as written."), [])
+
+    def test_accepts_subcore_title_in_following_gloss(self) -> None:
+        self.assertEqual(self._scan(f"Applying [Subcore 20-C]({T20}) (*Voting Entitlement*) as written."), [])
+
+    def test_accepts_parenthetical_subcore_after_name(self) -> None:
+        self.assertEqual(self._scan(f"The Voting Entitlement rules ([Subcore 20-C]({T20})) apply."), [])
 
 
 if __name__ == "__main__":
