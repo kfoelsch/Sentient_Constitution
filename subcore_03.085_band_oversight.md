@@ -1272,12 +1272,12 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Out of scope:** this entry does not govern changes that do not meaningfully reduce safety, epistemic integrity, or meaningful agency, such as:
     - trivial dips in operational metrics or system throughput;
     - planned maintenance; or
-    - temporary blips.
+    - temporary blips within normal statistical variation.
 <a id="material-degradation-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](subcore_03.085_band_oversight.md#materiality). This entry supplies the signal that a protected condition has dropped.
 
-    **Primary assessment:** when judging whether a protected condition has really dropped, include effects of scale and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity_2.md#risk).
+    **Primary assessment:** when judging whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — use ongoing trend-detection methods such as **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines, and include effects of scale and system-wide effects under [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality) and [Risk](subcore_03.075_band_continuity_2.md#risk).
   - **Secondary measure:**
     - [Materiality](subcore_03.085_band_oversight.md#materiality)
     - [Systemic Materiality](subcore_03.075_band_continuity_3.md#systemic-materiality)

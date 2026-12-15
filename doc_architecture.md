@@ -1674,9 +1674,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1527–1789:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1789_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1789_ARCHIVED_2026-12-14.md) (base commit `6bd832a3e`). Entries retain their original wording.
 
-**Historical moves 1714–1818:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1818_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1818_ARCHIVED_2026-12-15.md) (base commit `67bc1fe0d`). Entries retain their original wording.
-
-**One thousand eight hundred and nineteenth move (Subcore 3 apex dependency lists, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked dependencies on separate lines in the Accountability, Continuity, Oversight, Participation, and Timeliness head definitions. Kept their existing groups and references. No duties or scope changed.
+**Historical moves 1714–1819:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1819_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1819_ARCHIVED_2026-12-15.md) (base commit `c15b9147a`). Entries retain their original wording.
 
 **One thousand eight hundred and twentieth move (CONSISTENCY-CHECK-01; cleanup only; 2026-12-15; committed).** CF-16.470 checked: 2 cleanup items (a Trace whose only line named the file itself was removed from §3; a stale CF-16.420 §4.5 cite in the moved reserve text now names Subcore 16-B §8, done in the previous move). The migration candidates were carried out in the previous move. No rule changes.
 
@@ -1775,5 +1773,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and sixty-seventh move (Home and standing draft sections; custodian asked in session; 2026-12-15; uncommitted).** Extended the unreviewed Definitions Home drafts with opening and §1 candidates in Indonesian, Japanese, Korean and Portuguese, and selected §7 fields and linked labels in both languages. Added §4 opening and §4.1 candidates to the standing measurement drafts in all 13 non-Group-B locales. The assembly builders and coverage indexes retain the remaining gaps and source links. The [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) records the methods and coverage. Published translations and constitutional duties remain unchanged.
 
 **One thousand eight hundred and sixty-eighth move (Home and standing drafting checkpoint; custodian asked in session; 2026-12-15; uncommitted).** Extended Definitions Home opening and §1 candidates to Russian and Marathi, bringing the Group B set to six. Extended standing measurement §4.2–4.2.1 candidates to the 13 non-Group-B locales. Recorded the reuse-versus-fresh cost decision in the [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md). The builders retain source links and explicit gaps. All drafts remain unreviewed and published translations unchanged. No constitutional duties or audit rules changed.
+
+**One thousand eight hundred and sixty-ninth move (Subcore 3-N Material Degradation statistical process control mention; custodian decision; 2026-12-15; committed).** At the custodian's request, added ongoing drift-detection methods — specifically **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines — to the **Primary assessment** of [Subcore 3-N](subcore_03.085_band_oversight.md#material-degradation) (*Material Degradation*) to distinguish real degradation from ordinary statistical noise, and updated **Out of scope** to note "temporary blips within normal statistical variation."
 
 **Next file:** [README.md](README.md)
