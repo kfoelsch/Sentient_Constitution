@@ -20,6 +20,8 @@ What "not yet in effect" means: [Is this in effect? ↓](#is-this-in-effect)
 
 **[Quick Find](#quick-find)** · [Common questions](implementation/FAQ.md) · [The full text](#the-full-text) · [Using or adopting it](START_HERE.md)
 
+**Harmed by a system and can't find where to turn?** [*I can't find the door*](implementation/adoption/easy_entry/E15_cannot_find_the_door.md) shows the challenge route this draft would give you. The draft is not in effect anywhere yet, so for help today use the routes your local law already provides ([Is this in effect? ↓](#is-this-in-effect)).
+
 ---
 
 <a id="read-in-your-language"></a>

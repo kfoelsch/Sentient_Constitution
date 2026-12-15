@@ -1,0 +1,7 @@
+# Resolved TODO items, 2026-12-15
+
+Moved from `TODO.md` by `tools/archive_logs.py` (base commit `1c1e54b8`). Links are relative to this folder.
+
+- [x] Put [help finding a challenge route](../implementation/adoption/easy_entry/E15_cannot_find_the_door.md) in the opening [README](../README.md) navigation, visible without expanding Quick Find. Keep the adoption caveat clear. *(Done 2026-12-15, 1835th move.)*
+- [x] Give the two E19 guides distinct identifiers in the [reader roster](../implementation/adoption/easy_entry/README.md) and update references to both. *(Done 2026-12-15, 1835th move: the violence and survivors guide is now E20.)*
+- [x] Correct subject agreement in the [forum routing paragraph](../subcore_16.010_forum_intake_default_venue.md#4-routing-sequence-at-filing) to “Chapter Ten tells” and “It does.” *(Already resolved by the 1612th move, which made the subject “Subcore 10-B and Chapter Ten”, so “tell” and “They do” agree.)*

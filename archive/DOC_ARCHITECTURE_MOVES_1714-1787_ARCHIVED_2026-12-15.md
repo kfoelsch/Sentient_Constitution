@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1774
+# Archived doc_architecture move history: moves 1714–1787
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -43,3 +43,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand seven hundred and seventy-third move (Subcore 3-L4 consistency check; heading and frame label cleanup; custodian asked to continue; 2026-12-14; committed).** Removed the duplicate Dependent Clusters heading while retaining its anchor. Labeled Continuity as the band rather than a Tetrad leg, consistent with the Preamble’s four legs and two aims. Removed the stray “Apply” after four Read with labels. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and seventy-fourth move (Subcore 3-L4 consistency check; definition layout cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to Fair Compensation and Safe Conditions. Retained the existing requirements, exceptions, links, and assessment limits; moved the existing statements on insufficient compliance into Not a defense. No duty, authority, threshold, clock, or scope changed.
+
+**One thousand seven hundred and eighty-seventh move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-A *Shared Technical Standards* (subcore_17.010_shared_technical_standards.md), attached to Chapter Seventeen §3.2. Its §3 to §6 are CF-16.440 §8 *Standard-Setting Constraints*, §11 *Departure and Variance*, §12 *Cross-Jurisdiction Recognition* and §15 *Research and Uncertainty-Reduction Authority*, moved verbatim because adopters cannot change them; §1 and §2 are new. CF-16.440 keeps stubs with pointers. Cites in Subcore 11-A now point to the subcore. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. The Chapter Seventeen and Chapter Eighteen footers now link to it. The CF section glosses for the moved sections were removed. No rule changes.

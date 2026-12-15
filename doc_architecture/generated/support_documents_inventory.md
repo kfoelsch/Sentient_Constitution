@@ -5,12 +5,12 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 0/66 files (0.0%), 0/10,195 lines (0.0%)
-- **Pending review:** 66/66 files (100.0%), 10,195/10,195 lines (100.0%)
+- **Signed off:** 0/66 files (0.0%), 0/10,197 lines (0.0%)
+- **Pending review:** 66/66 files (100.0%), 10,197/10,197 lines (100.0%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
-| Front Doors | 0 | 5 | 757 |
+| Front Doors | 0 | 5 | 759 |
 | Guides and Overviews | 0 | 4 | 1,841 |
 | Adoption Kits | 0 | 9 | 2,653 |
 | Easy-Entry Guides | 0 | 27 | 2,300 |
@@ -21,7 +21,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [README.md](../../README.md) | Sentient Constitution | 298 |
+| Pending | [README.md](../../README.md) | Sentient Constitution | 300 |
 | Pending | [START_HERE.md](../../START_HERE.md) | Using or Adopting the Sentient Constitution — Start Here | 119 |
 | Pending | [CONTRIBUTING.md](../../CONTRIBUTING.md) | Contributing to the Sentient Constitution | 228 |
 | Pending | [docs/index.md](../../docs/index.md) | Sentient Constitution | 47 |
@@ -72,8 +72,8 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [implementation/adoption/easy_entry/E16_worker_not_owner.md](../../implementation/adoption/easy_entry/E16_worker_not_owner.md) | For you — you work there, and you do not own the shop | 85 |
 | Pending | [implementation/adoption/easy_entry/E17_student.md](../../implementation/adoption/easy_entry/E17_student.md) | For you — a student whose school, training, or credential is being used as a lever | 85 |
 | Pending | [implementation/adoption/easy_entry/E18_caregiver_of_adult.md](../../implementation/adoption/easy_entry/E18_caregiver_of_adult.md) | For you — unpaid care for an adult, without becoming their owner | 87 |
-| Pending | [implementation/adoption/easy_entry/E19_at_risk_of_violence_and_survivors.md](../../implementation/adoption/easy_entry/E19_at_risk_of_violence_and_survivors.md) | For you — at risk of violence, coercive control, or surviving abuse | 56 |
 | Pending | [implementation/adoption/easy_entry/E19_label_reliance.md](../../implementation/adoption/easy_entry/E19_label_reliance.md) | For you — you rely on a label for what you eat, take, or give to someone | 88 |
+| Pending | [implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md](../../implementation/adoption/easy_entry/E20_at_risk_of_violence_and_survivors.md) | For you — at risk of violence, coercive control, or surviving abuse | 56 |
 | Pending | [implementation/adoption/easy_entry/G01_challenge_review_redress.md](../../implementation/adoption/easy_entry/G01_challenge_review_redress.md) | Challenge, review, and being made whole | 61 |
 | Pending | [implementation/adoption/easy_entry/G02_independent_review.md](../../implementation/adoption/easy_entry/G02_independent_review.md) | Someone is deciding about you | 60 |
 | Pending | [implementation/adoption/easy_entry/G03_certification.md](../../implementation/adoption/easy_entry/G03_certification.md) | A high-impact system others depend on | 61 |
