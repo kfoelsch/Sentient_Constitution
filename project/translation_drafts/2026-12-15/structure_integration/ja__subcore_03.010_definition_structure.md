@@ -213,7 +213,7 @@ Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）�
 
 遵守の部分（C）は、用語を満たすために現実世界で満たされなければならない条件を述べます。システム自身の主張、書類、表明された意図ではなく、観察可能な行動と効果に基づかなければなりません。
 
-Chapter Three の個別用語定義では、C は **What must hold** という見出しの下に記載します。フィールドは次のとおりです。
+サブコア3-Dから3-Oの各定義項目では、遵守（C）の部分を **成立すべきこと** の見出しの下に記載します。フィールドは次のとおりです。
 
 - **Primary failure：** 主たる層で用語に違反するとき。例えば、主要な測定が空疎、追跡不能、またはシステムの実態と矛盾しているとき。
 - **Secondary failure：** *(該当する場合)* 二次の層で用語に違反するとき。例えば、主たる確認は安定していても、依存システムの破綻や接続システムとの相互作用など、より広い要因が用語の目的を損なうとき。
@@ -319,7 +319,7 @@ Chapter Three の個別用語定義では、C は **What must hold** という�
 </details>
 
 
-<strong><span style="color: #2563eb;">定義:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義:</span></strong> [予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *平たく言えば、定義は紙の上だけでなく、現実の定義体系全体で整合していなければなりません。通常時、機能が低下した時、敵対的な圧力がある時、時間の経過、他のシステムとの相互作用、合理的に予見できるすべての状況、文言のあらゆる合理的な解釈にわたり、各部分は同じように整合する必要があります。*
 

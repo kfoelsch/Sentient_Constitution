@@ -62,15 +62,34 @@ Semantic link review remains open.
 
 Six §6.2 prose excerpts cover shared method, character separation, uncertainty
 and risk recording. The scaling-dimension table, detailed LEQU-at-risk rules,
-and remaining §7 inputs and application limits still need drafting. Six §7
+and remaining §7 inputs and application limits were outstanding at this stage. Six §7
 opening excerpts cover source identification and routing limits. All remain
 unreviewed and need terminology, semantic and link review.
 
 Six `*__lequ_at_risk.md` excerpts now cover the detailed LEQU-at-risk
 measurement, counting, attribution, calibration and coercion limits.
-They remain unreviewed. The §6.2 scaling-dimension table and §7 subsections
-are still outstanding.
+They remain unreviewed. The §6.2 scaling-dimension table was then outstanding.
 
 Six `*__section_6_2_table.md` excerpts cover all six scaling dimensions.
-Table headings remain English. §7 subsections and application limits remain
-open. Check all translations, links and terminology with fluent reviewers.
+Table headings remain English. §7 subsections and application limits were then open. Check all translations, links and terminology with fluent reviewers.
+
+
+## Section 7 source routing
+
+All six locales now have unreviewed §7.1–7.3 source pointers and application
+limits in `*__sections_7_1_7_3_limits.md`. The §7 opening includes Trace links.
+Headings and some labels retain English pending review. The excerpts need
+assembly with the source structure, fluent semantic and terminology review,
+and link review. Sections 8–11 remain outstanding in this pass.
+
+
+## Section 8 partial rules
+
+Each locale has an unreviewed `*__section_8_rules_partial.md` excerpt covering
+the five-times progression, assignment prerequisites and safeguards,
+proportionality and separation of conduct character. English headings remain.
+The human-readable calibration anchor, full source chart and its labels,
+nine-row Table 2, implementation interop note and full source structure still
+need drafting or alignment. The excerpt is not a complete §8 translation.
+Sections 9–11 remain outstanding. Fluent semantic, terminology and link review
+is required before any synchronization.

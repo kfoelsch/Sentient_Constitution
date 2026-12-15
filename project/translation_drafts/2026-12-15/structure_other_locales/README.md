@@ -37,3 +37,17 @@ with its title omitted pending localization. Review wording before reuse.
 Added historical §2.3 as a provisional §4.3 excerpt and rebased the Proxy
 Divergence link. Current §4.3 says “evaluation scope” and separates measure
 constraints into subitems. Reconcile those changes before acceptance.
+
+## Current-source continuation
+
+For all 13 locales, §4.3 now separates the measure constraints and names evaluation scope. §4.2 reuses the historical body with a current-source scope note. §4.4 adapts the opening, defect cases and interim assessment safeguard, retaining corresponding historical text. §5 drafts the prose and consistency conditions. These are unreviewed excerpts, not complete integrated files. Trace, definition and navigation widgets, remaining §§3.1–3.4 lists and prose, and semantic link review remain. Historical provenance and terminology require verification. Published files remain unchanged.
+
+## Component continuation
+
+The 13 locales now have separate §§3.1–3.4 continuation drafts covering the fields,
+exclusions and component requirements. The historical section prose supplies the
+matching fields. Scope references now name Subcores 3-D to 3-O, and §3.4 includes
+the rule that failure and measure layers need not correspond. The existing
+opening excerpts precede these continuations. Headings, Trace widgets and
+navigation remain to be integrated and reviewed. Verify historical provenance,
+terminology and semantic fidelity before any synchronization.

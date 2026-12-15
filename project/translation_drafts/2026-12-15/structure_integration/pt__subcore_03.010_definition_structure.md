@@ -213,7 +213,7 @@ Quando essas regras de avaliação forem postas à prova, o julgamento deve se b
 
 A parte de Conformidade (C) declara as condições do mundo real que devem ser verdadeiras para que um termo seja cumprido. Deve se basear em comportamentos e efeitos observáveis — não nas afirmações, documentos ou intenções declaradas pelo próprio sistema.
 
-Nas definições individuais de termos de Chapter Three, a parte de Conformidade (C) aparece sob o título **What must hold**. Os campos funcionam assim:
+Em cada entrada de definição dos Subcores 3-D a 3-O, a parte de Conformidade (C) aparece sob o título **O que deve se manter**. Os campos funcionam assim:
 
 - **Primary failure:** quando o termo é violado na camada primária — por exemplo, quando a medida principal é vazia, não rastreável ou contradita pelo funcionamento real do sistema.
 - **Secondary failure:** *(quando aplicável)* quando o termo é violado na camada secundária — por exemplo, quando a verificação primária parece estável, mas algo mais amplo ainda frustra o termo, como falha de um sistema do qual depende ou de um sistema conectado com o qual interage.
@@ -319,7 +319,7 @@ Uma leitura razoável que enfraqueça salvaguardas, estreite a verificação ou 
 </details>
 
 
-<strong><span style="color: #2563eb;">Definição:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Previsibilidade](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *Em termos simples, uma definição precisa manter sua coerência em toda a estrutura de definições no mundo real. Suas partes devem se alinhar da mesma forma na operação normal, degradada e sob pressão adversarial, ao longo do tempo, nas interações com outros sistemas, em toda situação razoavelmente previsível e sob toda leitura razoável de suas palavras.*
 

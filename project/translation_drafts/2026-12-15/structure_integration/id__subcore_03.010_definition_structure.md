@@ -212,7 +212,7 @@ Ketika aturan penilaian ini diuji, putusan harus berlandaskan bukti nyata yang c
 
 Bagian Kepatuhan (C) menyatakan kondisi dunia nyata yang harus berlaku agar suatu istilah terpenuhi. Bagian ini harus bertumpu pada perilaku dan dampak yang dapat diamati — bukan klaim, dokumen, atau niat yang dinyatakan sistem itu sendiri.
 
-Dalam definisi istilah individual di Chapter Three, bagian Kepatuhan (C) muncul di bawah judul **Hal yang harus berlaku**. Bidangnya berfungsi sebagai berikut:
+Dalam setiap entri definisi pada Subcore 3-D sampai 3-O, bagian Kepatuhan (C) muncul di bawah judul **Apa yang harus berlaku**. Bidangnya berfungsi sebagai berikut:
 
 - **Kegagalan utama:** saat istilah dilanggar pada lapisan utama — misalnya ukuran utama kosong, tidak dapat dilacak, atau bertentangan dengan cara kerja sistem yang sesungguhnya.
 - **Kegagalan sekunder:** *(jika berlaku)* saat istilah dilanggar pada lapisan sekunder — misalnya pemeriksaan utama tampak stabil tetapi hal yang lebih luas tetap menggagalkan istilah, seperti kerusakan sistem yang menjadi sandaran atau sistem terkait yang berinteraksi dengannya.
@@ -316,7 +316,7 @@ Jika satu pembacaan yang wajar melemahkan perlindungan, mempersempit pemeriksaan
 </details>
 
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keterdugaan](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *Dalam istilah sederhana: definisi harus tetap utuh di seluruh tumpukan definisi dalam dunia nyata. Bagian-bagiannya harus tetap selaras dalam operasi normal, terdegradasi, dan di bawah tekanan adversarial, sepanjang waktu, dalam interaksi dengan sistem lain, pada setiap situasi yang dapat diperkirakan secara wajar, dan menurut setiap pembacaan wajar atas kata-katanya.*
 

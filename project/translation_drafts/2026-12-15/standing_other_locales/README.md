@@ -38,3 +38,26 @@ Thirteen unreviewed §3.3 prose drafts and linked targets are in `*__section_3_3
 ## Limits partial pass
 
 All 13 locales have §3.2 introduction and first limit group in `*__section_3_2_limits_partial.md`. The rights-trade limits and public-health exception remain untranslated. Labels, list structure, terminology and links need review.
+
+
+## Section 7 source routing
+
+All 13 locales now have unreviewed §7 opening drafts in
+`*__section_7_opening.md` and §7.1–7.3 source pointers and application limits
+in `*__sections_7_1_7_3_limits.md`. Trace and heading labels retain English
+pending review. The opening condenses the source list into prose. Sections
+1, 3.4, 4–6 and 8–11 and the remaining §3.2 limits still need drafting or
+alignment. These excerpts require source-structure assembly and independent
+fluent semantic, terminology and link review. No published translations changed.
+
+
+## Section 8 partial rules
+
+Each locale has an unreviewed `*__section_8_rules_partial.md` excerpt covering
+the five-times progression, assignment prerequisites and safeguards,
+proportionality and separation of conduct character. English headings remain.
+The human-readable calibration anchor, full source chart and its labels,
+nine-row Table 2, implementation interop note and full source structure still
+need drafting or alignment. The excerpt is not a complete §8 translation.
+Sections 9–11 remain outstanding. Fluent semantic, terminology and link review
+is required before any synchronization.

@@ -132,5 +132,19 @@ All excerpts and assemblies remain unreviewed. Historical source groups are
 candidate baselines unless individual provenance is verified. Published
 translations and review attestations remain unchanged.
 
+## Structure and standing continuation, 2026-12-15
+
+The passes began at `846c25816`. The historical changed-line estimates remain
+33% for definition structure and 65% for standing measurement. The estimates
+are proxies and do not measure actual token use.
+
+| English source | Method and evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | Selective reuse with new drafting. [Group B](2026-12-15/structure_integration/README.md) scope and link updates, and [other-locale](2026-12-15/structure_other_locales/README.md) §3–5 lists and prose. | Reconcile Trace, navigation, remaining labels and retained wording. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse. [Group B](2026-12-15/standing_fresh/README.md) and [other-locale](2026-12-15/standing_other_locales/README.md) §7.1–7.3 and §8 excerpts cover all 19 locales. | Complete §8 table, diagram and implementation note, §§9–11 and earlier gaps. Integrate excerpts and review terminology. |
+
+All drafts remain unreviewed. Source links and section coverage do not
+establish semantic fidelity or authorize publication.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

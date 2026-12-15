@@ -17,3 +17,7 @@ English source. Clear navigation labels and selected linked titles were
 localized in the widgets. English explanations, longer titles and Trace
 annotations still require localization and semantic review. The §2 prose
 requires independent fidelity and terminology review.
+
+## Entry scope check
+
+§3.4 now specifies each definition entry in Subcores 3-D to 3-O. §5 Foreseeability link labels were localized. These changes remain unreviewed.

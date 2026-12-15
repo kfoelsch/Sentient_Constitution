@@ -213,7 +213,7 @@ Subcore 3-D부터 3-O까지의 각 정의 항목에서 측정(M)과 평가(A)는
 
 준수 부분(C)은 용어가 충족되기 위해 실세계에서 성립해야 할 조건을 정한다. 시스템 자신의 주장, 문서, 표명된 의도가 아니라 관찰 가능한 행위와 효과를 토대로 해야 한다.
 
-Chapter Three의 개별 용어 정의에서 준수(C)는 **성립해야 하는 것**이라는 표제 아래에 둔다. 필드는 다음과 같다.
+하위헌법 3-D부터 3-O까지의 각 정의 항목에서 준수(C)는 **성립해야 하는 것**이라는 표제 아래에 둔다. 필드는 다음과 같다.
 
 - **주요 실패:** 주요 층위에서 용어를 위반하는 경우 — 예컨대 핵심 측정 항목이 속이 비었거나, 추적할 수 없거나, 실제 시스템 작동 방식과 모순되는 경우.
 - **보조 실패:** *(해당하는 경우 사용)* 보조 층위에서 용어를 위반하는 경우 — 예컨대 주요 검토는 안정적으로 보여도 의존 시스템의 붕괴나 상호 작용하는 연결 시스템처럼 더 넓은 문제가 용어를 무력화하는 경우.
@@ -321,7 +321,7 @@ Chapter Three의 개별 용어 정의에서 준수(C)는 **성립해야 하는 �
 </details>
 
 
-<strong><span style="color: #2563eb;">정의:</span></strong> [Foreseeability](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">정의:</span></strong> [예견 가능성](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
 
 *쉽게 말해 정의는 문서상으로만이 아니라 실제 정의 체계 전체에서 일관되어야 한다. 정상 작동, 저하된 작동, 적대적 압력, 시간의 경과, 다른 시스템과의 상호작용, 합리적으로 예견 가능한 모든 상황과 문구의 모든 합리적 해석에서 각 부분이 일치해야 한다.*
 

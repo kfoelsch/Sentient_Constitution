@@ -1,5 +1,13 @@
 <!-- Unreviewed §7 opening; source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. -->
 
+<details>
+<summary>Trace</summary>
+
+- [Subcore 10-C §5](../../../../subcore_10.030_route_descriptor_constitutional_input_tables.md#5-constitutional-input-tables)
+- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)
+
+</details>
+
 ### 7. 축 배정을 위한 헌법적 입력
 
 *슬롯 선택 전 측정할 기준, 이익, 의무, 피해 또는 위반을 정하는 헌법 출처를 식별한다. 정규 출처를 적용하며 이 경로 확인을 추가 점수나 대체 정의로 만들지 않는다.*
