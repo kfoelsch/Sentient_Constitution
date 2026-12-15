@@ -644,9 +644,12 @@ long-bullet-list-audit:
 long-bullet-list-audit-test:
 	$(PYTHON) tools/test_find_long_bullet_lists.py
 
-# CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, and corpus.
+# CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, corpus, and support documents.
 custodian-signoff-audit:
 	$(PYTHON) tools/custodian_signoff_audit.py --root .
+
+support-docs-inventory:
+	$(PYTHON) tools/custodian_signoff_audit.py --root . --write-inventory
 
 # SPELLING-US-01: a British spelling that a sweep removed ("licence") fails; older British spellings are counted and do not fail.
 spelling-us-audit:
@@ -1199,4 +1202,4 @@ ai-corpus-help:
 	@echo "  4. Never edit ai_corpus/ files directly"
 	@echo "  5. make regression includes ai-manifest-validate"
 
-.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit
+.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory

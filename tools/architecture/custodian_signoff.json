@@ -1,5 +1,5 @@
 {
-  "note": "Custodian sign-off ledger across core, subcore, and implementation corpus files. All 35 core files (100%) are signed off on, plus signed-off subcore files.",
+  "note": "Custodian sign-off ledger across core, subcore, implementation corpus, and support documents. All 35 core files (100%) are signed off on, plus signed-off subcore files.",
   "signed_off": [
     "core_00.000_preamble.md",
     "core_01.000_constitutional_map.md",

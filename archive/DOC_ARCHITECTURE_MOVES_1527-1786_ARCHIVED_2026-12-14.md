@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1527–1785
+# Archived doc_architecture move history: moves 1527–1786
 
 Archived on 2026-12-14 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -542,3 +542,5 @@ Follow-up wording, same sitting, at the custodian's request to clarify: §3 *Sep
 **One thousand seven hundred and eighty-fourth move (Subcore 3-O1 participation definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the participation definitions while retaining their existing scope, exclusions, and data-type notes. Corrected the LEQU unified-scale references to Subcore 10-D §8. Restored move 1783 to the move log after its entry was inserted into a navigation paragraph. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and eighty-fifth move (Subcore 7-R §4 plain-English callout rewrite; wording only; custodian decision; 2026-12-14; committed).** At the custodian's request, rewrote the *In plain terms* callout in [Subcore 7-R §4](../subcore_07.180_public_contracting_office.md#4-open-fair-bidding-and-materiality-tiers) into shorter, everyday English covering big contracts, small everyday purchases, and pre-vetted emergency backup contractors. No change of meaning.
+
+**One thousand seven hundred and eighty-sixth move (Subcore 3-O2 status and agency definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the sentience, stakeholder-choice, agency, and developing-sentient entries. Corrected Chapter Sixteen and Chapter Twenty numeric references and refreshed the Chapter Three worked examples from their canonical homes. No duty, authority, threshold, clock, or scope changed.

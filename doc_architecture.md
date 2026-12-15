@@ -1652,11 +1652,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 1109–1526:** Archived 2026-12-13 in [archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md](archive/DOC_ARCHITECTURE_MOVES_1109-1526_ARCHIVED_2026-12-13.md) (base commit `e24c395`). Entries retain their original wording.
 
-**Historical moves 1527–1785:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1785_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1785_ARCHIVED_2026-12-14.md) (base commit `ad5b6ab3f`). Entries retain their original wording.
+**Historical moves 1527–1786:** Archived 2026-12-14 in [archive/DOC_ARCHITECTURE_MOVES_1527-1786_ARCHIVED_2026-12-14.md](archive/DOC_ARCHITECTURE_MOVES_1527-1786_ARCHIVED_2026-12-14.md) (base commit `e0cf91dd8`). Entries retain their original wording.
 
 **Historical moves 1714–1774:** Archived 2026-12-15 in [archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md](archive/DOC_ARCHITECTURE_MOVES_1714-1774_ARCHIVED_2026-12-15.md) (base commit `78777af`). Entries retain their original wording.
-
-**One thousand seven hundred and eighty-sixth move (Subcore 3-O2 status and agency definition cleanup; custodian asked to continue; 2026-12-14; committed).** Applied Covers, Rule, and Not a defense to the sentience, stakeholder-choice, agency, and developing-sentient entries. Corrected Chapter Sixteen and Chapter Twenty numeric references and refreshed the Chapter Three worked examples from their canonical homes. No duty, authority, threshold, clock, or scope changed.
 
 **One thousand seven hundred and eighty-seventh move (CONSISTENCY-CHECK-01; custodian decision; 2026-12-15; committed).** New Subcore 17-A *Shared Technical Standards* (subcore_17.010_shared_technical_standards.md), attached to Chapter Seventeen §3.2. Its §3 to §6 are CF-16.440 §8 *Standard-Setting Constraints*, §11 *Departure and Variance*, §12 *Cross-Jurisdiction Recognition* and §15 *Research and Uncertainty-Reduction Authority*, moved verbatim because adopters cannot change them; §1 and §2 are new. CF-16.440 keeps stubs with pointers. Cites in Subcore 11-A now point to the subcore. The new file is registered in README, the footer audit, chapter_numbers.json and the subcore tracker, and Chapter Seventeen names it in its reader guidance. The Chapter Seventeen and Chapter Eighteen footers now link to it. The CF section glosses for the moved sections were removed. No rule changes.
 
@@ -1755,5 +1753,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **One thousand eight hundred and thirty-second move (Custodian sign-off on Subcore 7-A Electoral Office; custodian decision; 2026-12-14; committed).** Recorded custodian sign-off on [Subcore 7-A](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office) (*Electoral Office*) in `tools/architecture/custodian_signoff.json`.
 
 **One thousand eight hundred and thirty-third move (Subcore 3 review status and Self-Healing wording, custodian asked to continue, 2026-12-14, uncommitted).** Clarified that the root-cause obligation stays open when recovery closes a defective condition, as the existing failure rule requires. Updated the review tracker with the cleanup status and the certification reopening question for custodian sign-off. No duties or scope changed.
+
+**One thousand eight hundred and thirty-fourth move (Support Documents layer and inventory in custodian sign-off audit; custodian decision; 2026-12-14; committed).** At the custodian's direction, added a fourth **Support** layer (*Support Documents*) to `tools/custodian_signoff_audit.py` covering all reader-facing non-binding documents across six auto-discovered categories (Front Doors, Guides and Overviews, Adoption Kits, Easy-Entry Guides, Implementation Guides and References, and AI Corpus Guides), added `--inventory` and `--write-inventory` flags plus `make support-docs-inventory` in `Makefile`, and generated the clickable Support Documents inventory at `doc_architecture/generated/support_documents_inventory.md`.
 
 **Next file:** [README.md](README.md)
