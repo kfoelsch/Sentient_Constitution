@@ -181,6 +181,19 @@ An entirely home-based or entirely rotating workflow fails this section for ordi
 
 Where institution and forum rules both speak to the same body, the clearly adopted rule with the [Fullest Protective Effect](subcore_03.080_band_integrative.md#fullest-protective-effect) governs.
 
+
+<a id="35-bounds-every-adopter-keeps"></a>
+#### 3.5 Bounds Every Adopter Keeps
+
+*In plain terms: every forum chamber is treated as at least Class C, and in a Class A body a rotating member ordinarily serves no more than a year at a time unless someone outside approves a longer limit.*
+
+These bounds apply to every covered body, whatever the adopter publishes:
+
+- **Forum chambers are at least Class C:** for every Chapter Sixteen forum family, forum, adjudicative body, internal chamber, division, or designated panel, the institutional design class is at least the **Class C** (*coordination dependency*) floor, even if other governed systems are labeled below Class C. A chamber-creation document states the class under **CF-16.405 §8** (*Chamber Authority Composition and Service Mechanics*).
+- **Forum chambers, rotating spells:** for a forum chamber, **one calendar year** is treated as the ordinary **maximum** for a single rotating attachment spell unless the chamber-creation document publishes a longer ceiling and a brief justification.
+- **Class A, rotating spells:** the ordinary **maximum** of **one calendar year** for a single rotating attachment spell is **expected**; any **longer** published ceiling requires **independent external assurance** or **documented external participation** in the approval record under **CI-6.215 §2** (*External Assurance Triggers*).
+- **Other classes:** the attachment rules for Class B and Class C institutions are published under **CI-8.210 §3.3** (*Rotating Authority: Attachment Bounds*).
+
 ---
 
 ### 4. Governance Continuity When Governance Bodies Are Compromised

@@ -1754,4 +1754,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **One thousand seven hundred and sixty-fifth move (Subcore 3-L2 consistency check; chapter label and move number cleanup; custodian asked to continue; 2026-12-14; uncommitted).** Corrected the Burden-Reduction Duty owner-floor label from the former 27.000 to 20.000 §5, matching Chapter Twenty and the chapter numbering register. The link and owner remain unchanged. Corrected the duplicate number on the preceding CI-20.205 move to 1764, retaining both shared log entries. No duty, authority, threshold, clock, or scope changed. The focused scan remains at 31 long lists and 0 inline lists.
 
+**One thousand seven hundred and sixty-sixth move (CONSISTENCY-CHECK-01; custodian decision, 2026-12-15; committed).** New Subcore 6-A §3.5 (*Bounds Every Adopter Keeps*) holds, moved verbatim, the Class C floor for every forum chamber and its one-year ordinary maximum for a rotating spell (from CF-16.405 §8), and the Class A one-year expected maximum with its external-assurance condition (from CI-8.210 §3.3). The Class B and Class C guidance stays in CI-8.210 §3.3, which §3.5 names. CF-16.405 §8 and CI-8.210 §3.3 keep pointers. Time-reference baseline refreshed. No rule changes in substance.
+
 **Next file:** [README.md](README.md)

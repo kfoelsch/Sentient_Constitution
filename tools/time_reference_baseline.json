@@ -111,8 +111,8 @@
       "snippet": "*In plain terms: if power runs on a term or stretch between real votes, the written rules should say whether the community can end it early—"
     },
     {
-      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::duration::86252930a7cf",
-      "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), with one calendar year treated as the ordinary maximu"
+      "key": "corpus_forum/cf_16.405_forum_formation_chamber_structure.md::duration::2a0b93e15028",
+      "snippet": "the attachment-publication requirements in CJS-24.110 §1.2 (*Attachment publication*), within the one-year ordinary maximum for a rotating s"
     },
     {
       "key": "corpus_forum/cf_16.415_routing_operations_transfer_certification_representative_treatment.md::duration::0611efa5d411",
@@ -169,6 +169,14 @@
     {
       "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::duration::943bd780aa0e",
       "snippet": "CI-6.215 §1 — routine controls attestation plus urgency-scaled incident notice when something breaks (violations, corruption, control failur"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::08792d41cf8c",
+      "snippet": "Class A — the one-year ordinary maximum and its external-assurance condition are in [Subcore 6-A §3.5 Bounds Every Adopter Keeps], part of t"
+    },
+    {
+      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::duration::7b244b9a34fe",
+      "snippet": "For Class C, one calendar year is a suggested ordinary maximum; for Class B, publish minimum and maximum terms; for Class A, the bound is se"
     },
     {
       "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::duration::d352d0b658b4",
@@ -269,6 +277,14 @@
     {
       "key": "subcore_04.090_adoption_transition_architecture.md::duration::2e27c304e582",
       "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::92277e26d6ee",
+      "snippet": "*In plain terms: every forum chamber is treated as at least Class C, and in a Class A body a rotating member ordinarily serves no more than "
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::ad9621bf347a",
+      "snippet": "Forum chambers, rotating spells: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment "
     },
     {
       "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",
