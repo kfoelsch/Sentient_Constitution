@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed zh candidate for opening and section 1. -->
+# 第三章：基础定义
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">语料库中的位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> 本文件是**《有感知能力者宪章》的一部分**，只有与其余核心文本作为一个整体阅读时才**具有约束力**。本文件包含**第三章 A 部分**——读者指南、独立定义与依赖集群规则、附有字母索引的宪法指南针，以及作为示例的两个完整定义。
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">读者指南（非操作性）：阅读顺序与浅白语言说明</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> 浅白地说：请阅读**第二章**了解高层价值与方向，阅读**3-A 至 3-C 子核心**了解定义结构、完整性和核验机制，再阅读**第四章**了解基本权利底线。然后回到本章，以便在解释、审计和裁决中准确使用术语。（其他章节，包括**第十四章** *不当行为*和**第十章** *Standing*，适用各自的阅读路径。它们不能替代第四章的权利底线，也不能替代 3-A 至 3-C 子核心的定义机制。）
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+第三章是**基础定义**的宪法权威所在地，包括**权力层级与内部序列**以及**语料库**。
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. 目的、角色与范围
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*浅白地说：本章是词典。每个已定义术语都有一个正式所在地。后续章节应用这些术语，不会暗中重新定义。*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**目的：**第三章说明每个基础术语的含义，包括权力层级与内部序列以及语料库，并指出其唯一正式所在地（**第 2 节**）。
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**角色：**本章是定义结构中的命名层，保存其他层所使用的术语：
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- 本章的子核心提供本章视为固定的机制：
+  - [3-A 子核心](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)说明每个定义如何构建；
+  - [3-B 子核心](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)说明未满足适用定义意味着什么；以及
+  - [3-C 子核心](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)说明谁必须证明合规以及如何证明。
+- 3-D 至 3-O 子核心完整收录每个定义。3-D 至 3-I 为每项目标和支柱各设一个顶层文件，3-J 为宪法绩效测量系列设一个顶层文件，3-K 至 3-O 为每个层带各设一个文件，如[指南针](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map)所列。本章提供概览。
+- 后续章节和实施文本依照**第 2 节**规则应用第三章术语。
+- [第四章](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights)载有权利底线。请阅读该章了解权利本身，再返回此处以便在解释、审计和裁决中准确使用术语。
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+其他章节调用第三章定义后，须遵守两项规则：
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- 调用独立定义后，必须完整满足其本体、测量、评估和合规部分（**第 3 节**）；以及
+- 依赖集群的成员必须共同满足，不能以任何一个成员绕过其余成员（**第 4 节**）。
 
-**Chapter scope:** The chapter covers:
+**本章范围：**包括：
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- 正典所在地与禁止重复规则（**第 2 节**）；
+- 独立定义规则（**第 3 节**）和依赖集群规则（**第 4 节**）；
+- 定义与证明如何运作，每项保障用一行概述，完整规则见本章子核心文件（**第 5 节**）；
+- 定义指南针与地图以及指出各定义所在地的字母索引（**第 6 节**）；以及
+- 两个完整定义，一个独立定义和一个依赖集群，完整展示每个定义的结构（**第 7 节**，本章结尾）。
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

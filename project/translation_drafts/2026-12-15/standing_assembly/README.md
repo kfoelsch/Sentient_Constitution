@@ -61,3 +61,6 @@ The Indonesian pilot remains generated separately by assemble_id.py.
 
 The non-Group-B §4 drafts express source tables as prose and lists. Table layout,
 Trace, English headings and semantic fidelity still require review.
+
+
+The non-Group-B §6.1 assemblies include display-label tables. Arabic, Spanish, French, Turkish and Chinese have translated label candidates. The other eight retain English labels. All require terminology review; slot assignment remains governed by §8.

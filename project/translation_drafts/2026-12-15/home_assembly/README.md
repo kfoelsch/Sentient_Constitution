@@ -16,7 +16,9 @@ The six Group B locales have staged prose, compass tables, directory labels
 and partial examples. Arabic, Bengali, Spanish and Persian also have new opening and §1 candidates.
 Hindi and Tamil also have opening and §1 candidates.
 Thai and Telugu also have opening and §1 candidates.
-The other 5 locales have no identified §1 draft,
+Turkish and Urdu also have opening and §1 candidates.
+French, Vietnamese and Chinese also have opening and §1 candidates.
+No locales remain without an opening and §1 candidate.
 limited §§2–4 passages, §5 proof text, §6 directory and compass prose, and
 selected §7 fields. They lack localized compass tables and most example
 fields. Spanish has only the historical §7.2 plain-language line.

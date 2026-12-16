@@ -272,5 +272,15 @@ structural checks do not establish semantic fidelity.
 These candidates remain unreviewed and unpublished. Historical changed-line
 estimates remain unchanged.
 
+## Labels and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) completes opening and §1 candidates for all 19 locales, including French, Vietnamese and Chinese. | Mixed fields, English example scaffolding and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) integrates §6.1 labels for all 13 non-Group-B locales. Five have translated candidates and eight retain marked English labels. | Compare all labels and table layouts. §6.2 scaling rules, full Trace and earlier section gaps remain open. |
+
+The candidates remain unreviewed and unpublished. The source-based cost
+estimates are unchanged.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

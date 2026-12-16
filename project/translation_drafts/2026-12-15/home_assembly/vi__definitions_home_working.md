@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed vi candidate for opening and section 1. -->
+# CHƯƠNG BA: CÁC ĐỊNH NGHĨA NỀN TẢNG
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Vị trí trong bộ văn bản (không mang tính vận hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> Tệp này **là một phần của Hiến pháp Chúng sinh Có tri giác** và chỉ **có hiệu lực ràng buộc cùng với** phần cốt lõi còn lại khi được đọc như một văn bản thống nhất. Tệp gồm **Chương Ba, Phần A** — hướng dẫn người đọc, quy tắc về định nghĩa độc lập và nhóm phụ thuộc, la bàn hiến pháp cùng danh mục chữ cái, và hai định nghĩa đầy đủ làm ví dụ.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Hướng dẫn người đọc (không mang tính vận hành): trình tự đọc và ghi chú bằng ngôn ngữ giản dị</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> Nói đơn giản: đọc **Chương Hai** về các giá trị và định hướng cấp cao, **các tiểu lõi 3-A đến 3-C** về cơ chế cấu trúc, tính toàn vẹn và xác minh định nghĩa, và **Chương Bốn** về nền tảng tối thiểu của các quyền cơ bản. Sau đó quay lại chương này để dùng thuật ngữ chính xác trong giải thích, kiểm toán và xét xử. (Các chương khác, gồm **Chương Mười Bốn** *Hành vi sai trái* và **Chương Mười** *Standing*, áp dụng theo lộ trình đọc riêng. Chúng không thay thế nền tảng quyền ở Chương Bốn hoặc cơ chế định nghĩa của các tiểu lõi 3-A đến 3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+Chương Ba là nơi có thẩm quyền theo hiến pháp đối với **các định nghĩa nền tảng**, gồm **Thứ bậc thẩm quyền và Trật tự nội bộ** cùng **Bộ văn bản**.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. Mục đích, vai trò và phạm vi
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*Nói đơn giản: chương này là cuốn từ điển. Mỗi thuật ngữ được định nghĩa có một vị trí chính thức. Các chương sau áp dụng thuật ngữ đó, không âm thầm định nghĩa lại.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**Mục đích:** Chương Ba giải thích nghĩa của từng thuật ngữ nền tảng, gồm Thứ bậc thẩm quyền và Trật tự nội bộ cùng Bộ văn bản, và vị trí chính thức duy nhất của thuật ngữ đó (**mục 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**Vai trò:** Chương này là lớp đặt tên trong cấu trúc định nghĩa và giữ các thuật ngữ mà những lớp khác sử dụng:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- Các tiểu lõi của chương cung cấp cơ chế mà chương này xem là cố định:
+  - [Tiểu lõi 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) giải thích cách xây dựng mỗi định nghĩa;
+  - [Tiểu lõi 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) giải thích ý nghĩa của việc không đáp ứng một định nghĩa áp dụng; và
+  - [Tiểu lõi 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) giải thích ai phải chứng minh sự tuân thủ và chứng minh bằng cách nào.
+- Các tiểu lõi 3-D đến 3-O trình bày đầy đủ từng định nghĩa. Có một tệp đỉnh cho mỗi mục tiêu và trụ cột (3-D đến 3-I), một tệp đỉnh cho họ đo lường Hiệu suất Hiến pháp (3-J), và một tệp cho mỗi dải (3-K đến 3-O), như [la bàn](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) liệt kê. Chương này cung cấp phần tổng quan.
+- Các chương sau và văn bản triển khai áp dụng thuật ngữ của Chương Ba theo quy tắc ở **mục 2**.
+- [Chương Bốn](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) có nền tảng quyền. Hãy đọc chương đó để biết các quyền, rồi trở lại đây để dùng thuật ngữ chính xác trong giải thích, kiểm toán và xét xử.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+Hai quy tắc chi phối cách chương khác đáp ứng một định nghĩa ở Chương Ba khi viện dẫn định nghĩa đó:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- khi được viện dẫn, định nghĩa độc lập phải được đáp ứng đầy đủ trong các phần Bản thể, Đo lường, Đánh giá và Tuân thủ (**mục 3**); và
+- phải đáp ứng đồng thời các thành viên của nhóm phụ thuộc, không thành viên nào được dùng để lách các thành viên còn lại (**mục 4**).
 
-**Chapter scope:** The chapter covers:
+**Phạm vi chương:** gồm:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- quy tắc về vị trí chuẩn tắc và không trùng lặp (**mục 2**);
+- quy tắc cho định nghĩa độc lập (**mục 3**) và nhóm phụ thuộc (**mục 4**);
+- cách định nghĩa và chứng minh vận hành, mỗi bảo đảm được tóm tắt trong một dòng, các quy tắc đầy đủ nằm trong tệp tiểu lõi (**mục 5**);
+- la bàn và bản đồ định nghĩa cùng danh mục chữ cái cho biết vị trí từng định nghĩa (**mục 6**); và
+- hai định nghĩa đầy đủ, một độc lập và một nhóm phụ thuộc, làm ví dụ trọn vẹn về cấu trúc của mỗi định nghĩa (**mục 7**, phần cuối chương).
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

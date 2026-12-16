@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed fr candidate for opening and section 1. -->
+# CHAPITRE TROIS : DÉFINITIONS FONDAMENTALES
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Place dans le corpus (non opératoire) : structure du fichier et règles de lecture</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> Ce fichier fait **partie de la Constitution des êtres sentients** et n’est **contraignant qu’avec** le reste du noyau, lu comme un seul texte. Il contient le **chapitre trois, partie A** — guide de lecture, règles pour les définitions indépendantes et les groupes dépendants, boussole constitutionnelle avec son répertoire alphabétique et deux définitions complètes à titre d’exemples.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Guide de lecture (non opératoire) : ordre de lecture et note en langage simple</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> En langage simple : lisez le **chapitre deux** pour les valeurs et l’orientation générales, les **sous-noyaux 3-A à 3-C** pour les mécanismes de structure, d’intégrité et de vérification des définitions, et le **chapitre quatre** pour le socle minimal des droits fondamentaux. Revenez ensuite à ce chapitre pour la précision des termes dans l’interprétation, l’audit et le jugement. (Les autres chapitres, dont le **chapitre quatorze** *Inconduite* et le **chapitre dix** *Standing*, s’appliquent selon leurs propres parcours de lecture. Ils ne remplacent ni le socle des droits du chapitre quatre ni les mécanismes de définition des sous-noyaux 3-A à 3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+Le chapitre trois est le lieu constitutionnel des **définitions fondamentales**, notamment de la **Hiérarchie des autorités et de l’ordre interne** et du **Corpus**.
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. Objet, rôle et portée
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*En termes simples : ce chapitre est le dictionnaire. Chaque terme défini a un seul emplacement officiel. Les chapitres suivants appliquent ces termes sans les redéfinir discrètement.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**Objet :** le chapitre trois indique le sens de chaque terme fondamental, y compris la Hiérarchie des autorités et de l’ordre interne et le Corpus, ainsi que son emplacement officiel unique (**section 2**).
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**Rôle :** le chapitre constitue la couche de dénomination de la structure des définitions et contient les termes sur lesquels les autres couches s’appuient :
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- Ses sous-noyaux fournissent les mécanismes que le présent chapitre tient pour fixes :
+  - [Sous-noyau 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) explique comment chaque définition est construite ;
+  - [Sous-noyau 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) explique ce que signifie le non-respect d’une définition applicable ; et
+  - [Sous-noyau 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) précise qui doit prouver la conformité et comment.
+- Les sous-noyaux 3-D à 3-O contiennent chaque définition intégralement. Un fichier de sommet correspond à chaque finalité et pilier (3-D à 3-I), un fichier de sommet à la famille de mesure de la Performance constitutionnelle (3-J) et un fichier à chaque bande (3-K à 3-O), comme l’indique la [boussole](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). Ce chapitre en donne la vue d’ensemble.
+- Les chapitres suivants et les textes de mise en œuvre appliquent les termes du chapitre trois selon la règle de la **section 2**.
+- Le [chapitre quatre](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) contient le socle des droits. Lisez-le pour connaître les droits eux-mêmes, puis revenez ici pour la précision des termes dans l’interprétation, l’audit et le jugement.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+Deux règles déterminent comment un autre chapitre satisfait une définition du chapitre trois lorsqu’il l’invoque :
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- une définition indépendante invoquée doit être satisfaite dans son intégralité, dans ses parties ontologique, de mesure, d’évaluation et de conformité (**section 3**) ; et
+- les membres d’un groupe dépendant doivent être satisfaits ensemble, sans qu’un membre puisse servir à contourner les autres (**section 4**).
 
-**Chapter scope:** The chapter covers:
+**Portée du chapitre :** il couvre :
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- la règle de l’emplacement canonique et de la non-duplication (**section 2**) ;
+- les règles des définitions indépendantes (**section 3**) et des groupes dépendants (**section 4**) ;
+- le fonctionnement des définitions et de la preuve, résumé en une ligne par garantie, les règles complètes figurant dans les fichiers des sous-noyaux du chapitre (**section 5**) ;
+- la boussole et la carte des définitions, avec son répertoire alphabétique indiquant où trouver chaque définition (**section 6**) ; et
+- deux définitions complètes, une définition indépendante et un groupe dépendant, présentées comme exemples complets de la structure de chaque définition (**section 7**, à la fin du chapitre).
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 

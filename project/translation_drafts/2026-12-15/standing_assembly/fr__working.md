@@ -195,7 +195,25 @@ Le tableau présente côte à côte les noms des neuf positions des deux axes. L
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: fr__section_6_1_labels.md; unreviewed. -->
+
+Les noms sont destinés à l’affichage; §8 détermine la position.
+
+| s | Contribution Axis | Violation Axis |
+| ---: | --- | --- |
+| 1 | Contribution de base mineure | Impact constitutionnel mineur |
+| 2 | Contribution de base modeste | Impact constitutionnel faible |
+| 3 | Contribution positive substantielle | Impact constitutionnel substantiel |
+| 4 | Contribution positive importante | Impact constitutionnel important |
+| 5 | Contribution sérieuse positive de gestion | Impact constitutionnel sérieux |
+| 6 | Contribution majeure positive de gestion | Impact constitutionnel majeur |
+| 7 | Champion reconnu | Impact constitutionnel sévère |
+| 8 | Champion distingué | Impact constitutionnel grave |
+| 9 | Champion exemplaire | Impact constitutionnel catastrophique |
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)
+
+> **Gap / review needed (§6.1):** Translated display-label candidates; verify terminology. Table layout and label meaning require fluent review.
 
 ### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
 

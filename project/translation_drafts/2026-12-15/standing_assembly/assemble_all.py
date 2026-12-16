@@ -96,10 +96,16 @@ def other(locale):
     for section, name in (("5.1", "section_5_1_catalog"), ("5.2", "section_5_2_catalog")):
         label(section)
         parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
+        if section == "6.1":
+            parts.append(f"<!-- Draft: {locale}__section_6_1_labels.md; unreviewed. -->\n\n"
+                         + READ("section_6_1_labels", HERE, locale))
         gap(section)
     for section, name in (("6", "section_6_plain"), ("6.1", "section_6_1_plain"), ("6.2", "section_6_2_plain")):
         label(section)
         parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
+        if section == "6.1":
+            parts.append(f"<!-- Draft: {locale}__section_6_1_labels.md; unreviewed. -->\n\n"
+                         + READ("section_6_1_labels", HERE, locale))
         gap(section)
     add("section_7_opening", read("section_7_opening"))
     add("sections_7_1_7_3_limits", read("sections_7_1_7_3_limits"))

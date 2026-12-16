@@ -195,7 +195,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: zh__section_6_1_labels.md; unreviewed. -->
+
+名称仅用于显示，位置由§8确定。
+
+| s | Contribution Axis | Violation Axis |
+| ---: | --- | --- |
+| 1 | 轻微基线贡献 | 轻微宪法影响 |
+| 2 | 小幅基线贡献 | 小幅宪法影响 |
+| 3 | 实质性正面贡献 | 实质性宪法影响 |
+| 4 | 显著正面贡献 | 显著宪法影响 |
+| 5 | 严重的正向管理贡献 | 严重宪法影响 |
+| 6 | 重大的正向管理贡献 | 重大宪法影响 |
+| 7 | 公认的倡导者 | 严峻宪法影响 |
+| 8 | 杰出的倡导者 | 极严重宪法影响 |
+| 9 | 典范的倡导者 | 灾难性宪法影响 |
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)
+
+> **Gap / review needed (§6.1):** Translated display-label candidates; verify terminology. Table layout and label meaning require fluent review.
 
 ### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
 

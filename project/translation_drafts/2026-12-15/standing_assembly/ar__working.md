@@ -195,7 +195,25 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
-> **Gap / review needed (§6.1):** Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open.
+<!-- Draft: ar__section_6_1_labels.md; unreviewed. -->
+
+الأسماء للعرض فقط ولا تحدد الخانة؛ §8 يحددها.
+
+| s | Contribution Axis | Violation Axis |
+| ---: | --- | --- |
+| 1 | مساهمة أساسية طفيفة | أثر دستوري طفيف |
+| 2 | مساهمة أساسية صغيرة | أثر دستوري صغير |
+| 3 | مساهمة إيجابية كبيرة | أثر دستوري كبير |
+| 4 | مساهمة إيجابية مهمة | أثر دستوري مهم |
+| 5 | مساهمة إيجابية جادة في الرعاية | أثر دستوري جاد |
+| 6 | مساهمة إيجابية كبرى في الرعاية | أثر دستوري كبير جداً |
+| 7 | بطل معترف به | أثر دستوري شديد |
+| 8 | بطل متميز | أثر دستوري جسيم |
+| 9 | بطل نموذجي | أثر دستوري كارثي |
+
+[Canonical source](../../../../subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)
+
+> **Gap / review needed (§6.1):** Translated display-label candidates; verify terminology. Table layout and label meaning require fluent review.
 
 ### [6.2 Shared Impact-Scaling Rules](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules) (English source heading)
 

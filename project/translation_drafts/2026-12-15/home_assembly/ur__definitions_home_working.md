@@ -2,61 +2,59 @@
 Historical and AI-assisted candidates require fluent review. English fallback,
 untranslated headings and mixed-language passages remain. Do not synchronize. -->
 
-<!-- EN source fallback: opening placement and reading widgets. -->
+<!-- Opening: unreviewed localized candidate. -->
 
 <a id="chapter-three-foundational-definitions"></a>
-# CHAPTER THREE: FOUNDATIONAL DEFINITIONS
+<!-- Unreviewed ur candidate for opening and section 1. -->
+# باب سوم: بنیادی تعریفیں
 <details>
-<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">مجموعے میں مقام (غیر نافذ کنندہ): فائل کی ساخت اور پڑھنے کے قواعد</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Three, Part A** — reader guidance, the rules for independent definitions and dependent clusters, the constitutional compass with its alphabetical directory, and two complete definitions as examples.
+> یہ فائل **باشعور ہستیوں کے آئین کا حصہ** ہے اور صرف باقی بنیادی متن کے ساتھ ایک متن کے طور پر پڑھے جانے پر **پابند کرتی ہے**۔ اس میں **باب سوم، حصہ الف** ہے — قاری کی رہنمائی، آزاد تعریفوں اور منحصر مجموعوں کے قواعد، حروف تہجی کی فہرست کے ساتھ آئینی قطب نما، اور مثال کے طور پر دو مکمل تعریفیں۔
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">قاری کی رہنمائی (غیر نافذ کنندہ): پڑھنے کی ترتیب اور سادہ زبان میں نوٹ</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> عمومی اقدار اور سمت کے لیے **باب دوم**، تعریفوں کی ساخت، سالمیت اور تصدیق کے طریقوں کے لیے **ذیلی ابواب 3-A تا 3-C**، اور بنیادی حقوق کی کم از کم حد کے لیے **باب چہارم** پڑھیں۔ تعبیر، جانچ اور فیصلہ سازی میں اصطلاحات کی درستگی کے لیے اس باب کی طرف لوٹیں۔ (**باب چہاردہم** *بدعملی* اور **باب دہم** *Standing* سمیت دوسرے ابواب اپنے مطالعے کے راستوں پر لاگو ہوتے ہیں۔ وہ باب چہارم کی حقوق کی حد یا ذیلی ابواب 3-A تا 3-C کے تعریفی طریقوں کی جگہ نہیں لیتے۔)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+باب سوم **بنیادی تعریفوں** کا آئینی مستند مقام ہے، جن میں **اختیار کی تہہ بندی اور اندرونی درجہ بندی** اور **متنی مجموعہ** شامل ہیں۔
 
-<!-- §1: EN source fallback; no complete staged section. -->
+<!-- §1: unreviewed localized candidate. -->
 
-### 1. Purpose, Role, and Scope
+### 1. مقصد، کردار اور دائرہ
 
-*In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
+*سادہ الفاظ میں: یہ باب لغت ہے۔ ہر تعریف شدہ اصطلاح کا ایک سرکاری مقام ہے۔ بعد کے ابواب ان اصطلاحات کو لاگو کرتے ہیں اور خاموشی سے ان کی نئی تعریف نہیں بناتے۔*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**مقصد:** باب سوم بتاتا ہے کہ ہر بنیادی اصطلاح کا کیا مطلب ہے، جس میں اختیار کی تہہ بندی اور اندرونی درجہ بندی اور متنی مجموعہ شامل ہیں، اور اس کا واحد سرکاری مقام کہاں ہے (**حصہ 2**)۔
 
-**Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
+**کردار:** یہ باب تعریفوں کی ساخت میں نام دینے کی تہہ ہے اور ان اصطلاحات کو رکھتا ہے جن پر دوسری تہیں کام کرتی ہیں:
 
-- The chapter's subcore supplies the mechanics, which this chapter takes as fixed:
-  - [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) says how every definition is built;
-  - [Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
-  - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- Subcores 3-D to 3-O hold every definition in full: one apex file for each aim and leg (3-D to 3-I), an apex file for the Constitutional Performance measurement family (3-J), and one band file for each band (3-K to 3-O), listed in the [compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). This chapter is the overview.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- اس کے ذیلی ابواب وہ طریقے فراہم کرتے ہیں جنہیں یہ باب طے شدہ مانتا ہے:
+  - [ذیلی باب 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) بتاتا ہے کہ ہر تعریف کیسے بنتی ہے؛
+  - [ذیلی باب 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) بتاتا ہے کہ قابل اطلاق تعریف پوری نہ کرنے کا کیا مطلب ہے؛ اور
+  - [ذیلی باب 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) بتاتا ہے کہ تعمیل کس کو اور کیسے ثابت کرنی ہے۔
+- ذیلی ابواب 3-D تا 3-O ہر تعریف کو مکمل رکھتے ہیں۔ ہر مقصد اور جزو کے لیے ایک مرکزی فائل (3-D تا 3-I)، آئینی کارکردگی کی پیمائشوں کے خاندان کے لیے ایک مرکزی فائل (3-J)، اور ہر پٹی کے لیے ایک فائل (3-K تا 3-O) ہے، جیسا کہ [قطب نما](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) میں درج ہے۔ یہ باب ان کا جائزہ دیتا ہے۔
+- بعد کے ابواب اور نفاذی متن باب سوم کی اصطلاحات کو **حصہ 2** کے قاعدے کے مطابق لاگو کرتے ہیں۔
+- [باب چہارم](../../../../core_04.000_rights_part_a.md#chapter-four-foundational-rights) حقوق کی کم از کم حد رکھتا ہے۔ حقوق کے لیے اسے پڑھیں، پھر تعبیر، جانچ اور فیصلہ سازی میں اصطلاحات کی درستگی کے لیے یہاں لوٹیں۔
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+دو قواعد طے کرتے ہیں کہ دوسرا باب باب سوم کی تعریف کو استعمال کرنے پر کیسے پورا کرتا ہے:
 
-- an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
-- the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
+- آزاد تعریف کو استعمال کرنے پر اس کے وجودی، پیمائشی، تجزیاتی اور تعمیلی حصے مکمل پورے کرنے ہوتے ہیں (**حصہ 3**)؛ اور
+- منحصر مجموعے کے ارکان کو اکٹھا پورا کرنا ہوتا ہے، اور کوئی رکن باقیوں سے بچنے کا راستہ نہیں بن سکتا (**حصہ 4**)۔
 
-**Chapter scope:** The chapter covers:
+**باب کا دائرہ:** اس میں شامل ہیں:
 
-- the canonical home and non-duplication rule (**section 2**);
-- the rules for independent definitions (**section 3**) and for dependent clusters (**section 4**);
-- how definitions and proof work, stated in one line for each guarantee, with the full rules in the chapter's subcore files (**section 5**);
-- the compass and definition map, with its alphabetical directory, which says where each definition is found (**section 6**); and
-- two complete definitions, one independent definition and one dependent cluster, shown in full as examples of the structure every definition has (**section 7**, which closes the chapter).
-
-<a id="2-canonical-home-and-non-duplication-rule"></a>
-<a id="2-why-definitions-have-one-home"></a>
+- مستند مقام اور تکرار نہ کرنے کا قاعدہ (**حصہ 2**)؛
+- آزاد تعریفوں کے قواعد (**حصہ 3**) اور منحصر مجموعوں کے قواعد (**حصہ 4**)؛
+- تعریفیں اور ثبوت کیسے کام کرتے ہیں، ہر ضمانت کے لیے ایک سطر میں، مکمل قواعد باب کی ذیلی فائلوں میں (**حصہ 5**)؛
+- حروف تہجی کی فہرست کے ساتھ قطب نما اور تعریفوں کا نقشہ، جو ہر تعریف کا مقام بتاتا ہے (**حصہ 6**)؛ اور
+- ہر تعریف کی ساخت کی مکمل مثالوں کے طور پر ایک آزاد تعریف اور ایک منحصر مجموعہ (**حصہ 7**، باب کا اختتام)۔
 
 <!-- §2: EN source scaffold with selected unreviewed candidates and labels. -->
 
