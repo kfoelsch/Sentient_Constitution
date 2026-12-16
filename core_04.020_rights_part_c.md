@@ -233,6 +233,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 - **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too, as [hard content](subcore_03.090_band_participation_2.md#hard-content), under **Article XI-C** (*Hard Content*).
   - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XXII** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XVIII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
   - Substrate-class exclusion from this floor is non-compliant under the Chapter Three definition of [*Sentience Non-Exclusion*](subcore_03.090_band_participation_2.md#sentience-non-exclusion).
+
 **Limits on expression:**
 
 - **Limitations discipline:** Any limit on expression, press, or assembly must pass the tests in **Chapter Two §7.1** (*Limitation Discipline*), whether the limit falls under:

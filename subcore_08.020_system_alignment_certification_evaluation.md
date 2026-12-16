@@ -647,7 +647,7 @@ A system's own governance, incentives, and contestability are still evaluated he
 - the assigned stewardship, governance, and accountability roles, and who holds material authority and answers for what; and
 - the Institutional facts relied on, including its governance, accountable offices, and reward structures.
 
-It is published through the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-A §10 Type O baseline](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
+It is published through the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) at public-baseline fidelity, under the substitute and hold-back rules of the **[Subcore 4-A §10 Type O baseline](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions)**. For **Class A**, **Class B**, and **Class C** systems it is also part of the [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), and [§4.4.1 Type O Baseline Disclosure](#441-type-o-baseline-disclosure) verifies that it is actually published.
 
 For **Class L** and **Class P** systems the full Public Oversight Baseline Disclosure does not apply, but this certification data is still **Type O**. How much detail it carries follows the system class's transparency duty under [Subcore 8-A §7.6 Scaled-Duties Intensity](subcore_08.010_system_classification.md#76-scaled-duties-intensity). If a Class L or Class P system is reclassified to Class C or higher, the full baseline applies from reclassification.
 
@@ -790,7 +790,7 @@ Evaluation must reflect functional effect, not label, format, or pipeline stage 
 <a id="441-type-o-baseline-disclosure"></a>
 ##### 4.4.1 Type O Baseline Disclosure
 
-Where the **[Subcore 4-A §10 Type O baseline](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems)** applies, certification must also verify that the published [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) covers the **certified scope**, mapped from:
+Where the **[Subcore 4-A §10 Type O baseline](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions)** applies, certification must also verify that the published [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) covers the **certified scope**, mapped from:
 
 - the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
 - the assigned system class; and
@@ -956,7 +956,7 @@ When a certification matter materially implicates more than one Chapter Four pri
 - *Open and audit-accessible types.* The floors run in both directions:
   - personal or relational content inside **Type E**, **Type G**, or **Type O** material keeps its **I** handling where it concerns an identified or reasonably identifiable sentient, and internal-state content keeps its **N** handling;
   - a privacy locus does not by itself justify withholding **Type O** or **Type E** data beyond the narrow hold-backs their own rules allow; and
-  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically: the conflict is decided openly and on the System Certification Record under [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*).
+  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically: the conflict is decided openly and on the System Certification Record under [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions) (*Type O Baseline for Class A/B/C Systems*).
 - *Data-types evidence.* Certification must use the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record) verified under [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) as evidence for each privacy locus it reaches: the types in scope and their purpose, recipients, basis, and derived data. A privacy locus may not be closed on handling that System Certification Record does not show.
 
 <a id="52-voluntary-discontinuation-major-self-modification-and-exit-rights"></a>

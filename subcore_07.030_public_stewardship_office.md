@@ -356,7 +356,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
         - **Creative work:** a sentient's own unreleased works (Type Y).
 
       Type G source records stay non-public but open to structured audit access;
-    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems);
+    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions);
     - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
 - **Limits:**
     - the office may say that a plan falls short and why;

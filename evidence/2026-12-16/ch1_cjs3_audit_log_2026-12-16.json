@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14",
+  "timestamp": "2026-12-16",
   "workflow": "CH1_CJS3_PRINCIPLE_ALIGNMENT_CHECK",
   "principles": {
     "Preamble \u00a71": {
@@ -134,17 +134,17 @@
     },
     "7.3": {
       "title": "Dissent and Peaceful Protest",
-      "line": 1575,
+      "line": 1553,
       "file": "core_02.000_values_principles.md"
     },
     "7.4": {
       "title": "Voluntary Discontinuation, Major Self-Modification, and Exit Rights",
-      "line": 1634,
+      "line": 1612,
       "file": "core_02.000_values_principles.md"
     },
     "7.5": {
       "title": "Expression and the Harm Line",
-      "line": 1700,
+      "line": 1678,
       "file": "core_02.000_values_principles.md"
     },
     "8": {

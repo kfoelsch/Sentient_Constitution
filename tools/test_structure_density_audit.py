@@ -57,6 +57,25 @@ class StructureDensityTests(unittest.TestCase):
     def test_link_targets_are_not_counted(self) -> None:
         self.assertEqual(self.count("- **R:** Text.\n  - " + "[word](file-a-b.md#c-d) " * 100), 0)
 
+    def test_unlabeled_top_level_lists_and_overlong_items_flag(self) -> None:
+        plain = "".join(f"- plain item {i};\n" for i in range(MANY))
+        self.assertEqual(self.count("#### Def.O1\n\n" + plain), 1)
+        grouped = (
+            "- **Group A:**\n"
+            + "".join(f"  - item {i};\n" for i in range(4))
+            + "- **Group B:**\n"
+            + "".join(f"  - item {i};\n" for i in range(4))
+        )
+        self.assertEqual(self.count("#### Def.O1\n\n" + grouped), 0)
+        long_plain = "- " + "word " * (WORDS + 1) + "\n"
+        self.assertEqual(scan_text("core_x.md", long_plain)[0].words, WORDS + 1)
+
+    def test_numbered_top_level_lists_and_html_comments(self) -> None:
+        numbered = "".join(f"{i}. step {i}.\n" for i in range(1, MANY + 1))
+        self.assertEqual(self.count("#### Steps\n\n" + numbered), 1)
+        commented = "<!--\n" + numbered + "-->\n"
+        self.assertEqual(self.count(commented), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

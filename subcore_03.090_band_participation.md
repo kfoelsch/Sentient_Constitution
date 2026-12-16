@@ -2371,27 +2371,24 @@ This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Ins
 
 <a id="movement-refuge-admission-qualifier"></a>
 
-**Qualifier on admission scope:** Movement and refuge rights do not extend to sentients entering from other:
-- states;
-- jurisdictions; or
-- regimes
-who:
-  - carry unremediated anti-constitutional conduct; or
-  - show constitutional hostility —
-    including active opposition to:
-    - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
-    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
-    - the Chapter Four Rights Floor; or
-    - the foundational mechanisms of:
-      - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability);
-      - [Contestability](subcore_03.070_band_accountability.md#contestability); and
-      - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation); or
-  - show documented contempt or repudiation of the constitutional community —
-    meaning bad-faith rejection of the community as a legitimate constitutional order —
-    not mere:
-    - disagreement;
-    - criticism; or
-    - non-adoption.
+**Qualifier on admission scope:** Movement and refuge rights do not extend to sentients entering from other states, jurisdictions, or regimes who:
+
+- carry unremediated anti-constitutional conduct; or
+- show constitutional hostility —
+  including active opposition to:
+  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+  - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
+  - the Chapter Four Rights Floor; or
+  - the foundational mechanisms of:
+    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability);
+    - [Contestability](subcore_03.070_band_accountability.md#contestability); and
+    - [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation); or
+- show documented contempt or repudiation of the constitutional community —
+  meaning bad-faith rejection of the community as a legitimate constitutional order —
+  not mere:
+  - disagreement;
+  - criticism; or
+  - non-adoption.
 
 Constitutional communities may exclude or condition entry for such sentients where exclusion is necessary to preserve constitutional integrity.
 
@@ -2417,11 +2414,11 @@ Deliberate coercive expulsion or dumping designed to overwhelm receiving adopter
 - origin-primary duty; or
 - shared / federation backup.
 
-A particular adopter may refuse such instrumentally coerced inflows under:
+A particular adopter may refuse such instrumentally coerced inflows, without extinguishing baseline recognition elsewhere, under:
+
 - [Necessity](subcore_03.070_band_accountability.md#necessity);
 - [Proportionality](subcore_03.070_band_accountability.md#proportionality); and
-- [Feasibility](subcore_03.070_band_accountability.md#feasibility)
-without extinguishing baseline recognition elsewhere.
+- [Feasibility](subcore_03.070_band_accountability.md#feasibility).
 
 How regimes recognize each other across borders — the forms, handoffs, and procedures — goes to adopted implementation text under [Chapter Twenty-Four](core_24.000_incorporation.md) (typically [CI-16.210](corpus_institutions/ci_16.210_cross_institution_coordination_escalation.md#ci-16210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*)). Those procedures may spell out mechanics; they may not shrink this Rights Floor.
 

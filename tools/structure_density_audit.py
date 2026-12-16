@@ -3,17 +3,18 @@
 
 Rule ID: STRUCTURE-DENSITY-01 (advisory)
 
-Ungrouped list. A section that states many labeled provisions in one unbroken list ("- **Label:** ..." at
-the left margin) is hard to find your way around. Group the provisions under a few bold
-labels ("**What is protected:**"), as Articles VI-B, VII-E, VIII-C, IX-D and XI-B do.
+Ungrouped list. A section that states many top-level list items in one unbroken list (whether
+bold-labeled provisions "- **Label:** ..." or plain bullets "- ..." at the left margin) is hard to
+find your way around. Group the items under a few bold labels ("**What is protected:**") or
+category bullets with nested sub-items, as Articles VI-B, VII-E, VIII-C, IX-D and XI-B do.
 
-A run is a stretch of labeled provisions with no heading, bold group label, or other
+A run is a stretch of top-level list items with no heading, bold group label, or other
 unindented text between them. A run is reported when it has
 
-- at least MANY provisions; or
-- at least SOME provisions and LONG list items, counting sub-items.
+- at least MANY top-level items; or
+- at least SOME top-level items and LONG list items, counting sub-items.
 
-Overlong item. A labeled provision, or a sub-item at any depth, whose own line has more than
+Overlong item. A top-level list item, or a sub-item at any depth, whose own line has more than
 WORDS words should be broken up, usually into sub-items. Having sub-items does not excuse it.
 
 Not read: fenced code, the Trace and Definitions widgets (the ``<details>`` blocks), tables,
@@ -49,7 +50,7 @@ WORDS = 120
 MARKER = "<!-- structure-density: keep -->"
 EXEMPT = frozenset({"doc_architecture.md"})
 
-_PROVISION = re.compile(r"^[-*] (?:<a id=\"[^\"]*\"></a>)?\*\*.+?:\*\*")
+_TOP_ITEM = re.compile(r"^(?:[-*]|\d+\.) ")
 _ITEM = re.compile(r"^\s*(?:[-*]|\d+\.) ")
 _HEADING = re.compile(r"^#{1,6} (.+)")
 
@@ -89,10 +90,18 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         flat = False
 
     fence = False
+    in_comment = False
     details = 0
     lines = text.splitlines()
     for idx, raw in enumerate(lines, start=1):
         stripped = raw.strip()
+        if in_comment:
+            if "-->" in raw:
+                in_comment = False
+            continue
+        if stripped.startswith("<!--"):
+            in_comment = "-->" not in stripped
+            continue
         if stripped.startswith("```"):
             fence = not fence
             close()
@@ -109,7 +118,7 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         if heading:
             close()
             section = heading.group(1)
-        elif _PROVISION.match(raw):
+        elif _TOP_ITEM.match(raw):
             if not provisions:
                 start, flat = idx, MARKER in raw
             provisions += 1
@@ -152,10 +161,10 @@ def main() -> int:
         print(f"{len(findings):4d}  total")
         return 0
     for f in sorted(findings, key=lambda f: (-f.items, -f.words)):
-        what = f"one {'provision' if f.provisions else 'sub-item'} of {f.words} words" if f.words else f"{f.provisions} provisions, {f.items} list items, no group headings"
+        what = f"one {'top-level item' if f.provisions else 'sub-item'} of {f.words} words" if f.words else f"{f.provisions} top-level items, {f.items} list items, no group headings"
         print(f"  {f.file}:{f.line}: {RULE}: {what}: {f.section}")
     verdict = "PASS" if not findings else ("FAIL" if args.strict else "ADVISORY")
-    print(f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), {sum(bool(f.words) for f in findings)} overlong provision(s) or sub-item(s).")
+    print(f"{verdict}: {RULE}: {sum(not f.words for f in findings)} ungrouped list(s), {sum(bool(f.words) for f in findings)} overlong top-level item(s) or sub-item(s).")
     return 1 if findings and args.strict else 0
 
 

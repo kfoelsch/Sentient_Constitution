@@ -36,6 +36,7 @@ RULE_LIST_INTRO = "MD-LIST-INTRO-01"
 RULE_HTML_BLOCK_BLANK = "MD-HTML-BLOCK-BLANK-01"
 RULE_GLOSS_CLOSE = "MD-GLOSS-CLOSE-01"
 RULE_INDENT_CODE = "MD-INDENT-CODE-01"
+RULE_LIST_TRAILING_PROSE = "MD-LIST-TRAILING-PROSE-01"
 INDENT_LIST_RE = re.compile(r"^(\s*)(?:[-*+] |\d+\. )")
 INDENT_MD_LIKE_RE = re.compile(r"^\s{4,}(?:[-*+] |\d+\. |\*\*[A-Za-z])")
 # Opening of an italic "In plain terms" gloss: one ``*`` (not ``**`` bold).
@@ -611,6 +612,53 @@ def check_unintended_indented_code_block(lines: list[str], label: str) -> list[s
     return errors
 
 
+def check_list_trailing_prose(lines: list[str], label: str) -> list[str]:
+    """Flag column-0 prose or bold headers immediately after a list item without a blank line (MD-LIST-TRAILING-PROSE-01).
+
+    In CommonMark, unindented text on the line immediately after a list item is
+    parsed as a lazy continuation of that item rather than a separate paragraph
+    or group label.
+    """
+    errors: list[str] = []
+    in_fence = False
+    in_comment = False
+    prev_was_list_item = False
+    for idx, line in enumerate(lines, start=1):
+        stripped = line.strip()
+        if in_comment:
+            if "-->" in line:
+                in_comment = False
+            prev_was_list_item = False
+            continue
+        if stripped.startswith("<!--"):
+            in_comment = "-->" not in stripped
+            prev_was_list_item = False
+            continue
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            prev_was_list_item = False
+            continue
+        if in_fence:
+            continue
+        if not stripped:
+            prev_was_list_item = False
+            continue
+        is_list = bool(INDENT_LIST_RE.match(line))
+        if (
+            prev_was_list_item
+            and not line[0].isspace()
+            and not is_list
+            and not stripped.startswith(("#", ">", "|", "---", "<"))
+        ):
+            errors.append(
+                f"{label}:{idx}: {RULE_LIST_TRAILING_PROSE}: column-0 text immediately after a "
+                f"list item without a blank line becomes a lazy continuation in CommonMark: "
+                f"{stripped[:90]!r}"
+            )
+        prev_was_list_item = is_list
+    return errors
+
+
 def main() -> int:
     args = parse_args()
     root = pathlib.Path(args.root).resolve()
@@ -654,6 +702,7 @@ def main() -> int:
             file_lines = path.read_text(encoding="utf-8").splitlines()
             findings.extend(check_list_intro_colon(file_lines, rel))
             findings.extend(check_unintended_indented_code_block(file_lines, rel))
+            findings.extend(check_list_trailing_prose(file_lines, rel))
 
     for path in translation_markdown_files(root):
         rel = path.relative_to(root).as_posix()

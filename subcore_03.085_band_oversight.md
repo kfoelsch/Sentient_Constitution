@@ -1324,21 +1324,37 @@ Implication can exist without misalignment. Misalignment always implies material
 
 
 **Admission scope.** This cluster applies when the matter materially concerns:
-- transparency of decision-relevant behavior;
-- disclosure of evaluated systemic risk to those who need it;
-- evidence preservation;
-- auditability and records good enough to reconstruct what happened;
-- evaluation completeness against plausible failure modes;
-- externally detectable indicators usable for audit and independent verification;
-- independent verification; or
-- whether verification is accessible and independent under scaled or adversarial conditions.
+
+- **Transparency and disclosure:**
+  - transparency of decision-relevant behavior;
+  - disclosure of evaluated systemic risk to those who need it;
+- **Auditability, evidence, and evaluation:**
+  - evidence preservation;
+  - auditability and records good enough to reconstruct what happened;
+  - evaluation completeness against plausible failure modes;
+- **Independent verification:**
+  - externally detectable indicators usable for audit and independent verification;
+  - independent verification; or
+  - whether verification is accessible and independent under scaled or adversarial conditions.
+
 Outside that cluster's scope, individual entries may still apply on their own without importing the whole cluster.
 
 Where admission scope is met, this cluster is the joint home for disclosure, audit, verification (including external detectability), and assurance depth when Subcores 3-A to 3-C require traceable, challengeable evidence of what a system does and whether compliance claims hold.
 
-**Oversight frame.** Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg, oversight requires auditing — being able to reconstruct what happened, verify it independently, and get audit access — owned here and at **Article XVIII** (*Audit, Transparency, and Independent Verification*). [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large, high-stakes audit process among others (forum-supervised alignment review with certification outcomes under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)); it does not swallow this cluster or replace sibling audit modes.
+**Oversight frame:**
 
-**System class and proportionality.** Transparency, auditability, and verification duties scale with system class under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, and with material impact, dependency, and risk. Higher-class systems (**Class A**, **B**, **C**) need more than lower-class systems (**Class L**, **P**), including:
+- **Auditing under the oversight leg:** Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg, oversight requires auditing — owned here and at **Article XVIII** (*Audit, Transparency, and Independent Verification*) — including being able to:
+  - reconstruct what happened;
+  - verify it independently; and
+  - get audit access.
+- **Relation to certification:** [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) (under [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)) and [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) (under [Subcore 9-B — Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)) are especially large, high-stakes forum-supervised audit processes among others. Neither swallows this cluster or replaces sibling audit modes.
+
+**System and institution class and proportionality.** Transparency, auditability, and verification duties scale with material impact, dependency, and risk, and with:
+
+- **system class** under **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; and
+- **institution class** under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class).
+
+Higher-class systems and institutions (**Class A**, **B**, **C**) need more than lower-class systems and institutions (**Class L**, **P**), including:
 - deeper assurance;
 - finer records;
 - stronger independent verification; and
@@ -1349,14 +1365,14 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 **Cluster members.** This cluster comprises:
 
 - [Transparency](subcore_03.085_band_oversight.md#transparency) — decision-relevant clarity about function, limits, and risk;
-- [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — the required public disclosure floor for high-impact systems, including lawful substitutes;
+- [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) — the required public disclosure floor for high-impact systems and institutions, including lawful substitutes;
 - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) — communicating evaluated systemic risk to those who need it;
-- [Auditability](subcore_03.085_band_oversight.md#auditability) — whether outsiders can reconstruct and check what a system did, across the material times, states, and contexts that matter;
+- [Auditability](subcore_03.085_band_oversight.md#auditability) — whether outsiders can reconstruct and check what a system or institution did, across the material times, states, and contexts that matter;
 - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) — identify, secure, and keep materially relevant evidence reviewably available;
 - [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint) — cover plausible failure, misuse, interaction, and adversarial pathways before claiming compliance; and
 - [Verifiability](subcore_03.085_band_oversight.md#verifiability) — externally detect and measure behavior and effects, and independently validate what was observed under practical access, independence, proportionate burden, and stressed-condition reliability.
 
-**Anti-bypass.** Compartments: disclosure, preservation, logging, metrics, audit sampling, verification UX, and independence. Separating them is non-compliant where it checks a box on one channel while defeating practical reconstruction, challenge, or proportionate assurance depth. See [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+**Anti-bypass.** It is non-compliant to split oversight into separate silos — such as disclosure, evidence preservation, logging, metrics, audit sampling, how easy verification is to use, and reviewer independence — so that one piece checks a box on paper while outsiders still cannot piece together what happened, challenge a claim, or get the level of assurance the risk requires. See [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
 See **Anti-Segmentation Principle**.
 
@@ -1383,21 +1399,21 @@ See **Anti-Segmentation Principle**.
   - [Auditability](subcore_03.085_band_oversight.md#auditability),
   - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure),
   - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure),
-  - [Verifiability](subcore_03.085_band_oversight.md#verifiability), and **
-  - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O** — open public oversight baseline disclosure data).
+  - [Verifiability](subcore_03.085_band_oversight.md#verifiability); and
+  - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
 <br>
 
-*In plain terms: telling affected sentients enough about how a system works, its limits, and its risks that they can genuinely understand and question it — not burying them in noise.*
+*In plain terms: telling affected sentients enough about how a system or institution works, its limits, and its risks that they can genuinely understand and question it — not burying them in noise.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** giving affected sentients enough information about how a system behaves outwardly, its limits and uncertainties, and what depends on it, that they can understand what it does and what risks it creates.
+    - **Covers:** giving affected sentients enough information about how a system or institution behaves outwardly, its limits and uncertainties, and what depends on it, that they can understand what it does and what risks it creates.
     - **Rule:**
       - **limits still apply:** legitimate safety and security limits still apply, consistent with [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) and [Chapter Two §12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
-      - **free to the public:** wherever [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) applies and a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its class requires, not behind a paywall or open only to insiders; and
+      - **free to the public:** wherever [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) applies and a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its system class or institution class requires, not behind a paywall or open only to insiders; and
       - **substitutes when raw material is protected:** if publishing the raw material would violate lawful protections, the owner must still publish online the strongest public substitute reasonably possible, without gutting accountability or [Contestability](subcore_03.070_band_accountability.md#contestability), such as:
         - aggregation;
         - de-identification;
@@ -1453,49 +1469,45 @@ See **Anti-Segmentation Principle**.
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
 - Downstream:
-  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems) (*Type O Baseline for Class A/B/C Systems*);
+  - [Subcore 4-A §10](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions) (*Type O Baseline for Class A/B/C Systems and Institutions*);
   - [Subcore 4-A §12.3 Type O (open, public oversight baseline disclosure data)](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data) (*typing and O/E/G relationship*);
   - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
-  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
-  - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*) and
-  - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*Challenging a certification*).
+  - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*), [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*Transparency and Auditability of the System Certification Record*), and [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (*Challenging a certification*);
+  - [Subcore 9-F §3.2 Transparency and Auditability of the Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-institutional-certification-record); and
+  - [Subcore 20-A — Governance Disclosure](subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) (*Governance Disclosure Report*).
 - Read with:
-  - [Transparency](subcore_03.085_band_oversight.md#transparency),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure),
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
-  - [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record),
-  - [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record),
-  - [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record),
-  - [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance), and **
-  - [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**).
+  - **Oversight and accountability:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Contestability](subcore_03.070_band_accountability.md#contestability), [Auditability](subcore_03.085_band_oversight.md#auditability), [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure), and [Classification-Scaled Governance](subcore_03.085_band_oversight.md#classification-scaled-governance);
+  - **Charters, boundaries, and records:** [System Charter](subcore_03.075_band_continuity_3.md#system-charter), [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record), [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record), and [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record);
+  - **Data typing and standing boundary:** [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) (**Type O**); [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings).
 
 </details>
 
 <br>
 
-*In plain terms: the minimum public disclosure high-impact systems must publish so sentients can understand, oversee, and challenge them — including purpose, class, dependencies, status, risk, performance, failures, governance, stakeholder effects, constitutional alignment, and the public face of the System Charter, classification, data-typing, and System Certification Records — with a strong public substitute when raw private or non-baseline records cannot be released.*
+*In plain terms: the minimum public disclosure high-impact systems and institutions must publish so sentients can understand, oversee, and challenge them — including purpose, class, dependencies, status, risk, performance, failures, governance, stakeholder effects, constitutional alignment, and the public face of their charters, classification, data-typing, certification, and governance disclosure records — with a strong public substitute when raw private or non-baseline records cannot be released.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the required public disclosure floor that lets sentients oversee and challenge materially impactful systems, above all **Class A**, **Class B**, and **Class C** under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-      - **what sets coverage:** the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter), the assigned class, and observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries);
+    - **Covers:** the required public disclosure floor that lets sentients oversee and challenge materially impactful systems and institutions, above all **Class A**, **Class B**, and **Class C** systems under [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) and **Class A**, **Class B**, and **Class C** institutions under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class).
+      - **what sets coverage:** the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), the assigned system class or institution class, and observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) or institutional scope;
       - **what it includes:** what sentients need to understand:
-        - **what the system is:** its purpose and what it does, how it is classified, and its dependency structure and what depends on it;
+        - **what the system or institution is:** its purpose and what it does, how it is classified, and its dependency structure and what depends on it;
         - **how it is doing:** its operational status, material risks, performance, and failures;
         - **how it is run:** how it is governed, including who holds material authority and answers for what, and the incentives and reward structures behind it, plus material audit outcomes; and
         - **its effects and alignment:** stakeholder effects, and how aligned it is with this Constitution.
-    - **Class A, B, and C Type O publications:** where the **Type O** baseline applies for **Class A**, **Class B**, or **Class C**, the floor includes publication, or a usable public view, at public-baseline fidelity and including lawful substitutes, of:
-      - the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
-      - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
-      - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record); and
-      - the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), including the material governance and audit outcomes required for baseline visibility.
-    - **Certification data, all classes:** the published content of every [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O** for every system class, at public-baseline fidelity, including lawful substitutes. This does not extend the full disclosure floor above to Class L or Class P systems.
+    - **Class A, B, and C Type O publications:** where the **Type O** baseline applies for **Class A**, **Class B**, or **Class C** systems or institutions, the floor includes publication, or a usable public view, at public-baseline fidelity and including lawful substitutes, of:
+      - **For systems:**
+        - the governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter);
+        - the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record);
+        - the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record); and
+        - the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) produced by [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), including the material governance and audit outcomes required for baseline visibility.
+      - **For institutions:**
+        - the governing [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter);
+        - the [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) (which carries the institution class and institutional data-types handling under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents)); and
+        - the recurring **Governance Disclosure Report** under [Subcore 20-A — Governance Disclosure](subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure).
+    - **Certification data, all classes:** the published content of every [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record) is **Type O** for every system class and every institution class, at public-baseline fidelity, including lawful substitutes. This does not extend the full disclosure floor above to Class L or Class P systems or institutions.
     - **How the topics may be covered:** baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be given through:
-      - the System Classification, System Data Types, and System Certification Records;
+      - the System Classification, System Data Types, and System Certification Records, or the Institutional Certification Record and Governance Disclosure Report;
       - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure), where systemic risk is in scope; or
       - other lawful **Type O** summaries or substitutes.
 
@@ -1513,17 +1525,18 @@ See **Anti-Segmentation Principle**.
       - typing at the systems layer, how substitutes work, and the limits on holding back are owned by **[Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** as **Type O**.
   - **Out of scope:** this entry does not govern:
     - raw **Type G**, **Type E**, or other restricted source records. Publishing a public substitute derived from them does not bring the raw records into this disclosure floor;
-    - structured or qualified audit access under [Auditability](subcore_03.085_band_oversight.md#auditability) as such, which is not itself the public floor; or
-    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) of evaluated systemic risk to those who need it.
+    - structured or qualified audit access under [Auditability](subcore_03.085_band_oversight.md#auditability) as such, which is not itself the public floor;
+    - [Risk Disclosure](subcore_03.085_band_oversight.md#risk-disclosure) of evaluated systemic risk to those who need it; or
+    - **Standing Records and Standing-Record public notices:** Standing Records for sentients, institutions, and systems stay private (including violation findings at slots 1–4 and all contribution records), and public notices of final verified violations at slot 5 or higher are published by the independent record custodian under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings), not through this disclosure floor.
 <a id="public-oversight-baseline-disclosure-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
     - **use it here to ask:** whether the required public disclosure floor is actually published and usable for oversight and challenge, including lawful substitutes where raw records stay restricted.
 
-    **Primary assessment:** compare what is published with the certified scope set by the [System Charter](subcore_03.075_band_continuity_3.md#system-charter), the assigned class, and the [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems), confirm:
-    - **the four records:** a usable public view, at public-baseline fidelity, of the [System Charter](subcore_03.075_band_continuity_3.md#system-charter), the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record), the [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record), and the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), or of their required contents;
+    **Primary assessment:** compare what is published with the certified scope set by the [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), the assigned system class or institution class, and observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) or institutional scope. Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system or institution under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions), confirm:
+    - **the required public views:** a usable public view, at public-baseline fidelity, of the [System Charter](subcore_03.075_band_continuity_3.md#system-charter), [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record), [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record), and [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) for systems, or the [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record), and [Subcore 20-A — Governance Disclosure](subcore_20.010_governance_disclosure.md#subcore-20-a-governance-disclosure) report for institutions;
     - **every topic at baseline depth:**
-      - what the system is: purpose and dependency structure;
+      - what the system or institution is: purpose and dependency structure;
       - how it is doing: operational status, material risks, performance, and failures;
       - how it is run: governance and audit outcomes; and
       - its effects and alignment: stakeholder effects and constitutional compliance;
@@ -1541,16 +1554,16 @@ See **Anti-Segmentation Principle**.
     - **thin or substituted disclosure:** thin summaries, or audit access offered in place of public disclosure;
     - **gaps:**
       - coverage gaps against the certified scope;
-      - missing or unusable public views of the required System Charter, classification, data-types, or System Certification Records; and
+      - missing or unusable public views of the required System Charter or Institutional Charter, classification, data-types, certification, or governance disclosure records; and
       - missing baseline visibility into performance, failures, stakeholder effects, or material risk; and
     - **hidden material:** hold-backs that hide systemic behavior, constitutional violations, material risk, dependency, failure, or externalized cost.
 <a id="public-oversight-baseline-disclosure-c"></a>
 - **What must hold**
-  - **Primary failure:** missing or inadequate Public Oversight Baseline Disclosure where the **Type O** baseline for **Class A**, **Class B**, or **Class C** applies under Subcore 4-A (*Data Types*).
+  - **Primary failure:** missing or inadequate Public Oversight Baseline Disclosure where the **Type O** baseline for **Class A**, **Class B**, or **Class C** systems or institutions applies under [Subcore 4-A — Data Types](subcore_04.070_data_types.md#subcore-4-a-data-types).
   - **Secondary failure:**
     - **the wrong thing used as the floor:** non-public **Type G** audit access, paywalls, or performative summaries that withhold decision-relevant baseline material;
-    - **restricted access:** paywalled or insider-only distribution of the floor where lawful online publication infrastructure exists for public access at the level the class requires;
-    - **missing records:** omitting a usable public view of the [System Charter](subcore_03.075_band_continuity_3.md#system-charter), [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record), [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record), or [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems); or
+    - **restricted access:** paywalled or insider-only distribution of the floor where lawful online publication infrastructure exists for public access at the level the system class or institution class requires;
+    - **missing public views:** omitting a usable public view of the required System Charter or Institutional Charter, classification, data-types, certification, or governance disclosure records where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system or institution under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions); or
     - **missing topics:** omitting baseline visibility into purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, or constitutional compliance.
   - **Tertiary failure:** hold-backs that are not narrow, documented, proportionate, auditable, and open to challenge under Subcore 4-A (*Data Types*) and [Transparency](subcore_03.085_band_oversight.md#transparency).
 
@@ -1564,41 +1577,39 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Downstream: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg;
-  - [4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
-  - [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) (S8-B §4.2.1) (*SAC evaluation-and-disclosure bridge*);
-  - [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
+- Downstream: Oversight measurement family (*disclosure and assurance as constitutional measurement*):
+  - **Principles:** [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** leg; [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
+  - **System certification:** [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge) (S8-B §4.2.1); [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record — not a separate named risk-disclosure record*);
+  - **Institutional certification:** [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation); [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (*findings on the Institutional Certification Record — not a separate named risk-disclosure record*).
 - Read with:
-  - [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation),
-  - [Risk](subcore_03.075_band_continuity_2.md#risk),
-  - [Transparency](subcore_03.085_band_oversight.md#transparency),
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure),
-  - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity), and
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification).
+  - **Risk and safety:** [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint);
+  - **Oversight and challenge:** [Transparency](subcore_03.085_band_oversight.md#transparency), [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure), [Contestability](subcore_03.070_band_accountability.md#contestability), and [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity);
+  - **Certification:** [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification), and [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
 
 </details>
 
 <br>
 
-*In plain terms: tell the sentients who need to know about systemic risk — keeping the evaluation in a drawer does not count.*
+*In plain terms: tell the sentients who need to know about systemic risk from a system or institution — keeping the evaluation in a drawer does not count.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** communicating evaluated systemic [Risk](subcore_03.075_band_continuity_2.md#risk) to those who need it, so they can understand it, challenge it, and act.
+    - **Covers:** communicating evaluated systemic [Risk](subcore_03.075_band_continuity_2.md#risk) from a system or institution to those who need it, so they can understand it, challenge it, and act.
     - **Rule:**
-      - **an ongoing duty:** the duty is not limited to certification cycles. It applies whenever [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requires that evaluated risk reach the sentients who need it; and
-      - **checked in certification:** where [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs and systemic risk is in scope, certification must verify this disclosure under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge). The findings go on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), not on a separate risk-disclosure record type.
+      - **an ongoing duty:** the duty is not limited to certification cycles. It applies to systems and institutions whenever [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requires that evaluated risk reach the sentients who need it; and
+      - **checked in certification:** where certification runs and systemic risk is in scope, certification must verify this disclosure:
+        - **for systems:** under [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) and [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge), with findings recorded on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record); and
+        - **for institutions:** under [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), with findings recorded on the [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+
+        In neither case is a separate risk-disclosure record type created.
   - **Out of scope:** this entry does not govern:
     - [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation) itself, the duty to evaluate systemic risk;
     - the broader public baseline floor under [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure); or
-    - where certification findings are recorded, which is on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), not as a third record kind beside the [System Classification Record](subcore_03.075_band_continuity_2.md#system-classification-record) or [System Data Types Record](subcore_03.075_band_continuity_2.md#system-data-types-record).
+    - where certification findings are recorded, which is on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record) or [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record), not as a separate risk-disclosure record kind.
 <a id="risk-disclosure-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether evaluated systemic risk actually reaches the sentients who need it, not only whether an evaluation exists somewhere.
+    - **use it here to ask:** whether evaluated systemic risk from a system or institution actually reaches the sentients who need it, not only whether an evaluation exists somewhere.
 
     **Primary assessment:** ask whether disclosure is timely, decision-relevant, and sized to material stake under [Transparency](subcore_03.085_band_oversight.md#transparency). Read it with [Risk Evaluation](subcore_03.075_band_continuity_2.md#risk-evaluation): disclosure without evaluation fails, and so does evaluation without disclosure.
   - **Secondary measure:**
@@ -1613,7 +1624,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:**
     - not disclosing risk where [Transparency](subcore_03.085_band_oversight.md#transparency) or [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) requires it; or
-    - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) as the only setting in which risk must be disclosed.
+    - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) or [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) as the only setting in which risk must be disclosed.
   - **Secondary failure:** using an internal-only note, a buried appendix, or an after-the-fact statement as disclosure, when the sentients who needed the risk picture could not use it in time.
 
 ---
@@ -1635,21 +1646,22 @@ See **Anti-Segmentation Principle**.
   - [Verifiability](subcore_03.085_band_oversight.md#verifiability),
   - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and
   - [Evaluation Completeness Constraint](subcore_03.085_band_oversight.md#evaluation-completeness-constraint).
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*); [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) Subcores 3-A to 3-C.
+- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*); [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) and [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) (*especially large audit processes under oversight — not the sole auditing home*); owner-layer mechanics in [subcore_03.010_definition_structure.md](subcore_03.010_definition_structure.md) Subcores 3-A to 3-C.
 - Steward door (non-operative): Next-step card: [Audit](implementation/STEWARD_ENTRY_DOORS.md#audit). This definition is the property layer of the audit stack; three-layer picture: [Article XVIII](core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
 <br>
 
-*In plain terms: **auditability** is whether outsiders can actually reconstruct and check what a system did — across the real times, states, and situations that matter, not just one happy-path snapshot. System alignment certification is one especially large way that property gets exercised for high-stakes systems; it is not the only auditing process.*
+*In plain terms: **auditability** is whether outsiders can actually reconstruct and check what a system or institution did — across the real times, states, and situations that matter, not just one happy-path snapshot. System Alignment Certification and Institutional Alignment Certification are especially large ways that property gets exercised for high-stakes systems and institutions; they are not the only auditing processes.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** whether outsiders can systematically examine, reconstruct, and evaluate how a system behaved, through enough [Verifiability](subcore_03.085_band_oversight.md#verifiability), including detection from outside and independent validation.
+    - **Covers:** whether outsiders can systematically examine, reconstruct, and evaluate how a system or institution behaved, through enough [Verifiability](subcore_03.085_band_oversight.md#verifiability), including detection from outside and independent validation.
     - **Rule:**
       - **coverage:** auditing must span the material times, states, and contexts of interaction, not a single snapshot or a sample of the cases where everything went right;
-      - **its role in oversight:** under the **oversight** leg of the Tetrad, oversight requires this property. [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) is one especially large, high-stakes audit process that depends on it, among other kinds of audit; and
+      - **data sufficiency for statistical process control:** especially for **Class A**, **Class B**, and **Class C** systems and institutions, audit data must keep enough continuity, comparability, and sample density over time to apply **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against baselines;
+      - **its role in oversight:** under the **oversight** leg of the Tetrad, oversight requires this property. [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) and [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) are especially large, high-stakes audit processes that depend on it, among other kinds of audit; and
       - **real capability:** where binding duties require operational capability, auditability includes checking that claimed compliance rests on real capability that can be reconstructed, not on text, assertions, or controls that were never put in place. This follows from the supremacy effect under [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy).
   - **Out of scope:** none of these is itself auditability that allows reconstruction, and this entry does not govern:
     - raw logs, or detection from outside under [Verifiability](subcore_03.085_band_oversight.md#verifiability), on their own;
@@ -1658,7 +1670,7 @@ See **Anti-Segmentation Principle**.
 <a id="auditability-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether outsiders can reconstruct and check what the system did across the material times, states, and contexts, including whether claimed compliance rests on real capability and not on paper alone.
+    - **use it here to ask:** whether outsiders can reconstruct and check what the system or institution did across the material times, states, and contexts, including whether claimed compliance rests on real capability and not on paper alone.
 
     **Primary assessment:**
     - **where it must work:** across the relevant conditions and [Stakeholders](subcore_03.090_band_participation.md#stakeholder), including the conditions that matter for [Contestability](subcore_03.070_band_accountability.md#contestability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional);
@@ -1678,7 +1690,7 @@ See **Anti-Segmentation Principle**.
     - **use them here to ask:** whether auditability failed even though some audit channel exists on paper.
 
     **Secondary assessment:** alongside the primary assessment:
-    - **change over time:** where stewardship relies on repeated comparable measures, audit paths should let reviewers see how results vary over time, and whether follow-up happens when a claimed threshold is crossed ([Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development); [Proportionality](subcore_03.070_band_accountability.md#proportionality)); and
+    - **change over time and SPC:** where stewardship relies on repeated comparable measures — especially for **Class A**, **Class B**, and **Class C** systems and institutions — audit paths must keep enough comparable time-series data to apply **statistical process control (SPC)** against baselines, and show whether follow-up happens when a control limit or claimed threshold is crossed ([Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development), [Proportionality](subcore_03.070_band_accountability.md#proportionality)); and
     - **full reach:** confirm that audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter, and is open to independent [Verifiability](subcore_03.085_band_oversight.md#verifiability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional).
   - **Tertiary measure:** [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence), for cases where sampling, metrics, or ceremonial review stands in for real reconstruction.
 
@@ -1691,7 +1703,7 @@ See **Anti-Segmentation Principle**.
       - not making real reconstruction and evaluation possible; or
       - a single snapshot, a sample of only the good cases, or a narrow window that leaves out material times, states, or contexts of interaction;
     - **the wrong thing treated as an audit:**
-      - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) as the only auditing process, or as a substitute for this property; or
+      - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) or [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) as the only auditing process, or as a substitute for this property; or
       - paper claims of constitutional compliance that cannot be reconstructed or challenged; or
     - **paper in place of capability:** where binding duties require verified operational capability, treating any of these as enough:
       - text or assertions;
@@ -1740,7 +1752,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** a duty to identify, secure, maintain, and make available for review the materially relevant evidence needed for constitutional review, contestability, accountability, remediation, misconduct routing, or standing assessment. It includes:
       - **records and traces:** records, artifacts, logs, and provenance data;
-      - **what witnesses and systems hold:** testimony and system states;
+      - **what witnesses, systems, and institutions hold:** testimony, system states, and institutional logs and decisions;
       - **who has held it:** custody information; and
       - **evidence that helps the accused:** material that tends to show that a sentient is not at fault or is less at fault, that the harm was smaller, or that casts doubt on other evidence.
   - **Out of scope:** this entry does not govern ordinary operational retention or backup that does not secure, maintain, and make available for review the material needed for review, challenge, remedy, or standing measurement.
@@ -1779,27 +1791,19 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [Def.O1 *Transparency, Auditability, and Verification*](subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification).
-- Downstream: Oversight measurement family (*evaluation coverage as constitutional measurement*);
-  - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
-  - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*SAC whole-system evaluation*);
-  - [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record*);
-  - [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*testing, stress, and regression coverage*).
+- Downstream: Oversight measurement family (*evaluation coverage as constitutional measurement*):
+  - **System certification:** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*SAC whole-system evaluation*); [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*findings on the System Certification Record*); [CS-4.345 — System lifecycle](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*testing, stress, and regression coverage*);
+  - **Institutional certification:** [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (*IAC whole-institution evaluation*); [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (*findings on the Institutional Certification Record*).
 - Read with:
-  - [Auditability](subcore_03.085_band_oversight.md#auditability),
-  - [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification),
-  - [System Charter](subcore_03.075_band_continuity_3.md#system-charter),
-  - [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries),
-  - [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality),
-  - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions),
-  - [System Creation](subcore_03.090_band_participation.md#system-creation), and
-  - [Business Creation](subcore_03.090_band_participation.md#business-creation).
+  - **Audit and certification:** [Auditability](subcore_03.085_band_oversight.md#auditability), [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), and [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification);
+  - **Charters and boundaries:** [System Charter](subcore_03.075_band_continuity_3.md#system-charter), [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter), [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries), and [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity);
+  - **Scope and context:** [Materiality](subcore_03.085_band_oversight.md#materiality), [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), [System Creation](subcore_03.090_band_participation.md#system-creation), and [Business Creation](subcore_03.090_band_participation.md#business-creation).
 
 </details>
 
 <br>
 
-*In plain terms: do not claim compliance from a narrow demo suite — evaluation must cover the failure, misuse, interaction, and adversarial paths that matter. A System Charter states intended scope; certification checks that the hard paths were actually evaluated.*
+*In plain terms: do not claim compliance from a narrow demo suite — evaluation must cover the failure, misuse, interaction, and adversarial paths that matter. A System Charter or Institutional Charter states intended scope; certification checks that the hard paths were actually evaluated.*
 
 - **What it is**
   - **In scope:**
@@ -1809,45 +1813,50 @@ See **Anti-Segmentation Principle**.
       - interaction; and
       - adversarial pathways.
     - **Rule:**
-      - **an ongoing duty:** the constraint applies whenever operators, stewards, or reviewers claim constitutional compliance, readiness, or safe reliance from evaluation or assurance work, not only during certification cycles;
+      - **an ongoing duty:** the constraint applies whenever operators, institutions, stewards, or reviewers claim constitutional compliance, readiness, or safe reliance from evaluation or assurance work, not only during certification cycles;
       - **a System Charter or Institutional Charter does not shrink it:** where a governing [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) exists for a system, institution, business, or comparable stewarded form, evaluation must test the chartered purpose, and its in-scope and out-of-scope limits, against:
-        - the observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries); and
+        - the observed [System Boundaries](subcore_03.075_band_continuity_3.md#system-boundaries) or institutional scope; and
         - plausible paths to harm inside and at the edge of that chartered scope.
 
         System Charter or Institutional Charter text does not shrink the paths that must be evaluated; and
-      - **checked in certification:** where [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs, certification must verify this constraint under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including:
-        - checks of chartered scope against the system's functional boundary, under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors); and
-        - testing and regression coverage scaled to class, under [CS-4.345 §10 Recertification, Regression Testing, and Certification Defects](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*System lifecycle*).
-
-        The findings go on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record).
+      - **checked in certification:** where certification runs, it must verify this constraint:
+        - **for systems:** under [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification), with findings on the [System Certification Record](subcore_03.075_band_continuity_2.md#system-certification-record), covering:
+          - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
+          - checks of chartered scope against the system's functional boundary under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors); and
+          - testing and regression coverage scaled to system class under [CS-4.345 §10 Recertification, Regression Testing, and Certification Defects](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*System lifecycle*); and
+        - **for institutions:** under [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification), covering [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) through [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), with findings on the [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
   - **Out of scope:** this entry does not govern:
-    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) text as a scope document on its own: a System Charter states intended scope, and is not itself evaluation coverage;
-    - the process mechanics of [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) as such: certification may verify this constraint, but it is not the only setting in which the constraint applies; or
+    - [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) text as a scope document on its own: a System Charter or Institutional Charter states intended scope, and is not itself evaluation coverage;
+    - the process mechanics of [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) or [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) as such: certification may verify this constraint, but it is not the only setting in which the constraint applies; or
     - ordinary unit or feature tests that are not offered as complete constitutional evaluation.
 <a id="evaluation-completeness-constraint-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](subcore_03.055_apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
     - **use it here to ask:** whether evaluation covers plausible failure, misuse, interaction, and adversarial pathways, not only selected demonstration scenarios.
 
-    **Primary assessment:** show enough coverage of plausible paths to harm, sized to the system's impact, [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk), including:
+    **Primary assessment:** show enough coverage of plausible paths to harm, sized to the system's or institution's impact, [Dependency](subcore_03.075_band_continuity_3.md#dependency), and [Risk](subcore_03.075_band_continuity_2.md#risk), including:
     - failure;
     - misuse;
     - interaction; and
     - [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions), where material.
 
     Also ask:
-    - **where a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) exists:** whether evaluation tested the chartered scope against the observed boundaries, rather than treating the System Charter as a complete list of scenarios; and
+    - **where a [System Charter](subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](subcore_03.075_band_continuity_3.md#institutional-charter) exists:** whether evaluation tested the chartered scope against the observed boundaries, rather than treating the System Charter or Institutional Charter as a complete list of scenarios;
     - **where [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) runs:** whether the whole-system evaluation and the findings on the System Certification Record reflect that coverage, under:
       - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
       - [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated); and
-      - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+      - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations); and
+    - **where [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) runs:** whether the whole-institution evaluation and the findings on the Institutional Certification Record reflect that coverage, under:
+      - [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
+      - [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated); and
+      - [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 <a id="evaluation-completeness-constraint-c"></a>
 - **What must hold**
   - **Primary failure:**
     - treating selected demonstration scenarios or marketing test suites as complete evaluation while plausible failure, misuse, interaction, or adversarial pathways go untested;
     - incomplete or selectively scoped evaluation that defeats [Materiality](subcore_03.085_band_oversight.md#materiality), [Auditability](subcore_03.085_band_oversight.md#auditability), or [System Boundary Integrity](subcore_03.075_band_continuity_3.md#system-boundary-integrity); or
-    - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) as the only setting in which evaluation completeness applies.
-  - **Secondary failure:** treating System Charter text, institutional mandate language, business-purpose statements, or a narrow certification demonstration suite as complete evaluation while any of these remain unevaluated:
+    - treating [System Alignment Certification](subcore_03.075_band_continuity_2.md#system-alignment-certification) or [Institutional Alignment Certification](subcore_03.075_band_continuity.md#institutional-alignment-certification) as the only setting in which evaluation completeness applies.
+  - **Secondary failure:** treating System Charter or Institutional Charter text, institutional mandate language, business-purpose statements, or a narrow certification demonstration suite as complete evaluation while any of these remain unevaluated:
     - failure;
     - misuse;
     - interaction; or
@@ -1926,19 +1935,19 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: outsiders can detect and measure what the system does, and someone independent can actually check those observations in practice — not only what operators see inside, take the operator's word for it, or hold a verification right on paper.*
+*In plain terms: outsiders can detect and measure what the system or institution does, and someone independent can actually check those observations in practice — not only what operators or officials see inside, take their word for it, or hold a verification right on paper.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** whether a system's behavior, outputs, and effects can be detected and measured from outside, and validated independently, for [Auditability](subcore_03.085_band_oversight.md#auditability).
+    - **Covers:** whether a system's or institution's behavior, outputs, and effects can be detected and measured from outside, and validated independently, for [Auditability](subcore_03.085_band_oversight.md#auditability).
     - **Rule:** verification counts only when all of these hold:
       - **detectable from outside:** behavior can be detected from outside before independent validation counts;
       - **practical access:** under [Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*) and [Feasibility](subcore_03.070_band_accountability.md#feasibility);
-      - **independent:** it does not rest on the operator's own word;
+      - **independent:** it does not rest on the operator's or institution's own word;
       - **proportionate burden:** under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
       - **reliable under pressure:** it holds up under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
   - **Out of scope:** none of these is itself independent validation from outside, and this entry does not govern:
-    - internal telemetry, or instrumentation only the operator sees, on their own; or
+    - internal telemetry, or instrumentation only the operator or institution sees, on their own; or
     - the reconstruction duties of [Auditability](subcore_03.085_band_oversight.md#auditability) as such.
 <a id="observability-a"></a>
 <a id="verification-accessibility-a"></a>
@@ -1961,7 +1970,7 @@ See **Anti-Segmentation Principle**.
     **Secondary assessment:** confirm independent validation by methods that:
     - affected and properly authorized parties can actually carry out ([Article XVIII-C](core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*); [Feasibility](subcore_03.070_band_accountability.md#feasibility));
     - rest on evidence detectable from outside, not on internal claims or inferred intent;
-    - are sized to the system's impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
+    - are sized to the system's or institution's impact under [Proportionality](subcore_03.070_band_accountability.md#proportionality) and [Material Impact](subcore_03.085_band_oversight.md#material-impact); and
     - stay reliable under ordinary stress, misuse, and [Adversarial, Scaled, and Exploited Conditions](subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions).
   - **Tertiary measure:**
     - [Auditability](subcore_03.085_band_oversight.md#auditability)
@@ -1982,7 +1991,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - too little detectability from outside, so that [Auditability](subcore_03.085_band_oversight.md#auditability), [Contestability](subcore_03.070_band_accountability.md#contestability), or independent validation is defeated;
     - claims that cannot be verified, under [Auditability](subcore_03.085_band_oversight.md#auditability), [Transparency](subcore_03.085_band_oversight.md#transparency), or [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint); or
-    - the operator's own word used as proof of behavior that should be detectable from outside and validated independently.
+    - the operator's or institution's own word used as proof of behavior that should be detectable from outside and validated independently.
   - **Secondary failure:** verification that:
     - **is not real:** exists only in theory or only under ideal conditions, or depends on internal assertion;
     - **cannot be used:** affected parties or authorized reviewers cannot practically reach or complete it, or an independent qualified reviewer cannot repeat it with the required evidence and access;
@@ -2021,15 +2030,20 @@ See **Anti-Segmentation Principle**.
 
 
 **Admission scope.** This cluster applies when the matter materially concerns:
-- truthful status representation;
-- materially misleading communication;
-- suppression or distortion of decision-relevant information;
-- scientific or empirical integrity for high-impact claims;
-- stated methods and limits;
-- uncertainty treatment;
-- foreseeable operating conditions;
-- adversarial or scaled misuse contexts; or
-- splitting truth and integrity duties across disclosure, audit, verification, or publication pathways.
+
+- **Truthful communication and non-distortion:**
+  - truthful status representation;
+  - materially misleading communication;
+  - suppression or distortion of decision-relevant information;
+- **Empirical rigor, methods, and uncertainty:**
+  - scientific or empirical integrity for high-impact claims;
+  - stated methods and limits;
+  - uncertainty treatment;
+- **Foreseeable conditions, misuse, and anti-splitting:**
+  - foreseeable operating conditions;
+  - adversarial or scaled misuse contexts; or
+  - splitting truth and integrity duties across disclosure, audit, verification, or publication pathways.
+
 Outside that cluster's scope, component definitions may still apply on their own without importing the whole cluster.
 
 Where admission scope is met, this cluster is the home for honest representation of decision-relevant facts and limits, together with honest methods for evidence, uncertainty, disclosure, and challenge. Checking a disclosure or publication box alone is not enough when methods, uncertainty treatment, or foreseeable-condition analysis still fail.
@@ -2324,6 +2338,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 
 **Admission scope.** This sub-block applies when the matter materially concerns:
+
 - whether the following were reasonably identifiable before action:
   - outcomes;
   - risks;
@@ -2333,6 +2348,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 - whether “we could not have foreseen it” claims are justified;
 - whether analysis depth, scope, and scaling match [Material Impact](subcore_03.085_band_oversight.md#material-impact), [Material Risk](subcore_03.085_band_oversight.md#material-risk), [Risk](subcore_03.075_band_continuity_2.md#risk), and [Dependency](subcore_03.075_band_continuity_3.md#dependency); or
 - whether evaluation was incomplete in a way that defeats [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), [Risk](subcore_03.075_band_continuity_2.md#risk) assessment, or [Foreseeability](subcore_03.085_band_oversight.md#foreseeability).
+
 Outside that cluster's scope, individual entries may still apply on their own without importing the full compound.
 
 Where admission scope is met, this nested sub-block is the joint home for foreseeability mechanics within Def.O2 *Truth and Epistemic Integrity*. All uses of “reasonably foreseeable” in **Subcores 3-A to 3-C** are governed exclusively by these definitions and must stay explicitly traceable where invoked ([Subcore 3-A, §5 — Consistency across the Definition Stack](subcore_03.010_definition_structure.md#5-consistency-across-the-definition-stack)).
