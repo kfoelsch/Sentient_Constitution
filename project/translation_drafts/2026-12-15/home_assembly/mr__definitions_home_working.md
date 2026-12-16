@@ -680,9 +680,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - यांसह वाचा:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [प्राधिकार क्रम आणि अंतर्गत श्रेणी](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [उत्तरदायित्व](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [लेखापरीक्षणक्षमता](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [आक्षेपक्षमता](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **चुकवणूकविरोध** rules apply this definition inside their own cluster.
 
 </details>
@@ -695,17 +695,17 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **व्याप्तीत:**
     - **समाविष्ट:** वास्तविक कृतीला लागू होणारी प्रत्येक घटनात्मक आवश्यकता.
     - **नियम:**
-      - **the requirement stays with the act:** घटनात्मक आवश्यकता वास्तविक कृतीला लागू होते;
-      - **judged on substance:** पूर्तता कृतीचे वास्तविक स्वरूप आणि परिणाम दाखवणाऱ्या तपासता येणाऱ्या पुराव्यावर ठरते, कर्त्याच्या नावावर, स्वअहवालावर किंवा कागदपत्रांवर नाही;
-      - **some requirements no framing may bypass:**
-        - **floors:** हक्कांच्या किमान मर्यादा आणि संविधान कायदेशीररीत्या बदलण्याचे नियम;
-        - **checks:**
+      - **आवश्यकता कृतीशीच जोडलेली राहते:** घटनात्मक आवश्यकता वास्तविक कृतीला लागू होते;
+      - **मजकुराच्या आधारे निर्णय:** पूर्तता कृतीचे वास्तविक स्वरूप आणि परिणाम दाखवणाऱ्या तपासता येणाऱ्या पुराव्यावर ठरते, कर्त्याच्या नावावर, स्वअहवालावर किंवा कागदपत्रांवर नाही;
+      - **काही आवश्यकता कोणत्याही मांडणीने टाळता येत नाहीत:**
+        - **किमान मर्यादा:** हक्कांच्या किमान मर्यादा आणि संविधान कायदेशीररीत्या बदलण्याचे नियम;
+        - **तपासण्या:**
           - [आक्षेपक्षमता](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** कार्यात्मक स्वातंत्र्य आणि कर्तव्यांची विभागणी.
+          - [लेखापरीक्षणक्षमता](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [उत्तरदायित्व](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **स्वायत्तता:** कार्यात्मक स्वातंत्र्य आणि कर्तव्यांची विभागणी.
     - **बचाव ठरत नाही:**
-      - **repackaging:** त्याच कृतीचे नाव, मार्ग, मालक (कृती करणारा किंवा वाहणारा पुरवठादार, भागीदार किंवा दुसरी प्रणाली यांसह), मंच, दस्तऐवज किंवा वेळ बदलणे किंवा विशेष प्रक्रिया म्हणून मांडणे;
+      - **पुन्हा मांडणी:**
       - **कृतीला विशेष नाव देणे:** खालील किंवा तत्सम वर्णनामुळे कृतीला सूट मिळत नाही. पाऊल स्वतः या संविधानाचे पालन करत असेल तरच ते अनुमत आहे.
         - **आणीबाणी किंवा संक्रमण:** आणीबाणी घोषित करणे किंवा स्वीकार संक्रमणाचे नियोजन करणे;
         - **कायदेशीर किंवा प्रशासकीय नाव:** कृतीला अंमलबजावणीचा तपशील, ताबा हस्तांतरण, प्रमाणन, करार, स्थितीचा परिणाम किंवा संस्थात्मक पुनर्रचना म्हणणे;
@@ -738,28 +738,28 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- मालकीची किमान मर्यादा: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- मालकीची किमान मर्यादा: [विसावे प्रकरण §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - यांसह वाचा:
   - [प्रस्तावना §3.2 शासन स्तर शिस्त](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [प्रणाली सनद](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [संस्थात्मक सनद](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [हितधारक दर्जा आणि भार](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [शासन](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [घटनात्मक करार स्तर](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [मूलभूत घटनात्मक निवड](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [हितधारक वजन](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [दुसरे प्रकरण §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - स्तर: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- घटनात्मक चौकट: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- अंगांमधील टीप: integrative with **Accountability** procedural integrity.
-- प्रकरण दोनचा आधार: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- घटनात्मक चौकट: **सहभाग** leg; **समृद्धी** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- अंगांमधील टीप: integrative with **उत्तरदायित्व** procedural integrity.
+- प्रकरण दोनचा आधार: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [तिसऱ्या प्रकरणाचा दिशादर्शक](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - अंमलबजावणी प्रकाशन: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [प्रणाली सनद](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [संस्थात्मक सनद](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -768,7 +768,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 *सोप्या शब्दांत, प्रणालीमुळे प्रभावित संवेदनक्षम घटकांमध्ये बंधनकारक निर्णयावर मतभेद असल्यास न्याय्य प्रकाशित प्रक्रिया आवश्यक आहे. कोण बोलू शकते, किती प्रभाव असावा, निर्णय कसा घ्यावा व आव्हान द्यावे आणि हक्कांचा संघर्ष कसा नोंदवावा हे ती सांगते.*
 
-**Admission scope.** आधीच अधिकृत प्रणाली, संस्था किंवा निर्णयक्षेत्रात खरा मतभेद बंधनकारक हितधारक निवडीची गरज निर्माण करतो तेव्हा हा समूह लागू होतो. विशेषतः पुढील बाबी वादात असतील तेव्हा:
+**स्वीकाराची व्याप्ती.**
 
 - कोण सहभागी होऊ शकते;
 - त्यांचे प्रतिनिधित्व कसे होते;
@@ -778,7 +778,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 समूहाच्या व्याप्तीबाहेरही स्वतंत्र भाग संपूर्ण संयुक्त आवश्यकता लागू न करता प्रक्रियेला मार्गदर्शन करू शकतात.
 
-लागू होण्याची व्याप्ती पूर्ण झाल्यावर हा समूह पुढील स्तरात नियम एकत्र ठेवतो. **Stakeholder System Participation** layer. It covers:
+लागू होण्याची व्याप्ती पूर्ण झाल्यावर हा समूह पुढील स्तरात नियम एकत्र ठेवतो. **हितधारक प्रणाली सहभाग** layer. It covers:
 
 - **निर्णय कसा घेतला जातो** — सहभाग, प्रतिनिधित्व, आक्षेप आणि प्रमाणबद्ध प्रभाव यांचा प्रकाशित, पारदर्शक आणि तपासता येणारा क्रम;
 - **कोणाचे म्हणणे किती वजनदार** — परिणाम, अवलंबित्व, स्थिती किंवा तत्सम घटकांनुसार प्रकाशित व मर्यादित वजन, ज्याला आव्हान व पुनर्पडताळणी करता येते; आणि
@@ -790,26 +790,26 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - equal-weight authorization rules under **[अध्याय वीस §6.1 हक्क आणि पात्रता](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+यापैकी हितधारक निवडीचा कोणताही प्रश्न उद्भवल्यास समूहातील सर्व सदस्य एकत्र वाचा आणि एक सदस्य पुरेसा आहे असे मानू नका.
 
-**System Charter and Institutional Charter relationship:**
+**प्रणाली सनद आणि संस्थात्मक सनद यांचा संबंध:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **प्रणाली सनद किंवा संस्थात्मक सनद नियमांकडे निर्देश करते:** [प्रणाली सनद](../../../../subcore_03.075_band_continuity_3.md#system-charter) किंवा [संस्थात्मक सनद](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) नियंत्रित करणारी सनद कार्यक्षेत्र सांगते आणि या समूहाची स्वीकार व्याप्ती लागू झाल्यास समूह पूर्ण करणाऱ्या प्रकाशित प्रक्रियात्मक नियमांकडे **निर्देश करते**. सनदेत स्वतः हे नसते:
+  - निर्णय क्रम;
+  - भारांकन नमुना; किंवा
+  - हक्क-संघर्ष नोंद.
+- **संस्थांसाठी निर्देशांचे लक्ष्य:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) सहसा यांकडे निर्देश करते:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **अपयश:** खालीलपैकी कोणतीही गोष्ट प्रणाली सनद किंवा संस्थात्मक सनदेचे कर्तव्य आणि हा समूह दोन्ही मोडते:
+  - निष्क्रिय सनद निर्देश; किंवा
+  - त्या नियमांच्या जागी प्रणाली सनद किंवा संस्थात्मक सनदेचा मजकूर सादर करणे.
 
-**Cluster members.** This cluster comprises:
+**समूहाचे सदस्य.** या समूहात पुढील बाबी आहेत:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [बंधनकारक हितधारक निवड — निर्णय निराकरणाच्या आवश्यकता](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [हितधारक प्रतिनिधित्व आणि भार मर्यादा (बंधनकारक निवड)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [हितधारक हक्क-संघर्ष नोंद (बंधनकारक निवड)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [अध्याय वीस §6.3 बंधनकारक हितधारक निवडीसाठी निर्णय निराकरण आवश्यकता](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **वळसा रोखणे. भाग म्हणजे विचारविनिमय, प्रतिनिधित्व, भारनिर्धारण, नोंद आणि हक्कांचा संघर्ष. इतर भाग अयशस्वी असताना एक तपासणे अनुपालनभंग आहे. खालीलपैकी कोणतीही बाब स्वतंत्रपणे अनुपालन ठरत नाही**
@@ -820,7 +820,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 **विभाजनविरोधी तत्त्व** पाहा.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*मोजमाप (कुटुंब मार्गदर्शन):* सहभाग मोजमाप कुटुंबात मोजले जाते. ठोस मोजमाप खालील सदस्यांच्या व्याख्यांमध्ये आहेत.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -828,7 +828,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 - **हे काय आहे**
   - **व्याप्तीत:**
-    - **समाविष्ट:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **समाविष्ट:** A **हितधारक प्रणाली सहभाग** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -924,7 +924,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - घटनात्मक हक्क तळमर्यादा;
       - संरक्षणे; किंवा
       - संरचनात्मक कर्तव्ये —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **हितधारक प्रणाली सहभाग** record discipline read together with:
       - [अध्याय दोन §12.1.5 हक्क-संघर्ष प्रक्रिया](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **नियम:** बंधनकारक निवड हक्कांतील महत्त्वाच्या संघर्षावर अवलंबून असेल तेव्हा हितधारक हक्कसंघर्ष नोंदीचे घटक आवश्यक ठरवा.

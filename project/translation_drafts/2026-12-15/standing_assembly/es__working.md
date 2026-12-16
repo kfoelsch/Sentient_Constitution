@@ -127,6 +127,20 @@ Nombre las vías verificadas de beneficio o daño. Pueden concurrir varias y se 
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: es__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**Conducta que añade pérdida:** el retraso evitable cuando existían deber y capacidad, el daño verificado a la integridad del foro y la obstrucción de la rendición de cuentas se registran como hechos de conducta separados. Toda pérdida adicional se cuenta una vez en LEQU. En la obstrucción, cuente solo la pérdida adicional de la vía bloqueada.
+
+**Conducta registrada aparte de la magnitud del daño:** engaño, ocultación, evasión, repetición tras aviso, desprecio temerario, habilitación estructural, abuso de dependencia, violencia, coacción, manipulación, peligro para la libertad, fallos negligentes, conscientes o temerarios al manejar riesgos, y crueldad siguen como descriptores separados. Pueden afectar atribución o salvaguardas, pero por sí solos nunca cambian la posición. Mida el peligro como LEQU en riesgo. La crueldad puede limitar remedios degradantes.
+
+**Responsabilidad:** la difusión describe el papel causal, autoridad, control, previsibilidad, beneficio, ocultación y capacidad de prevención de cada actor. No forma parte del alcance sentiente y la pertenencia a un grupo no prueba culpa. Acompañar el daño solo respalda conclusiones individuales cuando se verifica el vínculo exigido. Un error honesto no abre un registro individual, aunque el daño se registra y el remedio sigue debido. Analice la causa raíz conforme al Artículo XXI. Si las condiciones institucionales o del sistema hicieron probable el error, registre la habilitación estructural contra esa institución o sistema.
+
+**Recompensas desalineadas:** conservar a sabiendas una recompensa significativa contraria a la Constitución sin comunicarla oportunamente mediante un canal protegido se remite al capítulo doce §4.4.2, sujeto al Artículo XXXIII-A. Solo la pérdida constitucional verificada afecta la posición. Esa regla establece el deber de informar, exclusiones, decomiso, corrección y remisión.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: es__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,41 @@ El impacto no se mide solo por cantidad de personas. Un efecto profundo en una p
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: es__section_6_2_dimensions.md; unreviewed summary. -->
+
+Mida el beneficio o pérdida verificados e integrados en LEQU. El recuento, dinero, producción o tamaño institucional no lo sustituyen. La contribución cuenta beneficios compatibles con derechos; la infracción, pérdida constitucional, daño, desperdicio, exclusión o peligro verificados.
+
+Considere juntos cantidad, profundidad y vulnerabilidad. El número por sí solo no basta. Un efecto profundo en una persona puede igualar uno más amplio y superficial si la magnitud y otros criterios coinciden, sin omitir requisitos expresos de alcance amplio o LEQU agregado. Dependencia o capacidad reducida pueden aumentar la materialidad.
+
+Considere duración, repetición, durabilidad e irreversibilidad de la pérdida. Un hecho breve y transformador puede superar uno largo y trivial. El beneficio duradero aumenta la magnitud de contribución; la pérdida persistente o irreversible aumenta la gravedad.
+
+Un alcance mayor puede aumentar magnitud, pero no se exige si profundidad, duración, vulnerabilidad o importancia constitucional sostienen la posición. La reparación institucional puede aumentar la contribución; el daño estructural o sistémico puede aumentar la gravedad.
+
+Mida cómo se produjo el resultado por separado de su difusión. No cuente dos veces el mismo hecho. Daño externalizado, carga oculta, captura o dependencia puede limitar o excluir la contribución. Registre aparte el carácter de conducta en infracciones.
+
+El cumplimiento del piso de derechos no se intercambia por beneficio o pérdida agregados. Cumplirlo no prueba por sí solo una contribución alta. Su derrota material o el fallo de una salvaguarda crítica puede elevar la gravedad aunque afecte a pocas personas.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: es__section_6_2_method.md; unreviewed. -->
 
 Estime el beneficio o la pérdida verificados e integrados en LEQU conforme a la proporcionalidad; en una infracción use el mayor entre la pérdida LEQU y el LEQU en riesgo. Asigne la única posición cuyo intervalo numérico contenga la magnitud. Los umbrales son iguales en ambos ejes. Si estimaciones independientes quedan a ambos lados del límite, asigne la posición inferior salvo que la superior se demuestre según la norma probatoria aplicable; registre el rango y los motivos. Se mantienen los requisitos de base y alineación constitucional para contribuciones. Un umbral no convierte en contribución el resultado externalizado o contrario a la Constitución. Registre por separado descriptores de beneficio, daño y conducta. La conducta puede afectar atribución, salvaguardas o consecuencias de la pregunta 3, pero no la posición LEQU. El capítulo catorce determina por separado si se aplica ACMD a una infracción verificada en posiciones 7–9.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: es__section_6_2_risk.md; unreviewed. -->
+
+Si el peligro aún no ocurrió, registre por separado su probabilidad, el tiempo de exposición, su alcance posible, la incertidumbre de la estimación y el peor resultado creíble. No lo cuente como daño ocurrido ni como pérdida LEQU; regístrelo como LEQU en riesgo.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: es__section_6_2_at_risk.md; unreviewed summary. -->
+
+**Medición del LEQU en riesgo:** mide el peligro creado por conducta verificada o no controlado pese al deber de controlarlo. Un intento de violencia sin daño se mide igual. Su magnitud es probabilidad del daño × personas que habría alcanzado × LEQU que cada una habría perdido, según lo conocido o cognoscible entonces, indicando incertidumbre. Si hubo conocimiento o imprudencia y un resultado irreversible o catastrófico era realista, no meramente imaginable, el LEQU en riesgo no será menor que la pérdida del peor resultado así previsto. La negligencia ordinaria usa solo la pérdida esperada. **Cómputo:** la posición de infracción sigue el mayor entre pérdida LEQU y LEQU en riesgo de la misma conducta; nunca se suman. Si el peligro se materializa, la pérdida sustituye esa parte del riesgo. Se registran por separado. El riesgo no es pérdida indemnizable. El número no autoriza coacción.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/es__section_7_opening.md; unreviewed. -->
 

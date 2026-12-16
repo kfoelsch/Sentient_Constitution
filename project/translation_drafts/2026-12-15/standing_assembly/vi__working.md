@@ -127,6 +127,20 @@ Nêu các tuyến lợi ích hoặc tổn hại đã xác minh. Nhiều tuyến 
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: vi__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**Hành vi làm tăng tổn thất:** ghi riêng việc chậm trễ có thể tránh được khi có nghĩa vụ và năng lực, tổn hại đã xác minh đến tính liêm chính của diễn đàn, và cản trở trách nhiệm giải trình. Chỉ tính phần tổn thất thêm một lần trong LEQU. Với việc cản trở, chỉ tính tổn thất thêm trên lộ trình bị chặn.
+
+**Hành vi ghi riêng với mức độ thiệt hại:** lừa dối, che giấu, né tránh, tái diễn sau khi được báo, coi thường liều lĩnh, tạo điều kiện mang tính cấu trúc, lạm dụng sự phụ thuộc, bạo lực, cưỡng ép, thao túng, nguy cơ đối với tự do, thất bại do sơ suất/cố ý/liều lĩnh khi xử lý nguy cơ, và sự tàn nhẫn vẫn là các mô tả riêng. Chúng có thể ảnh hưởng việc quy trách nhiệm hoặc biện pháp bảo vệ, nhưng tự thân không đổi mức. Đo nguy hiểm bằng LEQU có nguy cơ. Sự tàn nhẫn có thể hạn chế biện pháp khắc phục hạ nhục.
+
+**Trách nhiệm:** sự phân tán trách nhiệm mô tả vai trò nhân quả, thẩm quyền, quyền kiểm soát, khả năng dự liệu, lợi ích, che giấu và khả năng ngăn ngừa của từng người. Đây không phải phạm vi sentient; tư cách thành viên nhóm không chứng minh lỗi. Việc cùng tham gia gây hại chỉ hỗ trợ kết luận riêng cho cá nhân khi đã xác minh mối liên hệ bắt buộc. Sai sót trung thực không mở hồ sơ vi phạm riêng cho cá nhân, nhưng vẫn ghi nhận thiệt hại và phải có khắc phục. Phân tích nguyên nhân gốc theo Article XXI. Nếu điều kiện của tổ chức hoặc hệ thống khiến sai sót dễ xảy ra, ghi nhận việc tạo điều kiện cấu trúc đối với tổ chức/hệ thống đó.
+
+**Phần thưởng lệch chuẩn:** cố ý giữ phần thưởng đáng kể trái Hiến pháp mà không báo cáo được bảo vệ đúng hạn sẽ chuyển theo Chapter Twelve §4.4.2, tùy thuộc Article XXXIII-A. Chỉ tổn thất hiến định đã xác minh mới ảnh hưởng mức. Nghĩa vụ báo cáo, ngoại lệ, tịch thu, khắc phục và chuyển tuyến do quy tắc đó quy định.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: vi__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Không chỉ đếm người để đo tác động. Tác động sâu với m�
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: vi__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: vi__section_6_2_method.md; unreviewed. -->
 
 Ước tính lợi ích hoặc tổn thất tổng hợp đã xác minh bằng LEQU theo tính tương xứng. Với vi phạm, lấy giá trị lớn hơn giữa tổn thất LEQU và LEQU có nguy cơ. Gán vị trí duy nhất có khoảng số chứa mức đó. Hai trục dùng cùng ngưỡng. Nếu các ước tính độc lập nằm hai phía ranh giới, gán vị trí thấp hơn trừ khi vị trí cao hơn được chứng minh theo chuẩn chứng cứ áp dụng; ghi lại khoảng ước tính và lý do. Điều kiện nền và phù hợp hiến định vẫn áp dụng cho đóng góp. Ngưỡng số không biến kết quả đẩy chi phí sang người khác hoặc trái Hiến pháp thành đóng góp. Ghi riêng mô tả lợi ích, thiệt hại và hành vi. Hành vi có thể ảnh hưởng quy trách nhiệm, bảo đảm hoặc hệ quả Câu hỏi 3, nhưng không đổi vị trí LEQU. Chương mười bốn quyết định riêng ACMD có gắn với vi phạm đã xác minh ở mức 7–9 hay không.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: vi__section_6_2_risk.md; unreviewed. -->
+
+Nếu nguy hiểm chưa xảy ra, hãy ghi riêng xác suất, thời gian các sentient phơi nhiễm, phạm vi có thể lan tới, độ bất định của ước tính và kết quả xấu nhất còn đáng tin. Đừng tính đó là thiệt hại đã xảy ra hay tổn thất LEQU; hãy ghi là LEQU có nguy cơ.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: vi__section_6_2_at_risk.md; unreviewed summary. -->
+
+**Đo LEQU có nguy cơ:** đo nguy hiểm do hành vi đã xác minh tạo ra hoặc không kiểm soát dù có nghĩa vụ kiểm soát. Nỗ lực bạo lực không gây hại cũng được đo như vậy. Mức độ = xác suất thiệt hại × số người có thể bị ảnh hưởng × LEQU mỗi người có thể mất; căn cứ vào điều đã biết hoặc phải biết lúc đó và nêu độ bất định. Nếu hành vi là cố ý hoặc liều lĩnh, và kết quả không thể đảo ngược hoặc thảm họa là thực tế chứ không chỉ có thể tưởng tượng, LEQU có nguy cơ không thấp hơn tổn thất trong kết quả xấu nhất ấy. Sơ suất thông thường chỉ tính tổn thất dự kiến. **Cách tính:** vị trí vi phạm theo giá trị lớn hơn giữa tổn thất LEQU và LEQU có nguy cơ của cùng hành vi; không cộng chúng. Khi nguy hiểm thành thiệt hại, tổn thất thay phần nguy cơ đó. Ghi riêng hai khoản. Nguy cơ không phải tổn thất phải bồi thường. Con số không cho phép cưỡng chế.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/vi__section_7_opening.md; unreviewed. -->
 

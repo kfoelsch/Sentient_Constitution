@@ -685,9 +685,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Читать вместе:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [Иерархия полномочий и внутренний порядок](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Подотчетность](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [Возможность аудита](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [Оспоримость](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Против обхода** rules apply this definition inside their own cluster.
 
 </details>
@@ -700,17 +700,17 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **В сфере действия:**
     - **Охватывает:** каждое конституционное требование, относящееся к действию по существу.
     - **Правило:**
-      - **the requirement stays with the act:** конституционное требование относится к действию по существу;
-      - **judged on substance:** выполнение оценивают по существу и последствиям действия на основе проверяемых свидетельств, без опоры на ярлык, самоотчет или документы действующего лица;
-      - **some requirements no framing may bypass:**
-        - **floors:** минимумы Предела прав и правила законного изменения Конституции;
-        - **checks:**
+      - **требование остается связанным с действием:** конституционное требование относится к действию по существу;
+      - **оценивается по существу:** выполнение оценивают по существу и последствиям действия на основе проверяемых свидетельств, без опоры на ярлык, самоотчет или документы действующего лица;
+      - **некоторые требования нельзя обойти никаким описанием:**
+        - **минимальные пороги:** минимумы Предела прав и правила законного изменения Конституции;
+        - **проверки:**
           - [Оспоримость](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** функциональная независимость и разделение обязанностей.
+          - [Возможность аудита](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [Подотчетность](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **независимость:** функциональная независимость и разделение обязанностей.
     - **Не является защитой:**
-      - **repackaging:** сменить название, маршрут, владельца (включая поставщика, партнера или другую систему, выполняющую или несущую действие), форум, документ или время того же действия либо оформить его как особый процесс;
+      - **переупаковка:**
       - **называть действие чем-то особым:** Описание действия одним из указанных ниже или сходным образом не освобождает от требований. Шаг разрешен лишь тогда, когда сам следует этой Конституции.
         - **чрезвычайная ситуация или переход:** объявить чрезвычайное положение или планировать Переход к принятию;
         - **юридическое или административное обозначение:** назвать действие деталью реализации, передачей хранения, сертификацией, договором, последствием статуса или перестройкой учреждения;
@@ -745,28 +745,28 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Минимум владельца: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Минимум владельца: [Глава двадцать §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Читать вместе:
   - [Преамбула §3.2 дисциплина уровней управления](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [Хартия системы](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [Хартия учреждения](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [Статус и вес заинтересованных сторон](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Управление](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [Слой конституционного договора](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Основополагающий конституционный выбор](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Вес заинтересованной стороны](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [Глава вторая §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Слой: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Конституционная рамка: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- Межопорное примечание: integrative with **Accountability** procedural integrity.
-- Основание Главы Два: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Конституционная рамка: **Участие** leg; **Благополучие** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- Межопорное примечание: integrative with **Подотчетность** procedural integrity.
+- Основание Главы Два: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Компас главы третьей](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Публикация реализации: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [Хартия системы](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Хартия учреждения](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -775,7 +775,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 *Проще говоря, когда затронутые системой чувствующие существа расходятся во мнениях о вступающем в силу решении, нужен опубликованный справедливый процесс. Он определяет право голоса, допустимое влияние, порядок решения и оспаривания, а также запись конфликтов прав.*
 
-**Admission scope.** Кластер применяется, когда реальное разногласие требует обязательного выбора заинтересованных сторон внутри уже разрешенной системы, учреждения или области решений, особенно если спор идет о следующем:
+**Область допуска.**
 
 - кто может участвовать;
 - как представляются участники;
@@ -785,7 +785,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 За пределами кластера отдельные части могут направлять процедуру без применения всего составного требования.
 
-При выполнении условий применимости кластер объединяет правила внутри слоя **Stakeholder System Participation** layer. It covers:
+При выполнении условий применимости кластер объединяет правила внутри слоя **Участие заинтересованных сторон в системе** layer. It covers:
 
 - **как принимается решение** — опубликованная, прозрачная и проверяемая последовательность участия, представительства, оспаривания и пропорционального влияния;
 - **кто и в какой мере имеет голос** — опубликованное и ограниченное взвешивание по воздействию, зависимости, статусу или сходным факторам с возможностью оспаривания и повторной проверки; и
@@ -797,26 +797,26 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - equal-weight authorization rules under **[Глава двадцать §6.1 Право и соответствие требованиям](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+Если возникает любой из этих вопросов о выборе заинтересованных сторон, читайте всех участников кластера вместе и не считайте одного участника достаточным.
 
-**System Charter and Institutional Charter relationship:**
+**Связь Хартии системы и Хартии учреждения:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **Хартия системы или Хартия учреждения указывает на правила:** Хартия, регулирующая [Хартия системы](../../../../subcore_03.075_band_continuity_3.md#system-charter) или [Хартия учреждения](../../../../subcore_03.075_band_continuity_3.md#institutional-charter), определяет сферу действия и, когда применяется область допуска этого кластера, **указывает на** опубликованные процессуальные правила, отвечающие его требованиям. В самой Хартии нет:
+  - последовательность принятия решения;
+  - модель взвешивания; или
+  - реестр конфликтов прав.
+- **Куда ведут ссылки для учреждений:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) обычно указывает на:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **Нарушение:** любое из следующего нарушает и обязанность по Хартии системы или Хартии учреждения, и этот кластер:
+  - неработающие ссылки в Хартии; или
+  - текст Хартии системы или Хартии учреждения, предложенный вместо этих правил.
 
-**Cluster members.** This cluster comprises:
+**Участники кластера.** Кластер включает:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Обязательный выбор заинтересованных сторон — требования к разрешению решений](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [Представительство и пределы веса заинтересованных сторон (обязательный выбор)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Реестр конфликтов прав заинтересованных сторон (обязательный выбор)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Глава двадцать §6.3 Требования разрешения решений для обязательного выбора](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Предотвращение обхода. Части включают обсуждение, представительство, взвешивание, запись и конфликт прав. Проверка одной части при несоблюдении остальных означает несоблюдение требования. Ни один из следующих случаев сам по себе не означает соблюдения**
@@ -827,7 +827,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 См. **Принцип противодействия сегментации**.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*Измерения (маршрутизация по семейству):* Измеряется в семействе измерений Участия. Конкретные измерения приведены в определениях участников ниже.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -835,7 +835,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 - **Что это**
   - **В сфере действия:**
-    - **Охватывает:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **Охватывает:** A **Участие заинтересованных сторон в системе** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -931,7 +931,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - конституционными минимумами прав;
       - защитой; или
       - структурными обязанностями —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **Участие заинтересованных сторон в системе** record discipline read together with:
       - [Глава два §12.1.5 Процедура конфликта прав](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Правило:** Требуйте элементы Записи о столкновении прав заинтересованных сторон, когда обязательный выбор зависит от существенного конфликта прав.

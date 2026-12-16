@@ -191,7 +191,7 @@ Bir tanıma Bağımsız ya da Yarı-bağımsız demek, küme üyeliğini atlamas
 
 <a id="5-how-definitions-and-proof-work"></a>
 
-<!-- §5: EN source scaffold with selected unreviewed candidates and labels. -->
+<!-- §5: unreviewed localized proof-text candidate; English heading retained; terminology and fidelity need review. -->
 
 ### 5. How Definitions and Proof Work
 
@@ -684,9 +684,9 @@ A dependent cluster adds a head before its members. The head says when the clust
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [Yetki Dizisi ve İç Hiyerarşi](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Hesap verebilirlik](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [Denetlenebilirlik](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
 
 </details>
@@ -700,17 +700,17 @@ A dependent cluster adds a head before its members. The head says when the clust
   - **In scope:**
     - **Covers:** every constitutional requirement that attaches to a substantive act.
     - **Rule:**
-      - **the requirement stays with the act:** a constitutional requirement attaches to the substantive act;
-      - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
-      - **some requirements no framing may bypass:**
-        - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
-        - **checks:**
+      - **gereklilik eylemle birlikte kalır:** a constitutional requirement attaches to the substantive act;
+      - **öz esas alınarak değerlendirilir:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
+      - **bazı gereklilikler hiçbir çerçevelemeyle aşılamaz:**
+        - **asgari eşikler:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
+        - **kontroller:**
           - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** functional independence and separation of duties.
+          - [Denetlenebilirlik](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [Hesap verebilirlik](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **bağımsızlık:** functional independence and separation of duties.
     - **Not a defense:**
-      - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
+      - **yeniden paketleme:**
       - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
         <!-- Unreviewed localized candidate. -->
         - Acil durum veya geçiş: acil durum ilan etmek ya da Kabul Geçişi planlamak.
@@ -746,28 +746,28 @@ A dependent cluster adds a head before its members. The head says when the clust
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Owner floor: [Yirminci Bölüm §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [Sistem Şartı](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [Kurumsal Şart](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [Paydaş Durumu ve Ağırlığı](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [Anayasal Sözleşme Katmanı](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [İkinci Bölüm §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- Cross-leg note: integrative with **Accountability** procedural integrity.
-- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Constitutional frame: **Katılım** leg; **Gelişme** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- Cross-leg note: integrative with **Hesap verebilirlik** procedural integrity.
+- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Üçüncü Bölüm pusulası](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Implementation publication: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [Sistem Şartı](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Kurumsal Şart](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -776,7 +776,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 
 *In plain terms: when sentients who are affected by a system disagree about a decision that will stick, there must be a published fair process — who gets a say, how much influence anyone may have, how the decision gets made and challenged, and how conflicts among rights get written down — not back-room power.*
 
-**Admission scope.** This cluster applies when a real disagreement requires a binding stakeholder choice inside a system, institution, or decision domain that is already authorized — especially where any of these is at issue:
+**Kabul kapsamı.**
 
 - who may take part;
 - how they are represented;
@@ -786,7 +786,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 
 Outside that cluster's scope, the individual pieces may still guide procedure without pulling in the whole compound requirement.
 
-Where admission scope is met, this cluster is the place those rules live together inside the **Stakeholder System Participation** layer. It covers:
+Where admission scope is met, this cluster is the place those rules live together inside the **Paydaş Sistem Katılımı** layer. It covers:
 
 - **how the decision gets made** — a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence;
 - **who gets how much say** — published, bounded weighting by impact, dependency, standing, or similar factors, open to contest and revalidation; and
@@ -798,26 +798,26 @@ It does not replace:
 - equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+Bu paydaş seçimi sorularından biri gündeme geldiğinde kümenin tüm üyelerini birlikte okuyun ve tek bir üyeyi yeterli saymayın.
 
-**System Charter and Institutional Charter relationship:**
+**Sistem Şartı ile Kurumsal Şart arasındaki ilişki:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **Sistem Şartı veya Kurumsal Şart kurallara işaret eder:** [Sistem Şartı](../../../../subcore_03.075_band_continuity_3.md#system-charter) veya [Kurumsal Şart](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) için geçerli şart, işletim kapsamını belirtir ve bu kümenin kabul kapsamı uygulandığında küme gereklerini karşılayan yayımlanmış usul kurallarına **işaret eder**. Şartın kendisi şunları içermez:
+  - karar sırası;
+  - ağırlıklandırma modeli; veya
+  - hak çatışması kaydı.
+- **Kurumlar için işaret edilen yer:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) genellikle şunlara yönlendirir:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **İhlal:** Aşağıdakilerden herhangi biri hem Sistem Şartı veya Kurumsal Şart yükümlülüğünü hem de bu kümeyi ihlal eder:
+  - çalışmayan Şart bağlantıları; veya
+  - bu kuralların yerine Sistem Şartı ya da Kurumsal Şart metninin sunulması.
 
-**Cluster members.** This cluster comprises:
+**Küme üyeleri.** Bu küme şunları kapsar:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Bağlayıcı Paydaş Seçimi — Karar Çözümleme Gereklilikleri](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [Paydaş Temsili ve Ağırlık Sınırları (Bağlayıcı Seçim)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Paydaş Hakları Çatışma Kaydı (Bağlayıcı Seçim)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 <!-- Unreviewed localized candidate. -->
@@ -829,7 +829,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 See **Anti-Segmentation Principle**.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*Ölçümler (aile yönlendirmesi):* Katılım ölçüm ailesinde ölçülür. Somut ölçümler aşağıdaki üye tanımlarındadır.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -837,7 +837,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **Covers:** A **Paydaş Sistem Katılımı** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -933,7 +933,7 @@ See **Anti-Segmentation Principle**.
       - constitutional Rights Floors;
       - protections; or
       - structural duties —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **Paydaş Sistem Katılımı** record discipline read together with:
       - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.

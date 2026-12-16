@@ -127,6 +127,20 @@ LEQU के हर उपयोग पर ये सीमाएँ लागू
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: hi__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**हानि बढ़ाने वाला आचरण:** कर्तव्य और क्षमता होने पर टाली जा सकने वाली देरी, फोरम की निष्पक्षता को सत्यापित क्षति, और जवाबदेही में बाधा को अलग आचरण-तथ्यों के रूप में दर्ज करें। अतिरिक्त हानि LEQU में केवल एक बार गिनें। बाधा के मामले में केवल अवरुद्ध मार्ग पर हुई अतिरिक्त हानि गिनें।
+
+**हानि के आकार से अलग दर्ज आचरण:** छल, छिपाव, बचाव, सूचना के बाद दोहराव, लापरवाह उपेक्षा, संरचनात्मक सक्षमकरण, निर्भरता का दुरुपयोग, हिंसा, दबाव, हेरफेर, स्वतंत्रता का खतरा, जोखिम सँभालने में लापरवाह/जानबूझकर/बेपर्वा विफलता और क्रूरता अलग विवरणक रहते हैं। वे आरोपण या सुरक्षा उपायों को प्रभावित कर सकते हैं, अपने आप स्थान नहीं बदलते। खतरे को जोखिम में LEQU के रूप में मापें। क्रूरता अपमानजनक उपचारों को सीमित कर सकती है।
+
+**जिम्मेदारी:** जिम्मेदारी का बँटवारा हर कर्ता की कारणगत भूमिका, अधिकार, नियंत्रण, पूर्वानुमान, लाभ, छिपाव और रोकने की क्षमता बताता है। यह sentient scope का भाग नहीं है और समूह-सदस्यता दोष सिद्ध नहीं करती। हानि में साथ देना व्यक्ति-विशेष की निष्पत्ति का आधार तभी है जब आवश्यक संबंध सत्यापित हो। ईमानदार गलती व्यक्ति-विशेष का उल्लंघन रिकॉर्ड नहीं खोलती, हालांकि हानि दर्ज होती है और उपचार देय रहता है। Article XXI के तहत मूल कारण देखें। यदि संस्था या प्रणाली की स्थितियों ने गलती को संभावित बनाया, तो उस संस्था/प्रणाली के विरुद्ध संरचनात्मक सक्षमकरण दर्ज करें।
+
+**असंगत पुरस्कार:** संविधान-विरोधी महत्वपूर्ण पुरस्कार को जानबूझकर रखना और समय पर सुरक्षित रिपोर्ट न करना, Article XXXIII-A के अधीन Chapter Twelve §4.4.2 को भेजा जाता है। केवल सत्यापित संवैधानिक हानि स्थान को प्रभावित करती है। रिपोर्टिंग कर्तव्य, अपवाद, जब्ती, सुधार और मार्ग-निर्देशन उसी नियम में हैं।
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: hi__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: hi__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: hi__section_6_2_method.md; unreviewed. -->
 
 अनुपातिकता के अनुसार सत्यापित कुल लाभ या हानि का LEQU अनुमान लगाएँ। उल्लंघन में LEQU हानि और जोखिम में LEQU में से बड़ा लें। उसी एक स्थान को चुनें जिसकी संख्यात्मक सीमा में यह मात्रा आती है। दोनों अक्षों पर सीमा समान है। स्वतंत्र अनुमान सीमा के दोनों ओर हों तो लागू प्रमाण मानक के अनुसार उच्च स्थान सिद्ध न होने तक निचला स्थान दें, और अनुमान का फैलाव तथा कारण लिखें। योगदान के आधार और संवैधानिक अनुरूपता की शर्तें बनी रहती हैं। संख्यात्मक सीमा बाहरीकृत या संविधान-विरुद्ध परिणाम को योगदान नहीं बनाती। लाभ, हानि और आचरण के विवरण अलग दर्ज करें। आचरण आरोपण, सुरक्षा या प्रश्न 3 के परिणाम बदल सकता है, LEQU स्थान नहीं। अध्याय चौदह स्वतंत्र रूप से तय करता है कि सत्यापित 7–9 उल्लंघन पर ACMD लगेगा या नहीं।
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: hi__section_6_2_risk.md; unreviewed. -->
+
+यदि खतरा अभी घटित नहीं हुआ है, तो उसकी संभावना, sentient के संपर्क की अवधि, संभावित पहुँच, अनुमान की अनिश्चितता और सबसे खराब विश्वसनीय परिणाम अलग दर्ज करें। इसे घटित हानि या LEQU हानि न मानें। इसे जोखिम में LEQU के रूप में दर्ज करें।
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: hi__section_6_2_at_risk.md; unreviewed summary. -->
+
+**जोखिम में LEQU का मापन:** सत्यापित आचरण से उत्पन्न, या कर्तव्य होते हुए नियंत्रित न किए गए खतरे को मापता है। बिना हानि वाली हिंसा की कोशिश भी इसी तरह मापी जाती है। मात्रा = हानि की संभावना × जिन तक पहुँचती उनकी संख्या × प्रत्येक की संभावित LEQU हानि; उस समय जो ज्ञात था या होना चाहिए था उसके आधार पर, अनिश्चितता बताते हुए। यदि आचरण जानबूझकर या लापरवाह था और अपरिवर्तनीय या विनाशकारी परिणाम वास्तविक संभावना था, केवल कल्पनीय नहीं, तो जोखिम LEQU कम से कम उस सबसे बुरे परिणाम की हानि होगा। सामान्य लापरवाही में केवल अपेक्षित हानि मापें। **गणना:** उसी आचरण की LEQU हानि और जोखिम LEQU में बड़ा उल्लंघन स्थान तय करता है; दोनों जोड़े नहीं जाते। खतरा हानि बन जाए तो हानि उस हिस्से के जोखिम की जगह लेती है। दोनों अलग दर्ज हों। जोखिम मुआवज़े योग्य हानि नहीं है। संख्या बल प्रयोग की अनुमति नहीं देती.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/hi__section_7_opening.md; unreviewed. -->
 

@@ -185,6 +185,8 @@ def render(locale):
             note = "§1: unreviewed localized candidate." if opening else "§1: EN source fallback; no complete staged section."
         elif record["group"] == "B":
             note = f"§{n}: unreviewed candidate; English text and terms may remain."
+        elif n == 5:
+            note = "§5: unreviewed localized proof-text candidate; English heading retained; terminology and fidelity need review."
         else:
             note = f"§{n}: EN source scaffold with selected unreviewed candidates and labels."
         out += [f"<!-- {note} -->", b.rebase(part).strip()]

@@ -127,6 +127,20 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: zh__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**造成额外损失的行为：**有义务且有能力时本可避免的延误、对论坛公正性的已核实损害、妨碍问责，均作为独立行为事实记录。额外损失在LEQU中只计算一次。妨碍问责时，仅计被阻断路径上的额外损失。
+
+**与损害大小分开记录的行为：**欺骗、隐瞒、规避、收到通知后重复、鲁莽漠视、结构性促成、滥用依赖关系、暴力、胁迫、操纵、自由危险、处理风险时的疏忽/明知/鲁莽失职，以及残忍，均保留为独立描述项。它们可影响归责或保障措施，但本身不改变等级。危险按风险LEQU衡量。残忍可能限制侮辱性补救。
+
+**责任归属：**责任分散描述各行为人的因果作用、权限、控制、可预见性、获益、隐瞒和预防能力。这不属于众生范围，群体成员身份也不能证明过错。只有核实所需的特定行为人联系后，参与损害才可支持针对个人的认定。诚实错误不建立针对特定行为人的违规记录，但损害仍须记录并应予补救。依第二十一条分析根本原因。若机构或系统条件使错误更易发生，应将结构性促成记录在该机构或系统名下。
+
+**失配奖励：**明知而保留重大违宪奖励，且未及时通过受保护渠道报告的，依第十二章§4.4.2处理，并受第三十三-A条约束。只有已核实的宪法损失影响等级。报告义务、例外、没收、纠正和转交由该规则规定。
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: zh__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,41 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: zh__section_6_2_dimensions.md; unreviewed summary. -->
+
+以LEQU评估已核实的综合利益或损失。原始人数、金钱、产出或机构规模不能替代。贡献计算符合权利的利益；违规计算已核实的宪法损失、伤害、浪费、剥夺或危险。
+
+同时考虑人数、深度和脆弱性，人数不能单独决定等级。若综合量级和其他标准相同，对一人的深刻影响可支持与对更多人的浅层影响相同的等级，但仍须满足明文规定的广泛范围或总LEQU条件。依赖或能力下降可提高重要性。
+
+考虑持续时间、重复、耐久性，以及损失是否不可逆。短暂但改变深远的事件可能超过长期轻微影响。持久利益可提高贡献量级；持续或不可逆损失可提高违规严重性。
+
+影响范围更广可提高量级，但若深度、持续时间、脆弱性或宪法关键性已独立支持该等级，则不要求跨社区或机构。机构修复可增加贡献量级；结构或系统损害可加重违规。
+
+分别衡量结果如何产生及其传播范围，同一事实不得重复计算。外部化损害、隐瞒负担、俘获或依赖可限制或排除所称贡献。违规行为性质另行记录。
+
+权利底线合规不能与总利益或损失交换。合规本身不证明高贡献。实质性破坏权利底线或关键保障失效，即使直接受影响者很少，也可支持较高违规严重性。
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: zh__section_6_2_method.md; unreviewed. -->
 
 按照比例原则，以LEQU估算已核实的综合利益或损失。违规时取LEQU损失与风险中的LEQU二者较大值。分配其数值区间涵盖该数额的唯一等级。两个轴使用相同阈值。独立估算跨越等级边界时，除非按适用证据标准证明较高等级，否则分配较低等级，并记录估算范围和理由。贡献仍须满足基线和宪法一致性要求；达到数值门槛不能使外部化或违宪结果成为贡献。利益、损害和行为描述项分别记录。行为可影响归责、保障或问题3后果，但不改变LEQU等级。第十四章另行决定已核实的7–9级违规是否附加ACMD。
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: zh__section_6_2_risk.md; unreviewed. -->
+
+危险尚未实际发生时，应分别记录发生可能性、众生暴露时长、可能影响范围、估算不确定性及仍可信的最坏结果。不得将其计为已发生损害或LEQU损失，应记为风险中的LEQU。
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: zh__section_6_2_at_risk.md; unreviewed summary. -->
+
+**风险LEQU的测量：**衡量已核实行为造成或在负有控制义务时未控制的危险。未造成损害的暴力企图也同样衡量。数值＝损害可能性×可能受影响人数×每人可能损失的LEQU；依据当时已知或应知情况并说明不确定性。若行为出于明知或鲁莽，且不可逆或灾难性后果是现实可能而非仅能想象，风险LEQU不得低于该最坏结果造成的损失。普通过失仅按预期损失衡量。**计入方式：**同一行为的LEQU损失与风险LEQU取较大者决定违规等级，二者不得相加。危险转为损害时，损失取代相应部分的风险值。二者分开记录。风险不是应赔偿的损失。该数值不授权强制措施。
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/zh__section_7_opening.md; unreviewed. -->
 

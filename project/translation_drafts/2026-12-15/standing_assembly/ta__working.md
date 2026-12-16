@@ -127,6 +127,20 @@ LEQU பயன்படுத்தும் போதெல்லாம் இ�
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: ta__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**การกระทำที่เพิ่มความสูญเสีย:** บันทึกความล่าช้าที่หลีกเลี่ยงได้เมื่อมีหน้าที่และความสามารถ ความเสียหายที่ตรวจสอบแล้วต่อความเป็นธรรมของเวที และการขัดขวางความรับผิดเป็นข้อเท็จจริงด้านการกระทำแยกกัน นับความสูญเสียเพิ่มเติมใน LEQU เพียงครั้งเดียว กรณีขัดขวางให้นับเฉพาะความสูญเสียเพิ่มบนเส้นทางที่ถูกขัดขวาง
+
+**การกระทำที่บันทึกแยกจากขนาดความเสียหาย:** การหลอกลวง ปกปิด หลบเลี่ยง ทำซ้ำหลังได้รับแจ้ง เพิกเฉยโดยประมาทร้ายแรง เอื้อให้เกิดความเสียหายเชิงโครงสร้าง ใช้ประโยชน์จากการพึ่งพา ความรุนแรง บังคับ ชักจูง อันตรายต่อเสรีภาพ ความบกพร่องในการจัดการความเสี่ยงโดยประมาท/รู้เห็น/ประมาทร้ายแรง และความโหดร้าย ยังคงเป็นคำอธิบายแยกกัน อาจมีผลต่อการระบุความรับผิดหรือมาตรการคุ้มครอง แต่ไม่เปลี่ยนระดับด้วยตัวเอง ให้วัดอันตรายเป็น LEQU ที่เสี่ยง ความโหดร้ายอาจจำกัดวิธีเยียวยาที่ลดศักดิ์ศรี
+
+**ความรับผิด:** การกระจายความรับผิดอธิบายบทบาทเชิงเหตุ อำนาจ การควบคุม การคาดการณ์ ประโยชน์ การปกปิด และความสามารถในการป้องกันของแต่ละคน ไม่ใช่ขอบเขตของสิ่งมีชีวิต และการเป็นสมาชิกกลุ่มไม่พิสูจน์ความผิด การร่วมไปกับความเสียหายสนับสนุนข้อสรุปเฉพาะบุคคลได้เมื่อยืนยันความเชื่อมโยงที่กำหนดแล้วเท่านั้น ความผิดพลาดโดยสุจริตไม่เปิดบันทึกละเมิดเฉพาะบุคคล แต่ยังต้องบันทึกความเสียหายและให้การเยียวยา วิเคราะห์สาเหตุรากตาม Article XXI หากเงื่อนไขของสถาบันหรือระบบทำให้ผิดพลาดได้ง่าย ให้บันทึกการเอื้อเชิงโครงสร้างต่อสถาบันหรือระบบนั้น
+
+**รางวัลที่ไม่สอดคล้อง:** การจงใจเก็บรางวัลสำคัญที่ขัดรัฐธรรมนูญโดยไม่รายงานผ่านช่องทางคุ้มครองภายในเวลา ส่งตาม Chapter Twelve §4.4.2 ภายใต้ Article XXXIII-A เฉพาะความสูญเสียตามรัฐธรรมนูญที่ตรวจสอบแล้วมีผลต่อระดับ หน้าที่รายงาน ข้อยกเว้น การริบ การแก้ไข และการส่งต่อกำหนดไว้ในกฎนั้น
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: ta__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: ta__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: ta__section_6_2_method.md; unreviewed. -->
 
 விகிதாசாரத்தின் அடிப்படையில் சரிபார்க்கப்பட்ட ஒருங்கிணைந்த நன்மை அல்லது இழப்பை LEQU இல் மதிப்பிடுங்கள். மீறலுக்கு LEQU இழப்பையும் ஆபத்திலுள்ள LEQU ஐயும் ஒப்பிட்டு பெரியதை எடுத்துக் கொள்ளுங்கள். அந்த அளவை உள்ளடக்கும் ஒரே எண்ணியல் வரம்பின் இடத்தை வழங்குங்கள். இரு அச்சுகளிலும் வரம்புகள் ஒன்றே. தனித்த மதிப்பீடுகள் எல்லையின் இருபுறமும் இருந்தால் பொருந்தும் சான்றுத் தரத்தில் உயர்ந்த இடம் நிரூபிக்கப்படாவிட்டால் குறைந்த இடத்தை வழங்கி, மதிப்பீட்டு வீச்சையும் காரணத்தையும் பதிவுசெய்யுங்கள். பங்களிப்பின் அடிப்படை மற்றும் அரசியலமைப்பு ஒத்திசைவு நிபந்தனைகள் தொடரும். எண்ணியல் வரம்பு பிறர்மீது சுமத்தப்பட்ட அல்லது அரசியலமைப்புக்கு முரணான விளைவை பங்களிப்பாக்காது. நன்மை, தீங்கு, நடத்தை விளக்கங்களைத் தனித்தனியே பதிவு செய்யுங்கள். நடத்தை பொறுப்பு, பாதுகாப்பு அல்லது கேள்வி 3 விளைவுகளைப் பாதிக்கலாம்; LEQU இடத்தை அல்ல. 7–9 இட மீறலுக்கு ACMD பொருந்துமா என்பதை அத்தியாயம் பதினான்கு தனியே தீர்மானிக்கிறது.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: ta__section_6_2_risk.md; unreviewed. -->
+
+ஆபத்து இன்னும் நிகழவில்லை என்றால் அதன் நிகழ்தகவு, உயிரிகள் வெளிப்படும் காலம், அது எட்டக்கூடிய பரப்பு, மதிப்பீட்டின் நிச்சயமின்மை, நம்பத்தகுந்த மிக மோசமான விளைவு ஆகியவற்றைத் தனித்தனியே பதிவு செய்யுங்கள். நிகழ்ந்த தீங்கு அல்லது LEQU இழப்பாகக் கணக்கிடாதீர்கள்; ஆபத்திலுள்ள LEQU எனப் பதிவு செய்யுங்கள்.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: ta__section_6_2_at_risk.md; unreviewed summary. -->
+
+**ஆபத்திலுள்ள LEQU அளவீடு:** சரிபார்க்கப்பட்ட நடத்தை உருவாக்கிய அல்லது கடமை இருந்தும் கட்டுப்படுத்தாத ஆபத்தை அளக்கிறது. தீங்கு விளைவிக்காத வன்முறை முயற்சியும் இதேபோல் அளக்கப்படும். அளவு = தீங்கு நிகழ்தகவு × அது எட்டியிருக்கும் எண்ணிக்கை × ஒவ்வொருவரின் LEQU இழப்பு; அப்போது அறிந்தது அல்லது அறிந்திருக்க வேண்டியது அடிப்படையாகவும் நிச்சயமின்மையைச் சொல்லியும் கணக்கிடுக. நடத்தை தெரிந்தே அல்லது பொறுப்பற்றதாக இருந்தும், மாற்றமுடியாத அல்லது பேரழிவு விளைவு வெறும் கற்பனை அல்லாமல் நியாயமான சாத்தியமாயிருந்தால், ஆபத்திலுள்ள LEQU அந்த மோசமான விளைவின் இழப்புக்குக் குறையாது. சாதாரண கவனக்குறைவு எதிர்பார்க்கப்பட்ட இழப்பால் மட்டும் அளக்கப்படும். **கணக்கு:** அதே நடத்தையின் LEQU இழப்பு மற்றும் ஆபத்திலுள்ள LEQU இவற்றில் பெரியதே மீறல் இடத்தை நிர்ணயிக்கும்; கூட்டுவதில்லை. ஆபத்து தீங்கானால் அந்தப் பகுதியின் ஆபத்துக்குப் பதிலாக இழப்பு வரும். இரண்டும் தனித்தனியே பதிவு. ஆபத்து இழப்பீடு தரவேண்டிய இழப்பல்ல. எண் கட்டாய நடவடிக்கைக்கு அதிகாரமளிக்காது.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ta__section_7_opening.md; unreviewed. -->
 

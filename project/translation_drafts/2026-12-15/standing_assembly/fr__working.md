@@ -127,6 +127,20 @@ Nommer les voies de bénéfice ou dommage vérifiées. Plusieurs peuvent se cumu
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: fr__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**Conduite ajoutant une perte :** le retard évitable malgré devoir et capacité d’agir, l’atteinte vérifiée à l’intégrité du forum et l’obstruction de la responsabilité sont consignés comme faits de conduite distincts. Toute perte supplémentaire est comptée une fois en LEQU. Pour l’obstruction, ne comptez que la perte supplémentaire sur la voie bloquée.
+
+**Conduite consignée séparément de l’ampleur du préjudice :** tromperie, dissimulation, esquive, répétition après avis, mépris téméraire, facilitation structurelle, abus de dépendance, violence, coercition, manipulation, danger pour la liberté, manquement négligent, conscient ou téméraire face au risque, et cruauté restent des descripteurs distincts. Ils peuvent influer sur l’attribution ou les garanties, jamais sur la position à eux seuls. Mesurez le danger comme LEQU à risque. La cruauté peut limiter les recours dégradants.
+
+**Responsabilité :** la diffusion décrit pour chaque acteur son rôle causal, son autorité, son contrôle, sa prévisibilité, son bénéfice, sa dissimulation et sa capacité de prévenir. Elle ne constitue pas la portée sentiente et l’appartenance à un groupe ne prouve pas la faute. La participation au préjudice ne permet une conclusion individuelle que si le lien requis est vérifié. Une erreur honnête n’ouvre pas de dossier individuel, mais le préjudice reste consigné et un recours reste dû. Analysez la cause racine selon l’article XXI. Si des conditions institutionnelles ou systémiques ont rendu l’erreur probable, consignez la facilitation structurelle contre cette institution ou ce système.
+
+**Récompenses désalignées :** conserver sciemment une récompense importante contraire à la Constitution sans signalement protégé dans les délais relève du chapitre douze §4.4.2, sous réserve de l’article XXXIII-A. Seule la perte constitutionnelle vérifiée influe sur la position. Cette règle fixe le devoir de signalement, les exclusions, la confiscation, la correction et l’orientation.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: fr__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,41 @@ Le nombre seul ne mesure pas l’impact. Un effet profond sur une personne peut 
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: fr__section_6_2_dimensions.md; unreviewed summary. -->
+
+Évaluez le bénéfice ou la perte vérifiés intégrés en LEQU. Le nombre brut, l’argent, la production ou la taille institutionnelle ne les remplacent pas. La contribution compte le bénéfice compatible avec les droits; la violation, la perte constitutionnelle, le préjudice, le gaspillage, l’éviction ou le danger vérifiés.
+
+Considérez ensemble nombre, profondeur et vulnérabilité. Le nombre seul ne suffit pas. Un effet profond sur une personne peut égaler un effet plus large et superficiel si l’ampleur et les autres critères concordent, sous réserve des critères exprès de portée large ou de LEQU agrégé. Dépendance ou capacité réduite peut accroître l’importance.
+
+Considérez durée, répétition, durabilité et irréversibilité de la perte. Un événement bref mais transformateur peut dépasser un effet long et trivial. Un bénéfice durable augmente la contribution; une perte persistante ou irréversible augmente la gravité.
+
+Une portée plus large peut accroître l’ampleur, sans être exigée si profondeur, durée, vulnérabilité ou importance constitutionnelle justifie la position. La réparation institutionnelle peut accroître la contribution; un dommage structurel ou systémique la gravité.
+
+Mesurez séparément la production du résultat et sa diffusion. Ne comptez pas deux fois le même fait. Préjudice externalisé, charge cachée, captation ou dépendance peut limiter la contribution. Consignez séparément le caractère de la conduite en cas de violation.
+
+Le respect du plancher des droits ne se compense pas par un bénéfice ou une perte agrégés. Le respect seul ne prouve pas une contribution élevée. Sa défaite matérielle ou l’échec d’une garantie critique peut aggraver une violation même si peu de personnes sont touchées.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: fr__section_6_2_method.md; unreviewed. -->
 
 Estimez le bénéfice ou la perte vérifiés intégrés en LEQU selon la proportionnalité. Pour une violation, retenez le plus élevé entre la perte LEQU et le LEQU exposé au risque. Attribuez l’unique position dont la plage numérique contient ce montant; les seuils sont identiques sur les deux axes. Si des estimations indépendantes encadrent une limite, attribuez la position inférieure sauf si la supérieure est démontrée selon la norme de preuve applicable, et consignez l’écart et les motifs. Les conditions de base et d’alignement constitutionnel restent applicables aux contributions. Un seuil numérique ne transforme pas un résultat externalisé ou contraire à la Constitution en contribution. Consignez séparément les descripteurs de bénéfice, préjudice et conduite. La conduite peut influer sur l’attribution, les garanties ou la question 3, mais pas sur la position LEQU. Le chapitre quatorze décide séparément si l’ACMD s’applique à une violation vérifiée en position 7–9.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: fr__section_6_2_risk.md; unreviewed. -->
+
+Si le danger ne s’est pas encore produit, consignez séparément sa probabilité, la durée d’exposition, sa portée possible, l’incertitude de l’estimation et le pire résultat crédible. Ne le comptez pas comme préjudice déjà survenu ni comme perte LEQU; consignez-le comme LEQU à risque.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: fr__section_6_2_at_risk.md; unreviewed summary. -->
+
+**Mesure du LEQU à risque :** elle mesure le danger créé par une conduite vérifiée ou non maîtrisé malgré le devoir de le faire. Une tentative de violence sans préjudice est mesurée de même. Le montant correspond à probabilité du préjudice × nombre de personnes exposées × LEQU perdu par chacune, selon ce qui était connu ou aurait dû l’être à l’époque, en indiquant l’incertitude. Si la conduite était consciente ou imprudente et qu’une issue irréversible ou catastrophique était réaliste, pas seulement concevable, le LEQU à risque n’est pas inférieur à la perte de la pire issue ainsi envisagée. La négligence ordinaire se mesure par la seule perte attendue. **Décompte :** la position de violation suit le plus élevé entre perte LEQU et LEQU à risque de la même conduite; ils ne s’additionnent jamais. Si le danger devient préjudice, la perte remplace cette part du risque. Ils sont consignés séparément. Le risque n’est pas une perte indemnisable. Le chiffre n’autorise aucune contrainte.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/fr__section_7_opening.md; unreviewed. -->
 

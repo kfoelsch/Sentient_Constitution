@@ -84,6 +84,9 @@ def other(locale):
         parts.append(f"<!-- Existing draft excerpt: {locale}__section_4_2.md; unreviewed. -->\n\n"
                      + READ("section_4_2", HERE, locale))
         gap("4.2.1")
+        parts.append(f"<!-- Draft: {locale}__section_4_2_2_summary.md; candidate summary; review required. -->\n\n"
+                     + READ("section_4_2_2_summary", HERE, locale))
+        gap("4.2.2")
     else:
         label("4")
         gap("4")
@@ -97,8 +100,16 @@ def other(locale):
         label(section)
         parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
         if section == "6.2":
+            parts.append(f"<!-- Draft: {locale}__section_6_2_dimensions.md; unreviewed summary. -->\n\n"
+                         + READ("section_6_2_dimensions", HERE, locale))
+        if section == "6.2":
             parts.append(f"<!-- Draft: {locale}__section_6_2_method.md; unreviewed. -->\n\n"
                          + READ("section_6_2_method", HERE, locale))
+        if section == "6.2":
+            parts.append(f"<!-- Draft: {locale}__section_6_2_risk.md; unreviewed. -->\n\n"
+                         + READ("section_6_2_risk", HERE, locale))
+            parts.append(f"<!-- Draft: {locale}__section_6_2_at_risk.md; unreviewed summary. -->\n\n"
+                         + READ("section_6_2_at_risk", HERE, locale))
         if section == "6.1":
             parts.append(f"<!-- Draft: {locale}__section_6_1_labels.md; unreviewed. -->\n\n"
                          + READ("section_6_1_labels", HERE, locale))
@@ -107,8 +118,16 @@ def other(locale):
         label(section)
         parts.append(f"<!-- Draft: {locale}__{name}.md; unreviewed. -->\n\n" + READ(name, HERE, locale))
         if section == "6.2":
+            parts.append(f"<!-- Draft: {locale}__section_6_2_dimensions.md; unreviewed summary. -->\n\n"
+                         + READ("section_6_2_dimensions", HERE, locale))
+        if section == "6.2":
             parts.append(f"<!-- Draft: {locale}__section_6_2_method.md; unreviewed. -->\n\n"
                          + READ("section_6_2_method", HERE, locale))
+        if section == "6.2":
+            parts.append(f"<!-- Draft: {locale}__section_6_2_risk.md; unreviewed. -->\n\n"
+                         + READ("section_6_2_risk", HERE, locale))
+            parts.append(f"<!-- Draft: {locale}__section_6_2_at_risk.md; unreviewed summary. -->\n\n"
+                         + READ("section_6_2_at_risk", HERE, locale))
         if section == "6.1":
             parts.append(f"<!-- Draft: {locale}__section_6_1_labels.md; unreviewed. -->\n\n"
                          + READ("section_6_1_labels", HERE, locale))

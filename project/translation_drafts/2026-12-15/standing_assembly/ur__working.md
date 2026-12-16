@@ -127,6 +127,20 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: ur__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**وہ طرزعمل جو نقصان بڑھاتا ہے:** فرض اور صلاحیت ہوتے ہوئے قابلِ اجتناب تاخیر، فورم کی دیانت کو تصدیق شدہ نقصان، اور جواب دہی میں رکاوٹ الگ طرزعملی حقائق کے طور پر درج ہوں۔ اضافی نقصان LEQU میں صرف ایک بار شمار کریں۔ رکاوٹ کی صورت میں مسدود راستے کا اضافی نقصان ہی شمار ہو۔
+
+**نقصان کے حجم سے الگ درج طرزعمل:** دھوکا، چھپانا، بچ نکلنا، اطلاع کے بعد تکرار، بےپروائی، ساختی سہولت کاری، انحصار کا ناجائز فائدہ، تشدد، جبر، manipulation، آزادی کو خطرہ، خطرے سے نمٹنے میں غفلت/دانستہ/بےپروائی کی ناکامی، اور ظلم الگ اوصاف رہیں۔ یہ نسبت یا حفاظتی اقدامات پر اثر ڈال سکتے ہیں، مگر خود مقام نہیں بدلتے۔ خطرہ، خطرے میں LEQU کے طور پر ناپیں۔ ظلم تحقیر آمیز تلافی کو محدود کر سکتا ہے۔
+
+**ذمہ داری:** ذمہ داری کی تقسیم ہر شخص کے سببی کردار، اختیار، کنٹرول، پیش بینی، فائدے، چھپانے، اور روکنے کی صلاحیت کو بیان کرتی ہے۔ یہ sentient scope نہیں اور گروہی رکنیت الزام ثابت نہیں کرتی۔ نقصان میں شریک ہونا مخصوص شخص کے بارے میں نتیجے کی بنیاد صرف تب بنے جب مطلوبہ تعلق ثابت ہو۔ دیانت دار غلطی کسی مخصوص شخص کا خلاف ورزی ریکارڈ نہیں کھولتی، مگر نقصان درج اور تلافی واجب رہتی ہے۔ مادہ XXI کے تحت بنیادی وجہ کا تجزیہ کریں۔ اگر ادارے یا نظام کے حالات نے غلطی کا امکان بڑھایا تو ساختی سہولت کاری اسی ادارے یا نظام کے خلاف درج کریں۔
+
+**غیر ہم آہنگ انعامات:** آئین مخالف اہم انعام کو جانتے بوجھتے رکھنا اور بروقت محفوظ اطلاع نہ دینا، مادہ XXXIII-A کے تابع Chapter Twelve §4.4.2 کو بھیجا جاتا ہے۔ صرف تصدیق شدہ آئینی نقصان مقام پر اثر انداز ہوتا ہے۔ اطلاع کی ذمہ داری، استثنا، ضبطی، اصلاح، اور حوالگی اسی قاعدے میں ہیں۔
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: ur__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: ur__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: ur__section_6_2_method.md; unreviewed. -->
 
 تناسب کے تحت تصدیق شدہ مجموعی فائدے یا نقصان کا LEQU میں اندازہ لگائیں۔ خلاف ورزی میں LEQU نقصان اور خطرے میں LEQU میں سے بڑا لیں۔ اسی عددی حد والا واحد مقام دیں۔ دونوں محوروں کی حدود یکساں ہیں۔ آزاد اندازے حد کے دونوں طرف ہوں تو قابل اطلاق ثبوتی معیار کے مطابق اونچا مقام ثابت نہ ہونے تک نچلا مقام دیں اور اندازوں کا پھیلاؤ اور وجوہ درج کریں۔ شراکت کی بنیادی اور آئینی مطابقت کی شرائط برقرار رہتی ہیں۔ عددی حد بیرونی نقصان یا آئین سے شکستہ نتیجے کو شراکت نہیں بناتی۔ فائدے، نقصان اور طرزعمل کے اوصاف الگ درج کریں۔ طرزعمل نسبت، تحفظات یا سوال 3 کے نتائج پر اثر ڈال سکتا ہے، LEQU مقام پر نہیں۔ باب چودہ الگ سے طے کرتا ہے کہ 7–9 مقام کی تصدیق شدہ خلاف ورزی پر ACMD لاگو ہوگا یا نہیں۔
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: ur__section_6_2_risk.md; unreviewed. -->
+
+اگر خطر ابھی واقع نہیں ہوا تو اس کا امکان، sentients کے سامنے آنے کا دورانیہ، ممکنہ پھیلاؤ، اندازے کی غیر یقینی اور بدترین قابل یقین نتیجہ الگ درج کریں۔ اسے واقع شدہ نقصان یا LEQU نقصان نہ شمار کریں؛ خطرے میں LEQU کے طور پر درج کریں۔
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: ur__section_6_2_at_risk.md; unreviewed summary. -->
+
+**خطرے میں LEQU کی پیمائش:** تصدیق شدہ طرزعمل سے پیدا ہونے والے یا فرض ہونے کے باوجود قابو نہ کیے گئے خطرے کو ناپتی ہے۔ ایسا تشدد کا اقدام جس سے نقصان نہ ہوا ہو اسی طرح ناپا جاتا ہے۔ مقدار = نقصان کا امکان × ممکنہ متاثرین کی تعداد × ہر ایک کا ممکنہ LEQU نقصان؛ اس وقت جو معلوم تھا یا معلوم ہونا چاہیے تھا اس بنیاد پر، غیر یقینی بیان کرتے ہوئے۔ اگر طرزعمل جان بوجھ کر یا بے احتیاط تھا اور ناقابل واپسی یا تباہ کن نتیجہ محض قابل تصور نہیں بلکہ حقیقت پسندانہ تھا تو خطرے میں LEQU اس بدترین نتیجے کے نقصان سے کم نہیں۔ عام غفلت صرف متوقع نقصان سے ناپی جاتی ہے۔ **حساب:** اسی طرزعمل کے LEQU نقصان اور خطرے میں LEQU میں بڑا خلاف ورزی کا مقام طے کرتا ہے؛ دونوں جمع نہیں ہوتے۔ خطرہ نقصان بن جائے تو نقصان اس حصے کے خطرے کی جگہ لیتا ہے۔ دونوں الگ درج ہوں۔ خطرہ قابل تلافی نقصان نہیں۔ عدد جبر کی اجازت نہیں دیتا۔
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/ur__section_7_opening.md; unreviewed. -->
 

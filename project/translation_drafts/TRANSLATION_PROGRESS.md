@@ -292,5 +292,14 @@ estimates are unchanged.
 These candidates remain unreviewed and unpublished. Source estimates are
 unchanged and do not measure actual usage.
 
+## Home fields and scaling dimensions, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds partial §7 No-Bypass and Binding Stakeholder Choice selected fields in all 19 locales. | Other example content, mixed English and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65%. [Standing assembly](2026-12-15/standing_assembly/README.md) adds prose summaries of the six §6.2 scaling dimensions for 13 locales. Five scaling summaries are translated candidates; eight retain marked English. Risk and LEQU-at-risk calculation/counting summaries are drafted. §4.2.2 now has unreviewed translated summaries in all 13 locales. §6.2 attribution exclusions and calibration retain marked English summaries pending translation. Source comparison, table layout, Trace and semantic review remain. |
+
+The Home assembly README now accurately states that all 19 locales have opening and §1 candidates, selected §7 fields, and existing unreviewed §5 proof-text candidates for the other 13. English scaffolding, compass tables, complete examples and Trace remain incomplete. All candidates remain unreviewed and unpublished.
+
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

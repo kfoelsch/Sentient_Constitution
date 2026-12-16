@@ -686,9 +686,9 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Leia com:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [Hierarquia de Autoridade e Hierarquia Interna](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Responsabilização](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [Auditabilidade](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Antievasão** rules apply this definition inside their own cluster.
 
 </details>
@@ -701,17 +701,17 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
   - **No escopo:**
     - **Abrange:** toda exigência constitucional ligada a um ato substantivo.
     - **Regra:**
-      - **the requirement stays with the act:** uma exigência constitucional acompanha o ato substantivo;
-      - **judged on substance:** o cumprimento é julgado pelo que o ato é e faz em substância, com evidências verificáveis, sem depender do rótulo, autorrelato ou documentos do agente;
-      - **some requirements no framing may bypass:**
-        - **floors:** os mínimos do Piso de Direitos e as regras para mudar legalmente a Constituição;
-        - **checks:**
+      - **o requisito acompanha o ato:** uma exigência constitucional acompanha o ato substantivo;
+      - **avaliado pelo conteúdo:** o cumprimento é julgado pelo que o ato é e faz em substância, com evidências verificáveis, sem depender do rótulo, autorrelato ou documentos do agente;
+      - **certos requisitos não podem ser contornados por nenhum enquadramento:**
+        - **limites mínimos:** os mínimos do Piso de Direitos e as regras para mudar legalmente a Constituição;
+        - **verificações:**
           - [Contestabilidade](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** independência funcional e separação de deveres.
+          - [Auditabilidade](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [Responsabilização](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **independência:** independência funcional e separação de deveres.
     - **Não constitui defesa:**
-      - **repackaging:** mudar o rótulo, a rota, o titular (inclusive fornecedor, parceiro ou outro sistema que execute ou suporte o ato), o foro, documento ou momento do mesmo ato, ou apresentá-lo como processo especial; ou
+      - **reformulação:**
       - **chamar o ato de algo especial:** Descrever o ato de uma das maneiras abaixo, ou de modo semelhante, não o isenta. O passo só é permitido se ele próprio seguir esta Constituição.
         - **emergência ou transição:** declarar uma emergência ou planejar uma Transição de Adoção;
         - **rótulo jurídico ou administrativo:** chamar o ato de detalhe de implementação, transferência de custódia, certificação, contrato, consequência de condição ou reestruturação institucional; ou
@@ -746,28 +746,28 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Piso do titular: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Piso do titular: [Capítulo Vinte §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Leia com:
   - [Preâmbulo §3.2 disciplina das camadas de governança](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [Carta do Sistema](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [Carta Institucional](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [Status e Peso das Partes Interessadas](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Governança](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [Camada do Contrato Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Escolha Constitucional Fundamental](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Peso da Parte Interessada](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [Capítulo Dois §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Camada: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Estrutura constitucional: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- Nota entre pernas: integrative with **Accountability** procedural integrity.
-- Base do Capítulo Dois: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Estrutura constitucional: **Participação** leg; **Florescimento** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- Nota entre pernas: integrative with **Responsabilização** procedural integrity.
+- Base do Capítulo Dois: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Bússola do Capítulo Três](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Publicação de implementação: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [Carta do Sistema](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Carta Institucional](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -776,7 +776,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 
 *Em termos simples, quando sentientes afetados por um sistema discordam sobre uma decisão vinculante, deve haver um processo justo e publicado. Ele indica quem pode falar, quanto peso pode ter, como se decide e contesta e como se registram conflitos entre direitos.*
 
-**Admission scope.** Este agrupamento se aplica quando uma discordância real exige uma escolha vinculante de partes interessadas em sistema, instituição ou domínio de decisão já autorizado, sobretudo quando está em questão:
+**Âmbito de admissão.**
 
 - quem pode participar;
 - como é representado;
@@ -786,7 +786,7 @@ Um agrupamento dependente acrescenta um cabeçalho antes de seus membros. Esse c
 
 Fora do escopo do agrupamento, as partes individuais ainda podem orientar o procedimento sem acionar toda a exigência composta.
 
-Quando o escopo de admissão é atendido, este agrupamento reúne as regras dentro da **Stakeholder System Participation** layer. It covers:
+Quando o escopo de admissão é atendido, este agrupamento reúne as regras dentro da **Participação do Sistema pelas partes interessadas** layer. It covers:
 
 - **como a decisão é tomada** — uma sequência publicada, transparente e auditável para participação, representação, contestação e influência proporcional;
 - **quem tem quanto poder de voz** — ponderação publicada e limitada por impacto, dependência, condição ou fatores semelhantes, sujeita a contestação e revalidação; e
@@ -798,26 +798,26 @@ Não substitui:
 - equal-weight authorization rules under **[Capítulo Vinte §6.1 Direito e Elegibilidade](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+Quando surgir qualquer uma dessas questões de escolha das partes interessadas, leia todos os membros do conjunto em conjunto e não considere suficiente um único membro.
 
-**System Charter and Institutional Charter relationship:**
+**Relação entre a Carta do Sistema e a Carta Institucional:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **A Carta do Sistema ou a Carta Institucional aponta para as regras:** A carta que rege [Carta do Sistema](../../../../subcore_03.075_band_continuity_3.md#system-charter) ou [Carta Institucional](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) declara o escopo operacional e, quando se aplica o âmbito de admissão deste conjunto, **aponta para** regras processuais publicadas que satisfazem o conjunto. A própria carta não contém:
+  - a sequência decisória;
+  - o modelo de ponderação; ou
+  - o registro de conflitos de direitos.
+- **Destino das referências para instituições:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) geralmente aponta para:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **Falha:** Qualquer um dos itens seguintes viola tanto a obrigação da Carta do Sistema ou da Carta Institucional quanto este conjunto:
+  - referências inválidas da Carta; ou
+  - texto da Carta do Sistema ou da Carta Institucional apresentado no lugar dessas regras.
 
-**Cluster members.** This cluster comprises:
+**Membros do conjunto.** Este conjunto compreende:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Escolha Vinculante das Partes Interessadas — Requisitos de Resolução de Decisões](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [Representação e Limites de Peso das Partes Interessadas (Escolha Vinculante)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Registro de Conflitos de Direitos das Partes Interessadas (Escolha Vinculante)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Capítulo Vinte §6.3 Requisitos de Resolução de Decisão para Escolha Vinculante](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **Prevenção de evasão. As partes são deliberação, representação, ponderação, registro e conflito de direitos. Verificar uma enquanto as demais falham constitui descumprimento. Nenhum dos casos seguintes basta por si só para cumprir a regra**
@@ -828,7 +828,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 Veja o **Princípio Antissegmentação**.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*Medições (roteamento por família):* Medido na família de medições de Participação. As medições concretas constam das definições dos membros abaixo.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -836,7 +836,7 @@ Veja o **Princípio Antissegmentação**.
 
 - **O que é**
   - **No escopo:**
-    - **Abrange:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **Abrange:** A **Participação do Sistema pelas partes interessadas** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -932,7 +932,7 @@ Veja o **Princípio Antissegmentação**.
       - pisos constitucionais de direitos;
       - proteções; ou
       - deveres estruturais —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **Participação do Sistema pelas partes interessadas** record discipline read together with:
       - [Capítulo Dois §12.1.5 Procedimento de Colisão de Direitos](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Regra:** Exija os elementos do Registro de Colisão de Direitos das Partes Interessadas quando a escolha vinculante depender de conflito material entre direitos.

@@ -127,6 +127,20 @@ Doğrulanmış yarar veya zarar yollarını adlandırın. Birden çok yol uygula
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: tr__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**Kaybı artıran davranış:** görev ve kapasite varken önlenebilir gecikme, forum bütünlüğüne doğrulanmış zarar ve hesap verebilirliğin engellenmesi ayrı davranış olguları olarak kaydedilir. Ek kayıp LEQU’da yalnızca bir kez sayılır. Engellemede yalnızca bloke edilen yoldaki ek kayıp hesaba katılır.
+
+**Zararın büyüklüğünden ayrı kaydedilen davranış:** aldatma, gizleme, kaçınma, bildirimden sonra tekrarlama, pervasızca umursamama, yapısal kolaylaştırma, bağımlılığı kötüye kullanma, şiddet, zorlama, manipülasyon, özgürlük tehlikesi, riski ele almada ihmalkâr/bilerek/pervasız başarısızlık ve zulüm ayrı tanımlayıcı olarak kalır. Atıf veya güvenceleri etkileyebilir, fakat tek başına konumu değiştirmez. Tehlikeyi riskteki LEQU olarak ölçün. Zulüm aşağılayıcı giderimleri sınırlayabilir.
+
+**Sorumluluk:** sorumluluğun dağılımı her aktörün nedensel rolünü, yetkisini, kontrolünü, öngörüsünü, faydasını, gizlemesini ve önleme kapasitesini açıklar. Sentient kapsamı değildir ve grup üyeliği suçlamayı kanıtlamaz. Zarara katılma, gerekli aktör bağlantısı doğrulanırsa kişiye özgü bulguyu destekleyebilir. Dürüst hata kişiye özgü ihlal kaydı açmaz; zarar yine kaydedilir ve giderim gerekir. Kök nedeni Article XXI uyarınca inceleyin. Kurum veya sistem koşulları hatayı olası kılmışsa yapısal kolaylaştırmayı o kurum veya sisteme kaydedin.
+
+**Uyumsuz ödüller:** Anayasaya aykırı önemli bir ödülü bilerek tutup zamanında korumalı bildirim yapmama, Article XXXIII-A’ya tabi olarak Chapter Twelve §4.4.2’ye yönlendirilir. Konumu yalnızca doğrulanmış anayasal kayıp etkiler. Bildirim görevi, istisnalar, müsadere, düzeltme ve yönlendirme o kuralda belirlenir.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: tr__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,41 @@ Etki yalnızca kişi sayısıyla ölçülmez. Bir kişi üzerindeki derin etki, 
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: tr__section_6_2_dimensions.md; unreviewed summary. -->
+
+Doğrulanmış bütünleşik fayda veya kaybı LEQU ile ölçün. Ham kişi sayısı, para, çıktı veya kurum büyüklüğü bunun yerine geçmez. Katkı haklarla uyumlu faydayı; ihlal doğrulanmış anayasal kayıp, zarar, israf, engelleme veya tehlikeyi sayar.
+
+Sayı, derinlik ve kırılganlığı birlikte değerlendirin; sayı tek başına yeterli değildir. Büyüklük ve diğer ölçütler eşitse tek kişideki derin etki, daha geniş ama yüzeysel etkiyle aynı konumu destekleyebilir. Açık geniş kapsam veya toplam LEQU koşulları yine karşılanmalıdır. Bağımlılık veya azalmış kapasite önem düzeyini artırabilir.
+
+Süreyi, tekrarı, kalıcılığı ve kaybın geri döndürülemezliğini değerlendirin. Kısa ama dönüştürücü olay uzun ve önemsiz etkiyi aşabilir. Kalıcı fayda katkı büyüklüğünü, sürekli veya geri döndürülemez kayıp ihlal ağırlığını artırır.
+
+Daha geniş erişim büyüklüğü artırabilir, ancak derinlik, süre, kırılganlık veya anayasal önem konumu bağımsızca destekliyorsa şart değildir. Kurumsal onarım katkıyı, yapısal veya sistemik zarar ihlal ağırlığını artırabilir.
+
+Sonuçların nasıl üretildiğini yayılımından ayrı ölçün; aynı olguyu iki kez saymayın. Dışsallaştırılmış zarar, gizli yük, ele geçirme veya bağımlılık katkı iddiasını sınırlayabilir. Davranış niteliğini ihlalde ayrı kaydedin.
+
+Hak tabanına uyum toplu fayda veya kayıpla takas edilmez. Uyum tek başına yüksek katkıyı kanıtlamaz. Tabanın esaslı ihlali veya kritik güvencenin çökmesi az kişi etkilense de ihlal ağırlığını artırabilir.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: tr__section_6_2_method.md; unreviewed. -->
 
 Doğrulanmış bütünleşik fayda veya kaybı Orantılılık uyarınca LEQU ile tahmin edin. İhlalde LEQU kaybı ile riskteki LEQU değerinden büyüğünü alın. Bu büyüklüğün sayısal aralığına düştüğü tek konumu atayın. İki eksenin eşikleri aynıdır. Bağımsız tahminler sınırın iki tarafına düşerse, uygulanabilir kanıt standardıyla üst konum gösterilmedikçe alt konumu atayın; aralığı ve gerekçeyi kaydedin. Katkı için temel ve anayasal uyum koşulları sürer. Sayısal eşik, dışsallaştırılmış veya Anayasa tarafından geçersiz kılınmış çıktıyı katkıya dönüştürmez. Fayda, zarar ve davranış tanımlayıcılarını ayrı kaydedin. Davranış atıf, güvence veya 3. soru sonuçlarını etkileyebilir, LEQU konumunu değiştirmez. Bölüm on dört, 7–9 konumundaki doğrulanmış ihlale ACMD uygulanıp uygulanmayacağını ayrıca belirler.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: tr__section_6_2_risk.md; unreviewed. -->
+
+Tehlike henüz gerçekleşmediyse olasılığını, sentient’ların maruz kalacağı süreyi, erişebileceği kapsamı, tahmin belirsizliğini ve inanılır en kötü sonucu ayrı kaydedin. Gerçekleşmiş zarar veya LEQU kaybı saymayın; riskteki LEQU olarak kaydedin.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: tr__section_6_2_at_risk.md; unreviewed summary. -->
+
+**Riskteki LEQU ölçümü:** doğrulanmış davranışın yarattığı veya kontrol etme görevi varken kontrol etmediği tehlikeyi ölçer. Zarar doğurmayan şiddet girişimi de aynı şekilde ölçülür. Büyüklük = zarar olasılığı × ulaşabileceği kişi sayısı × kişi başına olası LEQU kaybı; o sırada bilinen veya bilinmesi gerekenlere göre, belirsizliği belirterek değerlendirilir. Davranış bilerek veya pervasızca yapılmışsa ve geri döndürülemez ya da felaket niteliğinde sonuç yalnızca düşünülebilir değil gerçekçi ise riskteki LEQU bu en kötü sonucun kaybından az olamaz. Olağan ihmal yalnızca beklenen kayıpla ölçülür. **Sayım:** aynı davranışın LEQU kaybı ile riskteki LEQU değerinden büyük olanı ihlal konumunu belirler; toplanmazlar. Tehlike zarara dönüşünce kayıp riskin o kısmının yerini alır. Ayrı kaydedilirler. Risk tazmin edilecek kayıp değildir. Sayısal değer zorlamaya yetki vermez.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/tr__section_7_opening.md; unreviewed. -->
 

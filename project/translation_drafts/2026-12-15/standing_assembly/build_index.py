@@ -107,8 +107,8 @@ def build():
                 names = [f"assembly:section_{section.replace('.', '_')}_plain"]
                 gap = "Plain prose only. Slot labels, scaling table, detailed rules and Trace remain open."
             if locale in SECTION4_LOCALES and section == "6.2":
-                names.append("assembly:section_6_2_method")
-                gap = "Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open."
+                names.extend(["assembly:section_6_2_method", "assembly:section_6_2_dimensions", "assembly:section_6_2_risk", "assembly:section_6_2_at_risk", "assembly:section_6_2_exclusions"])
+                gap = "English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open."
             if locale in SECTION4_LOCALES and section == "6.1":
                 names.append("assembly:section_6_1_labels")
                 if locale in {"ar", "es", "fr", "tr", "zh"}:
@@ -121,6 +121,10 @@ def build():
             if locale in SECTION4_LOCALES and section == "5":
                 names = ["assembly:section_5_plain", "assembly:section_5_rule"]
                 gap = "Introduction and descriptor rule drafts. Trace and catalog text remain open."
+            if locale in SECTION4_LOCALES and section == "4.2.2":
+                names = ["assembly:section_4_2_2_summary"]
+                gap = ("Translated candidate; verify conduct/attribution distinctions, linked targets, and table details against source."
+                       if locale in {"ar", "bn"} else "English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.")
             if locale in SECTION4_LOCALES and section in ("4.2", "4.2.1"):
                 names = ["assembly:section_4_2"]
                 gap = "Prose or list draft; compare the source table, labels, links and conditions."

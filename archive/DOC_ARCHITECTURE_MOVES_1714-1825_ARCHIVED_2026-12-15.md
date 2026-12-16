@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 1714–1824
+# Archived doc_architecture move history: moves 1714–1825
 
 Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -121,3 +121,5 @@ Archived on 2026-12-15 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **One thousand eight hundred and twenty-third move (Subcore 3-N measurement list wording, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked secondary measures in 16 entries on separate lines. The measures, their order, and the accompanying assessment rules remain unchanged.
 
 **One thousand eight hundred and twenty-fourth move (Subcore 7-A §5 voting machine air-gap, pre/post verification, and ROM-only target; custodian decision; 2026-12-14; committed).** At the custodian's direction, strengthened **Machines** in [Subcore 7-A §5](../subcore_07.010_electoral_office.md#5-running-and-counting-votes) (*Running and Counting Votes*) to require that voting and counting machines be non-networked (air-gapped, no wireless or external network hardware), run verified software installations re-verified both before polls open and after polls close, and move long-term toward read-only (ROM-only) hardware with only enough volatile RAM to hold a single ballot until printed and no persistent writable storage.
+
+**One thousand eight hundred and twenty-fifth move (Subcore 3-O1 measurement list wording, custodian asked to continue, 2026-12-14, uncommitted).** Put the linked secondary measures in five Participation entries on separate lines and clarified their lead sentences. The measures and assessment requirements remain unchanged.

@@ -127,6 +127,20 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: fa__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**رفتاری که زیان می‌افزاید:** تأخیر قابل اجتناب در صورت وجود وظیفه و توان اقدام، آسیب تأییدشده به سلامت دادگاه، و اخلال در پاسخ‌گو کردن مسئولان، هرکدام جداگانه به‌عنوان واقعیت رفتاری ثبت می‌شوند. زیان افزوده فقط یک‌بار در LEQU شمرده می‌شود. در اخلال، فقط زیان افزوده در مسیر مسدودشده محاسبه می‌شود.
+
+**رفتارهای جدا از اندازه زیان:** فریب، پنهان‌کاری، طفره‌رفتن، تکرار پس از اخطار، بی‌اعتنایی بی‌پروا، فراهم‌سازی ساختاری، سوءاستفاده از وابستگی، خشونت، اجبار، دستکاری، خطر برای آزادی، کوتاهی عمدی/آگاهانه/بی‌پروا در مدیریت خطر و بی‌رحمی، توصیفگرهای جداگانه می‌مانند. ممکن است بر انتساب یا تدابیر حفاظتی اثر بگذارند، اما به‌تنهایی جایگاه را تغییر نمی‌دهند. خطر را به‌صورت LEQU در معرض خطر بسنجید. بی‌رحمی ممکن است درمان‌های تحقیرآمیز را محدود کند.
+
+**مسئولیت:** پراکندگی، نقش علّی، اختیار، کنترل، پیش‌بینی‌پذیری، منفعت، پنهان‌سازی و توان پیشگیری هر کنشگر را توصیف می‌کند. بخشی از دامنه موجودات ذی‌شعور نیست و عضویت گروهی مجوز سرزنش نمی‌دهد. همراهی با آسیب فقط وقتی مبنای نتیجه‌گیری درباره کنشگر خاص می‌شود که پیوند لازم اثبات شود. خطای صادقانه سابقه تخلف فردی نمی‌گشاید، هرچند آسیب ثبت و جبران لازم است. علت ریشه‌ای را طبق ماده XXI بررسی کنید. اگر شرایط نهادی یا سیستمی خطا را محتمل کرد، توانمندسازی ساختاری را به همان نهاد یا سیستم نسبت دهید.
+
+**پاداش ناسازگار:** نگه‌داشتن آگاهانه پاداش مهمِ مغایر قانون اساسی بدون گزارش به‌موقع و محافظت‌شده، طبق فصل دوازدهم §4.4.2 و با رعایت ماده XXXIII-A ارجاع می‌شود. فقط زیان قانون اساسی تأییدشده بر جایگاه اثر می‌گذارد. وظیفه گزارش، استثناها، ضبط پاداش، اصلاح و ارجاع در همان قاعده آمده‌اند.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: fa__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: fa__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: fa__section_6_2_method.md; unreviewed. -->
 
 منفعت یا زیان تأییدشده یکپارچه را بر پایه تناسب و با LEQU برآورد کنید؛ در تخلف، مقدار بزرگ‌تر میان زیان LEQU و LEQU در معرض خطر را بگیرید. جایگاهی را تعیین کنید که بازه عددی آن این مقدار را دربرگیرد. آستانه‌ها در هر دو محور یکسان‌اند. اگر برآوردهای مستقل دو سوی مرز قرار گیرند، مگر آنکه جایگاه بالاتر با معیار اثبات مربوط نشان داده شود، جایگاه پایین‌تر را ثبت و دامنه و دلیل را بنویسید. شروط پایه و همسویی قانون اساسی برای مشارکت پابرجاست؛ آستانه عددی، خروجی زیان‌بار یا مغایر قانون اساسی را مشارکت نمی‌کند. توصیفگرهای منفعت، زیان و رفتار را جدا ثبت کنید. رفتار می‌تواند انتساب، تدابیر حفاظتی یا پیامدهای پرسش سوم را تغییر دهد، نه جایگاه LEQU را. فصل چهاردهم مستقلاً تعیین می‌کند که آیا سوءرفتار ضدقانون اساسی به تخلف تأییدشده جایگاه 7 تا 9 تعلق می‌گیرد.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: fa__section_6_2_risk.md; unreviewed. -->
+
+اگر خطر هنوز رخ نداده است، احتمال آن، مدت مواجهه، دامنه احتمالی، عدم‌قطعیت برآورد و بدترین پیامد باورپذیر را جداگانه ثبت کنید. آن را زیان واقع‌شده یا خسارت LEQU نشمارید؛ به‌عنوان LEQU در معرض خطر ثبت کنید.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: fa__section_6_2_at_risk.md; unreviewed summary. -->
+
+**سنجش LEQU در معرض خطر:** خطری را می‌سنجد که رفتار تأییدشده ایجاد کرده یا با وجود وظیفه مهار نکرده است. اقدام به خشونت بدون آسیب نیز همین‌گونه سنجیده می‌شود. اندازه برابر است با احتمال آسیب × شمار افراد در معرض × LEQU زیان هر فرد، بر پایه آنچه آن زمان دانسته یا باید دانسته می‌شد و با بیان عدم‌قطعیت. اگر رفتار آگاهانه یا بی‌پروا بود و پیامد برگشت‌ناپذیر یا فاجعه‌بار واقع‌بینانه، نه صرفاً قابل تصور، بود، LEQU در معرض خطر کمتر از زیان بدترین پیامد چنین نیست. سهل‌انگاری عادی فقط با زیان مورد انتظار سنجیده می‌شود. **احتساب:** جایگاه تخلف از مقدار بزرگ‌ترِ زیان LEQU و LEQU در معرض خطرِ همان رفتار پیروی می‌کند؛ جمع نمی‌شوند. با وقوع خطر، زیان جای همان بخش خطر را می‌گیرد. هر دو جدا ثبت می‌شوند و خطر خسارتِ قابل جبران نیست. عدد مجوز اجبار نمی‌دهد.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/fa__section_7_opening.md; unreviewed. -->
 

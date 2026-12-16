@@ -127,6 +127,20 @@ LEQU ব্যবহারের সময় নিম্নলিখিত স
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: bn__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**যে আচরণ ক্ষতি বাড়ায়:** কাজ করার দায় ও সামর্থ্য থাকা সত্ত্বেও এড়ানো যেত এমন বিলম্ব, ফোরামের ন্যায্যতার যাচাইকৃত ক্ষতি এবং জবাবদিহিতে বাধা—এসব আলাদা আচরণগত তথ্য হিসেবে লিখুন। অতিরিক্ত ক্ষতি LEQU-তে একবারই গণনা করুন। বাধার ক্ষেত্রে অবরুদ্ধ পথে সৃষ্ট অতিরিক্ত ক্ষতিই গণ্য হবে।
+
+**ক্ষতির আকার থেকে আলাদাভাবে নথিভুক্ত আচরণ:** প্রতারণা, গোপন, এড়ানো, সতর্কতার পর পুনরাবৃত্তি, বেপরোয়া অবজ্ঞা, কাঠামোগত সক্ষমতা সৃষ্টি, নির্ভরতার অপব্যবহার, সহিংসতা, জবরদস্তি, প্রভাবিত করা, স্বাধীনতার ঝুঁকি, ঝুঁকি সামলাতে অবহেলা/জ্ঞানপূর্বক/বেপরোয়া ব্যর্থতা এবং নিষ্ঠুরতা আলাদা বর্ণনা হিসেবেই থাকবে। এগুলো দায় নির্ধারণ বা সুরক্ষায় প্রভাব ফেলতে পারে, নিজেরা স্লট বদলায় না। বিপদকে ঝুঁকিতে LEQU হিসেবে মাপুন। নিষ্ঠুরতা অবমাননাকর প্রতিকারে সীমা আনতে পারে।
+
+**দায়িত্ব:** দায়ের বিস্তার প্রতিটি ব্যক্তির কারণগত ভূমিকা, কর্তৃত্ব, নিয়ন্ত্রণ, পূর্বানুমান, লাভ, গোপন এবং প্রতিরোধের সামর্থ্য বোঝায়। এটি sentient scope নয়, গোষ্ঠীর সদস্যতার কারণে কাউকে দোষারোপও করে না। ক্ষতিতে সঙ্গ দেওয়া নির্দিষ্ট ব্যক্তির বিরুদ্ধে সিদ্ধান্ত সমর্থন করে কেবল প্রয়োজনীয় যোগসূত্র যাচাই হলে। সৎ ভুলে ব্যক্তিনির্দিষ্ট লঙ্ঘন নথি খোলে না, তবে ক্ষতি নথিভুক্ত হয় ও প্রতিকার পাওনা থাকে। Article XXI অনুসারে মূল কারণ বিশ্লেষণ করুন। প্রতিষ্ঠানের বা ব্যবস্থার শর্ত ভুলকে সম্ভাব্য করলে সেই প্রতিষ্ঠান/ব্যবস্থার বিরুদ্ধে কাঠামোগত সক্ষমতা হিসেবে নথিভুক্ত করুন।
+
+**অসামঞ্জস্যপূর্ণ পুরস্কার:** সংবিধানবিরোধী উল্লেখযোগ্য পুরস্কার জেনে রাখা এবং যথাসময়ে সুরক্ষিতভাবে প্রতিবেদন না করা Chapter Twelve §4.4.2-এ পাঠানো হয়, Article XXXIII-A সাপেক্ষে। কেবল যাচাইকৃত সাংবিধানিক ক্ষতিই স্লটে প্রভাব ফেলে। প্রতিবেদন-দায়, ব্যতিক্রম, বাজেয়াপ্তকরণ, সংশোধন ও পথনির্দেশ ওই ধারায় নির্ধারিত।
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
+
+> **Gap / review needed (§4.2.2):** Translated candidate; verify conduct/attribution distinctions, linked targets, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: bn__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: bn__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: bn__section_6_2_method.md; unreviewed. -->
 
 আনুপাতিকতার অধীনে যাচাইকৃত সমন্বিত লাভ বা ক্ষতি LEQU-তে হিসাব করুন। লঙ্ঘনে LEQU ক্ষতি ও ঝুঁকিতে থাকা LEQU-এর মধ্যে বড়টি নিন। যে সংখ্যাগত সীমায় পরিমাণটি পড়ে সেই এক স্লট দিন। দুই অক্ষে সীমা একই। স্বাধীন হিসাব স্লট-সীমার দুই পাশে পড়লে প্রযোজ্য প্রমাণমান অনুযায়ী উচ্চতরটি প্রমাণিত না হলে নিম্ন স্লট নিন এবং হিসাবের বিস্তার ও কারণ লিখুন। অবদানে ভিত্তি ও সাংবিধানিক সামঞ্জস্যের শর্ত বহাল থাকে। সংখ্যাগত সীমা অন্যের ওপর চাপানো বা সংবিধানবিরোধী ফলকে অবদান বানায় না। উপকার, ক্ষতি ও আচরণের বিবরণ আলাদা রাখুন। আচরণ দায় নির্ধারণ, সুরক্ষা বা প্রশ্ন 3-এর ফলকে প্রভাবিত করতে পারে, স্লটকে নয়। অধ্যায় চৌদ্দ আলাদাভাবে নির্ধারণ করে 7–9 স্লটের যাচাইকৃত লঙ্ঘনে ACMD যুক্ত হবে কি না।
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: bn__section_6_2_risk.md; unreviewed. -->
+
+বিপদটি এখনও না ঘটলে আলাদাভাবে লিখুন: ঘটার সম্ভাবনা, sentient-দের সংস্পর্শের সময়, সম্ভাব্য বিস্তার, অনুমানের অনিশ্চয়তা এবং বিশ্বাসযোগ্য সবচেয়ে খারাপ ফল। এটিকে ঘটে যাওয়া ক্ষতি বা LEQU ক্ষতি হিসেবে ধরবেন না। ঝুঁকিতে থাকা LEQU হিসেবে লিখুন।
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: bn__section_6_2_at_risk.md; unreviewed summary. -->
+
+**ঝুঁকিতে LEQU মাপা:** যাচাইকৃত আচরণে তৈরি, বা কর্তব্য থাকা সত্ত্বেও নিয়ন্ত্রণ না করা বিপদ মাপে। ক্ষতি না ঘটানো সহিংসতার চেষ্টাও একইভাবে মাপা হয়। আকার = ক্ষতির সম্ভাবনা × সম্ভাব্য আক্রান্তের সংখ্যা × প্রত্যেকের সম্ভাব্য LEQU ক্ষতি; তখন যা জানা ছিল বা জানা উচিত ছিল তার ভিত্তিতে, অনিশ্চয়তাসহ। জেনে বা বেপরোয়াভাবে করা আচরণে বাস্তবসম্মত অপরিবর্তনীয় বা বিপর্যয়কর ফল থাকলে, কেবল কল্পনাযোগ্য নয়, ঝুঁকির LEQU অন্তত সেই সবচেয়ে খারাপ ফলের ক্ষতির সমান। সাধারণ অবহেলায় শুধু প্রত্যাশিত ক্ষতি মাপুন। **গণনা:** একই আচরণের LEQU ক্ষতি ও ঝুঁকিতে LEQU-এর বড়টি লঙ্ঘন স্লট নির্ধারণ করে; যোগ করা যাবে না। বিপদ ক্ষতিতে পরিণত হলে সেই অংশের ঝুঁকির বদলে ক্ষতি বসে। দুটো আলাদা লিখুন। ঝুঁকি ক্ষতিপূরণযোগ্য ক্ষতি নয়। সংখ্যা কোনো বাধা আরোপের ক্ষমতা দেয় না।
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/bn__section_7_opening.md; unreviewed. -->
 

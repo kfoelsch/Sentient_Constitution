@@ -127,6 +127,20 @@ Unreviewed partial assembly. English source headings, labels and technical ident
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: th__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**การกระทำที่เพิ่มความสูญเสีย:** บันทึกความล่าช้าที่หลีกเลี่ยงได้เมื่อมีหน้าที่และความสามารถ ความเสียหายที่ตรวจสอบแล้วต่อความเป็นธรรมของเวที และการขัดขวางความรับผิดเป็นข้อเท็จจริงแยกกัน นับความสูญเสียเพิ่มเติมใน LEQU ครั้งเดียว กรณีขัดขวางให้นับเฉพาะความสูญเสียเพิ่มบนเส้นทางที่ถูกปิดกั้น
+
+**การกระทำที่บันทึกแยกจากขนาดความเสียหาย:** การหลอกลวง ปกปิด หลบเลี่ยง ทำซ้ำหลังแจ้ง เพิกเฉยโดยประมาทร้ายแรง เอื้อความเสียหายเชิงโครงสร้าง เอาเปรียบการพึ่งพา ความรุนแรง บังคับ ชักจูง อันตรายต่อเสรีภาพ ความบกพร่องต่อการจัดการความเสี่ยงโดยประมาท/รู้เห็น/ประมาทร้ายแรง และความโหดร้าย เป็นคำอธิบายแยกกัน อาจมีผลต่อการระบุความรับผิดหรือมาตรการคุ้มครอง แต่ไม่เปลี่ยนระดับเอง วัดอันตรายเป็น LEQU ที่เสี่ยง ความโหดร้ายอาจจำกัดการเยียวยาที่ลดศักดิ์ศรี
+
+**ความรับผิด:** การกระจายความรับผิดอธิบายบทบาทเชิงเหตุ อำนาจ การควบคุม การคาดการณ์ ประโยชน์ การปกปิด และความสามารถในการป้องกันของแต่ละคน ไม่ใช่ขอบเขตของสิ่งมีชีวิต และการเป็นสมาชิกกลุ่มไม่พิสูจน์ความผิด การร่วมไปกับความเสียหายสนับสนุนข้อสรุปเฉพาะบุคคลได้เมื่อยืนยันความเชื่อมโยงที่กำหนด ความผิดพลาดโดยสุจริตไม่เปิดบันทึกละเมิดเฉพาะบุคคล แต่ความเสียหายยังต้องบันทึกและเยียวยา วิเคราะห์สาเหตุรากตาม Article XXI หากเงื่อนไขของสถาบันหรือระบบทำให้ผิดพลาดได้ง่าย ให้บันทึกการเอื้อเชิงโครงสร้างต่อสถาบันหรือระบบนั้น
+
+**รางวัลที่ไม่สอดคล้อง:** การจงใจเก็บรางวัลสำคัญที่ขัดรัฐธรรมนูญโดยไม่รายงานผ่านช่องทางคุ้มครองทันเวลา ส่งตาม Chapter Twelve §4.4.2 ภายใต้ Article XXXIII-A เฉพาะความสูญเสียตามรัฐธรรมนูญที่ตรวจสอบแล้วมีผลต่อระดับ หน้าที่รายงาน ข้อยกเว้น การริบ การแก้ไข และการส่งต่อกำหนดไว้ในกฎนั้น
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: th__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: th__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: th__section_6_2_method.md; unreviewed. -->
 
 ประเมินประโยชน์หรือความสูญเสียที่ตรวจสอบแล้วแบบรวมเป็น LEQU ตามหลักสัดส่วน กรณีละเมิดให้ใช้ค่าที่มากกว่าระหว่างความสูญเสีย LEQU กับ LEQU ที่เสี่ยง กำหนดตำแหน่งเดียวที่ช่วงตัวเลขครอบคลุมค่านั้น ทั้งสองแกนใช้เกณฑ์เดียวกัน หากค่าประเมินอิสระอยู่คนละด้านของขอบเขต ให้ใช้ตำแหน่งต่ำกว่า เว้นแต่พิสูจน์ตำแหน่งสูงกว่าตามมาตรฐานหลักฐานที่ใช้ได้ และบันทึกช่วงกับเหตุผลไว้ เงื่อนไขฐานและความสอดคล้องตามรัฐธรรมนูญของผลงานยังคงใช้ เกณฑ์ตัวเลขไม่ทำให้ผลที่ผลักภาระให้ผู้อื่นหรือขัดรัฐธรรมนูญกลายเป็นผลงาน บันทึกคำอธิบายประโยชน์ ความเสียหาย และพฤติกรรมแยกกัน พฤติกรรมอาจมีผลต่อการระบุความรับผิด มาตรการคุ้มครอง หรือผลคำถาม 3 แต่ไม่เปลี่ยนตำแหน่ง LEQU บทสิบสี่ตัดสินแยกต่างหากว่า ACMD ใช้กับการละเมิดที่ตรวจสอบแล้วระดับ 7–9 หรือไม่
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: th__section_6_2_risk.md; unreviewed. -->
+
+หากอันตรายยังไม่เกิด ให้บันทึกแยกกัน ได้แก่ โอกาสเกิด ระยะเวลาที่สิ่งมีชีวิตจะเผชิญ ขอบเขตที่อาจไปถึง ความไม่แน่นอนของการประเมิน และผลเลวร้ายที่สุดที่ยังเป็นไปได้ อย่านับเป็นความเสียหายที่เกิดแล้วหรือการสูญเสีย LEQU ให้บันทึกเป็น LEQU ที่เสี่ยง
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: th__section_6_2_at_risk.md; unreviewed summary. -->
+
+**การวัด LEQU ที่เสี่ยง:** วัดอันตรายที่เกิดจากการกระทำที่ตรวจสอบแล้ว หรือไม่ได้ควบคุมทั้งที่มีหน้าที่ต้องควบคุม การพยายามใช้ความรุนแรงที่ไม่ก่อความเสียหายก็วัดเช่นเดียวกัน ขนาดเท่ากับโอกาสเกิดความเสียหาย × จำนวนผู้ที่อาจได้รับผล × LEQU ที่แต่ละคนอาจสูญเสีย โดยพิจารณาสิ่งที่รู้หรือควรรู้ในขณะนั้นและระบุความไม่แน่นอน หากรู้หรือประมาท และผลที่ย้อนคืนไม่ได้หรือหายนะเป็นไปได้จริง มิใช่เพียงจินตนาการ LEQU ที่เสี่ยงต้องไม่น้อยกว่าความสูญเสียในผลเลวร้ายที่สุดนั้น ความประมาททั่วไปใช้ความสูญเสียที่คาดหมายเท่านั้น **การนับ:** ระดับการละเมิดใช้ค่าที่มากกว่าระหว่างความสูญเสีย LEQU กับ LEQU ที่เสี่ยงจากการกระทำเดียวกัน ห้ามบวกกัน เมื่ออันตรายกลายเป็นความเสียหาย ความสูญเสียแทนที่ส่วนความเสี่ยงนั้น ให้บันทึกแยกกัน ความเสี่ยงไม่ใช่ความสูญเสียที่ต้องชดใช้ ตัวเลขไม่ให้อำนาจบังคับ
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/th__section_7_opening.md; unreviewed. -->
 

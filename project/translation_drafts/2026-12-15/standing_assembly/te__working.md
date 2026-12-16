@@ -127,6 +127,20 @@ LEQU ఉపయోగించిన ప్రతిసారీ ఈ పరిమ
 
 > **Gap / review needed (§4.2.1):** Prose or list draft; compare the source table, labels, links and conditions.
 
+<!-- Draft: te__section_4_2_2_summary.md; candidate summary; review required. -->
+
+**నష్టాన్ని పెంచే ప్రవర్తన:** విధి, సామర్థ్యం ఉన్నప్పుడు నివారించగల ఆలస్యం, ఫోరమ్ నిష్పక్షపాతానికి ధృవీకరించిన హాని, జవాబుదారీతనానికి అడ్డంకిని వేర్వేరు ప్రవర్తనా వాస్తవాలుగా నమోదు చేయండి. అదనపు నష్టాన్ని LEQUలో ఒక్కసారే లెక్కించండి. అడ్డంకి సందర్భంలో నిరోధించిన మార్గంలో కలిగిన అదనపు నష్టాన్నే లెక్కించండి.
+
+**హాని పరిమాణం నుంచి వేరుగా నమోదు చేసే ప్రవర్తన:** మోసం, దాచిపెట్టడం, తప్పించుకోవడం, నోటీసు తర్వాత పునరావృతం, నిర్లక్ష్యపు ఉపేక్ష, నిర్మాణాత్మక సౌలభ్యం కల్పించడం, ఆధారపడటాన్ని దుర్వినియోగం, హింస, బలవంతం, ప్రభావితం చేయడం, స్వేచ్ఛకు ప్రమాదం, ప్రమాద నిర్వహణలో నిర్లక్ష్య/తెలిసిన/బేపర్వా వైఫల్యం, క్రూరత్వం వేర్వేరు వివరణలుగానే ఉంటాయి. అవి బాధ్యత కేటాయింపు లేదా రక్షణ చర్యలను ప్రభావితం చేయవచ్చు, కానీ స్వయంగా స్థానాన్ని మార్చవు. ప్రమాదాన్ని ప్రమాదంలో ఉన్న LEQUగా కొలవండి. క్రూరత్వం అవమానకర పరిహారాలను పరిమితం చేయవచ్చు.
+
+**బాధ్యత:** బాధ్యత వ్యాప్తి ప్రతి వ్యక్తి కారణ పాత్ర, అధికారం, నియంత్రణ, ముందస్తు అంచనా, ప్రయోజనం, దాచిపెట్టడం, నిరోధించే సామర్థ్యాన్ని వివరిస్తుంది. ఇది sentient పరిధి కాదు; సమూహ సభ్యత్వం నిందకు ఆధారం కాదు. అవసరమైన సంబంధం ధృవీకరించినప్పుడే హానిలో భాగస్వామ్యం వ్యక్తిగత నిర్ధారణకు ఆధారం అవుతుంది. నిజాయితీ తప్పు వ్యక్తిగత ఉల్లంఘన రికార్డును తెరవదు, కానీ హాని నమోదు చేసి పరిహారం ఇవ్వాలి. Article XXI ప్రకారం మూలకారణాన్ని విశ్లేషించండి. సంస్థ/వ్యవస్థ పరిస్థితులు తప్పును సంభావ్యంగా చేస్తే ఆ సంస్థ/వ్యవస్థపై నిర్మాణాత్మక సౌలభ్యంగా నమోదు చేయండి.
+
+**అసమలైన బహుమతులు:** రాజ్యాంగానికి విరుద్ధమైన గణనీయ బహుమతిని తెలిసి ఉంచుకొని సమయానికి రక్షితంగా నివేదించకపోతే Article XXXIII-Aకి లోబడి Chapter Twelve §4.4.2కు పంపాలి. ధృవీకరించిన రాజ్యాంగ నష్టమే స్థానాన్ని ప్రభావితం చేస్తుంది. నివేదిక విధి, మినహాయింపులు, జప్తు, సవరణ, మార్గనిర్దేశం ఆ నియమంలో ఉన్నాయి.
+
+[Chapter 12 §4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) · [Subcore 10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [Canonical source](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)
+
+> **Gap / review needed (§4.2.2):** English summary pending translation. Check conduct categories, attribution exceptions, misaligned-reward routing, and table details against source.
+
 ### [5. Route Descriptor Catalogs and Measurement Roles](../../../../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) (English source heading)
 
 <!-- Draft: te__section_5_plain.md; unreviewed. -->
@@ -223,13 +237,43 @@ Display labels only. Section 8 determines the assigned slot.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)
 
+<!-- Draft: te__section_6_2_dimensions.md; unreviewed summary. -->
+
+English summary retained pending translation.
+
+Assess integrated verified benefit or loss in LEQU. Raw headcount, money, output or institution size is not a substitute.
+
+Assess count, depth and vulnerability together. Headcount alone does not set a slot. Deep impact on one may equal broader shallow impact when magnitude and other criteria match, subject to express wide-scope or aggregate-LEQU requirements.
+
+Consider duration, recurrence, durability and irreversibility. A short transformative event can outweigh a long trivial effect.
+
+Broader reach may increase magnitude, but is not required when other listed dimensions independently support the slot.
+
+Measure how the outcome was produced separately from reach. Do not double-count. Externalized harm, concealed burden, capture or dependency may limit contribution.
+
+Rights-Floor compliance cannot be traded against aggregate benefit or loss. Material defeat or critical safeguard failure may support higher violation severity.
+
+[Canonical source table](../../../../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules)
+
 <!-- Draft: te__section_6_2_method.md; unreviewed. -->
 
 అనుపాత సూత్రం ప్రకారం ధృవీకరించిన సమగ్ర లాభం లేదా నష్టాన్ని LEQUలో అంచనా వేయండి. ఉల్లంఘనలో LEQU నష్టం, ప్రమాదంలో ఉన్న LEQUలో పెద్దదాన్ని తీసుకోండి. ఆ పరిమాణం పడే సంఖ్యా పరిధి గల ఒక్క స్థానాన్ని కేటాయించండి. రెండు అక్షాల పరిమితులు ఒకటే. స్వతంత్ర అంచనాలు సరిహద్దు రెండు వైపులా ఉంటే వర్తించే సాక్ష్య ప్రమాణంతో పై స్థానం నిరూపితం కానంతవరకు కింది స్థానం కేటాయించి, అంచనాల పరిధి, కారణాలు నమోదు చేయండి. సహకారానికి వర్తించే ప్రాథమిక, రాజ్యాంగ అనుసరణ షరతులు కొనసాగుతాయి. సంఖ్యా పరిమితి ఇతరులపై మోపిన లేదా రాజ్యాంగానికి విరుద్ధమైన ఫలితాన్ని సహకారంగా మార్చదు. లాభం, హాని, ప్రవర్తన వివరణలను విడిగా నమోదు చేయండి. ప్రవర్తన బాధ్యత, రక్షణలు లేదా ప్రశ్న 3 ఫలితాలను ప్రభావితం చేయవచ్చు, LEQU స్థానాన్ని కాదు. 7–9 స్థాయి ధృవీకరించిన ఉల్లంఘనకు ACMD వర్తిస్తుందో అధ్యాయం పద్నాలుగు స్వతంత్రంగా నిర్ణయిస్తుంది.
 
 [§8](../../../../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) · [LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
 
-> **Gap / review needed (§6.2):** Scaling-method prose candidate. Risk dimensions, table alignment and full Trace remain open.
+<!-- Draft: te__section_6_2_risk.md; unreviewed. -->
+
+ప్రమాదం ఇంకా జరగకపోతే దాని సంభావ్యత, sentientలు ఎంతకాలం ఎదుర్కొంటారు, చేరే పరిధి, అంచనా అనిశ్చితి, నమ్మదగిన అత్యంత చెడు ఫలితాన్ని విడిగా నమోదు చేయండి. జరిగిన హాని లేదా LEQU నష్టంగా లెక్కించవద్దు; ప్రమాదంలో ఉన్న LEQUగా నమోదు చేయండి.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+<!-- Draft: te__section_6_2_at_risk.md; unreviewed summary. -->
+
+**ప్రమాదంలో LEQU కొలత:** ధృవీకరించిన ప్రవర్తన సృష్టించిన లేదా నియంత్రించాల్సిన బాధ్యత ఉన్నా నియంత్రించని ప్రమాదాన్ని కొలుస్తుంది. హాని జరగని హింసా ప్రయత్నానికీ ఇదే వర్తిస్తుంది. పరిమాణం = హాని సంభావ్యత × చేరే వ్యక్తుల సంఖ్య × ఒక్కొక్కరి LEQU నష్టం; అప్పటికి తెలిసిన లేదా తెలిసి ఉండాల్సినదాని ఆధారంగా, అనిశ్చితిని తెలిపి అంచనా వేయాలి. ప్రవర్తన తెలిసి లేదా నిర్లక్ష్యంగా ఉండి, తిరిగిరాని లేదా విపత్తు ఫలితం కేవలం ఊహించదగినది కాక వాస్తవికమైతే, ప్రమాద LEQU ఆ అత్యంత చెడు ఫలిత నష్టానికి తక్కువ కాకూడదు. సాధారణ నిర్లక్ష్యానికి అంచనా నష్టమే కొలమానం. **లెక్కింపు:** అదే ప్రవర్తనలో LEQU నష్టం, ప్రమాద LEQUలో పెద్దది ఉల్లంఘన స్థానాన్ని నిర్ణయిస్తుంది; కలపరాదు. ప్రమాదం హానిగా మారితే ఆ భాగం ప్రమాదం స్థానంలో నష్టం వస్తుంది. వేర్వేరుగా నమోదు చేయాలి. ప్రమాదం పరిహార నష్టం కాదు. సంఖ్య బలవంతానికి అధికారం ఇవ్వదు.
+
+[LEQU at risk](../../../../subcore_10.040_standing_measurement.md#lequ-at-risk)
+
+> **Gap / review needed (§6.2):** English summary of exclusions, attribution, calibration and force limits. Translate and check against source; full wording and Trace remain open.
 
 <!-- Existing draft excerpt: standing_other_locales/te__section_7_opening.md; unreviewed. -->
 

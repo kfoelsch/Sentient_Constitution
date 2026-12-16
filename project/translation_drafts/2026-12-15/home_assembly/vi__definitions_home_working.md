@@ -191,7 +191,7 @@ Gọi một định nghĩa là Độc lập hoặc Bán độc lập không cho 
 
 <a id="5-how-definitions-and-proof-work"></a>
 
-<!-- §5: EN source scaffold with selected unreviewed candidates and labels. -->
+<!-- §5: unreviewed localized proof-text candidate; English heading retained; terminology and fidelity need review. -->
 
 ### 5. How Definitions and Proof Work
 
@@ -684,9 +684,9 @@ A dependent cluster adds a head before its members. The head says when the clust
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - Read with:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [Thứ bậc thẩm quyền và Trật tự nội bộ](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [Trách nhiệm giải trình](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [Khả năng kiểm toán](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **Anti-bypass** rules apply this definition inside their own cluster.
 
 </details>
@@ -700,17 +700,17 @@ A dependent cluster adds a head before its members. The head says when the clust
   - **In scope:**
     - **Covers:** every constitutional requirement that attaches to a substantive act.
     - **Rule:**
-      - **the requirement stays with the act:** a constitutional requirement attaches to the substantive act;
-      - **judged on substance:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
-      - **some requirements no framing may bypass:**
-        - **floors:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
-        - **checks:**
+      - **yêu cầu gắn liền với hành vi:** a constitutional requirement attaches to the substantive act;
+      - **được đánh giá theo thực chất:** whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork; and
+      - **một số yêu cầu không thể bị lách bằng bất kỳ cách đóng khung nào:**
+        - **các ngưỡng tối thiểu:** Rights-Floor minimums and the rules for lawfully changing the Constitution;
+        - **các bước kiểm tra:**
           - [Contestability](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** functional independence and separation of duties.
+          - [Khả năng kiểm toán](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [Trách nhiệm giải trình](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **tính độc lập:** functional independence and separation of duties.
     - **Not a defense:**
-      - **repackaging:** changing the same act's label, route, owner (including a supplier, partner, or other system that performs or bears the act), forum, document, or timing, or packaging it as a special process; or
+      - **đóng gói lại:**
       - **calling the act something special:** describing the act in one of the ways below, or in any similar way, does not excuse it. The step is allowed only if the step itself follows this Constitution:
         <!-- Unreviewed localized candidate. -->
         - Khẩn cấp hoặc chuyển tiếp: tuyên bố khẩn cấp hoặc lập kế hoạch Chuyển tiếp Áp dụng.
@@ -746,28 +746,28 @@ A dependent cluster adds a head before its members. The head says when the clust
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Owner floor: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- Owner floor: [Chương Hai mươi §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - Read with:
   - [Preamble §3.2 governance-layer discipline](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [Hiến chương Hệ thống](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [Hiến chương Thể chế](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [Địa vị và trọng số của các bên liên quan](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [Governance](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [Lớp Hợp đồng Hiến pháp](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [Foundational Constitutional Choice](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [Stakeholder Weight](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [Chương Hai §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Layer: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- Cross-leg note: integrative with **Accountability** procedural integrity.
-- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Constitutional frame: **Sự tham gia** leg; **Sự phát triển** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- Cross-leg note: integrative with **Trách nhiệm giải trình** procedural integrity.
+- Chapter Two basis: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [La bàn Chương Ba](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Implementation publication: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [Hiến chương Hệ thống](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [Hiến chương Thể chế](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -776,7 +776,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 
 *In plain terms: when sentients who are affected by a system disagree about a decision that will stick, there must be a published fair process — who gets a say, how much influence anyone may have, how the decision gets made and challenged, and how conflicts among rights get written down — not back-room power.*
 
-**Admission scope.** This cluster applies when a real disagreement requires a binding stakeholder choice inside a system, institution, or decision domain that is already authorized — especially where any of these is at issue:
+**Phạm vi tiếp nhận.**
 
 - who may take part;
 - how they are represented;
@@ -786,7 +786,7 @@ A dependent cluster adds a head before its members. The head says when the clust
 
 Outside that cluster's scope, the individual pieces may still guide procedure without pulling in the whole compound requirement.
 
-Where admission scope is met, this cluster is the place those rules live together inside the **Stakeholder System Participation** layer. It covers:
+Where admission scope is met, this cluster is the place those rules live together inside the **Sự tham gia của các bên liên quan vào Hệ thống** layer. It covers:
 
 - **how the decision gets made** — a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence;
 - **who gets how much say** — published, bounded weighting by impact, dependency, standing, or similar factors, open to contest and revalidation; and
@@ -798,26 +798,26 @@ It does not replace:
 - equal-weight authorization rules under **[Chapter Twenty §6.1 Entitlement and Eligibility](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+Khi bất kỳ vấn đề lựa chọn nào trong số đó xuất hiện, hãy đọc tất cả thành viên của nhóm cùng nhau và không coi một thành viên riêng lẻ là đủ.
 
-**System Charter and Institutional Charter relationship:**
+**Quan hệ giữa Hiến chương Hệ thống và Hiến chương Thể chế:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **Hiến chương Hệ thống hoặc Hiến chương Thể chế dẫn chiếu đến các quy tắc:** Hiến chương điều chỉnh [Hiến chương Hệ thống](../../../../subcore_03.075_band_continuity_3.md#system-charter) hoặc [Hiến chương Thể chế](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) nêu phạm vi hoạt động và, khi phạm vi tiếp nhận của nhóm này áp dụng, **dẫn chiếu đến** các quy tắc thủ tục đã công bố đáp ứng nhóm. Bản thân hiến chương không chứa:
+  - trình tự quyết định;
+  - mô hình phân bổ trọng số; hoặc
+  - hồ sơ xung đột quyền.
+- **Nơi dẫn chiếu đến đối với các thể chế:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) thường dẫn đến:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **Vi phạm:** Bất kỳ điều nào sau đây đều vi phạm cả nghĩa vụ theo Hiến chương Hệ thống hoặc Hiến chương Thể chế lẫn nhóm này:
+  - dẫn chiếu hiến chương không hoạt động; hoặc
+  - đưa nội dung hiến chương ra thay cho các quy tắc đó.
 
-**Cluster members.** This cluster comprises:
+**Các thành viên nhóm.** Nhóm này gồm:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [Lựa chọn ràng buộc của các bên liên quan — Yêu cầu giải quyết quyết định](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [Đại diện và giới hạn trọng số của các bên liên quan (Lựa chọn ràng buộc)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [Hồ sơ xung đột quyền của các bên liên quan (Lựa chọn ràng buộc)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [Chapter Twenty §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 <!-- Unreviewed localized candidate. -->
@@ -829,7 +829,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 See **Anti-Segmentation Principle**.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*Các phép đo (định tuyến theo họ):* Được đo trong họ đo lường Sự tham gia. Các phép đo cụ thể nằm trong định nghĩa của từng thành viên bên dưới.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -837,7 +837,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **Covers:** A **Sự tham gia của các bên liên quan vào Hệ thống** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -933,7 +933,7 @@ See **Anti-Segmentation Principle**.
       - constitutional Rights Floors;
       - protections; or
       - structural duties —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **Sự tham gia của các bên liên quan vào Hệ thống** record discipline read together with:
       - [Chapter Two §12.1.5 Rights-Collision Procedure](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **Rule:** Require the Stakeholder Rights-Collision Record elements when a binding choice turns on material conflict among rights.

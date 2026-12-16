@@ -683,9 +683,9 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1)
     - [Article XXXII-B](../../../../core_04.060_rights_part_g.md#article-xxxii-b-periodic-revalidation-and-transparent-change) (*Periodic Revalidation and Transparent Change*) (anti-bypass floor on constitutional change).
 - 함께 읽기:
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
-  - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
-  - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability), and
+  - [권한 체계와 내부 위계](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy),
+  - [책임성](../../../../subcore_03.040_apex_accountability_leg.md#accountability),
+  - [감사 가능성](../../../../subcore_03.085_band_oversight.md#auditability), and
   - [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability). Cluster-local **우회 방지** rules apply this definition inside their own cluster.
 
 </details>
@@ -698,17 +698,17 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
   - **적용 범위:**
     - **포함 대상:** 실질적 행위에 부착되는 모든 헌법상 요건.
     - **규칙:**
-      - **the requirement stays with the act:** 헌법상 요건은 실질적 행위에 부착된다.
-      - **judged on substance:** 충족 여부는 행위가 실질적으로 무엇이며 무엇을 하는지 보여 주는 검증 가능한 증거로 판단하며, 행위자의 명칭, 자기 보고 또는 문서에 의존하지 않는다.
-      - **some requirements no framing may bypass:**
-        - **floors:** 권리의 최저 보장과 적법한 헌법 변경 규칙.
-        - **checks:**
+      - **요건은 행위에 붙어 있다:** 헌법상 요건은 실질적 행위에 부착된다.
+      - **실질에 따라 판단:** 충족 여부는 행위가 실질적으로 무엇이며 무엇을 하는지 보여 주는 검증 가능한 증거로 판단하며, 행위자의 명칭, 자기 보고 또는 문서에 의존하지 않는다.
+      - **어떤 표현으로도 우회할 수 없는 요건:**
+        - **최저 기준:** 권리의 최저 보장과 적법한 헌법 변경 규칙.
+        - **점검:**
           - [이의제기 가능성](../../../../subcore_03.070_band_accountability.md#contestability)
-          - [Auditability](../../../../subcore_03.085_band_oversight.md#auditability)
-          - [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
-        - **independence:** 기능적 독립과 직무 분리.
+          - [감사 가능성](../../../../subcore_03.085_band_oversight.md#auditability)
+          - [책임성](../../../../subcore_03.040_apex_accountability_leg.md#accountability)
+        - **독립성:** 기능적 독립과 직무 분리.
     - **항변이 되지 않는 것:**
-      - **repackaging:** 같은 행위의 명칭, 경로, 소유자(행위를 수행하거나 부담하는 공급자, 협력자 또는 다른 시스템 포함), 법정, 문서 또는 시기를 바꾸거나 특별 절차로 포장하는 것.
+      - **재포장:**
       - **행위를 특별한 것으로 부르기:** 아래 방식이나 유사한 방식으로 행위를 설명해도 면책되지 않는다. 그 조치 자체가 이 헌법을 따를 때만 허용된다.
         - **비상사태 또는 전환:** 비상사태를 선언하거나 채택 전환을 계획하는 것.
         - **법적 또는 행정적 명칭:** 행위를 이행 세부 사항, 보관 이전, 인증, 계약, 지위상 결과 또는 조직 개편이라 부르는 것.
@@ -741,28 +741,28 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 소관 하한: [Chapter Twenty §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
+- 소관 하한: [제20장 §6.3](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (20.000 §6.3) (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 - 함께 읽기:
   - [전문 §3.2 거버넌스 층 규율](../../../../core_00.000_preamble.md#32-governance-layers);
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter),
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
-  - [Stakeholder Status and Weight](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
+  - [시스템 헌장](../../../../subcore_03.075_band_continuity_3.md#system-charter),
+  - [기관 헌장](../../../../subcore_03.075_band_continuity_3.md#institutional-charter);
+  - [이해관계자 지위와 가중치](../../../../subcore_03.090_band_participation.md#stakeholder-status-and-weight),
   - [거버넌스](../../../../subcore_03.070_band_accountability_2.md#governance),
-  - [Constitutional Contract Layer](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
+  - [헌법 계약 계층](../../../../subcore_03.080_band_integrative.md#constitutional-contract-layer),
   - [기초 헌법 선택](../../../../subcore_03.080_band_integrative.md#foundational-constitutional-choice),
   - [이해관계자 가중치](../../../../subcore_03.090_band_participation.md#stakeholder-weight),
   - [Article XIV](../../../../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*),
   - [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](../../../../core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment), and
-  - [Chapter Two §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+  - [제2장 §12.1.5](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - 계층: **Stakeholder System Participation (SSP)** — voice inside already-authorized systems. Distinct from **Constitutional Contract Layer (CCL)** authorization.
-- 헌법적 틀: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
-- 다리 간 주석: integrative with **Accountability** procedural integrity.
-- 제2장 근거: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- 헌법적 틀: **참여** leg; **번영** aim (primary); scales with [material stake](../../../../core_00.000_preamble.md#material-stake) via [Materiality](../../../../subcore_03.085_band_oversight.md#materiality).
+- 다리 간 주석: integrative with **책임성** procedural integrity.
+- 제2장 근거: Chapter Two §14.1, §5.2, §17.4, §14, §16 (see [제3장 나침반](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - 이행 공표: institutional
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
   - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) files carry local process and weighting substance;
-  - [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
-  - [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
+  - [시스템 헌장](../../../../subcore_03.075_band_continuity_3.md#system-charter) or
+  - [기관 헌장](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) /
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10 points to those files without absorbing them.
 
 </details>
@@ -771,7 +771,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 *쉽게 말해 시스템의 영향을 받는 감각 주체들이 구속력 있는 결정에 관해 의견을 달리할 때는 공개된 공정한 절차가 필요하다. 이 절차는 발언권, 영향력, 결정과 이의 제기 방식, 권리 충돌의 기록 방식을 설명한다.*
 
-**Admission scope.** 이 클러스터는 이미 승인된 시스템, 기관 또는 결정 영역 안에서 실제 의견 불일치로 구속력 있는 이해관계자 선택이 필요할 때 적용된다. 특히 다음이 쟁점일 때 적용된다.
+**수용 범위.**
 
 - 누가 참여할 수 있는지,
 - 어떻게 대표되는지,
@@ -781,7 +781,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 
 클러스터 범위 밖에서는 개별 요소가 복합 요건 전체를 적용하지 않고도 절차를 안내할 수 있다.
 
-적용 범위를 충족하면 이 클러스터는 다음 계층 안에서 규칙들을 함께 둔다. **Stakeholder System Participation** layer. It covers:
+적용 범위를 충족하면 이 클러스터는 다음 계층 안에서 규칙들을 함께 둔다. **이해관계자의 시스템 참여** layer. It covers:
 
 - **결정이 이루어지는 방식** — 참여, 대표, 이의 제기 및 비례적 영향력에 대한 공개되고 투명하며 감사 가능한 순서.
 - **누가 얼마만큼 발언하는지** — 영향, 의존, 지위 등의 요소에 따른 공개되고 제한된 가중치로, 이의 제기와 재검증이 가능해야 한다.
@@ -793,26 +793,26 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - equal-weight authorization rules under **[제20장 §6.1 권리와 적격성](../../../../core_20.000_governance.md#61-entitlement-and-eligibility)**; or
 - emergency exception controls under [Emergency Pre-Deliberation Action (Binding Collective Choice)](../../../../subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
 
-When any of those stakeholder-choice questions is in play, read the cluster members together rather than treating one as enough on its own.
+이해관계자 선택에 관한 질문이 하나라도 제기되면 클러스터의 모든 구성원을 함께 읽고 어느 한 구성원만으로 충분하다고 보지 않는다.
 
-**System Charter and Institutional Charter relationship:**
+**시스템 헌장과 기관 헌장의 관계:**
 
-- **The System Charter or Institutional Charter points to the rules:** A governing [System Charter](../../../../subcore_03.075_band_continuity_3.md#system-charter) or [Institutional Charter](../../../../subcore_03.075_band_continuity_3.md#institutional-charter) states operated scope and, where this cluster's admission scope applies, **points to** the published process rules that satisfy this cluster. The System Charter or Institutional Charter does not itself carry:
-  - the decision sequence;
-  - the weighting model; or
-  - the rights-collision record.
-- **Where the pointers lead for institutions:** Those [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer) ordinarily resolve to:
+- **시스템 헌장 또는 기관 헌장은 규칙을 가리킨다:** [시스템 헌장](../../../../subcore_03.075_band_continuity_3.md#system-charter) 또는 [기관 헌장](../../../../subcore_03.075_band_continuity_3.md#institutional-charter)을 관할하는 헌장은 운영 범위를 정하고, 이 클러스터의 수용 범위가 적용되면 클러스터 요건을 충족하는 공표된 절차 규칙을 **가리킨다**. 헌장 자체에는 다음이 들어 있지 않다:
+  - 결정 순서;
+  - 가중치 모델; 또는
+  - 권리 충돌 기록.
+- **기관의 참조 대상:** [Charter Pointers](../../../../subcore_03.075_band_continuity_3.md#charter-pointer)은 보통 다음을 가리킨다:
   - the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials; and
   - the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 9).
-- **Failure:** Either of these fails both the System Charter or Institutional Charter duty and this cluster:
-  - dead Charter Pointers; or
-  - System Charter or Institutional Charter text offered as a substitute for those rules.
+- **불이행:** 다음 중 하나라도 시스템 헌장 또는 기관 헌장의 의무와 이 클러스터를 모두 위반한다:
+  - 작동하지 않는 헌장 참조; 또는
+  - 해당 규칙 대신 제시된 시스템 헌장 또는 기관 헌장 문구.
 
-**Cluster members.** This cluster comprises:
+**클러스터 구성원.** 이 클러스터는 다음을 포함한다:
 
-- [Binding Stakeholder Choice — Decision-Resolution Requirements](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
-- [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
-- [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
+- [구속력 있는 이해관계자 선택 — 결정 해결 요건](../../../../subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process);
+- [이해관계자 대표성과 가중치 한도 (구속력 있는 선택)](../../../../subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice);
+- [이해관계자 권리 충돌 기록 (구속력 있는 선택)](../../../../subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice);
 - [제20장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](../../../../core_20.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), as the governance owner floor for the compound requirement.
 
 **우회 방지. 구성 부분은 숙의, 대표, 가중치, 기록, 권리 충돌이다. 다른 부분이 실패한 상태에서 하나만 확인하면 비준수이다. 다음 어느 것도 단독으로는 준수가 아니다**
@@ -823,7 +823,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 **분할 방지 원칙**을 참조한다.
 
-*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+*측정 (계열 경로 지정):* 참여 측정 계열에서 측정한다. 구체적인 측정은 아래 구성원 정의에 있다.
 
 ###### Binding Stakeholder Choice — Decision-Resolution Requirements
 
@@ -831,7 +831,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
 
 - **무엇인가**
   - **적용 범위:**
-    - **포함 대상:** A **Stakeholder System Participation** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
+    - **포함 대상:** A **이해관계자의 시스템 참여** layer requirement: when material disagreement requires a binding stakeholder choice within an already-authorized:
       - system;
       - institution; or
       - bounded decision domain,
@@ -927,7 +927,7 @@ When any of those stakeholder-choice questions is in play, read the cluster memb
       - 헌법적 권리 하한;
       - 보호 또는
       - 구조적 의무 —
-      the **Stakeholder System Participation** record discipline read together with:
+      the **이해관계자의 시스템 참여** record discipline read together with:
       - [제2장 §12.1.5 권리충돌 절차](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); and
       - **Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*).
     - **규칙:** 구속력 있는 선택이 권리 간 중대한 충돌에 달려 있을 때 이해관계자 권리 충돌 기록의 요소를 요구한다.

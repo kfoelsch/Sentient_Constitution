@@ -12,20 +12,18 @@ to check the index against its inputs. Run the same command without
 
 ## Remaining work
 
-The six Group B locales have staged prose, compass tables, directory labels
-and partial examples. Arabic, Bengali, Spanish and Persian also have new opening and §1 candidates.
-Hindi and Tamil also have opening and §1 candidates.
-Thai and Telugu also have opening and §1 candidates.
-Turkish and Urdu also have opening and §1 candidates.
-French, Vietnamese and Chinese also have opening and §1 candidates.
-No locales remain without an opening and §1 candidate.
-limited §§2–4 passages, §5 proof text, §6 directory and compass prose, and
-selected §7 fields. They lack localized compass tables and most example
-fields. Spanish has only the historical §7.2 plain-language line.
+All 19 locales have unreviewed opening and §1 candidates. The six Group B
+locales also have staged prose, compass tables, directory labels and partial
+examples. The other 13 locales have selected material for §§2–7, including
+localized §5 proof text and selected §7 fields. Their working drafts retain
+substantial English scaffolding. Localized compass tables and most complete
+example fields remain open. The §7 candidates translate selected labels and
+passages only. Trace text and links, terminology, and semantic fidelity need
+review in every locale.
 
 The index does not assemble files or verify translation fidelity. All candidates
 remain unreviewed. Check source order, links, terminology, provenance and
-canonical example fields before assembling or considering synchronization.
+canonical example fields before considering synchronization.
 
 ## Working assemblies
 
@@ -35,13 +33,12 @@ Run without `--check` to regenerate them from the indexed staged inputs.
 The Indonesian pilot also has a standalone `build_pilot.py`.
 
 These files are working drafts for review. Group B uses staged §§2–5 and 7,
-available directory labels and table candidates. The remaining locales retain
+available directory labels and table candidates. Every locale has an opening
+and §1 candidate, listed in the coverage manifest. The other locales retain
 the canonical English scaffold with selected mapped passages and directory
-labels. Opening and §1 candidates are listed in the coverage manifest. Locales without
-a candidate retain English opening and §1 fallback. Other English
-headings, labels, paragraphs and example fields remain throughout. Section
-comments identify the fallback or candidate status. The coverage manifest
-records candidate input paths and known gaps, not verified translation coverage.
+labels. Other English headings, labels, paragraphs and example fields remain
+throughout. Section comments identify fallback or candidate status. The
+manifest records candidate input paths and known gaps, not verified coverage.
 
 The builder checks the ordered Markdown link destinations against the
 canonical source. That check does not establish translation fidelity, completeness
