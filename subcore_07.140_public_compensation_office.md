@@ -136,6 +136,9 @@ The office publishes one **public pay schedule** for its adopter, by formula:
 - **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
 - **No body sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
 - **No pay for findings:** no change to the schedule may single out a body, or a role in one body, because of what that body found, decided, or published.
+- **No indirect pressure (burden on the office):** the office may not punish or pressure a body indirectly — such as by recategorizing its roles, rewriting formula weights, or cutting its outcome-reward share — after an unwelcome finding, decision, or publication:
+  - where a schedule or reward change follows an unwelcome finding, decision, or publication and disproportionately reduces pay for that body or its roles, the Public Compensation Office carries the burden of proving that the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
+  - the affected body or role holder does not have to prove retaliatory intent.
 
 <a id="5-outcome-rewards"></a>
 ### 5. Outcome Rewards
