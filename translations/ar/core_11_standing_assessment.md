@@ -116,9 +116,9 @@
 
 - المنابع: [الفصل الأول §16 — الرعاية بالتفصيل](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)؛ [الفصول الثاني إلى الرابع](core_02_definition_structure.md)؛ [الفصل الخامس](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - المصبّات: [§2](#2-question-1--what-happened) (*السؤال 1*)؛ [§4](#4-standing-record-operational-requirements) (*متطلبات التحقق والسجل*)؛ [§5](#5-record-custody-and-opening-authority) (*حفظ السجل وصلاحية فتحه*)؛ [§6](#6-handling-a-standing-record) (*التعامل مع سجل الوضعية*)؛ [الفصل الثاني عشر §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*قياس السؤال 2*)؛ [الفصل الثاني عشر §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*مدخلات القياس*)؛ [الفصل الثاني عشر §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*فهارس أوصاف المسارات*)؛ [الفصل الثاني عشر §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*قواعد الخانات والقياس المشترك*)؛ [الفصل الثاني عشر §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*إسناد المحاور بحسب المصادر الدستورية*)؛ [الفصل الثاني عشر §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*مقياس LEQU التناسبي الموحد للمحورين*)؛ [الفصل الثالث عشر](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*السؤال 3*).
-- [الأهمية المادية](core_05_band_oversight.md#materiality) · [O](core_05_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality) · [O](definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [الضرر](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -244,7 +244,7 @@ flowchart TB
   - التجارة العادية؛ أو
   - المشاركة بصفتك طرفًا متأثرًا.
   والاستثناء هو حدود الكفاءة المنشورة لمسارات محكومة ببوابة محددة وحساسة للثقة بموجب [الفصل الثالث عشر §7.2 حدود الكفاءة والتصاريح](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)، ويجب أن تبيّن تلك الحدود سبب حساسية المسار المحكوم ببوابة للثقة.
-- عند فتح سجل وضعية عن موضوع ما، يجب إخطار الموضوع، كما يقتضي **القسم 4**. ولا يجوز تأخير الإخطار إلا إذا بررت حاجة موثقة إلى [حفظ الأدلة](core_05_band_oversight.md#evidence-preservation) أو إلى السلامة ذلك، ولمدة محددة ومحدودة فقط. فالإخطار هو ما يجعل سجل الوضعية قابلًا للاعتراض: إذ لا يستطيع موضوع لا يعلم بوجود سجل وضعية أن يطعن فيه أو يصححه.
+- عند فتح سجل وضعية عن موضوع ما، يجب إخطار الموضوع، كما يقتضي **القسم 4**. ولا يجوز تأخير الإخطار إلا إذا بررت حاجة موثقة إلى [حفظ الأدلة](definitions/transparency_and_audit.md#evidence-preservation) أو إلى السلامة ذلك، ولمدة محددة ومحدودة فقط. فالإخطار هو ما يجعل سجل الوضعية قابلًا للاعتراض: إذ لا يستطيع موضوع لا يعلم بوجود سجل وضعية أن يطعن فيه أو يصححه.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -664,7 +664,7 @@ flowchart TB
   - [§4.4](#44-versioning) (*إدارة الإصدارات*)؛
   - [§2.7](#27-forum-boundary) (*يجوز للمنتديات فتح السجل وتحديثه وتصحيحه أو إلغاؤه*)؛
   - [الفصول الثاني إلى الرابع](core_02_definition_structure.md) (*السجل والتحقق والتتبّع*)؛
-  - [حفظ الأدلة](core_05_band_oversight.md#evidence-preservation) (*سلسلة حيازة الأدلة*).
+  - [حفظ الأدلة](definitions/transparency_and_audit.md#evidence-preservation) (*سلسلة حيازة الأدلة*).
 - أضلاع الرباعية: **المساءلة** (فاعل مسمّى يجيب عن كل إدخال)؛ **الرقابة** (لا يتحقق أي طرف من ادعائه بنفسه). المقصدان الرئيسيان: **الازدهار** و**الاستمرارية**.
 - يُقرأ مع:
   - [الفصل الخامس *ميثاق النظام*](../../core_05.040_band_continuity.md#system-charter) (5.040) و
@@ -726,7 +726,7 @@ flowchart TB
 
 لكل سجل وضعية [**أمين سجل**](../../core_05.035_band_accountability.md#record-custodian) مسمّى يحوز السجل، ويتحكم في إصداره بموجب **القسم 4.4**، وينشر مسار الطعن بموجب **القسم 4.1**، ويجيب عن استمرارية سجل الوضعية. وهو مقعد منفصل عن سلطة فتح السجل ([§5.1 الفصل بين الواجبات](#51-separation-of-duties)).
 
-- **يجب ألا تنقطع الحيازة:** إذا حُلّت جهة الحيازة أو تعارضت مصالحها أو استُبدلت، تنتقل الحيازة مع سجل التدقيق الكامل بموجب [حفظ الأدلة](core_05_band_oversight.md#evidence-preservation) إلى الخلف الذي يسمّيه ميثاق النظام أو ميثاق المؤسسة أو تعيين الاحتياط، أو، عند عدم تسمية أحد، إلى أمين سجل الاحتياط (**CF-15.415 §9** (*أمين سجل الاحتياط*)).
+- **يجب ألا تنقطع الحيازة:** إذا حُلّت جهة الحيازة أو تعارضت مصالحها أو استُبدلت، تنتقل الحيازة مع سجل التدقيق الكامل بموجب [حفظ الأدلة](definitions/transparency_and_audit.md#evidence-preservation) إلى الخلف الذي يسمّيه ميثاق النظام أو ميثاق المؤسسة أو تعيين الاحتياط، أو، عند عدم تسمية أحد، إلى أمين سجل الاحتياط (**CF-15.415 §9** (*أمين سجل الاحتياط*)).
 - **إذا تعذّر على أمين سجل الاحتياط التصرف:** يحوز المنتدى المشرف بموجب **القسم 2.7** سجل الوضعية أو يعيّن حائزًا يجتاز اختبارات **CI-8.205 §6** (*محتويات ميثاق النظام وميثاق المؤسسة ومراجعتهما وقالب التأسيس*)، الحقل 10. ويجوز لصاحب الموضوع أو المطالب أو الطاعن إحالة سجل الوضعية إلى ذلك المنتدى فورًا؛ ولا ينظر المنتدى الذي يحوز سجل الوضعية أو يعيّن حائزه في الطعن فيه.
 - **سجل واحد أم كامل المخزون:** إذا اقتصر التعارض على سجل وضعية واحد، فلا ينتقل إلا ذلك السجل (انظر *أمين متعارض المصالح لسجل وضعية واحد* أدناه)؛ وإذا انتهت جهة الحيازة نفسها أو تعذّر عليها الاستمرار، تنتقل معها جميع سجلات الوضعية التي كانت تحوزها مع آثارها.
 
@@ -771,7 +771,7 @@ flowchart TB
 
 - **الأمين المستبعَد:** يقوم الأمين المستبعَد بما يلي:
   - **التدوين:** تدوين الطلب والتضارب على سجل الوضعية بموجب *الإدخال المنسوب* أدناه.
-  - **الحفظ:** حفظ سجل الوضعية وأدلته من دون تغيير بموجب [حفظ الأدلة](core_05_band_oversight.md#evidence-preservation).
+  - **الحفظ:** حفظ سجل الوضعية وأدلته من دون تغيير بموجب [حفظ الأدلة](definitions/transparency_and_audit.md#evidence-preservation).
   - **الإبقاء مفتوحًا:** إبقاء مسار الطعن المنشور مفتوحًا.
   - **عدم الإدخال:** عدم إدخال أي نسخة جديدة من سجل الوضعية طوال استمرار التضارب.
 - **جهة انتقال الحيازة:** تنتقل حيازة سجل الوضعية، مع سجل تدقيقه الكامل، إلى:
@@ -937,12 +937,12 @@ flowchart TB
   - [§2.2](#22-silence-is-the-default) (*المحفّز المتحقق منه؛ إخطار صاحب الموضوع*);
   - [§4.1](#41-minimum-record-contents) (*الحد الأدنى للمحتويات؛ حالة المراجعة*);
   - [§4.4](#44-versioning) (*إدارة الإصدارات*);
-  - [حفظ الأدلة](core_05_band_oversight.md#evidence-preservation) (*سلسلة حيازة الأدلة*).
+  - [حفظ الأدلة](definitions/transparency_and_audit.md#evidence-preservation) (*سلسلة حيازة الأدلة*).
 - أضلاع الرباعية: **المساءلة** (فاعل مسمّى يجيب عن كل إدخال)؛ **الرقابة** (لا يتحقق أي طرف من ادعائه بنفسه). المقصدان الرئيسيان: **الازدهار** و**الاستمرارية**.
 - يُقرأ مع:
   - [الفصل الرابع §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*معيار الأدلة الذي يطبقه مقعد التحقق على إفادات المسجّل والأطراف*);
-  - [حسن النية](../../core_05.035_band_accountability.md#good-faith) (*افتراض الصراحة لا الدقة*);
-  - [قابلية الطعن](../../core_05.035_band_accountability.md#contestability) و
+  - [حسن النية](../../definitions/truth_and_publication.md#good-faith) (*افتراض الصراحة لا الدقة*);
+  - [قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) و
   - [المادة XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*يُدوّن الطعن المثار في سجل الوضعية ويُوجّه قبل أي إيداع*);
   - [الفصل الخامس عشر §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*الطعون في سجلات الوضعية بعد وصولها إلى منتدى*);
   - [الفصل الخامس عشر §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*المهل المتدرجة التي لا يجوز للحيازة تمديدها*) و
@@ -965,7 +965,7 @@ flowchart TB
 - **التأييد والدحض والاتفاق:** لا يتحقق تأييد المسجّل السابق للمساهمة بذاته؛ ولا يدحضها دحضه بذاته؛ ولا يحسم اتفاقه مع صاحب الموضوع أو الطاعن أي شيء من تلقاء نفسه.
 - **إمكانية الوصول:** لا تجمّد إمكانية الوصول إلى المسجّل السابق أو تعذّرها سجل الوضعية ولا تستكمله: فإذا تعذّر الوصول إليه، يذكر سجل الوضعية ذلك ويتابع استنادًا إلى مواد التحقق المتبقية.
 - **من يحدد الوزن:** وزن إفادة المسجّل مسألة للفصول الثاني إلى الرابع يبت فيها مقعد التحقق، وليست مسألة حيازة.
-- **حسن النية والدقة:** تقرأ سلطة التحقق إفادة المسجّل على أساس [حسن النية](../../core_05.035_band_accountability.md#good-faith) ما لم تظهر قرينة مخالفة، لكن حسن النية يتعلق بالصراحة لا بالدقة؛ وتُثبت الدقة بالتعاضد وفق [الفصل الرابع §5 معيار أدلة الامتثال](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **حسن النية والدقة:** تقرأ سلطة التحقق إفادة المسجّل على أساس [حسن النية](../../definitions/truth_and_publication.md#good-faith) ما لم تظهر قرينة مخالفة، لكن حسن النية يتعلق بالصراحة لا بالدقة؛ وتُثبت الدقة بالتعاضد وفق [الفصل الرابع §5 معيار أدلة الامتثال](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **الإفادات المؤيدة بقرائن:** تكتسب الإفادة المتفقة مع سجلات معاصرة أو نسخ سابقة أو تدقيقات أو تحقق مستقل وزن تلك المواد.
 - **الإفادات المنفردة:** الإفادة المنفردة إقرار، ولا تنهض وحدها بعبء الإثبات. وتُعد إفادة المطالب أو صاحب الموضوع أو الطاعن أو جهة في خط سيطرته إقرارًا ذاتيًا لهذا الغرض.
 - **الإفادات التي تفسّر إغفالًا:** إذا أوضحت الإفادة *لماذا* تُرك سجل الوضعية على حاله — كأن يقول مسجّل سابق إن بندًا أُغفل لعدم التحقق منه — فهي دليل على حالة السجل آنذاك وما لم يكن متحققًا منه في ذلك الوقت؛ لكنها لا تحسم ما إذا كان قد تم التحقق منذ ذلك الحين من الواقعة المغفلة، فهذا يبت فيه مقعد التحقق استنادًا إلى المواد الحالية.
@@ -992,8 +992,8 @@ flowchart TB
 
 يُعالج الطعن وفق الشروط الآتية منذ لحظة وروده:
 
-- **حالة لا تعليق:** [*قيد الطعن*](../../core_05.035_band_accountability.md#under-challenge) حالة وليس تعليقًا: يظل سجل الوضعية قابلًا للفحص، وتبقى نسخه السابقة قائمة، ولا يتوقف الاعتماد على النسخة المطعون فيها لأثر من آثار الفصل الثالث عشر إلا إذا أمر بذلك مقعد الطعن أو منتدى.
-- **التدوين وتحديد الحالة والإخطار والتوجيه:** لا تبدأ [قابلية الطعن](../../core_05.035_band_accountability.md#contestability) عند المنتدى. فإذا اعترض طرف متأثر على سجل وضعية أو نسخة منه أو أثر مستمد منه — لدى الأمين أو سلطة فتح السجل أو أي جهة في المؤسسة — فعلى الأمين، لحظة الاستلام:
+- **حالة لا تعليق:** [*قيد الطعن*](../../definitions/accountability_and_redress.md#under-challenge) حالة وليس تعليقًا: يظل سجل الوضعية قابلًا للفحص، وتبقى نسخه السابقة قائمة، ولا يتوقف الاعتماد على النسخة المطعون فيها لأثر من آثار الفصل الثالث عشر إلا إذا أمر بذلك مقعد الطعن أو منتدى.
+- **التدوين وتحديد الحالة والإخطار والتوجيه:** لا تبدأ [قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) عند المنتدى. فإذا اعترض طرف متأثر على سجل وضعية أو نسخة منه أو أثر مستمد منه — لدى الأمين أو سلطة فتح السجل أو أي جهة في المؤسسة — فعلى الأمين، لحظة الاستلام:
   - **التدوين:** تدوين الطعن في سجل الوضعية بموجب *الإدخال المنسوب* أعلاه؛
   - **تحديد الحالة:** تعيين حالة المراجعة بموجب **القسم 4.1** على أنها *قيد الطعن*؛
   - **الإخطار:** إخطار صاحب الموضوع وأي مطالب؛ و

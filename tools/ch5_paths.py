@@ -5,37 +5,27 @@ from __future__ import annotations
 CH5_INDEX = "core_03.000_definitions_home.md"
 CH5_PART_A = CH5_INDEX  # alias for legacy imports
 
-CH5_BAND_O = "subcore_03.085_band_oversight.md"
-CH5_BAND_P = "subcore_03.090_band_participation.md"
-CH5_BAND_P_PARTS: tuple[str, ...] = (CH5_BAND_P, "subcore_03.090_band_participation_2.md")
-CH5_BAND_A = "subcore_03.070_band_accountability.md"
-CH5_BAND_A_PARTS: tuple[str, ...] = (CH5_BAND_A, "subcore_03.070_band_accountability_2.md", "subcore_03.070_band_accountability_3.md")
-CH5_BAND_C = "subcore_03.075_band_continuity.md"
-CH5_BAND_C_PARTS: tuple[str, ...] = (
-    CH5_BAND_C,
-    "subcore_03.075_band_continuity_2.md",
-    "subcore_03.075_band_continuity_3.md",
-    "subcore_03.075_band_continuity_4.md",
-)
-CH5_BAND_I = "subcore_03.080_band_integrative.md"
-CH5_BAND_M = "subcore_03.068_apex_constitutional_performance.md"
+CH5_BAND_M = "definitions/apex_constitutional_performance.md"
 
-CH5_AIM_F = "subcore_03.050_apex_flourishing_aim.md"
-CH5_AIM_G = "subcore_03.045_apex_continuity_aim.md"
+CH5_AIM_F = "definitions/apex_flourishing_aim.md"
+CH5_AIM_G = "definitions/apex_continuity_aim.md"
 
-CH5_LEG_A = "subcore_03.040_apex_accountability_leg.md"
-CH5_LEG_O = "subcore_03.055_apex_oversight_leg.md"
-CH5_LEG_P = "subcore_03.060_apex_participation_leg.md"
-CH5_LEG_T = "subcore_03.065_apex_timeliness_leg.md"
+CH5_LEG_A = "definitions/apex_accountability_leg.md"
+CH5_LEG_O = "definitions/apex_oversight_leg.md"
+CH5_LEG_P = "definitions/apex_participation_leg.md"
+CH5_LEG_T = "definitions/apex_timeliness_leg.md"
 
-CH5_BANDS: tuple[str, ...] = (
-    *CH5_BAND_A_PARTS,
-    *CH5_BAND_C_PARTS,
-    CH5_BAND_I,
-    CH5_BAND_O,
-    *CH5_BAND_P_PARTS,
-)
-
+CH5_BAND_A_PARTS = ('definitions/markets_incentives_innovation.md', 'definitions/governance_architecture.md', 'definitions/truth_and_publication.md', 'definitions/capture_and_resistance.md', 'definitions/harm_and_proportionality.md', 'definitions/force_and_coercion.md', 'definitions/forums_and_routing.md', 'definitions/accountability_and_redress.md', 'definitions/standing.md')
+CH5_BAND_A = CH5_BAND_A_PARTS[0]
+CH5_BAND_C_PARTS = ('definitions/living_conditions_and_belonging.md', 'definitions/labor_and_economic_floor.md', 'definitions/stewardship_and_trust.md', 'definitions/privacy_and_information.md', 'definitions/materiality_and_scrutiny.md', 'definitions/safety_resilience_emergency.md', 'definitions/ecology_and_sustainability.md', 'definitions/efficiency_capacity_dependency.md', 'definitions/systems_institutions_charters.md', 'definitions/capture_and_resistance.md', 'definitions/forums_and_routing.md', 'definitions/standing.md', 'definitions/system_certification.md', 'definitions/institutional_certification.md', 'definitions/reopening_and_review.md', 'definitions/timing_and_urgency.md', 'definitions/adoption_and_transition.md')
+CH5_BAND_C = CH5_BAND_C_PARTS[0]
+CH5_BAND_I_PARTS = ('definitions/corpus_and_authority.md', 'definitions/interpretation_and_compliance.md', 'definitions/markets_incentives_innovation.md', 'definitions/privacy_and_information.md')
+CH5_BAND_I = CH5_BAND_I_PARTS[0]
+CH5_BAND_O_PARTS = ('definitions/privacy_and_information.md', 'definitions/truth_and_publication.md', 'definitions/transparency_and_audit.md', 'definitions/materiality_and_scrutiny.md', 'definitions/adoption_and_transition.md')
+CH5_BAND_O = CH5_BAND_O_PARTS[0]
+CH5_BAND_P_PARTS = ('definitions/sentience_and_personhood.md', 'definitions/agency_consent_expression.md', 'definitions/development_family_care.md', 'definitions/community_and_fairness.md', 'definitions/collective_choice_and_association.md', 'definitions/living_conditions_and_belonging.md', 'definitions/privacy_and_information.md')
+CH5_BAND_P = CH5_BAND_P_PARTS[0]
+CH5_BANDS = ('definitions/corpus_and_authority.md', 'definitions/interpretation_and_compliance.md', 'definitions/sentience_and_personhood.md', 'definitions/agency_consent_expression.md', 'definitions/development_family_care.md', 'definitions/community_and_fairness.md', 'definitions/collective_choice_and_association.md', 'definitions/living_conditions_and_belonging.md', 'definitions/labor_and_economic_floor.md', 'definitions/markets_incentives_innovation.md', 'definitions/governance_architecture.md', 'definitions/stewardship_and_trust.md', 'definitions/privacy_and_information.md', 'definitions/truth_and_publication.md', 'definitions/transparency_and_audit.md', 'definitions/materiality_and_scrutiny.md', 'definitions/safety_resilience_emergency.md', 'definitions/ecology_and_sustainability.md', 'definitions/efficiency_capacity_dependency.md', 'definitions/systems_institutions_charters.md', 'definitions/capture_and_resistance.md', 'definitions/harm_and_proportionality.md', 'definitions/force_and_coercion.md', 'definitions/forums_and_routing.md', 'definitions/accountability_and_redress.md', 'definitions/standing.md', 'definitions/system_certification.md', 'definitions/institutional_certification.md', 'definitions/reopening_and_review.md', 'definitions/timing_and_urgency.md', 'definitions/adoption_and_transition.md')
 CH5_DEFS: tuple[str, ...] = (
     *CH5_BANDS,
     CH5_BAND_M,

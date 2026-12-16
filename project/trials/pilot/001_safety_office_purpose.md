@@ -14,6 +14,6 @@ The reader found the purpose sentence hard to follow and asked for language an a
 
 ## Burden and follow-up
 
-The steward handled source checking, corrections, regeneration, and delivery. The reader made one request and judged the result. No matched baseline, active labor, compute expense, or discretionary time was measured. Earlier estimates of minutes saved and possible future readership gains were illustrative. The [time-return test](../../../subcore_03.068_apex_constitutional_performance.md#measuring-constitutional-performance) was developed afterward and applied retrospectively.
+The steward handled source checking, corrections, regeneration, and delivery. The reader made one request and judged the result. No matched baseline, active labor, compute expense, or discretionary time was measured. Earlier estimates of minutes saved and possible future readership gains were illustrative. The [time-return test](../../../definitions/apex_constitutional_performance.md#measuring-constitutional-performance) was developed afterward and applied retrospectively.
 
 **Next test.** Ask an unfamiliar reader what is kept secure, what is published, and who judges risk. Compare answers on both versions without coaching.

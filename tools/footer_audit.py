@@ -26,24 +26,44 @@ CORE_CHAIN = (
     "subcore_03.010_definition_structure.md",
     "subcore_03.020_definition_integrity.md",
     "subcore_03.030_burden_traceability_verification.md",
-    "subcore_03.040_apex_accountability_leg.md",
-    "subcore_03.045_apex_continuity_aim.md",
-    "subcore_03.050_apex_flourishing_aim.md",
-    "subcore_03.055_apex_oversight_leg.md",
-    "subcore_03.060_apex_participation_leg.md",
-    "subcore_03.065_apex_timeliness_leg.md",
-    "subcore_03.068_apex_constitutional_performance.md",
-    "subcore_03.070_band_accountability.md",
-    "subcore_03.070_band_accountability_2.md",
-    "subcore_03.070_band_accountability_3.md",
-    "subcore_03.075_band_continuity.md",
-    "subcore_03.075_band_continuity_2.md",
-    "subcore_03.075_band_continuity_3.md",
-    "subcore_03.075_band_continuity_4.md",
-    "subcore_03.080_band_integrative.md",
-    "subcore_03.085_band_oversight.md",
-    "subcore_03.090_band_participation.md",
-    "subcore_03.090_band_participation_2.md",
+    "definitions/apex_accountability_leg.md",
+    "definitions/apex_constitutional_performance.md",
+    "definitions/apex_continuity_aim.md",
+    "definitions/apex_flourishing_aim.md",
+    "definitions/apex_oversight_leg.md",
+    "definitions/apex_participation_leg.md",
+    "definitions/apex_timeliness_leg.md",
+    "definitions/corpus_and_authority.md",
+    "definitions/interpretation_and_compliance.md",
+    "definitions/sentience_and_personhood.md",
+    "definitions/agency_consent_expression.md",
+    "definitions/development_family_care.md",
+    "definitions/community_and_fairness.md",
+    "definitions/collective_choice_and_association.md",
+    "definitions/living_conditions_and_belonging.md",
+    "definitions/labor_and_economic_floor.md",
+    "definitions/markets_incentives_innovation.md",
+    "definitions/governance_architecture.md",
+    "definitions/stewardship_and_trust.md",
+    "definitions/privacy_and_information.md",
+    "definitions/truth_and_publication.md",
+    "definitions/transparency_and_audit.md",
+    "definitions/materiality_and_scrutiny.md",
+    "definitions/safety_resilience_emergency.md",
+    "definitions/ecology_and_sustainability.md",
+    "definitions/efficiency_capacity_dependency.md",
+    "definitions/systems_institutions_charters.md",
+    "definitions/capture_and_resistance.md",
+    "definitions/harm_and_proportionality.md",
+    "definitions/force_and_coercion.md",
+    "definitions/forums_and_routing.md",
+    "definitions/accountability_and_redress.md",
+    "definitions/standing.md",
+    "definitions/system_certification.md",
+    "definitions/institutional_certification.md",
+    "definitions/reopening_and_review.md",
+    "definitions/timing_and_urgency.md",
+    "definitions/adoption_and_transition.md",
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
     "core_04.020_rights_part_c.md",
@@ -306,6 +326,9 @@ def basename(path: str) -> str:
 
 
 def expected_next_link(current: str, nxt: str) -> str:
+    if current.startswith("definitions/") or nxt.startswith("definitions/"):
+        import os
+        return os.path.relpath(nxt, os.path.dirname(current) or ".")
     """Return the link target string expected in the current file's Next footer."""
     if nxt.startswith("corpus_") and "/" not in nxt:
         if current.startswith("corpus_joint_structure/"):
@@ -332,6 +355,9 @@ def expected_next_link(current: str, nxt: str) -> str:
 
 
 def expected_prev_link(current: str, prev: str) -> str:
+    if current.startswith("definitions/") or prev.startswith("definitions/"):
+        import os
+        return os.path.relpath(prev, os.path.dirname(current) or ".")
     if "/" in current and prev in WRAPPER_ROOTS:
         return f"../{prev}"
     if "/" in current and "/" in prev:
@@ -418,7 +444,7 @@ def build_footer(
         lines.extend(
             [
                 "*Corpus alignment:* edition and custody follow "
-                "[Subcore 3-M — *Corpus*](../subcore_03.080_band_integrative.md#corpus).",
+                "[Subcore 3-M — *Corpus*](../definitions/corpus_and_authority.md#corpus).",
                 "",
                 "---",
                 "",

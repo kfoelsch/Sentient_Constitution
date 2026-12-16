@@ -21,7 +21,7 @@
 - Hulu: [Tetrad Konstitusional](core_00_preamble.md#constitutional-tetrad) — khususnya **pengawasan** dan **akuntabilitas**; [kepentingan material](core_00_preamble.md#material-stake); [Standar Penatalayanan Bersama Bab Satu §17.1](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [Tata Kelola di Bawah Disiplin Penatalayanan Bab Satu §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Pasal XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*).
 - Subbagian: [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes).
 - Hilir: [Bab Delapan](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Bab Sembilan](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Bab Dua Belas](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Bab Tiga Belas](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); teks implementasi yang ditetapkan di atas.
-- Baca bersama: [Deteksi Ketidakselarasan Bab Satu §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*deteksi dan tinjauan majemuk*); [Tindakan yang Dapat Diatribusikan](../../core_05.035_band_accountability.md#attributable-action); [Integritas Atribusi](../../core_05.035_band_accountability.md#attribution-integrity); [Auditabilitas](core_05_band_oversight.md#auditability); [Kontestabilitas](../../core_05.035_band_accountability.md#contestability); [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality).
+- Baca bersama: [Deteksi Ketidakselarasan Bab Satu §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*deteksi dan tinjauan majemuk*); [Tindakan yang Dapat Diatribusikan](../../definitions/accountability_and_redress.md#attributable-action); [Integritas Atribusi](../../definitions/accountability_and_redress.md#attribution-integrity); [Auditabilitas](definitions/transparency_and_audit.md#auditability); [Kontestabilitas](../../definitions/accountability_and_redress.md#contestability); [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality).
 
 </details>
 
@@ -35,7 +35,7 @@ Bab Tujuh adalah pemilik konstitusional **standar dasar kemandirian fungsional d
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hulu: klaim pemilik pada pembukaan bab; [Bab Satu §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Pengawasan](core_05_apex_oversight_leg.md#oversight-constitutional); [Akuntabilitas](core_05_apex_accountability_leg.md#accountability).
+- Hulu: klaim pemilik pada pembukaan bab; [Bab Satu §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Pengawasan](definitions/apex_oversight_leg.md#oversight-constitutional); [Akuntabilitas](definitions/apex_accountability_leg.md#accountability).
 - Hilir: [§2](#2-four-seat-constitutional-requirement) sampai [§9](#9-relationship-to-later-processes); setiap proses berikutnya yang menghasilkan atau mengubah tindakan yang mengikat secara material.
 - Baca bersama: [Bab Empat](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) untuk dasar verifikasi; [Pasal XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*Landasan Keandalan dan Keterpercayaan*) dan [Pasal XIII-B](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*Hak atas Pemulihan dan Upaya Hukum*) untuk tantangan dan pemulihan; [Pasal XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Audit, Transparansi, dan Verifikasi Independen*) untuk Lantai Hak verifikasi independen.
 
@@ -43,7 +43,7 @@ Bab Tujuh adalah pemilik konstitusional **standar dasar kemandirian fungsional d
 
 <br>
 
-*Dengan kata sederhana: sebelum proses konstitusional—atau keputusan tingkat pemangku kepentingan di dalam sistem, institusi, atau ranah keputusan terbatas yang telah diotorisasi—dapat dipercaya, tugas-tugas di dalamnya harus dipisahkan. Standar dasar ini berlaku bagi [Lapisan Kontrak Konstitusional](core_05_band_integrative.md#constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](../../core_05.055_band_participation.md#stakeholder-status-and-weight). Makhluk sadar, jabatan, sistem AI, badan pemangku kepentingan, atau perwakilan yang mengupayakan hasil tidak boleh sekaligus melakukan pemeriksaan yang dianggap independen, mengendalikan catatan resmi pemeriksaan itu, atau memutus tantangan terhadapnya.*
+*Dengan kata sederhana: sebelum proses konstitusional—atau keputusan tingkat pemangku kepentingan di dalam sistem, institusi, atau ranah keputusan terbatas yang telah diotorisasi—dapat dipercaya, tugas-tugas di dalamnya harus dipisahkan. Standar dasar ini berlaku bagi [Lapisan Kontrak Konstitusional](definitions/corpus_and_authority.md#constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight). Makhluk sadar, jabatan, sistem AI, badan pemangku kepentingan, atau perwakilan yang mengupayakan hasil tidak boleh sekaligus melakukan pemeriksaan yang dianggap independen, mengendalikan catatan resmi pemeriksaan itu, atau memutus tantangan terhadapnya.*
 
 Bab ini berlaku bagi setiap [Tindakan yang Mengikat secara Material](../../core_05.035_band_accountability.md#materially-binding-act), sebagaimana didefinisikan Bab Lima, termasuk:
 
@@ -216,9 +216,9 @@ Respons tersebut merupakan pelaksanaan kewajiban, bukan pengabaian tindakan. Tin
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hulu: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparansi](core_05_band_oversight.md#transparency); [Auditabilitas](core_05_band_oversight.md#auditability).
+- Hulu: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparansi](definitions/transparency_and_audit.md#transparency); [Auditabilitas](definitions/transparency_and_audit.md#auditability).
 - Hilir: [§8](#8-act-records-and-attributable-handoffs); [CI-8.205 §2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*jalur pemisahan fungsi*); [CI-16.205 §5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains) (*peran yang diotorisasi dan rantai akuntabilitas*); catatan Bab Sembilan dan Bab Sebelas.
-- Baca bersama: [Piagam](../../core_05.040_band_continuity.md) dan [Bab Tiga Belas §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Baca bersama: [Piagam](../../core_03.000_definitions_home.md#continuity-band) dan [Bab Tiga Belas §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -243,7 +243,7 @@ Delegasi mempertahankan batas kursi, kewajiban bukti, catatan, dan tenggat yang 
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hulu: [§2](#2-four-seat-constitutional-requirement); [kepentingan material](core_00_preamble.md#material-stake); [Keniscayaan](../../core_05.035_band_accountability.md#necessity); [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality).
+- Hulu: [§2](#2-four-seat-constitutional-requirement); [kepentingan material](core_00_preamble.md#material-stake); [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity); [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality).
 - Hilir: [Bab Sebelas §5.9](../../core_11.000_standing_assessment.md#59-informal-and-small-scope-records) (11.000 §5.9); [CJS-20.110 §4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*penempatan staf jalur dan redundansi kompetensi sesuai kelas*); [CI-8.205 §2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*jalur pemisahan fungsi*).
 - Baca bersama: [Beban yang Dapat Dihindari](../../core_05.040_band_continuity.md#avoidable-burden) dan [Anti-Proses yang Merendahkan, Bab Satu §3.3](core_01_a_values_principles.md#33-anti-degrading-process).
 
@@ -276,7 +276,7 @@ Keterbatasan staf, kecepatan, kemudahan, atau pemusatan keahlian tidak dengan se
 
 - Hulu: [§2](#2-four-seat-constitutional-requirement); [§6](#6-proportional-scaling-and-merged-hosting); [Langkah darurat dan beban kelanjutan, Bab Dua Belas §6.1](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden); [postur sementara bawaan](core_01_b_interaction_interpretation.md#default-interim-posture).
 - Hilir: proses insiden, pembatasan, pelepasan, kelanjutan, dan tinjauan pascakejadian dalam teks implementasi yang ditetapkan.
-- Baca bersama: [Ketepatan waktu](core_05_apex_timeliness_leg.md#timeliness-constitutional), [Pelestarian bukti](core_05_band_oversight.md#evidence-preservation), dan [CI-16.205 §6 Katalog kursi — arketipe peran proses dan batas operasional](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- Baca bersama: [Ketepatan waktu](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Pelestarian bukti](definitions/transparency_and_audit.md#evidence-preservation), dan [CI-16.205 §6 Katalog kursi — arketipe peran proses dan batas operasional](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
 
 </details>
 
@@ -313,7 +313,7 @@ Hal-hal berikut ini tidak dengan sendirinya merupakan keadaan darurat:
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hulu: [§2](#2-four-seat-constitutional-requirement) sampai [§7](#7-emergency-and-urgent-action); [Catatan Tindakan yang Mengikat secara Material](../../core_05.035_band_accountability.md#materially-binding-act-record); [Tindakan yang Dapat Diatribusikan](../../core_05.035_band_accountability.md#attributable-action); [Integritas Atribusi](../../core_05.035_band_accountability.md#attribution-integrity).
+- Hulu: [§2](#2-four-seat-constitutional-requirement) sampai [§7](#7-emergency-and-urgent-action); [Catatan Tindakan yang Mengikat secara Material](../../core_05.035_band_accountability.md#materially-binding-act-record); [Tindakan yang Dapat Diatribusikan](../../definitions/accountability_and_redress.md#attributable-action); [Integritas Atribusi](../../definitions/accountability_and_redress.md#attribution-integrity).
 - Hilir: [CS-16.305 §10 tindakan yang dapat diperiksa dan diatribusikan](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [CI-16.205 §6 aturan kursi bersama](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); setiap catatan proses yang diatur §8; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*formulir dasar yang dapat diperiksa mesin; dukungan proses, bukan definisi kedua*).
 - Baca bersama: [§4 Pengalihan ke Kursi yang Keliru](#4-wrong-seat-routing) dan [Bab Empat §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 
@@ -351,7 +351,7 @@ Log menunjukkan siapa melakukan apa, tetapi dengan sendirinya tidak membuktikan 
 
 - Hulu: [§1](#1-purpose-scope-and-owner-boundary) sampai [§8](#8-act-records-and-attributable-handoffs).
 - Hilir: [Bab Delapan](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Bab Sembilan](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Bab Dua Belas](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Bab Tiga Belas](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Baca bersama: [Tumpukan Kewenangan dan Hierarki Internal](core_05_band_integrative.md#owner-non-relocation) dan [register pemilik Preambule](core_00_preamble.md#4-principles-definitions-and-rights).
+- Baca bersama: [Tumpukan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation) dan [register pemilik Preambule](core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

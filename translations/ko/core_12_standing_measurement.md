@@ -116,7 +116,7 @@ LEQU를 사용할 때마다 다음 한계가 적용됩니다.
 - [다툼 중인 감지자 생명](../../core_05.055_band_participation.md#contested-sentient-life)에 따라 지위 분쟁이 진행 중인 동안에는 **조문 VI-B** (*감지자 지위 판정 권리 바닥*)에 따라 해당 존재를 기본적으로 포함합니다. 분쟁이 결정될 때까지 계속 측정받을 수 있고 궤적 기록을 제출할 수 있으며, 운영자는 분쟁이 진행 중이라는 이유만으로 그 존재의 궤적을 부인해서는 안 됩니다.
 - 해당 존재가 [감지자](../../core_05.055_band_participation.md#sentient)로 판정되거나, 자체 검토가 가능한 결정에 따라 판정 후 지위가 축소되거나 회복된 경우:
   - 그 시점부터 궤적 기록의 당사자를 갱신하며,
-  - 부당한 배제를 소급 적용하여 그 사이 해당 존재가 측정받을 자격이 있었던 사실을 지워서는 안 됩니다. 다만 [구제 및 시정](../../core_05.035_band_accountability.md#redress-and-remediation)은 예외입니다.
+  - 부당한 배제를 소급 적용하여 그 사이 해당 존재가 측정받을 자격이 있었던 사실을 지워서는 안 됩니다. 다만 [구제 및 시정](../../definitions/accountability_and_redress.md#redress-and-remediation)은 예외입니다.
 
 <a id="2-magnitude-and-severity-input-dimensions"></a>
 
@@ -173,7 +173,7 @@ LEQU를 사용할 때마다 다음 한계가 적용됩니다.
 | **살펴볼 항목** | **효과** | **규정 위치** |
 | --- | --- | --- |
 | **전체 규모(LEQU)** | 주된 측정값이며 슬롯을 결정합니다. 기여에서는 이루어진 검증된 선익의 총량을 LEQU로 셉니다. 위반에서는 검증된 헌법상 손실의 총량입니다. 제14장의 위법행위 지정은 별도로 결정됩니다. | [§6 통합 비례 LEQU 척도](#6-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **영향받는 대상(인원, 영향 깊이, 취약성)** | LEQU 추산과 이익 또는 해악의 중요도(실질성)를 조정합니다. | [§4.2 공통 영향 척도화 규칙](#42-shared-impact-scaling-rules); [실질성](../../core_05.050_band_oversight.md#materiality) |
+| **영향받는 대상(인원, 영향 깊이, 취약성)** | LEQU 추산과 이익 또는 해악의 중요도(실질성)를 조정합니다. | [§4.2 공통 영향 척도화 규칙](#42-shared-impact-scaling-rules); [실질성](../../definitions/materiality_and_scrutiny.md#materiality) |
 | **지속 기간(혜택의 지속성, 해악의 비가역성)** | LEQU 추산을 조정합니다. 기여에서는 지속되는 책임 있는 관리, 세대 간 이익, 기관의 지속적인 개선이 상위 슬롯을 가리킵니다. 위반에서는 지속되는 트라우마, 되돌릴 수 없는 손실, 감지자의 자기 행위 능력에 지속적인 손상이 총손실 추산을 높입니다. | [§4.2 공통 영향 척도화 규칙](#42-shared-impact-scaling-rules) |
 | **영향 범위(장소 또는 기관을 가로지르는 범위)** | LEQU 추산을 조정합니다. 기여에서는 공동체나 기관 전반 또는 문명 규모의 이익이 예가 됩니다. 위반에서는 공동체나 기관 전반 또는 문명 전체로 번지는 해악이 총손실 추산을 높일 수 있습니다. | [§4.2 공통 영향 척도화 규칙](#42-shared-impact-scaling-rules) |
 
@@ -457,13 +457,13 @@ LEQU를 사용할 때마다 다음 한계가 적용됩니다.
 | 표준 출처 | 기여 축 역할 | 위반 축 역할 |
 | --- | --- | --- |
 | [궤적 상태, 기여 및 위반](../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation) | 무엇이 기여로 인정되고 어떤 확인된 사실을 측정에 쓸 수 있는지 설명합니다. 또한 기여 궤적 기록에는 좋은 측면만 담고 나쁜 측면과 섞지 않도록 합니다. | 무엇이 위반이며 어떻게 기록하는지 설명합니다. 헌법 자체를 약화시키는 행위에 대한 별도 검토인 반헌법적 위법행위 검토로 가장 중대한 사건을 보냅니다. |
-| [책무](core_05_apex_accountability_leg.md#accountability) | 좋은 책임 관리 또는 시정이라는 주장이 실제로 책임을 물을 수 있게 하는지 확인합니다. 영향에 비례하여 누가 무엇을 했고 누가 답해야 하는지, 어떻게 검토하고 바로잡고 시정할 수 있는지를 보여야 합니다. | 누가 행위했거나 누가 답해야 하는지 불분명한 사건을 찾아냅니다. 조직 또는 구조의 변경 뒤 책임 기능이 작동하지 않게 되는 경우도 포함합니다. |
+| [책무](definitions/apex_accountability_leg.md#accountability) | 좋은 책임 관리 또는 시정이라는 주장이 실제로 책임을 물을 수 있게 하는지 확인합니다. 영향에 비례하여 누가 무엇을 했고 누가 답해야 하는지, 어떻게 검토하고 바로잡고 시정할 수 있는지를 보여야 합니다. | 누가 행위했거나 누가 답해야 하는지 불분명한 사건을 찾아냅니다. 조직 또는 구조의 변경 뒤 책임 기능이 작동하지 않게 되는 경우도 포함합니다. |
 | [해악](../../core_05.035_band_accountability.md#harm) | 타인에게 전가되거나 숨겨진 해악은 주장된 이익을 제한하거나 없앨 수 있습니다. 해악 시정은 검증되고 독립적으로 입증된 경우에만 이익으로 인정될 수 있습니다. | 손실 및 심각도를 측정할 때 포함되는 직접·간접·지연·누적·시스템 간 확산 손상, 감지자의 정신 또는 정서적 안녕에 대한 해악의 종류를 정합니다. |
-| [실질성](../../core_05.050_band_oversight.md#materiality) 및 [수명 등가 단위(LEQU)](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) | 도달 범위, 영향받는 자의 취약성, 지속 기간을 기준으로 검증 이익이 얼마나 반영되는지 정합니다. 결과는 전 생애에 해당하는 이익을 재는 공통 척도 LEQU로 측정합니다. | 도달 범위, 영향받는 자의 취약성, 지속 기간, 되돌리기 어려운 정도를 기준으로 검증된 손실 또는 위험이 얼마나 반영되는지 정합니다. 결과는 전 생애 등가 손실에 같은 척도인 LEQU로 측정합니다. |
+| [실질성](../../definitions/materiality_and_scrutiny.md#materiality) 및 [수명 등가 단위(LEQU)](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 도달 범위, 영향받는 자의 취약성, 지속 기간을 기준으로 검증 이익이 얼마나 반영되는지 정합니다. 결과는 전 생애에 해당하는 이익을 재는 공통 척도 LEQU로 측정합니다. | 도달 범위, 영향받는 자의 취약성, 지속 기간, 되돌리기 어려운 정도를 기준으로 검증된 손실 또는 위험이 얼마나 반영되는지 정합니다. 결과는 전 생애 등가 손실에 같은 척도인 LEQU로 측정합니다. |
 | [기여의 성격](../../core_05.035_band_accountability.md#contribution-nature) | 어떤 것이 기여로 인정되는지 결정합니다. 해악과 섞이지 않은 좋은 측면만이어야 하며 입증 가능한 검증 기여 기록이 뒷받침되어야 합니다. 둘 다 없으면 기여 축 지정이 불가능합니다. | 여기서는 역할이 없습니다. 무엇이 해악인지 정하지 않으며 위반의 심각도를 낮추지 않습니다. |
 | [위반의 성격](../../core_05.035_band_accountability.md#violation-nature) | 여기서는 역할이 없습니다. 위반은 부정적 기여로 세지 않으며 무관한 검증 이익을 지우지 않습니다. | 어떤 것이 위반으로 인정되는지 결정합니다. 해로운 것으로 분류되고 위반 발생을 검증한 판단이 뒷받침되어야 합니다. 둘 다 없으면 위반 축 지정이 불가능합니다. |
-| [헌법상 제약](core_05_band_integrative.md#constitutional-constraint), [권한 체계와 내부 위계](core_05_band_integrative.md#authority-stack-and-internal-hierarchy), [감사 가능성](core_05_band_oversight.md#auditability) | 헌법 무력화, 규칙 회피, 권리 바닥(헌법이 보장하는 최소 보호) 축소 또는 서류상 준수에 의존하는 주장은 이익으로 산입하지 못하게 합니다. | 중요한 헌법상 한계 위반, 헌법 권한보다 다른 권한을 위에 두는 행위, 규칙 회피, 집행 불가능하게 만드는 행위 등 위반 심각도에 영향을 미치는 항목을 표시합니다. |
-| [감사 가능성](core_05_band_oversight.md#auditability) 및 [다툴 수 있음](../../core_05.035_band_accountability.md#contestability) | 주장된 이익을 입증·점검할 수 있고, 이견이 있는 누구나 실제로 이의를 제기할 수 있는 방법이 있어야 합니다. | 판단은 점검 및 이의 제기가 가능해야 합니다. 비난이나 설명 없는 표지는 위반 심각도를 정할 수 없습니다. |
+| [헌법상 제약](definitions/corpus_and_authority.md#constitutional-constraint), [권한 체계와 내부 위계](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy), [감사 가능성](definitions/transparency_and_audit.md#auditability) | 헌법 무력화, 규칙 회피, 권리 바닥(헌법이 보장하는 최소 보호) 축소 또는 서류상 준수에 의존하는 주장은 이익으로 산입하지 못하게 합니다. | 중요한 헌법상 한계 위반, 헌법 권한보다 다른 권한을 위에 두는 행위, 규칙 회피, 집행 불가능하게 만드는 행위 등 위반 심각도에 영향을 미치는 항목을 표시합니다. |
+| [감사 가능성](definitions/transparency_and_audit.md#auditability) 및 [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability) | 주장된 이익을 입증·점검할 수 있고, 이견이 있는 누구나 실제로 이의를 제기할 수 있는 방법이 있어야 합니다. | 판단은 점검 및 이의 제기가 가능해야 합니다. 비난이나 설명 없는 표지는 위반 심각도를 정할 수 없습니다. |
 
 #### 5.2 원칙 입력
 

@@ -70,7 +70,7 @@ def collect_support_groups(root: Path) -> list[tuple[str, list[Path]]]:
 
 def collect_layers(root: Path) -> dict[str, list[Path]]:
     core = sorted(root.glob("core_*.md"))
-    subcore = sorted(root.glob("subcore_*.md"))
+    subcore = sorted(root.glob("subcore_*.md")) + sorted((root / "definitions").glob("*.md"))
     corpus: list[Path] = []
     for hub in CORPUS_HUBS:
         p = root / hub

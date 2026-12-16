@@ -77,19 +77,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الفصل في المنازعات وتسويتها](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [الإنصاف الإجرائي](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [الحل في الوقت المناسب](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [العدالة التصالحية](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [قابلية التدقيق](core_05_band_oversight.md#قابلية-التدقيق) · [O](core_05_band_oversight.md#قابلية-التدقيق) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [قابلية الاعتراض](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [الشفافية](core_05_band_oversight.md#الشفافية) · [O](core_05_band_oversight.md#الشفافية) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [الفصل في المنازعات وتسويتها](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [الإنصاف الإجرائي](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [الحل في الوقت المناسب](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [العدالة التصالحية](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [قابلية التدقيق](definitions/transparency_and_audit.md#قابلية-التدقيق) · [O](definitions/transparency_and_audit.md#قابلية-التدقيق) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [قابلية الاعتراض](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [الشفافية](definitions/transparency_and_audit.md#الشفافية) · [O](definitions/transparency_and_audit.md#الشفافية) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
 <br>
 
-*بعبارة بسيطة: **المادة XXVI** (*المراجعة الاستعادية في الوقت المناسب والمواءمة التصالحية*) هي حد الحقوق الأدنى لحل النزاعات ومراجعتها، وهي مكمّلة لـ **المادة XX** (*العدالة بعد التحقق من وقوع الانتهاك*). عندما تتعارض الكائنات الواعية أو الأنظمة أو المؤسسات بشأن حدود الحقوق الدستورية الدنيا، يكون الحل إجراءً منصفاً وقابلاً للاستخدام والاعتراض — لا تأخيراً إلى أجل غير مسمى ولا حالة طوارئ دائمة. وبعد حالات الطوارئ أو النزاعات الجسيمة على الحقوق، يجب على الأنظمة أن تراجع الوقائع بصدق، وأن تفصح عما يمكن الإفصاح عنه، وأن تحسم تعارضات الحقوق في سجل موثق، وأن تربط الاستعادة بالحماية الفعلية — ضمن مهل تتناسب مع حجم المخاطر. ويلزم [التوقيت المناسب](core_05_apex_timeliness_leg.md#timeliness-constitutional) كل خطوة؛ فمن دونه تصبح الواجبات الأخرى فارغة بينما يبقى الضرر بلا حل.*
+*بعبارة بسيطة: **المادة XXVI** (*المراجعة الاستعادية في الوقت المناسب والمواءمة التصالحية*) هي حد الحقوق الأدنى لحل النزاعات ومراجعتها، وهي مكمّلة لـ **المادة XX** (*العدالة بعد التحقق من وقوع الانتهاك*). عندما تتعارض الكائنات الواعية أو الأنظمة أو المؤسسات بشأن حدود الحقوق الدستورية الدنيا، يكون الحل إجراءً منصفاً وقابلاً للاستخدام والاعتراض — لا تأخيراً إلى أجل غير مسمى ولا حالة طوارئ دائمة. وبعد حالات الطوارئ أو النزاعات الجسيمة على الحقوق، يجب على الأنظمة أن تراجع الوقائع بصدق، وأن تفصح عما يمكن الإفصاح عنه، وأن تحسم تعارضات الحقوق في سجل موثق، وأن تربط الاستعادة بالحماية الفعلية — ضمن مهل تتناسب مع حجم المخاطر. ويلزم [التوقيت المناسب](definitions/apex_timeliness_leg.md#timeliness-constitutional) كل خطوة؛ فمن دونه تصبح الواجبات الأخرى فارغة بينما يبقى الضرر بلا حل.*
 
 تطبّق هذه المادة [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) على دورة الحل بعد تدابير العدالة بموجب **المادة XX** (*العدالة بعد التحقق من وقوع الانتهاك*) أو بالتوازي معها، وعلى تدابير الطوارئ بموجب [الفصل الثاني عشر §6.1 تدابير الطوارئ وعبء استمرارها](../../core_13.000_forum.md#61-emergency-measures-and-continuation-burden)، وذلك في إطار [الهدفين الدستوريين](core_00_preamble.md#two-constitutional-aims) — **الازدهار** و**الاستمرارية** — وبما يتناسب مع [حجم المصلحة](core_00_preamble.md#material-stake):
 
@@ -97,7 +97,7 @@ flowchart TB
 - **المشاركة** عبر مسارات عملية لتعارض الحقوق والمواءمة التصالحية (**المادة XXVI-B** (*إجراءات تعارض الحقوق والمواءمة التصالحية*));
 - **المساءلة** عبر سجلات معللة، ومعالجة متناسبة، وعدم إحلال الإصلاح الرمزي محل الإصلاح الفعلي (**المادة XXVI-B** (*إجراءات تعارض الحقوق والمواءمة التصالحية*)).
 
-ويشمل [التوقيت المناسب](core_05_apex_timeliness_leg.md#timeliness-constitutional) الأركان أعلاه ويُنفذها: يجب أن تتحرك المسائل الجوهرية ضمن مهل تتناسب مع درجة جوهريتها بموجب **المادة XXVI-C** (*حد الحل في الوقت المناسب ومكافحة التأخير*). ولا تفي هذه المادة بهياكل المشاركة أو الرقابة أو المساءلة الشكلية إذا توقفت المراجعة أو تسوية التعارض أو الانتصاف دون مبرر قانوني ([التوقيت المناسب](core_05_apex_timeliness_leg.md#timeliness-constitutional-a)، الفصل الخامس).
+ويشمل [التوقيت المناسب](definitions/apex_timeliness_leg.md#timeliness-constitutional) الأركان أعلاه ويُنفذها: يجب أن تتحرك المسائل الجوهرية ضمن مهل تتناسب مع درجة جوهريتها بموجب **المادة XXVI-C** (*حد الحل في الوقت المناسب ومكافحة التأخير*). ولا تفي هذه المادة بهياكل المشاركة أو الرقابة أو المساءلة الشكلية إذا توقفت المراجعة أو تسوية التعارض أو الانتصاف دون مبرر قانوني ([التوقيت المناسب](definitions/apex_timeliness_leg.md#timeliness-constitutional-a)، الفصل الخامس).
 
 يجب أن تكون النزاعات بين الكائنات الواعية والأنظمة والمؤسسات التي تؤثر في حدود الحقوق الدستورية الدنيا قابلة للحل عبر إجراءات تتسم بما يلي:
 - الشفافية؛
@@ -106,7 +106,7 @@ flowchart TB
 - قابلية الاعتراض؛
 - العملية وقابلية الاستخدام الفعلي.
 
-ويعرّف **الفصل الخامس** الفصل في المنازعات وتسويتها بالمعنى الدستوري من خلال [*الفصل في المنازعات وتسويتها*](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) و[*الحل في الوقت المناسب*](../../core_05.035_band_accountability.md#timely-resolution-constitutional)، وهما من مجموعة [*المساءلة، وقابلية الاعتراض، والفصل في المنازعات وتسويتها، والإخفاق الجماعي في المساءلة، والقوة القاهرة*](core_05_apex_accountability_leg.md#accountability).
+ويعرّف **الفصل الخامس** الفصل في المنازعات وتسويتها بالمعنى الدستوري من خلال [*الفصل في المنازعات وتسويتها*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) و[*الحل في الوقت المناسب*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)، وهما من مجموعة [*المساءلة، وقابلية الاعتراض، والفصل في المنازعات وتسويتها، والإخفاق الجماعي في المساءلة، والقوة القاهرة*](definitions/apex_accountability_leg.md#accountability).
 
 *المواد ذات الصلة:*
 
@@ -133,9 +133,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [قابلية التدقيق](core_05_band_oversight.md#قابلية-التدقيق) · [O](core_05_band_oversight.md#قابلية-التدقيق) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [قابلية التدقيق](definitions/transparency_and_audit.md#قابلية-التدقيق) · [O](definitions/transparency_and_audit.md#قابلية-التدقيق) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -173,9 +173,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [العدالة التصالحية](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [قابلية الاعتراض](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [العدالة التصالحية](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [قابلية الاعتراض](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -213,12 +213,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الحل في الوقت المناسب](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [الفصل في المنازعات وتسويتها](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [الحل في الوقت المناسب](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [الفصل في المنازعات وتسويتها](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [العبء الممكن تجنبه](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [الاستحواذ على مسارات الحل](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [الجوهرية](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [الاستحواذ على مسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [الجوهرية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -274,9 +274,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [الشفافية](core_05_band_oversight.md#الشفافية) · [O](core_05_band_oversight.md#الشفافية) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [صاحب المصلحة](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [الشفافية](definitions/transparency_and_audit.md#الشفافية) · [O](definitions/transparency_and_audit.md#الشفافية) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [صاحب المصلحة](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -305,9 +305,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الشفافية](core_05_band_oversight.md#الشفافية) · [O](core_05_band_oversight.md#الشفافية) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [قابلية الاعتراض](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [الشفافية](definitions/transparency_and_audit.md#الشفافية) · [O](definitions/transparency_and_audit.md#الشفافية) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [قابلية الاعتراض](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -340,7 +340,7 @@ flowchart TB
 
 ويتحقق السعي المشروع عبر [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)، وبما يتناسب مع [حجم المصلحة](core_00_preamble.md#material-stake) — فكلما زاد الأثر والاعتماد والمخاطر، وجب تعزيز كل واجب:
 
-- **المشاركة:** يكون لأصحاب المصلحة المتأثرين صوت حقيقي في كل مرحلة انتقالية، بما في ذلك فرصة الاطلاع على [معايير البوابة](core_05_band_oversight.md#معايير-البوابة) (الاختبارات المنشورة التي يجب أن تجتازها المرحلة قبل انتقال الخطة) والتعليق عليها قبل اعتمادها، ورؤية أدلة استيفائها، والطعن في قرار البوابة؛ وفرصة الاعتراض على المصادرات أو القيود أثناء الانتقال؛ وإبداء الرأي عند تجديد السلطات المؤقتة التي تمس الحقوق أو الصفة.
+- **المشاركة:** يكون لأصحاب المصلحة المتأثرين صوت حقيقي في كل مرحلة انتقالية، بما في ذلك فرصة الاطلاع على [معايير البوابة](definitions/adoption_and_transition.md#معايير-البوابة) (الاختبارات المنشورة التي يجب أن تجتازها المرحلة قبل انتقال الخطة) والتعليق عليها قبل اعتمادها، ورؤية أدلة استيفائها، والطعن في قرار البوابة؛ وفرصة الاعتراض على المصادرات أو القيود أثناء الانتقال؛ وإبداء الرأي عند تجديد السلطات المؤقتة التي تمس الحقوق أو الصفة.
 - **الرقابة:** يجب أن يظل الانتقال قابلاً للمشاهدة والتحقق — تُستوفى البوابات وتوثق، وتخضع السلطة المؤقتة لمراجعة مستقلة، ويُقاس التقدم بتقلص نطاقها المؤقت ونضج العمل الدستوري والتحقق من بلوغ حدود الحقوق، وتكون السجلات قابلة للتدقيق، وتُنشر أسباب التأخير أو التراجع أو إعادة تحديد خط الأساس.
 - **المساءلة:** يجب على القائمين على الانتقال الإجابة عن استخدامه ستاراً للتأخير الذي تسببوا فيه، أو اختصارات الملاءمة، أو الإنفاذ الذرائعي، أو فراغ الحوكمة، أو التثبيت بعد فشل المراحل، أو خفض الحدود الدستورية الدنيا خفيةً بسبب عدم مواءمة التنفيذ.
 - **التوقيت المناسب:** تحمل السلطات المؤقتة تواريخ انتهاء فعلية؛ وكلما طالت مدتها وازدادت الحقوق التي تمسها، وجب رفع معيار إعادة التفويض؛ كما تحتاج الانتقالات المتعثرة إلى مخارج قانونية قبل أن يتحول الجمود المؤقت إلى الوضع الطبيعي الجديد.
@@ -372,11 +372,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [الرفاه](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [حفظ الأدلة](core_05_band_oversight.md#حفظ-الأدلة) · [O](core_05_band_oversight.md#حفظ-الأدلة) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [حفظ الأدلة](definitions/transparency_and_audit.md#حفظ-الأدلة) · [O](definitions/transparency_and_audit.md#حفظ-الأدلة) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -386,7 +386,7 @@ flowchart TB
 
 تحدد هذه المادة الاعتماد المرحلي وكيفية إنفاذ الحدود الدنيا لحدود الحقوق مع بناء الجاهزية:
 
-- **الاعتماد المرحلي ومعايير البوابة:** يجب أن تكون خطط الانتقال مرحلية وقابلة للمراجعة. و[**البوابة**](core_05_band_oversight.md#بوابة) هي نقطة التحقق بين مرحلتين أو قبل توسيع نطاق الاعتماد. أما [**معايير البوابة**](core_05_band_oversight.md#معايير-البوابة) فهي الشروط المحددة والقابلة للقياس التي تنشرها الخطة مسبقاً، ويجب إثبات استيفائها بأدلة متحقق منها قبل فتح البوابة.
+- **الاعتماد المرحلي ومعايير البوابة:** يجب أن تكون خطط الانتقال مرحلية وقابلة للمراجعة. و[**البوابة**](definitions/adoption_and_transition.md#بوابة) هي نقطة التحقق بين مرحلتين أو قبل توسيع نطاق الاعتماد. أما [**معايير البوابة**](definitions/adoption_and_transition.md#معايير-البوابة) فهي الشروط المحددة والقابلة للقياس التي تنشرها الخطة مسبقاً، ويجب إثبات استيفائها بأدلة متحقق منها قبل فتح البوابة.
   - يجب أن يستند الانتقال بين المراحل إلى توثيق استيفاء معايير البوابة المنشورة، بما فيها بلوغ حدود الحقوق ومعالم الجاهزية للإنفاذ في المرحلة، استناداً إلى بيانات سجل متحقق منها لا إلى مجرد الادعاء.
   - ولا يجوز أن يستند وحده إلى أي مما يلي:
     - مرور الوقت؛
@@ -451,9 +451,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -495,8 +495,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [قابلية التدقيق](core_05_band_oversight.md#قابلية-التدقيق) · [O](core_05_band_oversight.md#قابلية-التدقيق) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [قابلية التدقيق](definitions/transparency_and_audit.md#قابلية-التدقيق) · [O](definitions/transparency_and_audit.md#قابلية-التدقيق) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [قابلية العكس](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
 </details>
@@ -532,10 +532,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [الإبلاغ المحمي (الإبلاغ عن المخالفات)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [الإبلاغ المحمي (الإبلاغ عن المخالفات)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -557,7 +557,7 @@ flowchart TB
 - **الضمانات المطلوبة:** يجب أن يفي أي حرمان أو برنامج حوافز محدد للانتقال بما يلي:
   - [**مبدأ القيود الأقل تقييداً والمحددة زمنياً والقابلة للمراجعة**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)، مع إثبات **الضرورة** و**التناسب**؛
   - إخطار سريع وأسباب معلنة ومسار عملي للاعتراض؛ و
-  - ضمانات ضد الإنفاذ **التمييزي** أو **الذرائعي** أو **الانتقائي** بموجب **المادتين VI-C** و**V-B** و[الإنصاف الموضوعي](../../core_05.055_band_participation.md#substantive-fairness-constitutional).
+  - ضمانات ضد الإنفاذ **التمييزي** أو **الذرائعي** أو **الانتقائي** بموجب **المادتين VI-C** و**V-B** و[الإنصاف الموضوعي](../../definitions/community_and_fairness.md#substantive-fairness-constitutional).
 - **قاعدة الأثر التقييدي:** إذا تجاوز الأثر الأساسي للحرمان أو القيد المعالجة أو الرد أو الحفظ أو الحماية المستقبلية، انطبقت **المادة XX-B** (*حدود القيود*).
 - **حد التصرف التدميري:** يجوز للانتقال وضع الممتلكات في الحجر أو حيازتها لوقف الضرر؛ أما أخذها نهائياً أو تدميرها أو محو المصلحة الاقتصادية لكائن واعٍ فيتطلب معياراً أعلى بكثير، ويقتضي:
   - أسباباً موثقة أقوى؛

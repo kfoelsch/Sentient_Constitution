@@ -4,10 +4,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-D**. It was added on 2026-12-15. Until then its §3 to §5 were §5, §7.1 and §7.2 of **CF-16.465** (*Standard records, forms, and evidence artifacts*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-D**. It was added on 2026-12-15. Until then its §3 to §5 were §5, §7.1 and §7.2 of **CF-16.465** (*Standard records, forms, and evidence artifacts*).
 >
 > **Upstream:** [Chapter Seventeen §6 Forum Support Before, during, and After Review — Oversight Architecture](core_17.000_forum_families_escalation_timeliness_support.md#6-forum-support-before-during-and-after-review--oversight-architecture).
-> **Read with:** [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library), [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), and [Essential Record](subcore_03.070_band_accountability_3.md#essential-record).
+> **Read with:** [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library), [Constitutional Archive](definitions/forums_and_routing.md#defa21-constitutional-archive), and [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
 > **Downstream:** [CF-16.465](corpus_forum/cf_16.465_standard_records_forms_evidence_artifacts.md#cf-16465-standard-records-forms-and-evidence-artifacts) (*Standard records, forms, and evidence artifacts*), for the minimum record set, required fields, evidence artifacts, and publication and reconciliation.
 
 </details>
@@ -65,7 +65,7 @@ The system tags each Forum Case Record entry with a retention class when the ent
 **Non-routine.** Every other entry is non-routine, and doubt is resolved as non-routine. Whatever the tier, these are non-routine:
 
 - a decision, order, or reasoned record that ends or shapes the merits of a matter;
-- a matter that opens or corrects a [Standing Record](subcore_03.070_band_accountability_3.md#standing-record), or that confirms, corrects, or revokes a System or Institutional Certification Record;
+- a matter that opens or corrects a [Standing Record](definitions/standing.md#defa312-standing-record), or that confirms, corrects, or revokes a System or Institutional Certification Record;
 - a Forum Case Record entry with binding or precedential reach beyond the parties, such as a question for ruling, a constitutional holding, an alignment ruling, or a class-wide or structural remedy;
 - an emergency, interim, hold, or restricting order, and any matter touching liberty, safety, or irreversible loss, including Existential Risk and Ecological Recovery Capacity;
 - restricted-evidence matters and Forum Case Record entries about protected sentients;
@@ -78,19 +78,19 @@ The system tags each Forum Case Record entry with a retention class when the ent
 - **When:** at closing, which is final disposition with no review pending, the system makes one physical backup of each non-routine entry in the Forum Case Record. No one makes a separate request. If a matter reopens, the entries added later are backed up at the next closing.
 - **Early copy:** If the forum's digital systems are impaired, or continuity is activated under **CF-16.450** (*Forum continuity*), before the matter closes, the non-routine entries made so far are backed up at once.
 - **Tie to the digital copy:** Each physical backup carries a hash that ties it to the digital entry, and restoring from it is tested in the exercises under **CF-16.450 §10** (*Exercises and Testing*).
-- **Where it is held:** The public part goes to the [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library), and the restricted part goes to the [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), as [§5 Constitutional Library and Constitutional Archive](#5-constitutional-library-and-constitutional-archive) sets out.
+- **Where it is held:** The public part goes to the [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library), and the restricted part goes to the [Constitutional Archive](definitions/forums_and_routing.md#defa21-constitutional-archive), as [§5 Constitutional Library and Constitutional Archive](#5-constitutional-library-and-constitutional-archive) sets out.
 - **On a move:** The retention class travels with the Forum Case Record on a transfer under **CF-16.415 §12** (*Transfer Procedure*), and the matter closes once, in its last lead forum.
 
-**Essential Records.** The following records are [Essential Records](subcore_03.070_band_accountability_3.md#essential-record), because the constitutional order could not be rebuilt without them:
+**Essential Records.** The following records are [Essential Records](definitions/forums_and_routing.md#defa24-essential-record), because the constitutional order could not be rebuilt without them:
 
 - constitutional holdings and general doctrine, including alignment rulings that set doctrine and questions for ruling decided by **Constitutional** forums;
 - forum decisions that confirm, correct, or revoke a System or Institutional Certification Record;
 - Sentience-Status adjudication records and rulings on Existential Risk;
 - capture, continuity-activation, restoration, and reconciliation records;
 - the registers and indexes of the Constitutional Library and the Constitutional Archive, including the hashes that tie each physical backup to its digital entry;
-- each [Constitutional Collision Record](subcore_03.080_band_integrative.md#constitutional-collision-record), including its required elements and links, with applicable access limits preserved;
+- each [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record), including its required elements and links, with applicable access limits preserved;
 - adoption records in the adoption chain and custody records required by [Chapter Twenty-Four §3.2 Custody Chain](core_24.000_incorporation.md#32-custody-chain);
-- each [Standing Record](subcore_03.070_band_accountability_3.md#standing-record) at slot 5 or above on the Contribution Axis or the Violation Axis, whose physical backup follows [Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); and
+- each [Standing Record](definitions/standing.md#defa312-standing-record) at slot 5 or above on the Contribution Axis or the Violation Axis, whose physical backup follows [Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); and
 - each major-influencer record kept by the Public Disclosure Office under [Subcore 7-I §7.2 The Major-Influencer Record](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record); and
 - each Act Record for exceptional powers required under [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*), with applicable secrecy and access limits preserved.
 
@@ -101,7 +101,7 @@ An Essential Record's physical backup is held in at least three separate places 
 
 *In plain terms: the Library is the public shelf and the Archive is the sealed shelf. Both are kept by someone outside the forum that made the entries. A sealed item leaves a visible marker unless a specific lawful order temporarily bars it.*
 
-Each forum system keeps one [Constitutional Library](subcore_03.070_band_accountability_3.md#constitutional-library) and one [Constitutional Archive](subcore_03.070_band_accountability_3.md#constitutional-archive), under the access classes of [§3 Access Classes](#3-access-classes).
+Each forum system keeps one [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library) and one [Constitutional Archive](definitions/forums_and_routing.md#defa21-constitutional-archive), under the access classes of [§3 Access Classes](#3-access-classes).
 - **Library:** It holds every entry tagged public-facing. Entries are published when the action is taken, under **CF-16.445 §5.2** (*Publication Timeliness*). It also holds a status marker for each item in the Archive: the fact of action taken, the restriction basis, and the later publication or reconstruction path. Where a specific lawful order bars even the marker, the forum records the order and its basis, and the marker appears when the bar ends, under **CF-16.445 §5.2** (*Publication Timeliness*).
 - **Archive:** It holds every entry and evidence artifact tagged restricted or sealed, whole and hashed. Access follows the published terms or a lawful order, under **CF-16.415 §10** (*Restricted Information Authority*), and the audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [§3 Access Classes](#3-access-classes) allows. Sealing never ends the review or reconstruction path, and an item is released to the Library when its restriction ends.
 - **Custodian:** A custodian independent of the forum family that made the entries keeps each, with the separations in [Subcore 6-A §6 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#6-investigation-roles-and-required-separations). The forum family that made an entry may not choose, appoint, fund, or instruct the custodian that holds it.

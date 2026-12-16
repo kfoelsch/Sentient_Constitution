@@ -44,11 +44,11 @@
 
 **पहिला प्रश्न:** खालीलपैकी काहीही उघडपणे किंवा गुपचूप बक्षीस न मिळाल्यास अथवा दंडित झाल्यास प्रणाली या प्रश्नात अपयशी ठरते:
 
-- सद्भावनेने समस्या नोंदवणे ([संरक्षित अहवाल देणे (व्हिसलब्लोइंग)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- सद्भावनेने समस्या नोंदवणे ([संरक्षित अहवाल देणे (व्हिसलब्लोइंग)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - निर्णयाला आव्हान देणे
 - चुकीच्या कृत्यात सहभागी होण्यास नकार देणे ([प्रकरण एक §17.5 प्रतिकाराचे कर्तव्य](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-दंडात बाजूला सारणे, प्रतिशोध ([संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशात अडथळा](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)) किंवा खच्चीकरण असू शकते.
+दंडात बाजूला सारणे, प्रतिशोध ([संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशात अडथळा](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) किंवा खच्चीकरण असू शकते.
 
 **दुसरा प्रश्न:** खालीलपैकी काहीही उघडपणे किंवा गुपचूप फायदा देत असल्यास प्रणाली या प्रश्नात अपयशी ठरते:
 
@@ -65,7 +65,7 @@
 
 प्रणाली कशाला बक्षीस देते किंवा दंडित करते हे ठरवणाऱ्या प्रत्येकावर हे प्रश्न बंधनकारक आहेत. वेतन, बढती, प्रवेश, लक्ष्ये आणि गुणांकन ठरवणारे चालक, संस्था आणि विश्वस्त यात येतात. AI ला प्रशिक्षण देणाऱ्या किंवा अनुकूलित करणाऱ्या प्रणालींचे रचनाकारही यात येतात; त्यांची उद्दिष्टे आणि अभिप्राय-संकेत हे याच अर्थाने बक्षिसे आहेत. मानवी आणि AI विश्वस्त एकाच निकषाखाली आहेत ([प्रकरण एक §17.1 सामायिक विश्वस्त-मानक](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)).
 
-प्रकरण एक या प्रश्नांना प्रोत्साहनांबाबतच्या नियमांत रूपांतरित करते: [प्रकरण एक §19.1.1 प्रोत्साहनांनी काय केले पाहिजे](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) पहिल्या प्रश्नामागे आहे; [प्रकरण एक §19.1.2 प्रोत्साहनांनी काय करू नये](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) दुसऱ्यामागे. कोणाचाही दावा मानण्याऐवजी प्रत्यक्ष काय घडते ते तपासून उत्तर द्या. [प्रोत्साहन-संरेखन](core_05_band_integrative.md#incentive-alignment) आणि [प्रतिनिधी निर्देशांक-विचलन](core_05_band_oversight.md#proxy-divergence) पद्धत सांगतात; [**भौतिक दांव**](#material-stake) तपास किती खोल असावा ते ठरवतो. विभाग 1 मधील चार कर्तव्ये उत्तरांची प्रामाणिकता राखतात.
+प्रकरण एक या प्रश्नांना प्रोत्साहनांबाबतच्या नियमांत रूपांतरित करते: [प्रकरण एक §19.1.1 प्रोत्साहनांनी काय केले पाहिजे](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) पहिल्या प्रश्नामागे आहे; [प्रकरण एक §19.1.2 प्रोत्साहनांनी काय करू नये](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) दुसऱ्यामागे. कोणाचाही दावा मानण्याऐवजी प्रत्यक्ष काय घडते ते तपासून उत्तर द्या. [प्रोत्साहन-संरेखन](definitions/markets_incentives_innovation.md#incentive-alignment) आणि [प्रतिनिधी निर्देशांक-विचलन](definitions/materiality_and_scrutiny.md#proxy-divergence) पद्धत सांगतात; [**भौतिक दांव**](#material-stake) तपास किती खोल असावा ते ठरवतो. विभाग 1 मधील चार कर्तव्ये उत्तरांची प्रामाणिकता राखतात.
 
 ### 1. नमुना
 
@@ -83,7 +83,7 @@
 - <a id="flourishing"></a>**समुन्नती** — सत्य, सुरक्षा, विश्वसनीयता आणि अर्थपूर्ण कर्तृत्वाद्वारे टिकणारे संज्ञ कल्याण
 - <a id="continuity"></a>**सातत्य** — दीर्घ क्षितिजाचे स्थैर्य, टिकाऊपणा, लवचिकता आणि पारिस्थितिक कल्याण
 
-ती उद्दिष्टे एकत्र साधायची आहेत, नेहमी या संविधानात स्थापन केलेल्या अहस्तांतरणीय तत्त्व-बंधने आणि अधिकार-संरक्षणांच्या आत. [**संवैधानिक चतुष्क**](#constitutional-tetrad) ठरवते की तो प्रयत्न वैध कसा राहतो: [**भौतिक दाव**](#material-stake) नुसार प्रमाणित **सहभाग**, **देखरेख**, **उत्तरदायित्व** आणि **समयबद्धता**. चतुष्काच्या पाया आणि संवैधानिक उद्दिष्टांच्या बंधनकारक व्याख्या अध्याय पाचमध्ये आहेत: [सहभाग](core_05_apex_participation_leg.md#participation-constitutional), [देखरेख](core_05_apex_oversight_leg.md#oversight-constitutional), [उत्तरदायित्व](core_05_apex_accountability_leg.md#accountability), [समयबद्धता](core_05_apex_timeliness_leg.md#timeliness-constitutional), [समुन्नती](core_05_apex_flourishing_aim.md#flourishing-constitutional), आणि [सातत्य](core_05_apex_continuity_aim.md#continuity-aim-constitutional).
+ती उद्दिष्टे एकत्र साधायची आहेत, नेहमी या संविधानात स्थापन केलेल्या अहस्तांतरणीय तत्त्व-बंधने आणि अधिकार-संरक्षणांच्या आत. [**संवैधानिक चतुष्क**](#constitutional-tetrad) ठरवते की तो प्रयत्न वैध कसा राहतो: [**भौतिक दाव**](#material-stake) नुसार प्रमाणित **सहभाग**, **देखरेख**, **उत्तरदायित्व** आणि **समयबद्धता**. चतुष्काच्या पाया आणि संवैधानिक उद्दिष्टांच्या बंधनकारक व्याख्या अध्याय पाचमध्ये आहेत: [सहभाग](definitions/apex_participation_leg.md#participation-constitutional), [देखरेख](definitions/apex_oversight_leg.md#oversight-constitutional), [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability), [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional), [समुन्नती](definitions/apex_flourishing_aim.md#flourishing-constitutional), आणि [सातत्य](definitions/apex_continuity_aim.md#continuity-aim-constitutional).
 
 <a id="2-measurements-overview"></a>
 
@@ -98,19 +98,19 @@
 
 या संविधानातील मापन प्रणाली काय दावा करतात याऐवजी त्या प्रत्यक्षात काय करतात यावर [**दोन मूलभूत प्रश्न**](#two-fundamental-questions) विचारते. मापन हे स्वतःसाठीचे गुण नाहीत — संज्ञ प्राण्यांचे कल्याण आणि पृथ्वीचे पर्यावरणीय आरोग्य यांच्याशी सुसंगत, टिकाऊ, लवचिक आणि करुणामय परिणाम सुनिश्चित करण्याची साधने आहेत. हे कर्तव्य [दोन संविधानिक उद्दिष्टांद्वारे](#two-constitutional-aims) बंधनकारक रूप घेते: **समुन्नती** आणि **सातत्य**.
 
-मापने त्या उद्दिष्टांपर्यंत आणि या संविधानात स्थापन केलेल्या अधिकार-संरक्षणांपर्यंत माग काढता येणारी राहिली पाहिजेत. कच्चा प्रवाह, वापर, कर्मचारी-संख्या, उत्पन्न, विलंबता, किंवा इतर सोयीस्कर प्रतिनिधी संवैधानिक कामगिरीची जागा घेऊ शकत नाहीत जिथे [प्रतिनिधी-सूचक विचलन](core_05_band_oversight.md#proxy-divergence) आधीच दिसू शकते.
+मापने त्या उद्दिष्टांपर्यंत आणि या संविधानात स्थापन केलेल्या अधिकार-संरक्षणांपर्यंत माग काढता येणारी राहिली पाहिजेत. कच्चा प्रवाह, वापर, कर्मचारी-संख्या, उत्पन्न, विलंबता, किंवा इतर सोयीस्कर प्रतिनिधी संवैधानिक कामगिरीची जागा घेऊ शकत नाहीत जिथे [प्रतिनिधी-सूचक विचलन](definitions/materiality_and_scrutiny.md#proxy-divergence) आधीच दिसू शकते.
 
 खालील आढावा [दोन संवैधानिक उद्दिष्टे](#two-constitutional-aims) आणि [संवैधानिक चतुष्क](#constitutional-tetrad) वर मॅप केलेले मापन **वर्ग** सूचीबद्ध करतो. प्रत्येक वर्गाचा एक सोप्या-भाषेतील प्रश्न आणि नामित **उपवर्ग** आहेत. प्रत्येक वर्ग आपल्या **अध्याय पाच मापन-कुटुंब घरा**शी जोडतो — जिथे कुटुंब तक्ता, संवैधानिक वापर आणि व्याख्या-मार्ग राहतात — आणि प्रत्येक उपवर्ग आपल्या प्रामाणिक अध्याय-पाच व्याख्येशी जोडतो. **भौतिकता** वेगळा मापन वर्ग नाही. ती ठरवते की खालचा प्रत्येक वर्ग किती ताकदीने लागू होतो, [**भौतिक दाव**](#material-stake) नुसार — किती प्रभाव, अवलंबित्व आणि धोका गुंतलेला आहे. **संवैधानिक कामगिरी** आडवी आहे — दोन्ही उद्दिष्टांचे साधन. प्रत्येक वर्गापासून प्रामाणिक घरांचा माग काढण्यासाठी [अध्याय पाच मापन-क्रॉसवॉक](core_05__definitions_home.md#chapter-five-measurement-crosswalk) वापरा.
 
 | वर्ग | सोपा प्रश्न | उपवर्ग |
 |---|---|---|
-| **[समुन्नती](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | संज्ञ प्राणी खरोखर जीवन, सुरक्षा आणि आवश्यक गोष्टींच्या पोहोचेत टिकले आहेत का? | [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [सुरक्षा, हानी आणि धोका](../../core_05.040_band_continuity.md#safety-constraint) · [जिवंत राहण्याच्या तळापर्यंत पोहोच](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[सातत्य](core_05_apex_continuity_aim.md#continuity-measurement-family)** | संज्ञ प्राणी आणि प्रणाली टिकू शकतात का — पारिस्थितिक रीतीने, विश्वासार्ह रीतीने, आणि अपयशापार? | [पारिस्थितिक पदचिन्ह आणि पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#ecological-footprint) · [लवचिकता, उलथणीयता आणि प्रणालीगत धोका](../../core_05.040_band_continuity.md#reversibility-constitutional) · [अवलंबित्व आणि संसाधन प्रवाह](../../core_05.040_band_continuity.md#dependency) · [आंतर-प्रणाली आधार](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[सहभाग](core_05_apex_participation_leg.md#participation-measurement-family)** | प्रभावित संज्ञ प्राणी न्याय्य भाग घेऊ शकतात का — आवाज, पोहोच, शिकणे आणि गोपनीयता? | [न्याय्यपणा, पोहोच आणि कर्तृत्व](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [गोपनीयता आणि डेटाचे उत्तरदायी व्यवस्थापन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[देखरेख](core_05_apex_oversight_leg.md#oversight-measurement-family)** | संज्ञ प्राणी पाहू, सत्यापित करू आणि विश्वास ठेवू शकतात का की प्रणाली काय दाखवतात? | [सत्य आणि ज्ञानविषयक सचोटी](core_05_band_oversight.md#truth-constitutional-constraint) · [विश्वसनीयता](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[उत्तरदायित्व](core_05_apex_accountability_leg.md#accountability-measurement-family)** | बक्षीस रचना, बाजार शक्ती आणि उत्तरदेयता कर्तव्ये खरी ठेवतात का? | [प्रोत्साहन संरेखन आणि प्रतिनिधी सचोटी](core_05_band_integrative.md#incentive-alignment) · [बाजार रचना आणि आव्हानयोग्यता](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[वेळेचे महत्त्व](core_05_apex_timeliness_leg.md#measuring-timeliness)** | उपाय अजूनही अर्थपूर्ण ठरू शकतो तोवर विवाद, दुरुस्त्या आणि पुनर्स्थापना निकाली काढल्या जातात का? | [वेळेत निराकरण](../../core_05.035_band_accountability.md#timely-resolution) · [विलंबविरोधी आणि निराकरण-मार्ग शिस्त](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
-| **[संवैधानिक कामगिरी](core_05_band_performance.md#performance-measurement-family)** | संवैधानिक परिणाम निरर्थक अपव्ययाशिवाय कार्यक्षमतेने दिले जातात का? | [संवैधानिक कार्यक्षमता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [टाळता येणारा भार](../../core_05.040_band_continuity.md#avoidable-burden) · [उत्पादक क्षमता](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[समुन्नती](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | संज्ञ प्राणी खरोखर जीवन, सुरक्षा आणि आवश्यक गोष्टींच्या पोहोचेत टिकले आहेत का? | [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [सुरक्षा, हानी आणि धोका](../../core_05.040_band_continuity.md#safety-constraint) · [जिवंत राहण्याच्या तळापर्यंत पोहोच](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[सातत्य](definitions/apex_continuity_aim.md#continuity-measurement-family)** | संज्ञ प्राणी आणि प्रणाली टिकू शकतात का — पारिस्थितिक रीतीने, विश्वासार्ह रीतीने, आणि अपयशापार? | [पारिस्थितिक पदचिन्ह आणि पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#ecological-footprint) · [लवचिकता, उलथणीयता आणि प्रणालीगत धोका](../../core_05.040_band_continuity.md#reversibility-constitutional) · [अवलंबित्व आणि संसाधन प्रवाह](../../core_05.040_band_continuity.md#dependency) · [आंतर-प्रणाली आधार](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[सहभाग](definitions/apex_participation_leg.md#participation-measurement-family)** | प्रभावित संज्ञ प्राणी न्याय्य भाग घेऊ शकतात का — आवाज, पोहोच, शिकणे आणि गोपनीयता? | [न्याय्यपणा, पोहोच आणि कर्तृत्व](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [गोपनीयता आणि डेटाचे उत्तरदायी व्यवस्थापन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[देखरेख](definitions/apex_oversight_leg.md#oversight-measurement-family)** | संज्ञ प्राणी पाहू, सत्यापित करू आणि विश्वास ठेवू शकतात का की प्रणाली काय दाखवतात? | [सत्य आणि ज्ञानविषयक सचोटी](definitions/truth_and_publication.md#truth-constitutional-constraint) · [विश्वसनीयता](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability-measurement-family)** | बक्षीस रचना, बाजार शक्ती आणि उत्तरदेयता कर्तव्ये खरी ठेवतात का? | [प्रोत्साहन संरेखन आणि प्रतिनिधी सचोटी](definitions/markets_incentives_innovation.md#incentive-alignment) · [बाजार रचना आणि आव्हानयोग्यता](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[वेळेचे महत्त्व](definitions/apex_timeliness_leg.md#measuring-timeliness)** | उपाय अजूनही अर्थपूर्ण ठरू शकतो तोवर विवाद, दुरुस्त्या आणि पुनर्स्थापना निकाली काढल्या जातात का? | [वेळेत निराकरण](../../definitions/accountability_and_redress.md#timely-resolution) · [विलंबविरोधी आणि निराकरण-मार्ग शिस्त](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[संवैधानिक कामगिरी](definitions/apex_constitutional_performance.md#performance-measurement-family)** | संवैधानिक परिणाम निरर्थक अपव्ययाशिवाय कार्यक्षमतेने दिले जातात का? | [संवैधानिक कार्यक्षमता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [टाळता येणारा भार](../../core_05.040_band_continuity.md#avoidable-burden) · [उत्पादक क्षमता](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 हे मापन वर्ग दाखवतात की काय महत्त्वाचे आहे — पण ते स्वतः प्रत्येक संख्या, वित्त सूत्र, इंटरफेस नियम, अनुकूलन यादी, तांत्रिक माप किंवा मूल्यमापन रचना ठरवत नाहीत. ते बंधनकारक तेव्हाच होतात जेव्हा विशिष्ट अध्याय किंवा अंगीकृत साधन त्यांना स्पष्ट मागते.
 
@@ -141,7 +141,7 @@
 - **प्रस्थिति अभिलेख** ([अध्याय अकरा](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — वर्तन किंवा हानी घटनात्मकदृष्ट्या महत्त्वाची असते तेव्हा सत्यापित तथ्ये औपचारिक योगदान किंवा उल्लंघन प्रकरण-अभिलेखात नोंदवा; अफवा आणि प्रतिष्ठा पुरेशी नाही.
 - **दुरुस्ती आणि उपाय** ([अध्याय तेरा §5.1 (*उपाय आणि दुरुस्ती*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — मूळ अपयश दुरुस्त करा आणि बाधितांना प्रमाणबद्ध मान्यता, दुरुस्ती, पुनर्स्थापना किंवा भरपाई द्या.
 - **मंच पुनरावलोकन** ([अध्याय पंधरा](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - आधीच अधिकृत प्रणालींतील साधे वाद आधी [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) चा प्रकाशित आव्हान-मार्ग वापरतात
+  - आधीच अधिकृत प्रणालींतील साधे वाद आधी [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) चा प्रकाशित आव्हान-मार्ग वापरतात
   - जर तो मार्ग अजून वादग्रस्त असेल, गायब असेल, ताब्यात असेल, किंवा दिलासा देऊ शकत नसेल, प्राथमिक दावानुसार पर्यवेक्षित मंचांमधून मार्ग ठरवा
   - ते मंच **अनुच्छेद XXV-C** (*समयबद्ध निराकरण आणि विलंब-निरोध तळ*) खाली पुरावा, कायदेशीर हस्तांतरण आणि समयबद्ध मर्यादा आधार देतात<a id="33-governance-layers"></a>
 #### 3.3 शासन स्तर
@@ -150,20 +150,20 @@
 
 आपल्या संविधानाखाली [**संवैधानिक चतुष्क**](#constitutional-tetrad) पूर्ण करणाऱ्या शासनाचे दोन संबंधित पण वेगळे स्तर आहेत:
 
-- [**संवैधानिक करार स्तर**](core_05_band_integrative.md#constitutional-contract-layer) स्वतः शासन-प्राधिकाराचे प्राधिकरण शासित करतो — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, आणि कोणत्या व्याप्ती तसेच टिकाऊ अटींखाली.
-- [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांना देय सहभाग, प्रतिनिधित्व, आव्हानयोग्यता आणि [योग्य प्रक्रिया](../../core_05.035_band_accountability.md#due-process-constitutional) शासित करतो.
+- [**संवैधानिक करार स्तर**](definitions/corpus_and_authority.md#constitutional-contract-layer) स्वतः शासन-प्राधिकाराचे प्राधिकरण शासित करतो — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, आणि कोणत्या व्याप्ती तसेच टिकाऊ अटींखाली.
+- [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांना देय सहभाग, प्रतिनिधित्व, आव्हानयोग्यता आणि [योग्य प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) शासित करतो.
 
 व्यवहारात हे स्तर ओव्हरलॅप होऊ शकतात. तो ओव्हरलॅप त्यांना एकात मिसळत नाही. आधीच अधिकृत प्रणालींतील प्रभावित-पक्ष स्तराचा सहभाग संवैधानिक प्राधिकाराची जागा घेत नाही. प्रकाशित आव्हान-मार्ग, सहभाग मत, किंवा विश्वास-गुण स्वतः ठरवत नाहीत की कोण शासन करू शकतो.
 
 सहभाग-स्तरातील आव्हानक्षमता, आधीच अधिकारप्राप्त प्रणालीतील वादांसाठी नेहमीची पहिली पायरी आहे: बाधित संज्ञेय व्यक्ती प्रथम प्रकाशित आव्हानमार्ग वापरतात. स्वतंत्र [मंच पुनरावलोकन](core_11_forum.md#1-purpose-and-role--participation-architecture) त्या मार्गाची जागा घेत नाही; तसेच तो मार्ग अजूनही वादग्रस्त, अनुपस्थित किंवा पकडलेला असेल, अथवा आवश्यक दिलासा देऊ शकत नसेल तर मंच पुनरावलोकनाची जागा घेत नाही. [वाद-क्रम](core_11_forum.md#dispute-sequencing) मंचाकडे मार्गनियोजन कधी हस्तांतरित होते हे अध्याय पंधरा ठरवतो.
 
-संवैधानिक प्राधिकार [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) स्तराखाली देय कर्तव्ये पुसतही नाही. त्या कर्तव्यांत अजून सहभाग, प्रतिनिधित्व, [आव्हानयोग्यता](../../core_05.035_band_accountability.md#contestability) आणि [योग्य प्रक्रिया](../../core_05.035_band_accountability.md#due-process-constitutional) आहेत, आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांसाठी.
+संवैधानिक प्राधिकार [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) स्तराखाली देय कर्तव्ये पुसतही नाही. त्या कर्तव्यांत अजून सहभाग, प्रतिनिधित्व, [आव्हानयोग्यता](../../definitions/accountability_and_redress.md#contestability) आणि [योग्य प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) आहेत, आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांसाठी.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. तत्त्वे, व्याख्या आणि अधिकार
 
 *सोप्या भाषेत: अध्याय एक ते सहा मूल्ये, शब्द कसे बनतात आणि तपासले जातात, शब्दकोश आणि अधिकार-तळ यांचे मालक आहेत; नंतरच्या अध्यायांनी त्या घरांचा आदर करावा, त्यांना शांतपणे हलवू नये.*
 
-**विभाग 4 ते 9** हे या संविधानाचे **संवैधानिक मालकी-नोंदवही** आहेत. प्रत्येक भाग संबंधित अध्यायाच्या (किंवा स्वीकारलेल्या संहितेच्या) ताब्यातील मूलभूत क्षेत्र आणि त्यातून काय निष्पन्न होते हे सांगतो. बंधनकारक एक-ओळीचे मालकी-दावे प्रत्येक क्रमांकित अध्यायाच्या सुरुवातीलाही असतात. इतर स्तर मालकाकडे निर्देश करू शकतात; पण गुपचूप पुनर्लेखन किंवा स्थलांतर करू शकत नाहीत. स्थलांतर न करण्याची शिस्त [अधिकार-श्रेणी आणि अंतर्गत उतरंड](core_05_band_integrative.md#authority-stack-and-internal-hierarchy) अंतर्गत येते.
+**विभाग 4 ते 9** हे या संविधानाचे **संवैधानिक मालकी-नोंदवही** आहेत. प्रत्येक भाग संबंधित अध्यायाच्या (किंवा स्वीकारलेल्या संहितेच्या) ताब्यातील मूलभूत क्षेत्र आणि त्यातून काय निष्पन्न होते हे सांगतो. बंधनकारक एक-ओळीचे मालकी-दावे प्रत्येक क्रमांकित अध्यायाच्या सुरुवातीलाही असतात. इतर स्तर मालकाकडे निर्देश करू शकतात; पण गुपचूप पुनर्लेखन किंवा स्थलांतर करू शकत नाहीत. स्थलांतर न करण्याची शिस्त [अधिकार-श्रेणी आणि अंतर्गत उतरंड](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy) अंतर्गत येते.
 
 अध्याय **एक ते सहा** ती मूल्ये, शब्दसंग्रह, सत्यापन यंत्रणा आणि अधिकार-तळ देतात ज्यांचा नंतरच्या प्रत्येक गोष्टीने आदर करावा — विभाग 5 ची [मुख्य व्यावहारिक प्रक्रिया शृंखला](#6-key-practical-process-pipelines), विभाग 6 चे शासन आणि बदल-मार्ग अध्याय, आणि विभाग 7 चा [साथी अंमलबजावणी संग्रह](#7-companion-implementation-corpus) धरून.
 
@@ -204,8 +204,8 @@
 
 - **याच्या कार्यक्षेत्रात:** पुढील बाबी पुरवणे:
   - व्याख्यांचा प्रमाणित संच: पर्यवेक्षण, सहभाग, उत्तरदायित्व, सातत्य आणि एकात्मिक बँड;
-  - [अधिकार-सोपान आणि अंतर्गत श्रेणी](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [कॉर्पस](core_05_band_integrative.md#corpus); आणि
+  - [अधिकार-सोपान आणि अंतर्गत श्रेणी](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
+  - [कॉर्पस](definitions/corpus_and_authority.md#corpus); आणि
   - संबंधित सीमारेषा नियम.
 - **यातून निर्माण होणारे:** अर्थनिर्णय, लेखापरीक्षण आणि न्यायनिर्णयासाठी अचूक घटनात्मक शब्दसंग्रह. हा **व्याख्यांचा संच** आहे, हक्कांचा किमान स्तर नव्हे—बंधनकारक हक्कांचे किमान स्तर अध्याय सहामध्ये आहेत. संपूर्ण संविधानातील स्वामित्व-क्षेत्रांचे मार्गदर्शन या प्रस्तावनेच्या नोंदवहीत (विभाग ४–९) आहे.
 
@@ -368,8 +368,8 @@ flowchart TB
 
 **अध्याय वीस — घटनात्मक करार, वैधता आणि कारभार** ([`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **याचे क्षेत्र:** [**संवैधानिक करार स्तर**](core_05_band_integrative.md#constitutional-contract-layer) चा मालक आहे — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, कोणत्या व्याप्ती आणि टिकाऊ अटींखाली, आणि कोणते उत्तरदायी-व्यवस्थापन चरित्र टिकवायचे आहे.
-- **हे काय देते:** आधीच अधिकृत प्रणालींतील [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) पेक्षा वेगळ्या प्राधिकार आणि वैधता अपेक्षा — स्वतः शासन-प्राधिकाराचे नियम, फक्त त्याच्या आतील सहभाग नाही.
+- **याचे क्षेत्र:** [**संवैधानिक करार स्तर**](definitions/corpus_and_authority.md#constitutional-contract-layer) चा मालक आहे — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, कोणत्या व्याप्ती आणि टिकाऊ अटींखाली, आणि कोणते उत्तरदायी-व्यवस्थापन चरित्र टिकवायचे आहे.
+- **हे काय देते:** आधीच अधिकृत प्रणालींतील [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) पेक्षा वेगळ्या प्राधिकार आणि वैधता अपेक्षा — स्वतः शासन-प्राधिकाराचे नियम, फक्त त्याच्या आतील सहभाग नाही.
 
 **अध्याय सतरा — गैर-प्रतिगमन** ([`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -400,7 +400,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — संस्था निर्मिती, शासन, देखरेख, प्रमाणबद्धता, आणि विघटन शिस्त.
 - **[corpus_forum](../../corpus_forum.md)** — मंच संचालन: पॅनेल गठन, निवृत्ती, समीक्षा लेन, मार्ग तपशील, आणि फॉरेन्सिक आधार.
 
-दत्तककर्ता [अध्याय वीस](../../core_20.000_incorporation.md) अंतर्गत त्यांचा वैध समावेश करतो तेव्हा, दत्तक व्याप्तीत हे फाइल्स अंमलबजावणी मजकूर म्हणून बंधनकारक होतात. संज्ञेय संविधानाचा अर्थच नियंत्रणात राहतो — ते वरील अध्यायांची **अंमलबजावणी करतात, व्याप्ती अरुंद करत नाहीत**. आवृत्ती निश्चिती, अभिरक्षण-साखळ्या आणि गुप्त-विचलन निषेध नियम दत्तक मजकूर प्रत्यक्ष अनुमोदित स्रोतापर्यंत मागोवा घेण्याजोगा ठेवतात. अधिकृत यादी आणि सीमा-नियम [अध्याय पाच — संग्रह](../../core_05.045_band_integrative.md#corpus) येथे आहेत.
+दत्तककर्ता [अध्याय वीस](../../core_20.000_incorporation.md) अंतर्गत त्यांचा वैध समावेश करतो तेव्हा, दत्तक व्याप्तीत हे फाइल्स अंमलबजावणी मजकूर म्हणून बंधनकारक होतात. संज्ञेय संविधानाचा अर्थच नियंत्रणात राहतो — ते वरील अध्यायांची **अंमलबजावणी करतात, व्याप्ती अरुंद करत नाहीत**. आवृत्ती निश्चिती, अभिरक्षण-साखळ्या आणि गुप्त-विचलन निषेध नियम दत्तक मजकूर प्रत्यक्ष अनुमोदित स्रोतापर्यंत मागोवा घेण्याजोगा ठेवतात. अधिकृत यादी आणि सीमा-नियम [अध्याय पाच — संग्रह](../../definitions/corpus_and_authority.md#corpus) येथे आहेत.
 
 तत्त्वे, व्याख्या, अधिकार, प्रक्रिया शृंखला, शासन, दुरुस्ती नियम आणि समाविष्ट अंमलबजावणी एकत्र वाचली पाहिजे जेणेकरून संविधानाचा संरक्षणात्मक उद्देश टिकेल.
 ---

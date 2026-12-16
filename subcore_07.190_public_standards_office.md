@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-S**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-S**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Standards Office*); [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 > **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Seventeen §3.2 Technical Forum Domains](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), [Subcore 7-Q](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) (*Public Ecology Office*), and [Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) (*Public Contracting Office*).
@@ -79,7 +79,7 @@ When a building agency writes its own engineering standards, it faces pressure t
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Oversight](subcore_03.055_apex_oversight_leg.md#oversight) and [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), because technical rules are open, testable, and challengeable;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Oversight](definitions/apex_oversight_leg.md#oversight) and [Accountability](definitions/apex_accountability_leg.md#accountability), because technical rules are open, testable, and challengeable;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because shared infrastructure, digital networks, medicines, and chemicals stay safe for sentients and ecosystems;
 - Chapter Two principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);

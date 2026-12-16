@@ -23,20 +23,20 @@
 
 - [الرباعي الدستوري](core_00_preamble.md#constitutional-tetrad) — **المشاركة** و**الرقابة** و**المساءلة** و**الالتزام بالمواعيد**، بمقادير تتناسب مع [المصلحة الجوهرية](core_00_preamble.md#material-stake)
 - [الغايتان الدستوريتان](core_00_preamble.md#two-constitutional-aims) — [الازدهار](core_00_preamble.md#flourishing) و[الاستمرارية](core_00_preamble.md#continuity) (غاية **الاستمرارية** الدستورية، وهي متميزة عن الاستمرارية التشغيلية أو استمرارية البروتوكول في مواضع أخرى من المتن)
-- [المصلحة الجوهرية](core_00_preamble.md#material-stake) — مقياس الأثر والاعتماد والمخاطر لواجبات الرباعي؛ وتُقرأ مع الجوهرية التكاملية ([الجوهرية](core_05_band_oversight.md#المادية)) ومدخلات الفصل الخامس أدناه
+- [المصلحة الجوهرية](core_00_preamble.md#material-stake) — مقياس الأثر والاعتماد والمخاطر لواجبات الرباعي؛ وتُقرأ مع الجوهرية التكاملية ([الجوهرية](definitions/materiality_and_scrutiny.md#المادية)) ومدخلات الفصل الخامس أدناه
 
 **تعريفات الفصل الخامس البديلة** (استيفاء O/M/A/C — يُتتبّع ذلك بموجب الفصول الثاني إلى الرابع عند صلته الجوهرية):
 
 - [الرفاه](../../core_05.040_band_continuity.md#wellbeing) (غاية الازدهار)
-- [الرقابة](../../core_05.020_apex_oversight_leg.md#oversight)، [المساءلة](core_05_apex_accountability_leg.md#accountability)، [قابلية الطعن](../../core_05.035_band_accountability.md#contestability)، [الحوكمة](../../core_05.035_band_accountability.md#governance)، [الحوكمة المتناسبة مع التصنيف](core_05_band_oversight.md#الحوكمة-المتدرجة-بحسب-التصنيف)
-- [الجوهري](core_05_band_oversight.md#مادي)، [الأثر الجوهري](core_05_band_oversight.md#الأثر-المادي)، [المخاطر الجوهرية](core_05_band_oversight.md#المخاطر-المادية)، [الجوهرية](core_05_band_oversight.md#المادية) (تُسمّي الأدوات هذا **الجوهرية**)، [الجوهرية النظامية](../../core_05.040_band_continuity.md#systemic-materiality) — المجموعة: [الجوهرية والأثر والمخاطر ونزاهة البدائل](core_05_band_oversight.md#المادية-والأثر-والمخاطر-ونزاهة-المؤشرات-البديلة)
+- [الرقابة](../../definitions/apex_oversight_leg.md#oversight)، [المساءلة](definitions/apex_accountability_leg.md#accountability)، [قابلية الطعن](../../definitions/accountability_and_redress.md#contestability)، [الحوكمة](../../core_05.035_band_accountability.md#governance)، [الحوكمة المتناسبة مع التصنيف](definitions/materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف)
+- [الجوهري](definitions/materiality_and_scrutiny.md#مادي)، [الأثر الجوهري](definitions/materiality_and_scrutiny.md#الأثر-المادي)، [المخاطر الجوهرية](definitions/materiality_and_scrutiny.md#المخاطر-المادية)، [الجوهرية](definitions/materiality_and_scrutiny.md#المادية) (تُسمّي الأدوات هذا **الجوهرية**)، [الجوهرية النظامية](../../core_05.040_band_continuity.md#systemic-materiality) — المجموعة: [الجوهرية والأثر والمخاطر ونزاهة البدائل](definitions/materiality_and_scrutiny.md#المادية-والأثر-والمخاطر-ونزاهة-المؤشرات-البديلة)
 
 **المجموعات التابعة الرئيسية في §3 من الفصل الخامس** (مجموعات الاستدعاء المشترك — تُقرأ مع الفصول الثاني إلى الرابع عند صلتها الجوهرية):
 
-- [صفة أصحاب المصلحة ووزنهم](../../core_05.055_band_participation.md#stakeholder-status-and-weight) (طبقة مشاركة أصحاب المصلحة في النظام)
-- [طبقة العقد الدستوري](core_05_band_integrative.md#طبقة-العقد-الدستوري) و[هندسة الحوكمة والرقابة والاعتماد واللامركزية والتمركز وبنية السوق ونزاهة مسار الخروج](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
-- [المتن ومكدس الصلاحيات](core_05_band_integrative.md#defi1-المتن-ورصة-السلطة)
-- [المساءلة وقابلية الطعن وإخفاق المساءلة الجماعية](core_05_apex_accountability_leg.md#accountability)
+- [صفة أصحاب المصلحة ووزنهم](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) (طبقة مشاركة أصحاب المصلحة في النظام)
+- [طبقة العقد الدستوري](definitions/corpus_and_authority.md#طبقة-العقد-الدستوري) و[هندسة الحوكمة والرقابة والاعتماد واللامركزية والتمركز وبنية السوق ونزاهة مسار الخروج](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- [المتن ومكدس الصلاحيات](definitions/corpus_and_authority.md#defi1-المتن-ورصة-السلطة)
+- [المساءلة وقابلية الطعن وإخفاق المساءلة الجماعية](definitions/apex_accountability_leg.md#accountability)
 
 **CJS-3** (*مكتبة المجموعات التشغيلية (oDef)*) — بوصلة المجموعات التشغيلية للمصطلحات التشغيلية المشتركة بين التطبيقات؛ تُقرأ مع رباعي هذا الفصل وغاياته وتناسب المصلحة الجوهرية:
 
@@ -53,7 +53,7 @@
 
 - **عند تعارض المبادئ** ([§13 عملية حلّ التعارض الدستوري](#13-عملية-حل-التعارض-الدستوري)): تأتي السلامة والحقيقة أولاً، ويجب أن تحافظ كل مفاضلة أخرى على الرباعي بدلاً من إضعافه سعياً إلى حلّ سهل.
 - **عند المغالاة في قيمة واحدة** ([§14 حظر التجاوز المطلق](#14-prohibition-on-absolute-override)): لا يجوز استخدام أي قيمة أو أي من الغايتين لتفريغ أحد الأضلاع من مضمونه إلى ما دون ما تقتضيه المصلحة الجوهرية.
-- **عند قراءة الدستور أو تطبيقه** ([§15 التفسير الدستوري](#15-constitutional-interpretation)): لا يمكن لتغيير تسمية الفعل ذاته أو تقسيمه أو إعادة توجيه مساره أن يتفادى متطلباً، ويُفسَّر الالتباس بما يحقق [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect).
+- **عند قراءة الدستور أو تطبيقه** ([§15 التفسير الدستوري](#15-constitutional-interpretation)): لا يمكن لتغيير تسمية الفعل ذاته أو تقسيمه أو إعادة توجيه مساره أن يتفادى متطلباً، ويُفسَّر الالتباس بما يحقق [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 
 **مواضع إعمال الجزء ب لكل ضلع.** تسرد أداة التتبّع في كل مادة كل ضلع تتناوله. ويسمّي هذا الجدول المواضع الرئيسية.
 
@@ -81,7 +81,7 @@
 
 - يُقرأ مع: [الرباعي الدستوري](core_00_preamble.md#constitutional-tetrad) — المشاركة والرقابة والمساءلة والالتزام بالمواعيد في الإجراءات والإفصاح والتعامل مع التعارض الدستوري والانتصاف؛ وبمقياس [المصلحة الجوهرية](core_00_preamble.md#material-stake).
 - المنبع: المبادئ: [3. الهدف التأسيسي: الرفاه](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)، [4 السلامة](core_01_a_values_principles.md#4-safety-harm-constraint)، [5 الحقيقة](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)، [6. الثقة](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)، [7. الحرية (القدرة على التصرف ضمن حدود)](core_01_a_values_principles.md#7-freedom-bounded-agency)، و[§16 التعمق في الإشراف](core_01_c_stewardship_capacity_principles.md#16-الرعاية-بالتفصيل).
-- المصب: [13.2.1 صون النزاهة المعرفية](#1321-صون-النزاهة-المعرفية)، [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record)، [الوضع المؤقت الافتراضي](#default-interim-posture)، و[14. حظر التجاوز المطلق](#14-prohibition-on-absolute-override).
+- المصب: [13.2.1 صون النزاهة المعرفية](#1321-صون-النزاهة-المعرفية)، [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)، [الوضع المؤقت الافتراضي](#default-interim-posture)، و[14. حظر التجاوز المطلق](#14-prohibition-on-absolute-override).
 - يحكم التعارضات العابرة للمواد في [الفصل السادس: الحقوق التأسيسية](core_06_rights_part_a.md#الفصل-السادس-الحقوق-التأسيسية).
   - يُقرأ هذا مع [المادة XXIV: التفسير الدستوري والمراجعة وضمانات منع الاستحواذ](core_06_rights_part_d.md#المادة-xxv-التفسير-الدستوري-والمراجعة-وضمانات-منع-الاستحواذ) و[المادة XX: العدالة بعد التحقق من وقوع الانتهاك](core_06_rights_part_d.md#article-xx-justice-after-verified-violation).
   - يُطبّق عند نشوء مسائل المراجعة أو الطوارئ أو التعارض الدستوري.
@@ -91,11 +91,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision) · [O](../../core_05.045_band_integrative.md#constitutional-collision) · [M](../../core_05.045_band_integrative.md#constitutional-collision-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-c)
-- [المشاركة](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [الرقابة](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [الالتزام بالمواعيد](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-c)
+- [المشاركة](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [الالتزام بالمواعيد](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -104,9 +104,9 @@
 *بعبارة واضحة: ستقع التعارضات الدستورية — وتأتي **السلامة** و**الحقيقة** أولاً. وبعد ذلك، يجب أن تكون القيود متناسبة وضرورية ومقلِّلة للضرر وخفيفة قدر الإمكان. لا يجوز إخفاء الحقيقة طلباً للراحة؛ ولا يجوز تجريد أحد من الخصوصية طلباً للسهولة؛ وتُطبّق قيود الحرية بموجب [§7.1 انضباط التقييد](core_01_a_values_principles.md#71-limitation-discipline)؛ وتتطلب التعارضات الدستورية المتعلقة بالحقوق اختبار قرار موثقاً؛ والمقاييس التي تقدم صورة زائفة عن الامتثال لا يُعتد بها. ولا يمكن للتحسين قصير الأفق اجتياز التقييم بموجب [قيد الاتساق الزمني §3.2 من الفصل التاسع](core_07_a_system_alignment_certification_evaluation.md#32-time-consistency-constraint). وتحمل **§13.1** (*مبادئ المفاضلة الأساسية*) حتى **§13.3** (*تقليل العبء الممكن تجنبه*) قواعد المفاضلة وقيود الإفصاح والخصوصية وإجراءات التعارض الدستوري.*
 
 يحافظ الجزء ب على سلامة الرباعي في ثلاث حالات:
-- **[التعارضات الدستورية](../../core_05.045_band_integrative.md#constitutional-collision) (هذا القسم):** يحلها من دون إضعاف أي ضلع.
+- **[التعارضات الدستورية](../../definitions/interpretation_and_compliance.md#constitutional-collision) (هذا القسم):** يحلها من دون إضعاف أي ضلع.
 - **التجاوز ([§14 حظر التجاوز المطلق](#14-prohibition-on-absolute-override)):** يمنع أي قيمة منفردة، بما فيها أي من الغايتين، من التغلب على القيم الأخرى أو تفريغ أحد الأضلاع من مضمونه إلى ما دون ما تقتضيه المصلحة الجوهرية.
-- **القراءة والتطبيق ([§15 التفسير الدستوري](#15-constitutional-interpretation)):** يمنع إعادة تسمية الفعل ذاته أو تقسيمه أو إعادة توجيه مساره لتفادي متطلب، ويوجه تفسير الالتباس نحو [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect).
+- **القراءة والتطبيق ([§15 التفسير الدستوري](#15-constitutional-interpretation)):** يمنع إعادة تسمية الفعل ذاته أو تقسيمه أو إعادة توجيه مساره لتفادي متطلب، ويوجه تفسير الالتباس نحو [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 
 عندما تتعارض القيم أو القيود:
 - **الأسبقية:** تتقدم **السلامة** و**الحقيقة** عندما يتعذر حل التعارض من دون انتهاكهما.
@@ -167,8 +167,8 @@ flowchart TB
 
 *النطاق.* [§13.1 مبادئ المفاضلة الأساسية](#131-مبادئ-المفاضلة-الأساسية) — تعريفات الضرورة وتقليل الضرر والضرر في سلسلة المفاضلة.
 
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [تقليل الضرر (اختيار المفاضلة)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [تقليل الضرر (اختيار المفاضلة)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [الضرر](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -228,10 +228,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [الجدوى](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [الحرية (الفاعلية المحدودة)](../../core_05.055_band_participation.md#freedom-bounded-agency) · [O](../../core_05.055_band_participation.md#freedom-bounded-agency) · [M](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [A](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [C](../../core_05.055_band_participation.md#freedom-bounded-agency-c)
-- [الفاعلية المجدية](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [الجدوى](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [الحرية (الفاعلية المحدودة)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [الفاعلية المجدية](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -254,7 +254,7 @@ flowchart TB
 - خفض التكاليف وحده عندما تتأثر الحقوق ماديًا؛
 - مجرد كون القيد قائمًا بالفعل.
 
-**النطاق.** ينطبق هذا البند الفرعي على أي قيد دستوري، وليس على سياقات التصادم الدستوري وحدها بموجب [§13.1.5 إجراء تصادم الحقوق](#1315-rights-collision-decision-test). وعندما يحمّل القيد [الحرية (الفاعلية المحدودة)](../../core_05.055_band_participation.md#freedom-bounded-agency) أو [الفاعلية المجدية](../../core_05.055_band_participation.md#meaningful-agency) أو [الموافقة](../../core_05.055_band_participation.md#consent) عبئًا ماديًا، يجب أن يكون إثبات الضرورة صارمًا بالقدر المقابل.
+**النطاق.** ينطبق هذا البند الفرعي على أي قيد دستوري، وليس على سياقات التصادم الدستوري وحدها بموجب [§13.1.5 إجراء تصادم الحقوق](#1315-rights-collision-decision-test). وعندما يحمّل القيد [الحرية (الفاعلية المحدودة)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) أو [الفاعلية المجدية](../../definitions/agency_consent_expression.md#meaningful-agency) أو [الموافقة](../../definitions/agency_consent_expression.md#consent) عبئًا ماديًا، يجب أن يكون إثبات الضرورة صارمًا بالقدر المقابل.
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 تقليل الضرر
 <details>
@@ -267,7 +267,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [تقليل الضرر (اختيار المفاضلة)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [تقليل الضرر (اختيار المفاضلة)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [الضرر](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [السلامة الإيكولوجية](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [قدرة التعافي الإيكولوجي](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -320,7 +320,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [المخاطر](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [الضرر غير القابل للعكس](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [المخاطر الوجودية](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -328,8 +328,8 @@ flowchart TB
 - [الانغلاق المنظومي](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [قابلية التراجع](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [الاعتماد](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [الرقابة](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -337,13 +337,13 @@ flowchart TB
 
 *بعبارة بسيطة: يتحقق التناسب من أن نطاق القيد يلائم حجم الضرر الذي يتصدى له. فالخيار الضروري الذي يحد من الضرر يظل غير مقبول إذا كان نطاقه أو مدته أو شدته لا تتناسب مع ما هو على المحك فعليًا. وكلما زادت مخاطر الضرر غير القابل للعكس أو الأثر المنظومي أو إنشاء التبعية، وجب أن تكون المبررات والرقابة أقوى. وتنطبق القاعدة نفسها بشأن قصور الحوكمة على السلطة: فالسلطة المأذون بها الأكبر أو الدور الأشد عواقب يجب أن يرفع مستوى المساءلة والرقابة، لا أن يخفضه.*
 
-يجب أن تكون القيود على **القيم** الدستورية — بما فيها ضمانات **أرضية الحقوق** في **الفصل السادس** وغيرها من المبادئ والضمانات الخاضعة للموازنة بموجب [§13 عملية تسوية التعارض الدستوري](#13-عملية-حل-التعارض-الدستوري) — متناسبة مع جسامة **الضرر** أو **الأثر المنظومي** واحتمالهما، مما يُعالج على نحو مشروع، اتساقًا مع [التناسب](../../core_05.035_band_accountability.md#proportionality) في **الفصل الخامس**.
+يجب أن تكون القيود على **القيم** الدستورية — بما فيها ضمانات **أرضية الحقوق** في **الفصل السادس** وغيرها من المبادئ والضمانات الخاضعة للموازنة بموجب [§13 عملية تسوية التعارض الدستوري](#13-عملية-حل-التعارض-الدستوري) — متناسبة مع جسامة **الضرر** أو **الأثر المنظومي** واحتمالهما، مما يُعالج على نحو مشروع، اتساقًا مع [التناسب](../../definitions/harm_and_proportionality.md#proportionality) في **الفصل الخامس**.
 
 **الحد الأدنى للتصنيف.** لا يجوز إخضاع أي نظام لحوكمة أدنى من المستوى الذي يقتضيه أعلى تصنيف منطبق عليه. ولا يجوز لوسم إداري أدنى أن يقلل من مستوى التدقيق الذي يقتضيه أعلى تصنيف منطبق للمخاطر أو الاعتماد أو الحقوق أو الأثر المنظومي.
 
-**المساءلة المتناسبة مع السلطة.** يحظر التناسب أيضًا قصور حوكمة من يملكون سلطة مأذونًا بها أكبر أو دورًا ذا عواقب أو نفوذًا مؤسسيًا: يجب أن ترتفع شدة [المساءلة](core_05_apex_accountability_leg.md#accountability) و[الرقابة](core_05_apex_oversight_leg.md#oversight-constitutional) مع تلك السلطة، لا أن تنخفض.
+**المساءلة المتناسبة مع السلطة.** يحظر التناسب أيضًا قصور حوكمة من يملكون سلطة مأذونًا بها أكبر أو دورًا ذا عواقب أو نفوذًا مؤسسيًا: يجب أن ترتفع شدة [المساءلة](definitions/apex_accountability_leg.md#accountability) و[الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional) مع تلك السلطة، لا أن تنخفض.
 
-**العتبات المشددة.** عندما تنطوي الأفعال على مخاطر الضرر غير القابل للعكس أو الانغلاق المنظومي أو المخاطر الوجودية أو الفقدان غير القابل للعكس لقدرة التعافي البيئي، يجب على الأنظمة تطبيق [التدقيق المشدد](core_05_band_oversight.md#التدقيق-المشدد) وعتبات مشددة للتبرير وقابلية التراجع حيثما أمكن.
+**العتبات المشددة.** عندما تنطوي الأفعال على مخاطر الضرر غير القابل للعكس أو الانغلاق المنظومي أو المخاطر الوجودية أو الفقدان غير القابل للعكس لقدرة التعافي البيئي، يجب على الأنظمة تطبيق [التدقيق المشدد](definitions/materiality_and_scrutiny.md#التدقيق-المشدد) وعتبات مشددة للتبرير وقابلية التراجع حيثما أمكن.
 
 **تصعيد إضافي.** يجب رفع تلك العتبات مرة أخرى عندما تنطبق مؤشرات ذات صلة جوهرية، ومنها:
 - التعرض لعدم قابلية التراجع
@@ -365,12 +365,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [السلامة (قيد دستوري)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [الكرامة والمكانة الأخلاقية المتساوية](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
+- [الكرامة والمكانة الأخلاقية المتساوية](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [القسوة](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [الضرر](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [الضرر غير القابل للعكس](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -386,7 +386,7 @@ flowchart TB
 
 ###### مبادئ الكرامة
 
-مبادئ الكرامة هي المبدآن التاليان: [مبدأ الحدود الدنيا للأرضية الحقوقية](#مبدأ-الحدود-الدنيا-للأرضية-الحقوقية) و[مبدأ الإجراءات المنافية للكرامة](#مبدأ-الإجراءات-المنافية-للكرامة). ويجعلان معًا [الكرامة والمكانة الأخلاقية المتساوية](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) قابلتين للتطبيق بوصفهما حدين أدنى مطلقين: ما لا يجوز سلبه نهائيًا من أي كائن واعٍ، وكيفية حظر معاملة أي كائن واعٍ في أي إجراء. ويشمل مبدآ الكرامة الحد الأدنى من النفاذ إلى مقومات العيش، والحقوق الجوهرية في الاعتراض والمراجعة والاستئناف، لأنها الشروط الدنيا لمعاملة الشخص على أن مكانته معتبرة. أما المكانة المتساوية ذاتها والأسس التي لا يجوز إنكارها بموجبها، فترد في [المادة VI-A](core_06_rights_part_b.md#المادة-vi-a-الكرامة-والمكانة-الأخلاقية-المتساوية) (*الكرامة والمكانة الأخلاقية المتساوية*).
+مبادئ الكرامة هي المبدآن التاليان: [مبدأ الحدود الدنيا للأرضية الحقوقية](#مبدأ-الحدود-الدنيا-للأرضية-الحقوقية) و[مبدأ الإجراءات المنافية للكرامة](#مبدأ-الإجراءات-المنافية-للكرامة). ويجعلان معًا [الكرامة والمكانة الأخلاقية المتساوية](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) قابلتين للتطبيق بوصفهما حدين أدنى مطلقين: ما لا يجوز سلبه نهائيًا من أي كائن واعٍ، وكيفية حظر معاملة أي كائن واعٍ في أي إجراء. ويشمل مبدآ الكرامة الحد الأدنى من النفاذ إلى مقومات العيش، والحقوق الجوهرية في الاعتراض والمراجعة والاستئناف، لأنها الشروط الدنيا لمعاملة الشخص على أن مكانته معتبرة. أما المكانة المتساوية ذاتها والأسس التي لا يجوز إنكارها بموجبها، فترد في [المادة VI-A](core_06_rights_part_b.md#المادة-vi-a-الكرامة-والمكانة-الأخلاقية-المتساوية) (*الكرامة والمكانة الأخلاقية المتساوية*).
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -421,7 +421,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [سجل التصادم الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record) · [O](../../core_05.045_band_integrative.md#constitutional-collision-record) · [M](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-record-c)
+- [سجل التصادم الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-c)
 
 </details>
 
@@ -438,7 +438,7 @@ flowchart TB
 - **مؤقت ما لم يُسمح به صراحةً:** يجب أن يكون التقييد مؤقتًا ما لم تسمح قاعدة أقوى للأرضية الحقوقية صراحةً بتقييد مستمر.
 - **مسار للاستعادة:** يجب أن يتضمن التقييد مدة محددة أو دورية للمراجعة حيثما أمكن، فضلًا عن شروط للاستعادة أو التراجع أو إعادة التقييم ترتبط بالأدلة أو بتغير الظروف أو برصد انحراف عن النتائج المتوقعة.
 <a id="1315-rights-collision-decision-test"></a>
-**سجل التصادم الدستوري وقابلية إعادة بناء القرار.** عندما تُطبَّق منظومة المفاضلة (§13.1.1 (*الضرورة*) إلى §13.1.5 (*مبدأ القيد الأقل تقييدًا والمحدود زمنيًا والخاضع للمراجعة*)) على تقييد جوهري أو تصادم دستوري، يجب أن يُفضي الحل إلى [سجل تصادم دستوري](../../core_05.045_band_integrative.md#constitutional-collision-record) موثّق وقابل للتدقيق (ويُختصر اسمه إلى **سجل التصادم**) بوضوح كافٍ لتمكين الأطراف المتأثرة والمراجعين من فهم القرار والطعن فيه وإعادة بنائه بصورة مستقلة. ويجب أن يتضمن السجل، كحد أدنى، ما يلي:
+**سجل التصادم الدستوري وقابلية إعادة بناء القرار.** عندما تُطبَّق منظومة المفاضلة (§13.1.1 (*الضرورة*) إلى §13.1.5 (*مبدأ القيد الأقل تقييدًا والمحدود زمنيًا والخاضع للمراجعة*)) على تقييد جوهري أو تصادم دستوري، يجب أن يُفضي الحل إلى [سجل تصادم دستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) موثّق وقابل للتدقيق (ويُختصر اسمه إلى **سجل التصادم**) بوضوح كافٍ لتمكين الأطراف المتأثرة والمراجعين من فهم القرار والطعن فيه وإعادة بنائه بصورة مستقلة. ويجب أن يتضمن السجل، كحد أدنى، ما يلي:
 - **القاعدة النافذة والوقائع المنشئة:** الحكم الدستوري المستند إليه والوقائع الجوهرية التي فعّلته.
 - **البدائل التي جرى النظر فيها:** البدائل الممكنة عمليًا من الناحية الجوهرية، بما فيها عدم اتخاذ إجراء، مع بيان صريح لأسباب رفضها — استيفاءً لمتطلب تحليل البدائل الوارد في [§13.1.1 الضرورة](#1311-الضرورة).
 - **الأدلة ومعالجة عدم اليقين:** الأدلة التي تسند ضرورة الخيار المختار وملف أضراره وتناسبه، بما في ذلك كيفية التعامل مع عدم اليقين.
@@ -452,7 +452,7 @@ flowchart TB
 يجب أن تستوفي قيود السرية المفروضة على سجل التصادم [§13.2 قيود الإفصاح المعرفي](#132-قيود-الإفصاح-المعرفي). وحيث يتعذر الإفصاح العام الكامل، يجب الحفاظ على أقصى قدر ممكن من الإفصاح الجزئي، مع إتاحة الوصول لمراجع مستقل.
 
 <a id="default-interim-posture"></a>
-**الوضع المؤقت الافتراضي ريثما يُحسم التصادم الدستوري.** إلى أن تحسم عملية [سجل التصادم الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record) و[المادة XXIV](core_06_rights_part_d.md#المادة-xxv-التفسير-الدستوري-والمراجعة-وضمانات-منع-الاستحواذ) (*التفسير الدستوري والمراجعة وضمانات منع الاستحواذ*) التصادم الدستوري، يظل الوضع الانتظاري ثابتًا كيلا يتمكن القيّم من افتعال فائز بالارتجال:
+**الوضع المؤقت الافتراضي ريثما يُحسم التصادم الدستوري.** إلى أن تحسم عملية [سجل التصادم الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) و[المادة XXIV](core_06_rights_part_d.md#المادة-xxv-التفسير-الدستوري-والمراجعة-وضمانات-منع-الاستحواذ) (*التفسير الدستوري والمراجعة وضمانات منع الاستحواذ*) التصادم الدستوري، يظل الوضع الانتظاري ثابتًا كيلا يتمكن القيّم من افتعال فائز بالارتجال:
 
 - **حفظ الأدلة:** لا تُجهض التصادم الدستوري بالحذف أو التسريب أو النشر الذي يتعذر الرجوع عنه.
 - **تجميد الخطوات التي يتعذر الرجوع عنها** إذا كانت ستجعل إحدى القراءتين المتعارضتين غير متاحة — فلا تُتخذ خطوة يتعذر التراجع عنها إذا كان اتخاذها سيحسم التصادم الدستوري أو يُبطل أحد الجانبين أو يفتعل فائزًا قبل حسم التفسير.
@@ -477,14 +477,14 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [النزاهة المعرفية](core_05_band_oversight.md#النزاهة-المعرفية) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [النزاهة المعرفية](definitions/truth_and_publication.md#النزاهة-المعرفية) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [الثقة](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [الأهمية الجوهرية](core_05_band_oversight.md#المادية) · [O](core_05_band_oversight.md#المادية) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [إمكانية التوقع](core_05_band_oversight.md#foreseeability) · [O](core_05_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#المادية) · [O](definitions/materiality_and_scrutiny.md#المادية) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [إمكانية التوقع](definitions/truth_and_publication.md#foreseeability) · [O](definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -505,14 +505,14 @@ flowchart TB
   - تحقيق مصلحة مؤسسية.
 - **تأخير الإفصاح** و**تقييده** — لا يُسمح بهما إلا عندما:
   - تتحقق شروط [§13.2.1 صون النزاهة المعرفية](#1321-صون-النزاهة-المعرفية)؛
-  - تتحقق [الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality)؛ و
-  - يُصان أقصى قدر ممكن من [النزاهة المعرفية](core_05_band_oversight.md#النزاهة-المعرفية).
+  - تتحقق [الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality)؛ و
+  - يُصان أقصى قدر ممكن من [النزاهة المعرفية](definitions/truth_and_publication.md#النزاهة-المعرفية).
 - **تقييد الإفصاح حمايةً للخصوصية** بموجب [§13.2.3 الخصوصية وتقرير المصير المعلوماتي](#1323-الخصوصية-وتقرير-المصير-المعلوماتي):
   - لا يُسمح به إلا بموجب [مبدأ القيد الأقل تقييدًا والمحدد زمنيًا والخاضع للمراجعة](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)؛
-  - عندما تتعارض الخصوصية مع الشفافية أو التدقيق أو السلامة أو المساءلة، يُحل التعارض الدستوري وفق متطلبات [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record)؛
+  - عندما تتعارض الخصوصية مع الشفافية أو التدقيق أو السلامة أو المساءلة، يُحل التعارض الدستوري وفق متطلبات [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)؛
   - الخصوصية ليست خاضعة تلقائيًا لغيرها.
 
-يجب أن يصون كل قيد مبرر ضلع **الإشراف** في [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) عبر سجلات محمية (بما فيها [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record) الخاص بالقيد ذاته)، أو مراجعة مستقلة، أو وصول آمن، أو تنقيح، أو إفراج مؤجل، أو ضمانات مماثلة. ويجب ألا يقوض [إمكانية الاعتراض](../../core_05.035_band_accountability.md#contestability) المستنير أو واجبات الشفافية أو التدقيق أو المراجعة المنطبقة في **الفصل السادس**، إلا بالقدر الذي يسمح به صراحةً [§13.2.1 صون النزاهة المعرفية](#1321-صون-النزاهة-المعرفية).
+يجب أن يصون كل قيد مبرر ضلع **الإشراف** في [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) عبر سجلات محمية (بما فيها [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) الخاص بالقيد ذاته)، أو مراجعة مستقلة، أو وصول آمن، أو تنقيح، أو إفراج مؤجل، أو ضمانات مماثلة. ويجب ألا يقوض [إمكانية الاعتراض](../../definitions/accountability_and_redress.md#contestability) المستنير أو واجبات الشفافية أو التدقيق أو المراجعة المنطبقة في **الفصل السادس**، إلا بالقدر الذي يسمح به صراحةً [§13.2.1 صون النزاهة المعرفية](#1321-صون-النزاهة-المعرفية).
 
 تخضع قيود النشر أو الوصول إلى البيانات أو الإفصاح عن المنهج أو مواد التكرار الحساسة للسلامة لهذا القسم، وكذلك [الفصل الأول §5.1 الاستقصاء المستند إلى العلم ودعم القرار](core_01_a_values_principles.md#51-science-informed-inquiry-and-decision-support). ويجب ألا تتحول هذه القيود إلى وسيلة لكبت الأدلة غير المؤاتية، أو إخفاء عيوب السلامة، أو اصطناع إجماع ظاهري.
 
@@ -532,12 +532,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [النزاهة المعرفية](core_05_band_oversight.md#النزاهة-المعرفية) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [الأهمية الجوهرية](core_05_band_oversight.md#المادية) · [O](core_05_band_oversight.md#المادية) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [إمكانية التوقع](core_05_band_oversight.md#foreseeability) · [O](core_05_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [النزاهة المعرفية](definitions/truth_and_publication.md#النزاهة-المعرفية) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#المادية) · [O](definitions/materiality_and_scrutiny.md#المادية) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [إمكانية التوقع](definitions/truth_and_publication.md#foreseeability) · [O](definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -569,8 +569,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [الثقة](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [النزاهة المعرفية](core_05_band_oversight.md#النزاهة-المعرفية) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [النزاهة المعرفية](definitions/truth_and_publication.md#النزاهة-المعرفية) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -586,9 +586,9 @@ flowchart TB
 
 - يُقرأ مع: [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — ضلع **المشاركة** (فالخصوصية تسند حرية التعبير وتكوين الجمعيات)؛ وضلع **الرقابة** (يجب أن تكون تدخلات الخصوصية نفسها قابلة للتدقيق)؛ وضلع **المساءلة** (عند تعارض الخصوصية مع الشفافية أو التدقيق أو السلامة أو المساءلة، يُحسم التعارض الدستوري في سجل تعارض دستوري موثق، لا باعتبار الخصوصية أدنى مرتبة)؛ والتناسب بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake).
 - من المبادئ السابقة: المبادئ [7. الحرية (الفاعلية المقيّدة)](core_01_a_values_principles.md#7-freedom-bounded-agency)، و[4. السلامة](core_01_a_values_principles.md#4-safety-harm-constraint)، و[5. الحقيقة](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)، و[§13.2 قيود الإفصاح المعرفي](#132-قيود-الإفصاح-المعرفي).
-- إلى الأحكام اللاحقة: [**Def.C3** الخصوصية (المعلوماتية) — رأس مجموعة على مستوى النظراء](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)، بما فيها [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational)، و[حد الحالة الداخلية المحمية](../../core_05.040_band_continuity.md#protected-internal-state-boundary)، و[حد المراقبة](../../core_05.040_band_continuity.md#surveillance-boundary).
+- إلى الأحكام اللاحقة: [**Def.C2** الخصوصية (المعلوماتية) — رأس مجموعة على مستوى النظراء](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)، بما فيها [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational)، و[حد الحالة الداخلية المحمية](../../core_05.040_band_continuity.md#protected-internal-state-boundary)، و[حد المراقبة](../../core_05.040_band_continuity.md#surveillance-boundary).
 - إلى الأحكام اللاحقة: [المادة VII-A](core_06_rights_part_b.md#المادة-vii-a-ملكية-الجسد) (*الملكية الذاتية للجسد*)؛ [المادة VII-B](core_06_rights_part_b.md#المادة-vii-b-ملكية-العقل) (*الملكية الذاتية للعقل*)؛ [المادة IX](core_06_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*حقوق الصورة والبيانات التجريبية والنشر*)؛ [المادة X-A](core_06_rights_part_b.md#article-x-a-الفاعلية-والحرية-من-التلاعب) (*الفاعلية والتحرر من التلاعب*)؛ [المادة XIV-A](core_06_rights_part_c.md#المادة-xiv-a-حدود-الأمن-والاستخبارات-والسلطة-السرية) (*حدود الأمن والاستخبارات والسلطة السرية*).
-- يُقرأ مع: [§13.1.5 مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والخاضعة للمراجعة](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)؛ و[سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record) عند تعارض الخصوصية مع الشفافية أو التدقيق أو السلامة أو المصالح الدستورية الأخرى.
+- يُقرأ مع: [§13.1.5 مبدأ القيود الأقل تقييدًا والمحددة زمنيًا والخاضعة للمراجعة](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)؛ و[سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) عند تعارض الخصوصية مع الشفافية أو التدقيق أو السلامة أو المصالح الدستورية الأخرى.
 
 </details>
 
@@ -598,15 +598,15 @@ flowchart TB
 - [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [حد الحالة الداخلية المحمية](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [حد المراقبة](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [الموافقة](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [الموافقة](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
 <br>
 
-*بعبارات بسيطة: الخصوصية مصلحة ذات وزن دستوري، وليست مجرد غياب الإفصاح. لا يجوز للأنظمة جمع المعلومات الشخصية والعلاقية أو استنتاجها أو تجميعها أو الاحتفاظ بها أو استخدامها بما يتجاوز ما تبرره الضرورة والتناسب. وعندما تتعارض الخصوصية مع التزامات الشفافية أو التدقيق أو السلامة أو المساءلة، يُحسم التعارض الدستوري وفق متطلبات [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record)، لا باعتبار الخصوصية أدنى تلقائيًا. ويجب أن تستوفي المراقبة التي تثبط الفاعلية أو تكوين الجمعيات أو التعبير معايير الضرورة والتقييد الأدنى نفسها المطبقة على أي تقييد آخر للحقوق.*
+*بعبارات بسيطة: الخصوصية مصلحة ذات وزن دستوري، وليست مجرد غياب الإفصاح. لا يجوز للأنظمة جمع المعلومات الشخصية والعلاقية أو استنتاجها أو تجميعها أو الاحتفاظ بها أو استخدامها بما يتجاوز ما تبرره الضرورة والتناسب. وعندما تتعارض الخصوصية مع التزامات الشفافية أو التدقيق أو السلامة أو المساءلة، يُحسم التعارض الدستوري وفق متطلبات [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)، لا باعتبار الخصوصية أدنى تلقائيًا. ويجب أن تستوفي المراقبة التي تثبط الفاعلية أو تكوين الجمعيات أو التعبير معايير الضرورة والتقييد الأدنى نفسها المطبقة على أي تقييد آخر للحقوق.*
 
 **الخصوصية بوصفها مصلحة دستورية.** الخصوصية — بما فيها الخصوصية المعلوماتية والمكانية والعلاقية، والتحرر من المراقبة غير المبررة — مصلحة ذات وزن دستوري تدعم **الحرية** ([§7 الحرية (الفاعلية المقيّدة)](core_01_a_values_principles.md#7-freedom-bounded-agency))، و**الكرامة** ([المادة VI-A](core_06_rights_part_b.md#المادة-vi-a-الكرامة-والمكانة-الأخلاقية-المتساوية) (*الكرامة والمكانة الأخلاقية المتساوية*))، وشروط الفاعلية المجدية والمشاركة غير الخاضعة للإكراه. ولها وزن دستوري مستقل ضمن آليات المفاضلة والتعارض الدستوري في هذا القسم.
 
@@ -623,7 +623,7 @@ flowchart TB
 **المراقبة والرصد.** يجب أن تستوفي أنظمة الرصد والملاحظة والتسجيل والاستنتاج التي تؤثر ماديًا في فاعلية الكائنات الواعية أو تكوينها للجمعيات أو تعبيرها [مبدأ **القيود الأقل تقييدًا والمحددة زمنيًا والخاضعة للمراجعة**](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle). ويجب ألا تكون المراقبة عشوائية أو سرية أو مفتوحة المدة أو شرطًا لاستخدام نظام تعتمد عليه الكائنات الواعية، متى أمكن لوسيلة أقل تدخلًا أن تؤدي الغرض. ولا تجوز إذا ثبّطت الكائنات الواعية عن الكلام أو الاجتماع أو ممارسة الحريات الأخرى التي يحميها هذا الدستور.
 
 **الخصوصية في تعارض دستوري مع مصالح أخرى.** يجوز تقييد الخصوصية عندما تتعارض ماديًا مع **السلامة** أو **الحقيقة** أو واجبات الشفافية والتدقيق أو التزامات المساءلة أو مصلحة دستورية أخرى مساوية لها أو أرجح وزنًا.
-- يجب أن تتبع هذه القيود متطلبات [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record)، بما في ذلك:
+- يجب أن تتبع هذه القيود متطلبات [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)، بما في ذلك:
   - توثيق البدائل؛
   - اختيار الوسيلة الأقل تقييدًا؛
   - تحديد نطاق زمني؛ و
@@ -642,15 +642,15 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">مسار الإحالة</span></strong></summary>
 
-- يُقرأ مع: [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — ضلع **الرقابة** ([انحراف المؤشر البديل](core_05_band_oversight.md#تباعد-المؤشر-البديل) مصطلح من نطاق الرقابة؛ ولا يسند المقياس الذي لم يعد يتتبع غايته الدستورية ادعاءً بالامتثال)؛ وضلع **المساءلة** (يتطلب التصحيح تصعيدًا ومراجعة موثقين)؛ والتناسب بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake) حيثما كان ذلك مهمًا ماديًا.
+- يُقرأ مع: [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — ضلع **الرقابة** ([انحراف المؤشر البديل](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل) مصطلح من نطاق الرقابة؛ ولا يسند المقياس الذي لم يعد يتتبع غايته الدستورية ادعاءً بالامتثال)؛ وضلع **المساءلة** (يتطلب التصحيح تصعيدًا ومراجعة موثقين)؛ والتناسب بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake) حيثما كان ذلك مهمًا ماديًا.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [انحراف المؤشر البديل](core_05_band_oversight.md#تباعد-المؤشر-البديل) · [O](core_05_band_oversight.md#تباعد-المؤشر-البديل) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
-- [الأهمية المادية](core_05_band_oversight.md#المادية) · [O](core_05_band_oversight.md#المادية) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [انحراف المؤشر البديل](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل) · [O](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
+- [الأهمية المادية](definitions/materiality_and_scrutiny.md#المادية) · [O](definitions/materiality_and_scrutiny.md#المادية) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -658,7 +658,7 @@ flowchart TB
 
 *بعبارات بسيطة: عندما ينحرف مقياس عما وُضع لقياسه، لا يعود الاستناد إليه محتسبًا امتثالًا. ويجب تصحيح هذا الانحراف في السجل، مع توثيق التصعيد والمراجعة.*
 
-المقياس أو الدرجة أو خانة الاختيار مجرد بديل عن أمر واقعي. فإذا أظهرت أدلة مهمة ماديًا أن هذا البديل لم يعد يتتبع ما كان معدًا لقياسه (أي ما يهتم به الدستور فعلًا)، فلا يُعتد بادعاء الامتثال المستند إليه. وتسمى هذه الفجوة [انحراف المؤشر البديل](core_05_band_oversight.md#تباعد-المؤشر-البديل). ويظل الادعاء غير صالح إلى أن تُعالج المشكلة.
+المقياس أو الدرجة أو خانة الاختيار مجرد بديل عن أمر واقعي. فإذا أظهرت أدلة مهمة ماديًا أن هذا البديل لم يعد يتتبع ما كان معدًا لقياسه (أي ما يهتم به الدستور فعلًا)، فلا يُعتد بادعاء الامتثال المستند إليه. وتسمى هذه الفجوة [انحراف المؤشر البديل](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل). ويظل الادعاء غير صالح إلى أن تُعالج المشكلة.
 
 ولا يُعتد بالتصحيح إلا إذا دُوّن في السجل:
 - **قابل للتتبع:** يتبع قواعد قابلية التتبع في [الفصل الرابع](core_04_burden_traceability_verification.md) وتعريفات المؤشرات البديلة في الفصل الخامس، بحيث يستطيع أي شخص معرفة موضع الخلل وما الذي تغير.
@@ -671,7 +671,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
 - في المنبع: [§13.1 مبادئ المفاضلة الجوهرية](#131-مبادئ-المفاضلة-الأساسية) (يُطبّق بعد استيفاء مكدّس المفاضلة)؛ [§17 الإشراف على العواقب](core_01_c_stewardship_capacity_principles.md#17-الرعاية-ذات-الأثر-الجوهري-دور-القائم-بالرعاية)؛ [§9.2 الكفاءة الدستورية](core_01_a_values_principles.md#92-الكفاءة-الدستورية).
-- يُقرأ مع: عائلة قياس الأداء الدستوري (*العبء الممكن تجنبه بوصفه قياسًا دستوريًا*)؛ [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — ضلع **المشاركة** (فالعبء الذي لا يقتضيه الدستور يضيّق [الفاعلية الهادفة](../../core_05.055_band_participation.md#meaningful-agency))؛ وضلع **التوقيت المناسب** (فالتأخير الممكن تجنبه عبء ممكن تجنبه)؛ وضلعَي **الرقابة** و**المساءلة** (فالعبء المدّعى أن الدستور يقتضيه يجب أن يستوفي متطلبات الفصل الرابع من حيث الأدلة وإمكانية التتبّع، حتى يتسنى التحقق منه والطعن فيه)؛ والتدرّج بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake).
+- يُقرأ مع: عائلة قياس الأداء الدستوري (*العبء الممكن تجنبه بوصفه قياسًا دستوريًا*)؛ [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) — ضلع **المشاركة** (فالعبء الذي لا يقتضيه الدستور يضيّق [الفاعلية الهادفة](../../definitions/agency_consent_expression.md#meaningful-agency))؛ وضلع **التوقيت المناسب** (فالتأخير الممكن تجنبه عبء ممكن تجنبه)؛ وضلعَي **الرقابة** و**المساءلة** (فالعبء المدّعى أن الدستور يقتضيه يجب أن يستوفي متطلبات الفصل الرابع من حيث الأدلة وإمكانية التتبّع، حتى يتسنى التحقق منه والطعن فيه)؛ والتدرّج بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake).
 - في المصب: [§19.1.3 تطبيق الإشراف والمشغّلين](core_01_c_stewardship_capacity_principles.md#1913-تطبيق-أحكام-الإشراف-والمشغلين) (يجب ألا تكافئ الحوافز إنشاء أعباء غير ضرورية)؛ [المادة XXII: قابلية الفهم والإشراف على التعقيد](core_06_rights_part_d.md).
 
 </details>
@@ -680,10 +680,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
 - [العبء الممكن تجنبه](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 - [السلامة (قيد دستوري)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [الصدق (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [الصدق (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -691,7 +691,7 @@ flowchart TB
 
 *بعبارات بسيطة: متى استوفى خيارٌ ما متطلبات السلامة والصدق والحقوق وقواعد المفاضلة في §13.1 (*مبادئ المفاضلة الجوهرية*)، فاختر الخيار الذي يهدر أقل قدر من وقت الكائنات الواعية وانتباهها وجهدها. بسّط الخطوات التي لا تؤدي وظيفة دستورية أو أزلها. الإجراء الذي يحمي الحقوق ليس هدرًا — لكن التعقيدات الإدارية غير المبررة هدر، ولا تكفي الراحة أو الجمود لاستدامتها.*
 
-عندما تستوفي خيارات متعددة متطلبات السلامة والصدق وأرضية الحقوق في **الفصل السادس** و[§13.1 مبادئ المفاضلة الجوهرية](#131-مبادئ-المفاضلة-الأساسية) و[§13.2 قيود الإفصاح المعرفي](#132-قيود-الإفصاح-المعرفي) و[§13.1.5 إجراء تعارض الحقوق](#1315-rights-collision-decision-test) و**سائر** [القيود الدستورية المنطبقة](core_05_band_integrative.md#القيد-الدستوري)، يجب على الأنظمة تفضيل الخيار الذي يفرض **أقل عبء ممكن تجنبه** على وقت الكائنات الواعية وانتباهها وجهدها والمواد والبنية التحتية والطاقة.
+عندما تستوفي خيارات متعددة متطلبات السلامة والصدق وأرضية الحقوق في **الفصل السادس** و[§13.1 مبادئ المفاضلة الجوهرية](#131-مبادئ-المفاضلة-الأساسية) و[§13.2 قيود الإفصاح المعرفي](#132-قيود-الإفصاح-المعرفي) و[§13.1.5 إجراء تعارض الحقوق](#1315-rights-collision-decision-test) و**سائر** [القيود الدستورية المنطبقة](definitions/corpus_and_authority.md#القيد-الدستوري)، يجب على الأنظمة تفضيل الخيار الذي يفرض **أقل عبء ممكن تجنبه** على وقت الكائنات الواعية وانتباهها وجهدها والمواد والبنية التحتية والطاقة.
 
 متى أمكن معالجة عبء ممكن تجنبه بالتبسيط أو الدمج أو الأتمتة أو التوضيح أو إزالة الخطوات غير الضرورية، تكون هذه المعالجة هي العلاج المفضّل، ما لم تُضعف جوهريًا السلامة أو الصدق أو حماية أرضية الحقوق أو قابلية التدقيق أو إمكان الاعتراض أو الإجراءات القانونية الواجبة أو المراجعة بأثر رجعي.
 
@@ -701,10 +701,10 @@ flowchart TB
 
 هذا القسم:
 - يعمل **ضمن** مجموعة الخيارات التي تستوفي أصلًا متطلبات السلامة والصدق وأرضية الحقوق ومبادئ المفاضلة في §13.1 (*مبادئ المفاضلة الجوهرية*) **فقط**. ولا يجيز خفض العبء بإضعاف تلك الحمايات.
-- يقترن بمتطلبات **اختيار البديل الفعّال الأقل تقييدًا** في [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record). وعند انطباق هذا القسم، ينبغي أن يكون الإجراء المختار البديل الفعّال الأقل تقييدًا والأقل عبئًا معًا.
+- يقترن بمتطلبات **اختيار البديل الفعّال الأقل تقييدًا** في [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record). وعند انطباق هذا القسم، ينبغي أن يكون الإجراء المختار البديل الفعّال الأقل تقييدًا والأقل عبئًا معًا.
 - يعتبر الإفراط في الإجراءات أو التقييد أو العبء، من دون صلة قابلة للتحقق بمنفعة دستورية، عيوبًا دستورية. وتخضع هذه العيوب للمراجعة بموجب **الفصل التاسع**، ويمكن تصحيحها بموجب متطلبات الفصل الرابع لتتبّع التعريفات إلى النتائج.
 
-يجب أن تستوفي الادعاءات بأن عبئًا ما يقتضيه الدستور متطلبات **الفصل الرابع** الإثباتية ومتطلبات إمكانية التتبّع. ولا تكفي الراحة أو الجمود المؤسسي أو التقاليد أو التفضيل وحدها لتبرير عبء لا تربطه صلة قابلة للتحقق بنتيجة دستورية، بما يتوافق مع متطلبات [سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record).
+يجب أن تستوفي الادعاءات بأن عبئًا ما يقتضيه الدستور متطلبات **الفصل الرابع** الإثباتية ومتطلبات إمكانية التتبّع. ولا تكفي الراحة أو الجمود المؤسسي أو التقاليد أو التفضيل وحدها لتبرير عبء لا تربطه صلة قابلة للتحقق بنتيجة دستورية، بما يتوافق مع متطلبات [سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record).
 
 عندما تؤثر هياكل الحوافز في الأمناء أو المشغّلين، يعزز هذا القسم [§19.1.3 تطبيق الإشراف والمشغّلين](core_01_c_stewardship_capacity_principles.md#1913-تطبيق-أحكام-الإشراف-والمشغلين). يجب ألا تكافئ حوافز الإشراف إنشاء أعباء غير ضرورية، مثلما يجب ألا تكافئ الإنتاجية الخام.
 <a id="14-prohibition-on-absolute-override"></a>
@@ -725,11 +725,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [الأهمية الجوهرية](core_05_band_oversight.md#المادية) · [O](core_05_band_oversight.md#المادية) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [تقليل الضرر (اختيار المفاضلة)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
-- [تباعد المؤشرات البديلة](core_05_band_oversight.md#تباعد-المؤشر-البديل) · [O](core_05_band_oversight.md#تباعد-المؤشر-البديل) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#المادية) · [O](definitions/materiality_and_scrutiny.md#المادية) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [تقليل الضرر (اختيار المفاضلة)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [تباعد المؤشرات البديلة](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل) · [O](definitions/materiality_and_scrutiny.md#تباعد-المؤشر-البديل) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
 
@@ -752,7 +752,7 @@ flowchart TB
 - إلى المصب: [§15.1 مبدأ عدم الالتفاف الدستوري](#151-constitutional-no-bypass-principle) ([§15.1.1](#1511-مبدأ-منع-التجزئة))، [§15.2 الطبقة التعريفية والتخصصات المطلوبة](#152-الطبقة-التعريفية-والضوابط-المطلوبة)، [§15.3 حسم الالتباس](#153-حل-الغموض)، [§15.4 تسوية تعارض المعنى الدستوري](#154-حل-تعارض-المعنى-الدستوري) ([§15.4.1](#1541-القراءة-المتكاملة) · [§15.4.2](#1542-التسلسل-الهرمي-الداخلي-كملاذ-أخير) · [§15.4.3](#1543-طبقة-الإدماج) · [§15.4.4](#1544-الاستيفاء-المجمع-للالتزامات-المدمجة-المنطبقة-معا))؛ [3. الهدف التأسيسي: الرفاه](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) حتى [20. التطبيق المتكامل](core_01_c_stewardship_capacity_principles.md#20-التطبيق-المتكامل)؛ [13. آلية تسوية التصادم الدستوري](#13-عملية-حل-التعارض-الدستوري) لإجراءات التصادم الدستوري؛ والافتراض بعدم الانتقاص في [الفصل السادس: الحقوق التأسيسية](core_06_rights_part_a.md#الفصل-السادس-الحقوق-التأسيسية).
 - يُقرأ مع: [الفصول الثاني إلى الرابع](core_02_definition_structure.md) و[الفصل الخامس](core_05__definitions_home.md#الفصل-الخامس-التعريفات-التأسيسية) — الطبقة التفسيرية والإثباتية لكل مصطلح في هذا الفصل.
 - يُقرأ مع: [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) و[الهدفان الدستوريان](core_00_preamble.md#two-constitutional-aims) — الخلفية التفسيرية لإطار القيم المتكامل؛ ويُراعى تحجيم [المصلحة المادية](core_00_preamble.md#material-stake) حيث تكون ذات صلة مادية.
-- يُقرأ مع: [مكدس السلطات والتدرج الداخلي](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) (*وضع طبقة المصدر*)؛ [الفصل السابع عشر](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*الحيازة والإصدارات وتأطير الاعتماد* — وليس موطناً ثانياً لترتيب التعارض)؛ [الفصل الخامس عشر](core_13_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity) و[الفصل الخامس عشر](../../core_16.000_expansion_supremacy.md#chapter-sixteen-expansion-supremacy-and-external-legal-orders) (*بوابات عدم الانتكاس والتدرج لدى الجهة المعتمِدة بموجب [§15.4 تسوية تعارض المعنى الدستوري](#154-حل-تعارض-المعنى-الدستوري)*).
+- يُقرأ مع: [مكدس السلطات والتدرج الداخلي](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) (*وضع طبقة المصدر*)؛ [الفصل السابع عشر](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*الحيازة والإصدارات وتأطير الاعتماد* — وليس موطناً ثانياً لترتيب التعارض)؛ [الفصل الخامس عشر](core_13_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity) و[الفصل الخامس عشر](../../core_16.000_expansion_supremacy.md#chapter-sixteen-expansion-supremacy-and-external-legal-orders) (*بوابات عدم الانتكاس والتدرج لدى الجهة المعتمِدة بموجب [§15.4 تسوية تعارض المعنى الدستوري](#154-حل-تعارض-المعنى-الدستوري)*).
 - يُقرأ مع: [المادة XXIV: التفسير الدستوري والمراجعة وضمانات منع الاستحواذ](core_06_rights_part_d.md#المادة-xxv-التفسير-الدستوري-والمراجعة-وضمانات-منع-الاستحواذ) لضمانات التفسير المؤسسي (دون أن تحل محل هذا القسم).
 - يُقرأ مع: [الفصل الثامن: الاستقلال الوظيفي وفصل الواجبات](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) — الحد الأدنى لبنية المناصب الذي تحميه قائمة منع الالتفاف في [§15.1 مبدأ عدم الالتفاف الدستوري](#151-constitutional-no-bypass-principle) (ولا يعاد بيانه هنا).
 
@@ -761,16 +761,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المتن](core_05_band_integrative.md#المتن) · [O](core_05_band_integrative.md#المتن) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [مكدس السلطات والتدرج الداخلي](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) · [O](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [المتن](definitions/corpus_and_authority.md#المتن) · [O](definitions/corpus_and_authority.md#المتن) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [مكدس السلطات والتدرج الداخلي](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) · [O](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
 <br>
 
-*بعبارة مبسطة: اقرأ هذا الدستور بوصفه كلاً واحداً. يقرر الفصل الأول القيم والحدود، لكن لا يُعتد بتلك العبارات إلا عند قراءتها مع قواعد التعريف والإثبات في الفصول الثاني إلى الخامس. إذا احتمل نص أكثر من قراءة، فاختر القراءة التي تحمي الكائنات الواعية والدستور ككل على أفضل وجه — مع تفضيل الاستقرار وتقليل الضرر غير القابل للعكس والفهم الصادق والقدرة الفعلية على الاختيار — لا القراءة الأشد تقييداً على الورق فحسب ([الصرامة المجردة](../../core_05.045_band_integrative.md#abstract-strictness)). ولا يجوز تضييق الحقوق في الفصل السادس إلا إذا أجاز هذا الدستور ذلك بوضوح.*
+*بعبارة مبسطة: اقرأ هذا الدستور بوصفه كلاً واحداً. يقرر الفصل الأول القيم والحدود، لكن لا يُعتد بتلك العبارات إلا عند قراءتها مع قواعد التعريف والإثبات في الفصول الثاني إلى الخامس. إذا احتمل نص أكثر من قراءة، فاختر القراءة التي تحمي الكائنات الواعية والدستور ككل على أفضل وجه — مع تفضيل الاستقرار وتقليل الضرر غير القابل للعكس والفهم الصادق والقدرة الفعلية على الاختيار — لا القراءة الأشد تقييداً على الورق فحسب ([الصرامة المجردة](../../definitions/interpretation_and_compliance.md#abstract-strictness)). ولا يجوز تضييق الحقوق في الفصل السادس إلا إذا أجاز هذا الدستور ذلك بوضوح.*
 
 ينطبق كل مبدأ في هذا الفصل بالاقتران مع [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad) و[الهدفين الدستوريين](core_00_preamble.md#two-constitutional-aims) المقررين في [الديباجة §1: النموذج](core_00_preamble.md#the-model). وحيث يتصل قسم اتصالاً جوهرياً بأحد أضلاع الرباعية أو بأحد الهدفين، يبين مسار التتبّع الضلع أو الهدف المعني، وما إذا كانت واجباته تتناسب مع [المصلحة المادية](core_00_preamble.md#material-stake).
 
@@ -789,10 +789,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [منع الالتفاف](../../core_05.045_band_integrative.md#no-bypass) · [O](../../core_05.045_band_integrative.md#no-bypass) · [M](../../core_05.045_band_integrative.md#no-bypass-a) · [A](../../core_05.045_band_integrative.md#no-bypass-a) · [C](../../core_05.045_band_integrative.md#no-bypass-c)
-- [إمكان الاعتراض](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [قابلية التدقيق](core_05_band_oversight.md#قابلية-التدقيق) · [O](core_05_band_oversight.md#قابلية-التدقيق) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [المساءلة](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [منع الالتفاف](../../definitions/interpretation_and_compliance.md#no-bypass) · [O](../../definitions/interpretation_and_compliance.md#no-bypass) · [M](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [A](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [C](../../definitions/interpretation_and_compliance.md#no-bypass-c)
+- [إمكان الاعتراض](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [قابلية التدقيق](definitions/transparency_and_audit.md#قابلية-التدقيق) · [O](definitions/transparency_and_audit.md#قابلية-التدقيق) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -868,7 +868,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المعلومات المشتقة](../../core_05.045_band_integrative.md#derived-information) · [O](../../core_05.045_band_integrative.md#derived-information) · [M](../../core_05.045_band_integrative.md#derived-information-a) · [A](../../core_05.045_band_integrative.md#derived-information-a) · [C](../../core_05.045_band_integrative.md#derived-information-c)
+- [المعلومات المشتقة](../../definitions/privacy_and_information.md#derived-information) · [O](../../definitions/privacy_and_information.md#derived-information) · [M](../../definitions/privacy_and_information.md#derived-information-a) · [A](../../definitions/privacy_and_information.md#derived-information-a) · [C](../../definitions/privacy_and_information.md#derived-information-c)
 - [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [حدّ الحالة الداخلية المحمية](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -878,7 +878,7 @@ flowchart TB
 
 *بعبارة واضحة: ينص مبدأ منع التجاوز على أن تغيير التسمية لا يُسقط المتطلب، وينص مبدأ منع التجزئة على أن التقطيع لا يُسقطه كذلك. ويتناول هذا القسم الأمر نفسه بشأن الجمع. تُعامل المعلومات وفق ما تكشفه، لا وفق طريقة إنشائها: فالقطع التي تبدو غير ضارة لكنها تتراكم لتكشف أمرًا حساسًا تُعد حساسة، ولا تكون تسميتها «منزوعة الهوية» أو «مجمّعة» ضمانًا للسلامة ما دام بالإمكان تحديد هوية الكائنات الواعية أو إعادة بناء أمر محمي.*
 
-تُعامل المعلومات بمستوى الحماية الذي يقتضيه ما تكشفه، أيًا كانت طريقة اشتقاقها. وتخضع [المعلومات المشتقة](../../core_05.045_band_integrative.md#derived-information) للضوابط المنطبقة على ما تكشفه أو تتيحه، لا للضوابط الأدنى التي انطبقت على مدخلاتها.
+تُعامل المعلومات بمستوى الحماية الذي يقتضيه ما تكشفه، أيًا كانت طريقة اشتقاقها. وتخضع [المعلومات المشتقة](../../definitions/privacy_and_information.md#derived-information) للضوابط المنطبقة على ما تكشفه أو تتيحه، لا للضوابط الأدنى التي انطبقت على مدخلاتها.
 
 **متى ينطبق:** تشمل هذه القاعدة المعلومات المشتقة متى تحقق أي مما يلي:
 - **الأثر الوظيفي:** تكشف أو تعيد بناء أو تقرّب أو تعيد تحديد هوية أمر محمي، مثل المعلومات الشخصية الحساسة أو الحالات الداخلية المحمية أو الخصائص المحمية أو الوقائع الحساسة أمنيًا. والأثر الوظيفي هو الاختبار الأساسي.
@@ -902,9 +902,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [التناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [الضرورة](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [حوكمة متناسبة مع التصنيف](core_05_band_oversight.md#الحوكمة-المتدرجة-بحسب-التصنيف) · [O](core_05_band_oversight.md#الحوكمة-المتدرجة-بحسب-التصنيف) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [التناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [الضرورة](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [حوكمة متناسبة مع التصنيف](definitions/materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف) · [O](definitions/materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -949,25 +949,25 @@ flowchart TB
 - **التناسب** و**الضرورة** و**التقييم المنظومي**
 - متطلبات الأدلة وإمكانية التتبع في **الفصل الرابع**
 - سلامة التعريفات والتحايل وعدم الامتثال في **الفصل الثالث**
-- **[عملية حل التعارض الدستوري §13](#13-عملية-حل-التعارض-الدستوري)**، بما في ذلك معالجة التعارض الدستوري وفق متطلبات **[سجل التعارض الدستوري](../../core_05.045_band_integrative.md#constitutional-collision-record)** عندما تكون ذات صلة جوهرية
+- **[عملية حل التعارض الدستوري §13](#13-عملية-حل-التعارض-الدستوري)**، بما في ذلك معالجة التعارض الدستوري وفق متطلبات **[سجل التعارض الدستوري](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)** عندما تكون ذات صلة جوهرية
 <a id="153-ambiguity-resolution"></a>
 #### 15.3 حلّ الغموض
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الصرامة المجرّدة](../../core_05.045_band_integrative.md#abstract-strictness) · [O](../../core_05.045_band_integrative.md#abstract-strictness) · [M](../../core_05.045_band_integrative.md#abstract-strictness-a) · [A](../../core_05.045_band_integrative.md#abstract-strictness-a) · [C](../../core_05.045_band_integrative.md#abstract-strictness-c)
-- [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
+- [الصرامة المجرّدة](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [O](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [M](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [A](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [C](../../definitions/interpretation_and_compliance.md#abstract-strictness-c)
+- [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
 - [الرفاه](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [الضرر غير القابل للعكس](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [الحقيقة (قيد دستوري)](core_05_band_oversight.md#الصدق-قيد-دستوري) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [القدرة الفاعلة على الاختيار](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#الصدق-قيد-دستوري) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [القدرة الفاعلة على الاختيار](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
 <br>
 
-عندما يكتنف الغموض الفصل الأول، يجب على المفسرين اختيار القراءة التي تصون على أفضل وجه أمرين معًا: [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect) للدستور، وهدفه الدستوري المتمثل في مواءمة الأنظمة المشتركة مع رفاه الكائنات الواعية. ويجب ألا يحسموا الغموض باللجوء إلى [الصرامة المجرّدة](../../core_05.045_band_integrative.md#abstract-strictness). وحيث تكون حقوق **الفصل السادس** معنية، يجب على المفسرين **ألا** يحسموا الغموض بقراءات **تضيّق** نطاق تلك الحمايات، إلا حيث تسمح قواعد التفاعل في **الفصل الأول** والتعريفات المنطبقة بذلك **صراحةً**.
+عندما يكتنف الغموض الفصل الأول، يجب على المفسرين اختيار القراءة التي تصون على أفضل وجه أمرين معًا: [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) للدستور، وهدفه الدستوري المتمثل في مواءمة الأنظمة المشتركة مع رفاه الكائنات الواعية. ويجب ألا يحسموا الغموض باللجوء إلى [الصرامة المجرّدة](../../definitions/interpretation_and_compliance.md#abstract-strictness). وحيث تكون حقوق **الفصل السادس** معنية، يجب على المفسرين **ألا** يحسموا الغموض بقراءات **تضيّق** نطاق تلك الحمايات، إلا حيث تسمح قواعد التفاعل في **الفصل الأول** والتعريفات المنطبقة بذلك **صراحةً**.
 
 إذا ظل الغموض قائمًا بعد القراءة المتكاملة، فيجب أن يرجّح التفسير أيضًا ما يلي:
 - صون الاستقرار المنظومي
@@ -981,9 +981,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المتن](core_05_band_integrative.md#المتن) · [O](core_05_band_integrative.md#المتن) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
-- [تدرّج السلطات والهرمية الداخلية](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) · [O](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [المتن](definitions/corpus_and_authority.md#المتن) · [O](definitions/corpus_and_authority.md#المتن) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
+- [تدرّج السلطات والهرمية الداخلية](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) · [O](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 
 </details>
 
@@ -994,8 +994,8 @@ flowchart TB
 هذا القسم الفرعي هو **الإجراء المعياري الوحيد** لحسم التوتر التفسيري الناشئ عن **أسبقية النصوص وطبقات المصادر**.
 - ينطبق:
   - داخل المصدر الدستوري الملزم (الصك المتكامل `core_*`)؛ و
-  - على مستوى الإدراج، حيث تُختار النصوص المدرجة وفقًا لـ[أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect).
-- تُحدَّد مكانة طبقة المصدر بموجب [تدرّج السلطات والهرمية الداخلية](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) في الفصل الخامس.
+  - على مستوى الإدراج، حيث تُختار النصوص المدرجة وفقًا لـ[أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
+- تُحدَّد مكانة طبقة المصدر بموجب [تدرّج السلطات والهرمية الداخلية](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) في الفصل الخامس.
 - يوفّر [الفصل الثامن عشر](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) الحيازة وتثبيت الإصدار وتأطير الاعتماد. ولا يعيد بيان هذا الإجراء.
 - بالنسبة إلى **التصادمات الدستورية أثناء التشغيل** — لا أسبقية طبقات النصوص — يُطبَّق **[§13 عملية حلّ التصادم الدستوري](#13-عملية-حل-التعارض-الدستوري)**.
 
@@ -1009,38 +1009,38 @@ flowchart TB
 
 طبّق أولاً **[§15.2 الطبقة التعريفية والتخصصات المطلوبة](#152-الطبقة-التعريفية-والضوابط-المطلوبة)** و**[§15.3 حسم الغموض](#153-حل-الغموض)**:
 - تعمل **الفصول من الثاني إلى الخامس** بوصفها الطبقة التفسيرية والإثباتية.
-- تقتضي قاعدة **الغموض** الأثر **الوقائي** الأوفى باعتبار النص كلاً متكاملاً والاتساق مع رفاه الكائنات الواعية؛ وهي لا تجيز [التشدد التجريدي](../../core_05.045_band_integrative.md#abstract-strictness).
+- تقتضي قاعدة **الغموض** الأثر **الوقائي** الأوفى باعتبار النص كلاً متكاملاً والاتساق مع رفاه الكائنات الواعية؛ وهي لا تجيز [التشدد التجريدي](../../definitions/interpretation_and_compliance.md#abstract-strictness).
 - لا يجوز الانتقاص من حقوق **الفصل السادس** إلا حيث تسمح **صراحةً** قواعد التفاعل في **الفصل الأول** والتعريفات المنطبقة بذلك.
 
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 التسلسل الهرمي الداخلي كملاذ أخير
 
-ضمن المصدر الدستوري الملزم، تحكم **مبادئ الفصل الأول** التوجيه الدستوري رفيع المستوى. وتحكم **الالتزامات على مستوى المواد وأرضيات الحقوق** المتطلبات التشغيلية المحددة. أما البيان المرجعي لهذه القاعدة — بما يشمل حدّها الفاصل عن سلطة طبقة المصدر وتطبيقها على المتبنين بموجب **الفصل الخامس عشر** (*التسلسل الهرمي الداخلي للمتبنين*) — فيرد ضمن مجموعة [مكدس السلطة والتسلسل الهرمي الداخلي](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي) في الفصل الخامس.
+ضمن المصدر الدستوري الملزم، تحكم **مبادئ الفصل الأول** التوجيه الدستوري رفيع المستوى. وتحكم **الالتزامات على مستوى المواد وأرضيات الحقوق** المتطلبات التشغيلية المحددة. أما البيان المرجعي لهذه القاعدة — بما يشمل حدّها الفاصل عن سلطة طبقة المصدر وتطبيقها على المتبنين بموجب **الفصل الخامس عشر** (*التسلسل الهرمي الداخلي للمتبنين*) — فيرد ضمن مجموعة [مكدس السلطة والتسلسل الهرمي الداخلي](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي) في الفصل الخامس.
 
 إذا ظل تعارض حقيقي قائماً بعد القراءة المتكاملة بموجب **§15.4.1** (*القراءة المتكاملة*):
 - تكون للمبادئ الأسبقية على المواد؛
 - وتكون للمواد الأسبقية على التعريفات المقروءة باعتبارها شروحاً موضوعية مستقلة؛
 - وتظل التعريفات المرجعية حاكمة لمعاني المصطلحات المستخدمة في كل مستوى.
 
-هذا التسلسل الهرمي قاعدة تفسيرية للملاذ الأخير. ولا ينطبق إلا على تعارض حقيقي يبقى بعد القراءة المتكاملة بموجب **§15.4.1** (*القراءة المتكاملة*)، ولا يسمح لطبقة بأن تحل محل أخرى في التشغيل المعتاد. وتظل القيود الواردة في **[§15.3 حسم الغموض](#153-حل-الغموض)** و**§15.4.1** (*القراءة المتكاملة*) سارية. فهي تحظر [التشدد التجريدي](../../core_05.045_band_integrative.md#abstract-strictness)، كما تحظر الانتقاص من حقوق **الفصل السادس** خارج قواعد التفاعل المسموح بها صراحةً في **الفصل الأول**.
+هذا التسلسل الهرمي قاعدة تفسيرية للملاذ الأخير. ولا ينطبق إلا على تعارض حقيقي يبقى بعد القراءة المتكاملة بموجب **§15.4.1** (*القراءة المتكاملة*)، ولا يسمح لطبقة بأن تحل محل أخرى في التشغيل المعتاد. وتظل القيود الواردة في **[§15.3 حسم الغموض](#153-حل-الغموض)** و**§15.4.1** (*القراءة المتكاملة*) سارية. فهي تحظر [التشدد التجريدي](../../definitions/interpretation_and_compliance.md#abstract-strictness)، كما تحظر الانتقاص من حقوق **الفصل السادس** خارج قواعد التفاعل المسموح بها صراحةً في **الفصل الأول**.
 
 <a id="1543-incorporation-layer"></a>
 ##### 15.4.3 طبقة الإدماج
 
 بعد القراءة الدستورية بموجب **§15.4.1** (*القراءة المتكاملة*) و**§15.4.2** (*التسلسل الهرمي الداخلي كملاذ أخير*)، طبّق **الالتزامات المحددة** في نصوص التنفيذ المعتمدة — أي واجبات «كيفية التنفيذ» المسماة التي أدخلها الاعتماد فعلياً حيز النفاذ. ولا تطبقها إلا ضمن **نطاق اعتماد وإدماج صحيح** بموجب **[الفصل الثامن عشر](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge)** (من يحوز السجلات، وأي طبعة مثبتة، وكيفية صياغة الاعتماد).
 
-تختار القواعد أدناه بين النصوص المدمجة وفق [الأثر الوقائي الأوفى](../../core_05.045_band_integrative.md#fullest-protective-effect)، وهو المعيار نفسه الذي تستخدمه قاعدة **الغموض** في **[§15.3 حسم الغموض](#153-حل-الغموض)**. ولا تختار مطلقاً وفق [التشدد التجريدي](../../core_05.045_band_integrative.md#abstract-strictness).
+تختار القواعد أدناه بين النصوص المدمجة وفق [الأثر الوقائي الأوفى](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)، وهو المعيار نفسه الذي تستخدمه قاعدة **الغموض** في **[§15.3 حسم الغموض](#153-حل-الغموض)**. ولا تختار مطلقاً وفق [التشدد التجريدي](../../definitions/interpretation_and_compliance.md#abstract-strictness).
 
 - **الأثر الوقائي الأوفى بين النصوص المدمجة:** طبّق الالتزامات المدمجة على المستوى ذي الأثر الوقائي الأوفى، بما يتفق مع تلك القراءة الدستورية.
   - ذلك المستوى هو **النص** المدمج الذي يحافظ على أقوى متطلبات **الحماية والسلامة والمساءلة وإمكانية التتبع** للالتزام نفسه من حيث النطاق الجوهري.
-  - اختر من بين البدائل التي تظل منسجمة مع القراءة الدستورية الناتجة بموجب [مكدس السلطة والتسلسل الهرمي الداخلي](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي).
-  - وهذا **ليس** [التشدد التجريدي](../../core_05.045_band_integrative.md#abstract-strictness).
+  - اختر من بين البدائل التي تظل منسجمة مع القراءة الدستورية الناتجة بموجب [مكدس السلطة والتسلسل الهرمي الداخلي](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي).
+  - وهذا **ليس** [التشدد التجريدي](../../definitions/interpretation_and_compliance.md#abstract-strictness).
 - **خط أساس معتمد بوضوح:** عندما تكون **معرّفات الطبعات أو سجلات الحيازة** للمواد المدمجة مفقودة أو متناقضة أو غير موثوقة جوهرياً:
-  - يسري **خط الأساس المعتمد بوضوح** ذو [الأثر الوقائي الأوفى](../../core_05.045_band_integrative.md#fullest-protective-effect) إلى أن تُستعاد الصحة بموجب **الفصلين الثاني عشر والثالث عشر**؛
+  - يسري **خط الأساس المعتمد بوضوح** ذو [الأثر الوقائي الأوفى](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) إلى أن تُستعاد الصحة بموجب **الفصلين الثاني عشر والثالث عشر**؛
   - ويعني **خط الأساس المعتمد بوضوح** الطبعة أو **خط الأساس** المدمج القابل للتتبع إلى الاعتماد الذي **تدعمه بوضوح** سلسلة الاعتماد حين تكون السجلات غير موثوقة (انضباط الحيازة ومكافحة **الانحراف** بموجب الفصل السابع عشر)؛
-  - وهذا ليس حسمًا للغموض الدستوري الموضوعي عن طريق [التشدد التجريدي](../../core_05.045_band_integrative.md#abstract-strictness).
-- **الأثر الوقائي الأوفى عبر الملفات:** عندما تحدد ملفّان تنفيذيان معتمدان أو أكثر معايير مختلفة للمخاطر نفسها ذات النطاق المحدد على نحو ذي معنى، تسود القاعدة المعتمدة بوضوح ذات [الأثر الوقائي الأوفى](../../core_05.045_band_integrative.md#fullest-protective-effect)، بما يتفق مع القاعدتين أعلاه.
-  - تظل صفة طبقة المصدر محكومة بـ[مكدس السلطة والتسلسل الهرمي الداخلي](core_05_band_integrative.md#رصة-السلطة-والتسلسل-الداخلي).
+  - وهذا ليس حسمًا للغموض الدستوري الموضوعي عن طريق [التشدد التجريدي](../../definitions/interpretation_and_compliance.md#abstract-strictness).
+- **الأثر الوقائي الأوفى عبر الملفات:** عندما تحدد ملفّان تنفيذيان معتمدان أو أكثر معايير مختلفة للمخاطر نفسها ذات النطاق المحدد على نحو ذي معنى، تسود القاعدة المعتمدة بوضوح ذات [الأثر الوقائي الأوفى](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)، بما يتفق مع القاعدتين أعلاه.
+  - تظل صفة طبقة المصدر محكومة بـ[مكدس السلطة والتسلسل الهرمي الداخلي](definitions/corpus_and_authority.md#رصة-السلطة-والتسلسل-الداخلي).
   - وتظل الحيازة والطبعات وصياغة الاعتماد محكومة بـ**[الفصل الثامن عشر](../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge)**.
   - وتسري القاعدة نفسها حين يبدو أن ملفاً تعريفياً مستشهداً به ووسماً تنفيذياً مستشهداً به يتعارضان بشأن تلك المخاطر.
 

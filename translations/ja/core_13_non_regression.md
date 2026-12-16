@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：[第十三章](#chapter-thirteen-non-regression-and-substantive-amendment-validity) 冒頭の床の一覧（第一章から第四章、第十章、第十一章）；統合定義 — [安全（制約）](../../core_05_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](core_05_band_oversight.md#truth-constitutional-constraint)、[認識的誠実性](core_05_band_oversight.md#epistemic-integrity)（[真理と認識的誠実性](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster)のもとでの典範の O/M/A/C）、[尊厳と平等な道徳的地位](../../core_05_band_participation.md#dignity-and-equal-moral-standing)、[意味ある行為主体性](../../core_05_band_participation.md#meaningful-agency)、および操作性の本文に名指された関連の床（[第五章の定義](core_05__definitions_home.md#chapter-five-foundational-definitions)）。
+- 上流：[第十三章](#chapter-thirteen-non-regression-and-substantive-amendment-validity) 冒頭の床の一覧（第一章から第四章、第十章、第十一章）；統合定義 — [安全（制約）](../../core_05_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](definitions/truth_and_publication.md#truth-constitutional-constraint)、[認識的誠実性](definitions/truth_and_publication.md#epistemic-integrity)（[真理と認識的誠実性](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster)のもとでの典範の O/M/A/C）、[尊厳と平等な道徳的地位](../../core_05_band_participation.md#dignity-and-equal-moral-standing)、[意味ある行為主体性](../../core_05_band_participation.md#meaningful-agency)、および操作性の本文に名指された関連の床（[第五章の定義](core_05__definitions_home.md#chapter-five-foundational-definitions)）。
 - 下流：[§2](#2-test-1-substantive-non-regression-validity) 試験 1 の目録；[§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) 回避防止と付託の引き金。
 - あわせて読む：[第六章](core_06_rights_part_a.md#chapter-six-foundational-rights) 権利の床の細目；[第二章から第四章](core_02_definition_structure.md) 検証、軌跡の門、および間接的狭窄の潜在ベクトルとしての観測可能性。
 
@@ -158,7 +158,7 @@
 
 - 上流：[§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) 付託のみの規律；[第八章](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) および [第十章](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) 典範の所管者。
 - 下流：[第十五章 §12](../../core_17_amendment_ratification.md#12-layer-scope) 鏡された手続層の規律；審査実行の仕組みについての実施本文。
-- あわせて読む：[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation) および [前文 — 積極的所管登録](core_00_preamble.md#4-principles-definitions-and-rights)；[archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) 変更経路と編入について；[第十五章](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) 箱分類の分類体系を複製しない有効性試験について。
+- あわせて読む：[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation) および [前文 — 積極的所管登録](core_00_preamble.md#4-principles-definitions-and-rights)；[archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) 変更経路と編入について；[第十五章](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) 箱分類の分類体系を複製しない有効性試験について。
 
 </details>
 
@@ -169,14 +169,14 @@
 本章は、即時の有効性保護の制御を課してよい。それらの制御は次を含む：
 - 強化された審査；
 - 実質的に必要なところでの暫定停止；
-- [証拠保全](core_05_band_oversight.md#evidence-preservation)；および
+- [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)；および
 - 是正の公表。
 
-[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation)のもとで、本章は、他の憲法上の所管層が所管する義務を吸収し、再述し、または移してはならない — 最終の不正行為分類、制裁の分類体系、軌跡測定、裁定の作業流れ、または第八・十・十一・十五章がそれぞれ所管する手続上の改正有効性を含む。本章または**第十五章**における箱風味または分類風味の言語は、典範の所管者への経路づけのための**引き金または付託の発見法**としてのみ働き、最終の不正行為分類については**非典範**である。
+[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation)のもとで、本章は、他の憲法上の所管層が所管する義務を吸収し、再述し、または移してはならない — 最終の不正行為分類、制裁の分類体系、軌跡測定、裁定の作業流れ、または第八・十・十一・十五章がそれぞれ所管する手続上の改正有効性を含む。本章または**第十五章**における箱風味または分類風味の言語は、典範の所管者への経路づけのための**引き金または付託の発見法**としてのみ働き、最終の不正行為分類については**非典範**である。
 
 他の所管層から裁定の作業流れ、制裁の仕組み、または分類の実質を**第十三章**または**第十五章**へ持ち込む層横断の不整合 — 直接の本文として、操作性の効果に上げられた読者向け案内の散文として、または審査の引き金の言語からの推論として — は、本節のもとで**不遵守**である。
 
-違法風味、制裁風味、または分類風味の言語に触れる将来の追加は、[前文 — 積極的所管登録](core_00_preamble.md#4-principles-definitions-and-rights)における典範の所管本拠への明示的な再配置禁止の指針を含めなければならず、[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation)とあわせて読む。
+違法風味、制裁風味、または分類風味の言語に触れる将来の追加は、[前文 — 積極的所管登録](core_00_preamble.md#4-principles-definitions-and-rights)における典範の所管本拠への明示的な再配置禁止の指針を含めなければならず、[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation)とあわせて読む。
 
 <details>
 <summary><strong><span style="color: #2563eb;">読者案内（非操作性）：第十三章の層の経路づけ索引</span></strong></summary>

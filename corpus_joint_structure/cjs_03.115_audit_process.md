@@ -7,7 +7,7 @@
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 >
-> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../subcore_03.085_band_oversight.md#auditability). Three-layer picture: [Article XVIII](../core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
+> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../definitions/transparency_and_audit.md#defo11-auditability). Three-layer picture: [Article XVIII](../core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
 
 </details>
 
@@ -32,21 +32,21 @@
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
     - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
-- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
+- [Proportionality](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](../definitions/harm_and_proportionality.md#proportionality-a) · [A](../definitions/harm_and_proportionality.md#proportionality-a) · [C](../definitions/harm_and_proportionality.md#proportionality-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
+- [System](../definitions/systems_institutions_charters.md#defc-s98-system) · [O](../definitions/systems_institutions_charters.md#defc-s98-system) · [M](../definitions/systems_institutions_charters.md#system-definition-a) · [A](../definitions/systems_institutions_charters.md#system-definition-a) · [C](../definitions/systems_institutions_charters.md#system-definition-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -68,7 +68,7 @@ This file is the joint-structure implementation home for **CJS-3.115 §3** (*Aud
 
 Use this file whenever someone needs to understand or run auditing across **CS**, **CI**, and **CF** — or whenever records, access pathways, or verification design depend on standalone or combined system, institution, forum, dependency, or implementation-layer behavior.
 
-**Oversight frame:** Under the Constitutional Tetrad **oversight** leg, oversight requires auditing. [System Alignment Certification](../subcore_03.075_band_continuity_2.md#system-alignment-certification) (Chapter Eight) is one especially large, high-stakes audit process among others. This file is the cross-implementation process home; it does not relocate **Article XVIII** (*Audit, Transparency, and Independent Verification*) floors into Chapter Eight or into any single CS / CI / CF file.
+**Oversight frame:** Under the Constitutional Tetrad **oversight** leg, oversight requires auditing. [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) (Chapter Eight) is one especially large, high-stakes audit process among others. This file is the cross-implementation process home; it does not relocate **Article XVIII** (*Audit, Transparency, and Independent Verification*) floors into Chapter Eight or into any single CS / CI / CF file.
 
 ## CJS-3.115 §3 Audit Process Home (oDef.3)
 
@@ -89,7 +89,7 @@ Auditing **is not**:
 
 - **Not a formality or a certification:**
   - a rubber stamp, marketing packet, or forever pass
-  - the same thing as [System Alignment Certification](../subcore_03.075_band_continuity_2.md#system-alignment-certification) alone — SAC is one large sibling mode
+  - the same thing as [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) alone — SAC is one large sibling mode
 - **Not a monopoly or a substitute:**
   - a single auditor, operator, or gatekeeper monopolizing review (**Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*))
   - a substitute for challenge and remedy under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*)
@@ -121,7 +121,7 @@ A working audit process follows this chain:
 
 1. **Preserve evidence:** Keep records sufficient to reconstruct material behavior, decisions, effects, and claims (see the [CJS-3.110 §3 Auditability and reconstructability terms (annex)](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex); **Article XVIII-A** (*Auditability and Observable Evidence*)).
 2. **Choose the access path:** Use the access level that fits the data and the question:
-   - **public baseline** where [Public Oversight Baseline Disclosure](../subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure) or other public duties apply (**Type O** under **Subcore 4-A** (*Data Types*))
+   - **public baseline** where [Public Oversight Baseline Disclosure](../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or other public duties apply (**Type O** under **Subcore 4-A** (*Data Types*))
    - **qualified / structured audit access** to non-public source (**Type G** or other non-public typing) when raw public release is inappropriate
    - **forensic depth** when harm, dispute, or credible risk requires full reconstruction
    - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**; typing lives in **Subcore 4-A** (*Data Types*).

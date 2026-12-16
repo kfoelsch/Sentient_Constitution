@@ -127,9 +127,9 @@ A medição do Capítulo Doze **não** autoriza, por si só, o uso da força, a 
   - [Capítulo Doze §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*encaminhamento por fontes constitucionais*);
   - [Capítulo Doze §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*escala LEQU proporcional unificada para os dois eixos*);
   - [Capítulo Treze](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Pergunta 3*).
-- [Materialidade](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](../../core_05.050_band_oversight.md#materiality-determination-a) · [A](../../core_05.050_band_oversight.md#materiality-determination-a) · [C](../../core_05.050_band_oversight.md#materiality-determination-c)
+- [Materialidade](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](../../definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](../../definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Dano](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Proporcionalidade](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Proporcionalidade](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -254,7 +254,7 @@ Não ter um registro de posição é o estado normal de um senciente, instituiç
   - comércio comum; ou
   - participação como parte afetada.
   Os limites de competência publicados para vias restritas específicas e sensíveis à confiança são a exceção e, conforme [Capítulo Treze §7.2 Limites de competência e autorizações](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances), precisam explicar por que a via restrita é sensível à confiança.
-- Quando um registro de posição sobre um sujeito é aberto, o sujeito precisa ser informado, conforme exige a **seção 4**. A notificação só pode ser adiada se uma necessidade documentada de [Preservação de provas](../../core_05.050_band_oversight.md#evidence-preservation) ou de segurança justificar o adiamento, e somente por um período limitado e definido. A notificação é o que torna contestável um registro de posição: um sujeito que não sabe que o registro existe não pode contestá-lo nem corrigi-lo.
+- Quando um registro de posição sobre um sujeito é aberto, o sujeito precisa ser informado, conforme exige a **seção 4**. A notificação só pode ser adiada se uma necessidade documentada de [Preservação de provas](../../definitions/transparency_and_audit.md#evidence-preservation) ou de segurança justificar o adiamento, e somente por um período limitado e definido. A notificação é o que torna contestável um registro de posição: um sujeito que não sabe que o registro existe não pode contestá-lo nem corrigi-lo.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -672,7 +672,7 @@ Essas ferramentas devem manter os campos exigidos em **§4.1** visíveis separad
   - [§4.4](#44-versioning) (*controle de versões*);
   - [§2.7](#27-forum-boundary) (*fóruns podem abrir, atualizar, corrigir ou anular*);
   - [Capítulos Dois a Quatro](core_02_definition_structure.md) (*registro, verificação e rastreabilidade*);
-  - [Preservação de evidências](../../core_05.050_band_oversight.md#evidence-preservation) (*cadeia de custódia das evidências*).
+  - [Preservação de evidências](../../definitions/transparency_and_audit.md#evidence-preservation) (*cadeia de custódia das evidências*).
 - Pilar(es) da Tétrade: **prestação de contas** (um ator nomeado responde por cada inscrição); **supervisão** (nenhuma parte verifica a própria alegação). Fins principais: **Florescimento** e **Continuidade**.
 - Leia também:
   - [Capítulo Cinco *Carta do Sistema*](../../core_05.040_band_continuity.md#system-charter) (5.040) e
@@ -734,7 +734,7 @@ Toda abertura, correção, expiração ou substituição de um registro de posi�
 
 Todo registro de posição tem um [**custodiante do registro**](../../core_05.035_band_accountability.md#record-custodian) nomeado que guarda o registro, controla as versões conforme a **seção 4.4**, publica a via de contestação conforme a **seção 4.1** e responde pela continuidade do registro. Esse é um assento separado da autoridade de abertura do registro ([§5.1 Separação de funções](#51-separation-of-duties)).
 
-- **A custódia não pode cessar:** Quando um custodiante for dissolvido, estiver em conflito ou for substituído, a custódia é transferida com toda a trilha de auditoria, conforme [Preservação de evidências](../../core_05.050_band_oversight.md#evidence-preservation), ao sucessor nomeado pela Carta do Sistema, Carta Institucional ou designação de contingência; se ninguém tiver sido nomeado, transfere-se ao Custodiante de Registro de Contingência (**CF-15.415 §9** (*Custodiante de Registro de Contingência*)).
+- **A custódia não pode cessar:** Quando um custodiante for dissolvido, estiver em conflito ou for substituído, a custódia é transferida com toda a trilha de auditoria, conforme [Preservação de evidências](../../definitions/transparency_and_audit.md#evidence-preservation), ao sucessor nomeado pela Carta do Sistema, Carta Institucional ou designação de contingência; se ninguém tiver sido nomeado, transfere-se ao Custodiante de Registro de Contingência (**CF-15.415 §9** (*Custodiante de Registro de Contingência*)).
 - **Se o Custodiante de Registro de Contingência não puder atuar:** O fórum supervisor nos termos da **seção 2.7** guarda o registro de posição ou designa um custodiante que satisfaça os critérios do campo 10 de **CI-8.205 §6** (*Conteúdo, revisão e modelo de formação das Cartas do Sistema e Institucionais*). O sujeito, um requerente ou uma parte contestante pode levar imediatamente um registro de posição a esse fórum; um fórum que guarda um registro de posição ou designa seu custodiante não ouve a contestação desse registro.
 - **Um registro de posição ou todo o acervo:** Quando apenas um registro de posição estiver em conflito, somente esse registro é transferido (veja *Custodiante em conflito para um único registro de posição* abaixo); quando o próprio custodiante deixar de existir ou não puder continuar, todos os registros que guardava são transferidos com seu histórico.
 
@@ -779,7 +779,7 @@ Os conflitos de interesse variam conforme o sujeito, assim como as regras de cus
 
 - **Custodiante excluído:** O custodiante excluído:
   - **Registra:** o pedido e o conflito no registro de posição, conforme *Inscrição atribuída* abaixo.
-  - **Preserva:** sem alterações, o registro de posição e suas evidências, nos termos de [Preservação de evidências](../../core_05.050_band_oversight.md#evidence-preservation).
+  - **Preserva:** sem alterações, o registro de posição e suas evidências, nos termos de [Preservação de evidências](../../definitions/transparency_and_audit.md#evidence-preservation).
   - **Mantém aberta:** a via de contestação publicada.
   - **Não inscreve:** nenhuma nova versão do registro enquanto durar o conflito.
 - **Destino da custódia:** A custódia desse registro de posição é transferida, com toda a trilha de auditoria, para:
@@ -945,12 +945,12 @@ Nada disso exige que exista um registro de posição. Aplica-se a **seção 2.2*
   - [§2.2](#22-silence-is-the-default) (*gatilho verificado; notificação ao sujeito*);
   - [§4.1](#41-minimum-record-contents) (*conteúdo mínimo; situação da revisão*);
   - [§4.4](#44-versioning) (*controle de versões*);
-  - [Preservação de evidências](../../core_05.050_band_oversight.md#evidence-preservation) (*cadeia de custódia das evidências*).
+  - [Preservação de evidências](../../definitions/transparency_and_audit.md#evidence-preservation) (*cadeia de custódia das evidências*).
 - Pilar(es) da Tétrade: **prestação de contas** (um ator nomeado responde por cada inscrição); **supervisão** (nenhuma parte verifica a própria alegação). Fins principais: **Florescimento** e **Continuidade**.
 - Leia também:
   - [Capítulo Quatro §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*padrão de evidências aplicado pelo assento de verificação às declarações do consignador e das partes*);
-  - [Boa-fé](../../core_05.035_band_accountability.md#good-faith) (*presunção de franqueza, não de exatidão*);
-  - [Impugnabilidade](../../core_05.035_band_accountability.md#contestability) e
+  - [Boa-fé](../../definitions/truth_and_publication.md#good-faith) (*presunção de franqueza, não de exatidão*);
+  - [Impugnabilidade](../../definitions/accountability_and_redress.md#contestability) e
   - [Artigo XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*a contestação apresentada no registro de posição é registrada e encaminhada antes de qualquer protocolo*);
   - [Capítulo Quinze §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*contestações de registros de posição quando chegam a um fórum*);
   - [Capítulo Quinze §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*prazos por nível que a custódia não pode estender*) e
@@ -973,7 +973,7 @@ As declarações posteriores de um consignador anterior são avaliadas nos segui
 - **Apoio, refutação e concordância:** O apoio de um consignador anterior não verifica por si só uma contribuição; sua refutação não a desmente por si só; sua concordância com o sujeito ou com uma parte contestante não resolve nada por si só.
 - **Disponibilidade:** A disponibilidade ou indisponibilidade de um consignador anterior não congela nem conclui o registro de posição. Se não for possível contatá-lo, o registro informa isso e prossegue com os materiais verificados restantes.
 - **Quem decide o peso:** A avaliação do peso de uma declaração do consignador é uma questão dos Capítulos Dois a Quatro para o assento de verificação, não uma questão de custódia.
-- **Boa-fé e exatidão:** Na ausência de indicação contrária, a autoridade verificadora recebe a declaração do consignador como apresentada de [boa-fé](../../core_05.035_band_accountability.md#good-faith), mas a boa-fé diz respeito à franqueza, não à exatidão; a exatidão é estabelecida por corroboração conforme o [Padrão de Evidências de Conformidade do Capítulo Quatro §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Boa-fé e exatidão:** Na ausência de indicação contrária, a autoridade verificadora recebe a declaração do consignador como apresentada de [boa-fé](../../definitions/truth_and_publication.md#good-faith), mas a boa-fé diz respeito à franqueza, não à exatidão; a exatidão é estabelecida por corroboração conforme o [Padrão de Evidências de Conformidade do Capítulo Quatro §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Declarações corroboradas:** Uma declaração que concorde com logs contemporâneos, versões anteriores, auditorias ou validação independente tem o peso desses materiais.
 - **Declarações isoladas:** Uma declaração isolada é um testemunho e não satisfaz por si só o ônus. Para esse fim, uma declaração de requerente, sujeito, parte contestante ou órgão na linha de controle dessa pessoa é autodeclaração.
 - **Declarações que explicam uma omissão:** Quando a declaração explica *por que* o registro de posição foi mantido como estava — por exemplo, quando um consignador anterior diz que um item foi omitido por não ter sido verificado — ela constitui evidência da situação do registro naquele momento e do que não estava verificado então. Não determina se o fato omitido foi verificado desde então; o assento de verificação responde a essa questão com base nos materiais atuais.
@@ -1000,8 +1000,8 @@ Toda alteração em um registro de posição deixa um histórico nos seguintes t
 
 A contestação é tratada nos seguintes termos a partir do momento em que chega:
 
-- **Situação, não suspensão:** [*Sob contestação*](../../core_05.035_band_accountability.md#under-challenge) é uma situação, não uma suspensão: o registro permanece inspecionável, suas versões anteriores permanecem disponíveis, e o uso da versão contestada para um efeito do Capítulo Treze só é suspenso quando o assento de contestação ou um fórum assim determinar.
-- **Registrar, definir a situação, notificar e encaminhar:** A [impugnabilidade](../../core_05.035_band_accountability.md#contestability) não começa em um fórum. Quando uma parte afetada contesta um registro de posição, uma versão ou um efeito alegado com base nele — perante o custodiante, a autoridade de abertura do registro ou qualquer órgão da instituição —, o custodiante, no momento em que recebe a contestação:
+- **Situação, não suspensão:** [*Sob contestação*](../../definitions/accountability_and_redress.md#under-challenge) é uma situação, não uma suspensão: o registro permanece inspecionável, suas versões anteriores permanecem disponíveis, e o uso da versão contestada para um efeito do Capítulo Treze só é suspenso quando o assento de contestação ou um fórum assim determinar.
+- **Registrar, definir a situação, notificar e encaminhar:** A [impugnabilidade](../../definitions/accountability_and_redress.md#contestability) não começa em um fórum. Quando uma parte afetada contesta um registro de posição, uma versão ou um efeito alegado com base nele — perante o custodiante, a autoridade de abertura do registro ou qualquer órgão da instituição —, o custodiante, no momento em que recebe a contestação:
   - **Registra:** inscreve a contestação no registro de posição conforme *Inscrição atribuída* acima;
   - **Define a situação:** define o estado da revisão conforme a **seção 4.1** como *sob contestação*;
   - **Notifica:** notifica o sujeito e qualquer requerente; e

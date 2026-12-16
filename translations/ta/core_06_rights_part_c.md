@@ -158,9 +158,9 @@ flowchart TB
 - [நம்பிக்கை](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [நம்பகத்தன்மை](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [நல்லெண்ணம்](../../core_05.035_band_accountability.md#good-faith) · [O](../../core_05.035_band_accountability.md#good-faith) · [M](../../core_05.035_band_accountability.md#good-faith-a) · [A](../../core_05.035_band_accountability.md#good-faith-a) · [C](../../core_05.035_band_accountability.md#good-faith-c)
-- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [நல்லெண்ணம்](../../definitions/truth_and_publication.md#good-faith) · [O](../../definitions/truth_and_publication.md#good-faith) · [M](../../definitions/truth_and_publication.md#good-faith-a) · [A](../../definitions/truth_and_publication.md#good-faith-a) · [C](../../definitions/truth_and_publication.md#good-faith-c)
+- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -206,9 +206,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [நிவாரணமும் சீரமைப்பும்](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [தீர்வு அமைப்பு](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [O](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [M](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [A](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [காலத்திற்கேற்ற தீர்வு](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [நிவாரணமும் சீரமைப்பும்](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [தீர்வு அமைப்பு](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [O](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [M](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [A](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [C](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [காலத்திற்கேற்ற தீர்வு](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -224,7 +224,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - விகிதாசாரப் பரிகாரம்.
 
 பொருள்சார் தாக்கங்களுக்கான நிவாரணமும் பரிகாரமும் **அத்தியாயம் ஐந்து**-இன் சுயாதீன வரையறைகள் (*நிவாரணமும் சீரமைப்பும்*) மூலம் நிர்வகிக்கப்படுகின்றன.
-- **தீர்வு அமைப்பின் நீடித்த தன்மை:** நிவாரணத்திற்கு உண்மையான [தீர்வு அமைப்பு](../../core_05.035_band_accountability.md#remedy-system-constitutional) தேவை — காகிதத்தில் உள்ள தீர்வுப் பாதை அல்ல; நீடித்த நிறுவனத் திறன் — மேலும் [அத்தியாயம் ஒன்று §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*திருத்தமும் தீர்வும்*) கோருவதன்படி திருத்தச் செலவுகளைப் பொறுப்பானவர்கள் ஏற்க வேண்டும்.
+- **தீர்வு அமைப்பின் நீடித்த தன்மை:** நிவாரணத்திற்கு உண்மையான [தீர்வு அமைப்பு](../../definitions/accountability_and_redress.md#remedy-system-constitutional) தேவை — காகிதத்தில் உள்ள தீர்வுப் பாதை அல்ல; நீடித்த நிறுவனத் திறன் — மேலும் [அத்தியாயம் ஒன்று §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*திருத்தமும் தீர்வும்*) கோருவதன்படி திருத்தச் செலவுகளைப் பொறுப்பானவர்கள் ஏற்க வேண்டும்.
 - **காலத்திற்கேற்ற நிவாரணம்:** நடைமுறை அணுகலில் அடங்குபவை:
   - காலவரையறையுள்ள விண்ணப்பப் பெறுதல்;
   - பெற்றதற்கான ஒப்புதல்; மற்றும்
@@ -246,7 +246,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 - [நம்பிக்கை](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [நம்பகத்தன்மை](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -278,9 +278,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [ஊக்கச் சீரமைப்பு](core_05_band_integrative.md#ஊககவபப-இணககம) · [O](core_05_band_integrative.md#ஊககவபப-இணககம) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [ஊக்கச் சீரமைப்பு](definitions/markets_incentives_innovation.md#ஊககவபப-இணககம) · [O](definitions/markets_incentives_innovation.md#ஊககவபப-இணககம) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [நம்பகத்தன்மை](../../core_05.040_band_continuity.md#trustworthiness) · [O](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [A](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [பொருளுள்ள செயற்பாட்டுத் திறன்](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [பொருளுள்ள செயற்பாட்டுத் திறன்](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -327,10 +327,10 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -381,8 +381,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 - [சுய-குணமடைதல்](../../core_05.040_band_continuity.md#self-healing) · [O](../../core_05.040_band_continuity.md#self-healing) · [M](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [A](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [C](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [தொடர் தோல்வி](../../core_05.040_band_continuity.md#cascading-failure) · [O](../../core_05.040_band_continuity.md#cascading-failure) · [M](../../core_05.040_band_continuity.md#cascading-failure-a) · [A](../../core_05.040_band_continuity.md#cascading-failure-a) · [C](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [தவிர்க்கக்கூடிய சுமை](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -396,19 +396,19 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 - **இதற்கு என்ன தேவை:** இந்தக் கட்டுரைக்குள் வரும் ஒவ்வொரு அமைப்பும் தோல்விகளிலிருந்து மீளத் திறனுடையதாக இருக்க வேண்டும். அமைப்பின் தாக்கம் பெரிதாகவும், பிறர் அதனை அதிகம் சார்ந்தும், இடர் உயர்ந்தும் இருக்கும் அளவுக்கு அதன் மீட்புத் திறன் வலுவாக வேண்டும். இது **அத்தியாயம் ஒன்று**-இல் உள்ள [**10 மீள்திறன் மற்றும் சுய-குணமடைதல் வடிவமைப்பு**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) மற்றும் **அத்தியாயம் ஐந்து**-இல் உள்ள [**சுய-குணமடைதல்**](../../core_05.040_band_continuity.md#self-healing) ஆகியவற்றைப் பின்பற்றுகிறது.
   - மீட்பை எவ்வாறு உருவாக்க வேண்டும் என்ற விரிவான தொழில்நுட்ப விதிகள் செயலாக்க உரையில் உள்ளன: [**CS-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*வடிவமைப்பு, சோதனை, சரிபார்ப்பு, பயன்பாட்டில் அமர்த்தல்*), [**CS-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*தகவமைவு நிலைத்தன்மை மற்றும் சூழலமைப்பு மீள்திறன்*), [**CS-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*பரவலாக்கப்பட்ட தொடர்ச்சி மற்றும் பகிர்வு மீள்திறன்*).
   - அந்த செயலாக்க உரை விவரங்களைச் சேர்க்கலாம்; இந்தக் கட்டுரையைப் பலவீனப்படுத்த முடியாது.
-- **சிக்கல்களைச் சரியான நேரத்தில் கவனியுங்கள்:** **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*)-இல் உள்ள பதிவேட்டு தரநிலையைப் பூர்த்தி செய்யத் தேவையான விரைவிலும் தெளிவிலும், கோளாறுகள், வேகக் குறைவு, பகுதி முறிவுகள், அரசியலமைப்பு வரம்பு மீறல்கள் ஆகியவற்றை அமைப்பு கண்டறிய வேண்டும் ([தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம)). இது வழக்கமான இயக்கத்திற்கு மட்டுமல்ல, மீட்பு செயல்முறைக்கும் பொருந்தும்.
+- **சிக்கல்களைச் சரியான நேரத்தில் கவனியுங்கள்:** **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*)-இல் உள்ள பதிவேட்டு தரநிலையைப் பூர்த்தி செய்யத் தேவையான விரைவிலும் தெளிவிலும், கோளாறுகள், வேகக் குறைவு, பகுதி முறிவுகள், அரசியலமைப்பு வரம்பு மீறல்கள் ஆகியவற்றை அமைப்பு கண்டறிய வேண்டும் ([தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம)). இது வழக்கமான இயக்கத்திற்கு மட்டுமல்ல, மீட்பு செயல்முறைக்கும் பொருந்தும்.
 - **தீங்கைக் கட்டுப்படுத்துங்கள்:** தோல்வி எவ்வளவு தூரம் பரவுகிறது என்பதை மீட்பு வரையறுக்க வேண்டும். மீட்கும்போது அமைப்பு:
   - தோல்வியை பிற பகுதிகளுக்கோ பிற அமைப்புகளுக்கோ பரப்பக் கூடாது (பார்க்க [தொடர் தோல்வி](../../core_05.040_band_continuity.md#cascading-failure));
   - sentients, இயக்குநர்கள் அல்லது பிற அமைப்புகளுக்குச் சொந்தமான சேமிக்கப்பட்ட தரவு, சான்றுகள், கடமைகள் அல்லது அமைப்புகளை, பழுதடைந்து சரிசெய்யப்படுவதாக அறிவித்த பகுதியின் **வெளியே** மாற்றக் கூடாது;
-    - ஒரே விதிவிலக்கு, **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*) கீழ் பதிவுசெய்யப்பட்டு, அதைச் செய்தவரைத் தடமறியக்கூடிய மாற்றமாகும் ([தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம)); மேலும் பிறருக்கு பொருள்சார் தாக்கம் ஏற்பட்டால் **அத்தியாயம் ஆறு** உடன் ஒத்திசைந்து, விகிதாசார அறிவிப்பு, அனுமதி அல்லது அவர்கள் சவால் செய்யக்கூடிய ஒப்படைப்பு இருக்க வேண்டும்;
+    - ஒரே விதிவிலக்கு, **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*) கீழ் பதிவுசெய்யப்பட்டு, அதைச் செய்தவரைத் தடமறியக்கூடிய மாற்றமாகும் ([தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம)); மேலும் பிறருக்கு பொருள்சார் தாக்கம் ஏற்பட்டால் **அத்தியாயம் ஆறு** உடன் ஒத்திசைந்து, விகிதாசார அறிவிப்பு, அனுமதி அல்லது அவர்கள் சவால் செய்யக்கூடிய ஒப்படைப்பு இருக்க வேண்டும்;
   - தோல்விக்கு முன் கொண்டிருந்த அளவைவிடத் தன் அதிகாரத்தை — அனுமதிகள், அணுகல், மேற்கொள்ளக்கூடிய செயல்களின் வரம்பு — விரிவாக்கக் கூடாது.
 - **உறுதியில்லாதபோது பாதுகாப்பாகத் தோல்வியுறுங்கள்:** தானியக்கப் பழுது நீக்கம் செயல்படுமா என்பது தெளிவாக இல்லாவிட்டால், ஊகத்தை மட்டுமே சார்ந்த பழுது நீக்க முயல்வதற்குப் பதிலாக அமைப்பு பாதுகாப்பாக நிறுத்த வேண்டும், சிக்கலைத் தனிமைப்படுத்த வேண்டும் (தனிமைப்படுத்தல்) அல்லது கட்டுப்பாட்டை ஒழுங்காக ஒப்படைக்க வேண்டும். மற்றபடி விருப்பங்கள் சமமாக இருந்தால், **கட்டுரை XXIII-B** (*தணிக்கை செய்யத்தன்மை, சவால், மீள்திருப்பத்தன்மை முன்னுரிமை*)-இல் உள்ள [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) விருப்பப்படி எளிதில் திரும்பப் பெறக்கூடியதைத் தேர்ந்தெடுக்க வேண்டும்.
 - **மறைத்தல் இல்லை:** **கட்டுரை XXIII** (*மூலக் காரணப் பகுப்பாய்வு மற்றும் தகவமைவுப் பதில்*) கீழ் தோல்வி ஏன் ஏற்பட்டது என்பதைக் கண்டறியத் தேவையான சான்றை தானியக்க மீட்பு மறைக்கவோ அழிக்கவோ தாமதப்படுத்தவோ கூடாது.
-  - ஒவ்வொரு மீட்பு நடவடிக்கை, ஒவ்வொரு மீட்பு முயற்சி, தடுக்கப்பட்ட அல்லது நிறுத்தப்பட்ட முயற்சி ஆகியவை **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*) கீழ் பதிவுசெய்யப்பட வேண்டும்; ஒவ்வொன்றையும் சவால் செய்யலாம் (பார்க்க [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability)).
+  - ஒவ்வொரு மீட்பு நடவடிக்கை, ஒவ்வொரு மீட்பு முயற்சி, தடுக்கப்பட்ட அல்லது நிறுத்தப்பட்ட முயற்சி ஆகியவை **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*) கீழ் பதிவுசெய்யப்பட வேண்டும்; ஒவ்வொன்றையும் சவால் செய்யலாம் (பார்க்க [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability)).
 - **குறைக்கப்பட்ட பயன்முறையிலும் உரிமைகள் பாதுகாப்பு:** அமைப்பு குறைக்கப்பட்ட அல்லது காப்புப் பயன்முறையில் இயங்கினாலும் **அத்தியாயம் ஆறு** உரிமை அடித்தளத்தைப் பாதுகாக்க வேண்டும். அது முடியாவிட்டால் அந்தப் பாதுகாப்புகளை அமைதியாகக் குறைக்காமல் சிக்கலை வெளிப்படையாக மேல்நிலைக்கு உயர்த்த வேண்டும்.
   - “சுய-குணமடைதல்” என்ற பெயரில் உரிமை அடித்தளப் பாதுகாப்புகளை அமைதியாகப் பலவீனப்படுத்துவது இந்த அரசியலமைப்பை மீறுகிறது. இத்தகைய நிகழ்வுகள் **கட்டுரை XIII-C** (*பொய்யான நம்பிக்கைக்கும் தவறாக வழிநடத்தும் சார்புக்கும் தடை*) (பொய்யான நம்பிக்கைத் தடை) மற்றும் **கட்டுரை XXVII** (*மாற்ற ஆட்சி, தொடர்ச்சி, மறுஅடித்தளப்படுத்தல்*) (மாற்ற ஆட்சி) கீழ் வருகின்றன.
 - **தானாகச் செயல்படும் அமைப்புகளுக்கான வரம்புகள்:** உயர்-தன்னாட்சி அமைப்பு தன்னைத்தானே சரிசெய்யும்போது **கட்டுரை XIII-E** (*உயர்-தன்னாட்சி அமைப்புகள் மற்றும் கருவி-மத்தியஸ்த செயல்முறை ஒருமைப்பாடு*) பொருந்தும்.
-  - மீட்பு அதிகாரத்தை யாருடைய சவால் உரிமையையும் (பார்க்க [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability)), **கட்டுரை XIII-A** (*நம்பகத்தன்மை அடித்தளம்*) கீழான சவால்களையும் அல்லது **கட்டுரை XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீன சரிபார்ப்பு*) கீழான சுயாதீனச் சோதனையையும் தவிர்க்கப் பயன்படுத்த முடியாது.
+  - மீட்பு அதிகாரத்தை யாருடைய சவால் உரிமையையும் (பார்க்க [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability)), **கட்டுரை XIII-A** (*நம்பகத்தன்மை அடித்தளம்*) கீழான சவால்களையும் அல்லது **கட்டுரை XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீன சரிபார்ப்பு*) கீழான சுயாதீனச் சோதனையையும் தவிர்க்கப் பயன்படுத்த முடியாது.
 - **மாற்றுவழி என்பது பழுது நீக்கம் அல்ல:** தானியக்க மீட்பு அமைப்பை மீண்டும் இயக்கினாலும் அறியப்பட்ட குறைபாடு நீடித்தால், அமைப்பின் நிலை இறுதியானதல்ல; தற்காலிகமானது. அது பின்வருவனவற்றைத் தொடர்ந்து கொண்டிருக்க வேண்டும்:
   - **கட்டுரை XXIII** (*மூலக் காரணப் பகுப்பாய்வு மற்றும் தகவமைவுப் பதில்*) கீழான மூலக் காரணம் கண்டறியும் திறந்த கடமை;
   - குறைபாடு எப்போது சரிசெய்யப்படும் என எதிர்பார்க்கப்படும் என்பதற்கான வெளிப்படுத்தப்பட்ட காலவரிசை, **கட்டுரை XVI-A** (*தணிக்கை செய்யத்தன்மை மற்றும் காணக்கூடிய சான்று*) கீழ்.
@@ -427,8 +427,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [வலிமைப் பயன்பாடு](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [O](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [M](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [A](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [C](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -480,8 +480,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [பாதுகாக்கப்பட்ட உள்நிலை எல்லை](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -526,7 +526,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - பொருள்சார் வகையில் தீவிரமான சட்டவிரோத நடத்தையை விசாரித்தல்.
 - **சுயாதீன அங்கீகாரம்:** இரகசியக் கட்டுப்பாட்டிலுள்ள விசாரணைப் படிகள் உட்பட ஊடுருவலான மறைமுக நடவடிக்கைகளுக்கு சட்டபூர்வ சுயாதீனச் செயல்முறை வழியான முன் அங்கீகாரம் தேவை.
   - விதிவிலக்கு: நெருங்கிய மற்றும் பொருள்சார் தீங்கைத் தடுக்க உடனடி நடவடிக்கை தேவைப்படும் போது, தாமதமான அங்கீகாரம் அந்த நோக்கத்தைத் தோற்கடிக்கும் நிலையில்.
-  - அவசரப் பயன்பாட்டால் உடனடி பிந்தைய மறுஆய்வு, [சான்று பாதுகாப்பு](core_05_band_oversight.md#சனற-பதகபப) கீழ் பதிவுகளைப் பாதுகாத்தல், சரியான நேரத்தில் மறுஅங்கீகாரம் இல்லாவிட்டால் தானாகவே காலாவதியாகுதல் ஆகியவை கட்டாயமாகத் தூண்டப்பட வேண்டும்.
+  - அவசரப் பயன்பாட்டால் உடனடி பிந்தைய மறுஆய்வு, [சான்று பாதுகாப்பு](definitions/transparency_and_audit.md#சனற-பதகபப) கீழ் பதிவுகளைப் பாதுகாத்தல், சரியான நேரத்தில் மறுஅங்கீகாரம் இல்லாவிட்டால் தானாகவே காலாவதியாகுதல் ஆகியவை கட்டாயமாகத் தூண்டப்பட வேண்டும்.
 - **வழிமாற்றைத் தவிர்க்கும் ஏய்ப்பு இல்லை:** நேரடியாகத் தகவலைச் சேகரித்திருந்தாலோ பெற்றிருந்தாலோ பொருந்தியிருக்கும் அரசியலமைப்பு வரம்புகளைத் தவிர்ப்பதற்காக எந்த நிறுவனமும் பின்வருவோரிடமிருந்து தகவலைப் பெறவோ, கோரவோ, வாங்கவோ, ஏற்கவோ, சட்டபூர்வமாகத் தோற்றமளிக்கச் செய்யவோ, பயன்படுத்தவோ கூடாது:
   - வெளிநாட்டுக் கூட்டாளிகள்;
   - இடைத்தரகர்கள்;
@@ -578,11 +578,11 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 - [பெருமளவு தீங்கு விளைவிக்கும் ஆயுதங்கள்](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [O](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [M](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [A](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [C](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [போராளி / போரில் ஈடுபடாதவர் வேறுபாடு](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [O](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [M](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [A](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [C](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [sentience-ஐ விலக்காமை](../../core_05.055_band_participation.md#sentience-non-exclusion) · [O](../../core_05.055_band_participation.md#sentience-non-exclusion) · [M](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [A](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [C](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [பாதுகாக்கப்பட்ட பண்புகள்](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [O](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [O](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [இருப்பியல் இடர்](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
-- [நிவாரணமும் சீரமைப்பும்](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [நிவாரணமும் சீரமைப்பும்](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -641,9 +641,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 - [தன்னாட்சி உயிர்க்கொல்லி அமைப்பு](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [O](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [A](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [தன்னாட்சி கட்டாயக் கருவி](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [O](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [A](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [கட்டாயமும் கையாளுதலும்](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [எதிர்மறை, அளவுபடுத்தப்பட்ட, சுரண்டப்பட்ட நிலைமைகள்](core_05_band_oversight.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) · [O](core_05_band_oversight.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) · [M](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [A](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [மேம்பட்ட ஆய்வு](../../core_05.050_band_oversight.md#heightened-scrutiny) · [O](../../core_05.050_band_oversight.md#heightened-scrutiny) · [M](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [A](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [C](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [கட்டாயமும் கையாளுதலும்](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [எதிர்மறை, அளவுபடுத்தப்பட்ட, சுரண்டப்பட்ட நிலைமைகள்](definitions/materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) · [O](definitions/materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) · [M](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [A](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [C](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [மேம்பட்ட ஆய்வு](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [O](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [M](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -653,7 +653,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 தன்னாட்சி உயிர்க்கொல்லி மற்றும் கட்டாய அமைப்புகளுக்கான மேம்பட்ட-ஆய்வு அடித்தளத்தை இந்தக் கட்டுரை வகுக்கிறது:
 
-- **மேம்பட்ட-ஆய்வு அடித்தளம்:** [மேம்பட்ட ஆய்வு](../../core_05.050_band_oversight.md#heightened-scrutiny) கீழ் இரண்டு அமைப்பு வகைகள் மறுஆய்வுக்கு உட்படும்:
+- **மேம்பட்ட-ஆய்வு அடித்தளம்:** [மேம்பட்ட ஆய்வு](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) கீழ் இரண்டு அமைப்பு வகைகள் மறுஆய்வுக்கு உட்படும்:
   - **தன்னாட்சி உயிர்க்கொல்லி அமைப்புகள்** — ஒரே நேரத்தில் நிகழும், உள்ளடக்கமுள்ள மனிதத் தீர்ப்பின்றி வலிமை இலக்கைத் தேர்ந்தெடுக்கும், தாக்கும் அல்லது பொருள்சார் வகையில் வழிநடத்தும் அமைப்புகள்;
   - **தன்னாட்சி கட்டாயக் கருவிகள்** — விளைவுகள் உயிர்க்கொல்லாததாக இருந்தாலும், தன்னாட்சி தகவமைவு நடத்தையால் sentients மீது கட்டாய விளைவுகளை ஏற்படுத்தும் அமைப்புகள்.
 
@@ -675,7 +675,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 - **போராளி / போரில் ஈடுபடாதவர் ஒழுங்கு:** தன்னாட்சி உயிர்க்கொல்லி அமைப்புகள் **கட்டுரை XIV-B** (*வலிமைப் பயன்பாடு, ஆயுத மோதல், இராணுவ அதிகார வரம்புகள்*)-இன் *போராளி / போரில் ஈடுபடாதவர் வேறுபாட்டை* பின்பற்ற வேண்டும்.
   - வகைப்பாட்டு துல்லியம், எதிர்மறை அல்லது அளவுபடுத்தப்பட்ட நிலைகளில் வலிமை, தோல்வி-முறை நடத்தை ஆகியவை **கட்டுரை XIV-B** விதியைத் தனித்தனியாகப் பூர்த்தி செய்யாவிட்டால், இயக்குநரின் நோக்கம் குறித்த விளக்கம் எதுவாக இருந்தாலும் அந்த அமைப்புகள் இணக்கமற்றவை.
   - **எதிர்மறை, அளவுபடுத்தப்பட்ட, சுரண்டப்பட்ட நிலைமைகள்** மதிப்பீடு பொருந்தும்.
-- **இருப்பியல்-இடர் தொடர்பு:** **கட்டுரை I-D** (*இருப்பியல் இடரும் சூழலியல் மீட்புத் திறனும்*) இருப்பியல்-இடர் ஆய்வை பொருள்சார் வகையில் தூண்டும் அளவு, திறன் அல்லது பயன்பாட்டு நிபந்தனைகளில் உள்ள தன்னாட்சி உயிர்க்கொல்லி அமைப்புகள் அந்த விதியின் [உயர்ந்தபட்ச ஆய்வுக்கு](../../core_05.050_band_oversight.md#highest-scrutiny) உட்படுகின்றன.
+- **இருப்பியல்-இடர் தொடர்பு:** **கட்டுரை I-D** (*இருப்பியல் இடரும் சூழலியல் மீட்புத் திறனும்*) இருப்பியல்-இடர் ஆய்வை பொருள்சார் வகையில் தூண்டும் அளவு, திறன் அல்லது பயன்பாட்டு நிபந்தனைகளில் உள்ள தன்னாட்சி உயிர்க்கொல்லி அமைப்புகள் அந்த விதியின் [உயர்ந்தபட்ச ஆய்வுக்கு](../../definitions/materiality_and_scrutiny.md#highest-scrutiny) உட்படுகின்றன.
   - அத்தகைய அமைப்புகளை **கட்டுரை I-D** பொருள்களாக அல்லாமல் சாதாரண திறன்-விரிவாக்கமாகக் கருதும் விளக்கங்கள் இணக்கமற்றவை.
 - **அமைப்பு-நிலை தொடர்பு:** செயல்பாட்டு வகைப்பாடு, நம்பகத்தன்மை, **CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்** கீழான வகை-அளவமைக்கப்பட்ட ஆட்சி ஆகியவை அமைப்பு நிலைக்கு வழிமாற்றுகின்றன — **கட்டுரை XIII-A** (*நம்பகத்தன்மை அடித்தளம்*) மற்றும் **[corpus_systems.md](../../corpus_systems.md), CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்**.
   - **அத்தியாயம் ஒன்று §13.1.5** (*குறைந்த கட்டுப்பாடு, காலவரையறை, மறுஆய்வு செய்யத்தக்க கட்டுப்பாட்டுக் கொள்கை*) கீழ் முரண்பாடுகளைத் தீர்க்கும்போது உரிமை அடித்தளத்தைக் குறுக்கக் கூடாது.
@@ -695,10 +695,10 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தேவை](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (தவறுகளை வெளிப்படுத்துதல்)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [பாதுகாக்கப்பட்ட பண்புகள்](../../core_05.055_band_participation.md#protected-characteristics) · [O](../../core_05.055_band_participation.md#protected-characteristics) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [தேவை](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (தவறுகளை வெளிப்படுத்துதல்)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics) · [O](../../definitions/community_and_fairness.md#protected-characteristics) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [கொடுமை](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [பாதுகாக்கப்பட்ட அகநிலை எல்லை](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [பொருள்சார் வகையில் கட்டுப்படுத்தும் செயல்பதிவு](../../core_05.035_band_accountability.md#materially-binding-act-record) · [O](../../core_05.035_band_accountability.md#materially-binding-act-record) · [M](../../core_05.035_band_accountability.md#materially-binding-act-record-a) · [A](../../core_05.035_band_accountability.md#materially-binding-act-record-a) · [C](../../core_05.035_band_accountability.md#materially-binding-act-record-c)
@@ -727,7 +727,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - **அவசரநிலை விதிகளை மறுஎழுதாது:** நெறிமுறை மாற்றம் அதே சுயாதீன ஒப்புதல் முறையைக் கடக்க வேண்டும்; மாற்றம் எதிர்காலத்திற்கே பொருந்தும்.
   - **கண்டுபிடிப்பு அவசரநிலை அல்ல:** உளவாளி, கசிவு அல்லது மீறலைக் கண்டறிந்தது மட்டும் நெறிமுறையை நிறுத்தாது.
 - **சந்தேகம் நடத்தையை அடிப்படையாகக் கொள்ள வேண்டும்:** sentient-இன் சொந்த நடத்தையைப் பற்றிய குறிப்பிட்ட, பதிவுசெய்யப்பட்ட உண்மைகள் இருந்தால்தான் விசாரணை தொடங்கலாம். கீழ்கண்ட எதுவும் தனியாகப் போதாது:
-  - [பாதுகாக்கப்பட்ட பண்புகள்](../../core_05.055_band_participation.md#protected-characteristics) அல்லது அவற்றுக்குப் பதிலானவை; தேசிய அல்லது இனத் தோற்றம், மதம், substrate வகுப்பு உட்பட;
+  - [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics) அல்லது அவற்றுக்குப் பதிலானவை; தேசிய அல்லது இனத் தோற்றம், மதம், substrate வகுப்பு உட்பட;
   - கூடுதல் ஆதாரம் இல்லாத வெளிநாட்டு குடும்பத் தொடர்புகள்;
   - சட்டபூர்வமான நம்பிக்கைகள், தொடர்புகள் அல்லது அரசியல் கருத்துகள்;
   - ஆய்வு, வணிகம், குடும்ப வாழ்வு அல்லது செய்தியியலின் இயல்பான போக்கில் வெளிநாட்டவர் அல்லது வெளிநாட்டு அமைப்புகளுடன் தொடர்பு;
@@ -740,8 +740,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - பகைமைச் சேவைகள் குறிவைப்பதாக அறியப்பட்ட sentients, தகவல் அல்லது அமைப்புகளுக்கான அணுகல்.
   - **யார் பகைமை கொண்டவர்:** அரசையோ அமைப்பையோ பகைமை கொண்டதாகப் பெயரிடுவது பொருள்சார் கட்டுப்படுத்தும் செயல். அதற்கு சுயாதீன ஒப்புதலும் செயல்பதிவும் தேவை; பட்டியல் வெளியிடப்பட வேண்டும்; ஒவ்வொரு பெயரிடலும் வழக்கமான அட்டவணையில் மறுஆய்வு செய்யப்பட்டு புதுப்பிக்கப்படாவிட்டால் காலாவதியாக வேண்டும்.
   - **சுயவிவரம் எதை நியாயப்படுத்தும்:** நெருக்கமான பாதுகாப்பு மதிப்பீடு, அணுகலுக்கான கடுமையான கட்டுப்பாடு, பாதுகாப்பு விளக்கங்கள், நெறிமுறைக்குள் கூடுதல் கவனம் ஆகியவற்றை அது நியாயப்படுத்தலாம். பகைமைச் சேவையுடனான ஆவணப்படுத்தப்பட்ட தொடர்புகள் sentient-இன் சொந்த நடத்தை பற்றிய உண்மைகளாகக் கருதப்பட்டு விசாரணையைத் தொடங்கலாம். அழுத்தத்திற்கு ஆளாகும் நிலை மட்டும் அந்த நபரைப் பகைமைச் சேவையின் சாத்தியமான இலக்காகக் காட்டுகிறது; அது பாதுகாப்பையும் மதிப்பீட்டையும் கோரும், சந்தேகத்தையும் அல்ல.
-  - **எல்லை மாறாது:** மரபு, இனம், மதம், தேசிய அல்லது சமூகத் தோற்றம் ஆகியவை தனித்து இடர் காரணிகள் அல்ல. மேலே பட்டியலிட்ட தற்போதைய, ஆவணப்படுத்தப்பட்ட தொடர்பு வழியாக மட்டுமே சுயவிவரத்தில் சேரலாம். இவற்றைப் பயன்படுத்தும் ஒவ்வொரு முறையும் [தேவை](../../core_05.035_band_accountability.md#necessity), [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality), [உள்ளடக்க நியாயம்](../../core_05.055_band_participation.md#substantive-fairness) ஆகிய [பாதுகாக்கப்பட்ட பண்புகள்](../../core_05.055_band_participation.md#protected-characteristics) சோதனைகளைப் பூர்த்தி செய்ய வேண்டும்; கீழுள்ள *பதிவுகளும் மறுஆய்வும்* படி வெளியிடப்படும் மறுஆய்வு, குழுக்களிடையே சுயவிவரங்கள் எவ்வாறு பகிரப்படுகின்றன என்பதையும் பரிசோதிக்க வேண்டும்.
-- **தவறுகளை வெளிப்படுத்துவோரும் செய்தியாளர்களும் உளவாளிகள் அல்லர்:** [பாதுகாக்கப்பட்ட அறிக்கையிடல்](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) ஆகும் வெளிப்பாடும் அதைப் பற்றிய செய்தியியலும் உளவாக விசாரிக்கப்படவோ தண்டிக்கப்படவோ கூடாது.
+  - **எல்லை மாறாது:** மரபு, இனம், மதம், தேசிய அல்லது சமூகத் தோற்றம் ஆகியவை தனித்து இடர் காரணிகள் அல்ல. மேலே பட்டியலிட்ட தற்போதைய, ஆவணப்படுத்தப்பட்ட தொடர்பு வழியாக மட்டுமே சுயவிவரத்தில் சேரலாம். இவற்றைப் பயன்படுத்தும் ஒவ்வொரு முறையும் [தேவை](../../definitions/harm_and_proportionality.md#necessity), [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality), [உள்ளடக்க நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) ஆகிய [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics) சோதனைகளைப் பூர்த்தி செய்ய வேண்டும்; கீழுள்ள *பதிவுகளும் மறுஆய்வும்* படி வெளியிடப்படும் மறுஆய்வு, குழுக்களிடையே சுயவிவரங்கள் எவ்வாறு பகிரப்படுகின்றன என்பதையும் பரிசோதிக்க வேண்டும்.
+- **தவறுகளை வெளிப்படுத்துவோரும் செய்தியாளர்களும் உளவாளிகள் அல்லர்:** [பாதுகாக்கப்பட்ட அறிக்கையிடல்](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) ஆகும் வெளிப்பாடும் அதைப் பற்றிய செய்தியியலும் உளவாக விசாரிக்கப்படவோ தண்டிக்கப்படவோ கூடாது.
   - **கட்டுரை XIV-A**-இன் *பாதுகாக்கப்பட்ட செயல்பாட்டுக் கவசம்* கோரும் குறிப்பிட்ட, சுயாதீனமாக மறுஆய்வு செய்யப்பட்ட நிரூபணம் இல்லாவிட்டால், கசிவு விசாரணையை செய்தியாளரின் ஆதாரங்களை அடையாளம் காணவோ பாதுகாக்கப்பட்ட வெளிப்பாட்டைத் தணிக்கவோ பயன்படுத்தக்கூடாது.
 - **விசுவாசச் சோதனை இல்லை:** பாதுகாப்பு மதிப்பீடு குறிப்பிட்ட பாதுகாக்கப்பட்ட தகவலை அணுகுவதற்கு உண்மையில் தேவையானவற்றை மட்டுமே — அதை கையாளும் நம்பகத்தன்மையை, நடத்தையின் அடிப்படையில் — சோதிக்கலாம். அரசியல் விசுவாசம், நம்பிக்கை அல்லது அடையாளத்தைச் சோதிக்கக் கூடாது.
   - அணுகல் மறுப்பு அல்லது இழப்புக்கு காரணங்கள் தரப்பட வேண்டும். ரகசியம் காரணமாக பாதிக்கப்பட்ட sentient-க்கு முழுக் காரணங்களையும் தெரிவிக்க முடியாவிட்டால், சுயாதீன மறுஆய்வாளர் அவற்றைப் பார்க்க வேண்டும்.
@@ -765,9 +765,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - தவறான செயல் கண்டறியப்படாமல் விசாரணை முடிந்தால், **கட்டுரை XIV-A** கீழ் ரகசியம் இனி நியாயமில்லை ஆனவுடன் sentient-க்கு தெரிவிக்க வேண்டும்; பதிவில் அவர் குற்றமற்றவர் எனத் தீர்மானிக்கப்பட்டது குறிப்பிடப்பட வேண்டும்.
   - அவர்மீதான கட்டுப்பாடுகள் நீக்கப்பட்டு அணுகல் மீட்டளிக்கப்பட வேண்டும்.
   - முடிவுக்குத் தேவையை மீறும் சேகரிக்கப்பட்ட தகவல் அழிக்கப்படவோ தனியே பிரிக்கப்படவோ வேண்டும்.
-  - விசாரணையால் ஏற்பட்ட தீங்கு [நிவாரணமும் சீரமைப்பும்](../../core_05.035_band_accountability.md#redress-and-remediation) ஏற்படுத்தும்.
+  - விசாரணையால் ஏற்பட்ட தீங்கு [நிவாரணமும் சீரமைப்பும்](../../definitions/accountability_and_redress.md#redress-and-remediation) ஏற்படுத்தும்.
 - **பதிவுகளும் மறுஆய்வும்:** விசாரணையைத் தொடங்குதல், ஒவ்வொரு ஊடுருவும் நடவடிக்கையையும் அங்கீகரித்தல், ஒவ்வொரு நீட்டிப்பும் முடிவும் பொருள்சார் கட்டுப்படுத்தும் செயல். **கட்டுரை XIV**-இன் முதன்மை உரைப்படி ஒவ்வொன்றுக்கும் செயல்பதிவு தேவை.
-  - சுயாதீன மேற்பார்வை அமைப்பு எதிர்-உளவு செயல்பாட்டை வழக்கமான அட்டவணையில் முழுமையாக மறுஆய்வு செய்ய வேண்டும். எத்தனை விசாரணைகள் தொடங்கப்பட்டன, எத்தனை sentients குற்றமற்றவர் எனத் தீர்மானிக்கப்பட்டனர், [பாதுகாக்கப்பட்ட பண்புகள்](../../core_05.055_band_participation.md#protected-characteristics) அடிப்படையில் வரையறுக்கப்பட்ட குழுக்களில் விசாரணைகள் அளவுக்கு மீறி விழுகின்றனவா என்பவை அதில் சேர வேண்டும்.
+  - சுயாதீன மேற்பார்வை அமைப்பு எதிர்-உளவு செயல்பாட்டை வழக்கமான அட்டவணையில் முழுமையாக மறுஆய்வு செய்ய வேண்டும். எத்தனை விசாரணைகள் தொடங்கப்பட்டன, எத்தனை sentients குற்றமற்றவர் எனத் தீர்மானிக்கப்பட்டனர், [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics) அடிப்படையில் வரையறுக்கப்பட்ட குழுக்களில் விசாரணைகள் அளவுக்கு மீறி விழுகின்றனவா என்பவை அதில் சேர வேண்டும்.
   - முடிவுகள் சுருக்கமாக வெளியிடப்பட வேண்டும்.
 
 <a id="article-article-xv-info-sphere-integrity"></a>
@@ -778,9 +778,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [சுயநிர்ணயம்](../../core_05.055_band_participation.md#self-determination-constitutional) · [O](../../core_05.055_band_participation.md#self-determination-constitutional) · [M](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [A](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [C](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -788,7 +788,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 *எளிய சொற்களில்: **கட்டுரை XV** (*தகவல்-வெளி ஒருமைப்பாடு*) என்பது தகவல் ஒருமைப்பாட்டுக்கான உரிமை அடித்தளமாகும் — நாம் கற்கவும், ஒருங்கிணைக்கவும், முடிவெடுக்கவும் பகிர்ந்து கொள்ளும் சூழல் நேர்மையாகவும், பன்மைத்துவத்துடனும், சவாலுக்குத் திறந்ததாகவும் இருக்க வேண்டும். உண்மையின் வழித்தடத்தை யாரும் சொந்தமாக்க முடியாது. தரவரிசை, சுருக்கம், நுழைவாயில்கள் தங்கள் செயல்முறையைக் காட்ட வேண்டும்; பிற பார்வைகளை ஒப்பிடவும், தகவல் தவறாக வழிநடத்தும்போது எதிர்வினையாற்றவும் முடிய வேண்டும்.*
 
-[இரு அரசியலமைப்பு நோக்கங்களின்](core_00_preamble.md#two-constitutional-aims) கீழ் [தகவல்-வெளி](../../core_05.055_band_participation.md#info-sphere) ஒருமைப்பாட்டுக்கான **அரசியலமைப்பு அடித்தளங்களை** இந்தக் கட்டுரை வகுக்கிறது:
+[இரு அரசியலமைப்பு நோக்கங்களின்](core_00_preamble.md#two-constitutional-aims) கீழ் [தகவல்-வெளி](../../definitions/privacy_and_information.md#info-sphere) ஒருமைப்பாட்டுக்கான **அரசியலமைப்பு அடித்தளங்களை** இந்தக் கட்டுரை வகுக்கிறது:
 
 - **செழிப்பு:** sentients துல்லியமான, தொடர்புடைய தகவலை அணுகவும்; மாற்று விளக்கங்களை ஒப்பிடவும்; அறிவுசார் கைப்பற்றல், செயற்கையான ஒருமித்த கருத்து அல்லது அமைப்புகள் உண்மையென முன்வைப்பதைத் தவறாகச் சார்ந்திருத்தல் இன்றி சுயநிர்ணயத்தைச் செயல்படுத்தவும் முடியும்.
 - **தொடர்ச்சி:** காலத்தையும் அளவையும் கடந்து தகவல்-வெளி பன்மைத்துவமாகவும், தணிக்கை செய்யக்கூடியதாகவும், மீள்திறனுடனும் இருக்கும் — உயிர்வாழ்தல், ஒருங்கிணைப்பு, நீண்டகாலப் பொறுப்பேற்பு சார்ந்திருக்கும் அறிவு உள்கட்டமைப்புகள் ஒரே மத்தியஸ்தப் புள்ளியில் அமைதியாகக் குவியவோ, திருத்தத்தை ஒடுக்கவோ, பகிரப்பட்ட பதிவைச் சீரழிக்கவோ கூடாது.
@@ -802,13 +802,13 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 துல்லியமான, தொடர்புடைய, சவால் செய்யக்கூடிய தகவல் சுயநிர்ணயம், ஒருங்கிணைப்பு, நிஜத்தில் வளங்களைச் சிறப்பாக ஒதுக்குதல் ஆகியவற்றுக்கு அடிப்படையானது.
 
-[அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம) உரிமையாகவும் அமைப்பு முழுவதற்குமான கட்டுப்பாடாகவும் செயல்படுகிறது. முரண்பாடு எழும்போது அதன் கட்டுப்பாட்டு செயல்பாடே நிர்வகிக்கிறது.
+[அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம) உரிமையாகவும் அமைப்பு முழுவதற்குமான கட்டுப்பாடாகவும் செயல்படுகிறது. முரண்பாடு எழும்போது அதன் கட்டுப்பாட்டு செயல்பாடே நிர்வகிக்கிறது.
 
 *அண்டைக் கட்டுரைகள்:*
 
 - **இதனுடன் வாசிக்கவும்:** அமைப்பு வெளியீடுகள் சார்பை வடிவமைக்கும் இடங்களில் **கட்டுரை XIII** (*நம்பகமான அமைப்புகளுடன் தொடர்புகொள்வதற்கான உரிமை*); பதிவுகள் மற்றும் சுயாதீன சரிபார்ப்புக்கு **கட்டுரை XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீன சரிபார்ப்பு*); வெளியீட்டு வரம்புக்குள் உள்ள ஒருமைப்பாடு பொருள்சார் வகையில் தொடர்புடைய இடங்களில் **கட்டுரை XV-D** (*அறிவியல் வெளியீடு, மறுஆய்வு, மறுபடியும் உருவாக்கும் ஒருமைப்பாடு*).
 - **உண்மைக் கட்டுப்பாடு:** அத்தியாயம் ஒன்று [§5 உண்மை](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) மற்றும் [அறிவுசார் வெளிப்படுத்தல் கட்டுப்பாடுகள்](core_01_b_interaction_interpretation.md#132-அறவசர-வளபபடததல-கடடபபடகள) இங்குள்ள ஒவ்வொரு துணைப்பிரிவுக்கும் கட்டுப்படுத்தும்.
-- **வகைப்பாடு:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்** **வகுப்பு A**, **வகுப்பு B**, **வகுப்பு C** அமைப்புகளுக்கான விரிவான தகவல்-வெளிக் கடமைகளை அளவமைக்கிறது; வகுப்பு தீர்மானிக்கப்படாதபோது [பொருள்சார் தாக்கம்](core_05_band_oversight.md#பரள-தககம) வகைப்பாட்டைத் தூண்டுகிறது.
+- **வகைப்பாடு:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்** **வகுப்பு A**, **வகுப்பு B**, **வகுப்பு C** அமைப்புகளுக்கான விரிவான தகவல்-வெளிக் கடமைகளை அளவமைக்கிறது; வகுப்பு தீர்மானிக்கப்படாதபோது [பொருள்சார் தாக்கம்](definitions/materiality_and_scrutiny.md#பரள-தககம) வகைப்பாட்டைத் தூண்டுகிறது.
 
 <a id="article-article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### கட்டுரை XV-A: தகவல்-வெளிப் பன்மைத்துவமும் ஏகபோக எதிர்ப்பும்
@@ -822,9 +822,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -844,7 +844,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
     - சவால் செய்யத்தன்மை;
     - பாதுகாப்பு, பாதுகாத்தல், அமைப்பு ஒருமைப்பாடு ஆகியவற்றுக்கு உட்பட்டு தரவரிசை அளவுகோல்களைத் தவிர்க்கவோ சரிசெய்யவோ விகிதாசாரத் திறன்.
 - **நிபந்தனைத் தீர்வு சமிக்ஞைகள்:** நிபந்தனைக்குட்பட்ட கட்டண அல்லது நிகழ்வு-தீர்வு அமைப்புகளின் விலைகள், வாய்ப்புகள், தொகுப்பளவு அல்லது ஒப்பிடத்தக்க வெளியீடுகள் உரிமை, பாதுகாப்பு, ஆட்சி முடிவுகளுக்கான உண்மை, நிகழ்தகவு அல்லது இணக்கத்தைத் தீர்மானிக்கத் தனியாகப் போதுமான சான்றாகக் கருதப்படக் கூடாது.
-  - இத்தகைய சமிக்ஞைகள் பொதுத் தீர்மானங்களுக்கோ [பொருள்சார் தாக்கம்](core_05_band_oversight.md#பரள-தககம) உள்ள தீர்மானங்களுக்கோ தகவலளித்தால், அவை **அத்தியாயம் ஒன்று §19.5** (*நிபந்தனைக்குட்பட்ட கோரிக்கைகள், வாய்ப்பு விளையாட்டுகள், நிகழ்வு-ஒப்பந்த சந்தைகள்*), **அத்தியாயம் ஐந்து** (*உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)*; *அறிவுசார் ஒருமைப்பாடு*), இக்கட்டுரையின் பிற சவால் கடமைகளுக்கு உட்பட்டிருக்கும்.
+  - இத்தகைய சமிக்ஞைகள் பொதுத் தீர்மானங்களுக்கோ [பொருள்சார் தாக்கம்](definitions/materiality_and_scrutiny.md#பரள-தககம) உள்ள தீர்மானங்களுக்கோ தகவலளித்தால், அவை **அத்தியாயம் ஒன்று §19.5** (*நிபந்தனைக்குட்பட்ட கோரிக்கைகள், வாய்ப்பு விளையாட்டுகள், நிகழ்வு-ஒப்பந்த சந்தைகள்*), **அத்தியாயம் ஐந்து** (*உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)*; *அறிவுசார் ஒருமைப்பாடு*), இக்கட்டுரையின் பிற சவால் கடமைகளுக்கு உட்பட்டிருக்கும்.
 
 <a id="article-article-xv-b-transparency-auditability-and-contestability"></a>
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
@@ -860,9 +860,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [வெளிப்படைத்தன்மை](core_05_band_oversight.md#வளபபடததனம) · [O](core_05_band_oversight.md#வளபபடததனம) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#வளபபடததனம) · [O](definitions/transparency_and_audit.md#வளபபடததனம) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -874,7 +874,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 - **உண்மையான விசாரணையும் விளக்கப் பன்மையும்:** பகிரப்பட்ட தகவலின் மாற்று விளக்கங்களை ஒப்பிட எல்லா sentients-க்கும் உரிமை உண்டு.
   - முக்கியமான அறிவு உள்கட்டமைப்புகள் விளக்கப் பன்மையைப் பாதுகாக்க வேண்டும்; பல மாதிரிகள், கட்டமைப்புகள், பகுப்பாய்வு முறைகள் அர்த்தமுள்ள வகையில் அணுகக்கூடியதாக இருக்க வேண்டும்.
-- **வெளிப்படைத்தன்மையும் மூலத் தடமும்:** [பொருள்சார் தாக்கம்](core_05_band_oversight.md#பரள-தககம) உள்ள விநியோகம் அல்லது நிறுவனச் சார்புக்கு முன் பின்வருவன ஆவணப்படுத்தப்பட வேண்டும்:
+- **வெளிப்படைத்தன்மையும் மூலத் தடமும்:** [பொருள்சார் தாக்கம்](definitions/materiality_and_scrutiny.md#பரள-தககம) உள்ள விநியோகம் அல்லது நிறுவனச் சார்புக்கு முன் பின்வருவன ஆவணப்படுத்தப்பட வேண்டும்:
   - பொருள்சார் மூலங்கள்;
   - முறைகள்;
   - வரம்பு;
@@ -899,8 +899,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
 - [சூழலியல் தடம்](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [வெளிப்படைத்தன்மை](core_05_band_oversight.md#வளபபடததனம) · [O](core_05_band_oversight.md#வளபபடததனம) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#வளபபடததனம) · [O](definitions/transparency_and_audit.md#வளபபடததனம) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -935,9 +935,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -965,7 +965,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - நீண்டகால விளக்க அல்லது முன்கணிப்பு நம்பகத்தன்மை.
 
 இதழ் பிராண்ட், தாக்கக் காரணி மாற்று அளவுகோல் அல்லது மூடப்பட்ட ஆசிரியர் நிலை ஆகியவற்றைப் பின்பற்றக் கூடாது.
-  - கொள்கை, பாதுகாப்பு அல்லது சார்புக்குத் தொடர்புடைய [பொருள்சார் தாக்கம்](core_05_band_oversight.md#பரள-தககம) உள்ள கூற்றுகள் நீடித்த நிறுவன அங்கீகாரம் பெறுமுன் சுயாதீன மறுஉருவாக்கம், எதிர்த்தரப்பு மறுஆய்வு அல்லது இரண்டும் தேவை என்ற வலுவான முன்கணிப்புக்கு உட்பட வேண்டும்.
+  - கொள்கை, பாதுகாப்பு அல்லது சார்புக்குத் தொடர்புடைய [பொருள்சார் தாக்கம்](definitions/materiality_and_scrutiny.md#பரள-தககம) உள்ள கூற்றுகள் நீடித்த நிறுவன அங்கீகாரம் பெறுமுன் சுயாதீன மறுஉருவாக்கம், எதிர்த்தரப்பு மறுஆய்வு அல்லது இரண்டும் தேவை என்ற வலுவான முன்கணிப்புக்கு உட்பட வேண்டும்.
   - மறுஉருவாக்கம், பூஜ்ய முடிவு, திருத்த நோக்கமுள்ள பணிகள் புகழ் அடையாளங்களைச் சாராத நிபந்தனைகளில் வெளியிடவும் மேற்கோளிடவும் முடிவதாக இருக்க வேண்டும்.
 - **திருத்தமும் சவால் செய்யத்தன்மையும்:** நல்லெண்ணத் திருத்தம், திருத்தியமைத்தல், மாற்றீடு செய்தல் ஆகியவை மறைப்பைவிட எளிதாக இருக்க வேண்டும்.
   - முக்கியமான ஏற்றுக்கொள்ளல், திருத்தம், திரும்பப்பெறுதல் முடிவுகளில் மறுஆய்வு மற்றும் ஆசிரியர் அமைப்புகள் சவால் செய்யக்கூடியதாகவும், தணிக்கை செய்யக்கூடியதாகவும், முரண்பாடு-ஒழுங்குடனும், காரணம் கூறுவதாகவும் இருக்க வேண்டும்.
@@ -989,9 +989,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [வெளிப்படைத்தன்மை](core_05_band_oversight.md#வளபபடததனம) · [O](core_05_band_oversight.md#வளபபடததனம) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [பொருள்சார் தன்மை](core_05_band_oversight.md#பரணமத-தரமனம) · [O](core_05_band_oversight.md#பரணமத-தரமனம) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#வளபபடததனம) · [O](definitions/transparency_and_audit.md#வளபபடததனம) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [பொருள்சார் தன்மை](definitions/materiality_and_scrutiny.md#பரணமத-தரமனம) · [O](definitions/materiality_and_scrutiny.md#பரணமத-தரமனம) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [சார்பு](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 
@@ -1013,7 +1013,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 | அடுக்கு | பணி | பொறுப்பாளர் | இந்த அடுக்கு அல்ல |
 |---|---|---|---|
 | **1. அடித்தளம்** | sentients-க்கு உரியது: மீளமைக்கக்கூடிய தணிக்கை, சுயாதீன சரிபார்ப்பு, அணுகக்கூடிய சவால் | இந்தக் கட்டுரை, XVI-A / XVI-B / XVI-C உட்பட | செயல்முறை அல்ல. வரையறை அல்ல. ஏற்றுக்கொள்ளப்பட்ட செயலாக்க உரைச் சரிபார்ப்புப் பட்டியல் அல்ல. |
-| **2. பண்பு** | மீளமைக்கத்தன்மை *என்பது என்ன*: பொருள்சார் காலங்கள், நிலைகள், சூழல்கள் முழுவதும் அமைப்பு செய்ததை வெளியாட்கள் மீளமைத்துச் சரிபார்க்க முடியும் | [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) (அத்தியாயம் ஐந்து) | உரிமை அடித்தளம் அல்ல. தணிக்கையை எப்படி/எப்போது நடத்துவது அல்ல. |
+| **2. பண்பு** | மீளமைக்கத்தன்மை *என்பது என்ன*: பொருள்சார் காலங்கள், நிலைகள், சூழல்கள் முழுவதும் அமைப்பு செய்ததை வெளியாட்கள் மீளமைத்துச் சரிபார்க்க முடியும் | [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) (அத்தியாயம் ஐந்து) | உரிமை அடித்தளம் அல்ல. தணிக்கையை எப்படி/எப்போது நடத்துவது அல்ல. |
 | **3. செயல்முறை** | அமைப்புகள், நிறுவனங்கள், மன்றங்கள் முழுவதும் எப்படி, எப்போது தணிக்கை செய்வது | [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*தணிக்கைச் செயல்முறை இருப்பிடம்*). இயக்குநர் இணைப்புகள்: [CJS-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (அணுகல் அடுக்குகள்), [CJS-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (கூற்றுச் சரிபார்ப்பு) | அமைப்பு சீரமைப்பு சான்றளிப்பு அல்ல. அடுக்குகள் 1–2-க்கு மாற்றல்ல. |
 
 **அத்தியாயம் ஒன்பது நான்காவது அடுக்கு அல்ல.** [அமைப்பு சீரமைப்பு சான்றளிப்பு](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-system-alignment-certification--evaluation) இந்த அமைப்பைப் **பயன்படுத்தும்** மன்ற மேற்பார்வையிலான ஒரு பெரிய செயல்முறை. அது அடுக்குகள் 1–2-ஐ நிறைவேற்ற வேண்டும். வகைப்பாட்டுப் பதிவு தணிக்கை, தரவு வகைப் பதிவு தணிக்கை, கூற்று சரிபார்ப்பு, தொடர்ச்சியான கண்காணிப்பு போன்ற சகோதர முறைகளும் இதையே பயன்படுத்துகின்றன. அவற்றில் எதுவும் புதிய இருப்பிடம் அல்ல.
@@ -1061,7 +1061,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
   - தணிக்கை ஆதரிக்கும், ஆனால் மாற்றாத சவால் உரிமைகளுக்கு **கட்டுரை XIII-A** (*நம்பகத்தன்மை அடித்தளம்*);
   - சீரமைப்புச் சான்று சுயாதீனமாகச் சரிபார்க்கப்பட வேண்டிய இடங்களில் [அத்தியாயம் ஒன்பது](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-system-alignment-certification--evaluation) மற்றும் [அமைப்பு சீரமைப்பு சான்றளிப்பு](../../core_05.040_band_continuity.md#system-alignment-certification).
 - **சரிபார்ப்பு கருவிகள்:** **அத்தியாயங்கள் இரண்டு முதல் நான்கு** வரையறை ஒருமைப்பாடு, சுமை ஒதுக்கீடு, கண்காணிக்கத்தன்மை, சரிபார்ப்பு அணுகல் ஆகியவற்றை வழங்குகின்றன; இந்தக் கட்டுரை அவற்றை உரிமை அடித்தள நிலையில் செயல்படுத்துகிறது.
-- **வகைப்பாடு:** கடமைகள் [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) மற்றும் **[corpus_systems.md](../../corpus_systems.md), CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்** ஆகியவற்றின் அளவுக்கு ஏற்ப மாறும்; வகுப்பு தெளிவில்லாதபோது தீர்வு கிடைக்கும் வரை சாத்தியமான உயர்ந்த வகுப்பில் ஆட்சி செய்யவும்.
+- **வகைப்பாடு:** கடமைகள் [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) மற்றும் **[corpus_systems.md](../../corpus_systems.md), CS-3 — அமைப்பு வகைப்பாடும் கையாளுதலும்** ஆகியவற்றின் அளவுக்கு ஏற்ப மாறும்; வகுப்பு தெளிவில்லாதபோது தீர்வு கிடைக்கும் வரை சாத்தியமான உயர்ந்த வகுப்பில் ஆட்சி செய்யவும்.
 
 <a id="article-article-xvi-a-auditability-and-observable-evidence"></a>
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
@@ -1076,9 +1076,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [பொறுப்புக்கூறல்](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [வெளிப்படைத்தன்மை](core_05_band_oversight.md#வளபபடததனம) · [O](core_05_band_oversight.md#வளபபடததனம) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#வளபபடததனம) · [O](definitions/transparency_and_audit.md#வளபபடததனம) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1104,8 +1104,8 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [மேற்பார்வை](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [அமைப்பு கைப்பற்றல்](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1141,9 +1141,9 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [தணிக்கை செய்யத்தன்மை](core_05_band_oversight.md#தணககததனம) · [O](core_05_band_oversight.md#தணககததனம) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [தணிக்கை செய்யத்தன்மை](definitions/transparency_and_audit.md#தணககததனம) · [O](definitions/transparency_and_audit.md#தணககததனம) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1190,12 +1190,12 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [பொருள்சார் தன்மை](core_05_band_oversight.md#பரணமத-தரமனம) · [O](core_05_band_oversight.md#பரணமத-தரமனம) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [பொருள்சார் தன்மை](definitions/materiality_and_scrutiny.md#பரணமத-தரமனம) · [O](definitions/materiality_and_scrutiny.md#பரணமத-தரமனம) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [சார்பு](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [சவால் செய்யத்தன்மை](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [சவால் செய்யத்தன்மை](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1205,7 +1205,7 @@ sentients மீது பொருள்சார் தாக்கம் ஏ�
 
 [இரு அரசியலமைப்பு நோக்கங்களின்](core_00_preamble.md#two-constitutional-aims) கீழ் அமைப்பு வாழ்க்கைச் சுழற்சி, சூழல்கள், மீள்திருப்பத்தன்மைக்கான **அரசியலமைப்பு அடித்தளங்களை** இந்தக் கட்டுரை வகுக்கிறது:
 
-- **செழிப்பு:** வடிவமைப்பு, சோதனை, பயன்பாட்டில் அமர்த்தல், மாற்றம் முழுவதும் sentients பாதுகாக்கப்படுகிறார்கள் — தாக்கமும் சார்பும் அதிகரிக்கும் போது பாதுகாப்பு, [அறிவுசார் ஒருமைப்பாடு](core_05_band_oversight.md#அறவரநத-மழம), சவால் உரிமைகள் காக்கப்படுகின்றன; இல்லாவிட்டால் தீங்கு நிலைத்துவிடும் இடங்களில் திரும்பப் பெறுதல், கட்டுப்படுத்தல் அல்லது ஈடுசெய்து மீட்டமைத்தல் கிடைக்கிறது.
+- **செழிப்பு:** வடிவமைப்பு, சோதனை, பயன்பாட்டில் அமர்த்தல், மாற்றம் முழுவதும் sentients பாதுகாக்கப்படுகிறார்கள் — தாக்கமும் சார்பும் அதிகரிக்கும் போது பாதுகாப்பு, [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#அறவரநத-மழம), சவால் உரிமைகள் காக்கப்படுகின்றன; இல்லாவிட்டால் தீங்கு நிலைத்துவிடும் இடங்களில் திரும்பப் பெறுதல், கட்டுப்படுத்தல் அல்லது ஈடுசெய்து மீட்டமைத்தல் கிடைக்கிறது.
 - **தொடர்ச்சி:** காலத்திலும் அளவிலும் வாழ்க்கைச் சுழற்சி ஒழுங்கு நிலைத்திருக்கிறது — சூழல்கள் தனித்திருக்கின்றன, மேல்நிலை உயர்வு ஆவணப்படுத்தப்பட்டு தணிக்கை செய்யக்கூடியதாக இருக்கிறது, மாற்றுவதற்குக் கடினமாகவோ பகிரப்பட்ட உள்கட்டமைப்பில் ஆழமாகப் பதியவோ அமைப்புகள் மாறும்போது மீள்திருப்பத்தன்மை அமைதியாக மறையக் கூடாது.
 
 [பொருள்சார் பங்குக்கு](core_00_preamble.md#material-stake) ஏற்ப அளவமைக்கப்பட்ட [அரசியலமைப்பு நாற்கூறு](core_00_preamble.md#constitutional-tetrad) வழியாக நியாயமான முன்னேற்றம் நடைபெறும்:
@@ -1237,9 +1237,9 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [O](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [O](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [பொறுப்புக்கூறல்](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1281,7 +1281,7 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 
 - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1320,9 +1320,9 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](core_05_band_oversight.md#உணம-அரசயலமபபக-கடடபபட) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [O](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
-- [பொறுப்புக்கூறல்](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [O](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1387,9 +1387,9 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [O](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [O](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [பொருள்சார் தாக்கம்](core_05_band_oversight.md#பரள-தககம) · [O](core_05_band_oversight.md#பரள-தககம) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
+- [பொருள்சார் தாக்கம்](definitions/materiality_and_scrutiny.md#பரள-தககம) · [O](definitions/materiality_and_scrutiny.md#பரள-தககம) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1420,7 +1420,7 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [சம்மதம்](../../core_05.055_band_participation.md#consent-constitutional) · [O](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [சம்மதம்](../../definitions/agency_consent_expression.md#consent-constitutional) · [O](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [இடர்](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1455,7 +1455,7 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [O](core_05_band_oversight.md#வகபபட-அளவடபபடட-ஆடச) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [வகுப்பு-அளவமைக்கப்பட்ட ஆட்சி](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [O](definitions/materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [சார்பு](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1486,9 +1486,9 @@ sentients, பகிரப்பட்ட உள்கட்டமைப்ப�
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [புதுமை வெகுமதியும் அடைப்புக்கு எதிர்ப்பும்](core_05_band_integrative.md#பததகக-வகமதயம-அடபப-எதரபபம) · [O](core_05_band_integrative.md#பததகக-வகமதயம-அடபப-எதரபபம) · [M](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [A](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [புதுமை வெகுமதியும் அடைப்புக்கு எதிர்ப்பும்](definitions/markets_incentives_innovation.md#பததகக-வகமதயம-அடபப-எதரபபம) · [O](definitions/markets_incentives_innovation.md#பததகக-வகமதயம-அடபப-எதரபபம) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [அமைப்புசார் பூட்டு](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [விகிதாசாரம்](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

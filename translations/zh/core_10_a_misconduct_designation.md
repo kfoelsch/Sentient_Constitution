@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">定义：</span></strong> [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">定义：</span></strong> [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *用直白的话说：评价者先接受第八章影响槽位，再就发生了什么建立一幅连贯图景：一次情节、一场持续战役，或其他统一事件。他们用六项核对 — 意图、记录、回退、现实阻滞、强力接管，以及救济在实践中的废止 — 来决定反宪法指定是否适用。及时纠正的真正起草失误，可以在某些变更或记录案件中击败指定，但它不原谅真正的政变路径。他们不得拆分一项图谋来操纵指定。*
 
@@ -249,7 +249,7 @@
 最终指定要求：
 
 - 提高的审查；
-- [证据保全](core_05_band_oversight.md#evidence-preservation)；
+- [证据保全](definitions/transparency_and_audit.md#evidence-preservation)；
 - 已公布的补救控制；
 - 在确认处的相称制裁或修复；以及
 - 匹配的第九章轨迹后果。
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [救济与补救](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [恢复性正义](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [问责](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [救济与补救](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [恢复性正义](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

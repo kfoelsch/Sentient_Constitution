@@ -89,9 +89,9 @@ The same logic applies to failure. When the same kind of outcome keeps going und
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are kept safe from someone still dangerous;
     - [Continuity](core_00.000_preamble.md#continuity): recovering what is owed lets harm be repaired;
@@ -188,7 +188,7 @@ Every step is open to notice, challenge, and review, and harm it causes is cared
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](subcore_03.070_band_accountability.md#redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
+Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 19-B §3 Money, Assets, and Seizure](subcore_19.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
 
 - **Freezes and limits:**
   - **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier ([Subcore 19-B §3.1 Freezes](subcore_19.020_special_enforcement_procedure.md#31-freezes)).

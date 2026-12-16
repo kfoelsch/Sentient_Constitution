@@ -23,10 +23,10 @@
 >
 > Tautan umum ke **Bab Sembilan** dalam berkas lain diarahkan ke bagian yang sesuai berdasarkan nomor bagian.
 >
-> - **Pemilik konstitusional (bersama dengan Bagian B dan C):** **sertifikasi keselarasan sistem dan Catatan Sertifikasi Sistem terkait** yang diawasi forum — domain evaluasi (Bagian A); proses forum, urutan pengawasan, dan hasil sertifikasi beserta gerbang mulai beroperasi (Bagian B); kewajiban Catatan Sertifikasi Sistem, jalur gugatan, sertifikasi ulang dan pembukaan kembali, serta jembatan masukan terverifikasi ke Bab Sebelas (seluruhnya di Bagian C). Dalam cabang **pengawasan** Tetrad, SAC merupakan satu proses audit yang sangat besar dan berisiko tinggi di antara proses lainnya; landasan audit tetap berada pada **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*) dan [Kemampuan Audit](core_05_band_oversight.md#auditability) Bab Lima.
+> - **Pemilik konstitusional (bersama dengan Bagian B dan C):** **sertifikasi keselarasan sistem dan Catatan Sertifikasi Sistem terkait** yang diawasi forum — domain evaluasi (Bagian A); proses forum, urutan pengawasan, dan hasil sertifikasi beserta gerbang mulai beroperasi (Bagian B); kewajiban Catatan Sertifikasi Sistem, jalur gugatan, sertifikasi ulang dan pembukaan kembali, serta jembatan masukan terverifikasi ke Bab Sebelas (seluruhnya di Bagian C). Dalam cabang **pengawasan** Tetrad, SAC merupakan satu proses audit yang sangat besar dan berisiko tinggi di antara proses lainnya; landasan audit tetap berada pada **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*) dan [Kemampuan Audit](definitions/transparency_and_audit.md#auditability) Bab Lima.
 > - **Pemilik landasan verifikasi:** [Bab Empat — Beban Pembuktian, Keterlacakan, dan Verifikasi](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (dalam Bab Dua sampai Empat) mengatur pembagian beban, bukti kepatuhan, keterlacakan definisi, keteramatan, dan verifikasi yang dibatasi keamanan. Bab Sembilan **menerapkan** disiplin tersebut pada Catatan Sertifikasi Sistem; bab ini **tidak** mengulang bagian Bab Empat **1** sampai **5**.
 > - **Tempat utama audit (tidak dipindahkan ke sini):** **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*), **Def.O1** (*Transparansi, Kemampuan Diaudit, dan Verifikasi*), serta **CJS-5.110 §3 dan CJS-5.115 §3** (*Tempat utama proses audit*)–**CJS-5.110 §5** mengatur standar audit dan istilah operasional. Bab Sembilan menjalankan satu proses audit SAC yang sangat besar dan wajib memenuhi standar tersebut; bab ini bukan pemilik seluruh audit.
-> - **Pemilik implementasi:** penanganan menurut kelas sistem, CS-6.345 (*Siklus sistem*), serta rincian proses forum dalam berkas implementasi yang ditetapkan harus tetap konsisten dengan Bab Sembilan dan boleh lebih ketat jika korpus sudah menyediakan aturan [Efek Perlindungan Terpenuh](../../core_05.045_band_integrative.md#fullest-protective-effect).
+> - **Pemilik implementasi:** penanganan menurut kelas sistem, CS-6.345 (*Siklus sistem*), serta rincian proses forum dalam berkas implementasi yang ditetapkan harus tetap konsisten dengan Bab Sembilan dan boleh lebih ketat jika korpus sudah menyediakan aturan [Efek Perlindungan Terpenuh](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **Aturan anti-relokasi:** Bagian A tidak mengulang definisi kanonis Bab Lima, disiplin anti-pengelakan Bab Tiga (lihat [Bagian C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), pengukuran kontribusi atau status Bab Dua Belas, maupun dampak status Bab Tiga Belas. **[Bagian C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** menetapkan jembatan status.
 >
 > **Hulu:** definisi Bab Lima; catatan, verifikasi, beban pembuktian, dan keterlacakan definisi ke hasil dalam Bab Dua sampai Empat; serta [Bab Delapan](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), yang persyaratan pemisahan tugasnya mengatur setiap tindakan sertifikasi yang mengikat secara material.
@@ -52,12 +52,12 @@ Bab Sembilan, **Bagian A**, adalah pemilik konstitusional **evaluasi sertifikasi
 
 - Hulu:
   - [Prakata — daftar pemilik konstitusional](core_00_preamble.md#4-principles-definitions-and-rights) dan
-  - [Tumpukan Otoritas dan Hierarki Internal](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Tumpukan Otoritas dan Hierarki Internal](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Tetrad Konstitusional](core_00_preamble.md#constitutional-tetrad);
   - [Dua Tujuan Konstitusional](core_00_preamble.md#two-constitutional-aims);
   - [taruhan material](core_00_preamble.md#material-stake);
-  - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality) dan
-  - [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness) (Bab Lima); keluarga pengukuran Partisipasi (*suara, akses, dan jalur gugatan*);
+  - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality) dan
+  - [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness) (Bab Lima); keluarga pengukuran Partisipasi (*suara, akses, dan jalur gugatan*);
   - [Bab Satu §16 Pengelolaan Secara Mendalam](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [Bab Satu §12 Persyaratan Evaluasi Sistemik](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*sudut pandang evaluasi seluruh sistem pada lapisan prinsip — bukan satu aspek saja*); Bab Dua sampai Empat;
   - [Bab Lima](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*definisi kanonis*);
@@ -93,7 +93,7 @@ Bab Sembilan, **Bagian A**, adalah pemilik konstitusional **evaluasi sertifikasi
   - **CS-6.345** (*Siklus sistem*);
   - **CF-15.415** (*Operasi perutean, pemindahan, pertanyaan untuk putusan, dan perlakuan perwakilan*) dan
   - **CF-15.425** (*Perlindungan integritas, operasi anti-penguasaan, dan dukungan anti-mengadili-diri-sendiri*); **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*) dan
-  - [Kemampuan diaudit](core_05_band_oversight.md#auditability) (*standar audit — SAC adalah satu proses audit yang sangat besar di bawah pengawasan, bukan satu-satunya tempat utama audit*); **CJS-5.110 §3 (*Pengawasan: istilah kemampuan diaudit dan rekonstruksi (lampiran)*) dan CJS-5.115 §3** (*Tempat utama proses audit*)–
+  - [Kemampuan diaudit](definitions/transparency_and_audit.md#auditability) (*standar audit — SAC adalah satu proses audit yang sangat besar di bawah pengawasan, bukan satu-satunya tempat utama audit*); **CJS-5.110 §3 (*Pengawasan: istilah kemampuan diaudit dan rekonstruksi (lampiran)*) dan CJS-5.115 §3** (*Tempat utama proses audit*)–
   - **CJS-5.110 §5** (*Pengawasan: istilah verifikasi independen dan integritas klaim*).
 
 </details>
@@ -106,7 +106,7 @@ Bab Sembilan, **Bagian A**, adalah pemilik konstitusional **evaluasi sertifikasi
 
 - Sertifikasi bukan nilai popularitas, izin berlaku selamanya, atau cara melewati tinjauan hak.
 - Sertifikasi adalah pernyataan berbatas waktu dan dapat digugat tentang hal yang diketahui mengenai keselarasan sistem saat ini.
-- Dalam pilar **pengawasan** Tetrad, pengawasan mewajibkan audit; sertifikasi keselarasan sistem adalah salah satu proses audit yang sangat besar dan berisiko tinggi di antara proses lainnya — bukan satu-satunya tempat utama audit (**Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*), [Kemampuan diaudit](core_05_band_oversight.md#auditability)).
+- Dalam pilar **pengawasan** Tetrad, pengawasan mewajibkan audit; sertifikasi keselarasan sistem adalah salah satu proses audit yang sangat besar dan berisiko tinggi di antara proses lainnya — bukan satu-satunya tempat utama audit (**Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*), [Kemampuan diaudit](definitions/transparency_and_audit.md#auditability)).
 
 Sertifikasi menerapkan [Dua Tujuan Konstitusional](core_00_preamble.md#two-constitutional-aims) melalui [Tetrad Konstitusional](core_00_preamble.md#constitutional-tetrad):
 
@@ -121,7 +121,7 @@ Sertifikasi menerapkan [Dua Tujuan Konstitusional](core_00_preamble.md#two-const
 
 #### 1.1 Sertifikasi sebagai Proses Audit yang Disesuaikan dengan Kelas Sistem
 
-Sebagai mekanisme pengawasan, sertifikasi adalah salah satu proses audit yang sangat besar berdasarkan [Kemampuan diaudit](core_05_band_oversight.md#auditability) dan **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*):
+Sebagai mekanisme pengawasan, sertifikasi adalah salah satu proses audit yang sangat besar berdasarkan [Kemampuan diaudit](definitions/transparency_and_audit.md#auditability) dan **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*):
 
 - Sertifikasi diawasi forum, mencakup banyak ranah, dan memberikan status.
 - Sertifikasi dapat mengintegrasikan hasil mode audit yang sejenis, tetapi tidak menyerap atau menggantikannya. Masing-masing tetap memiliki pemilik sendiri, yang tercantum dalam [peta pemilik mode audit sejenis](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) di tempat utama proses audit:
@@ -133,7 +133,7 @@ Sebagai mekanisme pengawasan, sertifikasi adalah salah satu proses audit yang sa
   - verifikasi klaim berdasarkan **CJS-5.110 §5** (*Pengawasan: istilah verifikasi independen dan integritas klaim*).
 - Setiap evaluasi ini tetap dapat dijalankan sendiri tanpa melalui sertifikasi. Sertifikasi tidak menggantikannya.
 
-Kedalaman sertifikasi, beban pencatatan, interval sertifikasi, tinjauan pemangku kepentingan, dan jalur gugatan harus disesuaikan dengan [taruhan material](core_00_preamble.md#material-stake) berdasarkan [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality):
+Kedalaman sertifikasi, beban pencatatan, interval sertifikasi, tinjauan pemangku kepentingan, dan jalur gugatan harus disesuaikan dengan [taruhan material](core_00_preamble.md#material-stake) berdasarkan [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality):
 
 - Sistem berdampak, berketergantungan, dan berisiko lebih tinggi memerlukan bukti lebih kuat, catatan lebih jelas, dan partisipasi yang lebih praktis — termasuk aksesibilitas substantif, masukan pemangku kepentingan, serta jalur gugatan yang disesuaikan dengan pihak yang bergantung pada sistem.
 - Kelas sistem lebih rendah dan cakupan terbatas tetap memerlukan klasifikasi jujur dan jaminan proporsional; keduanya tidak mendapat pengecualian cuma-cuma dari kewajiban material jika ada dampak eksternal.
@@ -259,10 +259,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu:
-  - [§1](#1-purpose-and-role) (*tujuan dan peran*); Materialitas Integratif ([Materialitas](core_05_band_oversight.md#materiality)) (*Materialitas*);
+  - [§1](#1-purpose-and-role) (*tujuan dan peran*); Materialitas Integratif ([Materialitas](definitions/materiality_and_scrutiny.md#materiality)) (*Materialitas*);
   - [Tetrad Konstitusional](core_00_preamble.md#constitutional-tetrad);
   - [Dua Tujuan Konstitusional](core_00_preamble.md#two-constitutional-aims);
-  - [Dampak Material](core_05_band_oversight.md#material-impact),
+  - [Dampak Material](definitions/materiality_and_scrutiny.md#material-impact),
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency),
   - [Risiko](../../core_05.040_band_continuity.md#risk),
   - [Batas Sistem](../../core_05.040_band_continuity.md#system-boundaries), dan
@@ -399,7 +399,7 @@ Persyaratan partisipasi dan proporsionalitas diskalakan dengan cara yang sama:
 
 #### 2.3 Sertifikasi Uji Coba
 
-**[Uji coba](../../core_05.040_band_continuity.md#pilot)** adalah [mulai beroperasi](../../core_05.040_band_continuity.md#go-live), sehingga memerlukan sertifikasinya sendiri sebelum dimulai, berdasarkan aturan mulai beroperasi dalam [Bagian B §7.1 Syarat Mulai Beroperasi](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
+**[Uji coba](../../definitions/system_certification.md#pilot)** adalah [mulai beroperasi](../../definitions/system_certification.md#go-live), sehingga memerlukan sertifikasinya sendiri sebelum dimulai, berdasarkan aturan mulai beroperasi dalam [Bagian B §7.1 Syarat Mulai Beroperasi](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
 
 - Sistem pada kelas apa pun diharapkan menjalankan uji coba sebelum penerapan penuh; sistem yang tidak melakukannya mencatat alasannya.
 - Uji coba tetap memerlukan klasifikasi yang jujur dan setiap evaluasi yang pemicunya berlaku; cakupan, populasi, dan durasi tersertifikasi harus dicantumkan pada Catatan Sertifikasi Sistemnya.
@@ -437,8 +437,8 @@ Persyaratan partisipasi dan proporsionalitas diskalakan dengan cara yang sama:
   - [Bab Satu §7.2 Perkumpulan, Organisasi Kolektif, dan Pembentukan Institusi](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); **Pasal XVI** (*Audit, Transparansi, dan Verifikasi Independen*) jika standar Lantai Hak audit, transparansi, atau verifikasi independen menjadi taruhan material; keluarga pengukuran Kesinambungan (
   - [§3.2](#32-systemic-scope-and-risk-factors) — ketahanan, reversibilitas, dan risiko sistemik);
   - [Evaluasi Risiko](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [Pengungkapan Risiko](core_05_band_oversight.md#risk-disclosure);
-  - [Pengungkapan Dasar Pengawasan Publik](core_05_band_oversight.md#public-oversight-baseline-disclosure); keluarga pengukuran Partisipasi (
+  - [Pengungkapan Risiko](definitions/transparency_and_audit.md#risk-disclosure);
+  - [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); keluarga pengukuran Partisipasi (
   - [§4.1](#41-privacy-informational-joint-invocation) — privasi dan pengelolaan data); keluarga pengukuran Pertanggungjawaban (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — keselarasan insentif dan gugatan pasar);
   - [Batas Sistem](../../core_05.040_band_continuity.md#system-boundaries);
@@ -526,7 +526,7 @@ Tata kelola, insentif, dan kemampuan menggugat milik sistem itu sendiri tetap di
 - peran pengelolaan, tata kelola, dan pertanggungjawaban yang ditetapkan, serta siapa memegang kewenangan material dan bertanggung jawab atas apa; dan
 - fakta Institusi yang diandalkan, termasuk tata kelola, jabatan yang bertanggung jawab, dan struktur imbalannya.
 
-Data tersebut dipublikasikan melalui [Catatan Sertifikasi Sistem](../../core_05.040_band_continuity.md#system-certification-record) dengan tingkat kesetiaan dasar publik, sesuai aturan pengganti dan penahanan dalam **[standar dasar Tipe O CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Untuk sistem **Kelas A**, **Kelas B**, dan **Kelas C**, data ini juga bagian dari [Pengungkapan Dasar Pengawasan Publik](core_05_band_oversight.md#public-oversight-baseline-disclosure); [§3.4.1 Pengungkapan Dasar Tipe O](#341-type-o-baseline-disclosure) memverifikasi bahwa data itu benar-benar diterbitkan.
+Data tersebut dipublikasikan melalui [Catatan Sertifikasi Sistem](../../core_05.040_band_continuity.md#system-certification-record) dengan tingkat kesetiaan dasar publik, sesuai aturan pengganti dan penahanan dalam **[standar dasar Tipe O CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Untuk sistem **Kelas A**, **Kelas B**, dan **Kelas C**, data ini juga bagian dari [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); [§3.4.1 Pengungkapan Dasar Tipe O](#341-type-o-baseline-disclosure) memverifikasi bahwa data itu benar-benar diterbitkan.
 
 Untuk sistem **Kelas L** dan **Kelas P**, Pengungkapan Dasar Pengawasan Publik secara penuh tidak berlaku, tetapi data sertifikasi ini tetap **Tipe O**. Tingkat rinciannya mengikuti kewajiban transparansi kelas sistem berdasarkan [CS-9.310 §8.6 Intensitas kewajiban berskala](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity). Jika sistem Kelas L atau Kelas P direklasifikasi ke Kelas C atau lebih tinggi, standar dasar penuh berlaku sejak reklasifikasi.
 
@@ -552,9 +552,9 @@ Evaluasi sertifikasi wajib mempertimbangkan:
 Jika [Risiko](../../core_05.040_band_continuity.md#risk) sistemik termasuk dalam cakupan berdasarkan faktor di atas, sertifikasi wajib memverifikasi kedua sisi pasangan Bab Lima — bukan menciptakan jenis catatan pengungkapan risiko bernama baru:
 
 - **[Evaluasi Risiko](../../core_05.040_band_continuity.md#risk-evaluation)** — apakah risiko sistemik benar-benar dievaluasi:
-  - dalam kondisi yang relevan (ketergantungan, horizon waktu, serta [Kondisi Adversarial, Berskala, dan Dieksploitasi](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)); dan
+  - dalam kondisi yang relevan (ketergantungan, horizon waktu, serta [Kondisi Adversarial, Berskala, dan Dieksploitasi](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)); dan
   - pada tingkat yang sesuai dengan kelas sistem dan [taruhan material](core_00_preamble.md#material-stake).
-- **[Pengungkapan Risiko](core_05_band_oversight.md#risk-disclosure)** — apakah risiko yang dievaluasi:
+- **[Pengungkapan Risiko](definitions/transparency_and_audit.md#risk-disclosure)** — apakah risiko yang dievaluasi:
   - sampai kepada makhluk sadar yang memerlukannya; dan
   - sampai tepat waktu agar mereka dapat memahami, menggugat, dan bertindak.
 
@@ -570,7 +570,7 @@ Catatan internal, lampiran yang terkubur, daftar periksa, atau pernyataan setela
 
 Setiap hal berikut wajib diperlakukan sebagai cacat sertifikasi:
 
-- tidak mengungkapkan risiko sistemik yang telah dievaluasi kepada pihak yang memerlukannya ketika [Transparansi](core_05_band_oversight.md#transparency) atau [Keselamatan (Kendala Konstitusional)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) mewajibkannya; atau
+- tidak mengungkapkan risiko sistemik yang telah dievaluasi kepada pihak yang memerlukannya ketika [Transparansi](definitions/transparency_and_audit.md#transparency) atau [Keselamatan (Kendala Konstitusional)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) mewajibkannya; atau
 - menyetujui ketergantungan yang berlanjut pada sistem ketika risiko yang diketahui tidak didokumentasikan, tidak diungkapkan, dan tidak ditangani.
 
 Konsekuensinya ditetapkan dalam [§7 Hasil Sertifikasi](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes).
@@ -617,7 +617,7 @@ Mengejar hasil jangka pendek tidak dapat diterima jika secara wajar dapat diperk
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*Reklasifikasi dan tata kelola siklus hidup*) serta **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*Tata kelola Catatan Jenis Data Sistem*));
   - [Catatan Jenis Data Sistem](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [Pengungkapan Dasar Pengawasan Publik](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - **CJS-5.130 §18** (*istilah retensi data dan integritas siklus hidup*),
   - **CJS-5.130 §21** (*istilah ketahanan adversarial dan ketahanan terhadap penyalahgunaan*), dan
   - **CJS-5.130 §17** (*istilah interoperabilitas, portabilitas, dan integritas keluar*) jika berlaku secara material;
@@ -655,7 +655,7 @@ Evaluasi wajib mencerminkan dampak fungsional, bukan label, format, atau tahapan
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 Pengungkapan Dasar Tipe O
 
-Jika **[standar dasar CS-6.305 §7 Tipe O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** berlaku, sertifikasi wajib memverifikasi bahwa [Pengungkapan Dasar Pengawasan Publik](core_05_band_oversight.md#public-oversight-baseline-disclosure) yang diterbitkan (**Tipe O**) mencakup **cakupan tersertifikasi**, yang dipetakan dari:
+Jika **[standar dasar CS-6.305 §7 Tipe O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** berlaku, sertifikasi wajib memverifikasi bahwa [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) yang diterbitkan (**Tipe O**) mencakup **cakupan tersertifikasi**, yang dipetakan dari:
 
 - [Piagam Sistem](../../core_05.040_band_continuity.md#system-charter) yang mengatur;
 - kelas sistem yang ditetapkan; dan
@@ -674,7 +674,7 @@ Setiap penahanan yang dibenarkan wajib disertai pengganti publik terkuat yang se
 
 Sertifikasi wajib menerapkan disiplin privasi berikut terhadap penanganan data:
 
-- *Jenis H, I, N, S, dan Y.* Untuk data **Jenis H**, **Jenis I**, **Jenis N**, **Jenis S**, dan **Jenis Y**, sertifikasi wajib memverifikasi penanganannya memenuhi [rujukan utama privasi](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) yang disebut masing-masing jenis dalam **CS-6.305 (*Jenis dan penanganan informasi*) dan CS-6.310** (*Klasifikasi data*), termasuk [Keniscayaan](../../core_05.035_band_accountability.md#necessity), [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality), minimisasi, serta persetujuan atau kewenangan memadai lainnya.
+- *Jenis H, I, N, S, dan Y.* Untuk data **Jenis H**, **Jenis I**, **Jenis N**, **Jenis S**, dan **Jenis Y**, sertifikasi wajib memverifikasi penanganannya memenuhi [rujukan utama privasi](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) yang disebut masing-masing jenis dalam **CS-6.305 (*Jenis dan penanganan informasi*) dan CS-6.310** (*Klasifikasi data*), termasuk [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality), minimisasi, serta persetujuan atau kewenangan memadai lainnya.
 - *Pemanggilan bersama.* Jika lebih dari satu ranah privasi terkait, [§4.1 Pemanggilan Bersama Privasi (Informasional)](#41-privacy-informational-joint-invocation) juga berlaku.
 - *Label saja tidak cukup.* Label jenis yang benar saja tidak membuktikan kepatuhan privasi.
 - *Jenis W, U, dan T.* Untuk karya **Jenis W**, **Jenis U**, dan **Jenis T**, sertifikasi wajib memverifikasi penghormatan atas kendali pencipta, termasuk:
@@ -778,7 +778,7 @@ Bagian ini adalah subfase **IIb** dari Fase II (Evaluasi). Bagian ini mengelompo
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Baca bersama: definisi Bab Lima [**Def.C3** (*Privasi (Informasional)* — kepala gugus setara*)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) dan [Privasi (Informasional)](../../core_05.040_band_continuity.md#privacy-informational), rujukan utama kepala gugus yang mengatur maknanya.
+- Baca bersama: definisi Bab Lima [**Def.C2** (*Privasi (Informasional)* — kepala gugus setara*)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) dan [Privasi (Informasional)](../../core_05.040_band_continuity.md#privacy-informational), rujukan utama kepala gugus yang mengatur maknanya.
 
 </details>
 
@@ -808,7 +808,7 @@ Jika perkara sertifikasi secara material menyentuh lebih dari satu ranah privasi
 
 **Hal yang wajib ditunjukkan sertifikasi:**
 
-- *Penguatan partisipasi.* [Privasi (Informasional)](../../core_05.040_band_continuity.md#privacy-informational) memungkinkan [Partisipasi](core_05_apex_participation_leg.md#participation-constitutional) yang substantif. Sertifikasi wajib memastikan perlindungan privasi yang menopang suara, musyawarah, perkumpulan, dan gugatan tidak dikalahkan melalui segmentasi, baca-silang, atau tekanan pengungkapan.
+- *Penguatan partisipasi.* [Privasi (Informasional)](../../core_05.040_band_continuity.md#privacy-informational) memungkinkan [Partisipasi](definitions/apex_participation_leg.md#participation-constitutional) yang substantif. Sertifikasi wajib memastikan perlindungan privasi yang menopang suara, musyawarah, perkumpulan, dan gugatan tidak dikalahkan melalui segmentasi, baca-silang, atau tekanan pengungkapan.
 - *Jenis terbuka dan dapat diakses untuk audit.* Standar minimum berlaku dalam dua arah:
   - konten pribadi, relasional, atau keadaan internal dalam bahan **Jenis E**, **Jenis G**, atau **Jenis O** tetap mengikuti penanganan **H**, **I**, atau **N**;
   - suatu ranah privasi tidak dengan sendirinya membenarkan penahanan data **Jenis O** atau **Jenis E** melebihi penahanan terbatas yang diizinkan aturan masing-masing; dan
@@ -919,10 +919,10 @@ Setiap evaluasi ranah:
   - [Bagian C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*isi catatan*);
   - [§2](#2-system-class-evaluation) (*evaluasi kelas sistem*); keluarga pengukuran Kesinambungan (*Jejak Ekologis sebagai pengukuran konstitusional*); **Pasal I-B** (*Jejak Ekologis dan Transparansi*);
   - [Jejak Ekologis](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [Dampak Material](core_05_band_oversight.md#material-impact),
+  - [Dampak Material](definitions/materiality_and_scrutiny.md#material-impact),
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency),
-  - [Transparansi](core_05_band_oversight.md#transparency), dan
-  - [Integritas Epistemik](core_05_band_oversight.md#epistemic-integrity) (Bab Lima);
+  - [Transparansi](definitions/transparency_and_audit.md#transparency), dan
+  - [Integritas Epistemik](definitions/truth_and_publication.md#epistemic-integrity) (Bab Lima);
   - [Prasyarat Lingkungan](../../core_05.040_band_continuity.md#environmental-preconditions) dan
   - [Integritas Ekologis](../../core_05.040_band_continuity.md#ecological-integrity) jika terkait secara material.
 - Hulu: Prinsip Bab Satu
@@ -961,8 +961,8 @@ Sertifikasi keselarasan sistem wajib mengevaluasi **jejak ekologis** sebagai bag
 Proses sertifikasi wajib menentukan apakah aliran lingkungan yang dapat diatribusikan — energi, bahan, emisi, kualitas udara, kualitas air, penggunaan air, penggunaan lahan, dan beban terkait — telah:
 
 - diidentifikasi sepanjang siklus hidup sistem yang relevan secara material dan hubungan [Ketergantungan](../../core_05.040_band_continuity.md#dependency);
-- dievaluasi berdasarkan [Dampak Material](core_05_band_oversight.md#material-impact); dan
-- diungkapkan atau ditahan hanya sejauh diizinkan [Transparansi](core_05_band_oversight.md#transparency), [Integritas Epistemik](core_05_band_oversight.md#epistemic-integrity), dan kewajiban transparansi yang berlaku.
+- dievaluasi berdasarkan [Dampak Material](definitions/materiality_and_scrutiny.md#material-impact); dan
+- diungkapkan atau ditahan hanya sejauh diizinkan [Transparansi](definitions/transparency_and_audit.md#transparency), [Integritas Epistemik](definitions/truth_and_publication.md#epistemic-integrity), dan kewajiban transparansi yang berlaku.
 
 Prinsip-prinsip dalam [§5 Evaluasi Lantai Hak dan Ranah](#5-rights-floor-and-domain-evaluations) berlaku untuk evaluasi ini, seperti untuk semua evaluasi ranah: evaluasi wajib mencerminkan dampak fungsional dan batas sistem, bukan hanya cakupan nominal, label pemasaran, atau pembingkaian siklus hidup parsial. Jika memungkinkan secara praktis, peninjau juga wajib membandingkan bahaya lingkungan signifikan sistem dengan alternatif yang realistis.
 
@@ -991,13 +991,13 @@ Prinsip dan cacat dalam [§5](#5-rights-floor-and-domain-evaluations) (*Evaluasi
   - [Bagian C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*isi catatan*);
   - [§2](#2-system-class-evaluation) (*evaluasi kelas sistem*); keluarga pengukuran Partisipasi (*Keagenan Pendidikan sebagai pengukuran konstitusional*); **Pasal IV** (*Hak atas Pendidikan yang Berpusat pada Makhluk Sadar*);
   - [Keagenan Pendidikan](../../core_05.055_band_participation.md#educational-agency),
-  - [Keagenan Bermakna](../../core_05.055_band_participation.md#meaningful-agency),
+  - [Keagenan Bermakna](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [Keterikatan Sistemik](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [Kemampuan Digugat](../../core_05.035_band_accountability.md#contestability),
-  - [Transparansi](core_05_band_oversight.md#transparency),
-  - [Kemampuan Diaudit](core_05_band_oversight.md#auditability),
-  - [Pemaksaan dan Manipulasi](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [Materialitas](core_05_band_oversight.md#materiality), dan
+  - [Kemampuan Digugat](../../definitions/accountability_and_redress.md#contestability),
+  - [Transparansi](definitions/transparency_and_audit.md#transparency),
+  - [Kemampuan Diaudit](definitions/transparency_and_audit.md#auditability),
+  - [Pemaksaan dan Manipulasi](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Materialitas](definitions/materiality_and_scrutiny.md#materiality), dan
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency) (Bab Lima).
 - Hulu: Prinsip Bab Satu
   - [§3.1 Keadilan](core_01_a_values_principles.md#31-fairness) (terutama [§3.1.1 Akses dan Kesempatan](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1042,7 +1042,7 @@ Bagian ini tidak menetapkan aturan tentang bagaimana pendidikan itu sendiri dija
 
 Sertifikasi wajib memeriksa apakah jalur pembelajaran dan kredensial yang benar-benar diandalkan makhluk sadar memberi mereka cara nyata untuk membangun keterampilan — bukan hanya sertifikat yang terlihat bagus di atas kertas — dan apakah makhluk sadar tetap memiliki cara praktis untuk berlatih ulang, terus belajar, dan melewati masa transisi ketika keterampilan yang mereka perlukan berubah secara signifikan.
 
-Peninjau juga wajib menguji apakah keputusan pemeringkatan, penilaian, rekomendasi, dan penempatan oleh sistem dapat dilihat, diaudit, dan digugat, sebagaimana diwajibkan **Pasal IV-C** (*Pembelajaran Sepanjang Hayat dan Adaptif serta Kemampuan Menggugat*). Tingkat ketatnya pengujian bergantung pada besarnya taruhan ([Materialitas](core_05_band_oversight.md#materiality)) dan tingkat ketergantungan makhluk sadar pada sistem ([Ketergantungan](../../core_05.040_band_continuity.md#dependency)).
+Peninjau juga wajib menguji apakah keputusan pemeringkatan, penilaian, rekomendasi, dan penempatan oleh sistem dapat dilihat, diaudit, dan digugat, sebagaimana diwajibkan **Pasal IV-C** (*Pembelajaran Sepanjang Hayat dan Adaptif serta Kemampuan Menggugat*). Tingkat ketatnya pengujian bergantung pada besarnya taruhan ([Materialitas](definitions/materiality_and_scrutiny.md#materiality)) dan tingkat ketergantungan makhluk sadar pada sistem ([Ketergantungan](../../core_05.040_band_continuity.md#dependency)).
 
 Peninjau wajib mewaspadai:
 
@@ -1087,8 +1087,8 @@ Masalah terdokumentasi yang diperhitungkan berdasarkan [Bab Satu §6 Kepercayaan
   - [Ekstraksi Lintas Sistem](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [Dukungan Lintas Sistem yang Proporsional](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency),
-  - [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality),
+  - [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality),
   - [Jejak Ekologis](../../core_05.040_band_continuity.md#ecological-footprint), dan
   - [Keberlanjutan](../../core_05.040_band_continuity.md#sustainability) (Bab Lima).
 - Hulu: Prinsip Bab Satu
@@ -1163,8 +1163,8 @@ Rinciannya diatur di tempat lain:
     - investasi kembali ke ekosistem; dan
     - pengimbangan atau pemulihan beban ekologis.
   - **Uji kecukupan:** [Dukungan Lintas Sistem yang Proporsional](../../core_05.040_band_continuity.md#proportionate-cross-system-support) mensyaratkan kecukupan substantif, bukan label atau transfer satu kali. Kecukupan dinilai berdasarkan:
-    - [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness) dan
-    - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality),
+    - [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness) dan
+    - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality),
     dan diskalakan berdasarkan:
     - [Jejak Ekologis](../../core_05.040_band_continuity.md#ecological-footprint) dan
     - [Keberlanjutan](../../core_05.040_band_continuity.md#sustainability).
@@ -1188,7 +1188,7 @@ Sertifikasi wajib menjawab dua pertanyaan:
 - **Apa yang diambil sistem?** Apakah peta sistem yang bergantung dan catatan arus sumber daya yang dapat diaudit, sebagaimana diwajibkan **Pasal V-A** (*Pemetaan Ketergantungan dan Transparansi Arus Sumber Daya*), menunjukkan sumber daya, barang, layanan, tenaga kerja, informasi, atau uang yang diambil sistem dari infrastruktur atau fondasi bersama yang menjadi sandarannya?
 - **Apa yang dikembalikan sistem?** Apakah aliran pengembaliannya — berupa sumber daya, barang, layanan, tenaga kerja, informasi, atau uang — benar-benar berjumlah cukup sebagai dukungan berdasarkan [Dukungan Lintas Sistem yang Proporsional](../../core_05.040_band_continuity.md#proportionate-cross-system-support)?
 
-Sertifikasi wajib menilai keadilan dan proporsionalitas keduanya berdasarkan [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness) dan [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality), dengan mempertimbangkan:
+Sertifikasi wajib menilai keadilan dan proporsionalitas keduanya berdasarkan [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness) dan [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality), dengan mempertimbangkan:
 
 - seberapa penting infrastruktur bersama itu (kelas sistemnya berdasarkan [§2 Evaluasi Kelas Sistem](#2-system-class-evaluation), jika ditetapkan);
 - seberapa timpang ketergantungannya;
@@ -1258,12 +1258,12 @@ Kesenjangan dukungan yang terdokumentasi diperhitungkan berdasarkan [Bab Satu §
 - Hulu:
   - [Bagian C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*isi catatan*);
   - [§2](#2-system-class-evaluation) (*evaluasi kelas sistem*); keluarga pengukuran Partisipasi (*Keadilan Substantif serta Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional sebagai pengukuran konstitusional*); **Pasal VI-C** (*Nondiskriminasi*);
-  - [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Karakteristik yang Dilindungi](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Karakteristik yang Dilindungi](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [Bahasa, Budaya, dan Warisan](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [Keniscayaan](../../core_05.035_band_accountability.md#necessity), dan
-  - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality) (Bab Lima).
+  - [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity), dan
+  - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality) (Bab Lima).
 - Hulu: Prinsip Bab Satu
   - [§3.1 Keadilan](core_01_a_values_principles.md#31-fairness) (terutama [§3.1.2 Manfaat dan Beban](core_01_a_values_principles.md#312-benefits-and-burdens)) dan
   - [§11.4 Konsentrasi Sumber Daya dan Ketergantungan](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*pengendalian akses; peningkatan tahap di §5.4.2*).
@@ -1272,7 +1272,7 @@ Kesenjangan dukungan yang terdokumentasi diperhitungkan berdasarkan [Bab Satu §
   - [Bagian C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*integritas catatan*);
   - [Bagian C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*gerbang masukan terverifikasi*);
   - [Bagian B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*ketidakselarasan pola diskriminasi dan pengelakan melalui proksi*).
-- Baca bersama: kewajiban adjudikasi dan operasi **Pasal VI-C** (*Nondiskriminasi*) jika sertifikasi menjadi gerbang bagi akses forum, administrasi, atau penegakan; [*Status Nondiskriminasi, Karakteristik yang Dilindungi, Martabat, Pengendalian Sinyal Intim, dan **Pasal VII-E** (*Layanan seksual komersial dengan persetujuan orang dewasa dan eksploitasi seksual*)*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- Baca bersama: kewajiban adjudikasi dan operasi **Pasal VI-C** (*Nondiskriminasi*) jika sertifikasi menjadi gerbang bagi akses forum, administrasi, atau penegakan; [*Status Nondiskriminasi, Karakteristik yang Dilindungi, Martabat, Pengendalian Sinyal Intim, dan **Pasal VII-E** (*Layanan seksual komersial dengan persetujuan orang dewasa dan eksploitasi seksual*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - Subbagian:
   - [§5.4.1](#541-evaluation-requirement) (*persyaratan evaluasi*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*penskalaan dan eskalasi kelas sistem*);
@@ -1287,7 +1287,7 @@ Kesenjangan dukungan yang terdokumentasi diperhitungkan berdasarkan [Bab Satu §
 
 Bagian ini berlaku jika sistem yang berdampak material secara material mengklasifikasikan, memeringkat, menetapkan harga, menjadi gerbang, mengecualikan, atau mengalokasikan beban dan manfaat di antara makhluk sadar — termasuk melalui aturan kelayakan, fitur model, logika pemeringkatan, kebijakan platform, atau jalur keputusan sebanding.
 
-Sertifikasi keselarasan sistem wajib mengevaluasi **nondiskriminasi** berdasarkan **Pasal VI-C** (*Nondiskriminasi*), [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness), dan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) jika pemicu materialitas berlaku.
+Sertifikasi keselarasan sistem wajib mengevaluasi **nondiskriminasi** berdasarkan **Pasal VI-C** (*Nondiskriminasi*), [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness), dan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) jika pemicu materialitas berlaku.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 Persyaratan Evaluasi
@@ -1296,16 +1296,16 @@ Sertifikasi keselarasan sistem wajib mengevaluasi **nondiskriminasi** berdasarka
 
 Proses sertifikasi wajib menentukan apakah jalur keputusan yang secara material diandalkan sistem membebankan beban, pengecualian, atau bahaya material kepada makhluk sadar berdasarkan salah satu dari hal berikut:
 
-- [Karakteristik yang Dilindungi](../../core_05.055_band_participation.md#protected-characteristics);
+- [Karakteristik yang Dilindungi](../../definitions/community_and_fairness.md#protected-characteristics);
 - proksinya; atau
 - pengelompokan sewenang-wenang yang digunakan sebagai pengganti fungsional, termasuk spesialisasi bahasa, budaya, dan warisan berdasarkan [Bahasa, Budaya, dan Warisan](../../core_05.040_band_continuity.md#language-culture-and-heritage).
 
 Evaluasi, yang diskalakan menurut [taruhan material](core_00_preamble.md#material-stake), wajib:
 
-- menguji pola beban dan manfaat berdasarkan [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness); dan
-- menguji risiko proksi atau dampak yang tidak proporsional berdasarkan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
+- menguji pola beban dan manfaat berdasarkan [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness); dan
+- menguji risiko proksi atau dampak yang tidak proporsional berdasarkan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
-Perlakuan berbeda hanya dapat diterima jika dibenarkan oleh [Keniscayaan](../../core_05.035_band_accountability.md#necessity), [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality), dan keadilan substantif yang terdokumentasi. Evaluasi wajib mencerminkan dampak fungsional, bukan netralitas nominal, niat yang dinyatakan, atau label saja.
+Perlakuan berbeda hanya dapat diterima jika dibenarkan oleh [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality), dan keadilan substantif yang terdokumentasi. Evaluasi wajib mencerminkan dampak fungsional, bukan netralitas nominal, niat yang dinyatakan, atau label saja.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 Penskalaan dan Eskalasi Kelas Sistem
@@ -1346,15 +1346,15 @@ Diskriminasi melalui proksi atau ketidakadilan substantif yang terdokumentasi di
 - Hulu:
   - [Bagian C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*isi catatan*);
   - [§2](#2-system-class-evaluation) (*evaluasi kelas sistem*); keluarga pengukuran Partisipasi (*Aksesibilitas sebagai pengukuran konstitusional*); **Pasal VI-D** (*Aksesibilitas*);
-  - [Aksesibilitas](../../core_05.055_band_participation.md#accessibility),
-  - [Materialitas](core_05_band_oversight.md#materiality),
+  - [Aksesibilitas](../../definitions/community_and_fairness.md#accessibility),
+  - [Materialitas](definitions/materiality_and_scrutiny.md#materiality),
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency),
-  - [Keagenan Bermakna](../../core_05.055_band_participation.md#meaningful-agency),
-  - [Karakteristik yang Dilindungi](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Keniscayaan](../../core_05.035_band_accountability.md#necessity), dan
-  - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality) (Bab Lima).
+  - [Keagenan Bermakna](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [Karakteristik yang Dilindungi](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity), dan
+  - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality) (Bab Lima).
 - Hulu: Prinsip Bab Satu
   - [§3.1.5 Kapabilitas Saat Ini dan Bantuan Proaktif](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*kebutuhan yang berubah dalam §5.5.2; perlindungan saat tidak ada jawaban dalam §5.5.3*),
   - [§7.1 Disiplin Pembatasan](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1395,7 +1395,7 @@ Kendali tersebut dapat dilakukan melalui:
 
 Aksesibilitas pendidikan tetap diatur oleh **Pasal IV-A** (*Akses Pendidikan Setara*), dan tidak ada ketentuan di sini yang mempersempitnya.
 
-Jika berlaku, sertifikasi wajib mengevaluasi **aksesibilitas** berdasarkan **Pasal VI-D** (*Aksesibilitas*) dan [Aksesibilitas](../../core_05.055_band_participation.md#accessibility). Bagian ini tidak menetapkan:
+Jika berlaku, sertifikasi wajib mengevaluasi **aksesibilitas** berdasarkan **Pasal VI-D** (*Aksesibilitas*) dan [Aksesibilitas](../../definitions/community_and_fairness.md#accessibility). Bagian ini tidak menetapkan:
 
 - daftar akomodasi;
 - standar antarmuka;
@@ -1407,7 +1407,7 @@ Hal-hal tersebut diatur dalam dokumen lain yang dapat dirujuk.
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Persyaratan Evaluasi
 
-Sertifikasi wajib memeriksa apakah makhluk sadar benar-benar dapat berpartisipasi dalam ranah yang dikendalikan sistem, bukan hanya apakah fitur formal, antarmuka bawaan, atau akomodasi di atas kertas tersedia. Sertifikasi wajib menguji dampak nyata terhadap partisipasi berdasarkan [Aksesibilitas](../../core_05.055_band_participation.md#accessibility), yang diskalakan menurut [Materialitas](core_05_band_oversight.md#materiality) dan [Ketergantungan](../../core_05.040_band_continuity.md#dependency).
+Sertifikasi wajib memeriksa apakah makhluk sadar benar-benar dapat berpartisipasi dalam ranah yang dikendalikan sistem, bukan hanya apakah fitur formal, antarmuka bawaan, atau akomodasi di atas kertas tersedia. Sertifikasi wajib menguji dampak nyata terhadap partisipasi berdasarkan [Aksesibilitas](../../definitions/community_and_fairness.md#accessibility), yang diskalakan menurut [Materialitas](definitions/materiality_and_scrutiny.md#materiality) dan [Ketergantungan](../../core_05.040_band_continuity.md#dependency).
 
 Peninjau wajib mewaspadai:
 
@@ -1417,12 +1417,12 @@ Peninjau wajib mewaspadai:
 - pengecualian yang bertentangan dengan [Larangan Mengecualikan Makhluk Sadar](../../core_05.055_band_participation.md#sentience-non-exclusion); dan
 - rancangan yang secara tidak langsung menyingkirkan makhluk sadar melalui penjadwalan, pilihan tempat, pemberian kredensial, akses komputasi, atau mekanisme sejenis (penolakan melalui proksi).
 
-Sertifikasi juga wajib menerapkan [Karakteristik yang Dilindungi](../../core_05.055_band_participation.md#protected-characteristics) dan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) terhadap rancangan akomodasi. Setiap batas atas akomodasi wajib didokumentasikan dan memenuhi [Keniscayaan](../../core_05.035_band_accountability.md#necessity), [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality), dan [Keadilan Substantif](../../core_05.055_band_participation.md#substantive-fairness).
+Sertifikasi juga wajib menerapkan [Karakteristik yang Dilindungi](../../definitions/community_and_fairness.md#protected-characteristics) dan [Proksi Karakteristik yang Dilindungi dan Dampak yang Tidak Proporsional](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) terhadap rancangan akomodasi. Setiap batas atas akomodasi wajib didokumentasikan dan memenuhi [Keniscayaan](../../definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality), dan [Keadilan Substantif](../../definitions/community_and_fairness.md#substantive-fairness).
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 Profil dalam Cakupan
 
-Evaluasi wajib menguji partisipasi nyata, bukan kepatuhan di atas kertas, bagi setiap bentuk makhluk sadar dan profil kemampuan dalam cakupan berdasarkan [Aksesibilitas](../../core_05.055_band_participation.md#accessibility):
+Evaluasi wajib menguji partisipasi nyata, bukan kepatuhan di atas kertas, bagi setiap bentuk makhluk sadar dan profil kemampuan dalam cakupan berdasarkan [Aksesibilitas](../../definitions/community_and_fairness.md#accessibility):
 
 - **Profil yang diperhitungkan:** profil sensorik, kognitif, mobilitas, dan komunikasi; profil mengenai cara makhluk sadar terhubung melalui substratnya (**antarmuka substrat**) atau melalui komputasi (**antarmuka komputasi**); serta profil sebanding.
 - **Perubahan kebutuhan seiring waktu:** profil dapat **konstan** (tetap sama), **episodik** (muncul dan menghilang), atau **perkembangan** (berubah seiring perkembangan makhluk sadar). Ketiganya tercakup dengan cara yang sama; masing-masing dinilai berdasarkan kemampuan makhluk sadar saat ini, bukan kemampuan sebelumnya atau label, menurut [Bab Satu §3.1.5 Kapabilitas Saat Ini dan Bantuan Proaktif](core_01_a_values_principles.md#315-present-capability-and-proactive-help).
@@ -1469,11 +1469,11 @@ Hambatan partisipasi yang terdokumentasi diperhitungkan berdasarkan [Bab Satu §
   - [Dapat Dipercaya](../../core_05.040_band_continuity.md#trustworthiness),
   - [Kepercayaan](../../core_05.040_band_continuity.md#trust),
   - [Penurunan Kepercayaan dan Ketergantungan Menyesatkan](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Dapat Digugat](../../core_05.035_band_accountability.md#contestability),
-  - [Pemulihan dan Perbaikan](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [Penyelarasan Insentif](core_05_band_integrative.md#incentive-alignment),
+  - [Dapat Digugat](../../definitions/accountability_and_redress.md#contestability),
+  - [Pemulihan dan Perbaikan](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Penyelarasan Insentif](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Dapat Dipulihkan](../../core_05.040_band_continuity.md#reversibility),
-  - [Materialitas](core_05_band_oversight.md#materiality),
+  - [Materialitas](definitions/materiality_and_scrutiny.md#materiality),
   - [Ketergantungan](../../core_05.040_band_continuity.md#dependency), dan
   - [Risiko](../../core_05.040_band_continuity.md#risk) (Bab Lima).
 - Hulu: Prinsip: Bab Satu
@@ -1531,7 +1531,7 @@ Evaluasi juga harus menguji apakah:
 - imbalan yang tertanam dalam sistem mendorong penipuan atau pengabaian prosedur (**Pasal XIII-D** (*Kendala Penyelarasan Insentif*)); dan
 - sistem dapat pulih dari kegagalan secara jujur, tanpa menyembunyikannya atau diam-diam mencabut hak siapa pun, jika hal itu relevan (**Pasal XIII-F** (*Landasan Ketahanan dan Pemulihan Mandiri*)).
 
-Pengujian disesuaikan dengan [Materialitas](core_05_band_oversight.md#materiality), [Ketergantungan](../../core_05.040_band_continuity.md#dependency), dan [Risiko](../../core_05.040_band_continuity.md#risk).
+Pengujian disesuaikan dengan [Materialitas](definitions/materiality_and_scrutiny.md#materiality), [Ketergantungan](../../core_05.040_band_continuity.md#dependency), dan [Risiko](../../core_05.040_band_continuity.md#risk).
 
 Evaluasi harus mencerminkan dampak fungsional sepanjang waktu, skala, dan ketergantungan, bukan:
 

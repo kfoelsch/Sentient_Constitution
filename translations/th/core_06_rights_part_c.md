@@ -155,9 +155,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 - [เชื่อมั่น](../../core_05.040_band_continuity.md#trust) · [โอ](../../core_05.040_band_continuity.md#trust) · [ม](../../core_05.040_band_continuity.md#trust-a) · [ก](../../core_05.040_band_continuity.md#trust-a) · [ค](../../core_05.040_band_continuity.md#trust-c)
 - [ความน่าเชื่อถือ](../../core_05.040_band_continuity.md#trustworthiness) · [โอ](../../core_05.040_band_continuity.md#trustworthiness) · [ม](../../core_05.040_band_continuity.md#trustworthiness-a) · [ก](../../core_05.040_band_continuity.md#trustworthiness-a) · [ค](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
-- [ศรัทธาที่ดี](../../core_05.035_band_accountability.md#good-faith) · [โอ](../../core_05.035_band_accountability.md#good-faith) · [ม](../../core_05.035_band_accountability.md#good-faith-a) · [ก](../../core_05.035_band_accountability.md#good-faith-a) · [ค](../../core_05.035_band_accountability.md#good-faith-c)
-- [การรายงานที่ได้รับการคุ้มครอง (การแจ้งเบาะแส)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [โอ](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [ม](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [ก](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [ค](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
+- [ศรัทธาที่ดี](../../definitions/truth_and_publication.md#good-faith) · [โอ](../../definitions/truth_and_publication.md#good-faith) · [ม](../../definitions/truth_and_publication.md#good-faith-a) · [ก](../../definitions/truth_and_publication.md#good-faith-a) · [ค](../../definitions/truth_and_publication.md#good-faith-c)
+- [การรายงานที่ได้รับการคุ้มครอง (การแจ้งเบาะแส)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [โอ](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [ม](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [ก](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [ค](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -201,9 +201,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การชดใช้และการแก้ไข](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [โอ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ม](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ก](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ค](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [ระบบการเยียวยา](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [โอ](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [ม](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [ก](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [ค](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [ความละเอียดทันเวลา](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [โอ](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ม](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [ก](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [ค](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [การชดใช้และการแก้ไข](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [โอ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ม](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ก](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ค](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [ระบบการเยียวยา](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [โอ](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [ม](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [ก](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [ค](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [ความละเอียดทันเวลา](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [โอ](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ม](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [ก](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [ค](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -219,7 +219,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - การแก้ไขตามสัดส่วน
 
   การชดเชยและการแก้ไขผลกระทบที่มีสาระสำคัญอยู่ภายใต้การควบคุมของ **บทที่ห้า** คำจำกัดความอิสระ (*การชดเชยและการแก้ไข*)
-- **ความทนทานของระบบการรักษา:** รีเดรสต้องมีของจริง [ระบบการเยียวยา](../../core_05.035_band_accountability.md#remedy-system-constitutional) — ความสามารถของสถาบันที่ยั่งยืน ไม่ใช่แนวทางการเยียวยากระดาษ — โดยมีค่าใช้จ่ายในการแก้ไขเป็นภาระของผู้รับผิดชอบ เช่น [บทที่หนึ่ง §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*การแก้ไขและการเยียวยา*) จำเป็นต้องมี
+- **ความทนทานของระบบการรักษา:** รีเดรสต้องมีของจริง [ระบบการเยียวยา](../../definitions/accountability_and_redress.md#remedy-system-constitutional) — ความสามารถของสถาบันที่ยั่งยืน ไม่ใช่แนวทางการเยียวยากระดาษ — โดยมีค่าใช้จ่ายในการแก้ไขเป็นภาระของผู้รับผิดชอบ เช่น [บทที่หนึ่ง §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*การแก้ไขและการเยียวยา*) จำเป็นต้องมี
 - **แก้ไขทันเวลา:** การเข้าถึงภาคปฏิบัติประกอบด้วย:
   - การบริโภคแบบจำกัดเวลา
   - รับทราบ; และ
@@ -240,7 +240,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 - [เชื่อมั่น](../../core_05.040_band_continuity.md#trust) · [โอ](../../core_05.040_band_continuity.md#trust) · [ม](../../core_05.040_band_continuity.md#trust-a) · [ก](../../core_05.040_band_continuity.md#trust-a) · [ค](../../core_05.040_band_continuity.md#trust-c)
 - [ความน่าเชื่อถือ](../../core_05.040_band_continuity.md#trustworthiness) · [โอ](../../core_05.040_band_continuity.md#trustworthiness) · [ม](../../core_05.040_band_continuity.md#trustworthiness-a) · [ก](../../core_05.040_band_continuity.md#trustworthiness-a) · [ค](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -269,9 +269,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การจัดตำแหน่งสิ่งจูงใจ](core_05_band_integrative.md#ความสอดคลองของสงจงใจ) · [โอ](core_05_band_integrative.md#ความสอดคลองของสงจงใจ) · [ม](core_05_band_integrative.md#incentive-alignment-a) · [ก](core_05_band_integrative.md#incentive-alignment-a) · [ค](core_05_band_integrative.md#incentive-alignment-c)
+- [การจัดตำแหน่งสิ่งจูงใจ](definitions/markets_incentives_innovation.md#ความสอดคลองของสงจงใจ) · [โอ](definitions/markets_incentives_innovation.md#ความสอดคลองของสงจงใจ) · [ม](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [ก](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [ค](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [ความน่าเชื่อถือ](../../core_05.040_band_continuity.md#trustworthiness) · [โอ](../../core_05.040_band_continuity.md#trustworthiness) · [ม](../../core_05.040_band_continuity.md#trustworthiness-a) · [ก](../../core_05.040_band_continuity.md#trustworthiness-a) · [ค](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [หน่วยงานที่มีความหมาย](../../core_05.055_band_participation.md#meaningful-agency) · [โอ](../../core_05.055_band_participation.md#meaningful-agency) · [ม](../../core_05.055_band_participation.md#meaningful-agency-a) · [ก](../../core_05.055_band_participation.md#meaningful-agency-a) · [ค](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [หน่วยงานที่มีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency) · [โอ](../../definitions/agency_consent_expression.md#meaningful-agency) · [ม](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [ก](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [ค](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -318,10 +318,10 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [โอ](../../core_05.035_band_accountability.md#necessity) · [ม](../../core_05.035_band_accountability.md#necessity-a) · [ก](../../core_05.035_band_accountability.md#necessity-a) · [ค](../../core_05.035_band_accountability.md#necessity-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [โอ](../../definitions/harm_and_proportionality.md#necessity) · [ม](../../definitions/harm_and_proportionality.md#necessity-a) · [ก](../../definitions/harm_and_proportionality.md#necessity-a) · [ค](../../definitions/harm_and_proportionality.md#necessity-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -372,8 +372,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 - [การรักษาตนเอง](../../core_05.040_band_continuity.md#self-healing) · [โอ](../../core_05.040_band_continuity.md#self-healing) · [ม](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [ก](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [ค](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) · [โอ](../../core_05.040_band_continuity.md#reversibility) · [ม](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ก](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ค](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [ความล้มเหลวแบบเรียงซ้อน](../../core_05.040_band_continuity.md#cascading-failure) · [โอ](../../core_05.040_band_continuity.md#cascading-failure) · [ม](../../core_05.040_band_continuity.md#cascading-failure-a) · [ก](../../core_05.040_band_continuity.md#cascading-failure-a) · [ค](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
 - [ภาระที่หลีกเลี่ยงได้](../../core_05.040_band_continuity.md#avoidable-burden) · [โอ](../../core_05.040_band_continuity.md#avoidable-burden) · [ม](../../core_05.040_band_continuity.md#avoidable-burden-a) · [ก](../../core_05.040_band_continuity.md#avoidable-burden-a) · [ค](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -387,19 +387,19 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 - **สิ่งนี้ต้องการ:** ทุกระบบที่ครอบคลุมในบทความนี้จะต้องสามารถกู้คืนจากความล้มเหลวได้ ยิ่งระบบมีผลกระทบมากเท่าไร คนอื่นๆ ก็จะยิ่งต้องพึ่งพามันมากขึ้นเท่านั้น และยิ่งมีความเสี่ยงมากขึ้นเท่าไร การฟื้นตัวจะต้องแข็งแกร่งขึ้นเท่านั้น ตามนี้ครับ [**10 การออกแบบความยืดหยุ่นและการรักษาตนเอง**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) ใน **บทที่หนึ่ง** และ [**การรักษาตนเอง**](../../core_05.040_band_continuity.md#self-healing) ใน **บทที่ห้า**.
   - กฎทางเทคนิคโดยละเอียดสำหรับวิธีสร้างการกู้คืนอยู่ในข้อความการใช้งาน: [**ซีเอส-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*การออกแบบ การทดสอบ การตรวจสอบ และการปรับใช้*) [**ซีเอส-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*ความยั่งยืนที่ปรับตัวได้และความยืดหยุ่นของระบบนิเวศ*) และ [**ซีเอส-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*ความต่อเนื่องแบบกระจายอำนาจและความยืดหยุ่นของพาร์ติชัน*)
   - ข้อความการใช้งานนั้นสามารถเพิ่มรายละเอียดได้ แต่ไม่สามารถทำให้บทความนี้อ่อนแอลงได้
-- **แจ้งปัญหาในเวลา:** ระบบจะต้องตรวจพบข้อผิดพลาด การชะลอตัว การพังทลายบางส่วน และการละเมิดข้อจำกัดตามรัฐธรรมนูญอย่างรวดเร็วเพียงพอและมองเห็นได้ชัดเจนเพียงพอ เพื่อให้เป็นไปตามมาตรฐานการเก็บบันทึกข้อมูลใน **ข้อ XVI-ก** (*การตรวจสอบและหลักฐานที่สังเกตได้*) ([ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ)). สิ่งนี้ใช้กับกระบวนการกู้คืนไม่ใช่เฉพาะกับการทำงานปกติเท่านั้น
+- **แจ้งปัญหาในเวลา:** ระบบจะต้องตรวจพบข้อผิดพลาด การชะลอตัว การพังทลายบางส่วน และการละเมิดข้อจำกัดตามรัฐธรรมนูญอย่างรวดเร็วเพียงพอและมองเห็นได้ชัดเจนเพียงพอ เพื่อให้เป็นไปตามมาตรฐานการเก็บบันทึกข้อมูลใน **ข้อ XVI-ก** (*การตรวจสอบและหลักฐานที่สังเกตได้*) ([ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ)). สิ่งนี้ใช้กับกระบวนการกู้คืนไม่ใช่เฉพาะกับการทำงานปกติเท่านั้น
 - **เก็บความเสียหายไว้:** การกู้คืนจะต้องจำกัดขอบเขตของความล้มเหลว ขณะกำลังกู้คืน ระบบจะต้องไม่:
   - ส่งต่อความล้มเหลวไปยังส่วนอื่นหรือระบบอื่น (ดู [ความล้มเหลวแบบเรียงซ้อน](../../core_05.040_band_continuity.md#cascading-failure));
   - เปลี่ยนแปลงข้อมูลที่เก็บไว้ ข้อมูลประจำตัว ภาระผูกพัน หรือการตั้งค่าที่เป็นของความรู้สึก ผู้ปฏิบัติงาน หรือระบบอื่น ๆ **ข้างนอก** พื้นที่ที่ได้ประกาศไว้ว่าชำรุดและอยู่ระหว่างการซ่อมแซม
-    - ข้อยกเว้นประการเดียวคือการเปลี่ยนแปลงที่ได้รับการบันทึกและติดตามได้จากใครก็ตามที่ทำการเปลี่ยนแปลงนั้น **ข้อ XVI-ก** (*การตรวจสอบและหลักฐานที่สังเกตได้*) ([ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ)) และในกรณีที่ผู้อื่นได้รับผลกระทบอย่างมีนัยสำคัญ จะต้องแจ้งให้ทราบตามสัดส่วน การอนุญาต หรือการส่งมอบที่พวกเขาสามารถท้าทายได้ ซึ่งสอดคล้องกับ **บทที่หก**;
+    - ข้อยกเว้นประการเดียวคือการเปลี่ยนแปลงที่ได้รับการบันทึกและติดตามได้จากใครก็ตามที่ทำการเปลี่ยนแปลงนั้น **ข้อ XVI-ก** (*การตรวจสอบและหลักฐานที่สังเกตได้*) ([ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ)) และในกรณีที่ผู้อื่นได้รับผลกระทบอย่างมีนัยสำคัญ จะต้องแจ้งให้ทราบตามสัดส่วน การอนุญาต หรือการส่งมอบที่พวกเขาสามารถท้าทายได้ ซึ่งสอดคล้องกับ **บทที่หก**;
   - ขยายอำนาจของตนเอง — การอนุญาต การเข้าถึง หรือขอบเขตการดำเนินการที่อาจทำ — นอกเหนือจากที่ถือไว้ก่อนที่จะเกิดความล้มเหลว
 - **เมื่อไม่แน่ใจ ให้ล้มเหลวอย่างปลอดภัย:** หากไม่ชัดเจนว่าการซ่อมแซมอัตโนมัติจะทำงานได้ ระบบจะต้องหยุดการทำงานอย่างปลอดภัย แยกปัญหา (กักกัน) หรือควบคุมด้วยมืออย่างเป็นระเบียบ แทนที่จะพยายามซ่อมแซมที่เป็นเพียงการเดาเท่านั้น เมื่อตัวเลือกมีค่าเท่ากัน ตัวเลือกที่เลิกทำได้ง่ายที่สุดจะชนะภายใต้ [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) การตั้งค่าใน **ข้อ XXIII-B** (*การตั้งค่าความสามารถในการตรวจสอบ ความท้าทาย และความสามารถในการพลิกกลับได้*)
 - **ไม่มีการปกปิด:** การกู้คืนอัตโนมัติจะต้องไม่ซ่อน ลบ หรือชะลอหลักฐานที่จำเป็นในการหาสาเหตุความล้มเหลวที่เกิดขึ้น **ข้อ XXIII** (*การวิเคราะห์สาเหตุที่แท้จริงและการตอบสนองแบบปรับตัว*)
-  - ทุกการดำเนินการกู้คืน ทุกความพยายามในการกู้คืน และทุกความพยายามในการกู้คืนที่ถูกระงับหรือบล็อกจะต้องถูกบันทึกไว้ภายใต้ **ข้อ XVI-ก** (*ความสามารถในการตรวจสอบและหลักฐานที่สังเกตได้*) และแต่ละข้อสามารถถูกท้าทายได้ (ดู [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability)).
+  - ทุกการดำเนินการกู้คืน ทุกความพยายามในการกู้คืน และทุกความพยายามในการกู้คืนที่ถูกระงับหรือบล็อกจะต้องถูกบันทึกไว้ภายใต้ **ข้อ XVI-ก** (*ความสามารถในการตรวจสอบและหลักฐานที่สังเกตได้*) และแต่ละข้อสามารถถูกท้าทายได้ (ดู [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability)).
 - **สิทธิ์จะได้รับการคุ้มครองในโหมดลดขนาด:** เมื่อระบบทำงานในโหมดลดขนาดหรือโหมดสำรอง ระบบยังคงต้องป้องกัน **บทที่หก** ชั้นสิทธิ. หากทำไม่ได้ ก็จะต้องทำให้ปัญหาบานปลายอย่างเปิดเผย แทนที่จะตัดความคุ้มครองเหล่านั้นออกไปอย่างเงียบๆ
   - การคุ้มครอง Rights Floor ที่อ่อนแอลงอย่างเงียบๆ ในนามของ "การรักษาตนเอง" ถือเป็นการละเมิดรัฐธรรมนูญฉบับนี้ กรณีดังกล่าวตกอยู่ภายใต้ **ข้อ XIII-C** (*การห้ามการไว้วางใจที่ผิดพลาดและการพึ่งพาที่ทำให้เข้าใจผิด*) (การห้ามการไว้วางใจที่ผิดพลาด) และ **ข้อ XXVII** (*การกำกับดูแลการเปลี่ยนแปลง ความต่อเนื่อง และการปรับฐานใหม่*) (การกำกับดูแลการเปลี่ยนแปลง)
 - **ข้อจำกัดของระบบที่ทำงานด้วยตัวเอง:** เมื่อระบบอิสระสูงซ่อมแซมตัวเอง **ข้อ XIII-E** (*ใช้ระบบอัตโนมัติระดับสูงและความสมบูรณ์ของกระบวนการที่ใช้เครื่องมือเป็นสื่อกลาง*)
-  - อำนาจในการฟื้นตัวไม่อาจถูกใช้เพื่อเลี่ยงสิทธิในการท้าทายของใครก็ได้ (ดู [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability)) ความท้าทายภายใต้ **ข้อ XIII-A** (*ความน่าเชื่อถือและความน่าเชื่อถือพื้นฐาน*) หรือการตรวจสอบโดยอิสระภายใต้ **ข้อ XVI** (*การตรวจสอบ ความโปร่งใส และการตรวจสอบที่เป็นอิสระ*)
+  - อำนาจในการฟื้นตัวไม่อาจถูกใช้เพื่อเลี่ยงสิทธิในการท้าทายของใครก็ได้ (ดู [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability)) ความท้าทายภายใต้ **ข้อ XIII-A** (*ความน่าเชื่อถือและความน่าเชื่อถือพื้นฐาน*) หรือการตรวจสอบโดยอิสระภายใต้ **ข้อ XVI** (*การตรวจสอบ ความโปร่งใส และการตรวจสอบที่เป็นอิสระ*)
 - **วิธีแก้ปัญหาไม่ใช่การแก้ไข:** หากการกู้คืนอัตโนมัติทำให้ระบบทำงานอีกครั้งแต่ยังมีข้อบกพร่องที่ทราบอยู่ สถานะของระบบจะเป็นแบบชั่วคราว ไม่ใช่ที่สิ้นสุด มันจะต้องดำเนินการ:
   - หน้าที่เปิดเพื่อค้นหาสาเหตุที่แท้จริงภายใต้ **ข้อ XXIII** (*การวิเคราะห์สาเหตุที่แท้จริงและการตอบสนองแบบปรับตัว*);
   - กำหนดเวลาที่เปิดเผยเมื่อคาดว่าจะแก้ไขข้อบกพร่องภายใต้ **ข้อ XVI-ก** (*การตรวจสอบและหลักฐานที่สังเกตได้*)
@@ -418,8 +418,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [โอ](../../core_05.035_band_accountability.md#necessity) · [ม](../../core_05.035_band_accountability.md#necessity-a) · [ก](../../core_05.035_band_accountability.md#necessity-a) · [ค](../../core_05.035_band_accountability.md#necessity-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [โอ](../../definitions/harm_and_proportionality.md#necessity) · [ม](../../definitions/harm_and_proportionality.md#necessity-a) · [ก](../../definitions/harm_and_proportionality.md#necessity-a) · [ค](../../definitions/harm_and_proportionality.md#necessity-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [การใช้กำลัง](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [โอ](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [ม](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [ก](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [ค](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -469,8 +469,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [โอ](../../core_05.035_band_accountability.md#necessity) · [ม](../../core_05.035_band_accountability.md#necessity-a) · [ก](../../core_05.035_band_accountability.md#necessity-a) · [ค](../../core_05.035_band_accountability.md#necessity-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [โอ](../../definitions/harm_and_proportionality.md#necessity) · [ม](../../definitions/harm_and_proportionality.md#necessity-a) · [ก](../../definitions/harm_and_proportionality.md#necessity-a) · [ค](../../definitions/harm_and_proportionality.md#necessity-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [ขอบเขตภายในรัฐที่ได้รับการคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [โอ](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [ม](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [ก](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [ค](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -515,7 +515,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - การสอบสวนพฤติกรรมที่ผิดกฎหมายอย่างร้ายแรงที่มีสาระสำคัญ
 - **การอนุญาตที่เป็นอิสระ:** มาตรการแอบแฝงที่ล่วงล้ำ รวมถึงขั้นตอนการสืบสวนที่มีข้อจำกัดด้านความลับ จำเป็นต้องได้รับอนุญาตล่วงหน้าผ่านกระบวนการอิสระที่ชอบด้วยกฎหมาย
   - ข้อยกเว้น: ในกรณีที่จำเป็นต้องดำเนินการในทันทีเพื่อป้องกันอันตรายที่ใกล้เข้ามาและทางวัตถุ และการอนุญาตที่ล่าช้าจะทำให้วัตถุประสงค์ดังกล่าวล้มเหลว
-  - การใช้งานในกรณีฉุกเฉินจะต้องกระตุ้นให้มีการทบทวนภายหลังและการเก็บรักษาบันทึกภายใต้ทันที [การเก็บรักษาหลักฐาน](core_05_band_oversight.md#การรกษาหลกฐาน)และพ้นกำหนดอัตโนมัติโดยไม่ได้รับการอนุญาตใหม่ทันเวลา
+  - การใช้งานในกรณีฉุกเฉินจะต้องกระตุ้นให้มีการทบทวนภายหลังและการเก็บรักษาบันทึกภายใต้ทันที [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#การรกษาหลกฐาน)และพ้นกำหนดอัตโนมัติโดยไม่ได้รับการอนุญาตใหม่ทันเวลา
 - **ไม่มีการหลบเลี่ยงการต่อต้านบายพาส:** ห้ามมิให้สถาบันใดได้รับ ร้องขอ ซื้อ รับ ฟอก หรือใช้ข้อมูลผ่านทางสิ่งต่อไปนี้ เพื่อหลีกเลี่ยงข้อจำกัดทางรัฐธรรมนูญที่จะนำมาใช้หากรวบรวมหรือรับข้อมูลโดยตรง:
   - พันธมิตรต่างประเทศ
   - คนกลาง;
@@ -568,11 +568,11 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 - [อาวุธที่ก่อให้เกิดอันตรายร้ายแรง](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [โอ](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [ม](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [ก](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [ค](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [ความแตกต่างระหว่างนักรบ/ไม่ต่อสู้](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [โอ](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [ม](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [ก](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [ค](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [การไม่ยกเว้นความรู้สึก](../../core_05.055_band_participation.md#sentience-non-exclusion) · [โอ](../../core_05.055_band_participation.md#sentience-non-exclusion) · [ม](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [ก](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [ค](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [โอ](../../core_05.035_band_accountability.md#necessity) · [ม](../../core_05.035_band_accountability.md#necessity-a) · [ก](../../core_05.035_band_accountability.md#necessity-a) · [ค](../../core_05.035_band_accountability.md#necessity-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
-- [ลักษณะที่ได้รับการคุ้มครอง](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [โอ](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [ม](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [ก](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [ค](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [โอ](../../definitions/harm_and_proportionality.md#necessity) · [ม](../../definitions/harm_and_proportionality.md#necessity-a) · [ก](../../definitions/harm_and_proportionality.md#necessity-a) · [ค](../../definitions/harm_and_proportionality.md#necessity-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ลักษณะที่ได้รับการคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [โอ](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [ม](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [ก](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [ค](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [ความเสี่ยงที่มีอยู่](../../core_05.040_band_continuity.md#existential-risk) · [โอ](../../core_05.040_band_continuity.md#existential-risk) · [ม](../../core_05.040_band_continuity.md#existential-risk-a) · [ก](../../core_05.040_band_continuity.md#existential-risk-a) · [ค](../../core_05.040_band_continuity.md#existential-risk-c)
-- [การชดใช้และการแก้ไข](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [โอ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ม](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ก](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ค](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [การชดใช้และการแก้ไข](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [โอ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ม](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ก](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ค](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -632,9 +632,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 - [ระบบสังหารอัตโนมัติ](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [โอ](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [ม](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [ก](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [ค](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [เครื่องมือบังคับบังคับอัตโนมัติ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [โอ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [ม](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [ก](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [ค](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [การบังคับและการจัดการ](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [โอ](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [ม](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [ก](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [ค](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [เงื่อนไขของฝ่ายตรงข้าม ปรับขนาด และถูกเอารัดเอาเปรียบ](core_05_band_oversight.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) · [โอ](core_05_band_oversight.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) · [ม](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [ก](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [ค](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [การตรวจสอบข้อเท็จจริงที่เข้มข้นขึ้น](../../core_05.050_band_oversight.md#heightened-scrutiny) · [โอ](../../core_05.050_band_oversight.md#heightened-scrutiny) · [ม](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [ก](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [ค](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [การบังคับและการจัดการ](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [โอ](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [ม](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [ก](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [ค](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [เงื่อนไขของฝ่ายตรงข้าม ปรับขนาด และถูกเอารัดเอาเปรียบ](definitions/materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) · [โอ](definitions/materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) · [ม](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [ก](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [ค](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [การตรวจสอบข้อเท็จจริงที่เข้มข้นขึ้น](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [โอ](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [ม](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [ก](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [ค](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -644,7 +644,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 บทความนี้กำหนดขอบเขตการตรวจสอบที่เข้มงวดยิ่งขึ้นสำหรับระบบที่อันตรายถึงชีวิตและการบีบบังคับที่เป็นอิสระ:
 
-- **ชั้นการตรวจสอบที่เพิ่มสูงขึ้น:** คลาสระบบสองคลาสอยู่ภายใต้การตรวจสอบภายใต้ [การตรวจสอบข้อเท็จจริงที่เข้มข้นขึ้น](../../core_05.050_band_oversight.md#heightened-scrutiny): :
+- **ชั้นการตรวจสอบที่เพิ่มสูงขึ้น:** คลาสระบบสองคลาสอยู่ภายใต้การตรวจสอบภายใต้ [การตรวจสอบข้อเท็จจริงที่เข้มข้นขึ้น](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny): :
   - **ระบบสังหารอัตโนมัติ** - ระบบที่เลือก มีส่วนร่วม หรือกำหนดเป้าหมายโดยตรงอย่างเป็นรูปธรรม โดยไม่มีการตัดสินของมนุษย์ที่มีความหมายในขณะเดียวกัน
   - **เครื่องมือบังคับบังคับอัตโนมัติ** — ระบบที่ใช้ผลบังคับต่อความรู้สึกผ่านพฤติกรรมการปรับตัวแบบอัตโนมัติ แม้ว่าผลกระทบจะไม่เป็นอันตรายถึงชีวิตก็ตาม
 
@@ -666,7 +666,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 - **วินัยของผู้ต่อสู้ / ผู้ไม่ต่อสู้:** ระบบการสังหารอัตโนมัติจะต้องปฏิบัติตาม **ข้อ XIV-B** (*การใช้กำลัง ความขัดแย้งทางอาวุธ และการจำกัดอำนาจทางการทหาร*) *ความแตกต่างระหว่างนักรบ / ไม่สู้รบ*
   - ระบบที่มีความแม่นยำในการจำแนกประเภท ความทนทานภายใต้เงื่อนไขที่ขัดแย้งหรือปรับขนาด หรือพฤติกรรมในโหมดความล้มเหลวไม่เป็นไปตามข้อกำหนดโดยอิสระ **ข้อ XIV-B** (*การใช้กำลัง ความขัดแย้งทางอาวุธ และการจำกัดอำนาจทางการทหาร*) กระสุนไม่เป็นไปตามข้อกำหนด โดยไม่คำนึงถึงเจตนาของผู้ปฏิบัติงาน
   - **เงื่อนไขของฝ่ายตรงข้าม ปรับขนาด และถูกเอารัดเอาเปรียบ** มีการประเมิน
-- **ปฏิสัมพันธ์ระหว่างความเสี่ยงที่มีอยู่:** ระบบอันตรายถึงชีวิตอัตโนมัติในระดับ ระดับความสามารถ หรือเงื่อนไขการใช้งานที่ส่งผลกระทบอย่างมีนัยสำคัญ **รหัสบทความ-D** (*ความเสี่ยงที่มีอยู่และความสามารถในการฟื้นตัวของระบบนิเวศ*) การตรวจสอบความเสี่ยงที่มีอยู่จะอยู่ภายใต้ข้อกำหนดดังกล่าว [การตรวจสอบอย่างเข้มงวดสูงสุด](../../core_05.050_band_oversight.md#highest-scrutiny).
+- **ปฏิสัมพันธ์ระหว่างความเสี่ยงที่มีอยู่:** ระบบอันตรายถึงชีวิตอัตโนมัติในระดับ ระดับความสามารถ หรือเงื่อนไขการใช้งานที่ส่งผลกระทบอย่างมีนัยสำคัญ **รหัสบทความ-D** (*ความเสี่ยงที่มีอยู่และความสามารถในการฟื้นตัวของระบบนิเวศ*) การตรวจสอบความเสี่ยงที่มีอยู่จะอยู่ภายใต้ข้อกำหนดดังกล่าว [การตรวจสอบอย่างเข้มงวดสูงสุด](../../definitions/materiality_and_scrutiny.md#highest-scrutiny).
   - เฟรมที่ถือว่าระบบดังกล่าวเป็นการขยายขีดความสามารถตามปกติแทนที่จะเป็น **รหัสบทความ-D** (*ความเสี่ยงที่มีอยู่และความสามารถในการฟื้นตัวของระบบนิเวศ*) ไม่เป็นไปตามข้อกำหนด
 - **ปฏิสัมพันธ์ของระบบชั้น:** การจำแนกประเภทการปฏิบัติงาน ความน่าเชื่อถือ และ **CS-3 — การจำแนกและการจัดการระบบ** เส้นทางการกำกับดูแลระดับชั้นเรียนไปยังเลเยอร์ระบบ — **ข้อ XIII-A** (*พื้นฐานความน่าเชื่อถือและความน่าเชื่อถือ*) ข้อมูลพื้นฐานและ **[Corpus_systems.md](../../corpus_systems.md), CS-3 — การจำแนกประเภทและการจัดการระบบ**.
   - ความขัดแย้งคลี่คลายภายใต้ **บทที่หนึ่ง §13.1.5** (*หลักการจำกัดขั้นต่ำ มีกำหนดเวลา และตรวจทานได้*) โดยไม่ทำให้ขั้นต่ำของสิทธิ์แคบลง
@@ -686,10 +686,10 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [ลักษณะที่ได้รับความคุ้มครอง](../../core_05.055_band_participation.md#protected-characteristics) · [O](../../core_05.055_band_participation.md#protected-characteristics) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [ลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics) · [O](../../definitions/community_and_fairness.md#protected-characteristics) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [ความโหดร้าย](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [ขอบเขตสถานะภายในที่ได้รับความคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](../../core_05.035_band_accountability.md#materially-binding-act-record) · [O](../../core_05.035_band_accountability.md#materially-binding-act-record) · [M](../../core_05.035_band_accountability.md#materially-binding-act-record-a) · [A](../../core_05.035_band_accountability.md#materially-binding-act-record-a) · [C](../../core_05.035_band_accountability.md#materially-binding-act-record-c)
@@ -718,7 +718,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - **เหตุฉุกเฉินไม่เขียนกฎใหม่:** การแก้ระเบียบต้องผ่านการอนุมัติอิสระแบบเดียวกัน และใช้ได้เฉพาะกับเหตุการณ์ในอนาคต
   - **การค้นพบไม่ใช่เหตุฉุกเฉิน:** การพบจารชน การรั่วไหล หรือการละเมิดไม่ได้ระงับระเบียบโดยตัวมันเอง
 - **ความสงสัยต้องตั้งอยู่บนการกระทำ:** เปิดการสอบสวนได้ต่อเมื่อมีข้อเท็จจริงเฉพาะเจาะจงและบันทึกไว้เกี่ยวกับการกระทำของผู้มีความรู้สึกเอง สิ่งต่อไปนี้เพียงลำพังไม่เพียงพอ:
-  - [ลักษณะที่ได้รับความคุ้มครอง](../../core_05.055_band_participation.md#protected-characteristics) หรือสิ่งใช้แทน รวมถึงชาติกำเนิดหรือชาติพันธุ์ ศาสนา หรือประเภทฐานรองรับ;
+  - [ลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics) หรือสิ่งใช้แทน รวมถึงชาติกำเนิดหรือชาติพันธุ์ ศาสนา หรือประเภทฐานรองรับ;
   - ความสัมพันธ์ทางครอบครัวในต่างประเทศ หากไม่มีข้อเท็จจริงอื่น;
   - ความเชื่อ การรวมกลุ่ม หรือความเห็นทางการเมืองที่ชอบด้วยกฎหมาย;
   - การติดต่อคนหรือหน่วยงานต่างชาติในกิจวัตรการวิจัย การค้า ชีวิตครอบครัว หรือสื่อสารมวลชน;
@@ -731,8 +731,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - การเข้าถึงผู้มีความรู้สึก วัสดุ หรือระบบที่ทราบว่าหน่วยข่าวกรองฝ่ายปฏิปักษ์มุ่งเป้า
   - **ผู้ใดเป็นฝ่ายปฏิปักษ์:** การกำหนดรัฐหรือองค์กรว่าเป็นฝ่ายปฏิปักษ์เป็นการกระทำที่มีผลผูกพันในสาระสำคัญ ต้องอนุมัติอย่างเป็นอิสระและมีบันทึกการกระทำ ต้องเผยแพร่รายชื่อ ทบทวนตามกำหนดสม่ำเสมอ และการกำหนดหมดอายุหากไม่ต่ออายุ
   - **ประวัติความเสี่ยงรองรับอะไร:** อาจใช้เพื่อคัดกรองเข้มขึ้น จำกัดการเข้าถึง ให้คำชี้แจงเพื่อป้องกัน และเพิ่มการตรวจสอบภายในระเบียบ ความเชื่อมโยงที่มีหลักฐานกับหน่วยข่าวกรองฝ่ายปฏิปักษ์เป็นข้อเท็จจริงเกี่ยวกับการกระทำของบุคคลและเปิดสอบสวนได้ ส่วนการเสี่ยงถูกกดดันเพียงอย่างเดียวบ่งว่าบุคคลอาจเป็นเป้าหมายของฝ่ายนั้น จึงเรียกร้องการคุ้มครองและคัดกรอง ไม่ใช่ความสงสัย
-  - **เส้นแบ่งที่คงอยู่:** เชื้อสาย ชาติพันธุ์ ศาสนา และชาติกำเนิดหรือภูมิหลังทางสังคมไม่ใช่ปัจจัยเสี่ยงในตัวเอง จะนำมาพิจารณาได้ต่อเมื่อมีความเชื่อมโยงปัจจุบันที่มีหลักฐานตามประเภทข้างต้น การใช้ต้องผ่านเกณฑ์ [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) และความเป็นธรรมในสาระตามที่ [ลักษณะที่ได้รับความคุ้มครอง](../../core_05.055_band_participation.md#protected-characteristics) กำหนด และการทบทวนที่เผยแพร่ในหัวข้อ *บันทึกและการทบทวน* ต้องตรวจสอบผลของประวัติต่อกลุ่มต่าง ๆ
-- **ผู้แจ้งเบาะแสและนักข่าวไม่ใช่จารชน:** ห้ามสอบสวนหรือลงโทษการเปิดเผยที่เป็น [การรายงานที่ได้รับความคุ้มครอง](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) และการทำข่าวเกี่ยวกับเรื่องนั้นในฐานะการจารกรรม
+  - **เส้นแบ่งที่คงอยู่:** เชื้อสาย ชาติพันธุ์ ศาสนา และชาติกำเนิดหรือภูมิหลังทางสังคมไม่ใช่ปัจจัยเสี่ยงในตัวเอง จะนำมาพิจารณาได้ต่อเมื่อมีความเชื่อมโยงปัจจุบันที่มีหลักฐานตามประเภทข้างต้น การใช้ต้องผ่านเกณฑ์ [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) และความเป็นธรรมในสาระตามที่ [ลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics) กำหนด และการทบทวนที่เผยแพร่ในหัวข้อ *บันทึกและการทบทวน* ต้องตรวจสอบผลของประวัติต่อกลุ่มต่าง ๆ
+- **ผู้แจ้งเบาะแสและนักข่าวไม่ใช่จารชน:** ห้ามสอบสวนหรือลงโทษการเปิดเผยที่เป็น [การรายงานที่ได้รับความคุ้มครอง](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) และการทำข่าวเกี่ยวกับเรื่องนั้นในฐานะการจารกรรม
   - ห้ามใช้การสอบสวนการรั่วไหลเพื่อระบุตัวแหล่งข่าวของนักข่าวหรือทำให้การรายงานที่ได้รับความคุ้มครองหวาดกลัว เว้นแต่มีข้อพิสูจน์เฉพาะและผ่านการทบทวนอิสระตามที่ *หลักคุ้มครองกิจกรรมที่ได้รับความคุ้มครอง* ใน **มาตรา XIV-A** (*ความมั่นคง ข่าวกรอง และข้อจำกัดอำนาจลับ*) กำหนด
 - **ห้ามทดสอบความภักดี:** การคัดกรองความมั่นคงทดสอบได้เฉพาะสิ่งที่จำเป็นจริงต่อการเข้าถึงข้อมูลคุ้มครองเฉพาะ โดยพิจารณาความน่าเชื่อถือในการจัดการข้อมูลจากการกระทำ ห้ามทดสอบความภักดีทางการเมือง ความเชื่อ หรือตัวตน
   - การปฏิเสธหรือถอนการเข้าถึงต้องแจ้งเหตุผล หากความลับขัดขวางการแจ้งเหตุผลทั้งหมดแก่ผู้ได้รับผลกระทบ ผู้ทบทวนอิสระต้องเห็นเหตุผลนั้น
@@ -756,9 +756,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - เมื่อปิดโดยไม่พบการกระทำผิด ต้องแจ้งผู้มีความรู้สึกเมื่อความลับไม่มีเหตุผลรองรับอีกตาม **มาตรา XIV-A** และบันทึกว่าบุคคลนั้นพ้นข้อกล่าวหา
   - ยกเลิกข้อจำกัดทั้งหมดต่อบุคคลที่พ้นข้อสงสัยและคืนการเข้าถึง
   - ลบหรือแยกเก็บข้อมูลที่เกินความจำเป็นต่อผลการสอบสวน
-  - ความเสียหายจากการสอบสวนก่อให้เกิดสิทธิ [การเยียวยาและแก้ไข](../../core_05.035_band_accountability.md#redress-and-remediation)
+  - ความเสียหายจากการสอบสวนก่อให้เกิดสิทธิ [การเยียวยาและแก้ไข](../../definitions/accountability_and_redress.md#redress-and-remediation)
 - **บันทึกและการทบทวน:** การเปิดสอบสวน การอนุมัติมาตรการรุกล้ำแต่ละอย่าง การขยายเวลาทุกครั้ง และการปิดสอบสวนทุกครั้งเป็นการกระทำที่มีผลผูกพันในสาระสำคัญ แต่ละครั้งต้องมีบันทึกการกระทำตามที่เนื้อหาหลักของ **มาตรา XIV** กำหนด
-  - หน่วยกำกับดูแลอิสระต้องทบทวนงานต่อต้านการจารกรรมทั้งหมดตามกำหนดสม่ำเสมอ โดยตรวจจำนวนการสอบสวนที่เปิด จำนวนผู้มีความรู้สึกที่พ้นข้อสงสัย และตรวจว่าการสอบสวนตกแก่กลุ่มใดกลุ่มหนึ่งที่นิยามตาม [ลักษณะที่ได้รับความคุ้มครอง](../../core_05.055_band_participation.md#protected-characteristics) อย่างไม่เป็นสัดส่วนหรือไม่
+  - หน่วยกำกับดูแลอิสระต้องทบทวนงานต่อต้านการจารกรรมทั้งหมดตามกำหนดสม่ำเสมอ โดยตรวจจำนวนการสอบสวนที่เปิด จำนวนผู้มีความรู้สึกที่พ้นข้อสงสัย และตรวจว่าการสอบสวนตกแก่กลุ่มใดกลุ่มหนึ่งที่นิยามตาม [ลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics) อย่างไม่เป็นสัดส่วนหรือไม่
   - เผยแพร่ผลโดยสรุป
 
 ### ข้อ XV: ความสมบูรณ์ของขอบเขตข้อมูล
@@ -766,9 +766,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร) · [โอ](core_05_band_oversight.md#epistemic-integrity-o) · [ม](core_05_band_oversight.md#epistemic-integrity-a) · [ก](core_05_band_oversight.md#epistemic-integrity-a) · [ค](core_05_band_oversight.md#epistemic-integrity-c)
+- [ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร) · [โอ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ม](definitions/truth_and_publication.md#epistemic-integrity-a) · [ก](definitions/truth_and_publication.md#epistemic-integrity-a) · [ค](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [การตัดสินใจด้วยตนเอง](../../core_05.055_band_participation.md#self-determination-constitutional) · [โอ](../../core_05.055_band_participation.md#self-determination-constitutional) · [ม](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [ก](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [ค](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -776,7 +776,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 *ในแง่ธรรมดา: **ข้อ XV** (*ความสมบูรณ์ของขอบเขตข้อมูล*) เป็นสิทธิขั้นต่ำด้านความซื่อสัตย์ต่อข้อมูล — สภาพแวดล้อมที่ใช้ร่วมกันที่เราเรียนรู้ ประสานงาน และตัดสินใจจะต้องซื่อสัตย์ เป็นพหูพจน์ และเปิดรับความท้าทาย ไม่มีใครได้เป็นเจ้าของท่อแห่งความจริง อันดับ สรุป และผู้เฝ้าประตูจะต้องแสดงผลงานของพวกเขา และคุณจะต้องสามารถเปรียบเทียบมุมมองอื่นๆ และย้อนกลับได้เมื่อข้อมูลทำให้คุณเข้าใจผิด*
 
-บทความนี้ระบุว่า **พื้นรัฐธรรมนูญ** สำหรับ [ขอบเขตข้อมูล](../../core_05.055_band_participation.md#info-sphere) ความซื่อสัตย์ภายใต้ [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00_preamble.md#two-constitutional-aims): :
+บทความนี้ระบุว่า **พื้นรัฐธรรมนูญ** สำหรับ [ขอบเขตข้อมูล](../../definitions/privacy_and_information.md#info-sphere) ความซื่อสัตย์ภายใต้ [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00_preamble.md#two-constitutional-aims): :
 
 - **เฟื่องฟู:** ความรู้สึกสามารถเข้าถึงข้อมูลที่ถูกต้องและเกี่ยวข้อง เปรียบเทียบการตีความทางเลือก และใช้การตัดสินใจด้วยตนเองโดยปราศจากการจับทางญาณ ทำให้เกิดความเห็นพ้องต้องกัน หรือการพึ่งพาที่ทำให้เข้าใจผิดว่าระบบใดที่นำเสนอว่าเป็นความจริง
 - **ความต่อเนื่อง:** อินโฟสเฟียร์ยังคงเป็นพหูพจน์ ตรวจสอบได้ และยืดหยุ่นตลอดเวลาและขนาด โครงสร้างพื้นฐานความรู้จะต้องไม่มุ่งความสนใจไปที่จุดเดียวของการไกล่เกลี่ยอย่างเงียบๆ ระงับการแก้ไข หรือลดระดับบันทึกที่ใช้ร่วมกันซึ่งความอยู่รอด การประสานงาน และการดูแลในขอบเขตอันยาวนานขึ้นอยู่กับ
@@ -790,13 +790,13 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 ข้อมูลที่ถูกต้อง เกี่ยวข้อง และโต้แย้งได้ถือเป็นรากฐานในการตัดสินใจด้วยตนเอง การประสานงาน และการจัดสรรทรัพยากรอย่างมีประสิทธิผลในความเป็นจริง
 
-[ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร) ดำเนินการเป็นทั้งสิทธิและข้อจำกัดทั้งระบบ เมื่อความขัดแย้งเกิดขึ้น ฟังก์ชันข้อจำกัดก็จะควบคุม
+[ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร) ดำเนินการเป็นทั้งสิทธิและข้อจำกัดทั้งระบบ เมื่อความขัดแย้งเกิดขึ้น ฟังก์ชันข้อจำกัดก็จะควบคุม
 
 *เพื่อนบ้านบทความ:*
 
 - **อ่านด้วยกัน:** **ข้อ XIII** (*สิทธิ์ในระบบที่เชื่อถือได้และเชื่อถือได้*) ซึ่งระบบทำให้เกิดการพึ่งพารูปร่าง **ข้อ XVI** (*การตรวจสอบ ความโปร่งใส และการตรวจสอบที่เป็นอิสระ*) สำหรับบันทึกและการตรวจสอบความถูกต้องโดยอิสระ; **ข้อ XV-D** (*ความสมบูรณ์ของการตีพิมพ์ทางวิทยาศาสตร์ การทบทวน และการจำลองแบบ*) โดยที่ความสมบูรณ์ในขอบเขตการตีพิมพ์มีส่วนเกี่ยวข้องอย่างเป็นรูปธรรม
 - **ข้อจำกัดความจริง:** บทที่หนึ่ง [§5 ความจริง](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) และ [ข้อจำกัดในการเปิดเผยข้อมูลเชิง Epistemic](core_01_b_interaction_interpretation.md#132-ขอจำกดในการเปดเผยขอมลเชงญาณวทยา) ผูกทุกส่วนย่อยที่นี่
-- **การจำแนกประเภท:** **[Corpus_systems.md](../../corpus_systems.md), CS-3 — การจำแนกประเภทและการจัดการระบบ** ปรับขนาดภาระผูกพันของ info-sphere โดยละเอียดสำหรับ **คลาสเอ**, **คลาสบี**, และ **คลาสซี** ระบบ; [ผลกระทบของวัสดุ](core_05_band_oversight.md#ผลกระทบทเปนสาระ) ทำให้เกิดการจำแนกประเภทโดยที่ชั้นเรียนไม่มั่นคง
+- **การจำแนกประเภท:** **[Corpus_systems.md](../../corpus_systems.md), CS-3 — การจำแนกประเภทและการจัดการระบบ** ปรับขนาดภาระผูกพันของ info-sphere โดยละเอียดสำหรับ **คลาสเอ**, **คลาสบี**, และ **คลาสซี** ระบบ; [ผลกระทบของวัสดุ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) ทำให้เกิดการจำแนกประเภทโดยที่ชั้นเรียนไม่มั่นคง
 
 <a id="article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### มาตรา XV-A: ขอบเขตข้อมูล Plurality และการต่อต้านการผูกขาด
@@ -810,9 +810,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร) · [โอ](core_05_band_oversight.md#epistemic-integrity-o) · [ม](core_05_band_oversight.md#epistemic-integrity-a) · [ก](core_05_band_oversight.md#epistemic-integrity-a) · [ค](core_05_band_oversight.md#epistemic-integrity-c)
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร) · [โอ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ม](definitions/truth_and_publication.md#epistemic-integrity-a) · [ก](definitions/truth_and_publication.md#epistemic-integrity-a) · [ค](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -832,7 +832,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
     - ความสามารถในการแข่งขัน;
     - ความสามารถตามสัดส่วนในการข้ามหรือปรับเกณฑ์การจัดอันดับ — ขึ้นอยู่กับความปลอดภัย การรักษาความปลอดภัย และความสมบูรณ์ของระบบ
 - **สัญญาณการระงับข้อพิพาทที่อาจเกิดขึ้น:** ราคา อัตราต่อรอง ขนาดพูล หรือผลลัพธ์ที่เทียบเคียงได้ของระบบการชำระเงินที่อาจเกิดขึ้นหรือการจัดการเหตุการณ์จะต้องไม่ได้รับการปฏิบัติเพียงลำพัง เพื่อเป็นหลักฐานเพียงพอที่จะตัดสินความจริง ความน่าจะเป็น หรือการปฏิบัติตามสำหรับการกำหนดสิทธิ ความปลอดภัย หรือการกำกับดูแล
-  - โดยที่สัญญาณดังกล่าวเป็นการแจ้งการตัดสินใจของประชาชนหรือการตัดสินใจด้วย [ผลกระทบของวัสดุ](core_05_band_oversight.md#ผลกระทบทเปนสาระ)พวกเขายังคงอยู่ภายใต้ **บทที่หนึ่ง §19.5** (*การเรียกร้องที่อาจเกิดขึ้น เกมแห่งโอกาส และตลาดสัญญางานกิจกรรม*) **บทที่ห้า** (*ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)*; *ความซื่อสัตย์ทางจริยธรรม*) และภาระหน้าที่ในการโต้แย้งในส่วนอื่นๆ ของบทความนี้
+  - โดยที่สัญญาณดังกล่าวเป็นการแจ้งการตัดสินใจของประชาชนหรือการตัดสินใจด้วย [ผลกระทบของวัสดุ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ)พวกเขายังคงอยู่ภายใต้ **บทที่หนึ่ง §19.5** (*การเรียกร้องที่อาจเกิดขึ้น เกมแห่งโอกาส และตลาดสัญญางานกิจกรรม*) **บทที่ห้า** (*ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)*; *ความซื่อสัตย์ทางจริยธรรม*) และภาระหน้าที่ในการโต้แย้งในส่วนอื่นๆ ของบทความนี้
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
 #### มาตรา XV-B: ความโปร่งใส การตรวจสอบได้ และความสามารถในการโต้แย้ง
 <details>
@@ -845,9 +845,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [โอ](core_05_band_oversight.md#ความโปรงใส) · [ม](core_05_band_oversight.md#transparency-a) · [ก](core_05_band_oversight.md#transparency-a) · [ค](core_05_band_oversight.md#transparency-c)
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [โอ](definitions/transparency_and_audit.md#ความโปรงใส) · [ม](definitions/transparency_and_audit.md#transparency-a) · [ก](definitions/transparency_and_audit.md#transparency-a) · [ค](definitions/transparency_and_audit.md#transparency-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -859,7 +859,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 - **การสอบถามที่แท้จริงและความหลากหลายในการตีความ:** ผู้มีความรู้สึกทุกคนมีสิทธิที่จะเปรียบเทียบการตีความทางเลือกอื่นของข้อมูลที่แบ่งปัน
   - โครงสร้างพื้นฐานความรู้ที่สำคัญจะต้องรักษาความหลากหลายในการตีความเพื่อให้แบบจำลอง กรอบงาน และวิธีการวิเคราะห์ที่หลากหลายยังคงเข้าถึงได้อย่างมีความหมาย
-- **ความโปร่งใสและที่มา:** ก่อนที่จะจำหน่ายหรือพึ่งสถาบันด้วย [ผลกระทบของวัสดุ](core_05_band_oversight.md#ผลกระทบทเปนสาระ)โดยจะต้องจัดทำเอกสารดังต่อไปนี้:
+- **ความโปร่งใสและที่มา:** ก่อนที่จะจำหน่ายหรือพึ่งสถาบันด้วย [ผลกระทบของวัสดุ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ)โดยจะต้องจัดทำเอกสารดังต่อไปนี้:
   - แหล่งวัสดุ
   - วิธีการ;
   - ขอบเขต;
@@ -884,8 +884,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
 - [รอยเท้านิเวศน์](../../core_05.040_band_continuity.md#ecological-footprint) · [โอ](../../core_05.040_band_continuity.md#ecological-footprint) · [ม](../../core_05.040_band_continuity.md#ecological-footprint-a) · [ก](../../core_05.040_band_continuity.md#ecological-footprint-a) · [ค](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [โอ](core_05_band_oversight.md#ความโปรงใส) · [ม](core_05_band_oversight.md#transparency-a) · [ก](core_05_band_oversight.md#transparency-a) · [ค](core_05_band_oversight.md#transparency-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [โอ](definitions/transparency_and_audit.md#ความโปรงใส) · [ม](definitions/transparency_and_audit.md#transparency-a) · [ก](definitions/transparency_and_audit.md#transparency-a) · [ค](definitions/transparency_and_audit.md#transparency-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -920,9 +920,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร) · [โอ](core_05_band_oversight.md#epistemic-integrity-o) · [ม](core_05_band_oversight.md#epistemic-integrity-a) · [ก](core_05_band_oversight.md#epistemic-integrity-a) · [ค](core_05_band_oversight.md#epistemic-integrity-c)
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร) · [โอ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ม](definitions/truth_and_publication.md#epistemic-integrity-a) · [ก](definitions/truth_and_publication.md#epistemic-integrity-a) · [ค](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -950,7 +950,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - ความน่าเชื่อถือเชิงอธิบายหรือเชิงคาดการณ์ในระยะยาว
 
   ต้องไม่ติดตามแบรนด์วารสาร พร็อกซีปัจจัยผลกระทบ หรือสถานะบรรณาธิการที่ปิดไปแล้ว
-  - เรียกร้องด้วย [ผลกระทบของวัสดุ](core_05_band_oversight.md#ผลกระทบทเปนสาระ) ที่เกี่ยวข้องกับนโยบาย เกี่ยวข้องกับความปลอดภัย หรือเกี่ยวข้องกับการพึ่งพา ควรเผชิญกับข้อสันนิษฐานที่แข็งแกร่งในการจำลองแบบโดยอิสระ การทบทวนโดยฝ่ายตรงข้าม หรือทั้งสองอย่าง ก่อนที่จะได้รับการเคารพจากสถาบันอย่างถาวร
+  - เรียกร้องด้วย [ผลกระทบของวัสดุ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) ที่เกี่ยวข้องกับนโยบาย เกี่ยวข้องกับความปลอดภัย หรือเกี่ยวข้องกับการพึ่งพา ควรเผชิญกับข้อสันนิษฐานที่แข็งแกร่งในการจำลองแบบโดยอิสระ การทบทวนโดยฝ่ายตรงข้าม หรือทั้งสองอย่าง ก่อนที่จะได้รับการเคารพจากสถาบันอย่างถาวร
   - การจำลองแบบ ผลลัพธ์ที่เป็นโมฆะ และงานที่เน้นการแก้ไขจะต้องยังคงสามารถเผยแพร่และอ้างอิงได้ตามเงื่อนไขที่ไม่ขึ้นอยู่กับการส่งสัญญาณอันทรงเกียรติ
 - **การแก้ไขและการแข่งขัน:** การแก้ไข การแก้ไข และการแทนที่โดยสุจริตใจจะต้องง่ายกว่าการปกปิด
   - ระบบการทบทวนและบรรณาธิการจะต้องยังคงเป็นระบบที่สามารถโต้แย้ง ตรวจสอบได้ มีระเบียบวินัยด้านความขัดแย้ง และให้เหตุผลในการตัดสินใจยอมรับ การแก้ไข และการเพิกถอนที่สำคัญ
@@ -973,9 +973,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [โอ](core_05_band_oversight.md#ความโปรงใส) · [ม](core_05_band_oversight.md#transparency-a) · [ก](core_05_band_oversight.md#transparency-a) · [ค](core_05_band_oversight.md#transparency-c)
-- [สาระสำคัญ](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [โอ](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [ม](core_05_band_oversight.md#materiality-determination-a) · [ก](core_05_band_oversight.md#materiality-determination-a) · [ค](core_05_band_oversight.md#materiality-determination-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [โอ](definitions/transparency_and_audit.md#ความโปรงใส) · [ม](definitions/transparency_and_audit.md#transparency-a) · [ก](definitions/transparency_and_audit.md#transparency-a) · [ค](definitions/transparency_and_audit.md#transparency-c)
+- [สาระสำคัญ](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [โอ](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [ม](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ก](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ค](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [การพึ่งพาอาศัยกัน](../../core_05.040_band_continuity.md#dependency) · [โอ](../../core_05.040_band_continuity.md#dependency) · [ม](../../core_05.040_band_continuity.md#dependency-a) · [ก](../../core_05.040_band_continuity.md#dependency-a) · [ค](../../core_05.040_band_continuity.md#dependency-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
 
@@ -997,7 +997,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 | เลเยอร์ | งาน | เจ้าของ | ไม่ใช่เลเยอร์นี้ |
 |---|---|---|---|
 | **1. พื้น** | ความรู้สึกที่เป็นหนี้: การตรวจสอบที่สร้างใหม่ได้, การตรวจสอบโดยอิสระ, ความท้าทายที่เข้าถึงได้ | บทความนี้ รวมถึง XVI-A / XVI-B / XVI-C | ไม่ใช่กระบวนการ ไม่ใช่คำจำกัดความ ไม่ใช่รายการตรวจสอบข้อความการนำไปปฏิบัติ |
-| **2. ทรัพย์สิน** | ความสามารถในการก่อสร้างใหม่ *คือ*: บุคคลภายนอกสามารถสร้างใหม่และตรวจสอบสิ่งที่ระบบทำในช่วงเวลาที่สำคัญ สถานะ และบริบท | [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) (บทที่ห้า) | ไม่ใช่ชั้นสิทธิ ไม่ใช่ว่าจะดำเนินการตรวจสอบอย่างไร/เมื่อใด |
+| **2. ทรัพย์สิน** | ความสามารถในการก่อสร้างใหม่ *คือ*: บุคคลภายนอกสามารถสร้างใหม่และตรวจสอบสิ่งที่ระบบทำในช่วงเวลาที่สำคัญ สถานะ และบริบท | [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) (บทที่ห้า) | ไม่ใช่ชั้นสิทธิ ไม่ใช่ว่าจะดำเนินการตรวจสอบอย่างไร/เมื่อใด |
 | **3. กระบวนการ** | อย่างไรและเมื่อใดที่จะตรวจสอบระหว่างระบบ สถาบัน และฟอรัม | [ซีเจเอส-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*หน้าแรกกระบวนการตรวจสอบ*) ภาคผนวกของผู้ประกอบการ: [ซีเจเอส-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (ระดับการเข้าถึง) [ซีเจเอส-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (ตรวจสอบการเคลม) | ไม่ใช่การรับรองการจัดตำแหน่งระบบ ไม่สามารถทดแทนเลเยอร์ 1–2 ได้ |
 
 **บทที่เก้าไม่ใช่ชั้นที่สี่** [การรับรองการจัดตำแหน่งระบบ](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-system-alignment-certification--evaluation) เป็นกระบวนการขนาดใหญ่ที่ดูแลโดยฟอรัม **การใช้งาน** กองนี้ มันจะต้องเป็นไปตามชั้นที่ 1–2 โหมดพี่น้อง (การตรวจสอบบันทึกการจำแนกประเภท, ประเภทข้อมูล-การตรวจสอบบันทึก, การตรวจสอบการอ้างสิทธิ์, การตรวจสอบอย่างต่อเนื่อง) ก็ใช้สแต็กเช่นกัน ไม่มีพวกเขาเป็นบ้านใหม่
@@ -1047,7 +1047,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
   - **ข้อ XIII-A** (*พื้นฐานความน่าเชื่อถือและความน่าเชื่อถือ*) สำหรับการท้าทายสิทธิ์ที่การตรวจสอบสนับสนุนแต่ไม่ได้แทนที่
   - [บทที่เก้า](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-system-alignment-certification--evaluation) และ [การรับรองการจัดตำแหน่งระบบ](../../core_05.040_band_continuity.md#system-alignment-certification) โดยที่หลักฐานการจัดตำแหน่งจะต้องสามารถตรวจสอบยืนยันได้โดยอิสระ
 - **เครื่องจักรตรวจสอบ:** **บทที่สองถึงสี่** ระบุความสมบูรณ์ของคำจำกัดความ การจัดสรรภาระ ความสามารถในการสังเกต และความสามารถในการตรวจสอบที่บทความนี้นำไปใช้ในเลเยอร์ Rights-Floor
-- **การจำแนกประเภท:** ภาระผูกพันมาตราส่วนด้วย [การกำกับดูแลแบบแบ่งประเภทตามขนาด](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) และ **[Corpus_systems.md](../../corpus_systems.md), CS-3 — การจำแนกประเภทและการจัดการระบบ**; ในกรณีที่ชั้นเรียนไม่แน่นอน ให้ควบคุมในระดับที่เป็นไปได้สูงสุดจนกว่าจะได้รับการแก้ไข
+- **การจำแนกประเภท:** ภาระผูกพันมาตราส่วนด้วย [การกำกับดูแลแบบแบ่งประเภทตามขนาด](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) และ **[Corpus_systems.md](../../corpus_systems.md), CS-3 — การจำแนกประเภทและการจัดการระบบ**; ในกรณีที่ชั้นเรียนไม่แน่นอน ให้ควบคุมในระดับที่เป็นไปได้สูงสุดจนกว่าจะได้รับการแก้ไข
 
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
 #### มาตรา XVI-A: การตรวจสอบได้และหลักฐานที่สามารถสังเกตได้
@@ -1061,9 +1061,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
-- [ความรับผิดชอบ](core_05_apex_accountability_leg.md#accountability) · [โอ](core_05_apex_accountability_leg.md#accountability) · [ม](core_05_apex_accountability_leg.md#accountability-m) · [ก](core_05_apex_accountability_leg.md#accountability-a) · [ค](core_05_apex_accountability_leg.md#accountability-c)
-- [ความโปร่งใส](core_05_band_oversight.md#ความโปรงใส) · [โอ](core_05_band_oversight.md#ความโปรงใส) · [ม](core_05_band_oversight.md#transparency-a) · [ก](core_05_band_oversight.md#transparency-a) · [ค](core_05_band_oversight.md#transparency-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [โอ](definitions/apex_accountability_leg.md#accountability) · [ม](definitions/apex_accountability_leg.md#accountability-m) · [ก](definitions/apex_accountability_leg.md#accountability-a) · [ค](definitions/apex_accountability_leg.md#accountability-c)
+- [ความโปร่งใส](definitions/transparency_and_audit.md#ความโปรงใส) · [โอ](definitions/transparency_and_audit.md#ความโปรงใส) · [ม](definitions/transparency_and_audit.md#transparency-a) · [ก](definitions/transparency_and_audit.md#transparency-a) · [ค](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1087,8 +1087,8 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การกำกับดูแล](core_05_apex_oversight_leg.md#oversight-constitutional) · [โอ](core_05_apex_oversight_leg.md#oversight-constitutional) · [ม](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [ก](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [ค](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
+- [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional) · [โอ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ม](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [ก](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [ค](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
 - [การจับภาพระบบ](../../core_05.040_band_continuity.md#system-capture) · [โอ](../../core_05.040_band_continuity.md#system-capture) · [ม](../../core_05.040_band_continuity.md#system-capture-a) · [ก](../../core_05.040_band_continuity.md#system-capture-a) · [ค](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1122,9 +1122,9 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความสามารถในการตรวจสอบ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [โอ](core_05_band_oversight.md#ความสามารถในการตรวจ) · [ม](core_05_band_oversight.md#auditability-a) · [ก](core_05_band_oversight.md#auditability-a) · [ค](core_05_band_oversight.md#auditability-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [โอ](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ก](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1169,12 +1169,12 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
-- [สาระสำคัญ](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [โอ](core_05_band_oversight.md#การกำหนดความเปนสาระ) · [ม](core_05_band_oversight.md#materiality-determination-a) · [ก](core_05_band_oversight.md#materiality-determination-a) · [ค](core_05_band_oversight.md#materiality-determination-c)
+- [สาระสำคัญ](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [โอ](definitions/materiality_and_scrutiny.md#การกำหนดความเปนสาระ) · [ม](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ก](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ค](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [การพึ่งพาอาศัยกัน](../../core_05.040_band_continuity.md#dependency) · [โอ](../../core_05.040_band_continuity.md#dependency) · [ม](../../core_05.040_band_continuity.md#dependency-a) · [ก](../../core_05.040_band_continuity.md#dependency-a) · [ค](../../core_05.040_band_continuity.md#dependency-c)
 - [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) · [โอ](../../core_05.040_band_continuity.md#reversibility) · [ม](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ก](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ค](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [โอ](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [ม](../../core_05.040_band_continuity.md#safety-constraint-a) · [ก](../../core_05.040_band_continuity.md#safety-constraint-a) · [ค](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร) · [โอ](core_05_band_oversight.md#epistemic-integrity-o) · [ม](core_05_band_oversight.md#epistemic-integrity-a) · [ก](core_05_band_oversight.md#epistemic-integrity-a) · [ค](core_05_band_oversight.md#epistemic-integrity-c)
-- [ความสามารถในการแข่งขัน](../../core_05.035_band_accountability.md#contestability) · [โอ](../../core_05.035_band_accountability.md#contestability) · [ม](../../core_05.035_band_accountability.md#contestability-a) · [ก](../../core_05.035_band_accountability.md#contestability-a) · [ค](../../core_05.035_band_accountability.md#contestability-c)
+- [ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร) · [โอ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ม](definitions/truth_and_publication.md#epistemic-integrity-a) · [ก](definitions/truth_and_publication.md#epistemic-integrity-a) · [ค](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ความสามารถในการแข่งขัน](../../definitions/accountability_and_redress.md#contestability) · [โอ](../../definitions/accountability_and_redress.md#contestability) · [ม](../../definitions/accountability_and_redress.md#contestability-a) · [ก](../../definitions/accountability_and_redress.md#contestability-a) · [ค](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1184,7 +1184,7 @@ Sentient มีสิทธิ์ในการโต้ตอบกับร�
 
 บทความนี้ระบุว่า **พื้นรัฐธรรมนูญ** สำหรับวงจรชีวิตของระบบ สภาพแวดล้อม และการพลิกกลับได้ภายใต้ [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00_preamble.md#two-constitutional-aims): :
 
-- **เฟื่องฟู:** ความรู้สึกได้รับการคุ้มครองทั้งในด้านการออกแบบ การทดสอบ การใช้งาน และการเปลี่ยนแปลง — ด้วยความปลอดภัย [ความซื่อสัตย์แบบ Epistemic](core_05_band_oversight.md#ความครบถวนของความร)และท้าทายสิทธิที่สงวนไว้เมื่อผลกระทบและการพึ่งพาเพิ่มขึ้น และด้วยการย้อนกลับ การควบคุม หรือการชดเชยซึ่งความเสียหายอาจติดอยู่
+- **เฟื่องฟู:** ความรู้สึกได้รับการคุ้มครองทั้งในด้านการออกแบบ การทดสอบ การใช้งาน และการเปลี่ยนแปลง — ด้วยความปลอดภัย [ความซื่อสัตย์แบบ Epistemic](definitions/truth_and_publication.md#ความครบถวนของความร)และท้าทายสิทธิที่สงวนไว้เมื่อผลกระทบและการพึ่งพาเพิ่มขึ้น และด้วยการย้อนกลับ การควบคุม หรือการชดเชยซึ่งความเสียหายอาจติดอยู่
 - **ความต่อเนื่อง:** ระเบียบวินัยของวงจรชีวิตยึดถือตามเวลาและขนาด — สภาพแวดล้อมแยกจากกัน การยกระดับยังคงมีการบันทึกไว้และตรวจสอบได้ และการย้อนกลับจะต้องไม่หายไปอย่างเงียบๆ เนื่องจากระบบกลายเป็นเรื่องยากที่จะแทนที่หรือฝังลึกมากขึ้นในโครงสร้างพื้นฐานที่ใช้ร่วมกัน
 
 การแสวงหาที่ถูกต้องตามกฎหมายดำเนินไปผ่านทาง [Tetrad รัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad), ปรับขนาดเป็น [สัดส่วนการถือหุ้นวัสดุ](core_00_preamble.md#material-stake): :
@@ -1215,9 +1215,9 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [โอ](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [ม](core_05_band_oversight.md#classification-scaled-governance-a) · [ก](core_05_band_oversight.md#classification-scaled-governance-a) · [ค](core_05_band_oversight.md#classification-scaled-governance-c)
+- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [โอ](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [ม](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ก](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ค](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
-- [ความรับผิดชอบ](core_05_apex_accountability_leg.md#accountability) · [โอ](core_05_apex_accountability_leg.md#accountability) · [ม](core_05_apex_accountability_leg.md#accountability-m) · [ก](core_05_apex_accountability_leg.md#accountability-a) · [ค](core_05_apex_accountability_leg.md#accountability-c)
+- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [โอ](definitions/apex_accountability_leg.md#accountability) · [ม](definitions/apex_accountability_leg.md#accountability-m) · [ก](definitions/apex_accountability_leg.md#accountability-a) · [ค](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1255,7 +1255,7 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 
 - [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) · [โอ](../../core_05.040_band_continuity.md#reversibility) · [ม](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ก](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ค](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1290,9 +1290,9 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ม](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ก](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ค](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [โอ](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [ม](core_05_band_oversight.md#classification-scaled-governance-a) · [ก](core_05_band_oversight.md#classification-scaled-governance-a) · [ค](core_05_band_oversight.md#classification-scaled-governance-c)
-- [ความรับผิดชอบ](core_05_apex_accountability_leg.md#accountability) · [โอ](core_05_apex_accountability_leg.md#accountability) · [ม](core_05_apex_accountability_leg.md#accountability-m) · [ก](core_05_apex_accountability_leg.md#accountability-a) · [ค](core_05_apex_accountability_leg.md#accountability-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [โอ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ม](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ก](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ค](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [โอ](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [ม](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ก](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ค](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [โอ](definitions/apex_accountability_leg.md#accountability) · [ม](definitions/apex_accountability_leg.md#accountability-m) · [ก](definitions/apex_accountability_leg.md#accountability-a) · [ค](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1355,9 +1355,9 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [โอ](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [ม](core_05_band_oversight.md#classification-scaled-governance-a) · [ก](core_05_band_oversight.md#classification-scaled-governance-a) · [ค](core_05_band_oversight.md#classification-scaled-governance-c)
+- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [โอ](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [ม](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ก](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ค](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
-- [ผลกระทบของวัสดุ](core_05_band_oversight.md#ผลกระทบทเปนสาระ) · [โอ](core_05_band_oversight.md#ผลกระทบทเปนสาระ) · [ม](core_05_band_oversight.md#material-impact-a) · [ก](core_05_band_oversight.md#material-impact-a) · [ค](core_05_band_oversight.md#material-impact-c)
+- [ผลกระทบของวัสดุ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) · [โอ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) · [ม](definitions/materiality_and_scrutiny.md#material-impact-a) · [ก](definitions/materiality_and_scrutiny.md#material-impact-a) · [ค](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1388,7 +1388,7 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ยินยอม](../../core_05.055_band_participation.md#consent-constitutional) · [โอ](../../core_05.055_band_participation.md#consent-constitutional) · [ม](../../core_05.055_band_participation.md#consent-constitutional-a) · [ก](../../core_05.055_band_participation.md#consent-constitutional-a) · [ค](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [ยินยอม](../../definitions/agency_consent_expression.md#consent-constitutional) · [โอ](../../definitions/agency_consent_expression.md#consent-constitutional) · [ม](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [ก](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [ค](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [เสี่ยง](../../core_05.040_band_continuity.md#risk) · [โอ](../../core_05.040_band_continuity.md#risk) · [ม](../../core_05.040_band_continuity.md#risk-a) · [ก](../../core_05.040_band_continuity.md#risk-a) · [ค](../../core_05.040_band_continuity.md#risk-c)
 - [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) · [โอ](../../core_05.040_band_continuity.md#reversibility) · [ม](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ก](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ค](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1422,7 +1422,7 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [โอ](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [ม](core_05_band_oversight.md#classification-scaled-governance-a) · [ก](core_05_band_oversight.md#classification-scaled-governance-a) · [ค](core_05_band_oversight.md#classification-scaled-governance-c)
+- [การกำกับดูแลแบบแบ่งประเภทตามขนาด](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [โอ](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [ม](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ก](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ค](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [การพึ่งพาอาศัยกัน](../../core_05.040_band_continuity.md#dependency) · [โอ](../../core_05.040_band_continuity.md#dependency) · [ม](../../core_05.040_band_continuity.md#dependency-a) · [ก](../../core_05.040_band_continuity.md#dependency-a) · [ค](../../core_05.040_band_continuity.md#dependency-c)
 - [การย้อนกลับได้](../../core_05.040_band_continuity.md#reversibility) · [โอ](../../core_05.040_band_continuity.md#reversibility) · [ม](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ก](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ค](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1451,9 +1451,9 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [รางวัลนวัตกรรมและการต่อต้านสิ่งที่แนบมา](core_05_band_integrative.md#รางวลนวตกรรมและตานการลอม) · [โอ](core_05_band_integrative.md#รางวลนวตกรรมและตานการลอม) · [ม](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [ก](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [ค](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [รางวัลนวัตกรรมและการต่อต้านสิ่งที่แนบมา](definitions/markets_incentives_innovation.md#รางวลนวตกรรมและตานการลอม) · [โอ](definitions/markets_incentives_innovation.md#รางวลนวตกรรมและตานการลอม) · [ม](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [ก](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [ค](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [การล็อคอินอย่างเป็นระบบ](../../core_05.040_band_continuity.md#systemic-lock-in) · [โอ](../../core_05.040_band_continuity.md#systemic-lock-in) · [ม](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [ก](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [ค](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [โอ](../../core_05.035_band_accountability.md#proportionality) · [ม](../../core_05.035_band_accountability.md#proportionality-a) · [ก](../../core_05.035_band_accountability.md#proportionality-a) · [ค](../../core_05.035_band_accountability.md#proportionality-c)
+- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [โอ](../../definitions/harm_and_proportionality.md#proportionality) · [ม](../../definitions/harm_and_proportionality.md#proportionality-a) · [ก](../../definitions/harm_and_proportionality.md#proportionality-a) · [ค](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1546,7 +1546,7 @@ Sentient มีสิทธิในการพิทักษ์รักษ�
   - **ช่วงผูกขาด:** ผู้ถือสิทธิอาจปฏิเสธอนุญาตผู้อื่นได้ไม่เกิน `เปิดเผย+15` ปี
   - **ช่วงอนุญาตใช้แบบเปิด:** ตั้งแต่สิ้นช่วงผูกขาดถึงไม่เกิน `เปิดเผย+30` ปี ทุกคนใช้ได้โดยไม่ต้องขออนุญาต แต่ต้องชำระค่าธรรมเนียมตาม LEQU ผู้ถือสิทธิห้ามปฏิเสธ ชะลอ หรือเพิ่มเงื่อนไขนอกเหนือจากค่าธรรมเนียม
   - **หลังครบกำหนด:** ทุกคนใช้สิ่งประดิษฐ์ได้ อาจคงการระบุผู้สร้างและที่มา
-- **ค่าธรรมเนียมตาม LEQU:** กำหนดตามสัดส่วนของประโยชน์ตามรัฐธรรมนูญที่ตรวจสอบได้ โดยวัดเป็น [หน่วยเทียบเท่าอายุขัย (LEQU)](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) บนแกนการมีส่วนร่วมตาม [บทที่สิบ §7](../../core_10.000_standing_assessment.md#7-unified-proportional-lequ-scale--contribution-and-violation-axes)
+- **ค่าธรรมเนียมตาม LEQU:** กำหนดตามสัดส่วนของประโยชน์ตามรัฐธรรมนูญที่ตรวจสอบได้ โดยวัดเป็น [หน่วยเทียบเท่าอายุขัย (LEQU)](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) บนแกนการมีส่วนร่วมตาม [บทที่สิบ §7](../../core_10.000_standing_assessment.md#7-unified-proportional-lequ-scale--contribution-and-violation-axes)
   - **ค่าจ้างที่เป็นธรรมต่อเวลา:** แปลงประโยชน์เป็นเวลาของ sentient แล้วประเมินด้วยค่าจ้างเป็นธรรม; สำหรับผลิตภาพ ให้นับเวลาทำงานที่ผู้ใช้ประหยัดได้หรือเวลาผลิตผลที่เพิ่มขึ้น; ประโยชน์อื่นใช้เวลาเทียบเท่าตลอดชีวิตตาม LEQU; ค่าจ้างต้องเป็นไปตาม [ค่าตอบแทนที่เป็นธรรม](../../core_05.040_band_continuity.md#fair-compensation) ประโยชน์ที่พิสูจน์ได้ต่อผลิตภาพหรือความเป็นอยู่ดีขึ้นยิ่งมาก รางวัลยิ่งมาก
   - **ส่วนแบ่งผลประโยชน์:** ค่าธรรมเนียมเก็บได้เพียงส่วนหนึ่งเพื่อให้ผู้ใช้เหลือประโยชน์จริง ส่วนแบ่งห้ามเกินครึ่ง; ต้องลดลงเมื่อจำนวน sentients ที่ได้ประโยชน์จริงเพิ่มขึ้น (นับผู้ได้ประโยชน์ ไม่ใช่ผู้รับใบอนุญาต); ห้ามลดเร็วถึงขั้นทำให้รางวัลรวมลดลงเมื่อการใช้แพร่หลายขึ้น หากเก็บค่าธรรมเนียม ส่วนแบ่งต้องไม่น้อยกว่า 1% ของประโยชน์ที่ตรวจสอบได้ เว้นแต่ข้อนี้หรือเครื่องมือรับรองกำหนดให้ใช้รางวัล การเข้าถึงร่วม การซื้อคืนโดยรัฐ หรือเปิดให้ใช้ฟรีแทน ซึ่งไม่บังคับให้เก็บค่าธรรมเนียม
   - ห้ามอิงอำนาจตลาด ความขาดแคลน ต้นทุนการเปลี่ยนผู้ให้บริการ หรือจำนวนที่ผู้ใช้ถูกกดดันให้จ่าย ตารางค่าธรรมเนียม รวมค่าประเมินเวลาและอัตราค่าจ้าง ต้องเผยแพร่ ใช้เท่าเทียมกับผู้ใช้ในสถานการณ์เทียบเคียงกัน และโต้แย้งได้ ห้ามตั้งค่าธรรมเนียมจนกีดกันการใช้งานที่ต้องเปิดเสมอ ข้อเหล่านี้เป็นเพดานภายนอก และทุกสิทธิยังต้องได้สัดส่วนและอาจมีระยะสั้นลงตามกฎต่อไป

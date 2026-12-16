@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen, now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen, now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -50,9 +50,9 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): each lock attaches only to a verified violation finding and names what would lift it;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): every lock is reviewed outside the body whose integrity it protects;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): no lock cuts off speaking, being heard, or the challenge and remedy pathways;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): each lock attaches only to a verified violation finding and names what would lift it;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): every lock is reviewed outside the body whose integrity it protects;
+    - [Participation](definitions/apex_participation_leg.md#participation): no lock cuts off speaking, being heard, or the challenge and remedy pathways;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): dependents, stakeholders, and the public are protected from the same harm happening again;
     - [Continuity](core_00.000_preamble.md#continuity): forums, certification, and dissolution orders cannot be defeated by a change of name or a proxy;
@@ -143,9 +143,9 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - stake-weighted vote;
   - binding stakeholder choice participation;
   - stakeholder representation authority; and
-  - comparable Stakeholder System Participation pathways within the affected system, institution, or bounded decision domain under [Stakeholder Weight](subcore_03.090_band_participation.md#stakeholder-weight) and [Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice).
+  - comparable Stakeholder System Participation pathways within the affected system, institution, or bounded decision domain under [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) and [Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Does not by itself restrict:**
-  - [Stakeholder](subcore_03.090_band_participation.md#stakeholder) status or recognition that the sentient is materially affected;
+  - [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) status or recognition that the sentient is materially affected;
   - the **governance-voting** pathway, **Foundational Constitutional Choice**, or comparable legitimacy-mechanism binding collective choice under [Chapter Twenty §6.1 Entitlement and Eligibility](core_20.000_governance.md#61-entitlement-and-eligibility);
   - Rights-Floor minimums, survival-critical access, or constitutionally required audit, challenge, and remedy pathways.
 
@@ -199,7 +199,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
       - passing the formation check or a certification;
   - retaliating, regardless of the means used, against a protected reporter or against a sentient who refused an unlawful or unconstitutional instruction, where the report or the refusal concerned that institution or enterprise;
 - **Suppression and rewards:**
-  - suppressing, burying, or refusing to receive a [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) report made through the institution or enterprise, including an insider's report of a crossing over the line of [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality); or
+  - suppressing, burying, or refusing to receive a [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) report made through the institution or enterprise, including an insider's report of a crossing over the line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); or
   - knowingly keeping a misaligned reward received through the institution or enterprise after notice under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **What the lock closes:**
@@ -214,7 +214,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 - **Does not by itself restrict:**
   - **Other institutions and stakeholding:**
     - forming or leading an institution or enterprise outside the gated pathway;
-    - joining, working in, being served by, or being a [Stakeholder](subcore_03.090_band_participation.md#stakeholder) of any institution or enterprise, including the one concerned, in a role that carries no governing, controlling, or owning authority;
+    - joining, working in, being served by, or being a [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) of any institution or enterprise, including the one concerned, in a role that carries no governing, controlling, or owning authority;
   - **The institution, holdings, and floors:**
     - the existence or operation of the institution or enterprise itself, which another lawful holder may lead;
     - passive holdings that carry no control, no vote, and no say in appointments, although remedy owed from them stays collectable; or
@@ -417,7 +417,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - **Gated pathway:**
   - re-forming, reviving, re-registering, or running the dissolved Chartered Party, under any name or form;
   - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the same activity would go on under the same center of power; and
-  - any Operating Party that is one operation with any of them under the common-control test in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality). That is the dissolved operation carrying on, and it is shown by either of these:
+  - any Operating Party that is one operation with any of them under the common-control test in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). That is the dissolved operation carrying on, and it is shown by either of these:
     - the same sentients, office, or Operating Party can direct or override what the new one does and could direct or override what the dissolved one did; or
     - the new one runs the same activity as the dissolved one, as parts of one service.
   - The lock follows the activity and the control, not the label. A change of name, form, seat, or holder does not take an entity outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
@@ -479,7 +479,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Gated pathway:**
   - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*), and **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
-  - consenting on a new sentient's behalf under the Chapter Three definition of [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent).
+  - consenting on a new sentient's behalf under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
 - **Does not by itself restrict:**
   - supervised contact that the reviewing forum finds safe and in the dependent's best interest;
   - bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*), or other creation of sentients, which only the Creation Lock in [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) may reach on its own integration record; or
@@ -488,7 +488,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Limits on the lock:**
 
 - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
-- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](subcore_03.090_band_participation_2.md#best-interest-standard) governs for the dependent.
+- **Separation:** where the lock separates a protected care relationship, **Article VIII-E** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard) governs for the dependent.
 - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Twelve §4.4.7 Capacity Locks applies to this lock.
 
 **Risk and protected interests:**
@@ -503,7 +503,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
   - correction offered on fair terms is completed and independently verified;
   - an independent reviewer finds that restored authority is safe and in the best interest of each dependent concerned; and
   - restoration proceeds in stages, beginning with supervised contact.
-- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](subcore_03.090_band_participation_2.md#graduated-capability).
+- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](definitions/development_family_care.md#defp33-graduated-capability).
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 
 <a id="38-financial-authority-standing-lock"></a>
@@ -517,7 +517,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - a violation finding has been verified;
 - the violation finding is still open, or the harm has not been fixed in a way that matters;
 - the violation finding shows knowing or intentional conduct of one of the kinds listed next; and
-- the conduct was material, as [Materiality](subcore_03.085_band_oversight.md#materiality) defines it.
+- the conduct was material, as [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) defines it.
 
 **Kinds of conduct that count:**
 
@@ -580,7 +580,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Trigger:** all of the following must be true:
 
 - a violation finding has been verified;
-- the violation finding shows one failure, or more, of the kinds listed next, in handling a risk to others that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality);
+- the violation finding shows one failure, or more, of the kinds listed next, in handling a risk to others that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - others were materially harmed, or were put in material danger, by the failure; and
 - the violation finding is still open, the harm has not been fixed in a way that matters, or the term of the lock has not run.
 
@@ -597,7 +597,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **What the lock closes:**
 
-- **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](subcore_03.070_band_accountability_3.md#irreversible-harm) to anyone.
+- **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) to anyone.
 - **Gated pathway:**
   - **Positions:** every office, seat, role, contract, or arrangement, in any field, through which the subject can decide, approve, direct, set the conditions for, advise on, audit, or otherwise influence how a material risk at scale to others is taken or managed;
   - **Expansion:** beginning or expanding material risk-taking at scale, in any field, by taking on new authority, by forming, leading, controlling, or owning an Operating Party that does, or by more reach, users, automation, speed, or leverage;
@@ -672,7 +672,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 
 - **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
-  - **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or [*Instantiation Consent*](subcore_03.090_band_participation.md#instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote; or
+  - **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) or [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent), including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote; or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock) (*Upstream Operator Liability and Creation Lock*)).
 - **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
 - **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7](core_12.000_violation_consequences.md#body-and-mind-limit) (*Body-and-mind limit*)).

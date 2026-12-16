@@ -116,7 +116,7 @@ LEQUを使う場合は、常に次の制限が適用される。
 - [係争中の感知者の生命](../../core_05.055_band_participation.md#contested-sentient-life)に基づくステータス争いが係属中は、**Article VI-B**（*感知性ステータス裁定の Rights Floor*）が既定でその主体を含める。争いが決着するまで測定を受けられ、状態記録も提出できる。運用者は、係属中の争いだけを理由に状態を否定してはならない。
 - 主体が[感知者](../../core_05.055_band_participation.md#sentient)であると認定された場合、またはそれ自体をレビューできる裁定によってステータスが狭められたり回復されたりした場合：
   - その時点以降、状態記録の対象を更新する；かつ
-  - [救済と是正](../../core_05.035_band_accountability.md#redress-and-remediation)による場合を除き、不当な排除を遡及させ、途中の期間に測定対象となる資格を消してはならない。
+  - [救済と是正](../../definitions/accountability_and_redress.md#redress-and-remediation)による場合を除き、不当な排除を遡及させ、途中の期間に測定対象となる資格を消してはならない。
 
 <a id="2-magnitude-and-severity-input-dimensions"></a>
 
@@ -173,7 +173,7 @@ LEQUを使う場合は、常に次の制限が適用される。
 | **見るもの** | **作用** | **規定箇所** |
 | --- | --- | --- |
 | **全体の大きさ（LEQU）** | 主たる測定であり、スロットを決める。貢献では、実施された検証済みの善をLEQUで数えた合計。違反では、検証済みの憲法上の損失の合計。第十四章の不正行為指定は別途決定する。 | [§6 統一比例LEQU尺度](#6-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **誰に及ぶか（人数、深さ、脆弱性）** | LEQU推定値と利益または害の重要度（実質性）を調整する。 | [§4.2 共通の影響尺度化規則](#42-shared-impact-scaling-rules)；[実質性](../../core_05.050_band_oversight.md#materiality) |
+| **誰に及ぶか（人数、深さ、脆弱性）** | LEQU推定値と利益または害の重要度（実質性）を調整する。 | [§4.2 共通の影響尺度化規則](#42-shared-impact-scaling-rules)；[実質性](../../definitions/materiality_and_scrutiny.md#materiality) |
 | **どれほど続くか（期間；利益の持続性、害の不可逆性）** | LEQU推定値を調整する。貢献では、持続的な責務ある管理、世代を超える利益、または制度の永続的な修復が上位スロットを示す。違反では、長引くトラウマ、元に戻せない損失、感知者が自ら行動する能力への長期的損害が総損失の推定を引き上げる。 | [§4.2 共通の影響尺度化規則](#42-shared-impact-scaling-rules) |
 | **どこまで及ぶか（場所や制度をまたぐ範囲）** | LEQU推定値を調整する。貢献の例は、共同体や制度をまたぐ利益、または文明規模の利益。違反では、共同体、制度、または文明全体に広がる害が総損失の推定を引き上げることがある。 | [§4.2 共通の影響尺度化規則](#42-shared-impact-scaling-rules) |
 
@@ -453,13 +453,13 @@ Contribution Axisのスロットを選ぶ前に確認する。
 | 正本の出典 | 貢献軸での役割 | 違反軸での役割 |
 | --- | --- | --- |
 | [軌跡状態、貢献、違反](../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation) | 何が貢献に当たり、検証済みのどの事実を測定に使えるかを説明する。貢献軌跡記録が良い側だけを追跡し、悪い側と混在させないようにする。 | 何が違反に当たり、どう記録するかを説明する。最も深刻な事案を、憲法自体を損なう行為に関する別個の審査である反憲法的不正行為審査へ送る。 |
-| [説明責任](core_05_apex_accountability_leg.md#accountability) | 責務ある管理または修復という主張が、実際に誰かを説明責任の下に置くかを確かめる。誰が何をし、誰が説明し、影響に比例してどう審査・是正・訂正できるかを示さなければならない。 | 誰が行為したか、誰が責任を負うか不明な事案を見つける。組織またはその構造の変更後に責任が機能しなくなる事案も含む。 |
+| [説明責任](definitions/apex_accountability_leg.md#accountability) | 責務ある管理または修復という主張が、実際に誰かを説明責任の下に置くかを確かめる。誰が何をし、誰が説明し、影響に比例してどう審査・是正・訂正できるかを示さなければならない。 | 誰が行為したか、誰が責任を負うか不明な事案を見つける。組織またはその構造の変更後に責任が機能しなくなる事案も含む。 |
 | [害](../../core_05.035_band_accountability.md#harm) | 他者へ転嫁または隠された害は、主張された便益を制限または相殺し得る。害の修復は便益となり得るが、検証され独立に示された場合に限る。 | 損失および深刻さの測定で数える損害の種類を示す。直接、間接、遅延、累積、システム間に及ぶ害、感知者の精神や情緒的な健康への害を含む。 |
-| [実質性](../../core_05.050_band_oversight.md#materiality)および[生涯相当単位（LEQU）](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) | 到達範囲、影響を受ける者の脆弱性、継続期間に基づき、検証済み便益をどれだけ数えるかを定める。結果はLEQUで測定し、全生涯相当の便益に対する共通尺度とする。 | 到達範囲、影響を受ける感知者の脆弱性、継続期間、元に戻す難しさに基づき、検証済み損失または危険をどれだけ数えるかを定める。結果は、全生涯相当の損失を測る同じ尺度LEQUで測定する。 |
+| [実質性](../../definitions/materiality_and_scrutiny.md#materiality)および[生涯相当単位（LEQU）](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 到達範囲、影響を受ける者の脆弱性、継続期間に基づき、検証済み便益をどれだけ数えるかを定める。結果はLEQUで測定し、全生涯相当の便益に対する共通尺度とする。 | 到達範囲、影響を受ける感知者の脆弱性、継続期間、元に戻す難しさに基づき、検証済み損失または危険をどれだけ数えるかを定める。結果は、全生涯相当の損失を測る同じ尺度LEQUで測定する。 |
 | [貢献の性質](../../core_05.035_band_accountability.md#contribution-nature) | 何が貢献に当たるかを決める。害と混在しない良い行為だけであり、提示可能な検証済み貢献記録に裏付けられなければならない。両方がなければ貢献軸の割当てはできない。 | ここでは役割を持たない。害の内容を決めず、違反の深刻さを低下させない。 |
 | [違反の性質](../../core_05.035_band_accountability.md#violation-nature) | ここでは役割を持たない。違反を負の貢献として数えることはなく、無関係な検証済み便益を消去することもない。 | 何が違反に当たるかを決める。害を伴うものとして分類され、違反が起きたとの検証済み認定に裏付けられなければならない。両方がなければ違反軸の割当てはできない。 |
-| [憲法上の制約](core_05_band_integrative.md#constitutional-constraint)、[権限の積層と内部階層](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)、[監査可能性](core_05_band_oversight.md#auditability) | 憲法を否定する、その規則を回避する、権利の床（憲法が保障する最低限の保護）を狭める、または形式上のみ順守することに依存する便益を数えるのを妨げる。 | 違反の実際の深刻さを左右する事項を明らかにする。重要な憲法上の限界を破ること、憲法の権限より何かを上位に置くこと、規則を回避すること、規則の執行を不可能にすること。 |
-| [監査可能性](core_05_band_oversight.md#auditability)および[争訟可能性](../../core_05.035_band_accountability.md#contestability) | 主張された便益を提示・検証でき、異議を持つ者が実効性ある異議申立て手段を持つよう求める。 | 検証および異議申立てが可能な認定を求める。説明のない告発やラベルでは違反の深刻さを決められない。 |
+| [憲法上の制約](definitions/corpus_and_authority.md#constitutional-constraint)、[権限の積層と内部階層](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)、[監査可能性](definitions/transparency_and_audit.md#auditability) | 憲法を否定する、その規則を回避する、権利の床（憲法が保障する最低限の保護）を狭める、または形式上のみ順守することに依存する便益を数えるのを妨げる。 | 違反の実際の深刻さを左右する事項を明らかにする。重要な憲法上の限界を破ること、憲法の権限より何かを上位に置くこと、規則を回避すること、規則の執行を不可能にすること。 |
+| [監査可能性](definitions/transparency_and_audit.md#auditability)および[争訟可能性](../../definitions/accountability_and_redress.md#contestability) | 主張された便益を提示・検証でき、異議を持つ者が実効性ある異議申立て手段を持つよう求める。 | 検証および異議申立てが可能な認定を求める。説明のない告発やラベルでは違反の深刻さを決められない。 |
 
 #### 5.2 原則に関する入力
 

@@ -136,7 +136,7 @@
   - 범위;
   - 갱신 또는 재수권 주기; 그리고
   - 위임된 권력에 대한 실질 한도.
-  감사 가능성은 **[corpus_systems.md](../../corpus_systems.md)**, CS-3 — 체계 분류와 취급 분류, 그리고 제5장 아래 **실질 영향**([*실질*](core_05_band_oversight.md#material), [*의존*](../../core_05_band_continuity.md#dependency), [*영향받는 쪽*](../../core_05_band_participation.md#stakeholder))에 비례해야 한다.
+  감사 가능성은 **[corpus_systems.md](../../corpus_systems.md)**, CS-3 — 체계 분류와 취급 분류, 그리고 제5장 아래 **실질 영향**([*실질*](definitions/materiality_and_scrutiny.md#material), [*의존*](../../core_05_band_continuity.md#dependency), [*영향받는 쪽*](../../core_05_band_participation.md#stakeholder))에 비례해야 한다.
 - **찬탈 금지:** 통치 기구는 침묵, 쓰임새만, 또는 **마케팅 정합**을 대체 수권으로 다루어서는 안 된다. 의도적 채택은 **제16장** (*비준과 채택*)이 계속 다스린다.
 
 **다툼, 교정, 다원**
@@ -170,7 +170,7 @@
     2. **반대 보호** — 이견을 내는 감지자, 제안, 연합이 보복 없이 조직하고, 소통하고, 현직 권한을 다툴, 형식만이 아닌 실제 자유, **제 V-H조** (*표현, 집회, 언론*), **제 X-A조** (*조작으로부터의 자유*), **제 XIV-A조** (*보호되는 활동*)와 일관되게.
     3. **평화로운 승계 보장** — 메커니즘 자신이 말하는 조건으로 권한을 이전하거나 재수권하는 정의된 명명된 경로. 평화로운 승계 명명된 경로의 거부 또는 실질 저하는 위의 **실패와 교정** 아래 메커니즘 실패로 다룬다.
 
-    - 이 점검은 [**기초 헌법 선택**](core_05_band_integrative.md#foundational-constitutional-choice) (제5장)과 메커니즘 범위 안의 다른 수권 행위에 적용된다.
+    - 이 점검은 [**기초 헌법 선택**](definitions/corpus_and_authority.md#foundational-constitutional-choice) (제5장)과 메커니즘 범위 안의 다른 수권 행위에 적용된다.
     - 점검은 **메커니즘 중립**이다: 단일한 정치체 유형을 강제하지 않으며, 대표, 추첨, 연방 비준, **조약, 협정, 또는 헌장** 설계, 혼성 설계에 걸쳐 적용된다.
     - 은밀한 정보권 의존, **제 XIII-E조** (*고기여 자율 체계와 도구-매개 과정 완전성*) 자율-책임 있는 관리 포획, 또는 견줄 만한 구조 수단을 통한 기능적 배제와 짝을 이룬 명목 반대 보존은, 이 점검과 **다원** 조항 모두 아래 비준수다.
 
@@ -217,7 +217,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [§1](#1-authorization-and-legitimacy-of-governing-authority) 수권 전제; [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions) 연방 맥락의 [인식 완전성](core_05_band_oversight.md#epistemic-integrity), [실질성](core_05_band_oversight.md#materiality-determination), 관련 무리 정의를 위한 정의 렌즈.
+- 상류: [§1](#1-authorization-and-legitimacy-of-governing-authority) 수권 전제; [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions) 연방 맥락의 [인식 완전성](definitions/truth_and_publication.md#epistemic-integrity), [실질성](definitions/materiality_and_scrutiny.md#materiality-determination), 관련 무리 정의를 위한 정의 렌즈.
 - 하류: 정당성 충분은 [§3](#3-strategy-stewardship-direction-and-ecosystem-value-non-corporate)에 묶인다; 관찰 가능한 완전성은 적용되는 곳에서 [제8장](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) 아래 **축 I / II** 평가에 먹인다.
 - 함께 읽기: [제2장부터 제4장](core_02_definition_structure.md) 위에서 참조된 정의에서 결과로의 추적 가능성, 관찰 가능성, 확인 요건.
 
@@ -237,7 +237,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상류: 원칙: [3. 기초 목표: 복지](core_01_a_values_principles.md), [4. 타협 불가 제약: 안전과 진실](core_01_a_values_principles.md); [제12장 §1](#1-authorization-and-legitimacy-of-governing-authority) 규칙 만들기 권력 안의 책임 있는 관리를 위한 수권 범위.
-- 하류: 하위절 [3.1](#31-stewardship-direction)과 [3.2](#32-ecosystem-value-orientation); [*전략적 책임 있는 관리 의무*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional), [*검토와 시정 의무*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional), [*부담 감축 의무*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional), [*책임 있는 관리 결함*](../../core_05_band_continuity.md#stewardship-defect-constitutional)의 책임 있는 관리 요건에 대한 정전 정의, [**Def.C2** 책임 있는 관리 복합 무리](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster)를 통해 읽으며, 적용되는 곳에서 [제1장 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden)과 ([*피할 수 있는 부담*](../../core_05_band_continuity.md#avoidable-burden); [*생산 능력*](../../core_05_band_continuity.md#productive-capacity-constitutional); [*헌법 효율*](../../core_05_band_continuity.md#constitutional-efficiency))로의 상호 참조를 포함.
+- 하류: 하위절 [3.1](#31-stewardship-direction)과 [3.2](#32-ecosystem-value-orientation); [*전략적 책임 있는 관리 의무*](../../core_05_band_continuity.md#strategic-stewardship-obligation-constitutional), [*검토와 시정 의무*](../../core_05_band_continuity.md#review-and-correction-duty-constitutional), [*부담 감축 의무*](../../core_05_band_continuity.md#burden-reduction-duty-constitutional), [*책임 있는 관리 결함*](../../core_05_band_continuity.md#stewardship-defect-constitutional)의 책임 있는 관리 요건에 대한 정전 정의, [**Def.C3** 책임 있는 관리 복합 무리](../../core_05_band_continuity.md#stewardship-governance-discipline-and-shared-system-capacity-cluster)를 통해 읽으며, 적용되는 곳에서 [제1장 §6.3](core_01_b_interaction_interpretation.md#133-minimization-of-avoidable-burden)과 ([*피할 수 있는 부담*](../../core_05_band_continuity.md#avoidable-burden); [*생산 능력*](../../core_05_band_continuity.md#productive-capacity-constitutional); [*헌법 효율*](../../core_05_band_continuity.md#constitutional-efficiency))로의 상호 참조를 포함.
 - 함께 읽기: [제6장](core_06_rights_part_a.md#chapter-six-foundational-rights) 권리 바닥; 본문이 이름 붙인 [*생산 능력*](../../core_05_band_continuity.md#productive-capacity-constitutional), [*헌법 효율*](../../core_05_band_continuity.md#constitutional-efficiency), [*피할 수 있는 부담*](../../core_05_band_continuity.md#avoidable-burden), 책임 있는 관리 의무 정의를 위한 [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions).
 
 </details>
@@ -293,7 +293,7 @@
 
 **가치**는 헌법 결과의 오래가는 창출과 유지다. 그 결과는 생존에 관련되고 존엄을 존중하는 조건, 믿을 수 있는 조정, 생태와 정보 완전성, 의미 있는 행위주체성, **제5장** (*생산 능력*)과 **제1장** 7.1절에 정의된 **생산 능력의 보존과 오래가는 확장**을 포함한다.
 
-생산 능력은 이 하위절이 이름 붙인 다른 결과를 받치는 **수단적 선**으로서 생태계 가치에 들어간다. 그것은 **제6장**의 안전, 진실, 권리 바닥과 같은 순위에 서지 않으며, 밑의 결과에서 벗어나는 날것 처리량, 가동률, 인원, 매출, 또는 다른 대리지표로 충족되지 않는다([*대리지표 이탈*](core_05_band_oversight.md#proxy-divergence); [*헌법 효율*](../../core_05_band_continuity.md#constitutional-efficiency); [*피할 수 있는 부담*](../../core_05_band_continuity.md#avoidable-burden)).
+생산 능력은 이 하위절이 이름 붙인 다른 결과를 받치는 **수단적 선**으로서 생태계 가치에 들어간다. 그것은 **제6장**의 안전, 진실, 권리 바닥과 같은 순위에 서지 않으며, 밑의 결과에서 벗어나는 날것 처리량, 가동률, 인원, 매출, 또는 다른 대리지표로 충족되지 않는다([*대리지표 이탈*](definitions/materiality_and_scrutiny.md#proxy-divergence); [*헌법 효율*](../../core_05_band_continuity.md#constitutional-efficiency); [*피할 수 있는 부담*](../../core_05_band_continuity.md#avoidable-burden)).
 
 대리지표(재무이든 아니든)는 이 결과에 추적 가능하고 그것을 대체하지 않는 곳에서만 결정을 알릴 수 있다.
 
@@ -320,7 +320,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상류: [§4](#4-voting-and-binding-collective-choice-protocols) 집단 선택 틀; [§1](#1-authorization-and-legitimacy-of-governing-authority) 구속력 있는 선택 절차를 위한 정당성 메커니즘.
-- 하류: [제 X-C조: 거버넌스 참여와 투표 자격](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement), [제 XVIII조: 궤적과 참여 지위](core_06_rights_part_c.md)의 거버넌스 참여와 궤적; [제5장 — 기초 헌법 선택](core_05_band_integrative.md#foundational-constitutional-choice)과 운영 텍스트가 라우팅하는 관련 [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions) 항목의 기초 헌법 선택과 영향받는 쪽 기계; 자격을 갖춘 **위반 축 s = 7, 8, 또는 9** 소견에 대한 **최종 반헌법 부당행위 지정**과 이 하위절의 **반헌법 부당행위 — 원상회복 선행 조건** 조항에 묶인 적법절차 안전장치를 위한 **제10장** (*반헌법 부당행위*).
+- 하류: [제 X-C조: 거버넌스 참여와 투표 자격](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement), [제 XVIII조: 궤적과 참여 지위](core_06_rights_part_c.md)의 거버넌스 참여와 궤적; [제5장 — 기초 헌법 선택](definitions/corpus_and_authority.md#foundational-constitutional-choice)과 운영 텍스트가 라우팅하는 관련 [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions) 항목의 기초 헌법 선택과 영향받는 쪽 기계; 자격을 갖춘 **위반 축 s = 7, 8, 또는 9** 소견에 대한 **최종 반헌법 부당행위 지정**과 이 하위절의 **반헌법 부당행위 — 원상회복 선행 조건** 조항에 묶인 적법절차 안전장치를 위한 **제10장** (*반헌법 부당행위*).
 - 함께 읽기: [§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice); 고영향 정당성 문을 위한 [제 XII-C조: 정당성 문과 토큰 참여 금지](core_06_rights_part_b.md); 자격을 갖춘 **위반 축 s = 7, 8, 또는 9** 소견에 대한 최종 **반헌법 부당행위 지정**을 위한 [제10장](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct).
 
 </details>
@@ -342,7 +342,7 @@
 
 - **기초 헌법 선택을 위한 정치 평등 바닥:** **기초 헌법 선택**(제5장)은 누가 통치 권한을 쥐는지, 정당성 메커니즘이 무엇인지, 그 권한의 범위와 오래가는 조건에 관한 결정을 덮는다. 그 질문은 **정치 평등 바닥**이 다스린다: 참여할 자격이 있는 공동체 안에서, 각 감지자는 같은 참여 무게를 갖는다.
   - **§11.3** 아래 영향, 의존, 궤적, 또는 견줄 만한 요인에 맞춘 무게, [영향받는 쪽 대표와 무게 한도 (구속력 있는 영향받는 쪽 선택)](../../core_05_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)에 명시된 것은, 이미 **지정된 체계, 제도, 또는 한정된 결정 영역**에 수권된 **거버넌스**의 **구조, 규칙, 권한 배분, 과정** *안에서* 권리에 실질로 영향을 미치는 결정에 적용된다. 정당성 메커니즘 자체의 기초 수권에는 **적용되지 않는다**.
-  - 이 바닥은 수권된 거버넌스 안의 구속력 있는 선택을 위한 보통 [**실질성 인정**](core_05_band_oversight.md#materiality-determination)과 [영향받는 쪽 무게](../../core_05_band_participation.md#stakeholder-weight)로 무너지지 않는다(제5장; [제12장 §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)). 기초 질문은 **범위**(누가 결정하는가, 어떤 정당성 메커니즘 아래, 어떤 오래가는 권한을 위해)로 식별되며, 결정당 주변 영향으로 식별되지 않는다.
+  - 이 바닥은 수권된 거버넌스 안의 구속력 있는 선택을 위한 보통 [**실질성 인정**](definitions/materiality_and_scrutiny.md#materiality-determination)과 [영향받는 쪽 무게](../../core_05_band_participation.md#stakeholder-weight)로 무너지지 않는다(제5장; [제12장 §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)). 기초 질문은 **범위**(누가 결정하는가, 어떤 정당성 메커니즘 아래, 어떤 오래가는 권한을 위해)로 식별되며, 결정당 주변 영향으로 식별되지 않는다.
   - [**감지 배제 금지**](../../core_05_band_participation.md#sentience-non-exclusion)는 기반에 무관한 도달을 요구한다. 다음은 기초 헌법 선택에서 허용되는 참여 무게 요인이 아니다:
     - 달력 나이;
     - 기반 등급; 그리고
@@ -438,7 +438,7 @@
   - [비상과 비상사태](../../core_05_band_continuity.md#emergency-and-contingency-constitutional); 그리고
   - **제 XXIV-D조** (*비상 조치와 계속 부담*).
 
-**범위 증서 포인터 규칙.** 주관하는 [범위 증서](../../core_05.040_band_continuity.md)는 운영되는 범위를 말하며, Def.P2 인정 범위가 적용되는 곳, 이 절을 충족하는 공표된 과정 규칙을 **가리켜야** 한다. 범위 증서는 결정 순서, 무게 모형, 또는 권리 충돌 기록을 싣지 않는다. 그 자료의 제도 공표는 **CI-8.1** / **CI-8.2** 아래 살며, 범위 증서 포인터는 **CI-3.6** 칸 10이 요구한다.
+**범위 증서 포인터 규칙.** 주관하는 [범위 증서](../../core_03.000_definitions_home.md#continuity-band)는 운영되는 범위를 말하며, Def.P2 인정 범위가 적용되는 곳, 이 절을 충족하는 공표된 과정 규칙을 **가리켜야** 한다. 범위 증서는 결정 순서, 무게 모형, 또는 권리 충돌 기록을 싣지 않는다. 그 자료의 제도 공표는 **CI-8.1** / **CI-8.2** 아래 살며, 범위 증서 포인터는 **CI-3.6** 칸 10이 요구한다.
 
 **상호 참조 (4절):** 하위절 **4.1–4.2**는 **제6장**, **제 X-C조** (*거버넌스 참여와 투표 자격*)와 함께 투표 요건을 말한다. 채택된 거버넌스, 체계, 제도 시행 텍스트는 투표의 **기술** 시행이 분류된 체계, 데이터 취급, 책임 있는 관리자 의무, 또는 지정된 제도 절차에 닿는 곳에서 적용되는 규칙을 제공한다.
 

@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [제13장](#chapter-thirteen-non-regression-and-substantive-amendment-validity) 여는 바닥 목록(제1장부터 제4장, 제10장, 제11장); 통합 정의 — [안전(제약)](../../core_05_band_continuity.md#safety-constraint), [진실(헌법 제약)](core_05_band_oversight.md#truth-constitutional-constraint), [인식 완전성](core_05_band_oversight.md#epistemic-integrity) ([진실과 인식 완전성](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) 아래 정전 O/M/A/C), [존엄과 평등한 도덕 지위](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [의미 있는 행위주체성](../../core_05_band_participation.md#meaningful-agency), 그리고 운영 텍스트에 이름 붙은 관련 바닥([제5장 정의](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- 상류: [제13장](#chapter-thirteen-non-regression-and-substantive-amendment-validity) 여는 바닥 목록(제1장부터 제4장, 제10장, 제11장); 통합 정의 — [안전(제약)](../../core_05_band_continuity.md#safety-constraint), [진실(헌법 제약)](definitions/truth_and_publication.md#truth-constitutional-constraint), [인식 완전성](definitions/truth_and_publication.md#epistemic-integrity) ([진실과 인식 완전성](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) 아래 정전 O/M/A/C), [존엄과 평등한 도덕 지위](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [의미 있는 행위주체성](../../core_05_band_participation.md#meaningful-agency), 그리고 운영 텍스트에 이름 붙은 관련 바닥([제5장 정의](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - 하류: [§2](#2-test-1-substantive-non-regression-validity) 시험 1 목록; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) 회피 금지와 회부 방아쇠.
 - 함께 읽기: 권리 바닥의 세부를 위한 [제6장](core_06_rights_part_a.md#chapter-six-foundational-rights); 확인, 궤적 문, 관찰 가능성을 간접 좁힘의 가능 벡터로 보는 [제2장부터 제4장](core_02_definition_structure.md).
 
@@ -158,7 +158,7 @@
 
 - 상류: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) 회부만의 규율; [제8장](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model)과 [제10장](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) 정전 주관자.
 - 하류: [제15장 §12](../../core_17_amendment_ratification.md#12-layer-scope) 거울 잡힌 절차 층 규율; 검토 실행 기계를 위한 시행 텍스트.
-- 함께 읽기: [권위 스택과 내부 위계](core_05_band_integrative.md#owner-non-relocation)와 [전문 — 헌법 주관자 등록](core_00_preamble.md#4-principles-definitions-and-rights); 변경 경로와 편입에 관한 [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); 슬롯 분류 분류를 복제하지 않는 유효성 시험을 위한 [제15장](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
+- 함께 읽기: [권위 스택과 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation)와 [전문 — 헌법 주관자 등록](core_00_preamble.md#4-principles-definitions-and-rights); 변경 경로와 편입에 관한 [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); 슬롯 분류 분류를 복제하지 않는 유효성 시험을 위한 [제15장](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
 
 </details>
 
@@ -169,14 +169,14 @@
 이 장은 즉시 유효성 보호 통제를 부과할 수 있다. 그 통제는 다음을 포함한다:
 - 강화된 검토;
 - 실질로 필요한 곳의 잠정 정지;
-- [증거 보존](core_05_band_oversight.md#evidence-preservation); 그리고
+- [증거 보존](definitions/transparency_and_audit.md#evidence-preservation); 그리고
 - 시정 공표.
 
-[권위 스택과 내부 위계](core_05_band_integrative.md#owner-non-relocation) 아래, 이 장은 다른 헌법 주관 층이 맡은 의무를 흡수하거나, 다시 말하거나, 자리를 옮겨서는 안 된다 — 최종 위법 분류, 제재 분류, 궤적 측정, 재결 작업 흐름, 또는 제8장, 제10장, 제11장, 제15장이 각각 주관하는 절차 개정 유효성을 포함한다. 이 장이나 **제15장**의 슬롯 맛 또는 분류 맛 언어는 정전 주관자로 라우팅하기 위한 **방아쇠 또는 회부 휴리스틱**으로만 작동하며, 최종 위법 분류에는 **비정전**이다.
+[권위 스택과 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation) 아래, 이 장은 다른 헌법 주관 층이 맡은 의무를 흡수하거나, 다시 말하거나, 자리를 옮겨서는 안 된다 — 최종 위법 분류, 제재 분류, 궤적 측정, 재결 작업 흐름, 또는 제8장, 제10장, 제11장, 제15장이 각각 주관하는 절차 개정 유효성을 포함한다. 이 장이나 **제15장**의 슬롯 맛 또는 분류 맛 언어는 정전 주관자로 라우팅하기 위한 **방아쇠 또는 회부 휴리스틱**으로만 작동하며, 최종 위법 분류에는 **비정전**이다.
 
 다른 주관 층에서 재결 작업 흐름, 제재 기계, 또는 분류 실체를 **제13장**이나 **제15장**으로 가져오는 층 사이 어긋남 — 직접 텍스트로든, 독자 안내 산문을 운영 효과로 올리든, 검토 방아쇠 언어에서 추론하든 — 은 이 절 아래 **비준수**다.
 
-위법 맛, 제재 맛, 또는 분류 맛 언어에 닿는 미래 추가는 [전문 — 헌법 주관자 등록](core_00_preamble.md#4-principles-definitions-and-rights)의 정전 주관 거처로 가는 명시 자리 옮김 금지 포인터를 넣어야 하며, [권위 스택과 내부 위계](core_05_band_integrative.md#owner-non-relocation)와 함께 읽는다.
+위법 맛, 제재 맛, 또는 분류 맛 언어에 닿는 미래 추가는 [전문 — 헌법 주관자 등록](core_00_preamble.md#4-principles-definitions-and-rights)의 정전 주관 거처로 가는 명시 자리 옮김 금지 포인터를 넣어야 하며, [권위 스택과 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation)와 함께 읽는다.
 
 <details>
 <summary><strong><span style="color: #2563eb;">독자 안내(비운영): 제13장 층 라우팅 색인</span></strong></summary>

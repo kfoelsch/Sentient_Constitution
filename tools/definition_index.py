@@ -46,11 +46,11 @@ CLUSTER_HEADING_RE = re.compile(
     r"^##\s+(CJS-3\.(?:110|115|120|125|130|135)\s+§\d+)\s+(.+)$"
 )
 CH5_LINK_RE = re.compile(
-    r"(?:core_05[a-z_\-]+\.md|Chapter Three|chapter five)",
+    r"(?:(?:definitions/[a-z_]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
     re.I,
 )
 CH5_TERM_LINK_RE = re.compile(
-    r"\[([^\]]+)\]\((?:\.\./)?(core_05[a-z_\-]+\.md)(?:#[^)]*)?\)"
+    r"\[([^\]]+)\]\((?:\.\./)?((?:definitions/[a-z_]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
 )
 DEF_CLUSTER_RE = re.compile(r"\bDef\.([OPACI]\d+)\b")
 PRINCIPLE_HEADING_RE = re.compile(r"^(#{3,4})\s+(\d+(?:\.\d+)*)(?:\.)?\s+(.+)$")
@@ -200,63 +200,25 @@ def _guidepost_flags(body: str) -> tuple[bool, bool, bool, bool]:
 
 def collect_ch5_entries(root: Path) -> list[Ch5Entry]:
     """Index Chapter Three definitions with O/M/A/C guidepost bodies."""
-    from collections import defaultdict
+    from generate_definition_registry import collect_entries
 
-    memberships: dict[str, list[dict[str, str | int]]] = defaultdict(list)
-    for member in collect_cluster_members(root):
-        cluster_file = member.target.split("#", 1)[0] if "#" in member.target else CH5_BANDS[0]
-        memberships[member.label].append(
-            {
-                "cluster": member.owner,
-                "cluster_file": cluster_file,
-                "line": member.line,
-            }
-        )
-
+    sources: dict[str, list[str]] = {}
     entries: list[Ch5Entry] = []
-    for file_name in CH5_ALL:
-        if file_name == CH5_PART_A:
-            continue
-        path = root / file_name
-        if not path.is_file():
-            continue
-        lines = path.read_text(encoding="utf-8").splitlines()
-        for idx, raw in enumerate(lines):
-            stripped = raw.strip()
-            match = HEADING_RE.match(stripped)
-            if not match:
-                continue
-            depth = len(match.group(1))
-            label = match.group(2).strip()
-            if label.startswith("In plain terms:") or re.match(r"3\.\d+(?:\.\d+)?\s", label):
-                continue
-            if depth not in (4, 5):
-                continue
-            body = body_until_next_heading(lines, idx, depth)
-            if not owns_oec(body):
-                continue
-            anchor_href = href_for(file_name, previous_entry_anchor(lines, idx), label)
-            anchor = anchor_href.split("#", 1)[-1]
-            member_entries = memberships.get(label, [])
-            owner = str(member_entries[0]["cluster"]) if member_entries else ""
-            has_o, has_m, has_a, has_c = _guidepost_flags(body)
-            entries.append(
-                Ch5Entry(
-                    term=label,
-                    source_file=file_name,
-                    anchor=f"#{anchor}",
-                    line_start=idx + 1,
-                    line_end=_body_end(lines, idx, depth),
-                    category=_category_for(lines, idx, depth, file_name),
-                    cluster_membership=member_entries[0] if member_entries else None,
-                    cluster_id=_def_cluster_id(owner, label, body),
-                    has_o=has_o,
-                    has_m=has_m,
-                    has_a=has_a,
-                    has_c=has_c,
-                )
-            )
-    return sorted(entries, key=lambda entry: entry.term.casefold())
+    for entry in collect_entries(root):
+        if entry.source_file not in sources:
+            sources[entry.source_file] = (root / entry.source_file).read_text(encoding="utf-8").splitlines()
+        lines = sources[entry.source_file]
+        body = "\n".join(lines[entry.line_start:entry.line_end])
+        heading_id = lines[entry.line_start - 1].split()[1]
+        has_o, has_m, has_a, has_c = _guidepost_flags(body)
+        entries.append(Ch5Entry(
+            term=entry.term, source_file=entry.source_file, anchor=entry.anchor,
+            line_start=entry.line_start, line_end=entry.line_end, category=entry.category,
+            cluster_membership=entry.cluster_membership,
+            cluster_id=_def_cluster_id(heading_id) if entry.category == "dependent_cluster" else None,
+            has_o=has_o, has_m=has_m, has_a=has_a, has_c=has_c,
+        ))
+    return entries
 
 
 def _extract_read_with(body: str) -> list[str]:
@@ -481,15 +443,15 @@ def ch5_term_lookup(entries: list[Ch5Entry]) -> dict[str, Ch5Entry]:
 # Tetrad leg heads live in apex files as letter-form O/M/A/C without #### titles,
 # so collect_ch5_entries does not index them. Surface them for creep / anti-redefinition checks.
 TETRAD_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Participation", "subcore_03.060_apex_participation_leg.md", "#participation-constitutional"),
-    ("Oversight", "subcore_03.055_apex_oversight_leg.md", "#oversight-constitutional"),
-    ("Accountability", "subcore_03.040_apex_accountability_leg.md", "#accountability"),
-    ("Timeliness", "subcore_03.065_apex_timeliness_leg.md", "#timeliness-constitutional"),
+    ("Participation", "definitions/apex_participation_leg.md", "#participation-constitutional"),
+    ("Oversight", "definitions/apex_oversight_leg.md", "#oversight-constitutional"),
+    ("Accountability", "definitions/apex_accountability_leg.md", "#accountability"),
+    ("Timeliness", "definitions/apex_timeliness_leg.md", "#timeliness-constitutional"),
 )
 AIM_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Flourishing", "subcore_03.050_apex_flourishing_aim.md", "#flourishing-constitutional"),
-    ("Continuity", "subcore_03.045_apex_continuity_aim.md", "#continuity-aim-constitutional"),
-    ("Continuity (Constitutional Aim)", "subcore_03.045_apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Flourishing", "definitions/apex_flourishing_aim.md", "#flourishing-constitutional"),
+    ("Continuity", "definitions/apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Continuity (Constitutional Aim)", "definitions/apex_continuity_aim.md", "#continuity-aim-constitutional"),
 )
 
 

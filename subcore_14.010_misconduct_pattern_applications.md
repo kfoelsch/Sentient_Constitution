@@ -76,8 +76,8 @@ Capture, manipulation of evidence, and domination of markets or information recu
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): repeated forms of attack are answered consistently;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): reviewers recognize the same pattern the same way;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): repeated forms of attack are answered consistently;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): reviewers recognize the same pattern the same way;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are protected from tactics that would otherwise repeat;
     - [Continuity](core_00.000_preamble.md#continuity): recognizing patterns early keeps them from wearing down protections;
@@ -187,10 +187,10 @@ The three subsections below apply the existing Chapter Fourteen sequence to cond
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -266,7 +266,7 @@ Evaluators assess these patterns as follows:
   - Downstream: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 - **Routing and reading:**
   - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 gated-pathway lock routing for contest-pathway or info-sphere flooding — general locks only*).
-  - Read with: [Contestability](subcore_03.070_band_accountability.md#contestability) and [Transparency](subcore_03.085_band_oversight.md#transparency) in **Chapter Three** where contest-pathway usability and publication are material.
+  - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) and [Transparency](definitions/transparency_and_audit.md#defo17-transparency) in **Chapter Three** where contest-pathway usability and publication are material.
   - Forum operations: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) through [§6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) for intake triage, consolidation, and representative treatment.
 - **Distinct pattern:**
   - Distinct pattern: [§4.3](#43-info-sphere-zone-flooding) covers info-sphere flooding.
@@ -276,8 +276,8 @@ Evaluators assess these patterns as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -398,11 +398,11 @@ Evaluators assess these patterns as follows:
   - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 gated-pathway lock routing for contest-pathway or info-sphere flooding — general locks only*).
   - Read with:
     - **Info-sphere and integrity:**
-      - [Info-Sphere](subcore_03.090_band_participation.md#info-sphere),
-      - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
+      - [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere),
+      - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
     - **Truth, transparency, and definitions:**
-      - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint), and
-      - [Transparency](subcore_03.085_band_oversight.md#transparency) in
+      - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), and
+      - [Transparency](definitions/transparency_and_audit.md#defo17-transparency) in
       - **Chapter Three**.
 - **Rights and implementation context:**
   - Rights and verification: [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) and [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) in **Chapter Four**. These supply Rights Floors and verification discipline without relocating designation review.
@@ -413,10 +413,10 @@ Evaluators assess these patterns as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity) · [O](subcore_03.085_band_oversight.md#epistemic-integrity-o) · [M](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [A](subcore_03.085_band_oversight.md#epistemic-integrity-a) · [C](subcore_03.085_band_oversight.md#epistemic-integrity-c)
-- [Info-Sphere](subcore_03.090_band_participation.md#info-sphere) · [O](subcore_03.090_band_participation.md#info-sphere) · [M](subcore_03.090_band_participation.md#info-sphere-a) · [A](subcore_03.090_band_participation.md#info-sphere-a) · [C](subcore_03.090_band_participation.md#info-sphere-c)
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
-- [Transparency](subcore_03.085_band_oversight.md#transparency) · [O](subcore_03.085_band_oversight.md#transparency) · [M](subcore_03.085_band_oversight.md#transparency-a) · [A](subcore_03.085_band_oversight.md#transparency-a) · [C](subcore_03.085_band_oversight.md#transparency-c)
+- [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
+- [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -442,7 +442,7 @@ Those means are in scope when they burden the following **info-sphere** pathways
 The conduct is in scope only where it has one of the following material effects:
 
 - **Integrity and clarity:**
-  - Degrading **[Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity)** or **[Truth](subcore_03.085_band_oversight.md#truth-constitutional-constraint)** conditions.
+  - Degrading **[Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)** or **[Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)** conditions.
   - Burying decision-relevant clarity under volume or obscurity.
 - **Contest and correction:**
   - Defeating practical contestability of material claims at population scale.
@@ -459,7 +459,7 @@ The following are non-exhaustive examples of in-scope means:
 - **Spam, flooding, and substitution:**
   - Synthetic discourse or spam designed to exhaust human moderation, fact-checking, or audit capacity.
   - Flooding channels used for governance notice, constitutional publication, or Rights-Floor communications.
-  - Substituting volume, formatting, or attention capture for decision-relevant clarity in ways that defeat **[Transparency](subcore_03.085_band_oversight.md#transparency)** obligations where material.
+  - Substituting volume, formatting, or attention capture for decision-relevant clarity in ways that defeat **[Transparency](definitions/transparency_and_audit.md#defo17-transparency)** obligations where material.
 
 **Exclusions.** This subsection does **not** treat the following as info-sphere zone flooding:
 
@@ -516,14 +516,14 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
 - Integrity and governance context: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) for Integrity-family routing where final Chapter Fourteen designation is the primary stake; [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) where governing authority, selection, or stewardship legitimacy is materially distorted.
 - Read with:
   - **Accountability and audit:**
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-    - [Auditability](subcore_03.085_band_oversight.md#auditability), conflict controls,
+    - [Accountability](definitions/apex_accountability_leg.md#accountability),
+    - [Auditability](definitions/transparency_and_audit.md#defo11-auditability), conflict controls,
   - **Incentives and oversight:**
-    - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
+    - [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional),
   - **Fairness and capture:**
-    - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and
-    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+    - [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture).
 - Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls and adopted **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)** and **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls where materially relevant.
 
 </details>
@@ -531,12 +531,12 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) · [O](subcore_03.080_band_integrative.md#incentive-alignment) · [M](subcore_03.080_band_integrative.md#incentive-alignment-a) · [A](subcore_03.080_band_integrative.md#incentive-alignment-a) · [C](subcore_03.080_band_integrative.md#incentive-alignment-c)
-- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -634,26 +634,26 @@ Benefit exchange alone is not sufficient. The materially corrupt linkage to cons
 - Integrity and governance context: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) for Integrity-family routing where final Chapter Fourteen designation is the primary stake; [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (20.000) where governing authority, stewardship, or role legitimacy is materially distorted; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor where unlawful or unconstitutional command conduct affects protected rights, challenge, review, or remedy.
 - Read with:
   - **Accountability:**
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-    - [Collective Accountability Failure](subcore_03.070_band_accountability.md#collective-accountability-failure),
+    - [Accountability](definitions/apex_accountability_leg.md#accountability),
+    - [Collective Accountability Failure](definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure),
   - **Coercion and contest:**
-    - [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation),
-    - [Contestability](subcore_03.070_band_accountability.md#contestability),
+    - [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
   - **Fairness and reporting:**
-    - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness), and
-    - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
+    - [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Collective Accountability Failure](subcore_03.070_band_accountability.md#collective-accountability-failure) · [O](subcore_03.070_band_accountability.md#collective-accountability-failure) · [M](subcore_03.070_band_accountability.md#collective-accountability-failure-a) · [A](subcore_03.070_band_accountability.md#collective-accountability-failure-a) · [C](subcore_03.070_band_accountability.md#collective-accountability-failure-c)
-- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) · [O](subcore_03.090_band_participation.md#coercion-and-manipulation) · [M](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Collective Accountability Failure](definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s15-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
+- [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -723,8 +723,8 @@ The following do not remove the conduct from scope where the actor materially ca
 The conduct is in scope only where it has one of the following material effects:
 
 - **Rights and custody:**
-  - Directing or inducing violation of the **Chapter Four** Rights Floor, [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint), binding remedies, or protected reporting and challenge pathways.
-  - Distorting, bypassing, or suppressing constitutional custody, verification, publication, audit, disclosure, [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), or record integrity.
+  - Directing or inducing violation of the **Chapter Four** Rights Floor, [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint), binding remedies, or protected reporting and challenge pathways.
+  - Distorting, bypassing, or suppressing constitutional custody, verification, publication, audit, disclosure, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), or record integrity.
 - **Contest and rollback:**
   - Blocking, chilling, delaying, or selectively weakening contestability, oversight, review, enforcement, or remedy pathways.
   - Producing Rights-Floor degradation, material rollback, system capture, or an equivalent structural workaround.
@@ -739,12 +739,12 @@ The conduct is in scope only where it has one of the following material effects:
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) · [O](subcore_03.090_band_participation.md#coercion-and-manipulation) · [M](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](subcore_03.090_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -786,17 +786,17 @@ This applies to an unlawful or unconstitutional directive that is well supported
   - whether a rule, act, or change is valid under this Constitution;
   - how constitutional processes (such as review, publication, and oversight) actually work;
 - **Floors and contest:**
-  - the **Chapter Four** Rights Floor or other [Constitutional Constraints](subcore_03.080_band_integrative.md#constitutional-constraint);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability);
+  - the **Chapter Four** Rights Floor or other [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
+  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability);
 - **Remedy, records, and force:**
-  - access to remedies ([Remedy System](subcore_03.070_band_accountability.md#remedy-system));
-  - [Record Integrity](subcore_03.070_band_accountability.md#record-integrity) or [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation); or
-  - [Use of Force](subcore_03.070_band_accountability_3.md#use-of-force) or [Coercion and Manipulation](subcore_03.090_band_participation.md#coercion-and-manipulation) aimed at constitutional authority.
+  - access to remedies ([Remedy System](definitions/accountability_and_redress.md#remedy-system));
+  - [Record Integrity](definitions/accountability_and_redress.md#defa-s116-record-integrity) or [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); or
+  - [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) or [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) aimed at constitutional authority.
 
 When that is the case, all of the following apply:
 
 - The matter is routed for anti-constitutional misconduct review.
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) duties apply.
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) duties apply.
 - Protected-reporting safeguards apply.
 - Provisional containment is put in place where necessary to prevent continued harm.
 
@@ -912,14 +912,14 @@ The three subsections below apply the same sequence to conduct in which the acco
   - [§8](#8-obstruction-of-accountability-criteria-interaction) for the umbrella **obstruction of accountability** criteria interaction.
 - Read with:
   - **Accountability and audit:**
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-    - [Auditability](subcore_03.085_band_oversight.md#auditability),
+    - [Accountability](definitions/apex_accountability_leg.md#accountability),
+    - [Auditability](definitions/transparency_and_audit.md#defo11-auditability),
   - **Incentives and reporting:**
-    - [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment),
-    - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference),
+    - [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference),
   - **Capture and truth:**
-    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-    - [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint);
+    - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+    - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **Misaligned rewards:**
     - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), subject to
     - [Article XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*Phased Adoption and Rights-Floor Continuity*) incentive-alignment Adoption Transition carve-out during the Adoption Transition.
@@ -929,12 +929,12 @@ The three subsections below apply the same sequence to conduct in which the acco
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Incentive Alignment](subcore_03.080_band_integrative.md#incentive-alignment) · [O](subcore_03.080_band_integrative.md#incentive-alignment) · [M](subcore_03.080_band_integrative.md#incentive-alignment-a) · [A](subcore_03.080_band_integrative.md#incentive-alignment-a) · [C](subcore_03.080_band_integrative.md#incentive-alignment-c)
-- [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [O](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [M](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Truth (Constitutional Constraint)](subcore_03.085_band_oversight.md#truth-constitutional-constraint) · [O](subcore_03.085_band_oversight.md#truth-constitutional-constraint-o) · [M](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [A](subcore_03.085_band_oversight.md#truth-constitutional-constraint-a) · [C](subcore_03.085_band_oversight.md#truth-constitutional-constraint-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -1121,31 +1121,31 @@ Evaluators assess these patterns as follows:
 - Forum and investigation interface: [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (16.000) for Integrity-family routing, anti-self-judging backup, transfer, and certification; **[CF-16.435](corpus_forum/cf_16.435_independent_investigative_service_prosecution_interface.md#cf-16435-independent-investigative-service-and-prosecution-interface)** (*Independent investigative service and prosecution interface*).
 - Read with:
   - **Accountability and audit:**
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-    - [Auditability](subcore_03.085_band_oversight.md#auditability),
+    - [Accountability](definitions/apex_accountability_leg.md#accountability),
+    - [Auditability](definitions/transparency_and_audit.md#defo11-auditability),
   - **Contest and oversight:**
-    - [Contestability](subcore_03.070_band_accountability.md#contestability),
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional),
+    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
+    - [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional),
   - **Fairness and reporting:**
-    - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
-    - [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing),
-    - [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference), and
+    - [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+    - [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing),
+    - [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference), and
   - **Capture:**
-    - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+    - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Oversight](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [O](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) · [M](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing-c)
-- [Protected Reporting Retaliation and Access Interference](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [O](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [M](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [A](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [C](subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -1212,10 +1212,10 @@ any of the following for materially substantiated anti-constitutional misconduct
 - **Enforcement and protection:**
   - civil enforcement;
   - protective action;
-  - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+  - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - **Remedy, locks, and the like:**
-  - pursuit, delivery, or enforcement of a remedy ([Remedy System](subcore_03.070_band_accountability.md#remedy-system));
-  - attachment or enforcement of a [Standing Lock](subcore_03.070_band_accountability_3.md#standing-lock); or
+  - pursuit, delivery, or enforcement of a remedy ([Remedy System](definitions/accountability_and_redress.md#remedy-system));
+  - attachment or enforcement of a [Standing Lock](definitions/standing.md#defa311-standing-lock); or
   - a comparable accountability action.
 
 <a id="622-actors-in-scope"></a>
@@ -1247,7 +1247,7 @@ The conduct is in scope whichever of the following roles the actor holds, as lon
 
 The conduct is in scope only where materially linked to one or more of the following:
 - **Concealment and favor:**
-  - concealment, evidence suppression, record manipulation, or destruction or non-preservation of material evidence under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+  - concealment, evidence suppression, record manipulation, or destruction or non-preservation of material evidence under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
   - selective non-enforcement, favorable treatment, immunity, settlement, delay, or abandonment that protects anti-constitutional conduct or its beneficiaries;
 - **Retaliation and capture:**
   - retaliation against, intimidation of, or access interference with affected parties, witnesses, protected reporters, investigators, auditors, counsel, or reviewers;
@@ -1295,7 +1295,7 @@ A refusal, delay, burying, narrowing, dropping, or non-prosecution of a case cou
 A disputed decision not to prosecute or enforce under [§6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) cannot constitutionally shut down any of the following:
 - **Investigation and evidence:**
   - independent investigation;
-  - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+  - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
   - protected reporting;
 - **Audit and standing:**
   - audit;
@@ -1360,20 +1360,20 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
   - **CF-16.410** (*panel formation, disclosure, recusal, and lawful bench constitution*).
 - Forum routing: [Chapter Sixteen §4](core_16.000_forum.md#4-default-venue-and-primary-stakes) (16.000 §4) (*Integrity default lead*); [Chapter Sixteen §6](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (16.000 §6) (*cross-forum anti-self-judging rule*).
 - Read with:
-  - [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness),
-  - [Contestability](subcore_03.070_band_accountability.md#contestability),
-  - [System Capture](subcore_03.075_band_continuity_3.md#system-capture), and
-  - [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional).
+  - [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture), and
+  - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
-- [Forum Family, Constitutional](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [O](subcore_03.070_band_accountability_3.md#forum-family-constitutional) · [M](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [A](subcore_03.070_band_accountability_3.md#forum-family-constitutional-a) · [C](subcore_03.070_band_accountability_3.md#forum-family-constitutional-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
 
 </details>
 
@@ -1484,7 +1484,7 @@ The two subsections below apply the same sequence to control over what constitut
   - **Chapter Fourteen:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*).
 - Downstream: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*).
-- Read with: [Market Concentration Threshold](subcore_03.070_band_accountability_2.md#market-concentration-threshold) in **Chapter Three** for definitional anchoring referenced from the **§15.1** mechanism.
+- Read with: [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) in **Chapter Three** for definitional anchoring referenced from the **§15.1** mechanism.
 
 </details>
 
@@ -1540,27 +1540,27 @@ Three limits apply to this finding:
 - **Reading:**
   - Read with:
     - **Dependency and cascade:**
-      - [Dependency](subcore_03.075_band_continuity_3.md#dependency),
-      - [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure),
+      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **Safety and reversibility:**
-      - [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint),
-      - [Reversibility](subcore_03.075_band_continuity_2.md#reversibility),
+      - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
     - **Harm, materiality, and capture:**
-      - [Harm](subcore_03.070_band_accountability_3.md#harm),
-      - [Materiality](subcore_03.085_band_oversight.md#materiality), and
-      - [System Capture](subcore_03.075_band_continuity_3.md#system-capture).
+      - [Harm](definitions/harm_and_proportionality.md#defa15-harm),
+      - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality), and
+      - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
-- [Cascading Failure](subcore_03.075_band_continuity_2.md#cascading-failure) · [O](subcore_03.075_band_continuity_2.md#cascading-failure) · [M](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [A](subcore_03.075_band_continuity_2.md#cascading-failure-a) · [C](subcore_03.075_band_continuity_2.md#cascading-failure-c)
-- [Safety (Constitutional Constraint)](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [O](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) · [M](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [A](subcore_03.075_band_continuity_2.md#safety-constraint-a) · [C](subcore_03.075_band_continuity_2.md#safety-constraint-c)
-- [Reversibility](subcore_03.075_band_continuity_2.md#reversibility) · [O](subcore_03.075_band_continuity_2.md#reversibility) · [M](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Harm](subcore_03.070_band_accountability_3.md#harm) · [O](subcore_03.070_band_accountability_3.md#harm) · [M](subcore_03.070_band_accountability_3.md#harm-a) · [A](subcore_03.070_band_accountability_3.md#harm-a) · [C](subcore_03.070_band_accountability_3.md#harm-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
+- [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
+- [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Harm](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -1710,7 +1710,7 @@ Even then, those good-faith measures must stay within the following limits:
   - **Safety**;
 - **Reversibility, evidence, and restoration:**
   - **Reversibility** where feasible;
-  - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation); and
+  - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); and
   - timely restoration or review pathways.
 
 Security, maintenance, ownership, budget, or emergency labels must not be used as pretext for any of the following:
@@ -1769,26 +1769,26 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 gated-pathway lock routing for the same fact family — general locks; Forum-Service only on forum-integrity trigger*); [Subcore 10-F §4.4 Processing Order](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*Anti-Constitutional Misconduct Review gateway*).
 - Read with:
   - **Accountability and contest:**
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability),
-    - [Contestability](subcore_03.070_band_accountability.md#contestability),
+    - [Accountability](definitions/apex_accountability_leg.md#accountability),
+    - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability),
   - **Capture and audit:**
-    - [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways),
-    - [Auditability](subcore_03.085_band_oversight.md#auditability),
+    - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Auditability](definitions/transparency_and_audit.md#defo11-auditability),
   - **Evidence and timeliness:**
-    - [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and
-    - [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution).
+    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and
+    - [Timely Resolution](definitions/accountability_and_redress.md#defa-s121-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Contestability](subcore_03.070_band_accountability.md#contestability) · [O](subcore_03.070_band_accountability.md#contestability) · [M](subcore_03.070_band_accountability.md#contestability-a) · [A](subcore_03.070_band_accountability.md#contestability-a) · [C](subcore_03.070_band_accountability.md#contestability-c)
-- [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [O](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways) · [M](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [A](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-a) · [C](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways-c)
-- [Auditability](subcore_03.085_band_oversight.md#auditability) · [O](subcore_03.085_band_oversight.md#auditability) · [M](subcore_03.085_band_oversight.md#auditability-a) · [A](subcore_03.085_band_oversight.md#auditability-a) · [C](subcore_03.085_band_oversight.md#auditability-c)
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) · [O](subcore_03.085_band_oversight.md#evidence-preservation) · [M](subcore_03.085_band_oversight.md#evidence-preservation-a) · [A](subcore_03.085_band_oversight.md#evidence-preservation-a) · [C](subcore_03.085_band_oversight.md#evidence-preservation-c)
-- [Timely Resolution](subcore_03.070_band_accountability.md#timely-resolution) · [O](subcore_03.070_band_accountability.md#timely-resolution) · [M](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#timely-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#timely-resolution-constitutional-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability) · [O](definitions/accountability_and_redress.md#defa-s16-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [Timely Resolution](definitions/accountability_and_redress.md#defa-s121-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s121-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -1796,7 +1796,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 *In plain terms: attacking the machinery that makes answerability real — evidence, verification, forums, Standing Records, remedy windows, or contest paths — is not a seventh designation criterion. When the verified impact already sits in a top slot, evaluators still run the same six checks. Ordinary obstruction below those slots stays in the ordinary standing pipeline.*
 
-**Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](subcore_03.075_band_continuity_3.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
+**Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
 
 **Silence is not obstruction:** a sentient's use of the right of silence under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never obstruction of accountability. Destroying, hiding, or falsifying records and evidence is.
 

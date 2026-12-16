@@ -78,19 +78,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [తీర్పు, వివాద పరిష్కారం](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [విధానపరమైన న్యాయం](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [సకాలిక పరిష్కారం](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [పునరుద్ధరణాత్మక న్యాయం](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [ఆడిట్ చేయగలగడం](core_05_band_oversight.md#ఆడట-యగయత) · [O](core_05_band_oversight.md#ఆడట-యగయత) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [O](core_05_band_oversight.md#పరదరశకత) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [తీర్పు, వివాద పరిష్కారం](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [విధానపరమైన న్యాయం](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [సకాలిక పరిష్కారం](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [పునరుద్ధరణాత్మక న్యాయం](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#ఆడట-యగయత) · [O](definitions/transparency_and_audit.md#ఆడట-యగయత) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [O](definitions/transparency_and_audit.md#పరదరశకత) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
 <br>
 
-*సరళంగా చెప్పాలంటే: **వ్యాసం XXVI** (*సకాలిక గతసమీక్ష, పునరుద్ధరణాత్మక సమన్వయం*) ఘర్షణ పరిష్కారం, సమీక్షకు సంబంధించిన హక్కుల కనీస ప్రమాణం; ఇది **వ్యాసం XX** (*ధృవీకరించిన ఉల్లంఘన తర్వాత న్యాయం*)కు తోడుగా ఉంటుంది. రాజ్యాంగ హక్కుల కనీస ప్రమాణాలపై సజ్ఞ జీవులు, వ్యవస్థలు లేదా సంస్థల మధ్య ఘర్షణ వచ్చినప్పుడు సమాధానం న్యాయమైన, ఉపయోగించగల, సవాలు చేయగల ప్రక్రియ కావాలి—అనిరవధిక ఆలస్యం లేదా శాశ్వత అత్యవసర పరిస్థితి కాదు. అత్యవసర పరిస్థితులు లేదా తీవ్రమైన హక్కుల ఘర్షణల తర్వాత వ్యవస్థలు నిజాయితీగా వెనక్కి చూసి, వెల్లడించగలిగినది వెల్లడించి, హక్కుల ఘర్షణలను రికార్డుపై పరిష్కరించి, పునరుద్ధరణను నిజమైన రక్షణతో ముడిపెట్టాలి—ప్రమాద ప్రాముఖ్యతకు సరిపడే గడువుల్లో. [సకాలికత](core_05_apex_timeliness_leg.md#timeliness-constitutional) ప్రతి దశను బంధిస్తుంది: అది లేకపోతే హాని పరిష్కారం కాకుండా ఉండగా ఇతర బాధ్యతలు సారహీనమవుతాయి.*
+*సరళంగా చెప్పాలంటే: **వ్యాసం XXVI** (*సకాలిక గతసమీక్ష, పునరుద్ధరణాత్మక సమన్వయం*) ఘర్షణ పరిష్కారం, సమీక్షకు సంబంధించిన హక్కుల కనీస ప్రమాణం; ఇది **వ్యాసం XX** (*ధృవీకరించిన ఉల్లంఘన తర్వాత న్యాయం*)కు తోడుగా ఉంటుంది. రాజ్యాంగ హక్కుల కనీస ప్రమాణాలపై సజ్ఞ జీవులు, వ్యవస్థలు లేదా సంస్థల మధ్య ఘర్షణ వచ్చినప్పుడు సమాధానం న్యాయమైన, ఉపయోగించగల, సవాలు చేయగల ప్రక్రియ కావాలి—అనిరవధిక ఆలస్యం లేదా శాశ్వత అత్యవసర పరిస్థితి కాదు. అత్యవసర పరిస్థితులు లేదా తీవ్రమైన హక్కుల ఘర్షణల తర్వాత వ్యవస్థలు నిజాయితీగా వెనక్కి చూసి, వెల్లడించగలిగినది వెల్లడించి, హక్కుల ఘర్షణలను రికార్డుపై పరిష్కరించి, పునరుద్ధరణను నిజమైన రక్షణతో ముడిపెట్టాలి—ప్రమాద ప్రాముఖ్యతకు సరిపడే గడువుల్లో. [సకాలికత](definitions/apex_timeliness_leg.md#timeliness-constitutional) ప్రతి దశను బంధిస్తుంది: అది లేకపోతే హాని పరిష్కారం కాకుండా ఉండగా ఇతర బాధ్యతలు సారహీనమవుతాయి.*
 
 ఈ వ్యాసం **వ్యాసం XX** (*ధృవీకరించిన ఉల్లంఘన తర్వాత న్యాయం*) కింద న్యాయ చర్యల తర్వాత లేదా వాటితోపాటు, అలాగే [అధ్యాయం పదమూడు §6.1 అత్యవసర చర్యలు, కొనసాగింపుకు సంబంధించిన భారం](../../core_13.000_forum.md#61-emergency-measures-and-continuation-burden) కింద అత్యవసర చర్యల సందర్భంలో [రాజ్యాంగ చతుష్టయాన్ని](core_00_preamble.md#constitutional-tetrad) పరిష్కార జీవితచక్రానికి వర్తింపజేస్తుంది. [రాజ్యాంగపు రెండు లక్ష్యాల](core_00_preamble.md#two-constitutional-aims)—**వికాసం**, **నిరంతరత**—కింద, [భౌతిక ప్రాముఖ్యతకు](core_00_preamble.md#material-stake) తగినట్లుగా:
 
@@ -98,7 +98,7 @@ flowchart TB
 - **పాల్గొనడం:** ఉపయోగించగల హక్కుల ఘర్షణ, పునరుద్ధరణాత్మక సమన్వయ మార్గాల ద్వారా (**వ్యాసం XXVI-B** (*హక్కుల ఘర్షణ ప్రక్రియ, పునరుద్ధరణాత్మక సమన్వయం*));
 - **జవాబుదారీతనం:** కారణాలతో కూడిన రికార్డులు, అనుపాతిక పరిష్కారం, ప్రతీకాత్మక మరమ్మత్తును నిజమైన పరిహారానికి ప్రత్యామ్నాయంగా వాడకపోవడం ద్వారా (**వ్యాసం XXVI-B** (*హక్కుల ఘర్షణ ప్రక్రియ, పునరుద్ధరణాత్మక సమన్వయం*)).
 
-[సకాలికత](core_05_apex_timeliness_leg.md#timeliness-constitutional) పై అంశాలన్నింటినీ అడ్డంగా దాటి వాటిని అమలుచేస్తుంది: గణనీయమైన సమస్యలు **వ్యాసం XXVI-C** (*సకాలిక పరిష్కారం, ఆలస్య నిరోధ కనీస ప్రమాణం*) కింద భౌతిక ప్రాముఖ్యతకు తగిన గడువుల్లో ముందుకు సాగాలి. చట్టబద్ధ సమర్థన లేకుండా సమీక్ష, ఘర్షణ పరిష్కారం లేదా పరిహారం ఆగిపోతే, అధికారిక భాగస్వామ్యం, పర్యవేక్షణ లేదా జవాబుదారీ నిర్మాణాలు ఈ వ్యాసాన్ని నెరవేర్చవు ([సకాలికత](core_05_apex_timeliness_leg.md#timeliness-constitutional-a), అధ్యాయం ఐదు).
+[సకాలికత](definitions/apex_timeliness_leg.md#timeliness-constitutional) పై అంశాలన్నింటినీ అడ్డంగా దాటి వాటిని అమలుచేస్తుంది: గణనీయమైన సమస్యలు **వ్యాసం XXVI-C** (*సకాలిక పరిష్కారం, ఆలస్య నిరోధ కనీస ప్రమాణం*) కింద భౌతిక ప్రాముఖ్యతకు తగిన గడువుల్లో ముందుకు సాగాలి. చట్టబద్ధ సమర్థన లేకుండా సమీక్ష, ఘర్షణ పరిష్కారం లేదా పరిహారం ఆగిపోతే, అధికారిక భాగస్వామ్యం, పర్యవేక్షణ లేదా జవాబుదారీ నిర్మాణాలు ఈ వ్యాసాన్ని నెరవేర్చవు ([సకాలికత](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), అధ్యాయం ఐదు).
 
 రాజ్యాంగ హక్కుల కనీస ప్రమాణాలను ప్రభావితం చేసే సజ్ఞ జీవులు, వ్యవస్థలు, సంస్థల మధ్య వివాదాలు కింది లక్షణాలు కలిగిన ప్రక్రియల ద్వారా పరిష్కరించదగినవిగా ఉండాలి:
 - పారదర్శకత;
@@ -107,7 +107,7 @@ flowchart TB
 - సవాలు చేయగలగడం;
 - ఆచరణలో ఉపయోగించగలగడం.
 
-రాజ్యాంగ భావంలో తీర్పు, వివాద పరిష్కారం **అధ్యాయం ఐదు**లో [*తీర్పు, వివాద పరిష్కారం*](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional), [*సకాలిక పరిష్కారం*](../../core_05.035_band_accountability.md#timely-resolution-constitutional)గా నిర్వచించబడ్డాయి; ఇవి [*జవాబుదారీతనం, సవాలు చేయగలగడం, తీర్పు మరియు వివాద పరిష్కారం, సామూహిక జవాబుదారీ వైఫల్యం, ఫోర్స్ మజ్యూర్*](core_05_apex_accountability_leg.md#accountability) సమూహంలోని సభ్యాలు.
+రాజ్యాంగ భావంలో తీర్పు, వివాద పరిష్కారం **అధ్యాయం ఐదు**లో [*తీర్పు, వివాద పరిష్కారం*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional), [*సకాలిక పరిష్కారం*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)గా నిర్వచించబడ్డాయి; ఇవి [*జవాబుదారీతనం, సవాలు చేయగలగడం, తీర్పు మరియు వివాద పరిష్కారం, సామూహిక జవాబుదారీ వైఫల్యం, ఫోర్స్ మజ్యూర్*](definitions/apex_accountability_leg.md#accountability) సమూహంలోని సభ్యాలు.
 
 *పక్కనున్న వ్యాసాలు:*
 
@@ -136,9 +136,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [ఆడిట్ చేయగలగడం](core_05_band_oversight.md#ఆడట-యగయత) · [O](core_05_band_oversight.md#ఆడట-యగయత) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#ఆడట-యగయత) · [O](definitions/transparency_and_audit.md#ఆడట-యగయత) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -175,9 +175,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [పునరుద్ధరణాత్మక న్యాయం](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [పునరుద్ధరణాత్మక న్యాయం](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -216,12 +216,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [సకాలిక పరిష్కారం](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [తీర్పు, వివాద పరిష్కారం](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [సకాలిక పరిష్కారం](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [తీర్పు, వివాద పరిష్కారం](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [రాజ్యాంగ సామర్థ్యం](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [నివారించగల భారం](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [పరిష్కార మార్గాలపై పట్టు](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [ప్రాముఖ్యత](core_05_band_oversight.md#భతకity-determination) · [O](core_05_band_oversight.md#భతకity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [పరిష్కార మార్గాలపై పట్టు](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [ప్రాముఖ్యత](definitions/materiality_and_scrutiny.md#భతకity-determination) · [O](definitions/materiality_and_scrutiny.md#భతకity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -277,9 +277,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [O](core_05_band_oversight.md#పరదరశకత) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [భాగస్వామి](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [O](definitions/transparency_and_audit.md#పరదరశకత) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [భాగస్వామి](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -309,9 +309,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [O](core_05_band_oversight.md#పరదరశకత) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [O](definitions/transparency_and_audit.md#పరదరశకత) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -376,11 +376,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [సాక్ష్య సంరక్షణ](core_05_band_oversight.md#సకషయ-సరకషణ) · [O](core_05_band_oversight.md#సకషయ-సరకషణ) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [సాక్ష్య సంరక్షణ](definitions/transparency_and_audit.md#సకషయ-సరకషణ) · [O](definitions/transparency_and_audit.md#సకషయ-సరకషణ) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -455,9 +455,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -499,8 +499,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [ఆడిట్ చేయగలగడం](core_05_band_oversight.md#ఆడట-యగయత) · [O](core_05_band_oversight.md#ఆడట-యగయత) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#ఆడట-యగయత) · [O](definitions/transparency_and_audit.md#ఆడట-యగయత) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [వెనక్కి మళ్లించగలగడం](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
 </details>
@@ -536,10 +536,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [సారవంతమైన న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [అవసరం](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [సారవంతమైన న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [అవసరం](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -561,7 +561,7 @@ flowchart TB
 - **తప్పనిసరి రక్షణలు:** పరివర్తన పరిధిలోని హక్కు వంచన లేదా ప్రోత్సాహక కార్యక్రమం ఇవి పాటించాలి:
   - [**అత్యల్ప-పరిమిత, కాలపరిమిత, సమీక్షించగల నియంత్రణ సూత్రం**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle), నిరూపించగల **అవసరం**, **అనుపాతికత**తో;
   - సత్వర నోటీసు, పేర్కొన్న కారణాలు, ఆచరణ సాధ్యమైన సవాలు మార్గం; మరియు
-  - **వ్యాసాలు VI-C, V-B**, [సారవంతమైన న్యాయం](../../core_05.055_band_participation.md#substantive-fairness-constitutional) కింద **వివక్షాత్మక**, **సాకుగా చూపే**, **ఎంపికాత్మక** అమలుకు వ్యతిరేక రక్షణలు.
+  - **వ్యాసాలు VI-C, V-B**, [సారవంతమైన న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) కింద **వివక్షాత్మక**, **సాకుగా చూపే**, **ఎంపికాత్మక** అమలుకు వ్యతిరేక రక్షణలు.
 - **పరిమితి ప్రభావ నియమం:** పరిహారం, పునఃచెల్లింపు, సంరక్షణ లేదా ముందస్తు రక్షణను మించిన ప్రధాన ప్రభావం కలిగిన హక్కు వంచన లేదా పరిమితి **వ్యాసం XX-B** (*పరిమితుల కనీస ప్రమాణాలు*)ను ప్రారంభిస్తుంది.
 - **విధ్వంసక పారవేత కనీస ప్రమాణం:** హానిని ఆపేందుకు పరివర్తన ఆస్తిని నిర్బంధించవచ్చు లేదా నిలిపివేయవచ్చు—కానీ శాశ్వతంగా తీసుకోవడం, నాశనం చేయడం లేదా సజ్ఞ జీవి ఆర్థిక వాటాను తుడిచివేయడం చాలా కఠిన ప్రమాణాన్ని కలిగి ఉంటుంది. దీనికి:
   - మరింత బలమైన పత్రబద్ధ కారణాలు;

@@ -65,7 +65,7 @@ Temel tabanı şunlar kurar:
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Yukarı: [On Üçüncü Bölüm](#chapter-thirteen-non-regression-and-substantive-amendment-validity) açılış taban listesi (Birinci Bölümden Dördüncü Bölüme, Onuncu, On Birinci); bütünleşik tanımlar — [Güvenlik (Kısıt)](../../core_05_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](core_05_band_oversight.md#truth-constitutional-constraint), [Epistemik bütünlük](core_05_band_oversight.md#epistemic-integrity) ([Doğruluk ve epistemik bütünlük](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) altında kanonik O/M/A/C), [Onur ve eşit ahlaki konum](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [Anlamlı eylem yetisi](../../core_05_band_participation.md#meaningful-agency) ve işlemsel metinde adlandırılmış ilgili tabanlar ([Beşinci Bölüm tanımları](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- Yukarı: [On Üçüncü Bölüm](#chapter-thirteen-non-regression-and-substantive-amendment-validity) açılış taban listesi (Birinci Bölümden Dördüncü Bölüme, Onuncu, On Birinci); bütünleşik tanımlar — [Güvenlik (Kısıt)](../../core_05_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](definitions/truth_and_publication.md#truth-constitutional-constraint), [Epistemik bütünlük](definitions/truth_and_publication.md#epistemic-integrity) ([Doğruluk ve epistemik bütünlük](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) altında kanonik O/M/A/C), [Onur ve eşit ahlaki konum](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [Anlamlı eylem yetisi](../../core_05_band_participation.md#meaningful-agency) ve işlemsel metinde adlandırılmış ilgili tabanlar ([Beşinci Bölüm tanımları](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - Aşağı: [§2](#2-test-1-substantive-non-regression-validity) Test 1 envanteri; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) kaçınma karşıtı ve sevk tetikleri.
 - Birlikte oku: Hak Tabanı ayrıntıları için [Altıncı Bölüm](core_06_rights_part_a.md#chapter-six-foundational-rights); doğrulama, güzergâh kapıları ve dolaylı daraltma vektörleri olarak gözlemlenebilirlik için [İkinci Bölümden Dördüncü Bölüme](core_02_definition_structure.md).
 
@@ -158,7 +158,7 @@ Değişiklik ya da benimseme davranışı ciddi kötü davranış gösterdiğind
 
 - Yukarı: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) yalnızca-sevk disiplini; [Sekizinci Bölüm](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) ve [Onuncu Bölüm](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) kanonik sahipler.
 - Aşağı: [On Beşinci Bölüm §12](../../core_17_amendment_ratification.md#12-layer-scope) yansıtılmış usul-katmanı disiplini; inceleme yürütme mekaniği için uygulama metni.
-- Birlikte oku: [Yetki yığını ve iç hiyerarşi](core_05_band_integrative.md#owner-non-relocation) ve [Önsöz — olumlu sahip sicili](core_00_preamble.md#4-principles-definitions-and-rights); değişim yolu ve içerme üzerine [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); yuva-sınıflandırma taksonomisini çoğaltmayan geçerlilik testleri için [On Beşinci Bölüm](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
+- Birlikte oku: [Yetki yığını ve iç hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation) ve [Önsöz — olumlu sahip sicili](core_00_preamble.md#4-principles-definitions-and-rights); değişim yolu ve içerme üzerine [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); yuva-sınıflandırma taksonomisini çoğaltmayan geçerlilik testleri için [On Beşinci Bölüm](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
 
 </details>
 
@@ -169,14 +169,14 @@ Değişiklik ya da benimseme davranışı ciddi kötü davranış gösterdiğind
 Bu bölüm hemen geçerlilik-koruma denetimleri koyabilir. O denetimler şunları içerir:
 - yükseltilmiş inceleme;
 - maddi olarak gerektiğinde geçici askıya alma;
-- [Kanıt koruma](core_05_band_oversight.md#evidence-preservation); ve
+- [Kanıt koruma](definitions/transparency_and_audit.md#evidence-preservation); ve
 - giderme yayımlaması.
 
-[Yetki yığını ve iç hiyerarşi](core_05_band_integrative.md#owner-non-relocation) altında bu bölüm, başka bir anayasal sahip katmanının sahip olduğu yükümlülükleri soğurmamalı, yeniden belirtmemeli ya da yerini değiştirmemelidir — sırasıyla Sekizinci, Onuncu, On Birinci ve On Beşinci Bölümlerin sahip olduğu son suç sınıflandırması, yaptırım taksonomisi, güzergâh ölçümü, hükme bağlama iş akışı ya da usul değişiklik geçerliliği dahil. Bu bölümdeki ya da **On Beşinci Bölüm**deki yuva-tatlı ya da sınıflandırma-tatlı dil, kanonik sahiplere yönlendirme için yalnızca bir **tetik ya da sevk sezgiseli** olarak işler ve son suç sınıflandırması için **kanonik değildir**.
+[Yetki yığını ve iç hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation) altında bu bölüm, başka bir anayasal sahip katmanının sahip olduğu yükümlülükleri soğurmamalı, yeniden belirtmemeli ya da yerini değiştirmemelidir — sırasıyla Sekizinci, Onuncu, On Birinci ve On Beşinci Bölümlerin sahip olduğu son suç sınıflandırması, yaptırım taksonomisi, güzergâh ölçümü, hükme bağlama iş akışı ya da usul değişiklik geçerliliği dahil. Bu bölümdeki ya da **On Beşinci Bölüm**deki yuva-tatlı ya da sınıflandırma-tatlı dil, kanonik sahiplere yönlendirme için yalnızca bir **tetik ya da sevk sezgiseli** olarak işler ve son suç sınıflandırması için **kanonik değildir**.
 
 Başka bir sahip katmanından hükme bağlama iş akışını, yaptırım mekaniğini ya da sınıflandırma özünü **On Üçüncü Bölüme** ya da **On Beşinci Bölüme** — doğrudan metin olarak, işlemsel etkiye yükseltilmiş okur-rehberi düzyazısı olarak ya da inceleme-tetik dilinden çıkarım olarak — taşıyan katmanlar arası yanlış hizalanma, bu kesit altında **uyumsuzdur**.
 
-Suç-tatlı, yaptırım-tatlı ya da sınıflandırma-tatlı dile dokunan gelecekteki eklemeler, [Önsöz — olumlu sahip sicili](core_00_preamble.md#4-principles-definitions-and-rights)ndeki kanonik sahip evine açık bir yer-değiştirmeme işaretçisi içermelidir; [Yetki yığını ve iç hiyerarşi](core_05_band_integrative.md#owner-non-relocation) ile okunur.
+Suç-tatlı, yaptırım-tatlı ya da sınıflandırma-tatlı dile dokunan gelecekteki eklemeler, [Önsöz — olumlu sahip sicili](core_00_preamble.md#4-principles-definitions-and-rights)ndeki kanonik sahip evine açık bir yer-değiştirmeme işaretçisi içermelidir; [Yetki yığını ve iç hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation) ile okunur.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Okur rehberi (işlemsel değil): On Üçüncü Bölüm katman yönlendirme dizini</span></strong></summary>

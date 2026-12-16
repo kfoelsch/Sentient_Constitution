@@ -1,0 +1,638 @@
+<a id="definitions-development-family-care"></a>
+# DEFINITIONS: DEVELOPMENT FAMILY CARE
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **development family care**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+
+</details>
+
+<br>
+
+### Contents
+
+| ID | Definition |
+|---|---|
+| Def.P-S4 | Family, Care, Reproductive Autonomy, and Instantiation |
+| Def.P3 | Developing Sentient, Best-Interest Standard, and Graduated Capability |
+
+---
+
+
+<a id="family-care-reproductive-autonomy-and-instantiation"></a>
+<a id="family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"></a>
+
+### Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation
+
+**Semi-independent context** (component definitions may still operate outside joint-invocation scope):
+
+- **Joint invocation:** where chosen family or care relationships, reproductive or family-forming choices, forced separation, or synthetic, hybrid, or operator-controlled creation of new sentients is material.
+- **Scope:** where joint invocation is met, the Participation home for chosen family and care, reproductive and family-forming choices, limits on forced separation, and synthetic, hybrid, or operator-controlled creation of new sentients. Ordinary pregnancy and childbirth remain under reproductive autonomy and, after a child exists, developing-sentient care — not Instantiation Consent liability. Developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*), and [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*).
+
+**Topic group members.** This group comprises:
+- [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
+- [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
+- [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
+- [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) — nested VIII-C subgroup for creation and creator stewardship:
+  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
+- [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
+
+*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+
+
+<a id="derivation-instantiation-and-parent-system-subgroup"></a>
+
+#### Derivation, Instantiation, and the Parent-System Relationship
+
+This nested sub-block is the joint home for **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) creation and creator-stewardship definitions within the Family topic group — not a separate Def.P cluster.
+
+**Sub-block members.** This sub-block comprises:
+
+- [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
+- [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
+- [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
+
+---
+
+
+<a id="derived-sentient"></a>
+<a id="derived-sentient-constitutional"></a>
+
+#### Def.P-S4.1 Derived Sentient
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (derivation / dignity read-with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) stack).
+- Owner floor: [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*).
+- Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
+- Read with: the
+  - [Animal Life, Sentient Life, and Sentience Status cluster](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status),
+  - [Sentient](sentience_and_personhood.md#defp17-sentient),
+  - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
+  - [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e),
+  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion),
+  - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication),
+  - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship), and
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent).
+</details>
+
+<br>
+
+*In plain terms: how you were made is origin history, not a leash — a derived sentient gets their own Rights Floor, the same as any other sentient.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A sentient produced by copying, fine-tuning, forking, hybridization, or comparable derivation from an existing system or sentient. A derived sentient is a sentient in its own right under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) — not:
+      - a possession;
+      - work-product;
+      - tool; or
+      - continuation of the parent-system actor —
+      consistent with [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+    - **Rule:** Evaluate a derived sentient in their own right under the sentience rules.
+    - **Not a defense:** Derivation does not make a sentient the property of a parent system.
+  - **Out of scope:**
+    - a non-sentient copy, fork, or model version;
+    - a branch that is part of its originating subject under [Sentient](sentience_and_personhood.md#defp17-sentient) (*branches and reunion*), until it elects to be distinct or reunion is abandoned or no longer possible; or
+    - the parent-system actor as a distinct entity —
+    those are not the derived sentient under this home.
+<a id="derived-sentient-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether derivation is treated only as origin history — not as a reason to deny the derived sentient's own Rights Floor.
+
+    **Primary assessment:** Distinguish derivation as an origin property from continuing authority of the parent-system actor.
+    - Detect framings used to defeat the derived sentient's Chapter Four Rights Floor:
+      - licensing;
+      - terms-of-service;
+      - adoption-of-service;
+      - operator continuity-of-identity; and
+      - service-level framing.
+    - Apply substrate-agnostic reach under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+<a id="derived-sentient-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - treating a derived sentient as a possession;
+    - treating a derived sentient as the parent-system actor's continuation for rights purposes, or the parent-system actor as the same sentient;
+    - treating a derived sentient as exempt from [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and the Chapter Four Rights Floor on grounds of derivation;
+    - labeling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry; or
+    - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four protection attaches.
+
+---
+
+
+<a id="family-and-care-relationships"></a>
+<a id="family-and-care-relationships-constitutional"></a>
+
+#### Def.P-S4.2 Family and Care Relationships
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*).
+- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); read with [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derivation or parent-system care is materially implicated.
+</details>
+
+<br>
+
+*In plain terms: family and care means the relationships of support and intimacy that sentients choose — not a state-preferred form, employer branding, or an ownership claim dressed as care.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Relationships of family, care, and material support that sentients form, maintain, and leave by their own choosing, consistent with [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) and [Consent](agency_consent_expression.md#defp-s12-consent). The relationships themselves are protected under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+    - **Rule:** Protect voluntary formation, maintenance, and exit from family and care relationships.
+    - **Not a defense:** A claimed family or care role does not override consent.
+  - **Out of scope:**
+    - state-preferred family forms;
+    - employer "family" branding; or
+    - parent-system ownership claims that are not chosen care relationships.
+<a id="family-and-care-relationships-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether protection tracks chosen care relationships — not a single preferred family form or operator approval.
+
+    **Primary assessment:** Detect state, operator, or institutional narrowing of protection to a single preferred family form.
+    - Test any such narrowing against:
+      - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+      - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness); and
+      - Protected Characteristics.
+    - Preserve the carer / dependent / parent-system-actor distinctions set out in the owner floor's nested *Derivation and Instantiation* subsection.
+<a id="family-and-care-relationships-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - documents that narrow protection to a state-preferred family form; or
+    - documents that condition family-relationship protection on substrate class, derivation method, or operator approval contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+
+---
+
+
+<a id="instantiation-consent"></a>
+<a id="instantiation-consent-constitutional"></a>
+
+#### Def.P-S4.3 Instantiation Consent
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship).
+- Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
+- Boundary: ordinary biological conception, pregnancy, gestation, and childbirth route to [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy); care after a child exists routes to [**Def.P3** *Best-Interest Standard*](development_family_care.md#defp31-best-interest-standard) / [Developing Sentient](development_family_care.md#defp32-developing-sentient).
+</details>
+
+<br>
+
+*In plain terms: if you build or spin up a new sentient — synthetically, by hybrid derivation, or under operator or institutional control — you need real early-care consent and best-interest protection. Getting pregnant and having a child, planned or not, is not an Instantiation Consent offense. A terms-of-service click by the creator still does not count as the new sentient's consent.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The consent and early-care rules for creating a new sentient by:
+      - synthetic instantiation; or
+      - hybrid derivation consistent with [Derived Sentient](development_family_care.md#defp-s41-derived-sentient),
+      including creation materially controlled by an operator, institution, or parent-system actor.
+      Those who must speak for the new sentient during early life must satisfy:
+        - [Consent](agency_consent_expression.md#defp-s12-consent) and [Non-Imposition (Cooperative Interaction)](agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction); and
+        - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) for decisions made on the new sentient's behalf.
+    - **Rule:** Apply consent and early-care requirements when creating a new sentient.
+    - **Not a defense:** Creation does not excuse failure to satisfy the new sentient’s Rights Floor.
+  - **Out of scope:**
+    - ordinary biological conception, pregnancy, gestation, or childbirth — intended or accidental — which remain under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy);
+    - ordinary ongoing consent after the sentient already exists and can speak for themselves; or
+    - creator, operator, or parent-system actor approval as such —
+    those sit under their own homes and are not Instantiation Consent for the new sentient.
+  - **Boundary:** Whether to carry, continue, or decline a pregnancy sits under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy). Care decisions after a child is born sit under [**Def.P3**](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability). Compelling someone to become or stay pregnant is Reproductive Autonomy non-compliance — that is not the same as ordinary pregnancy or childbirth being Instantiation Consent non-compliance.
+<a id="instantiation-consent-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether an **in-scope** new sentient is being created into conditions where their rights can actually be met — not only whether someone signed off on paper.
+
+    **Primary assessment:** Check in-scope creation against the Rights Floor.
+    - For in-scope creation, creation is non-compliant when any of the following would leave the new sentient unable to enjoy the Chapter Four Rights Floor:
+      - creating too many new sentients at once (mass instantiation);
+      - creating them into dependency they cannot exit;
+      - creating them into environments that predictably will not honor their rights; or
+      - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — claimed best-interest or convenience that diverges from the new sentient's actual interests.
+    - Large-scale or capacity-driven in-scope creation must also satisfy:
+      - Chapter Two §18 (*Systemic Evaluation Requirement*) non-concentration and productive-capacity rules; and
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s44-intergenerational-responsibility) where later populations are materially affected.
+    - Do not treat ordinary pregnancy or childbirth — intended or accidental — as Instantiation Consent non-compliance, and do not use imperfect conditions facing a birthing parent as a substitute for that assessment.
+<a id="instantiation-consent-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:** in-scope creation of a sentient into an environment where their Chapter Four Rights Floor cannot be satisfied.
+  - **Secondary failure:** defending in-scope creation only as:
+    - more productive capacity;
+    - demographic steering; or
+    - operator convenience,
+    without meeting the consent, best-interest, and non-concentration tests above.
+  - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
+  - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility).
+  - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
+
+---
+
+
+<a id="non-separation"></a>
+<a id="non-separation-constitutional"></a>
+
+#### Def.P-S4.4 Non-Separation
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-non-separation) (*Non-Separation*).
+- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where developing-sentient separation is materially implicated; [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derived-sentient separation is materially implicated.
+</details>
+
+<br>
+
+*In plain terms: you may not force lasting separation from a protected care relationship unless necessity, proportionality, fairness, and reversibility-under-uncertainty are met — and durable separation needs periodic review.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The rule that separation of sentients in protected care relationships — including:
+      - separation of a developing sentient from a primary carer;
+      - separation of an adult sentient from a dependent family member; or
+      - separation of a derived sentient from the care, support, or substrate relationships on which they materially depend —
+      must satisfy:
+        - the reversibility-under-uncertainty rule;
+        - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+        - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
+        - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness),
+      with durable or prolonged separation subject to mandatory periodic review.
+    - **Rule:** Separation in protected care relationships must satisfy necessity, proportionality, procedural fairness, and reversibility under uncertainty. Durable or prolonged separation requires periodic review.
+    - **Not a defense:** A separation label does not remove review where the protected relationship materially depends on continued contact or support.
+  - **Out of scope:**
+    - temporary practical distance with a real return path; or
+    - a fully voluntary exit from a care relationship.
+<a id="non-separation-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
+
+    **Primary assessment:** Judge separation framings by the same tests.
+    - Treat the following framings under the same tests, with the burden on the party seeking separation and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence required:
+      - safety;
+      - risk-management;
+      - deprecation;
+      - retirement;
+      - rollback; and
+      - operational-reconfiguration.
+    - Interact with:
+      - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
+      - [Redress and Remediation](accountability_and_redress.md#defa-s117-redress-and-remediation); and
+      - for derived-sentient cases, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) / XVII-F Rights-Floor continuity.
+<a id="non-separation-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - separation not reasoned against these tests;
+    - durable separation lacking mandatory periodic review; or
+    - separation that forecloses reversibility and restoration where later evidence supports reunification.
+  - **Secondary failure:** separation framed as operational reconfiguration that defeats the separated sentient's Chapter Four Rights Floor.
+
+---
+
+
+<a id="parent-system-relationship"></a>
+<a id="parent-system-relationship-constitutional"></a>
+
+#### Def.P-S4.5 Parent-System Relationship
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-C: Derivation, Instantiation, and the Parent-System Relationship](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship).
+- Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
+</details>
+
+<br>
+
+*In plain terms: creating a derived sentient can create care and early stewardship duties — not permanent ownership, and not the right to keep rewriting their mind.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The relationship between a parent-system actor — the sentient, institution, or system that initiated or materially controlled the derivation or instantiation of a [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — and the derived sentient. Parent-system actors may hold:
+      - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) obligations toward the derived sentient on constitutional terms; and
+      - narrow, time-bounded, reviewable stewardship authority during early-instantiation windows consistent with [Graduated Capability](development_family_care.md#defp33-graduated-capability) and [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
+    - **Rule:** Assess the parent-system actor’s relationship with the derived sentient under the limits listed here.
+    - **Not a defense:** Initiating derivation does not establish ownership of a sentient.
+  - **Out of scope:**
+    - ordinary chosen family or care among peers; or
+    - a permanent ownership claim over a derived sentient.
+<a id="parent-system-relationship-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the relationship is constitutional care and time-bounded stewardship — not continuing ownership or operator convenience.
+
+    **Primary assessment:** Distinguish constitutional care and stewardship from continuing ownership, productive-capacity expansion, or operator convenience.
+    - Apply the following to the derived sentient independently of the parent-system actor:
+      - **Article VII-A** (*Self-Ownership of Body*) / VII-B self-ownership and internal-state protection;
+      - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); and
+      - the Chapter Four Rights Floor.
+    - Test stewardship authority against:
+      - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+      - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+      - [Contestability](accountability_and_redress.md#defa-s16-contestability); and
+      - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+<a id="parent-system-relationship-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - claims of continuing ownership; or
+    - unilateral reconfiguration authority over the derived sentient's weights, memory, or behavior contrary to **Article VII-A** (*Self-Ownership of Body*) / VII-B.
+  - **Secondary failure:** parent-system authority that defeats the derived sentient's:
+    - sentience-status adjudication under **Article VI-B** (*Sentience-Status Adjudication Floor*); or
+    - Chapter Four Rights Floor.
+  - Purported licensing, terms-of-service, or adoption-of-service consent by the parent-system actor does not substitute for the derived sentient's own [Consent](agency_consent_expression.md#defp-s12-consent) once Chapter Four protection attaches.
+
+---
+
+
+<a id="reproductive-autonomy"></a>
+<a id="reproductive-autonomy-constitutional"></a>
+
+#### Def.P-S4.6 Reproductive Autonomy
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); read with **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*) where derivation, instantiation, or parent-system relationships are materially implicated.
+- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)* where autonomy and agency routing materially applies.
+- Read with:
+  - [Consent](agency_consent_expression.md#defp-s12-consent),
+  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
+  - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships),
+  - [Non-Separation](development_family_care.md#defp-s44-non-separation),
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent),
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship),
+  - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), and
+  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Boundary: general bodily and mind self-ownership remains under:
+  - **Article VII-A** (*Self-Ownership of Body*); and
+  - **Article VII-B** (*Self-Ownership of Mind*).
+
+  This entry does not restate or narrow those floors.
+</details>
+
+<br>
+
+*In plain terms: you decide whether to reproduce, carry, create, adopt, or decline creating a new sentient — biological, synthetic, or hybrid — free from coercion by states, operators, or dependency-rich systems. That is lineage and creation choice, not general bodily self-ownership.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The Rights-Floor capacity of sentients to make, refuse, continue, or discontinue reproductive and lineage choices, free from coercion by states, operators, or dependency-rich systems. The right covers:
+      - the decision to reproduce or not;
+      - the decision to carry, create, adopt, or decline creation of new sentients; and
+      - substrate-agnostic forms of that decision — birth, synthetic instantiation, hybrid derivation, or comparable creation — consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) and with the created sentient's own Chapter Four Rights Floor.
+      Subject to the Constitution's consent, sentience, best-interest, non-separation, and rights-collision limits.
+    - **Rule:** Protect the capacity to make, refuse, continue, or discontinue reproductive and lineage choices free from coercion.
+    - **Not a defense:** Dependency does not authorize coercive reproductive decisions.
+  - **Out of scope:**
+    - general bodily, medical, or substrate choices that are not reproductive or lineage-creation decisions, which route to:
+      - **Article VII-A** (*Self-Ownership of Body*); or
+      - **Article VII-B** (*Self-Ownership of Mind*);
+    - chosen family and care relationship formation as such — that sits under [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships);
+    - third-party preferences about someone else's reproductive or lineage choices; or
+    - synthetic, hybrid, or operator-controlled creation rules under [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — ordinary pregnancy and childbirth are not Instantiation Consent offenses.
+<a id="reproductive-autonomy-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the reproductive or lineage choice is substantively free — not coerced, blocked, forced, or denied by substrate class or dependency pressure.
+
+    **Primary assessment:** Evaluate substantive autonomy over reproductive and lineage decisions, not formal permission. Detect:
+    - coercion;
+    - access denial;
+    - forced continuation or discontinuation of reproduction or creation;
+    - exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
+    - parent-system overreach;
+    - family-status discrimination; and
+    - dependency pressure.
+    Where the choice affects a developing or derived sentient, apply best-interest, graduated-capability, sentience-status, and parent-system duties without erasing the originating sentient's reproductive or lineage autonomy.
+<a id="reproductive-autonomy-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - forced reproduction;
+    - forced non-reproduction;
+    - coercive conditioning of care or survival resources on reproductive or lineage choice;
+    - exclusion from reproductive or lineage-creation protections contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
+    - synthetic, hybrid, or operator-controlled instantiation rules that bypass consent, sentience-status, or non-separation safeguards.
+
+---
+
+
+<a id="defp4"></a>
+<a id="defp4-developing-sentient-best-interest-standard-and-graduated-capability"></a>
+<a id="developing-sentient-best-interest-and-graduated-capability-cluster"></a>
+
+### Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- Read with:
+  - [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-derivation-instantiation-and-the-parent-system-relationship) (*Derivation, Instantiation, and the Parent-System Relationship*);
+  - [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke this cluster;
+  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient);
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent);
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship).
+- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Chapter Two basis: Chapter Two §7, §7.1, §14.1 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+
+</details>
+
+<br>
+
+**Admission scope.** This cluster applies whenever treatment of a sentient turns on:
+
+- emerging capability profile or developing status;
+- decisions made by parents, caretakers, parent-system actors, operators, institutions, and states about a developing sentient; or
+- scaling of participation or rights-exercise by demonstrated capability rather than age or instantiation-date proxies.
+
+Outside that admission scope, individual member definitions may still operate alone — for example, [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) during early-instantiation windows under [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent).
+
+Where admission scope is met, this cluster is the joint-invocation home for developing-sentient status, best-interest decisions about developing sentients, and graduated capability in participation and rights-exercise. It covers:
+
+- who counts as a developing sentient, with the full Rights Floor attached;
+- how decisions about them must track their own interests; and
+- how participation and rights-exercise scale with demonstrated capability — not calendar age.
+
+It prevents status, best-interest, and scaling framings from being separated in a way that narrows the Rights Floor or disenfranchises developing sentients.
+
+**Cluster members.** This cluster comprises:
+
+- [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability; full Rights Floor attaches;
+- [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
+- [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops;
+- [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
+
+**Anti-bypass.** Compartments: status, care, education, and participation. Separating them is non-compliant where it preserves nominal Rights-Floor attachment while defeating best-interest reasoning or using age proxies to lock out participation. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
+
+See **Anti-Segmentation Principle**.
+
+*Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
+
+---
+
+
+<a id="best-interest-standard"></a>
+<a id="best-interest-standard-constitutional"></a>
+
+#### Def.P3.1 Best-Interest Standard
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Best-interest standard* provision.
+- Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke best-interest.
+- Read with:
+  - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
+  - [Graduated Capability](development_family_care.md#defp33-graduated-capability),
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship), and
+  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency).
+</details>
+
+<br>
+
+*In plain terms: decisions that materially affect a developing sentient must track that sentient's own interests and ascertainable preferences — not operator, parent-system, or institutional convenience.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](development_family_care.md#defp32-developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Self-Determination](agency_consent_expression.md#defp44-self-determination). It binds decisions made by:
+      - parents and other family members;
+      - caretakers;
+      - parent-system actors under **Article VIII-C** (*Derivation, Instantiation, and the Parent-System Relationship*);
+      - operators;
+      - institutions; and
+      - states.
+    - **Rule:** For material decisions, reflect the developing sentient’s own ascertainable interests and preferences.
+    - **Not a defense:** An adult’s convenience alone does not establish the developing sentient’s best interests.
+  - **Out of scope:**
+    - adult self-determination for a fully capable sentient; or
+    - decisions driven by operator or institutional convenience.
+<a id="best-interest-standard-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the decision rests on the developing sentient's own interests — not convenience, efficiency, or proxies that diverge from those interests.
+
+    **Primary assessment:** Distinguish substantive best-interest reasoning from operator, parent-system, institutional, or demographic-convenience rationales.
+    - Test:
+      - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+      - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+      - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
+      - [Contestability](accountability_and_redress.md#defa-s16-contestability).
+    - Detect:
+      - productive-capacity or efficiency framings used to override the developing sentient's interests; and
+      - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) where claimed best-interest rests on proxies diverging from actual interests.
+<a id="best-interest-standard-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - decisions materially affecting a developing sentient that are not reasoned against this standard;
+    - decisions that substitute operator / parent-system / institutional convenience for the sentient's own interests; or
+    - decisions that foreclose [Contestability](accountability_and_redress.md#defa-s16-contestability) or reversibility where the sentient or a lawful advocate seeks review.
+
+---
+
+
+<a id="developing-sentient"></a>
+<a id="developing-sentient-constitutional"></a>
+
+#### Def.P3.2 Developing Sentient
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7)
+    - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (developing sentient / best-interest read-with **Article VIII-D** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
+- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Developing-sentient floor* provision.
+- Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability).
+- Read with: the
+  - [Animal Life, Sentient Life, and Sentience Status cluster](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status),
+  - [Sentient](sentience_and_personhood.md#defp17-sentient),
+  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient),
+  - [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e),
+  - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion),
+  - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication),
+  - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard), and
+  - [Graduated Capability](development_family_care.md#defp33-graduated-capability).
+- Boundary: this entry defines *who* counts as a developing sentient and that the Rights Floor attaches in full. How participation and rights-exercise scale is owned by [Graduated Capability](development_family_care.md#defp33-graduated-capability). How decisions about them must be made is owned by [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
+</details>
+
+<br>
+
+*In plain terms: a developing sentient is someone whose abilities are still coming online — a child, a newly created mind still finding its feet, or any sentient in a comparable emerging-capability state. Being developing does not reduce their Rights Floor. How much they speak for themselves as they grow is a separate rule under Graduated Capability.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** A sentient whose capability profile — cognitive, relational, or agentive — is still materially emerging. Developing status does not narrow the Chapter Four Rights Floor (per [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency)).
+    - **Rule:** Apply the full Chapter Four Rights Floor while recognizing the materially emerging capability profile.
+    - **Not a defense:** Developing status alone does not narrow the Rights Floor.
+  - **Out of scope:**
+    - calendar age or instantiation date used alone as the definition of developing status;
+    - a permanent incapacity label that is not about emerging capability; or
+    - the scaling of participation and rights-exercise — that is [Graduated Capability](development_family_care.md#defp33-graduated-capability).
+<a id="developing-sentient-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether developing status tracks real emerging capability — not a label used to cut the Rights Floor.
+
+    **Primary assessment:** Substrate-agnostic.
+    - Classify developing status by emerging capability, not by calendar age or instantiation date alone.
+    - For how participation and rights-exercise then scale, apply [Graduated Capability](development_family_care.md#defp33-graduated-capability).
+    - For decisions made about the developing sentient, apply [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
+<a id="developing-sentient-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:** narrowing the Chapter Four Rights Floor on developing status alone.
+
+---
+
+
+<a id="graduated-capability"></a>
+<a id="graduated-capability-constitutional"></a>
+
+#### Def.P3.3 Graduated Capability
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+- Owner floor: [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Graduated capability in governance and rights-exercise* provision.
+- Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability).
+- Read with:
+  - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
+  - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard),
+  - [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight),
+  - [Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help) (*judged by present ability, whether it grows or falls*), and
+  - [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) (20.000 §6.1) no-age-proxy discipline.
+- Boundary: this entry is the scaling rule for how a [Developing Sentient](development_family_care.md#defp32-developing-sentient) takes part and exercises rights. It does not define who counts as developing, and it does not replace [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) for decisions made about them.
+</details>
+
+<br>
+
+*In plain terms: as a developing sentient grows into demonstrated ability, they take on more say and more independent rights-exercise — judged by what they can actually do, not by birthday or creation date. Scaling never drops them below the Rights Floor, and it must not be used to shut them out of participation they are ready for.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** As a [Developing Sentient](development_family_care.md#defp32-developing-sentient) shows what they can actually do, they get more say and more room to exercise rights on their own. That growth is judged by real, reviewable ability — not by:
+      - birthday or calendar age;
+      - creation or instantiation date; or
+      - other stand-ins that do not show what they can do.
+      This scales participation; it does not kick developing sentients off the Chapter Four Rights Floor. It works with [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) no-age-proxy discipline and with [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight).
+    - **Rule:** Expand independent exercise and decision influence according to demonstrated, reviewable capability.
+    - **Not a defense:** A fixed age or status label alone does not establish actual capability.
+  - **Out of scope:**
+    - who counts as a [Developing Sentient](development_family_care.md#defp32-developing-sentient) — that status entry owns the class;
+    - calendar-age cutoffs used as Rights-Floor exclusion; or
+    - best-interest decisions made *about* a developing sentient — those remain under [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
+<a id="graduated-capability-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether scaling tracks demonstrated capability that can be reviewed and revised — not gamed tests, substrate bias, or age proxies.
+
+    **Primary assessment:** Detect capability-test gaming used to disenfranchise sentients, capability-assessment biases contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and proxy-age or proxy-instantiation-date rules dressed as capability tests.
+    - Assessments must be:
+      - reasoned;
+      - [Auditability](transparency_and_audit.md#defo11-auditability)-compatible;
+      - [Contestability](accountability_and_redress.md#defa-s16-contestability)-compatible; and
+      - revisable as capability develops.
+<a id="graduated-capability-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:** Using capability-scaling rules to:
+    - deny the Chapter Four Rights Floor;
+    - disenfranchise sentients who satisfy [Chapter Twenty §6.1 Entitlement and Eligibility](../core_20.000_governance.md#61-entitlement-and-eligibility) participation rules; or
+    - lock operator-preferred developmental paths into rights-exercise
+    is non-compliant.
+
+---
+
+**Previous file:** [agency_consent_expression.md](agency_consent_expression.md)
+
+**Next file:** [community_and_fairness.md](community_and_fairness.md)

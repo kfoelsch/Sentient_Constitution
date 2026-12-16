@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) (*Public Audit Office*), [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) (*Public Research Evaluation Office*), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
@@ -28,7 +28,7 @@
 
 *In plain terms: rewarding creators and inventors only works without lasting lock-up if one independent public office keeps an open register of what is claimed, checks whether an invention is genuinely new and properly explained, rejects claims over prior art or algorithms, tracks when every term ends, and publishes fair open-licensing fees. This office does that without ever charging fees that reward rubber-stamping, without blocking anyone from creating or publishing, and without deciding infringement disputes.*
 
-**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, enforces the expressive-or-functional boundary, examines functional claims for disclosure sufficiency and real novelty against [Prior Art](subcore_03.080_band_integrative.md#prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
+**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, enforces the expressive-or-functional boundary, examines functional claims for disclosure sufficiency and real novelty against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
 
 **Role:** Subcore 7-K is the constitutional owner of **unified public registration of expressive and functional reward claims**, **functional-claim examination and open prior-art review**, and **published open-licensing fee schedules**. Where it sits:
 
@@ -47,7 +47,7 @@
 
 - **Its work:**
   - keeps a voluntary, open Expressive Works Registry for provenance, timestamps, and expiry tracking (§4 *Expressive Works Registry*);
-  - examines functional claims for disclosure sufficiency, [Prior Art](subcore_03.080_band_integrative.md#prior-art), non-obviousness, and the expressive-or-functional boundary, and runs an open prior-art submission and re-examination channel (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*);
+  - examines functional claims for disclosure sufficiency, [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art), non-obviousness, and the expressive-or-functional boundary, and runs an open prior-art submission and re-examination channel (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*);
   - publishes and maintains LEQU-based open-licensing fee schedules and honors voluntary inventor reductions or waivers (§6 *Open-Licensing Fee Schedules*);
 - **Its limits and checks:**
   - works within firm limits on its power (§7 *Limits on Its Power*);
@@ -87,9 +87,9 @@
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): functional claims are examined for disclosure and novelty outside the control of claimants and commercial incumbents;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): functional claims are examined for disclosure and novelty outside the control of claimants and commercial incumbents;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
+    - [Participation](definitions/apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because fair reward sustains creation while anti-enclosure keeps shared knowledge, repair, and interoperability alive across generations;
 - Chapter Two principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
@@ -121,8 +121,8 @@ The Public Creation and Invention Office is an Independent Body and meets [Chapt
 - **Skills and funding:**
   - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
     - engineering and technical disclosure, and creative and expressive works;
-    - [Prior Art](subcore_03.080_band_integrative.md#prior-art) research, including community and traditional knowledge; and
-    - LEQU and [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) valuation, and anti-enclosure rules.
+    - [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art) research, including community and traditional knowledge; and
+    - LEQU and [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) valuation, and anti-enclosure rules.
   - **No fee-funded capture:** the office is funded on a protected public track.
     - **No pay by volume:** no part of its budget, staff pay, or examiner evaluation may depend on filing counts, grant rates, or renewal fees.
     - **Nominal filing fees:** where an adopting document charges a nominal administrative filing fee to deter spam, that revenue goes to general public revenue, never to this office's budget, and is waived for low-resource individual creators and inventors.
@@ -166,7 +166,7 @@ To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creati
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
-- Read with: [Prior Art](subcore_03.080_band_integrative.md#prior-art).
+- Read with: [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art).
 
 </details>
 
@@ -178,7 +178,7 @@ To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inv
 
 - **Examining a claim:**
   - **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
-  - **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](subcore_03.080_band_integrative.md#prior-art):
+  - **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
     - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
     - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred under §7 (*Limits on Its Power*).
   - **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
@@ -210,7 +210,7 @@ To administer [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-ope
 
 - **Published LEQU-based schedules:** before a functional work enters its open-licensing phase, the office publishes its fee schedule, showing:
   - the verified Contribution Axis benefit under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes);
-  - the sentient time saved or added, and the [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) wage rate applied; and
+  - the sentient time saved or added, and the [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) wage rate applied; and
   - the beneficiary count, and the resulting share of the verified gain.
 - **Constitutional bounds enforced:** every published schedule must:
   - **Size of the fee:**
@@ -245,7 +245,7 @@ The office works within these firm limits:
 - **No adjudication or enforcement:** it cannot decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users.
   - **What it refers:** suspected intentional withholding of known prior art, fraudulent filings, and refusals to honor open-licensing duties.
   - **Where it goes:** the office refers the documented record to the relevant [Technical Forum Domain](core_17.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
-- **No enclosure of unprotectable subject matter:** it has no authority to grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or verified [Prior Art](subcore_03.080_band_integrative.md#prior-art).
+- **No enclosure of unprotectable subject matter:** it has no authority to grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or verified [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art).
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices

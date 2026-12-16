@@ -91,7 +91,7 @@
 
 - 상류: 원칙: [제3장, 1절 — 정의 완전성과 회피 금지 제약](#1-정의-완전성과-회피-금지-제약); [제2장, §2 정의 완전성 요건](core_02_definition_structure.md#2-정의-완전성-요건); [제2장, §2.2 구조 또는 적용 약화에 의한 비준수](core_02_definition_structure.md#22-구조-또는-적용-약화에-의한-비준수).
 - 하류: [2.1](#21-흔한-회피-패턴) 절부터 [2.6](#26-불확실성-완전성과-착취-금지-제약) 절까지의 유형 목록; [3. 비준수 소견 프로필](#3-비준수-소견-프로필); [제4장, 5절 — 준수 증거 표준](core_04_burden_traceability_verification.md#5-준수-증거-표준); [제4장, 3절 — 추적 가능성의 관찰 가능성 요건](core_04_burden_traceability_verification.md#3-추적-가능성의-관찰-가능성-요건); [제9장 §7](../../core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (*체계 정합 인증 재개방과 회피 금지 포인터*); [제11장 — 기여, 위반, 궤적 모형](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened).
-- 함께 읽기: [제2장, §1 — 목적과 역할](core_02_definition_structure.md#1-목적과-역할) — 전체 기능 체계 조건 아래의 공동 충족 규칙; [제2장, §2.4 모호성 아래의 해석 규칙](core_02_definition_structure.md#24-모호성-아래의-해석-규칙) — 안전장치를 약화하거나, 평가되어야 할 것을 줄이거나, 실세계 결과를 나쁘게 만드는 해석은 무효다; [제4장, 5절 — 준수 증거 표준](core_04_burden_traceability_verification.md#5-준수-증거-표준) — 증거는 이 절의 규칙 아래의 준수를 보여야 한다; 여기서 비준수가 될 증명은 증명 부담에 실패한다; [비준수](../../core_05.045_band_integrative.md#non-compliance).
+- 함께 읽기: [제2장, §1 — 목적과 역할](core_02_definition_structure.md#1-목적과-역할) — 전체 기능 체계 조건 아래의 공동 충족 규칙; [제2장, §2.4 모호성 아래의 해석 규칙](core_02_definition_structure.md#24-모호성-아래의-해석-규칙) — 안전장치를 약화하거나, 평가되어야 할 것을 줄이거나, 실세계 결과를 나쁘게 만드는 해석은 무효다; [제4장, 5절 — 준수 증거 표준](core_04_burden_traceability_verification.md#5-준수-증거-표준) — 증거는 이 절의 규칙 아래의 준수를 보여야 한다; 여기서 비준수가 될 증명은 증명 부담에 실패한다; [비준수](../../definitions/interpretation_and_compliance.md#non-compliance).
 
 - [제11장 — 지위 기록](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened) (11.000).
 </details>

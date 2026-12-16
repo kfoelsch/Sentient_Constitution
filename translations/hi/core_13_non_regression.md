@@ -67,7 +67,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
-- ऊर्ध्व: [अध्याय तेरह](#chapter-thirteen-non-regression-and-substantive-amendment-validity) आरंभ तल सूची (अध्याय एक से चार, दस, ग्यारह); एकीकृत परिभाषाएँ — [सुरक्षा (बंधन)](../../core_05_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](core_05_band_oversight.md#truth-constitutional-constraint), [ज्ञानमीमांसीय अखंडता](core_05_band_oversight.md#epistemic-integrity) ([सत्य और ज्ञानमीमांसीय अखंडता](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) के अधीन प्रामाणिक O/M/A/C), [गरिमा और समान नैतिक सम्मान](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [अर्थपूर्ण अभिकर्तृत्व](../../core_05_band_participation.md#meaningful-agency), और संक्रियात्मक पाठ में नामित संबंधित तल ([अध्याय पाँच परिभाषाएँ](core_05__definitions_home.md#chapter-five-foundational-definitions))।
+- ऊर्ध्व: [अध्याय तेरह](#chapter-thirteen-non-regression-and-substantive-amendment-validity) आरंभ तल सूची (अध्याय एक से चार, दस, ग्यारह); एकीकृत परिभाषाएँ — [सुरक्षा (बंधन)](../../core_05_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#truth-constitutional-constraint), [ज्ञानमीमांसीय अखंडता](definitions/truth_and_publication.md#epistemic-integrity) ([सत्य और ज्ञानमीमांसीय अखंडता](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) के अधीन प्रामाणिक O/M/A/C), [गरिमा और समान नैतिक सम्मान](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [अर्थपूर्ण अभिकर्तृत्व](../../core_05_band_participation.md#meaningful-agency), और संक्रियात्मक पाठ में नामित संबंधित तल ([अध्याय पाँच परिभाषाएँ](core_05__definitions_home.md#chapter-five-foundational-definitions))।
 - अधो: [§2](#2-test-1-substantive-non-regression-validity) परीक्षण 1 सूचीपत्र; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) पलायन-निषेध और अग्रेषण चालक।
 - साथ पढ़ें: अधिकार-तल विशिष्टताओं के लिए [अध्याय छह](core_06_rights_part_a.md#chapter-six-foundational-rights); सत्यापन, प्रस्थिति द्वार, और प्रेक्षणीयता को संभावित अप्रत्यक्ष संकीर्णन सदिशों के रूप में [अध्याय दो से चार](core_02_definition_structure.md)।
 
@@ -160,7 +160,7 @@
 
 - ऊर्ध्व: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) केवल-अग्रेषण अनुशासन; [अध्याय आठ](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) और [अध्याय दस](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) प्रामाणिक स्वामी।
 - अधो: [अध्याय पंद्रह §12](../../core_17_amendment_ratification.md#12-layer-scope) दर्पण प्रक्रियात्मक-परत अनुशासन; समीक्षा निष्पादन यांत्रिकी के लिए कार्यान्वयन पाठ।
-- साथ पढ़ें: [प्राधिकार ढेर और आंतरिक पदानुक्रम](core_05_band_integrative.md#owner-non-relocation) और [प्रस्तावना — सकारात्मक स्वामी पंजी](core_00_preamble.md#4-principles-definitions-and-rights); परिवर्तन-पथ और समावेशन पर [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); स्लॉट-वर्गीकरण वर्गीकरण का दोहराव न करने वाली वैधता परीक्षाओं के लिए [अध्याय पंद्रह](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity)।
+- साथ पढ़ें: [प्राधिकार ढेर और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#owner-non-relocation) और [प्रस्तावना — सकारात्मक स्वामी पंजी](core_00_preamble.md#4-principles-definitions-and-rights); परिवर्तन-पथ और समावेशन पर [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); स्लॉट-वर्गीकरण वर्गीकरण का दोहराव न करने वाली वैधता परीक्षाओं के लिए [अध्याय पंद्रह](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity)।
 
 </details>
 
@@ -171,14 +171,14 @@
 यह अध्याय तत्काल वैधता-संरक्षण नियंत्रण लगा सकता है। उन नियंत्रणों में शामिल हैं:
 - ऊँची समीक्षा;
 - जहाँ तात्विक रूप से आवश्यक हो अनंतिम निलंबन;
-- [साक्ष्य संरक्षण](core_05_band_oversight.md#evidence-preservation); और
+- [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#evidence-preservation); और
 - उपचार प्रकाशन।
 
-[प्राधिकार ढेर और आंतरिक पदानुक्रम](core_05_band_integrative.md#owner-non-relocation) के अधीन, यह अध्याय किसी अन्य संवैधानिक स्वामी परत के स्वामित्व वाले कर्तव्यों को अवशोषित, पुनः नहीं कह सकता, या स्थानांतरित नहीं कर सकता — सहित अंतिम दुराचरण वर्गीकरण, स्वीकृति वर्गीकरण, प्रस्थिति मापन, न्यायनिर्णयन कार्यप्रवाह, या प्रक्रियात्मक संशोधन वैधता जिनके स्वामी क्रमशः अध्याय आठ, दस, ग्यारह, और पंद्रह हैं। इस अध्याय या **अध्याय पंद्रह** में स्लॉट-स्वाद या वर्गीकरण-स्वाद भाषा केवल प्रामाणिक स्वामियों तक मार्गन के लिए **चालक या अग्रेषण अनुमान-नियम** के रूप में काम करती है और अंतिम दुराचरण वर्गीकरण के लिए **गैर-प्रामाणिक** है।
+[प्राधिकार ढेर और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#owner-non-relocation) के अधीन, यह अध्याय किसी अन्य संवैधानिक स्वामी परत के स्वामित्व वाले कर्तव्यों को अवशोषित, पुनः नहीं कह सकता, या स्थानांतरित नहीं कर सकता — सहित अंतिम दुराचरण वर्गीकरण, स्वीकृति वर्गीकरण, प्रस्थिति मापन, न्यायनिर्णयन कार्यप्रवाह, या प्रक्रियात्मक संशोधन वैधता जिनके स्वामी क्रमशः अध्याय आठ, दस, ग्यारह, और पंद्रह हैं। इस अध्याय या **अध्याय पंद्रह** में स्लॉट-स्वाद या वर्गीकरण-स्वाद भाषा केवल प्रामाणिक स्वामियों तक मार्गन के लिए **चालक या अग्रेषण अनुमान-नियम** के रूप में काम करती है और अंतिम दुराचरण वर्गीकरण के लिए **गैर-प्रामाणिक** है।
 
 परत-पार विसंरेखण जो किसी अन्य स्वामी परत से न्यायनिर्णयन कार्यप्रवाह, स्वीकृति यांत्रिकी, या वर्गीकरण सार **अध्याय तेरह** या **अध्याय पंद्रह** में आयात करे — चाहे सीधे पाठ के रूप में, पाठक-मार्गदर्शन गद्य को संक्रियात्मक प्रभाव तक उठाकर, या समीक्षा-चालक भाषा से अनुमान के रूप में — इस अनुभाग के अधीन **गैर-अनुपालन** है।
 
-भविष्य की जोड़ जो दुराचरण-स्वाद, स्वीकृति-स्वाद, या वर्गीकरण-स्वाद भाषा छुएँ, उनमें [प्रस्तावना — सकारात्मक स्वामी पंजी](core_00_preamble.md#4-principles-definitions-and-rights) में प्रामाणिक स्वामी घर तक स्पष्ट स्थानांतरण-निषेध संकेत होना चाहिए, [प्राधिकार ढेर और आंतरिक पदानुक्रम](core_05_band_integrative.md#owner-non-relocation) के साथ पढ़ा।
+भविष्य की जोड़ जो दुराचरण-स्वाद, स्वीकृति-स्वाद, या वर्गीकरण-स्वाद भाषा छुएँ, उनमें [प्रस्तावना — सकारात्मक स्वामी पंजी](core_00_preamble.md#4-principles-definitions-and-rights) में प्रामाणिक स्वामी घर तक स्पष्ट स्थानांतरण-निषेध संकेत होना चाहिए, [प्राधिकार ढेर और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#owner-non-relocation) के साथ पढ़ा।
 
 <details>
 <summary><strong><span style="color: #2563eb;">पाठक मार्गदर्शन (गैर-संक्रियात्मक): अध्याय तेरह परत-मार्गन अनुक्रमणिका</span></strong></summary>

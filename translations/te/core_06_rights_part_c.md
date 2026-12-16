@@ -155,9 +155,9 @@ flowchart TB
 - [నమ్మండి](../../core_05.040_band_continuity.md#trust) · [ఓ](../../core_05.040_band_continuity.md#trust) · [ఎం](../../core_05.040_band_continuity.md#trust-a) · [ఎ](../../core_05.040_band_continuity.md#trust-a) · [సి](../../core_05.040_band_continuity.md#trust-c)
 - [విశ్వసనీయత](../../core_05.040_band_continuity.md#trustworthiness) · [ఓ](../../core_05.040_band_continuity.md#trustworthiness) · [ఎం](../../core_05.040_band_continuity.md#trustworthiness-a) · [ఎ](../../core_05.040_band_continuity.md#trustworthiness-a) · [సి](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
-- [మంచి విశ్వాసం](../../core_05.035_band_accountability.md#good-faith) · [ఓ](../../core_05.035_band_accountability.md#good-faith) · [ఎం](../../core_05.035_band_accountability.md#good-faith-a) · [ఎ](../../core_05.035_band_accountability.md#good-faith-a) · [సి](../../core_05.035_band_accountability.md#good-faith-c)
-- [రక్షిత రిపోర్టింగ్ (విజిల్‌బ్లోయింగ్)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [ఓ](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [ఎం](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [ఎ](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [సి](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
+- [మంచి విశ్వాసం](../../definitions/truth_and_publication.md#good-faith) · [ఓ](../../definitions/truth_and_publication.md#good-faith) · [ఎం](../../definitions/truth_and_publication.md#good-faith-a) · [ఎ](../../definitions/truth_and_publication.md#good-faith-a) · [సి](../../definitions/truth_and_publication.md#good-faith-c)
+- [రక్షిత రిపోర్టింగ్ (విజిల్‌బ్లోయింగ్)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [ఓ](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [ఎం](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [ఎ](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [సి](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -201,9 +201,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [పరిహారం మరియు నివారణ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ఓ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ఎం](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [సి](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [నివారణ వ్యవస్థ](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [ఓ](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [ఎం](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [సి](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [సమయానుకూల రిజల్యూషన్](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ఓ](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ఎం](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [సి](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [పరిహారం మరియు నివారణ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ఓ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ఎం](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ఎ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [సి](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [నివారణ వ్యవస్థ](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [ఓ](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [ఎం](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [ఎ](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [సి](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [సమయానుకూల రిజల్యూషన్](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ఓ](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ఎం](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [ఎ](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [సి](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -219,7 +219,7 @@ flowchart TB
   - దామాషా నివారణ.
 
   వస్తుపరమైన ప్రభావాలకు పరిష్కారం మరియు పరిష్కారం దీని ద్వారా నిర్వహించబడుతుంది **అధ్యాయం ఐదు** స్వతంత్ర నిర్వచనాలు (*పరిహారం మరియు నివారణ*).
-- **నివారణ-వ్యవస్థ మన్నిక:** పరిష్కారానికి నిజమైన అవసరం [నివారణ వ్యవస్థ](../../core_05.035_band_accountability.md#remedy-system-constitutional) - మన్నికైన సంస్థాగత సామర్థ్యం, ​​పేపర్ రెమెడీ మార్గం కాదు - బాధ్యులు భరించే దిద్దుబాటు ఖర్చులతో, [మొదటి అధ్యాయం §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*దిద్దుబాటు మరియు నివారణ*) అవసరం.
+- **నివారణ-వ్యవస్థ మన్నిక:** పరిష్కారానికి నిజమైన అవసరం [నివారణ వ్యవస్థ](../../definitions/accountability_and_redress.md#remedy-system-constitutional) - మన్నికైన సంస్థాగత సామర్థ్యం, ​​పేపర్ రెమెడీ మార్గం కాదు - బాధ్యులు భరించే దిద్దుబాటు ఖర్చులతో, [మొదటి అధ్యాయం §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*దిద్దుబాటు మరియు నివారణ*) అవసరం.
 - **సకాలంలో పరిహారం:** ప్రాక్టికల్ యాక్సెస్ వీటిని కలిగి ఉంటుంది:
   - సమయ పరిమిత తీసుకోవడం;
   - రసీదు; మరియు
@@ -240,7 +240,7 @@ flowchart TB
 
 - [నమ్మండి](../../core_05.040_band_continuity.md#trust) · [ఓ](../../core_05.040_band_continuity.md#trust) · [ఎం](../../core_05.040_band_continuity.md#trust-a) · [ఎ](../../core_05.040_band_continuity.md#trust-a) · [సి](../../core_05.040_band_continuity.md#trust-c)
 - [విశ్వసనీయత](../../core_05.040_band_continuity.md#trustworthiness) · [ఓ](../../core_05.040_band_continuity.md#trustworthiness) · [ఎం](../../core_05.040_band_continuity.md#trustworthiness-a) · [ఎ](../../core_05.040_band_continuity.md#trustworthiness-a) · [సి](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [నిజం (రాజ్యాంగ నిర్బంధం)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [ఓ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](core_05_band_oversight.md#truth-constitutional-constraint-a) · [సి](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [ఓ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -269,9 +269,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ప్రోత్సాహక అమరిక](core_05_band_integrative.md#పరతసహక-అనగణత) · [ఓ](core_05_band_integrative.md#పరతసహక-అనగణత) · [ఎం](core_05_band_integrative.md#incentive-alignment-a) · [ఎ](core_05_band_integrative.md#incentive-alignment-a) · [సి](core_05_band_integrative.md#incentive-alignment-c)
+- [ప్రోత్సాహక అమరిక](definitions/markets_incentives_innovation.md#పరతసహక-అనగణత) · [ఓ](definitions/markets_incentives_innovation.md#పరతసహక-అనగణత) · [ఎం](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [ఎ](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [సి](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [విశ్వసనీయత](../../core_05.040_band_continuity.md#trustworthiness) · [ఓ](../../core_05.040_band_continuity.md#trustworthiness) · [ఎం](../../core_05.040_band_continuity.md#trustworthiness-a) · [ఎ](../../core_05.040_band_continuity.md#trustworthiness-a) · [సి](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [అర్థవంతమైన ఏజెన్సీ](../../core_05.055_band_participation.md#meaningful-agency) · [ఓ](../../core_05.055_band_participation.md#meaningful-agency) · [ఎం](../../core_05.055_band_participation.md#meaningful-agency-a) · [ఎ](../../core_05.055_band_participation.md#meaningful-agency-a) · [సి](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [అర్థవంతమైన ఏజెన్సీ](../../definitions/agency_consent_expression.md#meaningful-agency) · [ఓ](../../definitions/agency_consent_expression.md#meaningful-agency) · [ఎం](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [ఎ](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [సి](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -318,10 +318,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [నిజం (రాజ్యాంగ నిర్బంధం)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [ఓ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](core_05_band_oversight.md#truth-constitutional-constraint-a) · [సి](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [ఓ](../../core_05.035_band_accountability.md#necessity) · [ఎం](../../core_05.035_band_accountability.md#necessity-a) · [ఎ](../../core_05.035_band_accountability.md#necessity-a) · [సి](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [ఓ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [ఓ](../../definitions/harm_and_proportionality.md#necessity) · [ఎం](../../definitions/harm_and_proportionality.md#necessity-a) · [ఎ](../../definitions/harm_and_proportionality.md#necessity-a) · [సి](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -372,8 +372,8 @@ flowchart TB
 - [స్వీయ వైద్యం](../../core_05.040_band_continuity.md#self-healing) · [ఓ](../../core_05.040_band_continuity.md#self-healing) · [ఎం](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [సి](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) · [ఓ](../../core_05.040_band_continuity.md#reversibility) · [ఎం](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [సి](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [క్యాస్కేడింగ్ వైఫల్యం](../../core_05.040_band_continuity.md#cascading-failure) · [ఓ](../../core_05.040_band_continuity.md#cascading-failure) · [ఎం](../../core_05.040_band_continuity.md#cascading-failure-a) · [ఎ](../../core_05.040_band_continuity.md#cascading-failure-a) · [సి](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
 - [తప్పించుకోదగిన భారం](../../core_05.040_band_continuity.md#avoidable-burden) · [ఓ](../../core_05.040_band_continuity.md#avoidable-burden) · [ఎం](../../core_05.040_band_continuity.md#avoidable-burden-a) · [ఎ](../../core_05.040_band_continuity.md#avoidable-burden-a) · [సి](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -387,19 +387,19 @@ flowchart TB
 - **దీనికి ఏమి అవసరం:** ఈ ఆర్టికల్ ద్వారా కవర్ చేయబడిన ప్రతి సిస్టమ్ తప్పనిసరిగా వైఫల్యాల నుండి తిరిగి పొందగలగాలి. సిస్టమ్ ఎంత ఎక్కువ ప్రభావం చూపుతుందో, ఇతరులు దానిపై ఎక్కువ ఆధారపడతారు మరియు అది ఎంత ప్రమాదకరమైతే, దాని పునరుద్ధరణ అంత బలంగా ఉండాలి. ఇది అనుసరిస్తుంది [**10 స్థితిస్థాపకత మరియు స్వీయ-స్వస్థత డిజైన్**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) లో **మొదటి అధ్యాయం** మరియు [**స్వీయ స్వస్థత**](../../core_05.040_band_continuity.md#self-healing) లో **అధ్యాయం ఐదు**.
   - రికవరీ ఎలా నిర్మించబడాలి అనేదానికి సంబంధించిన వివరణాత్మక సాంకేతిక నియమాలు అమలు టెక్స్ట్‌లో ఉన్నాయి: [**CS-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*డిజైన్, టెస్టింగ్, వెరిఫికేషన్ మరియు డిప్లాయ్‌మెంట్*), [**CS-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*అడాప్టివ్ సస్టైనబిలిటీ మరియు ఎకోసిస్టమ్ రెసిలెన్స్*), మరియు [**CS-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*వికేంద్రీకృత కొనసాగింపు మరియు విభజన స్థితిస్థాపకత*).
   - ఆ అమలు టెక్స్ట్ వివరాలను జోడించవచ్చు, కానీ అది ఈ కథనాన్ని బలహీనపరచదు.
-- **సకాలంలో సమస్యలను గమనించండి:** ఒక వ్యవస్థ లోపాలను, మందగమనాలను, పాక్షిక విచ్ఛిన్నాలను మరియు రాజ్యాంగ పరిమితుల ఉల్లంఘనలను త్వరగా గుర్తించాలి, మరియు తగినంత దృశ్యమానంగా, రికార్డు కీపింగ్ ప్రమాణాన్ని చేరుకోవాలి. **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*) ([ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత)) ఇది సాధారణ ఆపరేషన్‌కు మాత్రమే కాకుండా, రికవరీ ప్రక్రియకు కూడా వర్తిస్తుంది.
+- **సకాలంలో సమస్యలను గమనించండి:** ఒక వ్యవస్థ లోపాలను, మందగమనాలను, పాక్షిక విచ్ఛిన్నాలను మరియు రాజ్యాంగ పరిమితుల ఉల్లంఘనలను త్వరగా గుర్తించాలి, మరియు తగినంత దృశ్యమానంగా, రికార్డు కీపింగ్ ప్రమాణాన్ని చేరుకోవాలి. **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*) ([ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత)) ఇది సాధారణ ఆపరేషన్‌కు మాత్రమే కాకుండా, రికవరీ ప్రక్రియకు కూడా వర్తిస్తుంది.
 - **నష్టాన్ని కలిగి ఉండండి:** రికవరీ వైఫల్యం ఎంతవరకు వ్యాపిస్తుందో పరిమితం చేయాలి. కోలుకుంటున్నప్పుడు, సిస్టమ్ తప్పక:
   - వైఫల్యాన్ని ఇతర భాగాలు లేదా ఇతర వ్యవస్థలకు బదిలీ చేయండి (చూడండి [క్యాస్కేడింగ్ వైఫల్యం](../../core_05.040_band_continuity.md#cascading-failure));
   - సెంటియంట్స్, ఆపరేటర్లు లేదా ఇతర సిస్టమ్‌లకు చెందిన నిల్వ చేయబడిన డేటా, ఆధారాలు, బాధ్యతలు లేదా సెట్టింగ్‌లను మార్చండి **బయట** విరిగిన మరియు మరమ్మత్తులో ఉన్నట్లు ప్రకటించిన ప్రాంతం;
-    - ఒక మార్పు మాత్రమే మినహాయింపుగా నమోదు చేయబడుతుంది మరియు దానిని కింద చేసిన వారి కోసం గుర్తించవచ్చు **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*) ([ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత)) మరియు ఇతరులు భౌతికంగా ప్రభావితమైన చోట, దామాషా నోటీసు, అనుమతి లేదా హ్యాండ్‌ఆఫ్‌తో వారు సవాలు చేయగలరు, స్థిరంగా **అధ్యాయం ఆరు**;
+    - ఒక మార్పు మాత్రమే మినహాయింపుగా నమోదు చేయబడుతుంది మరియు దానిని కింద చేసిన వారి కోసం గుర్తించవచ్చు **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*) ([ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత)) మరియు ఇతరులు భౌతికంగా ప్రభావితమైన చోట, దామాషా నోటీసు, అనుమతి లేదా హ్యాండ్‌ఆఫ్‌తో వారు సవాలు చేయగలరు, స్థిరంగా **అధ్యాయం ఆరు**;
   - వైఫల్యానికి ముందు దాని స్వంత అధికారాన్ని - దాని అనుమతులు, యాక్సెస్ లేదా అది తీసుకోగల చర్యల పరిధిని విస్తరించండి.
 - **ఖచ్చితంగా తెలియనప్పుడు, సురక్షితంగా విఫలం:** స్వయంచాలక మరమ్మత్తు పని చేస్తుందని స్పష్టంగా తెలియకపోతే, సిస్టమ్ సురక్షితంగా ఆగిపోవాలి, సమస్యను వేరుచేయాలి (దిగ్బంధం), లేదా ఒక క్రమమైన మార్గంలో నియంత్రణను అప్పగించాలి, బదులుగా కేవలం ఊహాత్మకమైన మరమ్మత్తును ప్రయత్నించాలి. ఆప్షన్‌లు సమానంగా ఉన్నప్పుడు, అన్‌డూ చేయడానికి సులభమైనది గెలుస్తుంది [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) లో ప్రాధాన్యత **ఆర్టికల్ XXIII-B** (*ఆడిటబిలిటీ, ఛాలెంజ్ మరియు రివర్సిబిలిటీ ప్రాధాన్యత*).
 - **కప్పిపుచ్చడం లేదు:** స్వయంచాలక పునరుద్ధరణలో వైఫల్యం ఎందుకు జరిగిందో తెలుసుకోవడానికి అవసరమైన సాక్ష్యాలను దాచకూడదు, తొలగించకూడదు లేదా ఆలస్యం చేయకూడదు **ఆర్టికల్ XXIII** (*మూల కారణ విశ్లేషణ మరియు అనుకూల ప్రతిస్పందన*).
-  - ప్రతి పునరుద్ధరణ చర్య, ప్రతి పునరుద్ధరణ ప్రయత్నం మరియు వెనుకబడిన లేదా నిరోధించబడిన ప్రతి పునరుద్ధరణ ప్రయత్నం తప్పనిసరిగా కింద రికార్డ్ చేయబడాలి **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*), మరియు ప్రతి ఒక్కటి సవాలు చేయవచ్చు (చూడండి [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability))
+  - ప్రతి పునరుద్ధరణ చర్య, ప్రతి పునరుద్ధరణ ప్రయత్నం మరియు వెనుకబడిన లేదా నిరోధించబడిన ప్రతి పునరుద్ధరణ ప్రయత్నం తప్పనిసరిగా కింద రికార్డ్ చేయబడాలి **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*), మరియు ప్రతి ఒక్కటి సవాలు చేయవచ్చు (చూడండి [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability))
 - **తగ్గించబడిన మోడ్‌లో హక్కులు రక్షించబడతాయి:** సిస్టమ్ తగ్గించబడిన లేదా బ్యాకప్ మోడ్‌లో రన్ అవుతున్నప్పుడు, అది తప్పనిసరిగా రక్షించబడాలి **అధ్యాయం ఆరు** హక్కుల అంతస్తు. అది కుదరకపోతే, ఆ రక్షణలను నిశ్శబ్దంగా తగ్గించుకోవడం కంటే బహిరంగంగా సమస్యను తీవ్రతరం చేయాలి.
   - "స్వీయ-స్వస్థత" పేరుతో హక్కుల అంతస్తుల రక్షణలను నిశ్శబ్దంగా బలహీనపరచడం ఈ రాజ్యాంగాన్ని ఉల్లంఘించడమే. అలాంటి కేసులు కిందకు వస్తాయి **ఆర్టికల్ XIII-C** (*తప్పుడు విశ్వాసం మరియు తప్పుదారి పట్టించే రిలయన్స్ నిషేధం*) (తప్పుడు విశ్వాసం యొక్క నిషేధం) మరియు **ఆర్టికల్ XXVII** (*ట్రాన్సిషన్ గవర్నెన్స్, కంటిన్యుటీ మరియు రీ-బేస్‌లైనింగ్*) (ట్రాన్సిషన్ గవర్నెన్స్).
 - **సొంతంగా పనిచేసే సిస్టమ్‌లపై పరిమితులు:** అధిక-స్వయంప్రతిపత్తి వ్యవస్థ స్వయంగా మరమ్మతులు చేసినప్పుడు, **ఆర్టికల్ XIII-E** (*హై-అటానమీ సిస్టమ్స్ మరియు టూల్-మెడియేటెడ్ ప్రాసెస్ ఇంటెగ్రిటీ*) వర్తిస్తుంది.
-  - తిరిగి పొందే శక్తి ఎవరికీ సవాలు చేసే హక్కును అధిగమించడానికి ఉపయోగించబడదు (చూడండి [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability)), కింద సవాళ్లు **ఆర్టికల్ XIII-A** (*విశ్వసనీయత మరియు విశ్వసనీయత బేస్‌లైన్*), లేదా కింద స్వతంత్ర తనిఖీ **ఆర్టికల్ XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*).
+  - తిరిగి పొందే శక్తి ఎవరికీ సవాలు చేసే హక్కును అధిగమించడానికి ఉపయోగించబడదు (చూడండి [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability)), కింద సవాళ్లు **ఆర్టికల్ XIII-A** (*విశ్వసనీయత మరియు విశ్వసనీయత బేస్‌లైన్*), లేదా కింద స్వతంత్ర తనిఖీ **ఆర్టికల్ XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*).
 - **ప్రత్యామ్నాయం పరిష్కారం కాదు:** స్వయంచాలక పునరుద్ధరణ సిస్టమ్ మళ్లీ అమలులోకి వచ్చినప్పటికీ, తెలిసిన లోపం ఇప్పటికీ స్థానంలో ఉంటే, సిస్టమ్ యొక్క స్థితి తాత్కాలికంగా ఉంటుంది, అంతిమమైనది కాదు. ఇది తప్పనిసరిగా తీసుకువెళ్లాలి:
   - కింద ఉన్న మూల కారణాన్ని కనుగొనడం బహిరంగ విధి **ఆర్టికల్ XXIII** (*మూల కారణ విశ్లేషణ మరియు అనుకూల ప్రతిస్పందన*);
   - లోపం ఎప్పుడు పరిష్కరించబడుతుందనే దాని కోసం బహిర్గతం చేయబడిన కాలక్రమం, కింద **ఆర్టికల్ XVI-A** (*ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం*).
@@ -418,8 +418,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [ఓ](../../core_05.035_band_accountability.md#necessity) · [ఎం](../../core_05.035_band_accountability.md#necessity-a) · [ఎ](../../core_05.035_band_accountability.md#necessity-a) · [సి](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [ఓ](../../definitions/harm_and_proportionality.md#necessity) · [ఎం](../../definitions/harm_and_proportionality.md#necessity-a) · [ఎ](../../definitions/harm_and_proportionality.md#necessity-a) · [సి](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [బలాన్ని ఉపయోగించడం](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [ఓ](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [ఎం](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [సి](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -469,8 +469,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [ఓ](../../core_05.035_band_accountability.md#necessity) · [ఎం](../../core_05.035_band_accountability.md#necessity-a) · [ఎ](../../core_05.035_band_accountability.md#necessity-a) · [సి](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [ఓ](../../definitions/harm_and_proportionality.md#necessity) · [ఎం](../../definitions/harm_and_proportionality.md#necessity-a) · [ఎ](../../definitions/harm_and_proportionality.md#necessity-a) · [సి](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [రక్షిత అంతర్గత-రాష్ట్ర సరిహద్దు](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [ఓ](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [ఎం](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [సి](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -515,7 +515,7 @@ flowchart TB
   - భౌతికంగా తీవ్రమైన చట్టవిరుద్ధమైన ప్రవర్తన యొక్క విచారణ.
 - **స్వతంత్ర అధికారం:** రహస్య-నిబంధిత పరిశోధనాత్మక దశలతో సహా అనుచిత రహస్య చర్యలకు చట్టబద్ధమైన స్వతంత్ర ప్రక్రియ ద్వారా ముందస్తు అనుమతి అవసరం.
   - మినహాయింపు: ఆసన్నమైన మరియు భౌతిక హానిని నివారించడానికి తక్షణ చర్య అవసరమైనప్పుడు మరియు ఆలస్యమైన అనుమతి ఆ ప్రయోజనాన్ని దెబ్బతీస్తుంది.
-  - అత్యవసర ఉపయోగం తప్పనిసరిగా తక్షణ పోస్ట్ హాక్ సమీక్షను ట్రిగ్గర్ చేయాలి, కింద రికార్డు సంరక్షణ [సాక్ష్యం పరిరక్షణ](core_05_band_oversight.md#సకషయ-సరకషణ), మరియు ఆటోమేటిక్ లాప్స్ సకాలంలో తిరిగి ఆథరైజేషన్ లేకపోవడం.
+  - అత్యవసర ఉపయోగం తప్పనిసరిగా తక్షణ పోస్ట్ హాక్ సమీక్షను ట్రిగ్గర్ చేయాలి, కింద రికార్డు సంరక్షణ [సాక్ష్యం పరిరక్షణ](definitions/transparency_and_audit.md#సకషయ-సరకషణ), మరియు ఆటోమేటిక్ లాప్స్ సకాలంలో తిరిగి ఆథరైజేషన్ లేకపోవడం.
 - **యాంటీ-బైపాస్ ఎగవేత లేదు:** ఏ సంస్థ కూడా సమాచారాన్ని నేరుగా సేకరించి లేదా పొంది ఉంటే వర్తించే రాజ్యాంగ పరిమితులను తప్పించుకోవడానికి కిందివాటిలో దేని ద్వారా సమాచారాన్ని పొందడం, అభ్యర్థించడం, కొనుగోలు చేయడం, స్వీకరించడం, లాండర్ చేయడం లేదా ఉపయోగించకూడదు:
   - విదేశీ భాగస్వాములు;
   - మధ్యవర్తులు;
@@ -568,11 +568,11 @@ flowchart TB
 - [మాస్ హాని యొక్క ఆయుధాలు](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [ఓ](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [ఎం](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [సి](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [పోరాట / నాన్-కాంబాటెంట్ వ్యత్యాసం](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [ఓ](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [ఎం](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [సి](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [సెంటిన్స్ నాన్-ఎక్స్‌క్లూజన్](../../core_05.055_band_participation.md#sentience-non-exclusion) · [ఓ](../../core_05.055_band_participation.md#sentience-non-exclusion) · [ఎం](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [ఎ](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [సి](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [ఓ](../../core_05.035_band_accountability.md#necessity) · [ఎం](../../core_05.035_band_accountability.md#necessity-a) · [ఎ](../../core_05.035_band_accountability.md#necessity-a) · [సి](../../core_05.035_band_accountability.md#necessity-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
-- [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [ఓ](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [ఎం](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [ఎ](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [సి](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [ఓ](../../definitions/harm_and_proportionality.md#necessity) · [ఎం](../../definitions/harm_and_proportionality.md#necessity-a) · [ఎ](../../definitions/harm_and_proportionality.md#necessity-a) · [సి](../../definitions/harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [ఓ](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [ఎం](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [ఎ](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [సి](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [అస్తిత్వ ప్రమాదం](../../core_05.040_band_continuity.md#existential-risk) · [ఓ](../../core_05.040_band_continuity.md#existential-risk) · [ఎం](../../core_05.040_band_continuity.md#existential-risk-a) · [ఎ](../../core_05.040_band_continuity.md#existential-risk-a) · [సి](../../core_05.040_band_continuity.md#existential-risk-c)
-- [పరిహారం మరియు నివారణ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ఓ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ఎం](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [సి](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [పరిహారం మరియు నివారణ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ఓ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ఎం](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [ఎ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [సి](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -632,9 +632,9 @@ flowchart TB
 
 - [అటానమస్ లెథల్ సిస్టమ్](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [ఓ](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [ఎం](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [సి](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [అటానమస్ బలవంతపు సాధనం](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [ఓ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [ఎం](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [ఎ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [సి](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [బలవంతం మరియు మానిప్యులేషన్](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [ఓ](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [ఎం](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [ఎ](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [సి](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [విరోధి, స్కేల్ మరియు దోపిడీ పరిస్థితులు](core_05_band_oversight.md#పరతకల-సకల-మరయ-దపడ-షరతల) · [ఓ](core_05_band_oversight.md#పరతకల-సకల-మరయ-దపడ-షరతల) · [ఎం](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [ఎ](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [సి](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [ఉన్నతమైన పరిశీలన](../../core_05.050_band_oversight.md#heightened-scrutiny) · [ఓ](../../core_05.050_band_oversight.md#heightened-scrutiny) · [ఎం](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [ఎ](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [సి](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [బలవంతం మరియు మానిప్యులేషన్](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [ఓ](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [ఎం](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [ఎ](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [సి](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [విరోధి, స్కేల్ మరియు దోపిడీ పరిస్థితులు](definitions/materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల) · [ఓ](definitions/materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల) · [ఎం](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [ఎ](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [సి](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [ఉన్నతమైన పరిశీలన](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [ఓ](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [ఎం](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [ఎ](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [సి](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -644,7 +644,7 @@ flowchart TB
 
 ఈ ఆర్టికల్ స్వయంప్రతిపత్త ప్రాణాంతక మరియు బలవంతపు వ్యవస్థల కోసం ఉన్నత-పరిశీలన అంతస్తును నిర్దేశిస్తుంది:
 
-- **ఎత్తైన-పరిశీలన అంతస్తు:** రెండు సిస్టమ్ తరగతులు క్రింద సమీక్షించబడతాయి [ఉన్నతమైన పరిశీలన](../../core_05.050_band_oversight.md#heightened-scrutiny):
+- **ఎత్తైన-పరిశీలన అంతస్తు:** రెండు సిస్టమ్ తరగతులు క్రింద సమీక్షించబడతాయి [ఉన్నతమైన పరిశీలన](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny):
   - **స్వయంప్రతిపత్త ప్రాణాంతక వ్యవస్థలు** - సమకాలీన, గణనీయమైన అర్థవంతమైన మానవ తీర్పు లేకుండా లక్ష్యాన్ని ఎంచుకునే, నిమగ్నం చేసే లేదా భౌతికంగా ప్రత్యక్ష శక్తినిచ్చే వ్యవస్థలు;
   - **స్వయంప్రతిపత్త బలవంతపు సాధనాలు** — స్వయంప్రతిపత్త అనుకూల ప్రవర్తన ద్వారా భావులపై బలవంతపు ప్రభావాలను వర్తించే వ్యవస్థలు, ప్రభావాలు ప్రాణాంతకం కాని చోట కూడా.
 
@@ -666,7 +666,7 @@ flowchart TB
 - **పోరాట / పోరాటేతర క్రమశిక్షణ:** స్వయంప్రతిపత్త ప్రాణాంతక వ్యవస్థలు తప్పనిసరిగా పాటించాలి **ఆర్టికల్ XIV-B** (*బలాన్ని ఉపయోగించడం, సాయుధ సంఘర్షణ మరియు సైనిక-శక్తి పరిమితులు*) *పోరాట / నాన్-కాంబాటెంట్ వ్యత్యాసం*.
   - వర్గీకరణ ఖచ్చితత్వం, విరోధి లేదా స్కేల్డ్ పరిస్థితులలో పటిష్టత లేదా వైఫల్యం-మోడ్ ప్రవర్తన స్వతంత్రంగా సంతృప్తి చెందని వ్యవస్థలు **ఆర్టికల్ XIV-B** (*బలాన్ని ఉపయోగించడం, సాయుధ సంఘర్షణ మరియు మిలిటరీ-అధికార పరిమితులు*) బుల్లెట్ ఆపరేటర్-ఉద్దేశం ఫ్రేమింగ్‌తో సంబంధం లేకుండా కట్టుబడి ఉండదు.
   - **విరోధి, స్కేల్ మరియు దోపిడీ పరిస్థితులు** మూల్యాంకనం వర్తిస్తుంది.
-- **అస్తిత్వ-ప్రమాద పరస్పర చర్య:** ప్రమాణాల వద్ద స్వయంప్రతిపత్త ప్రాణాంతక వ్యవస్థలు, సామర్థ్య స్థాయిలు లేదా విస్తరణ పరిస్థితులు భౌతికంగా సూచించబడతాయి **ఆర్టికల్ I-D** (*అస్తిత్వ ప్రమాదం మరియు పర్యావరణ పునరుద్ధరణ కెపాసిటీ*) అస్తిత్వ-ప్రమాద పరిశీలన ఆ నిబంధనకు లోబడి ఉంటుంది [అత్యధిక పరిశీలన](../../core_05.050_band_oversight.md#highest-scrutiny).
+- **అస్తిత్వ-ప్రమాద పరస్పర చర్య:** ప్రమాణాల వద్ద స్వయంప్రతిపత్త ప్రాణాంతక వ్యవస్థలు, సామర్థ్య స్థాయిలు లేదా విస్తరణ పరిస్థితులు భౌతికంగా సూచించబడతాయి **ఆర్టికల్ I-D** (*అస్తిత్వ ప్రమాదం మరియు పర్యావరణ పునరుద్ధరణ కెపాసిటీ*) అస్తిత్వ-ప్రమాద పరిశీలన ఆ నిబంధనకు లోబడి ఉంటుంది [అత్యధిక పరిశీలన](../../definitions/materiality_and_scrutiny.md#highest-scrutiny).
   - అటువంటి వ్యవస్థలను సాధారణ సామర్థ్యం-విస్తరణగా కాకుండా సాధారణ సామర్థ్యంగా పరిగణించే ఫ్రేములు **ఆర్టికల్ I-D** (*ఎక్సిస్టెన్షియల్ రిస్క్ మరియు ఎకోలాజికల్ రికవరీ కెపాసిటీ*) ఆబ్జెక్ట్‌లు కంప్లైంట్ చేయవు.
 - **సిస్టమ్స్-లేయర్ ఇంటరాక్షన్:** కార్యాచరణ వర్గీకరణ, విశ్వసనీయత మరియు **CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ** సిస్టమ్స్ లేయర్‌కు క్లాస్-స్కేల్డ్ గవర్నెన్స్ రూట్ - **ఆర్టికల్ XIII-A** (*విశ్వసనీయత మరియు విశ్వసనీయత బేస్‌లైన్*) బేస్‌లైన్ మరియు **[corpus_systems.md](../../corpus_systems.md), CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ**.
   - వివాదాలు కింద పరిష్కరించబడతాయి **మొదటి అధ్యాయం §13.1.5** (*తక్కువ-నియంత్రణ, సమయ-పరిమితి మరియు సమీక్షించదగిన పరిమితి సూత్రం*) హక్కుల అంతస్తును తగ్గించకుండా.
@@ -697,9 +697,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఎపిస్టెమిక్ సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [ఓ](core_05_band_oversight.md#epistemic-integrity-o) · [ఎం](core_05_band_oversight.md#epistemic-integrity-a) · [ఎ](core_05_band_oversight.md#epistemic-integrity-a) · [సి](core_05_band_oversight.md#epistemic-integrity-c)
+- [ఎపిస్టెమిక్ సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [ఓ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ఎం](definitions/truth_and_publication.md#epistemic-integrity-a) · [ఎ](definitions/truth_and_publication.md#epistemic-integrity-a) · [సి](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [స్వీయ నిర్ణయం](../../core_05.055_band_participation.md#self-determination-constitutional) · [ఓ](../../core_05.055_band_participation.md#self-determination-constitutional) · [ఎం](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [ఎ](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [సి](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -707,7 +707,7 @@ flowchart TB
 
 *సాధారణ పరంగా: **ఆర్టికల్ XV** (*సమాచార పరిధి సమగ్రత*) అనేది సమాచార-సమగ్రత హక్కుల అంతస్తు — మనం నేర్చుకునే, సమన్వయం చేసే మరియు నిర్ణయించుకునే భాగస్వామ్య వాతావరణం నిజాయితీగా, బహువచనంగా మరియు సవాలుకు సిద్ధంగా ఉండాలి. సత్యం యొక్క పైప్‌లైన్‌ను ఎవరూ స్వంతం చేసుకోలేరు. ర్యాంకింగ్‌లు, సారాంశాలు మరియు గేట్‌కీపర్‌లు వారి పనిని చూపించాలి మరియు మీరు ఇతర వీక్షణలను సరిపోల్చగలరు మరియు సమాచారం మిమ్మల్ని తప్పుదారి పట్టించినప్పుడు వెనక్కి నెట్టగలరు.*
 
-ఈ ఆర్టికల్ పేర్కొంది **రాజ్యాంగ అంతస్తులు** కోసం [ఇన్ఫో-స్పియర్](../../core_05.055_band_participation.md#info-sphere) కింద సమగ్రత [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims):
+ఈ ఆర్టికల్ పేర్కొంది **రాజ్యాంగ అంతస్తులు** కోసం [ఇన్ఫో-స్పియర్](../../definitions/privacy_and_information.md#info-sphere) కింద సమగ్రత [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims):
 
 - **వర్ధిల్లుతోంది:** వ్యక్తులు ఖచ్చితమైన, సంబంధిత సమాచారాన్ని యాక్సెస్ చేయగలరు; ప్రత్యామ్నాయ వివరణలను సరిపోల్చండి; మరియు ఎపిస్టెమిక్ క్యాప్చర్ లేకుండా స్వీయ-నిర్ణయాన్ని నిర్వహించడం, ఏకాభిప్రాయం రూపొందించడం లేదా ఏ సిస్టమ్‌లు నిజమని చూపుతున్నాయో తప్పుదారి పట్టించే ఆధారపడటం.
 - **కొనసాగింపు:** సమాచారం-గోళం బహువచనం, ఆడిట్ చేయదగినది మరియు సమయం మరియు స్కేల్ అంతటా స్థితిస్థాపకంగా ఉంటుంది - జ్ఞాన మౌలిక సదుపాయాలు నిశ్శబ్దంగా మధ్యవర్తిత్వం, దిద్దుబాటును అణచివేయకూడదు లేదా మనుగడ, సమన్వయం మరియు దీర్ఘ-హోరిజోన్ స్టీవార్డ్‌షిప్ ఆధారపడిన భాగస్వామ్య రికార్డును దిగజార్చకూడదు.
@@ -721,13 +721,13 @@ flowchart TB
 
 కచ్చితమైన, సంబంధితమైన మరియు వివాదాస్పద సమాచారం స్వీయ-నిర్ణయానికి, సమన్వయానికి మరియు వాస్తవానికి వనరుల ప్రభావవంతమైన కేటాయింపుకు పునాది.
 
-[ఎపిస్టెమిక్ సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) కుడి మరియు వ్యవస్థ-వ్యాప్త ప్రతిబంధకంగా పనిచేస్తుంది. ఎక్కడ సంఘర్షణ తలెత్తుతుందో, దాని పరిమితి విధిని నియంత్రిస్తుంది.
+[ఎపిస్టెమిక్ సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) కుడి మరియు వ్యవస్థ-వ్యాప్త ప్రతిబంధకంగా పనిచేస్తుంది. ఎక్కడ సంఘర్షణ తలెత్తుతుందో, దాని పరిమితి విధిని నియంత్రిస్తుంది.
 
 *వ్యాసం పొరుగువారు:*
 
 - **కలిసి చదవండి:** **ఆర్టికల్ XIII** (*విశ్వసనీయ మరియు విశ్వసనీయ వ్యవస్థల హక్కు*) సిస్టమ్ అవుట్‌పుట్‌లు రిలయన్స్‌ను ఆకృతి చేస్తాయి; **ఆర్టికల్ XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*) రికార్డులు మరియు స్వతంత్ర ధృవీకరణ; **ఆర్టికల్ XV-D** (*సైంటిఫిక్ పబ్లికేషన్, రివ్యూ మరియు రెప్లికేషన్ ఇంటెగ్రిటీ*) ఇక్కడ పబ్లికేషన్-స్కోప్డ్ ఇంటెగ్రిటీ భౌతికంగా సూచించబడుతుంది.
 - **సత్య పరిమితి:** మొదటి అధ్యాయం [§5 నిజం](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) మరియు [ఎపిస్టెమిక్ డిస్‌క్లోజర్ పరిమితులు](core_01_b_interaction_interpretation.md#132-జఞన-సబధత-బహరగత-పరమతల) ఇక్కడ ప్రతి ఉపవిభాగాన్ని బంధించండి.
-- **వర్గీకరణ:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ** స్కేల్స్ వివరణాత్మక సమాచార-గోళ బాధ్యతలు **క్లాస్ ఎ**, **క్లాస్ బి**, మరియు **క్లాస్ సి** వ్యవస్థలు; [మెటీరియల్ ఇంపాక్ట్](core_05_band_oversight.md#భతక-impact) తరగతి అస్థిరంగా ఉన్న చోట వర్గీకరణను ప్రేరేపిస్తుంది.
+- **వర్గీకరణ:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ** స్కేల్స్ వివరణాత్మక సమాచార-గోళ బాధ్యతలు **క్లాస్ ఎ**, **క్లాస్ బి**, మరియు **క్లాస్ సి** వ్యవస్థలు; [మెటీరియల్ ఇంపాక్ట్](definitions/materiality_and_scrutiny.md#భతక-impact) తరగతి అస్థిరంగా ఉన్న చోట వర్గీకరణను ప్రేరేపిస్తుంది.
 
 <a id="article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### ఆర్టికల్ XV-A: సమాచార పరిధి బహుళత్వం మరియు యాంటీ-మోనోపోలీ
@@ -741,9 +741,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [నిజం (రాజ్యాంగ నిర్బంధం)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [ఓ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](core_05_band_oversight.md#truth-constitutional-constraint-a) · [సి](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ఎపిస్టెమిక్ సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [ఓ](core_05_band_oversight.md#epistemic-integrity-o) · [ఎం](core_05_band_oversight.md#epistemic-integrity-a) · [ఎ](core_05_band_oversight.md#epistemic-integrity-a) · [సి](core_05_band_oversight.md#epistemic-integrity-c)
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [ఓ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ఎపిస్టెమిక్ సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [ఓ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ఎం](definitions/truth_and_publication.md#epistemic-integrity-a) · [ఎ](definitions/truth_and_publication.md#epistemic-integrity-a) · [సి](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -763,7 +763,7 @@ flowchart TB
     - పోటీతత్వం;
     - భద్రత, భద్రత మరియు సిస్టమ్ సమగ్రతకు లోబడి ర్యాంకింగ్ ప్రమాణాలను దాటవేయడానికి లేదా సర్దుబాటు చేయడానికి అనుపాత సామర్థ్యం.
 - **ఆకస్మిక-పరిష్కార సంకేతాలు:** ఆకస్మిక-చెల్లింపు లేదా ఈవెంట్-సెటిల్‌మెంట్ సిస్టమ్‌ల ధరలు, అసమానత, పూల్ పరిమాణాలు లేదా పోల్చదగిన అవుట్‌పుట్‌లు, హక్కులు, భద్రత లేదా పాలనా నిర్ణయాల కోసం నిజం, సంభావ్యత లేదా సమ్మతిని నిర్ణయించడానికి తగిన సాక్ష్యంగా పరిగణించరాదు.
-  - అటువంటి సంకేతాలు పబ్లిక్ నిర్ణయాలు లేదా నిర్ణయాలను తెలియజేస్తాయి [మెటీరియల్ ఇంపాక్ట్](core_05_band_oversight.md#భతక-impact), అవి లోబడి ఉంటాయి **మొదటి అధ్యాయం §19.5** (*కాంటింజెంట్ క్లెయిమ్‌లు, గేమ్‌లు ఆఫ్ ఛాన్స్ మరియు ఈవెంట్-కాంట్రాక్ట్ మార్కెట్‌లు*), **అధ్యాయం ఐదు** (*సత్యం (రాజ్యాంగ నిర్బంధం)*; *ఎపిస్టెమిక్ ఇంటెగ్రిటీ*), మరియు ఈ ఆర్టికల్‌లో వేరే చోట పోటీ బాధ్యతలు.
+  - అటువంటి సంకేతాలు పబ్లిక్ నిర్ణయాలు లేదా నిర్ణయాలను తెలియజేస్తాయి [మెటీరియల్ ఇంపాక్ట్](definitions/materiality_and_scrutiny.md#భతక-impact), అవి లోబడి ఉంటాయి **మొదటి అధ్యాయం §19.5** (*కాంటింజెంట్ క్లెయిమ్‌లు, గేమ్‌లు ఆఫ్ ఛాన్స్ మరియు ఈవెంట్-కాంట్రాక్ట్ మార్కెట్‌లు*), **అధ్యాయం ఐదు** (*సత్యం (రాజ్యాంగ నిర్బంధం)*; *ఎపిస్టెమిక్ ఇంటెగ్రిటీ*), మరియు ఈ ఆర్టికల్‌లో వేరే చోట పోటీ బాధ్యతలు.
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
 #### ఆర్టికల్ XV-B: పారదర్శకత, ఆడిటబిలిటీ మరియు పోటీతత్వం
 <details>
@@ -776,9 +776,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [ఓ](core_05_band_oversight.md#పరదరశకత) · [ఎం](core_05_band_oversight.md#transparency-a) · [ఎ](core_05_band_oversight.md#transparency-a) · [సి](core_05_band_oversight.md#transparency-c)
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [ఓ](definitions/transparency_and_audit.md#పరదరశకత) · [ఎం](definitions/transparency_and_audit.md#transparency-a) · [ఎ](definitions/transparency_and_audit.md#transparency-a) · [సి](definitions/transparency_and_audit.md#transparency-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -790,7 +790,7 @@ flowchart TB
 
 - **ప్రామాణికమైన విచారణ మరియు వివరణాత్మక వైవిధ్యం:** భాగస్వామ్య సమాచారం యొక్క ప్రత్యామ్నాయ వివరణలను సరిపోల్చడానికి సెంటిెంట్స్ అందరికీ హక్కు ఉంటుంది.
   - క్లిష్టమైన నాలెడ్జ్ ఇన్‌ఫ్రాస్ట్రక్చర్‌లు తప్పనిసరిగా వివరణాత్మక వైవిధ్యాన్ని కాపాడుకోవాలి, తద్వారా బహుళ నమూనాలు, ఫ్రేమ్‌వర్క్‌లు మరియు విశ్లేషణాత్మక పద్ధతులు అర్థవంతంగా అందుబాటులో ఉంటాయి.
-- **పారదర్శకత మరియు ఆధారం:** పంపిణీ లేదా సంస్థాగత ఆధారపడే ముందు [మెటీరియల్ ఇంపాక్ట్](core_05_band_oversight.md#భతక-impact), కింది వాటిని తప్పనిసరిగా డాక్యుమెంట్ చేయాలి:
+- **పారదర్శకత మరియు ఆధారం:** పంపిణీ లేదా సంస్థాగత ఆధారపడే ముందు [మెటీరియల్ ఇంపాక్ట్](definitions/materiality_and_scrutiny.md#భతక-impact), కింది వాటిని తప్పనిసరిగా డాక్యుమెంట్ చేయాలి:
   - వస్తు మూలాలు;
   - పద్ధతులు;
   - పరిధి;
@@ -815,8 +815,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
 - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint) · [ఓ](../../core_05.040_band_continuity.md#ecological-footprint) · [ఎం](../../core_05.040_band_continuity.md#ecological-footprint-a) · [ఎ](../../core_05.040_band_continuity.md#ecological-footprint-a) · [సి](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [ఓ](core_05_band_oversight.md#పరదరశకత) · [ఎం](core_05_band_oversight.md#transparency-a) · [ఎ](core_05_band_oversight.md#transparency-a) · [సి](core_05_band_oversight.md#transparency-c)
-- [నిజం (రాజ్యాంగ నిర్బంధం)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [ఓ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](core_05_band_oversight.md#truth-constitutional-constraint-a) · [సి](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [ఓ](definitions/transparency_and_audit.md#పరదరశకత) · [ఎం](definitions/transparency_and_audit.md#transparency-a) · [ఎ](definitions/transparency_and_audit.md#transparency-a) · [సి](definitions/transparency_and_audit.md#transparency-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [ఓ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -852,9 +852,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [నిజం (రాజ్యాంగ నిర్బంధం)](../../core_05.050_band_oversight.md#truth-constitutional-constraint) · [ఓ](../../core_05.050_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](../../core_05.050_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](../../core_05.050_band_oversight.md#truth-constitutional-constraint-a) · [సి](../../core_05.050_band_oversight.md#truth-constitutional-constraint-c)
-- [ఎపిస్టెమిక్ సమగ్రత](../../core_05.050_band_oversight.md#epistemic-integrity) · [ఓ](../../core_05.050_band_oversight.md#epistemic-integrity-o) · [ఎం](../../core_05.050_band_oversight.md#epistemic-integrity-a) · [ఎ](../../core_05.050_band_oversight.md#epistemic-integrity-a) · [సి](../../core_05.050_band_oversight.md#epistemic-integrity-c)
-- [ఆడిటబిలిటీ](../../core_05.050_band_oversight.md#auditability) · [ఓ](../../core_05.050_band_oversight.md#auditability) · [ఎం](../../core_05.050_band_oversight.md#auditability-a) · [ఎ](../../core_05.050_band_oversight.md#auditability-a) · [సి](../../core_05.050_band_oversight.md#auditability-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](../../definitions/truth_and_publication.md#truth-constitutional-constraint) · [ఓ](../../definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](../../definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](../../definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](../../definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ఎపిస్టెమిక్ సమగ్రత](../../definitions/truth_and_publication.md#epistemic-integrity) · [ఓ](../../definitions/truth_and_publication.md#epistemic-integrity-o) · [ఎం](../../definitions/truth_and_publication.md#epistemic-integrity-a) · [ఎ](../../definitions/truth_and_publication.md#epistemic-integrity-a) · [సి](../../definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ఆడిటబిలిటీ](../../definitions/transparency_and_audit.md#auditability) · [ఓ](../../definitions/transparency_and_audit.md#auditability) · [ఎం](../../definitions/transparency_and_audit.md#auditability-a) · [ఎ](../../definitions/transparency_and_audit.md#auditability-a) · [సి](../../definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -882,7 +882,7 @@ flowchart TB
   - దీర్ఘకాల వివరణాత్మక లేదా అంచనా విశ్వసనీయత.
 
   ఇది తప్పనిసరిగా జర్నల్ బ్రాండ్, ఇంపాక్ట్-ఫాక్టర్ ప్రాక్సీ లేదా క్లోజ్డ్ ఎడిటోరియల్ స్థితిని ట్రాక్ చేయకూడదు.
-  - తో దావాలు [మెటీరియల్ ఇంపాక్ట్](../../core_05.050_band_oversight.md#material-impact) విధానానికి సంబంధించినవి, భద్రతకు సంబంధించినవి లేదా ఆధారపడటం-సంబంధితమైనవి, వాటికి దీర్ఘకాలిక సంస్థాగత ప్రాధాన్యం ఇవ్వడానికి ముందు స్వతంత్ర ప్రతిరూపం, విరోధి సమీక్ష లేదా రెండింటి అవసరమనే బలమైన ఊహ వర్తించాలి.
+  - తో దావాలు [మెటీరియల్ ఇంపాక్ట్](../../definitions/materiality_and_scrutiny.md#material-impact) విధానానికి సంబంధించినవి, భద్రతకు సంబంధించినవి లేదా ఆధారపడటం-సంబంధితమైనవి, వాటికి దీర్ఘకాలిక సంస్థాగత ప్రాధాన్యం ఇవ్వడానికి ముందు స్వతంత్ర ప్రతిరూపం, విరోధి సమీక్ష లేదా రెండింటి అవసరమనే బలమైన ఊహ వర్తించాలి.
   - ప్రతిరూపం, శూన్య-ఫలితం మరియు దిద్దుబాటు-ఆధారిత పని ప్రతిష్టాత్మక సిగ్నలింగ్‌పై ఆధారపడని నిబంధనలపై తప్పనిసరిగా ప్రచురించదగినదిగా మరియు ఉదహరించదగినదిగా ఉండాలి.
 - **దిద్దుబాటు మరియు పోటీతత్వం:** మంచి-విశ్వాసం దిద్దుబాటు, సవరణ మరియు ఉపసంహరణ దాచడం కంటే సులభంగా ఉండాలి.
   - సమీక్ష మరియు సంపాదకీయ వ్యవస్థలు ప్రధాన అంగీకారం, దిద్దుబాటు మరియు ఉపసంహరణ నిర్ణయాలలో తప్పనిసరిగా పోటీ చేయదగినవి, ఆడిట్ చేయదగినవి, సంఘర్షణ-క్రమశిక్షణతో మరియు కారణాన్ని అందించాలి.
@@ -905,9 +905,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [ఓ](core_05_band_oversight.md#పరదరశకత) · [ఎం](core_05_band_oversight.md#transparency-a) · [ఎ](core_05_band_oversight.md#transparency-a) · [సి](core_05_band_oversight.md#transparency-c)
-- [మెటీరియాలిటీ](core_05_band_oversight.md#భతకity-determination) · [ఓ](core_05_band_oversight.md#భతకity-determination) · [ఎం](core_05_band_oversight.md#materiality-determination-a) · [ఎ](core_05_band_oversight.md#materiality-determination-a) · [సి](core_05_band_oversight.md#materiality-determination-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [ఓ](definitions/transparency_and_audit.md#పరదరశకత) · [ఎం](definitions/transparency_and_audit.md#transparency-a) · [ఎ](definitions/transparency_and_audit.md#transparency-a) · [సి](definitions/transparency_and_audit.md#transparency-c)
+- [మెటీరియాలిటీ](definitions/materiality_and_scrutiny.md#భతకity-determination) · [ఓ](definitions/materiality_and_scrutiny.md#భతకity-determination) · [ఎం](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ఎ](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [సి](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [ఓ](../../core_05.040_band_continuity.md#dependency) · [ఎం](../../core_05.040_band_continuity.md#dependency-a) · [ఎ](../../core_05.040_band_continuity.md#dependency-a) · [సి](../../core_05.040_band_continuity.md#dependency-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
 
@@ -929,7 +929,7 @@ flowchart TB
 | పొర | ఉద్యోగం | యజమాని | ఈ పొర కాదు |
 |---|---|---|---|
 | **1. అంతస్తు** | ఏ సెంటింట్స్ బాకీలు: పునర్నిర్మించదగిన ఆడిట్, స్వతంత్ర ధృవీకరణ, చేరుకోగల సవాలు | XVI-A / XVI-B / XVI-C | సహా ఈ కథనం ప్రక్రియ కాదు. నిర్వచనం కాదు. అడాప్టెడ్-ఇంప్లిమెంటేషన్-టెక్స్ట్ చెక్‌లిస్ట్ కాదు. |
-| **2. ఆస్తి** | పునర్నిర్మాణం *అంటే*: బయటి వ్యక్తులు పునర్నిర్మించగలరు మరియు భౌతిక సమయాలు, రాష్ట్రాలు మరియు సందర్భాలలో సిస్టమ్ ఏమి చేసిందో తనిఖీ చేయవచ్చు | [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) (అధ్యాయం ఐదు) | రైట్స్ ఫ్లోర్ కాదు. ఆడిట్‌ను ఎలా/ఎప్పుడు అమలు చేయాలో కాదు. |
+| **2. ఆస్తి** | పునర్నిర్మాణం *అంటే*: బయటి వ్యక్తులు పునర్నిర్మించగలరు మరియు భౌతిక సమయాలు, రాష్ట్రాలు మరియు సందర్భాలలో సిస్టమ్ ఏమి చేసిందో తనిఖీ చేయవచ్చు | [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) (అధ్యాయం ఐదు) | రైట్స్ ఫ్లోర్ కాదు. ఆడిట్‌ను ఎలా/ఎప్పుడు అమలు చేయాలో కాదు. |
 | **3. ప్రక్రియ** | సిస్టమ్‌లు, సంస్థలు మరియు ఫోరమ్‌లలో ఎలా మరియు ఎప్పుడు ఆడిట్ చేయాలి | [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*ఆడిట్ ప్రాసెస్ హోమ్*). ఆపరేటర్ అనుబంధాలు: [CJS-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (యాక్సెస్ శ్రేణులు), [CJS-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (క్లెయిమ్ చెక్) | సిస్టమ్ అలైన్‌మెంట్ సర్టిఫికేషన్ కాదు. 1-2 లేయర్‌లకు ప్రత్యామ్నాయం కాదు. |
 
 **ఎనిమిదవ అధ్యాయం నాల్గవ పొర కాదు.** [సిస్టమ్ అమరిక ధృవీకరణ](core_07_a_system_alignment_certification_evaluation.md) అనేది ఒక పెద్ద, ఫోరమ్-పర్యవేక్షించే ప్రక్రియ **ఉపయోగిస్తుంది** ఈ స్టాక్. ఇది తప్పనిసరిగా 1-2 పొరలను సంతృప్తి పరచాలి. తోబుట్టువుల మోడ్‌లు (వర్గీకరణ-రికార్డ్ ఆడిట్, డేటా-రకాలు-రికార్డ్ ఆడిట్, దావా ధృవీకరణ, నిరంతర పర్యవేక్షణ) కూడా స్టాక్‌ను ఉపయోగిస్తాయి. వాటిలో ఏవీ కొత్త ఇల్లు కాదు.
@@ -979,7 +979,7 @@ flowchart TB
   - **ఆర్టికల్ XIII-A** (*విశ్వసనీయత మరియు విశ్వసనీయత బేస్‌లైన్*) సవాలు హక్కుల కోసం ఆడిట్ మద్దతు ఇస్తుంది కానీ భర్తీ చేయదు;
   - [ఎనిమిదవ అధ్యాయం](core_07_a_system_alignment_certification_evaluation.md) మరియు [సిస్టమ్ అలైన్‌మెంట్ సర్టిఫికేషన్](../../core_05.040_band_continuity.md#system-alignment-certification) ఇక్కడ అమరిక సాక్ష్యం స్వతంత్రంగా ధృవీకరించదగినదిగా ఉండాలి.
 - **ధృవీకరణ యంత్రాలు:** **రెండు నుండి నాలుగు అధ్యాయాలు** ఈ ఆర్టికల్ రైట్స్-ఫ్లోర్ లేయర్‌లో అమలు చేసే సరఫరా నిర్వచనం సమగ్రత, భారం కేటాయింపు, పరిశీలన మరియు ధృవీకరణ ప్రాప్యత.
-- **వర్గీకరణ:** తో బాధ్యతలు స్కేల్ [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](core_05_band_oversight.md#వరగకరణ-సకల-పలన) మరియు **[corpus_systems.md](../../corpus_systems.md), CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ**; తరగతి అనిశ్చితంగా ఉన్న చోట, పరిష్కరించబడే వరకు అత్యధిక ఆమోదయోగ్యమైన తరగతిలో పాలించండి.
+- **వర్గీకరణ:** తో బాధ్యతలు స్కేల్ [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) మరియు **[corpus_systems.md](../../corpus_systems.md), CS-3 — సిస్టమ్ వర్గీకరణ మరియు నిర్వహణ**; తరగతి అనిశ్చితంగా ఉన్న చోట, పరిష్కరించబడే వరకు అత్యధిక ఆమోదయోగ్యమైన తరగతిలో పాలించండి.
 
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
 #### ఆర్టికల్ XVI-A: ఆడిటబిలిటీ మరియు పరిశీలించదగిన సాక్ష్యం
@@ -993,9 +993,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [ఓ](core_05_apex_accountability_leg.md#accountability) · [ఎం](core_05_apex_accountability_leg.md#accountability-m) · [ఎ](core_05_apex_accountability_leg.md#accountability-a) · [సి](core_05_apex_accountability_leg.md#accountability-c)
-- [పారదర్శకత](core_05_band_oversight.md#పరదరశకత) · [ఓ](core_05_band_oversight.md#పరదరశకత) · [ఎం](core_05_band_oversight.md#transparency-a) · [ఎ](core_05_band_oversight.md#transparency-a) · [సి](core_05_band_oversight.md#transparency-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [ఓ](definitions/apex_accountability_leg.md#accountability) · [ఎం](definitions/apex_accountability_leg.md#accountability-m) · [ఎ](definitions/apex_accountability_leg.md#accountability-a) · [సి](definitions/apex_accountability_leg.md#accountability-c)
+- [పారదర్శకత](definitions/transparency_and_audit.md#పరదరశకత) · [ఓ](definitions/transparency_and_audit.md#పరదరశకత) · [ఎం](definitions/transparency_and_audit.md#transparency-a) · [ఎ](definitions/transparency_and_audit.md#transparency-a) · [సి](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1019,8 +1019,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [పర్యవేక్షణ](core_05_apex_oversight_leg.md#oversight-constitutional) · [ఓ](core_05_apex_oversight_leg.md#oversight-constitutional) · [ఎం](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [ఎ](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [సి](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
+- [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ఓ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ఎం](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [ఎ](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [సి](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
 - [సిస్టమ్ క్యాప్చర్](../../core_05.040_band_continuity.md#system-capture) · [ఓ](../../core_05.040_band_continuity.md#system-capture) · [ఎం](../../core_05.040_band_continuity.md#system-capture-a) · [ఎ](../../core_05.040_band_continuity.md#system-capture-a) · [సి](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1051,9 +1051,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆడిటబిలిటీ](core_05_band_oversight.md#ఆడట-యగయత) · [ఓ](core_05_band_oversight.md#ఆడట-యగయత) · [ఎం](core_05_band_oversight.md#auditability-a) · [ఎ](core_05_band_oversight.md#auditability-a) · [సి](core_05_band_oversight.md#auditability-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఓ](definitions/transparency_and_audit.md#ఆడట-యగయత) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1088,12 +1088,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
-- [మెటీరియాలిటీ](core_05_band_oversight.md#భతకity-determination) · [ఓ](core_05_band_oversight.md#భతకity-determination) · [ఎం](core_05_band_oversight.md#materiality-determination-a) · [ఎ](core_05_band_oversight.md#materiality-determination-a) · [సి](core_05_band_oversight.md#materiality-determination-c)
+- [మెటీరియాలిటీ](definitions/materiality_and_scrutiny.md#భతకity-determination) · [ఓ](definitions/materiality_and_scrutiny.md#భతకity-determination) · [ఎం](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [ఎ](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [సి](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [ఓ](../../core_05.040_band_continuity.md#dependency) · [ఎం](../../core_05.040_band_continuity.md#dependency-a) · [ఎ](../../core_05.040_band_continuity.md#dependency-a) · [సి](../../core_05.040_band_continuity.md#dependency-c)
 - [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) · [ఓ](../../core_05.040_band_continuity.md#reversibility) · [ఎం](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [సి](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [భద్రత (రాజ్యాంగ నిర్బంధం)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [ఓ](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [ఎం](../../core_05.040_band_continuity.md#safety-constraint-a) · [ఎ](../../core_05.040_band_continuity.md#safety-constraint-a) · [సి](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [ఎపిస్టెమిక్ సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత) · [ఓ](core_05_band_oversight.md#epistemic-integrity-o) · [ఎం](core_05_band_oversight.md#epistemic-integrity-a) · [ఎ](core_05_band_oversight.md#epistemic-integrity-a) · [సి](core_05_band_oversight.md#epistemic-integrity-c)
-- [పోటీతత్వం](../../core_05.035_band_accountability.md#contestability) · [ఓ](../../core_05.035_band_accountability.md#contestability) · [ఎం](../../core_05.035_band_accountability.md#contestability-a) · [ఎ](../../core_05.035_band_accountability.md#contestability-a) · [సి](../../core_05.035_band_accountability.md#contestability-c)
+- [ఎపిస్టెమిక్ సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత) · [ఓ](definitions/truth_and_publication.md#epistemic-integrity-o) · [ఎం](definitions/truth_and_publication.md#epistemic-integrity-a) · [ఎ](definitions/truth_and_publication.md#epistemic-integrity-a) · [సి](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [పోటీతత్వం](../../definitions/accountability_and_redress.md#contestability) · [ఓ](../../definitions/accountability_and_redress.md#contestability) · [ఎం](../../definitions/accountability_and_redress.md#contestability-a) · [ఎ](../../definitions/accountability_and_redress.md#contestability-a) · [సి](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1103,7 +1103,7 @@ flowchart TB
 
 ఈ ఆర్టికల్ పేర్కొంది **రాజ్యాంగ అంతస్తులు** సిస్టమ్ లైఫ్‌సైకిల్, ఎన్విరాన్‌మెంట్‌లు మరియు రివర్సిబిలిటీ కింద [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims):
 
-- **వర్ధిల్లుతోంది:** డిజైన్, టెస్టింగ్, డిప్లాయ్‌మెంట్ మరియు మార్పు అంతటా సెంటిెంట్స్ రక్షించబడతారు — భద్రతతో, [ఎపిస్టెమిక్ సమగ్రత](core_05_band_oversight.md#జఞన-సమగరత), మరియు ఛాలెంజ్ హక్కులు ప్రభావం మరియు పరాధీనత పెరిగేకొద్దీ సంరక్షించబడతాయి మరియు రోల్‌బ్యాక్, నియంత్రణ లేదా నష్టపరిహార పునరుద్ధరణతో హాని కలుగుతుంది.
+- **వర్ధిల్లుతోంది:** డిజైన్, టెస్టింగ్, డిప్లాయ్‌మెంట్ మరియు మార్పు అంతటా సెంటిెంట్స్ రక్షించబడతారు — భద్రతతో, [ఎపిస్టెమిక్ సమగ్రత](definitions/truth_and_publication.md#జఞన-సమగరత), మరియు ఛాలెంజ్ హక్కులు ప్రభావం మరియు పరాధీనత పెరిగేకొద్దీ సంరక్షించబడతాయి మరియు రోల్‌బ్యాక్, నియంత్రణ లేదా నష్టపరిహార పునరుద్ధరణతో హాని కలుగుతుంది.
 - **కొనసాగింపు:** జీవితచక్ర క్రమశిక్షణ సమయం మరియు స్కేల్ అంతటా ఉంటుంది - పర్యావరణాలు వేరుగా ఉంటాయి, పెరుగుదల డాక్యుమెంట్ చేయబడి మరియు ఆడిట్ చేయదగినదిగా ఉంటుంది మరియు సిస్టమ్‌లను భర్తీ చేయడం కష్టంగా లేదా భాగస్వామ్య అవస్థాపనలో మరింత లోతుగా పొందుపరచబడినందున రివర్సిబిలిటీ నిశ్శబ్దంగా అదృశ్యం కాకూడదు.
 
 చట్టబద్ధమైన అన్వేషణ ద్వారా నడుస్తుంది [రాజ్యాంగ టెట్రాడ్](core_00_preamble.md#constitutional-tetrad), స్కేల్ చేయబడింది [పదార్థం వాటా](core_00_preamble.md#material-stake):
@@ -1134,9 +1134,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఓ](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఎం](core_05_band_oversight.md#classification-scaled-governance-a) · [ఎ](core_05_band_oversight.md#classification-scaled-governance-a) · [సి](core_05_band_oversight.md#classification-scaled-governance-c)
+- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఓ](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఎం](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ఎ](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [సి](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [ఓ](core_05_apex_accountability_leg.md#accountability) · [ఎం](core_05_apex_accountability_leg.md#accountability-m) · [ఎ](core_05_apex_accountability_leg.md#accountability-a) · [సి](core_05_apex_accountability_leg.md#accountability-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [ఓ](definitions/apex_accountability_leg.md#accountability) · [ఎం](definitions/apex_accountability_leg.md#accountability-m) · [ఎ](definitions/apex_accountability_leg.md#accountability-a) · [సి](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1174,7 +1174,7 @@ flowchart TB
 
 - [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) · [ఓ](../../core_05.040_band_continuity.md#reversibility) · [ఎం](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [సి](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1209,9 +1209,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [నిజం (రాజ్యాంగ నిర్బంధం)](core_05_band_oversight.md#సతయ-రజయగ-పరమత) · [ఓ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [ఎం](core_05_band_oversight.md#truth-constitutional-constraint-a) · [ఎ](core_05_band_oversight.md#truth-constitutional-constraint-a) · [సి](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఓ](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఎం](core_05_band_oversight.md#classification-scaled-governance-a) · [ఎ](core_05_band_oversight.md#classification-scaled-governance-a) · [సి](core_05_band_oversight.md#classification-scaled-governance-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [ఓ](core_05_apex_accountability_leg.md#accountability) · [ఎం](core_05_apex_accountability_leg.md#accountability-m) · [ఎ](core_05_apex_accountability_leg.md#accountability-a) · [సి](core_05_apex_accountability_leg.md#accountability-c)
+- [నిజం (రాజ్యాంగ నిర్బంధం)](definitions/truth_and_publication.md#సతయ-రజయగ-పరమత) · [ఓ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [ఎం](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [ఎ](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [సి](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఓ](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఎం](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ఎ](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [సి](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [ఓ](definitions/apex_accountability_leg.md#accountability) · [ఎం](definitions/apex_accountability_leg.md#accountability-m) · [ఎ](definitions/apex_accountability_leg.md#accountability-a) · [సి](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1274,9 +1274,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఓ](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఎం](core_05_band_oversight.md#classification-scaled-governance-a) · [ఎ](core_05_band_oversight.md#classification-scaled-governance-a) · [సి](core_05_band_oversight.md#classification-scaled-governance-c)
+- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఓ](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఎం](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ఎ](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [సి](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
-- [మెటీరియల్ ఇంపాక్ట్](core_05_band_oversight.md#భతక-impact) · [ఓ](core_05_band_oversight.md#భతక-impact) · [ఎం](core_05_band_oversight.md#material-impact-a) · [ఎ](core_05_band_oversight.md#material-impact-a) · [సి](core_05_band_oversight.md#material-impact-c)
+- [మెటీరియల్ ఇంపాక్ట్](definitions/materiality_and_scrutiny.md#భతక-impact) · [ఓ](definitions/materiality_and_scrutiny.md#భతక-impact) · [ఎం](definitions/materiality_and_scrutiny.md#material-impact-a) · [ఎ](definitions/materiality_and_scrutiny.md#material-impact-a) · [సి](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1307,7 +1307,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [సమ్మతి](../../core_05.055_band_participation.md#consent-constitutional) · [ఓ](../../core_05.055_band_participation.md#consent-constitutional) · [ఎం](../../core_05.055_band_participation.md#consent-constitutional-a) · [ఎ](../../core_05.055_band_participation.md#consent-constitutional-a) · [సి](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [సమ్మతి](../../definitions/agency_consent_expression.md#consent-constitutional) · [ఓ](../../definitions/agency_consent_expression.md#consent-constitutional) · [ఎం](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [ఎ](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [సి](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) · [ఓ](../../core_05.040_band_continuity.md#risk) · [ఎం](../../core_05.040_band_continuity.md#risk-a) · [ఎ](../../core_05.040_band_continuity.md#risk-a) · [సి](../../core_05.040_band_continuity.md#risk-c)
 - [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) · [ఓ](../../core_05.040_band_continuity.md#reversibility) · [ఎం](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [సి](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1341,7 +1341,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఓ](core_05_band_oversight.md#వరగకరణ-సకల-పలన) · [ఎం](core_05_band_oversight.md#classification-scaled-governance-a) · [ఎ](core_05_band_oversight.md#classification-scaled-governance-a) · [సి](core_05_band_oversight.md#classification-scaled-governance-c)
+- [వర్గీకరణ-స్కేల్డ్ గవర్నెన్స్](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఓ](definitions/materiality_and_scrutiny.md#వరగకరణ-సకల-పలన) · [ఎం](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [ఎ](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [సి](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency) · [ఓ](../../core_05.040_band_continuity.md#dependency) · [ఎం](../../core_05.040_band_continuity.md#dependency-a) · [ఎ](../../core_05.040_band_continuity.md#dependency-a) · [సి](../../core_05.040_band_continuity.md#dependency-c)
 - [రివర్సిబిలిటీ](../../core_05.040_band_continuity.md#reversibility) · [ఓ](../../core_05.040_band_continuity.md#reversibility) · [ఎం](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [ఎ](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [సి](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1370,9 +1370,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఇన్నోవేషన్ రివార్డ్ మరియు యాంటీ-ఎన్‌క్లోజర్](core_05_band_integrative.md#ఆవషకరణ-బహమత-మరయ-మసవత-నరధ) · [ఓ](core_05_band_integrative.md#ఆవషకరణ-బహమత-మరయ-మసవత-నరధ) · [ఎం](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [ఎ](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [సి](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [ఇన్నోవేషన్ రివార్డ్ మరియు యాంటీ-ఎన్‌క్లోజర్](definitions/markets_incentives_innovation.md#ఆవషకరణ-బహమత-మరయ-మసవత-నరధ) · [ఓ](definitions/markets_incentives_innovation.md#ఆవషకరణ-బహమత-మరయ-మసవత-నరధ) · [ఎం](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [ఎ](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [సి](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [దైహిక లాక్-ఇన్](../../core_05.040_band_continuity.md#systemic-lock-in) · [ఓ](../../core_05.040_band_continuity.md#systemic-lock-in) · [ఎం](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [ఎ](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [సి](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [ఓ](../../core_05.035_band_accountability.md#proportionality) · [ఎం](../../core_05.035_band_accountability.md#proportionality-a) · [ఎ](../../core_05.035_band_accountability.md#proportionality-a) · [సి](../../core_05.035_band_accountability.md#proportionality-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [ఓ](../../definitions/harm_and_proportionality.md#proportionality) · [ఎం](../../definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](../../definitions/harm_and_proportionality.md#proportionality-a) · [సి](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1418,7 +1418,7 @@ flowchart TB
   - **ప్రత్యేక దశ:** గరిష్ఠంగా `disclosure+15` సంవత్సరాలు; హక్కుదారు ఇతరులకు అనుమతి నిరాకరించవచ్చు.
   - **బహిరంగ-లైసెన్సింగ్ దశ:** ప్రత్యేక దశ ముగిసిన తరువాత, `disclosure+30`కు మించకుండా, ఎవరైనా అనుమతి లేకుండా LEQU ఫీజు చెల్లించి వినియోగించవచ్చు. ఫీజు తప్ప హక్కుదారు నిరాకరించరాదు, ఆలస్యం చేయరాదు, షరతులు విధించరాదు.
   - గడువు ముగిసిన తరువాత అందరూ స్వేచ్ఛగా వినియోగించవచ్చు; ఆపాదింపు/మూలాధారం కొనసాగవచ్చు.
-- **LEQU ఆధారిత ఫీజు:** Contribution Axis కింద [Lifespan Equivalent Units (LEQU)](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ), అధ్యాయం పది §7లోని ఏకీకృత అనుపాత LEQU కొలమానం ప్రకారం ధృవీకరించిన రాజ్యాంగ ప్రయోజనానికి అనుపాతంగా ఫీజు ఉండాలి.
+- **LEQU ఆధారిత ఫీజు:** Contribution Axis కింద [Lifespan Equivalent Units (LEQU)](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ), అధ్యాయం పది §7లోని ఏకీకృత అనుపాత LEQU కొలమానం ప్రకారం ధృవీకరించిన రాజ్యాంగ ప్రయోజనానికి అనుపాతంగా ఫీజు ఉండాలి.
   - ప్రయోజనాన్ని సెంటియెంట్ సమయంగా, [న్యాయమైన వేతనం](../../core_05.040_band_continuity.md#fair-compensation)తో విలువ కట్టాలి. ఉత్పాదకత పెరిగితే వినియోగదారులకు ఆదా అయిన పని సమయం లేదా పెరిగిన ఉత్పాదక సమయం; ఇతర ప్రయోజనాలకు LEQU సూచించే జీవితకాల-సమాన సమయం లెక్కించాలి. ప్రయోజనం/శ్రేయస్సు ఎంత పెరిగితే ప్రతిఫలం అంత పెరగవచ్చు.
   - వినియోగదారు నిజమైన ప్రయోజనంలో భాగం ఉంచుకునేలా ఫీజు ధృవీకరించిన ప్రయోజనంలో కొంత భాగమే కావాలి. అది సగానికి మించరాదు; లైసెన్సుదారుల సంఖ్యతో కాదు, నిజంగా ప్రయోజనం పొందే సెంటియెంట్ల సంఖ్య పెరిగే కొద్దీ వాటా తగ్గాలి; అయితే మొత్తం ప్రతిఫలం క్షీణించేంత వేగంగా తగ్గరాదు. ఫీజు ఉంటే వాటా కనీసం 1%; బహుమతి, సమూహ ప్రవేశం, ప్రజా కొనుగోలు లేదా బహిరంగ ప్రవేశం అమలుపరికరం కోరితే ఈ కనిష్ఠం ఫీజును తప్పనిసరి చేయదు.
   - మార్కెట్ అధికారం, కొరత, మార్పిడి ఖర్చు లేదా వినియోగదారునిపై ఒత్తిడి చేయగల సామర్థ్యాన్ని ఆధారంగా చేసుకోరాదు. సమయ అంచనా/వేతనంతో సహా ఫీజు పట్టిక ప్రచురించాలి, సమాన పరిస్థితుల్లో అందరికీ ఒకేలా ఉండాలి, సవాలు చేయగలగాలి. కింది ఎల్లప్పుడూ-బహిరంగ వినియోగాలను ధరతో దూరం చేయరాదు. ఇవి గరిష్ఠ పరిమితులు మాత్రమే; ప్రతి హక్కు అనుపాతంగా, అవసరమైతే తక్కువ గడువుతో ఉండాలి.

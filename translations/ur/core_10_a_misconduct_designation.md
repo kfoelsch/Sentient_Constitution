@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [ضرورت](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [ضرورت](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *سادہ الفاظ میں: جائزہ لینے والے پہلے باب ہشتم اثر خانہ قبول کرتے ہیں، پھر جو ہوا اس کی ایک مربوط تصویر بناتے ہیں: ایک قسط، ایک مسلسل مہم، یا دوسرا متحد واقعہ۔ وہ چھ جانچ استعمال کرتے ہیں—ارادہ، ریکارڈ، واپسی اثر، حقیقی رکاوٹ، جبری قبضہ، اور تدارک کی عملی کالعدمیت—تاکہ فیصلہ کریں آئین مخالف نامزدگی لاگو ہوتی ہے یا نہیں۔ حقیقی مسودہ غلطی جو فوری ٹھیک ہو کچھ تبدیلی یا ریکارڈ مقدمات میں نامزدگی ہرا سکتی ہے، مگر حقیقی بغاوت راستے کو معاف نہیں کرتی۔ وہ نامزدگی کھیلنے کے لیے ایک اسکیم نہیں توڑ سکتے۔*
 
@@ -249,7 +249,7 @@
 حتمی نامزدگی کو چاہیے:
 
 - بلند جائزہ؛
-- [ثبوت کا تحفظ](core_05_band_oversight.md#evidence-preservation)؛
+- [ثبوت کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation)؛
 - شائع شدہ تدارک کنٹرول؛
 - تصدیق پر متناسب پابندیاں یا مرمت؛ اور
 - مماثل باب نہم کیفیت نتائج۔
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · اطاعت</span></strong></summary>
 
-- [تدارک اور اصلاح](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [بحالی انصاف](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [جوابدہی](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [تناسب](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [تدارک اور اصلاح](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [بحالی انصاف](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [جوابدہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

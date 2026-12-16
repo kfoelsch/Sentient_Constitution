@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination) · [O](../subcore_03.070_band_accountability.md#merits-determination) · [M](../subcore_03.070_band_accountability.md#merits-determination-a) · [A](../subcore_03.070_band_accountability.md#merits-determination-a) · [C](../subcore_03.070_band_accountability.md#merits-determination-c)
-- [Adjudication and Dispute Resolution](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Classification-Scaled Governance](../subcore_03.085_band_oversight.md#classification-scaled-governance) · [O](../subcore_03.085_band_oversight.md#classification-scaled-governance) · [M](../subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [A](../subcore_03.085_band_oversight.md#classification-scaled-governance-a) · [C](../subcore_03.085_band_oversight.md#classification-scaled-governance-c)
+- [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination) · [O](../definitions/accountability_and_redress.md#defa-s113-merits-determination) · [M](../definitions/accountability_and_redress.md#merits-determination-a) · [A](../definitions/accountability_and_redress.md#merits-determination-a) · [C](../definitions/accountability_and_redress.md#merits-determination-c)
+- [Adjudication and Dispute Resolution](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Classification-Scaled Governance](../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -54,14 +54,14 @@ This file is the joint-structure implementation home for **CJS-6.105 §9** (*Bou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination).
+- Read with: **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*); [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination).
 </details>
 
 <br>
 
 *In plain terms: sentients who monitor performance, give forensic help, or support investigations help the process — they do not decide who wins, unless a separate lawful document clearly says they may.*
 
-Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../subcore_03.070_band_accountability.md#merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Adjudication and Dispute Resolution](../subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution). The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
+Roles that monitor, review how challenge or review routes perform, provide forensic help, or support investigations must not make binding merits determinations within the meaning of [Merits Determination](../definitions/accountability_and_redress.md#defa-s113-merits-determination) under [Chapter Sixteen](../core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) and [Adjudication and Dispute Resolution](../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution). The only exception is when a separate lawful document clearly gives a named role limited authority to decide merits issues.
 
 Institutions must publish what each role may do and what it may **not** decide — including who the role reports to, how often it reports, and how it connects to assurance work. Oversight and support roles must not quietly take over merits decisions assigned to a lawfully constituted forum family under **Chapter Sixteen**.
 
@@ -76,7 +76,7 @@ See **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*), **C
 
 When an institution hosts, funds, administers, or technically runs forum infrastructure, it must make forum independence and contestability work in practice — including budget, staffing, records, security, procurement, clerking, digital systems, and personnel systems. Independence on paper is not enough.
 
-Assess those arrangements for the particular act under [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines). Shared infrastructure alone does not establish a [Material Control Line](../subcore_03.070_band_accountability_2.md#material-control-line); practical power over the verification, evidence, credentials, funding, removal, or record does. If the holder is absent or conflicted, use the published substitute or independent route under [Chapter Six §5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), preserving evidence and logging the handoff. Hosting does not let the institution fill a missing independent seat with an interested operator.
+Assess those arrangements for the particular act under [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines). Shared infrastructure alone does not establish a [Material Control Line](../definitions/governance_architecture.md#defa-s48-material-control-line); practical power over the verification, evidence, credentials, funding, removal, or record does. If the holder is absent or conflicted, use the published substitute or independent route under [Chapter Six §5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and [Chapter Six §6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution), preserving evidence and logging the handoff. Hosting does not let the institution fill a missing independent seat with an interested operator.
 
 ## CJS-6.105 §11: Classification Alignment for Supervised Scope
 

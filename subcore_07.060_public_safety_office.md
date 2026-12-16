@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-F**. It was added on 2026-12-05.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-F**. It was added on 2026-12-05.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
@@ -38,7 +38,7 @@
   - The office works with the other offices without being under any of them (§9 *Working with the Other Offices*).
   - The office keeps a public trail of its work and can be audited and challenged (§10 *Records, Audit, and Challenge*).
 
-**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
+**Fields:** the office covers every industry and field of activity in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and the deaths, violence, abuse, and crime that no single industry carries. §4 (*Collecting Safety Data*) names the fields in detail, and none may be removed.
 
 **Out of scope:** The office does not inspect, lock, halt, suspend, license, refuse a license, fine, order, or punish anyone. It does not rank or score individual sentients, decide whether a violation took place, assess or warn of risk, set technical standards, or produce the general official statistics.
 
@@ -57,7 +57,7 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 **Why apart from the Public Risk Office and the Public Information Office:**
 
 - **Counting apart from judging:** the office that counts outcomes is kept apart from the office whose warnings are scored against outcomes, so that neither can shape the numbers by which it is judged.
-- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
+- **Identifiable data apart from statistics:** safety reports often identify sentients and the bodies they work for. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
 - **No single office of evidence:** one office holding the safety data, the risk warnings, and the official statistics would be the most valuable target for capture in the Constitution.
 
 **Grounded in:**
@@ -65,8 +65,8 @@ Under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-enga
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): a system fails when surfacing or reducing a risk to others goes unrewarded, and when exposing others to risk they did not accept pays;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): harm is counted outside the bodies that cause it;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): harm is counted outside the bodies that cause it;
+    - [Participation](definitions/apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because harm is seen while it can still be prevented, and [Flourishing](core_00.000_preamble.md#flourishing), because a claimed danger is tested against what actually happens before it is used to restrict anyone;
 - Chapter Two principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
@@ -152,7 +152,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 The office runs one public route for reporting incidents, injuries, near misses, and dangers:
 
 - **Open to every sentient:** the route is free, accessible in the ways [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*What Makes a Body Independent*) requires, and open to anyone who saw, suffered, or caused an incident.
-- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
 - **Answer:** the office tells each reporter who asks how the report was recorded and whether it was referred.
 

@@ -45,7 +45,7 @@ def extract(root: Path, src: str, heading: str) -> str:
     end = start + 1
     while end < len(lines):
         m = HEADING_RE.match(lines[end])
-        if m and len(m.group(1)) <= level:
+        if lines[end].startswith("**Previous file:**") or (m and len(m.group(1)) <= level):
             break
         end += 1
     body = lines[start:end]
@@ -59,7 +59,9 @@ def extract(root: Path, src: str, heading: str) -> str:
         line = INLINE_ANCHOR_RE.sub("", line)
         m = HEADING_RE.match(line)
         if m:
-            line = "#" + line
+            line = "##" + line
+        from corpus_paths import rebase_relative_links
+        line = rebase_relative_links(line, (root / src).parent, root)
         line = LOCAL_LINK_RE.sub(lambda mm: f"]({src}#{mm.group(1)})", line)
         out.append(line)
     # Collapse blank runs left by removed anchors.
@@ -75,6 +77,11 @@ def main() -> int:
     root = Path(args.root)
     path = root / CHAPTER
     text = path.read_text(encoding="utf-8")
+    from corpus_paths import source_markdown_files
+    # Copies outside the chapter are not synchronized by these markers.
+    for source in source_markdown_files(root):
+        if source != path and "<!-- ch3-example:" in source.read_text(encoding="utf-8"):
+            raise SystemExit(f"Unexpected Chapter Three example marker in {source}")
     blocks = list(BLOCK_RE.finditer(text))
     if not blocks:
         print(f"ch3-worked-examples: FAIL (no example blocks in {CHAPTER})")

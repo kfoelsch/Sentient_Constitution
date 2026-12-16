@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
 >
 > **Upstream:** [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), the chapter this file is attached to.
 > **Downstream:** [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*); [Governance Disclosure Template](implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md).
@@ -20,7 +20,7 @@
 
 - Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
 - Read with:
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
 
@@ -51,9 +51,9 @@ Governing power is legitimate only while those it affects can see how it is used
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): incidents, conflicts, and sanctions are reported against the institution that holds them;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): outside assurance results and supervisory actions are published, not kept internal;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): sentients can read what an institution did before they rely on it or challenge it;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): incidents, conflicts, and sanctions are reported against the institution that holds them;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): outside assurance results and supervisory actions are published, not kept internal;
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients can read what an institution did before they rely on it or challenge it;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can see whether an institution serves them;
     - [Continuity](core_00.000_preamble.md#continuity): reports over time show whether problems are fixed or left to grow;
@@ -70,7 +70,7 @@ Governing power is legitimate only while those it affects can see how it is used
 
 - Upstream: [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship) (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*).
 - Read with:
-  - [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions); and
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*).
 
@@ -94,7 +94,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
   - the outcomes of external assurance; and
   - sanctions and supervisory actions.
 
-**Publication posture (Type O):** For **Class A**, **Class B**, and **Class C** institutions, the Governance Disclosure Report is part of [Public Oversight Baseline Disclosure](subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure):
+**Publication posture (Type O):** For **Class A**, **Class B**, and **Class C** institutions, the Governance Disclosure Report is part of [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
 - **Type O release:** it is published as **Type O** data under [Subcore 4-A §10 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.070_data_types.md#10-type-o-baseline-for-class-abc-systems-and-institutions) and [§12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data), freely available online without a paywall wherever lawful publication infrastructure exists;
 - **Lawful substitutes:** where raw protected or non-baseline records stay restricted, the institution publishes the strongest feasible lawful **Type O** substitute; and

@@ -79,10 +79,10 @@ Subcore 9-B sets what an institution is evaluated on. The institution has every 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): sentients affected by the institution can raise concerns and challenge its certification;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): a forum the institution does not control decides, and its reasons are published in the Institutional Certification Record;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): an institution never chooses its own reviewer;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): review is finished within set time bounds;
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients affected by the institution can raise concerns and challenge its certification;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): a forum the institution does not control decides, and its reasons are published in the Institutional Certification Record;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): an institution never chooses its own reviewer;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): review is finished within set time bounds;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can trust a certified institution;
     - [Continuity](core_00.000_preamble.md#continuity): independent review keeps captured institutions from holding shared power;
@@ -111,14 +111,14 @@ Subcore 9-B sets what an institution is evaluated on. The institution has every 
     - [Chapter Seventeen §3.3 Institutional Forums](core_17.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (17.000 §3.3);
     - [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (21.000 §6) (*cross-forum anti-self-judging rule*);
   - **Act records:**
-    - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record).
+    - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
 - Downstream:
   - [§4](#4-certification-outcomes);
   - [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with:
-  - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map);
+  - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-16.415** (*Routing operations, transfer, questions for ruling, and representative treatment*);
   - **CF-16.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*);
   - [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
@@ -137,11 +137,11 @@ This section is **Phase III, Review** for an Institution.
 
 *In plain terms: the same four seats as in any certification, and the Institution never picks or controls the seats that judge, keep, or hear challenges to its own certification.*
 
-An institutional certification is a [Materially Binding Act](subcore_03.070_band_accountability_2.md#materially-binding-act), and this subsection is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. The seat placements in full are in [Subcore 9-C §3 Four Seats in an Institutional Certification](subcore_09.030_institutional_certification_seats_sequence_readiness.md#3-four-seats-in-an-institutional-certification). Its guarantees are:
+An institutional certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), and this subsection is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. The seat placements in full are in [Subcore 9-C §3 Four Seats in an Institutional Certification](subcore_09.030_institutional_certification_seats_sequence_readiness.md#3-four-seats-in-an-institutional-certification). Its guarantees are:
 
 - **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six rule.
 - **Independent verifying authority:** the Institution may not choose, appoint, fund through a channel it controls, or remove its own verifying authority, and no one who works for it, is owned by it, or answers to it may hold that seat.
-- **Record and contest seats outside its control:** the record seat and the contest seat sit outside the Institution's [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line). A seat placement inside it is invalid whatever the map says, the work routes to the independent route the Charter Role Map names, and the defective placement is itself a finding.
+- **Record and contest seats outside its control:** the record seat and the contest seat sit outside the Institution's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). A seat placement inside it is invalid whatever the map says, the work routes to the independent route the Charter Role Map names, and the defective placement is itself a finding.
 - **Merged hosting unchanged:** [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) applies unchanged.
 
 <a id="32-forum-roles-and-sequence"></a>
@@ -167,9 +167,9 @@ The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
 
 *In plain terms: the bodies that do the certifying are institutions too, so they cannot certify each other in a circle. A body that is itself Not Certified gives up its seats in other certifications.*
 
-A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other body that takes part in certifications is an [Institution](subcore_03.075_band_continuity_3.md#institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
+A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other body that takes part in certifications is an [Institution](definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
 
-- **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](subcore_03.070_band_accountability_2.md#material-control-line). Where the question is the forum family's own bias, capture, conflict, or process abuse, the backup routing of the [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) cross-forum anti-self-judging rule and [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation) applies.
+- **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). Where the question is the forum family's own bias, capture, conflict, or process abuse, the backup routing of the [Chapter Sixteen §6 Transfer, consolidation, and anti-self-judging](core_16.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) cross-forum anti-self-judging rule and [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation) applies.
 - **No circle:** A body does not hold a seat in the certification of a body that holds a seat in its own, directly or through a chain of bodies that returns to the first within one recertification cycle. A certification pass that would close a circle routes to a body outside it.
 - **Seats stay apart:** Taking part in another body's certification, including by holding a seat in it, gives a body no advantage of its own.
   - **No hold over the other body:** it gives no power over how that body responds to its certification, such as its answer to findings, certification conditions, or challenges.
@@ -349,7 +349,7 @@ Two points are specific to an Institution:
 
      That forum alone decides any suspension, receivership, structural separation, or dissolution. This file creates none of them.
    - **To the forum over a named sentient:** Where the certification finding rests on a holder who is not authentic, or on a sentient's use of the Institution to carry out a violation, the lead forum also refers the facts to the forum with jurisdiction over that sentient.
-   - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) grounds, use the procedure in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
+   - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) grounds, use the procedure in [Chapter Seventeen §4 Interim Hold on a Named Sentient's Pathway](core_17.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
 6. **Standing:** Only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). This holds for a denial of a first certification too: the findings behind it may supply input under [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), on the same terms as any other.
 
 An Institution that is Not Certified may continue to exist, publish its Institutional Charter, operate, and apply again on the terms of Subcore 8-D §4.4.5 (*Not a Permanent Bar*). It may not exercise new material authority until a recertification clears that authority ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).

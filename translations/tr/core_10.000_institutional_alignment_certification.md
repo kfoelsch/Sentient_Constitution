@@ -47,8 +47,8 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Madde XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Kurumsal Oluşum ve İş Kurma*).
 - Alt kaynaklar: [§1](#1-purpose-and-role) ile [§11](#11-relationship-to-standing) arası; On Birinci Bölüm ([11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)); [On Dördüncü Bölüm](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Şunlarla birlikte okuyun:
-  - [Kurumsal Uyum Sertifikasyonu](../../core_05.040_band_continuity.md#institutional-alignment-certification) ve
-  - [Kurumsal Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#institutional-certification-record) (*Beşinci Bölümdeki anlamları*);
+  - [Kurumsal Uyum Sertifikasyonu](../../definitions/institutional_certification.md#institutional-alignment-certification) ve
+  - [Kurumsal Sertifikasyon Kaydı](../../definitions/institutional_certification.md#institutional-certification-record) (*Beşinci Bölümdeki anlamları*);
   - **CI-8.205 §6** (*Sistem ve Kurumsal Tüzük içeriği, incelemesi ve oluşum şablonu*);
   - **CF-14.425** (*Bütünlük güvenceleri, ele geçirmeyi önleyen işleyiş ve kendi kendini yargılamayı önleyen destek*).
 
@@ -83,7 +83,7 @@ Onuncu Bölüm, **kurumsal uyum sertifikasyonunun** anayasal sorumlusudur. [Doku
   - [Kurum](../../core_05.040_band_continuity.md#institution);
   - [Kurumsal Tüzük](../../core_05.040_band_continuity.md#institutional-charter);
   - [Sistem Tüzüğü](../../core_05.040_band_continuity.md#system-charter);
-  - [İş Kurma](../../core_05.055_band_participation.md#business-creation).
+  - [İş Kurma](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -126,7 +126,7 @@ Sistem yönünden:
 
 #### 1.1 Kim sertifikalandırılır
 
-L veya daha üst sınıftaki bir Kurum, sınıfın [§2.1 Kurum sınıfı](#21-institution-class) uyarınca belirlendiği bu Bölüm kapsamındadır. Buna hiçbir Sistem işletmeyen Kurum da dahildir: atıfta bulunacağı bir Sistem Sertifikasyon Kaydı yoktur ve sınıfı kendi etkisine göre belirlenir. Bir Kurumun **portföyü**, işlettiği, gözettiği veya esaslı biçimde kontrol ettiği Sistemler kümesidir ([Portföy](../../core_05.040_band_continuity.md#portfolio)).
+L veya daha üst sınıftaki bir Kurum, sınıfın [§2.1 Kurum sınıfı](#21-institution-class) uyarınca belirlendiği bu Bölüm kapsamındadır. Buna hiçbir Sistem işletmeyen Kurum da dahildir: atıfta bulunacağı bir Sistem Sertifikasyon Kaydı yoktur ve sınıfı kendi etkisine göre belirlenir. Bir Kurumun **portföyü**, işlettiği, gözettiği veya esaslı biçimde kontrol ettiği Sistemler kümesidir ([Portföy](../../definitions/efficiency_capacity_dependency.md#portfolio)).
 
 - **A, B, C ve L Sınıfları:** süreç uygulanır ve [§2.2 Sınıfa göre ölçeklendirme](#22-scaling-by-class) uyarınca sınıfa göre ölçeklendirilir.
 - **P Sınıfı:** süreç teşvik edilir ve gönüllü olarak kullanılabilir. L veya üst sınıfa yeniden sınıflandırıldığında ya da Kurum anayasal uyum iddiasında bulunduğunda zorunlu hâle gelir. Yeni bir maddi yetki almaya karar veren P Sınıfı Kurum, [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) kapsamındaki bildirimi verdiğinde en az L Sınıfına yeniden sınıflandırılır; çünkü bu yetki tanım gereği maddidir ([§9.2.1 Yeni maddi yetki sayılanlar](#921-what-counts-as-new-material-authority)) ve herhangi bir alanda maddi olan Kurum en az L Sınıfındadır ([§2.1 Kurum sınıfı](#21-institution-class), 2. madde). Yeniden sınıflandırma, bildirimden bildirimin izin verilmeden önce geri çekilmesine ya da yetkiye izin verilmemesine kadar sürer; bunun için yetkinin altında hiçbir işlem yapılmamış olmalıdır. Kurum daha sonra P Sınıfına döner ve sınırlı ilk sertifikasyon sona erer. Yeni bir bildirim bu süreci yeniden başlatır; izin alınmadan yetkinin kullanılması ise [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) (*Bildirim olmadan veya izin verilmeden önce*) kapsamındaki bulgu olarak kalır. Bu, [Dokuzuncu Bölüm Kısım A §1 Amaç ve Rol](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role) hükmünü yansıtır.
@@ -150,7 +150,7 @@ Kurumsal uyum sertifikasyonu, bir Kurumun yetkisini gerçekte nasıl kullandığ
 - **Yeni maddi yetki için bekleme:** Yeni bir maddi yetki almaya karar veren Kurum, [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) koşulları uyarınca, yetkiyi kullanmadan önce yeniden sertifikasyonun bu yetkiye izin vermesini bekler. Bu bekleme **Madde XI-E** (*Kurumsal Oluşum ve İş Kurma*) içinde belirtilmiştir. Üç dar kapsamlı kapıdan biri olmadığı gibi, Kurum kurmaya veya işletmeye de kapı koşulu değildir. Yalnızca yeni yetkiye uygulanır; Kurumun yaptığı diğer her şey sürer. [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) bölümündeki şekil adımları özetler.
 - **Arka kapı yok:** Bu Bölümdeki hiçbir şey forum, benimseyen veya görevdeki yetkili tarafından kurucuları dışlayan ya da görevdekileri koruyan bir yetkilendirme eşiği olarak kullanılamaz. Böyle bir kullanım [Madde XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Kurumsal Oluşum ve İş Kurma*) ilkesini boşa çıkarır.
   - Sürecin maliyetine [Kaçınılabilir Yük](../../core_05.040_band_continuity.md#avoidable-burden) uygulanır.
-  - Sürecin derinliğine [Sınıfa Göre Ölçeklendirilmiş Yönetişim](core_05_band_oversight.md#classification-scaled-governance) uygulanır.
+  - Sürecin derinliğine [Sınıfa Göre Ölçeklendirilmiş Yönetişim](definitions/materiality_and_scrutiny.md#classification-scaled-governance) uygulanır.
   - Yeni maddi yetki için bekleme, her sınıftaki her Kuruma aynı koşullarda ve yalnızca başkaları bakımından zaten maddi olan yetkiye uygulanır.
 
 Sistemler için yürürlüğe girme kapısı ayrıdır ve Sistemlere ait olmaya devam eder. [Dokuzuncu Bölüm Kısım B §7.1 Yürürlüğe Girme Kapısı](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) uyarınca, yeni bir Sistem veya mevcut Sistemin esaslı genişlemesi, Kurumun durumu ne olursa olsun yalnızca kendi sertifikasyonu aracılığıyla yürürlüğe girer.
@@ -161,7 +161,7 @@ Sistemler için yürürlüğe girme kapısı ayrıdır ve Sistemlere ait olmaya 
 
 İlk Kurumsal Sertifikasyon Kaydı, benimseme belgesinin Kurumun sınıfı için belirlediği süre içinde hazırlanmalıdır.
 
-- **Yeni bir Kurum:** Süre, [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) uyarınca başkaları üzerinde ilk kez maddi etki yarattığı günden başlar ve ilk sertifikasyonu geçicidir.
+- **Yeni bir Kurum:** Süre, [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) uyarınca başkaları üzerinde ilk kez maddi etki yarattığı günden başlar ve ilk sertifikasyonu geçicidir.
 - **Bildirim üzerine yeniden sınıflandırılan P Sınıfı Kurum:** Süre, yeni bir Kurumda olduğu gibi, [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) uyarınca bildirimi verdiği gün başlar; daha önce sona ermiş bir Benimseme Geçiş süresinden hiçbir zaman başlamaz.
 - **Hâlihazırda faaliyet gösteren Kurum:** Süre, [Madde XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Aşamalı Benimseme ve Hak Tabanı Sürekliliği*) kapsamındaki Benimseme Geçiş süresidir ve [Yedinci Bölüm §1.5 Sistem Tüzüğünün veya Kurumsal Tüzüğün teslim edilme zamanı](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due) hükmündeki varsayılanla uyumludur.
 - **Sürenin kaçırılması:** Aşağıda mazeret belirtilmemişse ilk sertifikasyon turunu tamamlamadan sürenin dolmasına izin veren Kurumun kayda geçirilmesi ve düzeltilmesi gereken bir kusuru vardır; kaçırılan süre bu turu başlatır. Hâlihazırda faaliyet gösteren L veya üst sınıf bir Kurumun aşağıdaki kilometre taşı ihlali de vardır. Kapı koşulu bulunmadığından Kurumun faaliyetleri durdurulmaz veya engellenmez ([§1.2 Kurum Kurmak veya İşletmek İçin İzin ve Kapı Koşulu Yoktur](#12-no-permission-and-no-gate-on-forming-or-running)).
@@ -206,14 +206,14 @@ Bu bölüm, bir Kurum için **I. Aşama, Çerçevele** aşamasıdır.
      - diğer algılayanların hayatta kalmak için temel gereksinimlere, eğitime, güvenliğe, geçim kaynaklarına, haklara veya ehliyete erişimi hakkında neye karar verdiği; ve
      - fonlar, kayıtlar, üyelikler, ehliyet kayıtlarının muhafazası veya forum, sertifikalandırıcı ya da kayıt bürosu işlevi gibi elinde ne tuttuğu.
    - **Maddi olup olmadığı:**
-     - [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) kapsamındaki herhangi bir alanda kendi faaliyetinin maddi olup olmadığı; buna başkalarının uyması gereken veya kesinleşmiş sayarak dayanabileceği [Maddi Bağlayıcı Eylemler](../../core_05.035_band_accountability.md#materially-binding-act) gerçekleştirmek de dahildir;
+     - [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) kapsamındaki herhangi bir alanda kendi faaliyetinin maddi olup olmadığı; buna başkalarının uyması gereken veya kesinleşmiş sayarak dayanabileceği [Maddi Bağlayıcı Eylemler](../../core_05.035_band_accountability.md#materially-binding-act) gerçekleştirmek de dahildir;
      - tek bir alanda maddi olan Kurum, **CS-9.305 (*Sistem sınıflandırma mekanizması*) ve CS-9.310** (*Sistem etki sınıflandırmaları*) uyarınca en az L Sınıfındadır; ve
      - başkalarının almakta veya reddetmekte özgür olduğu ve hiç kimsenin ihtiyaç duyduğu şeylere erişimini kontrol etmeyen yardım, mal, emek veya hizmet sunmak kimseyi bağlamaz. Bu bir davranıştır, Maddi Bağlayıcı Eylem değildir ve yalnızca diğer etkenler üzerinden hesaba katılır.
    - **Ona ne ölçüde bağımlı olunduğu:**
      - kaç algılayanın ona bağımlı olduğu ve ne ölçüde ikame edilebilir olduğu;
      - Maddi Kontrol Sınırı anlamında yetkisinin ne ölçüde yoğunlaştığı; ve
      - kararlarının ne ölçüde geri döndürülebilir olduğu.
-3. **Ortak kontrol:** [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) kapsamındaki birleştirme kuralı uyarınca tek bir operasyon olan İşletici Taraflar ([Maddi Kontrol Sınırı](../../core_05.035_band_accountability.md#material-control-line) içinde ortak fiilî kontrol; tek başına finansman sayılmaz), uygulamada tek Kurum gibi hareket ettikleri yerlerde birlikte sınıflandırılır. Hiçbir bölüm L Sınıfına erişmesin diye İşletici Tarafı, portföyünü veya yetkisini bölmek, [Üçüncü Bölüm §2.1 Yaygın Kaçınma Örüntüleri](core_03_definition_integrity.md#21-common-evasion-patterns) uyarınca kapsam ve sınırdan kaçınmadır.
+3. **Ortak kontrol:** [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) kapsamındaki birleştirme kuralı uyarınca tek bir operasyon olan İşletici Taraflar ([Maddi Kontrol Sınırı](../../core_05.035_band_accountability.md#material-control-line) içinde ortak fiilî kontrol; tek başına finansman sayılmaz), uygulamada tek Kurum gibi hareket ettikleri yerlerde birlikte sınıflandırılır. Hiçbir bölüm L Sınıfına erişmesin diye İşletici Tarafı, portföyünü veya yetkisini bölmek, [Üçüncü Bölüm §2.1 Yaygın Kaçınma Örüntüleri](core_03_definition_integrity.md#21-common-evasion-patterns) uyarınca kapsam ve sınırdan kaçınmadır.
 4. **Yeniden sınıflandırma:** Sınıf, [§9.2 Yeniden açma tetikleyicileri](#92-reopening-triggers) kapsamındaki tetikleyiciler üzerine yeniden değerlendirilir. Sınıflandırma, gerekçeleriyle birlikte Kurumsal Sertifikasyon Kaydında belirtilir.
 
 <a id="22-scaling-by-class"></a>
@@ -223,7 +223,7 @@ Bu bölüm, bir Kurum için **I. Aşama, Çerçevele** aşamasıdır.
 Kurum sınıfı, [Dokuzuncu Bölüm Kısım A §2.2 Sistem sınıfı her değerlendirmeyi nasıl ölçeklendirir](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation) hükmündeki gibi kanıtın derinliğini, incelemenin bağımsızlığını, varsayılan sertifikasyon aralığını ve kayıttaki açıklamaları ölçeklendirir. Sertifikasyon aralıkları [On Dördüncü Bölüm §6 Zamanında çözüm, esaslılık kademeleri ve gecikmeyi önleme disiplini](../../core_15.000_forum.md#review-cadence) (*İnceleme sıklığı*) kapsamındadır; benimseme belgesi daha kısa aralıklar belirleyebilir ve sorunsuz geçici yeniden sertifikasyonların sayısını belirler.
 
 - **A, B ve C Sınıfları:** [§3 Tüm Kurum Sertifikasyonu Değerlendirmesi](#3-whole-institution-certification-evaluation) kapsamındaki sekiz maddenin tümü; sınıfa orantılı kanıt ve bağımsızlıkla değerlendirilir.
-- **L Sınıfı:** aynı sekiz madde, [Sınıfa Göre Ölçeklendirilmiş Yönetişim](core_05_band_oversight.md#classification-scaled-governance) izin verdiğinde sadeleştirilerek, daha basit kayıtlarla ve daha uzun varsayılan sertifikasyon aralığıyla ele alınır. L Sınıfı incelemenin özü, Kurumsal Tüzüğün uygulamayla karşılaştırılması, Rol Haritası, oluşum denetimi beyanı ve atıf yapılan Sistem sertifikasyonlarının güncelliğidir. Hiçbir madde atlanamaz; bulguya konu olmayan madde tek satırla belirtilir.
+- **L Sınıfı:** aynı sekiz madde, [Sınıfa Göre Ölçeklendirilmiş Yönetişim](definitions/materiality_and_scrutiny.md#classification-scaled-governance) izin verdiğinde sadeleştirilerek, daha basit kayıtlarla ve daha uzun varsayılan sertifikasyon aralığıyla ele alınır. L Sınıfı incelemenin özü, Kurumsal Tüzüğün uygulamayla karşılaştırılması, Rol Haritası, oluşum denetimi beyanı ve atıf yapılan Sistem sertifikasyonlarının güncelliğidir. Hiçbir madde atlanamaz; bulguya konu olmayan madde tek satırla belirtilir.
 - **P Sınıfı:** [§1.1 Kim sertifikalandırılır](#11-who-is-certified) hükmünde belirtildiği üzere gönüllüdür.
 
 **Ortak mesleki uygulamadaki ev sahibi.** Bir Kurum ev sahibi olduğunda ([**CI-15.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*Meslek uygulama lisansı, uygulama izni ve ortak mesleki uygulama*)), sertifikasyonunda üyelerin eylemleri ev sahibinin taşıdığı koltuklara göre örneklenir ve üyelerin benimseme bildirimleri ev sahibinin yaptıklarıyla karşılaştırılır. Bir üyenin eylemine ilişkin bulgu o üyeye aittir; ev sahibine ancak ev sahibinin taşıdığı bir koltuk başarısız olduğunda ulaşır.
@@ -288,7 +288,7 @@ Her sertifikasyon turu, [Dokuzuncu Bölüm Kısım A §3 Tüm Sistem Sertifikasy
      - görev sahibini gerçekte kimin yönlendirdiği;
      - görev sahibine ne için ücret ve terfi verildiği;
      - görev sahibinin bu işlevde doğrulanabilir biçimde ne yaptığı; ve
-     - [korunan bir bildirimde](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) bulunan veya hukuka aykırı ya da anayasaya aykırı bir talimatı reddeden ([Birinci Bölüm §17.5 Direnme Görevi](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) herhangi bir kişinin (görev sahibi dâhil) bu nedenle cezalandırılıp cezalandırılmadığı.
+     - [korunan bir bildirimde](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) bulunan veya hukuka aykırı ya da anayasaya aykırı bir talimatı reddeden ([Birinci Bölüm §17.5 Direnme Görevi](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) herhangi bir kişinin (görev sahibi dâhil) bu nedenle cezalandırılıp cezalandırılmadığı.
    - Kapsanan bir makamı olmayan personel tek tek denetlenmez. Bunlar [Yedinci Bölüm §5.6 Personel Güvenceleri Denetimi](core_07_charters.md#56-staff-safeguards-check) ile kapsanır; forumlar bunu da aynı biçimde gözlemlenen işleyişle karşılaştırır. Şunları sorgular:
      - Kurumun atama, ücret, terfi ve görevden alma kurallarının belirtilen amaca aykırı çalışmayı ödüllendirip ödüllendirmediğini;
      - korunan bir bildirim yolunun bulunup bulunmadığını ve bu yolu kullanan ya da hukuka aykırı veya anayasaya aykırı bir talimatı reddeden herhangi bir personelin cezalandırılıp cezalandırılmadığını; ve
@@ -722,7 +722,7 @@ Bir İşletici Tarafın [Madde XI-E](core_06_rights_part_b.md#article-xi-e-insti
   - [CS-6.310 Kısım B §9.3 Tür O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data).
 - Alt kaynaklar: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing).
 - Şunlarla birlikte okuyun:
-  - [Kurumsal Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Kurumsal Sertifikasyon Kaydı](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Tüzük Rol Haritası](../../core_05.040_band_continuity.md#charter-role-map).
 
 </details>
@@ -786,9 +786,9 @@ Kurumsal Sertifikasyon Kaydı yerine sunulan yalnızca bir Sistem Sertifikasyon 
   - [Birinci Bölüm §19.6 Mülkiyet veya Yapı Değiştiğinde Sorumluluğu Sürdürme](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6).
 - Alt kaynaklar: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [On Dördüncü Bölüm](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000).
 - Şunlarla birlikte okuyun:
-  - [Yeniden Sertifikasyon](../../core_05.040_band_continuity.md#recertification);
-  - [Geçici Sertifikasyon](../../core_05.040_band_continuity.md#provisional-certification);
-  - [Tam Sertifikasyon](../../core_05.040_band_continuity.md#full-certification);
+  - [Yeniden Sertifikasyon](../../definitions/system_certification.md#recertification);
+  - [Geçici Sertifikasyon](../../definitions/system_certification.md#provisional-certification);
+  - [Tam Sertifikasyon](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*kendi kendini soruşturmama*).
 
 </details>
@@ -837,7 +837,7 @@ Kurumsal Sertifikasyon Kaydı, [On Dördüncü Bölüm §6 Zamanında çözüm, 
 - **Portföy değişikliği:**
   - Kuruma eklenen, kullanımdan kaldırılan, birleştirilen, bölünen veya Kuruma aktarılan ya da Kurumdan çıkarılan bir Sistem; veya
   - Sistem üzerindeki kontrol sahibinin değişmesi;
-- **Yeni maddi yetki:** Kurumun, [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) uyarınca maddi olan ve Kurumsal Tüzüğünün ve mevcut kaydının kapsamadığı, başkaları üzerinde bir yetki edinmesi ([§9.2.1 Yeni maddi yetki sayılanlar](#921-what-counts-as-new-material-authority) içinde tanımlanır; gerektirdiği yeniden sertifikasyon [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) bölümündedir);
+- **Yeni maddi yetki:** Kurumun, [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) uyarınca maddi olan ve Kurumsal Tüzüğünün ve mevcut kaydının kapsamadığı, başkaları üzerinde bir yetki edinmesi ([§9.2.1 Yeni maddi yetki sayılanlar](#921-what-counts-as-new-material-authority) içinde tanımlanır; gerektirdiği yeniden sertifikasyon [§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority) bölümündedir);
 - **Mülkiyet, kontrol veya yapı değişikliği,** yetkinin değerlendirilmiş hiyerarşinin dışına çıkmasına yol açan değişiklikler dâhil ([Birinci Bölüm §19.6 Mülkiyet veya Yapı Değiştiğinde Sorumluluğu Sürdürme](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **Ödül veya teşvik değişikliği:** Kurumun ücret, terfi, hedef veya ödül yapısında esaslı değişiklik;
 - **Rol Haritası veya kayıtların saklanması kusuru:**
@@ -847,7 +847,7 @@ Kurumsal Sertifikasyon Kaydı, [On Dördüncü Bölüm §6 Zamanında çözüm, 
 - **Görev sahibi olayları:**
   - kapsanan bir makamın sahibinin değişmesi;
   - makamı kontrol eden kişinin değişmesi;
-  - görev sahibi üzerindeki doğrulanmış bir ehliyet kilidi veya [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold); veya
+  - görev sahibi üzerindeki doğrulanmış bir ehliyet kilidi veya [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold); veya
   - oluşum denetimi beyanının yanlış ya da eksik olduğuna dair bulgu;
 - [Dokuzuncu Bölüm Kısım B §7.3 Telafiye Hazırlık: Düzeltme İsteği ve Kapasitesi](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct) uyarınca **hazırlık olayları:**
   - kaçırılmış kanıt adımı veya sertifikasyon koşulu son tarihi; veya
@@ -861,7 +861,7 @@ Esaslı bir tetikleyici zamanında inceleme gerektirir; bir sonraki planlı turu
 
 Aşağıdaki iki koşul birlikte karşılandığında yetki **yeni maddi yetkidir**:
 
-- **Maddi:** Başkaları için bir şeye karar verme, yön verme, tahsis etme, kısıtlama veya kontrol etme yetkisidir ve [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) uyarınca onlar bakımından maddidir.
+- **Maddi:** Başkaları için bir şeye karar verme, yön verme, tahsis etme, kısıtlama veya kontrol etme yetkisidir ve [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) uyarınca onlar bakımından maddidir.
 - **Kapsanmamış:** Kurumun Kurumsal Tüzüğü veya güncel Kurumsal Sertifikasyon Kaydı bu yetkiyi kapsamaz.
 
 Bunlara şunlar dahildir:
@@ -869,8 +869,8 @@ Bunlara şunlar dahildir:
 - başkaları üzerinde yeni bir işlev veya yeni türde karar;
 - Kurumun yönettiği veya etkilediği yeni bir algılayan grubu;
 - Kurumun kontrol ettiği yeni bir alan, kaynak veya ortak sistem;
-- ancak İşletici Tarafların ortak kontrol altında veya aynı ortak sistemdeki başkalarıyla birlikte sayılmasıyla maddi olan bir erişim alanı ([Esaslılık Bütünlüğü Kısıtı](core_05_band_oversight.md#materiality-integrity-constraint); [Sistemik Esaslılık](../../core_05.040_band_continuity.md#systemic-materiality)); ve
-- yukarıdakilerden herhangi birinin, fiilî kapsamı, nüfusu ve süresi üzerinden [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) uyarınca değerlendirildiğinde kendi başına maddi olan pilotu veya denemesi. Böyle bir pilot yetkiyi kullandığından, tam yetkide olduğu gibi yeniden sertifikasyonu bekler; [Dokuzuncu Bölüm Kısım A §2.3 Pilot sertifikasyonu](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) Sistem pilotunu yürürlüğe girme olarak ele alır. Yeniden sertifikasyon, pilotun fiilî kapsamına, nüfusuna ve süresine göre ölçeklendirilir. Bu koşullara göre maddi olmayan pilot yeni maddi yetki sayılmaz.
+- ancak İşletici Tarafların ortak kontrol altında veya aynı ortak sistemdeki başkalarıyla birlikte sayılmasıyla maddi olan bir erişim alanı ([Esaslılık Bütünlüğü Kısıtı](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [Sistemik Esaslılık](../../core_05.040_band_continuity.md#systemic-materiality)); ve
+- yukarıdakilerden herhangi birinin, fiilî kapsamı, nüfusu ve süresi üzerinden [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) uyarınca değerlendirildiğinde kendi başına maddi olan pilotu veya denemesi. Böyle bir pilot yetkiyi kullandığından, tam yetkide olduğu gibi yeniden sertifikasyonu bekler; [Dokuzuncu Bölüm Kısım A §2.3 Pilot sertifikasyonu](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) Sistem pilotunu yürürlüğe girme olarak ele alır. Yeniden sertifikasyon, pilotun fiilî kapsamına, nüfusuna ve süresine göre ölçeklendirilir. Bu koşullara göre maddi olmayan pilot yeni maddi yetki sayılmaz.
 
 Bunlara şunlar dahil değildir:
 
@@ -892,7 +892,7 @@ Yeni maddi yetki almaya karar veren Kurum yeniden sertifikalandırılmalı ve bu
   - **İzin verir, reddetmez:** Otomatik tarama yeni yetkiye doğrudan veya güncel kaydın zaten desteklediği sertifikasyon koşullarıyla izin verebilir. Tek başına bir engel ([§9.2.3 Yeni maddi yetkiye izin verilmesinin önündeki engeller](#923-blockers-to-clearing-new-material-authority) içinde sayılanlardan biri) belirtemez veya izin vermeyi reddedemez. Tarama olası bir engeli işaretleyebilir, ancak bunu yalnızca baş forumdaki bir algılayan incelemeci, işaretleneni inceledikten sonra belirtebilir.
   - **A, B ve C Sınıfları:** Baş forumdaki bir algılayan incelemeci, her izni resmî yanıt sayılmadan önce onaylar. Bu, bu sınıflardan birindeki Kuruma ve yeni yetkinin sınıfını bu sınıflardan birine yükselteceği Kuruma uygulanır. Başvuru alım hedefi onay için de geçerlidir. İncelemeci baş forumda yer alır; bu forum zaten doğrulama veya yetkilendirme koltuğunu üstlenir ve Kurumdan bağımsız olmalıdır ([§6.1 Kurumsal sertifikasyonda dört koltuk](#61-four-seats-in-an-institutional-certification)).
   - **L ve P Sınıfları:** Otomatik izin, onay alınmadan resmî yanıt sayılır. P Sınıfı Kurum bildirim verdiğinde en az L Sınıfına yeniden sınıflandırıldığından ([§1.1 Kim sertifikalandırılır](#11-who-is-certified)), ona L Sınıfı kuralı uygulanır.
-  - **Olağanüstü durumlar:** Tarama olası bir engel işaretlerse, yetkinin kapsamda veya maddi olup olmadığını belirleyemezse ya da Kurum veya etkilenen bir algılayan inceleme isterse, her sınıfta konuyu bir algılayan incelemeci üstlenir. İnceleme talebi [eşleşen başvuru alım hedefi](../../core_05.040_band_continuity.md#tier-window) içinde, talep tarihinden başlayarak yanıtlanır. Kademe süresini uzatmaz.
+  - **Olağanüstü durumlar:** Tarama olası bir engel işaretlerse, yetkinin kapsamda veya maddi olup olmadığını belirleyemezse ya da Kurum veya etkilenen bir algılayan inceleme isterse, her sınıfta konuyu bir algılayan incelemeci üstlenir. İnceleme talebi [eşleşen başvuru alım hedefi](../../definitions/timing_and_urgency.md#tier-window) içinde, talep tarihinden başlayarak yanıtlanır. Kademe süresini uzatmaz.
   - **Aynı kayıt ve süreler:** Kayıt, yapılan denetimleri gösterir; bu nedenle otomatik izne diğer her karara olduğu gibi itiraz edilebilir. Otomasyon başvuru alım hedefini veya kademe süresini uzatmaz; çalışmayan veya yanıt vermeyen tarama, aşağıdaki madde uyarınca yanıtın kaçırılmasıdır. Forum, kullandığı herhangi bir Sistem için olduğu gibi taramanın sorumluluğunu da üstlenir ([§6.3 Kurumlar olarak forumlar, sertifikalandıranlar ve kayıt büroları](#63-forums-certifiers-and-record-offices-as-institutions)).
 - **Bekleme:** Kurum, yeniden sertifikasyon izin verene kadar yeni yetkiyi kullanmaz.
   - **Her sınıf bekler:** Hiçbir sınıf bu yükümlülükten muaf değildir; acil durum veya ivedilik de beklemeyi kaldırmaz.
@@ -940,7 +940,7 @@ flowchart TD
 
 Baş forum, yeni maddi yetkiye yalnızca aşağıdaki engellerden biri nedeniyle izin vermeyi reddedebilir. 2. engel çoğunlukla Tüzük Rol Haritası ve yetki zincirinden okunabilen yalın bir olgudur; otomatik tarama bunu yapabilir ([§9.2.2 Yeni maddi yetki için yeniden sertifikasyon](#922-recertification-for-new-material-authority)). 1., 3., 4. ve 5. engeller yargı gerektirir; bu nedenle tarama bunları işaretleyebilir, ancak yalnızca algılayan bir incelemeci belirtebilir. Her biri yeni yetki veya Kurumun bu yetkiyi üstlenmeye hazırlığı hakkındaki kanıtlarla gösterilmeli; forum engeli kayda, neyin onu ortadan kaldıracağıyla birlikte geçirmelidir:
 
-1. **Uyumsuz yetki:** Yeni yetki [Anayasal Kısıtı](core_05_band_integrative.md#constitutional-constraint) veya Hak Tabanı korumasını ihlal eder ya da [§3 Tüm Kurum Sertifikasyonu Değerlendirmesi](#3-whole-institution-certification-evaluation) ile [§5 Hak Tabanı ve Alan Değerlendirmeleri](#5-rights-floor-and-domain-evaluations) kapsamındaki değerlendirmeler bu yetkide sertifikasyon kusuru bulur ve hiçbir sertifikasyon koşulu sorunu gideremez.
+1. **Uyumsuz yetki:** Yeni yetki [Anayasal Kısıtı](definitions/corpus_and_authority.md#constitutional-constraint) veya Hak Tabanı korumasını ihlal eder ya da [§3 Tüm Kurum Sertifikasyonu Değerlendirmesi](#3-whole-institution-certification-evaluation) ile [§5 Hak Tabanı ve Alan Değerlendirmeleri](#5-rights-floor-and-domain-evaluations) kapsamındaki değerlendirmeler bu yetkide sertifikasyon kusuru bulur ve hiçbir sertifikasyon koşulu sorunu gideremez.
 2. **Yetki için hesap verebilirlik yok:** Yeni yetki için sorumlu bir makamın adı belirlenemez veya [§3 Tüm Kurum Sertifikasyonu Değerlendirmesi](#3-whole-institution-certification-evaluation) (3. ve 5. maddeler) uyarınca bağımsız bir yol bu makama ulaşamaz.
 3. **Giderilmeyen uyumsuzluk ve düzeltme hazırlığı yok:** Kurumun yeni yetkiyle ilgili mevcut bir uyumsuzluğu çözülmemiştir ve [§7.3 Bir Kurum için telafiye hazırlık](#73-remediation-readiness-for-an-institution) kapsamındaki hazırlık denetimi, Kurumun bunu kademe süreleri içinde düzeltmeye isteksiz veya muktedir olmadığını gösterir.
 4. **Gizleme:** Bildirim veya Kurumun sunduğu gösterim yanlış, uydurulmuş ya da esaslı biçimde gizlenmiştir.
@@ -953,7 +953,7 @@ Bunlar engel değildir:
 - forum açısından yeniden sertifikasyonun maliyeti veya iş yükü; veya
 - yayımlanmış yol üzerinden dile getirilen bir bulguyla iyi niyetli uyuşmazlık ([Dokuzuncu Bölüm Kısım B §7.3.1 İstek](core_09.005_system_alignment_certification_record_process.md#731-willingness)).
 
-**Bekletme ve kilitler yine uygulanır.** **Madde XI-E** (*Kurumsal Oluşum ve İş Kurma*) kapsamındaki üç dar kapı koşulu kendi hükümlerine göre uygulanır. Adı belirlenmiş bir algılayana yönelik [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold) veya ehliyet kilidi, o algılayanın belirlenmiş yolu kapsamında yeni yetkiyi almasını veya kullanmasını engeller. Kurumu değil algılayanı engeller ve Kurum bakımından bir engel değildir; dolayısıyla başka bir görev sahibine yetki için izin verilebilir.
+**Bekletme ve kilitler yine uygulanır.** **Madde XI-E** (*Kurumsal Oluşum ve İş Kurma*) kapsamındaki üç dar kapı koşulu kendi hükümlerine göre uygulanır. Adı belirlenmiş bir algılayana yönelik [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold) veya ehliyet kilidi, o algılayanın belirlenmiş yolu kapsamında yeni yetkiyi almasını veya kullanmasını engeller. Kurumu değil algılayanı engeller ve Kurum bakımından bir engel değildir; dolayısıyla başka bir görev sahibine yetki için izin verilebilir.
 
 İzin vermemeye karar vermeden önce foruma, engel ve kanıt Kuruma bildirilir; Kuruma kademe süresi içinde yanıt verme fırsatı tanınır. Kararın gerekçeleri kayıtta belirtilir ([Dokuzuncu Bölüm Kısım C §8.1 Asgari kayıt içeriği](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)).
 
@@ -1089,11 +1089,11 @@ Bir Kurumda **yönetişim ihlali** bulunduğunda portföyündeki her Sistemin in
   - [Dokuzuncu Bölüm Kısım C §10 Bir Sertifikasyona İtiraz](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification); buna [§10.1 Yolun açıldığı zaman](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) ve [§10.2 İtiraz edilebilirlik yolları](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths) dahildir;
   - [Dokuzuncu Bölüm Kısım B §6.3 İtiraz edilebilirlik zinciri](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*itiraz yollarının izlediği sıra*);
   - [Madde XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*Zamanında Çözüm ve Gecikmeyi Önleme Tabanı*);
-  - [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality).
+  - [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - Alt kaynaklar: [§11](#11-relationship-to-standing).
 - Şunlarla birlikte okuyun:
-  - [Kurumsal Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability).
+  - [Kurumsal Sertifikasyon Kaydı](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability).
 
 </details>
 
@@ -1117,7 +1117,7 @@ Kısaca, Dokuzuncu Bölüm Kısım C §10 Bir Sertifikasyona İtiraz bölümünd
 
 [Dokuzuncu Bölüm Kısım C §10.1 Yolun açıldığı zaman](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) uygulanır; sistem yerine Kurum okunur. Yolun ne zaman açıldığı ve ne kadar açık kaldığı şöyledir:
 
-- **Paydaşları zaten olan Kurum:** yolu zaten açıktır veya kayıt açıldığında açılır. Kural, [Madde XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Aşamalı Benimseme ve Hak Tabanı Sürekliliği*) kapsamındaki Benimseme Geçiş süresinde olan Kuruma ve [sonraki bir sertifikasyon turunda](../../core_05.040_band_continuity.md#certification-pass) olana da ulaşır.
+- **Paydaşları zaten olan Kurum:** yolu zaten açıktır veya kayıt açıldığında açılır. Kural, [Madde XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Aşamalı Benimseme ve Hak Tabanı Sürekliliği*) kapsamındaki Benimseme Geçiş süresinde olan Kuruma ve [sonraki bir sertifikasyon turunda](../../definitions/system_certification.md#certification-pass) olana da ulaşır.
 - **Henüz paydaşı olmayan Kurum:** yayımlanmış kayıt itiraz yolu, sonucu ne olursa olsun ilk sertifikasyon sonucu yayımlandığında açılır. Bu, baştan itibaren itirazda bulunulmasına ve güvenmenin duraklatılmasına olanak verir. O zamana kadar kayıt yolu belirtmeye devam eder ([§6.2 Forum rolleri ve sırası](#62-forum-roles-and-sequence)); [§10.2 İtiraz edilebilirlik yolları](#102-contestability-paths) kapsamındaki diğer yollar inceleme boyunca kullanılabilir.
 
 Bu iki madde, Dokuzuncu Bölüm Kısım C §10.1 Yolun açıldığı zaman içindeki Sistemlerin yürürlüğe girmesine bağlı maddelerin yerini alır. Geri kalan hususlar Dokuzuncu Bölüm Kısım C §10.1 Yolun açıldığı zaman bölümünde belirtildiği gibidir. Paydaşlar, Kurumun esaslı biçimde etkilediği veya maddi biçimde Kuruma dayanan algılayanlardır; Kurumun kimleri paydaş saydığına göre değil, değerlendirmede belirlenir. Kurumun paydaşları olduğu sürece yol açık kalır; sertifikasyondan sonra paydaş edinen bir Kurum için [§9 Yeniden Sertifikasyon ve Yeniden Açma](#9-recertification-and-reopening) uyarınca inceleme yeniden açılır. Paydaşları olduğu hâlde kayda itiraz etmek için açık yolu bulunmayan bir Kurumun uyumlu olduğu iddiası dayanaksızdır.
@@ -1140,7 +1140,7 @@ Gecikme hakları, kanıtı, bağımsızlığı veya fiilî telafiyi esaslı biç
 Kuruma özgü iki husus vardır:
 
 - Sistemin kendi sertifikasyonuna itiraz, o Sistemin kaydına yöneltilir. Kurumun sertifikasyon turunda dinlenmez.
-- Kurum sınıfına itiraz, [Alana Özgü Esaslılık](core_05_band_oversight.md#domain-specific-materiality) kapsamındaki İtiraz yolundan yapılır. İlişkili hususlara ilişkin itirazlar tek bir konu olarak birlikte dinlenir.
+- Kurum sınıfına itiraz, [Alana Özgü Esaslılık](definitions/materiality_and_scrutiny.md#domain-specific-materiality) kapsamındaki İtiraz yolundan yapılır. İlişkili hususlara ilişkin itirazlar tek bir konu olarak birlikte dinlenir.
 
 <a id="11-relationship-to-standing"></a>
 ### 11. Ehliyetle İlişki
@@ -1170,7 +1170,7 @@ Bu bölüm, bir Kurum için **VI. Aşama, İşlet** aşamasıdır. Ehliyet bağl
 
 #### 11.1 Ehliyete neler aktarılabilir
 
-Ehliyete olgu aktarabilen tek kayıt [Kurumsal Sertifikasyon Kaydıdır](../../core_05.040_band_continuity.md#institutional-certification-record); bu olguların hangi tarafa yazılacağını [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims) belirler. On Birinci Bölümün doğrulanmış girdi kapısından ([On Birinci Bölüm §3 Doğrulama ve kayıt gereklilikleri](core_11_standing_assessment.md#25-verified-input-gate)) geçene kadar hiçbir şey sayılmaz; bu kapı aşağıdaki [§11.3 Doğrulanmış girdi kapısı](#113-verified-input-gate) bölümünde açıklanır:
+Ehliyete olgu aktarabilen tek kayıt [Kurumsal Sertifikasyon Kaydıdır](../../definitions/institutional_certification.md#institutional-certification-record); bu olguların hangi tarafa yazılacağını [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims) belirler. On Birinci Bölümün doğrulanmış girdi kapısından ([On Birinci Bölüm §3 Doğrulama ve kayıt gereklilikleri](core_11_standing_assessment.md#25-verified-input-gate)) geçene kadar hiçbir şey sayılmaz; bu kapı aşağıdaki [§11.3 Doğrulanmış girdi kapısı](#113-verified-input-gate) bölümünde açıklanır:
 
 - Kurumun kendi davranışının Hak Tabanıyla gerçekten uyumlu olduğunu gösteren Kurumsal Sertifikasyon Kaydı, **Gelişim** tarafında bir **katkı ehliyeti kaydı** için doğrulanmış girdi sağlayabilir ([§11.4 Katkı ehliyeti kaydı](#114-contribution-standing-record)).
 - Kurumun yanlış sınıflandırıldığını, kusurları gizlediğini veya Hak Tabanını boşa çıkaran biçimlerde faaliyet gösterdiğini belgeleyen Kurumsal Sertifikasyon Kaydı, **Hesap Verebilirlik** tarafında bir **ihlal ehliyeti kaydı** için doğrulanmış girdi sağlayabilir ([§11.5 İhlal ehliyeti kaydı](#115-violation-standing-record)).

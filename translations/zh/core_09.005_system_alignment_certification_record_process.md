@@ -9,7 +9,7 @@
 
 > 本文件是**Sentient 宪法的一部分**，只有与其他编号的 `core_*` 文件作为同一文本共同阅读时才具有**约束力**。本文件包含**第九章 B 部分**——**论坛程序**（组成角色、监督顺序和可争议链条）以及带有上线门槛的认证**结果**（**§6–§7**，承接 A 部分 §§1–5）。**A 部分**——目的、框架（系统类别）和评估要求——见 [`core_09.000_system_alignment_certification_evaluation.md`](core_09.000_system_alignment_certification_evaluation.md)。**C 部分**——认证**记录**及其完整性、包含重新认证和重新开启程序的**质疑路径**，以及**资格状态桥接**（**§8–§10**）——见 [`core_09.010_system_alignment_certification_record_recertification.md`](core_09.010_system_alignment_certification_record_recertification.md)。
 >
-> - **宪法责任主体（与 A、C 部分共同承担）：**论坛监督下的系统对齐认证及相关记录。在四元结构的**监督**一环中，SAC 是众多审计程序之一，规模特别大且风险很高；审计底线仍由 **Article XVI**（*审计、透明度与独立核实*）和第五章[可审计性](core_05_band_oversight.md#auditability)规定。
+> - **宪法责任主体（与 A、C 部分共同承担）：**论坛监督下的系统对齐认证及相关记录。在四元结构的**监督**一环中，SAC 是众多审计程序之一，规模特别大且风险很高；审计底线仍由 **Article XVI**（*审计、透明度与独立核实*）和第五章[可审计性](definitions/transparency_and_audit.md#auditability)规定。
 > - **评估输入：**[A 部分 §2](core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)至[§5](core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)提供论坛审查的评估输出，并作为结果依据。
 > - **不得转移归属规则：**B 部分不重述 A 部分的评估机制、第五章规范性定义、第十章资格状态测量或第十一章资格状态效应。资格状态桥接边界见[C 部分 §10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)。B 部分也不将审计归属从 **Article XVI**（*审计、透明度与独立核实*）/ **Def.O1** / **CJS-5.110 §3 与 CJS-5.115 §3**（*审计程序归属*）–**CJS-5.110 §5** 转移出去。
 >
@@ -146,7 +146,7 @@ flowchart TB
   - [第十三章§4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication)（13.000 §4）（*论坛类别、Integrity主导的对齐认证、组件转介和验证*）；
   - [第十三章§3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture)（13.000 §3）（*Integrity主导的对齐协调和禁止自我裁判*）；及时性衡量类别（*及时解决与反拖延纪律*）；
   - [宪法四元组](core_00_preamble.md#constitutional-tetrad)——**参与**、**监督**、**问责**和**及时性**；
-  - [可争议性](../../core_05.035_band_accountability.md#contestability)。
+  - [可争议性](../../definitions/accountability_and_redress.md#contestability)。
 - 下游：
   - [§7](#7-certification-outcomes)（*结果与上线门槛*）；
   - [C部分§8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)（*记录内容与完整性*）；
@@ -198,7 +198,7 @@ flowchart TB
 - 监督顺序使各论坛类别中的**监督**和**问责**得以落实；并且
 - 可争议性链条落实**参与**和**及时性**，使受影响的sentient能在对控制生存必需品、教育或安全的系统的依赖变得不可逆之前质疑认证。
 
-论坛程序的详细规则归属**论坛与管辖权**所有者层（[第十三章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)）。根据[序言——宪法所有者登记表](core_00_preamble.md#4-principles-definitions-and-rights)和[权限层级与内部层级](core_05_band_integrative.md#owner-non-relocation)，操作细节由**[CS-9.315](../../corpus_systems/cs_09.315_system_alignment_certification_run_sheet.md#cs-9315-system-alignment-certification-run-sheet)**（*系统对齐认证运行手册*）及其引用的系统规则承接。
+论坛程序的详细规则归属**论坛与管辖权**所有者层（[第十三章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)）。根据[序言——宪法所有者登记表](core_00_preamble.md#4-principles-definitions-and-rights)和[权限层级与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)，操作细节由**[CS-9.315](../../corpus_systems/cs_09.315_system_alignment_certification_run_sheet.md#cs-9315-system-alignment-certification-run-sheet)**（*系统对齐认证运行手册*）及其引用的系统规则承接。
 
 <a id="61-forum-supervision-and-component-roles"></a>
 
@@ -384,7 +384,7 @@ flowchart TB
 - **提交给谁：**记录席位持有人或任何获指派论坛。接收提交的论坛须在与系统类别相符的Tier受理目标时限内，将其转交记录席位持有人（[CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)（*阶段目标与外部界限*））。
 - **记录席位持有人的处理：**记录提交日期、来源及其所涉论坛；告知提交者已收到；转交相关论坛；并在之后录入该论坛对此提交的处理情况。
 - **不得把关：**记录席位持有人不得判断提交是否相关或有多大分量，也不得拒绝、删除或拖延提交。
-- **匿名和保密提交：**提交者可以请求匿名或保密。在主导论坛作出决定之前，提交者身份以及提交中任何可能揭示其身份的内容，均须对所有人保密，包括运营方。如果主导论坛认定有必要保密，其保护方式应与[受保护报告（举报）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)保护报告者的方式一致；身份继续保密，提交仍予登记并转交。如果论坛认定无需保密，则必须在披露任何内容前通知提交者，提交者可撤回提交。对提交者进行报复或干扰提交行为，属于[对受保护报告的报复与访问干扰](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)。
+- **匿名和保密提交：**提交者可以请求匿名或保密。在主导论坛作出决定之前，提交者身份以及提交中任何可能揭示其身份的内容，均须对所有人保密，包括运营方。如果主导论坛认定有必要保密，其保护方式应与[受保护报告（举报）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)保护报告者的方式一致；身份继续保密，提交仍予登记并转交。如果论坛认定无需保密，则必须在披露任何内容前通知提交者，提交者可撤回提交。对提交者进行报复或干扰提交行为，属于[对受保护报告的报复与访问干扰](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)。
 - **谁能查看日志：**任何人。日志随记录一并公布，并适用[C部分§8.2 记录透明度与可审计性](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record)的披露规则；因此，只有基于安全或安保理由且有正当依据的限制，才可阻止查看某条记录。
 
 <a id="63-contestability-chain"></a>
@@ -518,7 +518,7 @@ flowchart TB
 
 *简单来说：上线是一种许可，不是独立的工作阶段。系统获得认证、通知期届满、且上线前必须满足的条件经独立核实后，方可获准上线。条件说明运营前必须完成什么、运营期间必须维持什么，以及在有限范围内之后可以继续哪些纠正工作。*
 
-**认证前不得[上线](../../core_05.040_band_continuity.md#go-live)。** 对sentient产生重大影响或sentient会实质依赖的系统，只有满足以下所有条件才可上线：
+**认证前不得[上线](../../definitions/system_certification.md#go-live)。** 对sentient产生重大影响或sentient会实质依赖的系统，只有满足以下所有条件才可上线：
 
 - **已获认证：**其系统认证记录载有临时或完整认证，无论是否附带条件；
 - **已公布且质疑路径开放：**完整结果已以无障碍方式公布，并已开放[C部分§9.1 质疑认证](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification)所规定的已公布记录质疑路径。上线发生在结果之后。因此，公布结果时就应开放质疑路径，以便在系统上线前有时间提出质疑并暂缓依赖；
@@ -572,7 +572,7 @@ flowchart TB
 
 ##### 7.1.2 试点
 
-上线规则对[试点](../../core_05.040_band_continuity.md#pilot)和全面部署同样适用。试点依据[部分A §2.3 试点认证](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)，在独立记录上按相应规模认证。试点认证仅涵盖记录中所列的范围、人口和期限。全面部署必须另行认证，但可参考试点记录。
+上线规则对[试点](../../definitions/system_certification.md#pilot)和全面部署同样适用。试点依据[部分A §2.3 试点认证](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)，在独立记录上按相应规模认证。试点认证仅涵盖记录中所列的范围、人口和期限。全面部署必须另行认证，但可参考试点记录。
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -638,7 +638,7 @@ flowchart TB
 论坛根据记录作出以下判断：
 
 - **收到通知后的行为：**运营方是否在[第三部分 §9.2 临时与完整认证](core_09.010_system_alignment_certification_record_recertification.md#93-provisional-and-full-certification)规定的期限内停止或控制伤害、采取临时保护措施、保存证据并告知受影响的 sentient；还是反而拖延、淡化或隐瞒。
-- **纠正措施与原因的契合度：**拟议的纠正措施是针对原因认定，还是仅针对症状、指标或表面上的修复行为（[代理偏离](core_05_band_oversight.md#proxy-divergence)）。
+- **纠正措施与原因的契合度：**拟议的纠正措施是针对原因认定，还是仅针对症状、指标或表面上的修复行为（[代理偏离](definitions/materiality_and_scrutiny.md#proxy-divergence)）。
 - **激励：**导致不一致的奖励结构是否正在改变，还是仍在奖励这种行为。如果某项纠正措施会让运营方付出其自身结构所奖励行为的代价，却不改变该结构，这种措施就不可信（[两个根本问题](core_00_preamble.md#two-fundamental-questions)）。
 - **历史记录：**针对该系统或共同控制下其他系统的既往结论是否已得到纠正和核实，还是再次出现。
 - **合作：**运营方是否接受独立核实、按要求提供记录并保持质疑途径畅通；以及报告问题的人是否受到惩罚。
@@ -701,7 +701,7 @@ flowchart TB
 
 ##### 7.4.1 拒绝与撤销是什么
 
-**拒绝**（[认证拒绝](../../core_05.040_band_continuity.md#certification-denial)）是“不予认证”的结果（[§7 认证结果](#7-certification-outcomes)），通过拒绝认证达成。**撤销**（[认证撤销](../../core_05.040_band_continuity.md#certification-revocation)）是撤回的结果，通过收回已经持有的认证达成。这些是[§7 认证结果](#7-certification-outcomes)中已列明结果的直白名称。
+**拒绝**（[认证拒绝](../../definitions/system_certification.md#certification-denial)）是“不予认证”的结果（[§7 认证结果](#7-certification-outcomes)），通过拒绝认证达成。**撤销**（[认证撤销](../../definitions/system_certification.md#certification-revocation)）是撤回的结果，通过收回已经持有的认证达成。这些是[§7 认证结果](#7-certification-outcomes)中已列明结果的直白名称。
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -770,7 +770,7 @@ flowchart TB
 - **机构：**机构所引用认证的撤销，对于[第十一章 §9.5 系统认证的级联效应](core_10.000_institutional_alignment_certification.md#95-cascade-from-system-certifications)而言，是一项已撤回的认证。
 - **转交：**主论坛将事项转交至对所识别的认证问题类型具有管辖权的论坛。本章不决定该论坛应决定的任何事项。
   - - **移送至对具名有感知者有管辖权的论坛：**如果认证结论依据的是某有感知者使用该系统实施违规，主论坛应将事实移送至对该有感知者有管辖权的论坛。
-  - **转交至资格锁定或临时暂缓：**经核实认定存在违规时，事项转交至[第十三章](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)规定的资格锁定。若仅满足[临时暂缓](../../core_05.035_band_accountability.md#interim-hold)的依据，则依照[第十五章§5 针对具名感知者路径的临时暂缓](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转入临时暂缓。
+  - **转交至资格锁定或临时暂缓：**经核实认定存在违规时，事项转交至[第十三章](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)规定的资格锁定。若仅满足[临时暂缓](../../definitions/accountability_and_redress.md#interim-hold)的依据，则依照[第十五章§5 针对具名感知者路径的临时暂缓](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转入临时暂缓。
 - **资格状态：**拒绝或撤销本身不会改变任何人的资格状态。只有[第十一章](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)和[第十三章](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)对此作出决定。其背后的事实可以作为违规资格记录的输入，但只能通过[Part C §11 Relationship to Standing](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)及其经核实的输入门槛：
   - 因隐瞒、欺诈证据、实质性违反条件或超出认证范围运行而撤销，可以提供该项输入。
   - 认定有意愿但无能力，不提供任何输入。

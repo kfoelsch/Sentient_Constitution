@@ -129,7 +129,7 @@ def anchors_of(path: Path) -> set[str]:
 
 
 def corpus_files(root: Path) -> list[Path]:
-    paths = list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md"))
+    paths = list(root.glob("definitions/*.md")) + list(root.glob("subcore_*.md")) + list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md"))
     return sorted(paths)
 
 

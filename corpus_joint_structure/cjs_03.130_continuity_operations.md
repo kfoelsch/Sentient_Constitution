@@ -64,7 +64,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
   - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -73,13 +73,13 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Feasibility](../subcore_03.070_band_accountability.md#feasibility) · [O](../subcore_03.070_band_accountability.md#feasibility) · [M](../subcore_03.070_band_accountability.md#feasibility-a) · [A](../subcore_03.070_band_accountability.md#feasibility-a) · [C](../subcore_03.070_band_accountability.md#feasibility-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Feasibility](../definitions/harm_and_proportionality.md#defa-i3-feasibility) · [O](../definitions/harm_and_proportionality.md#defa-i3-feasibility) · [M](../definitions/harm_and_proportionality.md#feasibility-a) · [A](../definitions/harm_and_proportionality.md#feasibility-a) · [C](../definitions/harm_and_proportionality.md#feasibility-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Governance](../definitions/governance_architecture.md#defa-s43-governance) · [O](../definitions/governance_architecture.md#defa-s43-governance) · [M](../definitions/governance_architecture.md#governance-a) · [A](../definitions/governance_architecture.md#governance-a) · [C](../definitions/governance_architecture.md#governance-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -282,7 +282,7 @@ Substitutability, exit constraints, and mitigation duties
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
   - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -291,13 +291,13 @@ Substitutability, exit constraints, and mitigation duties
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Feasibility](../subcore_03.070_band_accountability.md#feasibility) · [O](../subcore_03.070_band_accountability.md#feasibility) · [M](../subcore_03.070_band_accountability.md#feasibility-a) · [A](../subcore_03.070_band_accountability.md#feasibility-a) · [C](../subcore_03.070_band_accountability.md#feasibility-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Necessity](../subcore_03.070_band_accountability.md#necessity) · [O](../subcore_03.070_band_accountability.md#necessity) · [M](../subcore_03.070_band_accountability.md#necessity-a) · [A](../subcore_03.070_band_accountability.md#necessity-a) · [C](../subcore_03.070_band_accountability.md#necessity-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Proportionality](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](../definitions/harm_and_proportionality.md#proportionality-a) · [A](../definitions/harm_and_proportionality.md#proportionality-a) · [C](../definitions/harm_and_proportionality.md#proportionality-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Feasibility](../definitions/harm_and_proportionality.md#defa-i3-feasibility) · [O](../definitions/harm_and_proportionality.md#defa-i3-feasibility) · [M](../definitions/harm_and_proportionality.md#feasibility-a) · [A](../definitions/harm_and_proportionality.md#feasibility-a) · [C](../definitions/harm_and_proportionality.md#feasibility-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Necessity](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](../definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](../definitions/harm_and_proportionality.md#necessity-a) · [A](../definitions/harm_and_proportionality.md#necessity-a) · [C](../definitions/harm_and_proportionality.md#necessity-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 
@@ -641,7 +641,7 @@ Right-to-exit pathway integrity
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
   - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -650,13 +650,13 @@ Right-to-exit pathway integrity
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proportionality](../subcore_03.070_band_accountability.md#proportionality) · [O](../subcore_03.070_band_accountability.md#proportionality) · [M](../subcore_03.070_band_accountability.md#proportionality-a) · [A](../subcore_03.070_band_accountability.md#proportionality-a) · [C](../subcore_03.070_band_accountability.md#proportionality-c)
-- [Accountability](../subcore_03.040_apex_accountability_leg.md#accountability) · [O](../subcore_03.040_apex_accountability_leg.md#accountability) · [M](../subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](../subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](../subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Stakeholder](../subcore_03.090_band_participation.md#stakeholder) · [O](../subcore_03.090_band_participation.md#stakeholder) · [M](../subcore_03.090_band_participation.md#stakeholder-a) · [A](../subcore_03.090_band_participation.md#stakeholder-a) · [C](../subcore_03.090_band_participation.md#stakeholder-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
+- [Proportionality](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](../definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](../definitions/harm_and_proportionality.md#proportionality-a) · [A](../definitions/harm_and_proportionality.md#proportionality-a) · [C](../definitions/harm_and_proportionality.md#proportionality-c)
+- [Accountability](../definitions/apex_accountability_leg.md#accountability) · [O](../definitions/apex_accountability_leg.md#accountability) · [M](../definitions/apex_accountability_leg.md#accountability-m) · [A](../definitions/apex_accountability_leg.md#accountability-a) · [C](../definitions/apex_accountability_leg.md#accountability-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Stakeholder](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](../definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../definitions/collective_choice_and_association.md#stakeholder-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -870,7 +870,7 @@ Transparency disclosures and stakeholder legibility
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
   - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -879,13 +879,13 @@ Transparency disclosures and stakeholder legibility
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Material Risk](../subcore_03.085_band_oversight.md#material-risk) · [O](../subcore_03.085_band_oversight.md#material-risk) · [M](../subcore_03.085_band_oversight.md#material-risk-a) · [A](../subcore_03.085_band_oversight.md#material-risk-a) · [C](../subcore_03.085_band_oversight.md#material-risk-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
-- [Corpus](../subcore_03.080_band_integrative.md#corpus) · [O](../subcore_03.080_band_integrative.md#corpus) · [M](../subcore_03.080_band_integrative.md#corpus-a) · [A](../subcore_03.080_band_integrative.md#corpus-a) · [C](../subcore_03.080_band_integrative.md#corpus-c)
-- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
+- [Material Risk](../definitions/materiality_and_scrutiny.md#defo-s15-material-risk) · [O](../definitions/materiality_and_scrutiny.md#defo-s15-material-risk) · [M](../definitions/materiality_and_scrutiny.md#material-risk-a) · [A](../definitions/materiality_and_scrutiny.md#material-risk-a) · [C](../definitions/materiality_and_scrutiny.md#material-risk-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
+- [Corpus](../definitions/corpus_and_authority.md#defi13-corpus) · [O](../definitions/corpus_and_authority.md#defi13-corpus) · [M](../definitions/corpus_and_authority.md#corpus-a) · [A](../definitions/corpus_and_authority.md#corpus-a) · [C](../definitions/corpus_and_authority.md#corpus-c)
+- [System](../definitions/systems_institutions_charters.md#defc-s98-system) · [O](../definitions/systems_institutions_charters.md#defc-s98-system) · [M](../definitions/systems_institutions_charters.md#system-definition-a) · [A](../definitions/systems_institutions_charters.md#system-definition-a) · [C](../definitions/systems_institutions_charters.md#system-definition-c)
 
 </details>
 
@@ -986,7 +986,7 @@ Failure-integrity minimum
 *In plain terms: failure, degradation, and stress are expected operating conditions.*
 
 - **What it is**
-  - **In scope:** Failure, degradation, and stress are expected operating conditions. When full functionality cannot be maintained, systems must degrade in a controlled, bounded, observable, and non-escalatory manner that preserves [Constitutional Constraints](../subcore_03.080_band_integrative.md#constitutional-constraint).
+  - **In scope:** Failure, degradation, and stress are expected operating conditions. When full functionality cannot be maintained, systems must degrade in a controlled, bounded, observable, and non-escalatory manner that preserves [Constitutional Constraints](../definitions/corpus_and_authority.md#defi12-constitutional-constraint).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in failure-integrity minimum.
 <a id="failure-integrity-minimum-a"></a>
 - **How to measure and assess**
@@ -1103,7 +1103,7 @@ Signaling integrity and anti-silent-failure controls
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-24.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
   - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -1112,13 +1112,13 @@ Signaling integrity and anti-silent-failure controls
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Irreversible Harm](../subcore_03.070_band_accountability_3.md#irreversible-harm) · [O](../subcore_03.070_band_accountability_3.md#irreversible-harm) · [M](../subcore_03.070_band_accountability_3.md#irreversible-harm-a) · [A](../subcore_03.070_band_accountability_3.md#irreversible-harm-a) · [C](../subcore_03.070_band_accountability_3.md#irreversible-harm-c)
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Oversight](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [O](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional) · [M](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-m) · [A](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-a) · [C](../subcore_03.055_apex_oversight_leg.md#oversight-constitutional-c)
-- [System](../subcore_03.075_band_continuity_3.md#system) · [O](../subcore_03.075_band_continuity_3.md#system) · [M](../subcore_03.075_band_continuity_3.md#system-definition-a) · [A](../subcore_03.075_band_continuity_3.md#system-definition-a) · [C](../subcore_03.075_band_continuity_3.md#system-definition-c)
+- [Irreversible Harm](../definitions/harm_and_proportionality.md#defa16-irreversible-harm) · [O](../definitions/harm_and_proportionality.md#defa16-irreversible-harm) · [M](../definitions/harm_and_proportionality.md#irreversible-harm-a) · [A](../definitions/harm_and_proportionality.md#irreversible-harm-a) · [C](../definitions/harm_and_proportionality.md#irreversible-harm-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Oversight](../definitions/apex_oversight_leg.md#oversight-constitutional) · [O](../definitions/apex_oversight_leg.md#oversight-constitutional) · [M](../definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](../definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](../definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [System](../definitions/systems_institutions_charters.md#defc-s98-system) · [O](../definitions/systems_institutions_charters.md#defc-s98-system) · [M](../definitions/systems_institutions_charters.md#system-definition-a) · [A](../definitions/systems_institutions_charters.md#system-definition-a) · [C](../definitions/systems_institutions_charters.md#system-definition-c)
 
 </details>
 
@@ -1237,7 +1237,7 @@ Rollback and containment capability
   - **Other corpora:**
     - [**CS-4.345**](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../subcore_03.085_band_oversight.md#materiality).
+  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
   - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
@@ -1245,13 +1245,13 @@ Rollback and containment capability
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Reversibility](../subcore_03.075_band_continuity_2.md#reversibility) · [O](../subcore_03.075_band_continuity_2.md#reversibility) · [M](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [A](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-a) · [C](../subcore_03.075_band_continuity_2.md#reversibility-constitutional-c)
-- [Auditability](../subcore_03.085_band_oversight.md#auditability) · [O](../subcore_03.085_band_oversight.md#auditability) · [M](../subcore_03.085_band_oversight.md#auditability-a) · [A](../subcore_03.085_band_oversight.md#auditability-a) · [C](../subcore_03.085_band_oversight.md#auditability-c)
-- [Transparency](../subcore_03.085_band_oversight.md#transparency) · [O](../subcore_03.085_band_oversight.md#transparency) · [M](../subcore_03.085_band_oversight.md#transparency-a) · [A](../subcore_03.085_band_oversight.md#transparency-a) · [C](../subcore_03.085_band_oversight.md#transparency-c)
-- [Dependency](../subcore_03.075_band_continuity_3.md#dependency) · [O](../subcore_03.075_band_continuity_3.md#dependency) · [M](../subcore_03.075_band_continuity_3.md#dependency-a) · [A](../subcore_03.075_band_continuity_3.md#dependency-a) · [C](../subcore_03.075_band_continuity_3.md#dependency-c)
-- [Good Faith](../subcore_03.070_band_accountability.md#good-faith) · [O](../subcore_03.070_band_accountability.md#good-faith) · [M](../subcore_03.070_band_accountability.md#good-faith-a) · [A](../subcore_03.070_band_accountability.md#good-faith-a) · [C](../subcore_03.070_band_accountability.md#good-faith-c)
-- [Governance](../subcore_03.070_band_accountability_2.md#governance) · [O](../subcore_03.070_band_accountability_2.md#governance) · [M](../subcore_03.070_band_accountability_2.md#governance-a) · [A](../subcore_03.070_band_accountability_2.md#governance-a) · [C](../subcore_03.070_band_accountability_2.md#governance-c)
-- [Material](../subcore_03.085_band_oversight.md#material) · [O](../subcore_03.085_band_oversight.md#material) · [M](../subcore_03.085_band_oversight.md#material-a) · [A](../subcore_03.085_band_oversight.md#material-a) · [C](../subcore_03.085_band_oversight.md#material-c)
+- [Reversibility](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](../definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](../definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](../definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Auditability](../definitions/transparency_and_audit.md#defo11-auditability) · [O](../definitions/transparency_and_audit.md#defo11-auditability) · [M](../definitions/transparency_and_audit.md#auditability-a) · [A](../definitions/transparency_and_audit.md#auditability-a) · [C](../definitions/transparency_and_audit.md#auditability-c)
+- [Transparency](../definitions/transparency_and_audit.md#defo17-transparency) · [O](../definitions/transparency_and_audit.md#defo17-transparency) · [M](../definitions/transparency_and_audit.md#transparency-a) · [A](../definitions/transparency_and_audit.md#transparency-a) · [C](../definitions/transparency_and_audit.md#transparency-c)
+- [Dependency](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](../definitions/efficiency_capacity_dependency.md#dependency-a) · [A](../definitions/efficiency_capacity_dependency.md#dependency-a) · [C](../definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Good Faith](../definitions/truth_and_publication.md#defa-i4-good-faith) · [O](../definitions/truth_and_publication.md#defa-i4-good-faith) · [M](../definitions/truth_and_publication.md#good-faith-a) · [A](../definitions/truth_and_publication.md#good-faith-a) · [C](../definitions/truth_and_publication.md#good-faith-c)
+- [Governance](../definitions/governance_architecture.md#defa-s43-governance) · [O](../definitions/governance_architecture.md#defa-s43-governance) · [M](../definitions/governance_architecture.md#governance-a) · [A](../definitions/governance_architecture.md#governance-a) · [C](../definitions/governance_architecture.md#governance-c)
+- [Material](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [O](../definitions/materiality_and_scrutiny.md#defo-s12-material) · [M](../definitions/materiality_and_scrutiny.md#material-a) · [A](../definitions/materiality_and_scrutiny.md#material-a) · [C](../definitions/materiality_and_scrutiny.md#material-c)
 
 </details>
 

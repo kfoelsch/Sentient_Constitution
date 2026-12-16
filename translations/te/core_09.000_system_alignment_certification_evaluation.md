@@ -26,10 +26,10 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 >
 > ఇతర ఫైళ్ళలోని సాధారణ **అధ్యాయం తొమ్మిది** లింకులు విభాగ సంఖ్య ఆధారంగా సరైన భాగానికి తీసుకువెళతాయి.
 >
-> - **రాజ్యాంగ బాధ్యతదారు (Parts B, Cతో సంయుక్తంగా):** ఫోరం పర్యవేక్షణలోని **system alignment certification, దానికి సంబంధించిన System Certification Records** — మూల్యాంకన రంగాలు (Part A); forum ప్రక్రియ, పర్యవేక్షణ క్రమం, go-live gateతో ధృవీకరణ ఫలితాలు (Part B); System Certification Record విధులు, challenge మార్గం, తిరిగి ధృవీకరణ/తిరిగి తెరవడం, Chapter Elevenకు verified-input bridge (అన్నీ Part C). **oversight** Tetrad legలో SAC అనేది ఇతర ఆడిట్ ప్రక్రియల్లో ఒక అత్యంత పెద్ద, అధిక-పణాల ఆడిట్ ప్రక్రియ; ఆడిట్ కనీసాలు **Article XVI** (*Audit, Transparency, and Independent Verification*) మరియు Chapter Five [Auditability](core_05_band_oversight.md#auditability)లో ఉంటాయి.
+> - **రాజ్యాంగ బాధ్యతదారు (Parts B, Cతో సంయుక్తంగా):** ఫోరం పర్యవేక్షణలోని **system alignment certification, దానికి సంబంధించిన System Certification Records** — మూల్యాంకన రంగాలు (Part A); forum ప్రక్రియ, పర్యవేక్షణ క్రమం, go-live gateతో ధృవీకరణ ఫలితాలు (Part B); System Certification Record విధులు, challenge మార్గం, తిరిగి ధృవీకరణ/తిరిగి తెరవడం, Chapter Elevenకు verified-input bridge (అన్నీ Part C). **oversight** Tetrad legలో SAC అనేది ఇతర ఆడిట్ ప్రక్రియల్లో ఒక అత్యంత పెద్ద, అధిక-పణాల ఆడిట్ ప్రక్రియ; ఆడిట్ కనీసాలు **Article XVI** (*Audit, Transparency, and Independent Verification*) మరియు Chapter Five [Auditability](definitions/transparency_and_audit.md#auditability)లో ఉంటాయి.
 > - **ధృవీకరణ ఆధార వ్యవస్థ యజమాని:** [అధ్యాయం నాలుగు — నిరూపణ భారం, జాడ అనుసరణ మరియు ధృవీకరణ](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (అధ్యాయాలు రెండు నుంచి నాలుగు పరిధిలో) నిరూపణ భార కేటాయింపు, అనుపాలన సాక్ష్యం, ఫలితాల వరకూ నిర్వచనాల జాడ అనుసరణ, పరిశీలనీయత మరియు భద్రతా పరిమితులున్న ధృవీకరణను కలిగి ఉంటుంది. అధ్యాయం తొమ్మిది ఆ క్రమశిక్షణను వ్యవస్థ ధృవీకరణ రికార్డులకు **వర్తింపజేస్తుంది**; అధ్యాయం నాలుగులోని **1** నుంచి **5** విభాగాలను మళ్ళీ చెప్పదు.
 > - **ఆడిట్ కేంద్రం (ఇక్కడికి తరలించలేదు):** ఆడిట్ కనీస ప్రమాణాలు మరియు కార్యాచరణ నిబంధనల యజమానులు **అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*), **Def.O1** (*పారదర్శకత, ఆడిట్ చేయదగినత మరియు ధృవీకరణ*), అలాగే **CJS-5.110 §3 మరియు CJS-5.115 §3** (*ఆడిట్ ప్రక్రియ కేంద్రం*) నుంచి **CJS-5.110 §5** వరకు. ఆ ప్రమాణాలను నెరవేర్చాల్సిన పెద్ద SAC ఆడిట్ ప్రక్రియను అధ్యాయం తొమ్మిది నిర్వహిస్తుంది; మొత్తం ఆడిట్ వ్యవస్థ దాని యాజమాన్యంలో ఉండదు.
-> - **అమలు యజమాని:** వ్యవస్థ-వర్గ నిర్వహణ, CS-6.345 (*వ్యవస్థ జీవితచక్రం*) మరియు నియమిత అమలు ఫైళ్ళలోని వేదిక ప్రక్రియ వివరాలు అధ్యాయం తొమ్మిదితో సరిపోవాలి; సంకలనం ఇప్పటికే [పూర్తి రక్షణాత్మక ప్రభావం](../../core_05.045_band_integrative.md#fullest-protective-effect) నియమాన్ని అందిస్తే మరింత కఠినంగా ఉండవచ్చు.
+> - **అమలు యజమాని:** వ్యవస్థ-వర్గ నిర్వహణ, CS-6.345 (*వ్యవస్థ జీవితచక్రం*) మరియు నియమిత అమలు ఫైళ్ళలోని వేదిక ప్రక్రియ వివరాలు అధ్యాయం తొమ్మిదితో సరిపోవాలి; సంకలనం ఇప్పటికే [పూర్తి రక్షణాత్మక ప్రభావం](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) నియమాన్ని అందిస్తే మరింత కఠినంగా ఉండవచ్చు.
 > - **స్థానం మార్చరాదు:** Part A, Chapter Fiveలోని canonical నిర్వచనాలు, Chapter Threeలోని anti-evasion క్రమశిక్షణను తిరిగి చెప్పదు (చూడండి [Part C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)); Chapter Twelve contribution లేదా standing measurementను, Chapter Thirteen standing effectsను కూడా తిరిగి చెప్పదు. standing bridgeను **[Part C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** వివరిస్తుంది.
 >
 > **పూర్వస్రోతాలు:** అధ్యాయం ఐదులోని నిర్వచనాలు; ఫలితాలవరకు నిర్వచనాల రికార్డు, ధృవీకరణ, భారం మరియు జాడ అనుసరణకు అధ్యాయాలు రెండు నుంచి నాలుగు; మరియు [అధ్యాయం ఎనిమిది](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), దాని విధుల విభజన అవసరం భౌతికంగా బంధనీయమైన ప్రతి ధృవీకరణ చర్యను నియంత్రిస్తుంది.
@@ -54,12 +54,12 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - పూర్వస్రోతాలు:
   - [ప్రస్తావన — రాజ్యాంగ యజమాని నమోదు](core_00_preamble.md#4-principles-definitions-and-rights) మరియు
-  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad);
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims);
   - [భౌతిక పందెం](core_00_preamble.md#material-stake);
-  - [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) మరియు
-  - [ఆశయపూర్వక న్యాయసమ్మతత](../../core_05.055_band_participation.md#substantive-fairness) (అధ్యాయం ఐదు); పాల్గొనడం కొలత కుటుంబం (*స్వరం, ప్రవేశం, సవాలు మార్గాలు*);
+  - [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) మరియు
+  - [ఆశయపూర్వక న్యాయసమ్మతత](../../definitions/community_and_fairness.md#substantive-fairness) (అధ్యాయం ఐదు); పాల్గొనడం కొలత కుటుంబం (*స్వరం, ప్రవేశం, సవాలు మార్గాలు*);
   - [అధ్యాయం ఒకటి §16 బాధ్యతాయుత నిర్వహణ సవివరంగా](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [అధ్యాయం ఒకటి §12 వ్యవస్థాగత మూల్యాంకన అవసరం](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*సూత్రాల స్థాయిలోని సంపూర్ణ వ్యవస్థ మూల్యాంకన దృక్కోణం — ఒక్క అంశం మాత్రమే కాదు*); అధ్యాయాలు రెండు నుంచి నాలుగు;
   - [అధ్యాయం ఐదు](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*ప్రామాణిక నిర్వచనాలు*);
@@ -95,7 +95,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CS-6.345** (*వ్యవస్థ జీవితచక్రం*);
   - **CF-14.415** (*మార్గీకరణ కార్యకలాపాలు, బదిలీ, తీర్పు కోసం ప్రశ్నలు మరియు ప్రతినిధి నిర్వహణ*) మరియు
   - **CF-14.425** (*సమగ్రత రక్షణలు, ఆక్రమణ-నిరోధ కార్యకలాపాలు మరియు స్వయంవిచారణ నిరోధ సహాయం*); **అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*) మరియు
-  - [ఆడిట్ చేయదగినత](core_05_band_oversight.md#auditability) (*ఆడిట్ కనీసాలు — SAC పర్యవేక్షణ పరిధిలోని ముఖ్యమైన పెద్ద ఆడిట్ ప్రక్రియలలో ఒకటి; ఏకైక ఆడిట్ కేంద్రం కాదు*); **CJS-5.110 §3 (*పర్యవేక్షణ: ఆడిట్ చేయదగినత మరియు పునర్నిర్మాణయోగ్యత నిబంధనలు (అనుబంధం)*) మరియు CJS-5.115 §3** (*ఆడిట్ ప్రక్రియ కేంద్రం*)–
+  - [ఆడిట్ చేయదగినత](definitions/transparency_and_audit.md#auditability) (*ఆడిట్ కనీసాలు — SAC పర్యవేక్షణ పరిధిలోని ముఖ్యమైన పెద్ద ఆడిట్ ప్రక్రియలలో ఒకటి; ఏకైక ఆడిట్ కేంద్రం కాదు*); **CJS-5.110 §3 (*పర్యవేక్షణ: ఆడిట్ చేయదగినత మరియు పునర్నిర్మాణయోగ్యత నిబంధనలు (అనుబంధం)*) మరియు CJS-5.115 §3** (*ఆడిట్ ప్రక్రియ కేంద్రం*)–
   - **CJS-5.110 §5** (*పర్యవేక్షణ: స్వతంత్ర ధృవీకరణ మరియు దావా-సమగ్రత నిబంధనలు*).
 
 </details>
@@ -108,7 +108,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - ధృవీకరణ ప్రజాదరణ స్కోరు కాదు; శాశ్వతంగా వర్తించే మినహాయింపు కాదు; హక్కుల సమీక్షను దాటవేసే మార్గమూ కాదు.
 - ప్రస్తుతం వ్యవస్థ సమన్వయం గురించి తెలిసినదాన్ని కాలపరిమితితో, సవాలు చేయగలిగే విధంగా తెలిపే ప్రకటన ఇది.
-- **పర్యవేక్షణ** చతుష్టయ భుజం కింద పర్యవేక్షణకు ఆడిటింగ్ అవసరం; వ్యవస్థ సమన్వయ ధృవీకరణ ఇతర ప్రక్రియలలో ఒక ముఖ్యమైన పెద్ద, అధిక-పందెం ఆడిట్ ప్రక్రియ — ఆడిటింగ్‌కు ఏకైక కేంద్రం కాదు (**అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*), [ఆడిట్ చేయదగినత](core_05_band_oversight.md#auditability)).
+- **పర్యవేక్షణ** చతుష్టయ భుజం కింద పర్యవేక్షణకు ఆడిటింగ్ అవసరం; వ్యవస్థ సమన్వయ ధృవీకరణ ఇతర ప్రక్రియలలో ఒక ముఖ్యమైన పెద్ద, అధిక-పందెం ఆడిట్ ప్రక్రియ — ఆడిటింగ్‌కు ఏకైక కేంద్రం కాదు (**అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*), [ఆడిట్ చేయదగినత](definitions/transparency_and_audit.md#auditability)).
 
 ధృవీకరణ [రెండు రాజ్యాంగ లక్ష్యాలను](core_00_preamble.md#two-constitutional-aims) [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad) ద్వారా అమలు చేస్తుంది:
 
@@ -122,7 +122,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 వ్యవస్థ వర్గానుగుణంగా ప్రమాణబద్ధమైన ఆడిట్ ప్రక్రియగా ధృవీకరణ
 
-పర్యవేక్షణ యంత్రాంగంగా, ధృవీకరణ [ఆడిట్ చేయదగినత](core_05_band_oversight.md#auditability) మరియు **అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*) కింద ఒక ముఖ్యంగా పెద్ద ఆడిట్ ప్రక్రియ:
+పర్యవేక్షణ యంత్రాంగంగా, ధృవీకరణ [ఆడిట్ చేయదగినత](definitions/transparency_and_audit.md#auditability) మరియు **అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*) కింద ఒక ముఖ్యంగా పెద్ద ఆడిట్ ప్రక్రియ:
 
 - ఇది వేదిక పర్యవేక్షణలో, అనేక రంగాలను కవర్ చేస్తూ, స్థితిని ప్రదానం చేసే ప్రక్రియ.
 - ఇది తోడుగా ఉండే ఇతర ఆడిట్ విధానాల ఫలితాలను సమీకరించవచ్చు; కానీ వాటిని తనలో కలిపేసుకోదు లేదా వాటి స్థానాన్ని ఆక్రమించదు. ఆడిట్ ప్రక్రియ కేంద్రంలోని [తోడ్పాటు ఆడిట్ విధానాల పటం](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)లో పేరుతో పేర్కొన్న స్వంత యజమాని ప్రతి దానికి ఉంటాడు:
@@ -134,7 +134,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CJS-5.110 §5** (*పర్యవేక్షణ: స్వతంత్ర ధృవీకరణ మరియు దావా-సమగ్రత నిబంధనలు*) కింద దావా ధృవీకరణ
 - ధృవీకరణ ప్రక్రియ గుండా వెళ్లకుండానే వీటిలో ఏ మూల్యాంకనాన్నైనా విడిగా నిర్వహించవచ్చు. ధృవీకరణ వాటి స్థానాన్ని భర్తీ చేయదు.
 
-ధృవీకరణ లోతు, రికార్డు భారం, ధృవీకరణ వ్యవధి, ప్రభావిత పక్షాల సమీక్ష, సవాలు మార్గాలు [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) ప్రకారం [భౌతిక పందెం](core_00_preamble.md#material-stake)కు అనుగుణంగా ప్రమాణబద్ధం కావాలి:
+ధృవీకరణ లోతు, రికార్డు భారం, ధృవీకరణ వ్యవధి, ప్రభావిత పక్షాల సమీక్ష, సవాలు మార్గాలు [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) ప్రకారం [భౌతిక పందెం](core_00_preamble.md#material-stake)కు అనుగుణంగా ప్రమాణబద్ధం కావాలి:
 
 - అధిక ప్రభావం, అధిక ఆధారపడటం, అధిక ప్రమాదం గల వ్యవస్థలకు బలమైన సాక్ష్యం, స్పష్టమైన రికార్డులు, ఆచరణలో సాధ్యమైన మరింత భాగస్వామ్యం అవసరం — వ్యవస్థపై ఆధారపడే వారి మేరకు ఆశయపూర్వక అందుబాటు, ప్రభావిత పక్షాల సమాచారం, సవాలు మార్గాలు సహా.
 - తక్కువ వ్యవస్థ వర్గాలు, పరిమిత పరిధులకూ నిజాయితీగల వర్గీకరణ, అనుపాతిక హామీ అవసరం; బాహ్య ప్రభావాలున్న చోట భౌతిక కర్తవ్యాల నుంచి ఉచిత మినహాయింపు లభించదు.
@@ -261,10 +261,10 @@ flowchart TB
 
 - పూర్వస్రోతాలు:
   - [§1](#1-purpose-and-role) (*ఉద్దేశ్యం మరియు పాత్ర*); సమగ్ర భౌతికత (
-  - [భౌతికత](../../core_05.050_band_oversight.md#materiality)) (*భౌతికత*);
+  - [భౌతికత](../../definitions/materiality_and_scrutiny.md#materiality)) (*భౌతికత*);
   - [రాజ్యాంగ చతుష్టయం](core_00_preamble.md#constitutional-tetrad);
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00_preamble.md#two-constitutional-aims);
-  - [భౌతిక ప్రభావం](core_05_band_oversight.md#material-impact),
+  - [భౌతిక ప్రభావం](definitions/materiality_and_scrutiny.md#material-impact),
   - [ఆధారపడటం](../../core_05.040_band_continuity.md#dependency),
   - [ప్రమాదం](../../core_05.040_band_continuity.md#risk),
   - [వ్యవస్థ సరిహద్దులు](../../core_05.040_band_continuity.md#system-boundaries), మరియు
@@ -401,7 +401,7 @@ flowchart TB
 
 #### 2.3 పైలట్ ధృవీకరణ
 
-**[పైలట్](../../core_05.040_band_continuity.md#pilot)** ఒక [ప్రారంభ అనుమతి](../../core_05.040_band_continuity.md#go-live); కనుక అది మొదలయ్యే ముందే స్వంత ధృవీకరణ అవసరం. [భాగం B §7.1 ప్రారంభ అనుమతి ప్రవేశద్వారం](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)లోని ప్రారంభ అనుమతి నియమం కింద ఇది జరుగుతుంది.
+**[పైలట్](../../definitions/system_certification.md#pilot)** ఒక [ప్రారంభ అనుమతి](../../definitions/system_certification.md#go-live); కనుక అది మొదలయ్యే ముందే స్వంత ధృవీకరణ అవసరం. [భాగం B §7.1 ప్రారంభ అనుమతి ప్రవేశద్వారం](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)లోని ప్రారంభ అనుమతి నియమం కింద ఇది జరుగుతుంది.
 
 - ఏ వ్యవస్థ వర్గంలోని వ్యవస్థ అయినా పూర్తి అమలుకు ముందు పైలట్ నడపాలని ఆశిస్తారు; అలా చేయని వ్యవస్థ ఎందుకు చేయలేదో నమోదు చేస్తుంది.
 - పైలట్‌కూ నిజాయితీగల వర్గీకరణ, వర్తించే ప్రతి మూల్యాంకనం అవసరం. దాని పరిధి, జనాభా, వ్యవధి రికార్డులో పేర్కొంటారు.
@@ -439,8 +439,8 @@ flowchart TB
   - [అధ్యాయం ఒకటి §7.2 సభ, సామూహిక సంస్థీకరణ, సంస్థాగత ఏర్పాటు](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); ఆడిట్, పారదర్శకత లేదా స్వతంత్ర ధృవీకరణ హక్కుల నేలలు భౌతిక పందెంలో ఉన్నప్పుడు **అనుచ్ఛేదం XVI** (*ఆడిట్, పారదర్శకత మరియు స్వతంత్ర ధృవీకరణ*); కొనసాగింపు కొలత కుటుంబం (
   - [§3.2](#32-systemic-scope-and-risk-factors) — స్థైర్యం, తిరోగమనయోగ్యత, వ్యవస్థాగత ప్రమాదం);
   - [ప్రమాద మూల్యాంకనం](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [ప్రమాద వెల్లడింపు](core_05_band_oversight.md#risk-disclosure);
-  - [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](core_05_band_oversight.md#public-oversight-baseline-disclosure); పాల్గొనడం కొలత కుటుంబం (
+  - [ప్రమాద వెల్లడింపు](definitions/transparency_and_audit.md#risk-disclosure);
+  - [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); పాల్గొనడం కొలత కుటుంబం (
   - [§4.1](#41-privacy-informational-joint-invocation) — గోప్యత, సమాచార బాధ్యతాయుత నిర్వహణ); జవాబుదారీతనం కొలత కుటుంబం (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — ప్రోత్సాహక సమన్వయం, మార్కెట్ సవాలు-యోగ్యత);
   - [వ్యవస్థ సరిహద్దులు](../../core_05.040_band_continuity.md#system-boundaries);
@@ -528,7 +528,7 @@ flowchart TB
 - కేటాయించిన బాధ్యతాయుత నిర్వహణ, పాలన, జవాబుదారీతనం పాత్రలు; భౌతిక అధికారం ఎవరి వద్ద ఉందో, దేనికి ఎవరు జవాబిస్తారో; మరియు
 - ఆధారపడిన సంస్థాగత వాస్తవాలు; దాని పాలన, జవాబుదారీ కార్యాలయాలు, బహుమతి నిర్మాణాలు సహా.
 
-ఇది [వ్యవస్థ ధృవీకరణ రికార్డు](../../core_05.040_band_continuity.md#system-certification-record) ద్వారా, ప్రత్యామ్నాయ, నిలిపివేత నియమాలకు లోబడి **[CS-6.305 §7 రకం O కనీస ప్రమాణం](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** ప్రకారం బహిరంగ కనీస అచ్చుతనంతో ప్రచురించబడుతుంది. **A**, **B**, **C** வర్గ వ్యవస్థలకు ఇది [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](core_05_band_oversight.md#public-oversight-baseline-disclosure)లోనూ భాగం; వాస్తవంగా ప్రచురించారని [§3.4.1 రకం O కనీస ప్రమాణం వెల్లడింపు](#341-type-o-baseline-disclosure) ధృవీకరిస్తుంది.
+ఇది [వ్యవస్థ ధృవీకరణ రికార్డు](../../core_05.040_band_continuity.md#system-certification-record) ద్వారా, ప్రత్యామ్నాయ, నిలిపివేత నియమాలకు లోబడి **[CS-6.305 §7 రకం O కనీస ప్రమాణం](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** ప్రకారం బహిరంగ కనీస అచ్చుతనంతో ప్రచురించబడుతుంది. **A**, **B**, **C** வర్గ వ్యవస్థలకు ఇది [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)లోనూ భాగం; వాస్తవంగా ప్రచురించారని [§3.4.1 రకం O కనీస ప్రమాణం వెల్లడింపు](#341-type-o-baseline-disclosure) ధృవీకరిస్తుంది.
 
 **L**, **P** వర్గ వ్యవస్థలకు పూర్తి బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు వర్తించకపోయినా, ఈ ధృవీకరణ సమాచారం **రకం O**గానే ఉంటుంది. ఎంత వివరాలు ఉంటాయో వ్యవస్థ వర్గ పారదర్శకత కర్తవ్యాన్ని బట్టి ఉంటుంది ([CS-9.310 §8.6 ప్రమాణబద్ధ కర్తవ్య తీవ్రత](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity)). L లేదా P వర్గ వ్యవస్థ C లేదా అంతకంటే పైకి పునర్వర్గీకరించినట్లయితే, పునర్వర్గీకరణ నుంచే పూర్తి కనీస ప్రమాణం వర్తిస్తుంది.
 
@@ -554,9 +554,9 @@ flowchart TB
 పై కారకాల ప్రకారం వ్యవస్థాగత [ప్రమాదం](../../core_05.040_band_continuity.md#risk) వ్యాప్తిలో ఉంటే, ప్రత్యేకంగా పేరుపెట్టిన కొత్త ప్రమాద-వెల్లడింపు రికార్డు రకాన్ని కల్పించకుండా, అధ్యాయం ఐదులోని జంటలోని రెండు భాగాలనూ ధృవీకరణ తనిఖీ చేయాలి:
 
 - **[ప్రమాద మూల్యాంకనం](../../core_05.040_band_continuity.md#risk-evaluation)** — వ్యవస్థాగత ప్రమాదాన్ని నిజంగా మూల్యాంకనం చేశారా:
-  - ముఖ్యమైన పరిస్థితుల్లో (ఆధారపడటం, కాల పరిధులు, [ప్రత్యర్థి, విస్తరించిన, దుర్వినియోగ పరిస్థితులు](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)); మరియు
+  - ముఖ్యమైన పరిస్థితుల్లో (ఆధారపడటం, కాల పరిధులు, [ప్రత్యర్థి, విస్తరించిన, దుర్వినియోగ పరిస్థితులు](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)); మరియు
   - వ్యవస్థ వర్గం, [భౌతిక పందెం](core_00_preamble.md#material-stake)కు సరిపోయే స్థాయిలో.
-- **[ప్రమాద వెల్లడింపు](core_05_band_oversight.md#risk-disclosure)** — మూల్యాంకించిన ప్రమాదం:
+- **[ప్రమాద వెల్లడింపు](definitions/transparency_and_audit.md#risk-disclosure)** — మూల్యాంకించిన ప్రమాదం:
   - అవసరమైన సంజ్ఞ ప్రాణులకు చేరిందా; మరియు
   - అర్థం చేసుకుని, సవాలు చేసి, చర్య తీసుకోవడానికి తగిన సమయంలో వారిని చేరిందా.
 
@@ -572,7 +572,7 @@ flowchart TB
 
 కింది ప్రతి అంశాన్ని ధృవీకరణ లోపంగా పరిగణించాలి:
 
-- [పారదర్శకత](core_05_band_oversight.md#transparency) లేదా [భద్రత (రాజ్యాంగ పరిమితి)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) అవసరమైన చోట, మూల్యాంకించిన వ్యవస్థాగత ప్రమాదాన్ని అవసరమైన వారికి వెల్లడించకపోవడం; లేదా
+- [పారదర్శకత](definitions/transparency_and_audit.md#transparency) లేదా [భద్రత (రాజ్యాంగ పరిమితి)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) అవసరమైన చోట, మూల్యాంకించిన వ్యవస్థాగత ప్రమాదాన్ని అవసరమైన వారికి వెల్లడించకపోవడం; లేదా
 - తెలిసిన ప్రమాదాలు పత్రబద్ధం కాకుండా, వెల్లడించకుండా, పరిష్కరించకుండా ఉన్నప్పటికీ వ్యవస్థపై నిరంతర ఆధారపడటానికి ఆమోదం ఇవ్వడం.
 
 వాటి పరిణామాలు [§7 ధృవీకరణ ఫలితాలు](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)లో నిర్ణయించబడ్డాయి.
@@ -619,7 +619,7 @@ flowchart TB
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance) (*పునర్వర్గీకరణ మరియు జీవితచక్ర పాలన*) మరియు
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance) (*వ్యవస్థ సమాచార రకాల రికార్డు పాలన*) ఉన్నాయి);
   - [వ్యవస్థ సమాచార రకాల రికార్డు](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - **CJS-5.130 §18** (*సమాచార నిల్వ, జీవితచక్ర సమగ్రత నిబంధనలు*),
   - **CJS-5.130 §21** (*ప్రత్యర్థి-నిరోధ దృఢత్వం, దుర్వినియోగ-నిరోధ నిబంధనలు*), మరియు
   - భౌతికంగా వర్తించే చోట **CJS-5.130 §17** (*పరస్పర చర్య, పోర్టబిలిటీ, నిష్క్రమణ సమగ్రత నిబంధనలు*);
@@ -657,7 +657,7 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 రకం O కనీస ప్రమాణం వెల్లడింపు
 
-**[CS-6.305 §7 రకం O కనీస ప్రమాణం](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** వర్తించే చోట, ప్రచురించిన [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**రకం O**) కింది వాటి నుంచి మ్యాప్ చేసిన **ధృవీకరించిన పరిధి**ని కవర్ చేస్తుందా అని ధృవీకరణ నిర్ధారించాలి:
+**[CS-6.305 §7 రకం O కనీస ప్రమాణం](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** వర్తించే చోట, ప్రచురించిన [బహిరంగ పర్యవేక్షణ కనీస వెల్లడింపు](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**రకం O**) కింది వాటి నుంచి మ్యాప్ చేసిన **ధృవీకరించిన పరిధి**ని కవర్ చేస్తుందా అని ధృవీకరణ నిర్ధారించాలి:
 
 - పాలక [వ్యవస్థ చార్టర్](../../core_05.040_band_continuity.md#system-charter);
 - కేటాయించిన వ్యవస్థ వర్గం; మరియు
@@ -676,7 +676,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 సమాచార నిర్వహణలో కింది గోప్యత క్రమశిక్షణను ధృవీకరణ తప్పనిసరిగా పాటించాలి:
 
-- *రకాలు H, I, N, S, Y.* **రకం H**, **రకం I**, **రకం N**, **రకం S**, **రకం Y** సమాచారానికి, ప్రతి రకం **CS-6.305 (*సమాచార రకాలు, నిర్వహణ*) మరియు CS-6.310** (*సమాచార వర్గీకరణలు*)లో పేర్కొన్న [గోప్యతా కేంద్రాలు](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ప్రకారం నిర్వహణ జరుగుతోందని ధృవీకరణ నిర్ధారించాలి. ఇందులో [అవసరం](../../core_05.035_band_accountability.md#necessity), [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality), కనిష్ఠీకరణ, సమ్మతి లేదా ఇతర తగిన అధికారాలు ఉంటాయి.
+- *రకాలు H, I, N, S, Y.* **రకం H**, **రకం I**, **రకం N**, **రకం S**, **రకం Y** సమాచారానికి, ప్రతి రకం **CS-6.305 (*సమాచార రకాలు, నిర్వహణ*) మరియు CS-6.310** (*సమాచార వర్గీకరణలు*)లో పేర్కొన్న [గోప్యతా కేంద్రాలు](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ప్రకారం నిర్వహణ జరుగుతోందని ధృవీకరణ నిర్ధారించాలి. ఇందులో [అవసరం](../../definitions/harm_and_proportionality.md#necessity), [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality), కనిష్ఠీకరణ, సమ్మతి లేదా ఇతర తగిన అధికారాలు ఉంటాయి.
 - *సంయుక్త ఆహ్వానం.* ఒకటి కంటే ఎక్కువ గోప్యతా కేంద్రాలు ప్రభావితమైనప్పుడు [§4.1 గోప్యత (సమాచార సంబంధిత) సంయుక్త ఆహ్వానం](#41-privacy-informational-joint-invocation) కూడా వర్తిస్తుంది.
 - *లేబుళ్ళు మాత్రమే సరిపోవు.* సమాచార రకానికి సరైన లేబుల్ ఉండటం ఒక్కటే గోప్యతా అనుపాలనను చూపదు.
 - *రకాలు W, U, T.* **రకం W**, **రకం U**, **రకం T** రచనలలో సృష్టికర్త నియంత్రణ గౌరవించబడుతోందని ధృవీకరణ నిర్ధారించాలి; ఇందులో ఇవి ఉంటాయి:
@@ -779,7 +779,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- వీటితో చదవండి: అర్థాన్ని నిర్ణయించే అధ్యాయం ఐదులోని [**Def.C3** (*గోప్యత (సమాచార సంబంధిత)* — సమస్థాయి సమూహాధిపతి)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), అలాగే సమూహాధిపతి కేంద్రంగా ఉన్న [గోప్యత (సమాచార సంబంధిత)](../../core_05.040_band_continuity.md#privacy-informational).
+- వీటితో చదవండి: అర్థాన్ని నిర్ణయించే అధ్యాయం ఐదులోని [**Def.C2** (*గోప్యత (సమాచార సంబంధిత)* — సమస్థాయి సమూహాధిపతి)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head), అలాగే సమూహాధిపతి కేంద్రంగా ఉన్న [గోప్యత (సమాచార సంబంధిత)](../../core_05.040_band_continuity.md#privacy-informational).
 
 </details>
 
@@ -809,7 +809,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 **ధృవీకరణ ఏమి చూపాలి:**
 
-- *పాల్గొనడాన్ని సాధ్యం చేయడం.* [గోప్యత (సమాచార సంబంధిత)](../../core_05.040_band_continuity.md#privacy-informational) ఆశయపూర్వక [పాల్గొనడాన్ని](core_05_apex_participation_leg.md#participation-constitutional) సాధ్యం చేస్తుంది. స్వరం, చర్చ, సంఘం, సవాలు మద్దతుకు ఉన్న గోప్యతా రక్షణలను ఖండిత విభజన, అడ్డంగా చదవడం లేదా బహిర్గతం ఒత్తిడితో ఓడించలేదని ధృవీకరణ నిర్ధారించాలి.
+- *పాల్గొనడాన్ని సాధ్యం చేయడం.* [గోప్యత (సమాచార సంబంధిత)](../../core_05.040_band_continuity.md#privacy-informational) ఆశయపూర్వక [పాల్గొనడాన్ని](definitions/apex_participation_leg.md#participation-constitutional) సాధ్యం చేస్తుంది. స్వరం, చర్చ, సంఘం, సవాలు మద్దతుకు ఉన్న గోప్యతా రక్షణలను ఖండిత విభజన, అడ్డంగా చదవడం లేదా బహిర్గతం ఒత్తిడితో ఓడించలేదని ధృవీకరణ నిర్ధారించాలి.
 - *తెరచిన, ఆడిట్‌కు అందుబాటు రకాలు.* కనీస ప్రమాణాలు రెండు దిశల్లో వర్తిస్తాయి:
   - **రకం E**, **రకం G**, **రకం O**లోని వ్యక్తిగత, సంబంధపరమైన లేదా అంతర్గత స్థితి సమాచారం తన **H**, **I**, **N** నిర్వహణను నిలబెట్టుకుంటుంది;
   - గోప్యతా కేంద్రం ఒక్కటే **రకం O**, **రకం E** సమాచారాన్ని వాటి స్వంత నియమాలు అనుమతించే సంకుచిత నిలిపివేతల కంటే మించి దాచడానికి కారణం కాదు; మరియు
@@ -919,10 +919,10 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
   - [భాగం C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*రికార్డు విషయాలు*);
   - [§2](#2-system-class-evaluation) (*వ్యవస్థ వర్గ మూల్యాంకనం*); కొనసాగింపు కొలతల కుటుంబం (*రాజ్యాంగ కొలతగా పర్యావరణ పాదముద్ర*); **అనుచ్ఛేదం I-B** (*పర్యావరణ పాదముద్ర, పారదర్శకత*);
   - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [భౌతిక ప్రభావం](core_05_band_oversight.md#material-impact),
+  - [భౌతిక ప్రభావం](definitions/materiality_and_scrutiny.md#material-impact),
   - [ఆధారం](../../core_05.040_band_continuity.md#dependency),
-  - [పారదర్శకత](core_05_band_oversight.md#transparency), మరియు
-  - [జ్ఞాన సమగ్రత](core_05_band_oversight.md#epistemic-integrity) (అధ్యాయం ఐదు);
+  - [పారదర్శకత](definitions/transparency_and_audit.md#transparency), మరియు
+  - [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#epistemic-integrity) (అధ్యాయం ఐదు);
   - [పర్యావరణ పూర్వావసరాలు](../../core_05.040_band_continuity.md#environmental-preconditions), మరియు
   - భౌతికంగా సంబంధం ఉన్న చోట [పర్యావరణ సమగ్రత](../../core_05.040_band_continuity.md#ecological-integrity).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
@@ -961,8 +961,8 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 ఆపాదించగల పర్యావరణ ప్రవాహాలు — శక్తి, పదార్థాలు, ఉద్గారాలు, గాలి నాణ్యత, నీటి నాణ్యత, నీటి వినియోగం, భూ వినియోగం, సంబంధిత భారాలు — ఈ విధంగా ఉన్నాయా అని ధృవీకరణ ప్రక్రియ నిర్ణయించాలి:
 
 - వ్యవస్థకు భౌతికంగా సంబంధితమైన జీవనచక్రం, [ఆధార](../../core_05.040_band_continuity.md#dependency) సంబంధాలన్నింటిలో గుర్తించబడ్డాయా;
-- [భౌతిక ప్రభావం](core_05_band_oversight.md#material-impact) కింద మూల్యాంకనం చేయబడ్డాయా; మరియు
-- [పారదర్శకత](core_05_band_oversight.md#transparency), [జ్ఞాన సమగ్రత](core_05_band_oversight.md#epistemic-integrity), వర్తించే పారదర్శకత బాధ్యతలు అనుమతించిన మేరకు వెల్లడించబడ్డాయా లేదా మాత్రమే నిలిపివేయబడ్డాయా.
+- [భౌతిక ప్రభావం](definitions/materiality_and_scrutiny.md#material-impact) కింద మూల్యాంకనం చేయబడ్డాయా; మరియు
+- [పారదర్శకత](definitions/transparency_and_audit.md#transparency), [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#epistemic-integrity), వర్తించే పారదర్శకత బాధ్యతలు అనుమతించిన మేరకు వెల్లడించబడ్డాయా లేదా మాత్రమే నిలిపివేయబడ్డాయా.
 
 [§5 హక్కుల కనీస ప్రమాణం, రంగాల మూల్యాంకనాలు](#5-rights-floor-and-domain-evaluations)లోని సూత్రాలు, ప్రతి రంగ మూల్యాంకనంలాగే, దీనికీ వర్తిస్తాయి: ఇది నామమాత్ర పరిధి, మార్కెటింగ్ లేబుళ్లు లేదా పాక్షిక జీవనచక్ర రూపకల్పన మాత్రమే కాకుండా, కార్యాచరణ ప్రభావం, వ్యవస్థ సరిహద్దులను ప్రతిబింబించాలి. సాధ్యమైన చోట, గణనీయమైన పర్యావరణ హానిని వాస్తవిక ప్రత్యామ్నాయాలతో సమీక్షకులు పోల్చాలి.
 
@@ -991,13 +991,13 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
   - [భాగం C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*రికార్డు విషయాలు*);
   - [§2](#2-system-class-evaluation) (*వ్యవస్థ వర్గ మూల్యాంకనం*); భాగస్వామ్య కొలతల కుటుంబం (*రాజ్యాంగ కొలతగా విద్యా అభికర్తృత్వం*); **అనుచ్ఛేదం IV** (*సంజ్ఞ ప్రాణి-కేంద్రిత విద్య హక్కు*);
   - [విద్యా అభికర్తృత్వం](../../core_05.055_band_participation.md#educational-agency),
-  - [అర్థవంతమైన అభికర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency),
+  - [అర్థవంతమైన అభికర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [వ్యవస్థాగత బంధనం](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability),
-  - [పారదర్శకత](core_05_band_oversight.md#transparency),
-  - [ఆడిట్ చేయగలగడం](core_05_band_oversight.md#auditability),
-  - [బలవంతం, తారుమారు](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality), మరియు
+  - [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability),
+  - [పారదర్శకత](definitions/transparency_and_audit.md#transparency),
+  - [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#auditability),
+  - [బలవంతం, తారుమారు](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality), మరియు
   - [ఆధారం](../../core_05.040_band_continuity.md#dependency) (అధ్యాయం ఐదు).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
   - [§3.1 న్యాయం](core_01_a_values_principles.md#31-fairness) (ముఖ్యంగా [§3.1.1 ప్రాప్యత, అవకాశం](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1042,7 +1042,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 సంజ్ఞ ప్రాణులు వాస్తవంగా ఆధారపడే అభ్యసన, ఆధారపత్ర మార్గాలు వారికి నైపుణ్యాలు పెంచుకునే నిజమైన మార్గాన్ని ఇస్తున్నాయా — కాగితంపై బాగున్నట్టు కనిపించే సర్టిఫికెట్ మాత్రమే కాదా — అలాగే అవసరమైన నైపుణ్యాలు గణనీయంగా మారినప్పుడు తిరిగి శిక్షణ పొందడానికి, నేర్చుకుంటూ ఉండడానికి, మార్పులను దాటడానికి పనిచేసే మార్గాలు ఇంకా ఉన్నాయా అని ధృవీకరణ తనిఖీ చేయాలి.
 
-**అనుచ్ఛేదం IV-C** (*జీవితాంత, అనుకూల అభ్యసనం, సవాలు చేయగలగడం*) కోరినట్లు, వ్యవస్థ ర్యాంకింగ్, గ్రేడింగ్, సిఫార్సు, స్థానం నిర్ణయాలను చూడగలరా, ఆడిట్ చేయగలరా, సవాలు చేయగలరా అనీ సమీక్షకులు పరీక్షించాలి. ఈ పరీక్ష ఎంత కఠినంగా ఉండాలనేది పణంగా ఉన్నదాని స్థాయిపై ([భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality)), సంజ్ఞ ప్రాణులు వ్యవస్థపై ఎంతగా ఆధారపడుతున్నారనే దానిపై ([ఆధారం](../../core_05.040_band_continuity.md#dependency)) ఆధారపడుతుంది.
+**అనుచ్ఛేదం IV-C** (*జీవితాంత, అనుకూల అభ్యసనం, సవాలు చేయగలగడం*) కోరినట్లు, వ్యవస్థ ర్యాంకింగ్, గ్రేడింగ్, సిఫార్సు, స్థానం నిర్ణయాలను చూడగలరా, ఆడిట్ చేయగలరా, సవాలు చేయగలరా అనీ సమీక్షకులు పరీక్షించాలి. ఈ పరీక్ష ఎంత కఠినంగా ఉండాలనేది పణంగా ఉన్నదాని స్థాయిపై ([భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality)), సంజ్ఞ ప్రాణులు వ్యవస్థపై ఎంతగా ఆధారపడుతున్నారనే దానిపై ([ఆధారం](../../core_05.040_band_continuity.md#dependency)) ఆధారపడుతుంది.
 
 సమీక్షకులు వీటిని గమనించాలి:
 
@@ -1087,8 +1087,8 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
   - [వ్యవస్థాంతర వనరుల వెలికితీత](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [అనుపాతిక వ్యవస్థాంతర మద్దతు](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [ఆధారం](../../core_05.040_band_continuity.md#dependency),
-  - [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness),
-  - [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality),
+  - [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality),
   - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint), మరియు
   - [స్థిరత్వం](../../core_05.040_band_continuity.md#sustainability) (అధ్యాయం ఐదు).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
@@ -1163,8 +1163,8 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
     - పర్యావరణ వ్యవస్థలో తిరిగి పెట్టుబడి; మరియు
     - పర్యావరణ భారాన్ని పూడ్చడం లేదా పునరుద్ధరించడం.
   - **సరిపోతుందా అనే పరీక్ష:** [అనుపాతిక వ్యవస్థాంతర మద్దతు](../../core_05.040_band_continuity.md#proportionate-cross-system-support) లేబుళ్లు లేదా ఒక్కసారి చేసే బదిలీలు కాకుండా, వాస్తవంగా సరిపోతుందా అని అడుగుతుంది. దీన్ని కింది వాటి కింద నిర్ణయిస్తారు:
-    - [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness), మరియు
-    - [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality),
+    - [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness), మరియు
+    - [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality),
     అలాగే కింది వాటి ప్రకారం స్థాయి నిర్ణయిస్తారు:
     - [పర్యావరణ పాదముద్ర](../../core_05.040_band_continuity.md#ecological-footprint), మరియు
     - [స్థిరత్వం](../../core_05.040_band_continuity.md#sustainability).
@@ -1188,7 +1188,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 - **వ్యవస్థ ఏమి తీసుకుంటుంది?** **అనుచ్ఛేదం V-A** (*ఆధార మ్యాపింగ్, వనరుల ప్రవాహ పారదర్శకత*) కోరే ఆధార వ్యవస్థల పత్రబద్ధ మ్యాపులు, ఆడిట్ చేయగల వనరుల ప్రవాహ రికార్డులు, వ్యవస్థ ఆధారపడే ఉమ్మడి మౌలిక సదుపాయాలు లేదా పునాదుల నుంచి తీసుకునే వనరులు, వస్తువులు, సేవలు, శ్రమ, సమాచారం లేదా డబ్బు ఏవో చూపుతున్నాయా?
 - **వ్యవస్థ తిరిగి ఏమి ఇస్తుంది?** దాని తిరుగు ప్రవాహాలు — వనరులు, వస్తువులు, సేవలు, శ్రమ, సమాచారం లేదా డబ్బు — [అనుపాతిక వ్యవస్థాంతర మద్దతు](../../core_05.040_band_continuity.md#proportionate-cross-system-support) కింద సరిపడ మద్దతుగా నిజంగా కూడుతున్నాయా?
 
-[వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness), [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) కింద, కింది అంశాలను పరిగణనలోకి తీసుకుని, రెండింటినీ న్యాయం, అనుపాతికత కోసం ధృవీకరణ అంచనా వేయాలి:
+[వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness), [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) కింద, కింది అంశాలను పరిగణనలోకి తీసుకుని, రెండింటినీ న్యాయం, అనుపాతికత కోసం ధృవీకరణ అంచనా వేయాలి:
 
 - ఉమ్మడి మౌలిక సదుపాయం ఎంత కీలకం ([§2 వ్యవస్థ వర్గ మూల్యాంకనం](#2-system-class-evaluation) కింద దానికి వర్గం కేటాయించి ఉంటే ఆ వర్గం);
 - ఆధారం ఎంత ఏకపక్షంగా ఉంది;
@@ -1258,12 +1258,12 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 - పూర్వస్రోతాలు:
   - [భాగం C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*రికార్డు విషయాలు*);
   - [§2](#2-system-class-evaluation) (*వ్యవస్థ వర్గ మూల్యాంకనం*); భాగస్వామ్య కొలతల కుటుంబం (*రాజ్యాంగ కొలతగా వాస్తవ న్యాయం, రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం*); **అనుచ్ఛేదం VI-C** (*వివక్ష-నిషేధం*);
-  - [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness),
-  - [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics),
-  - [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [భాష, సంస్కృతి, వారసత్వం](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [అవసరత](../../core_05.035_band_accountability.md#necessity), మరియు
-  - [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) (అధ్యాయం ఐదు).
+  - [అవసరత](../../definitions/harm_and_proportionality.md#necessity), మరియు
+  - [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) (అధ్యాయం ఐదు).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
   - [§3.1 న్యాయం](core_01_a_values_principles.md#31-fairness) (ముఖ్యంగా [§3.1.2 ప్రయోజనాలు, భారాలు](core_01_a_values_principles.md#312-benefits-and-burdens)), మరియు
   - [§11.4 వనరులు, ఆధారాల కేంద్రీకరణ](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*ద్వారపాలకత్వం; §5.4.2లో స్థాయి పెంపు*).
@@ -1272,7 +1272,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
   - [భాగం C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*రికార్డు సమగ్రత*);
   - [భాగం C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*ధృవీకరించిన ఇన్‌పుట్ ద్వారం*);
   - [భాగం B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*వివక్ష నమూనాల వల్ల అనుసరణ లోపం, ప్రతినిధి సూచకాల ద్వారా తప్పించుకోవడం*).
-- వీటితో చదవండి: ధృవీకరణ ఫోరం, పరిపాలనా లేదా అమలు ప్రాప్యతకు ద్వారం వేస్తున్న చోట **అనుచ్ఛేదం VI-C** (*వివక్ష-నిషేధం*)లోని తీర్పు, కార్యాచరణ బాధ్యత; [*వివక్ష-నిషేధం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేత ద్వారపాలకత్వం, **అనుచ్ఛేదం VII-E** (*పెద్దల సమ్మత వాణిజ్య లైంగిక సేవలు, లైంగిక దోపిడీ*) స్థితి*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- వీటితో చదవండి: ధృవీకరణ ఫోరం, పరిపాలనా లేదా అమలు ప్రాప్యతకు ద్వారం వేస్తున్న చోట **అనుచ్ఛేదం VI-C** (*వివక్ష-నిషేధం*)లోని తీర్పు, కార్యాచరణ బాధ్యత; [*వివక్ష-నిషేధం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేత ద్వారపాలకత్వం, **అనుచ్ఛేదం VII-E** (*పెద్దల సమ్మత వాణిజ్య లైంగిక సేవలు, లైంగిక దోపిడీ*) స్థితి*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - ఉపవిభాగాలు:
   - [§5.4.1](#541-evaluation-requirement) (*మూల్యాంకన అవసరం*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*వ్యవస్థ వర్గ స్థాయి, పెంపు*);
@@ -1287,7 +1287,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 భౌతిక ప్రభావం చూపే వ్యవస్థ సంజ్ఞ ప్రాణుల మధ్య భౌతికంగా వర్గీకరించినా, ర్యాంకులు ఇచ్చినా, ధరలు నిర్ణయించినా, ప్రవేశాన్ని నియంత్రించినా, మినహాయించినా లేదా భారాలు, ప్రయోజనాలు కేటాయించినా — అర్హత నియమాలు, నమూనా లక్షణాలు, ర్యాంకింగ్ తర్కం, వేదిక విధానం లేదా ఇలాంటి నిర్ణయ మార్గాల ద్వారా — ఈ విభాగం వర్తిస్తుంది.
 
-భౌతిక ప్రాముఖ్యత సంకేతం వర్తించే చోట, వ్యవస్థ అనుసరణ ధృవీకరణ **అనుచ్ఛేదం VI-C** (*వివక్ష-నిషేధం*), [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness), [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) కింద **వివక్ష-నిషేధాన్ని** మూల్యాంకనం చేయాలి.
+భౌతిక ప్రాముఖ్యత సంకేతం వర్తించే చోట, వ్యవస్థ అనుసరణ ధృవీకరణ **అనుచ్ఛేదం VI-C** (*వివక్ష-నిషేధం*), [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness), [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) కింద **వివక్ష-నిషేధాన్ని** మూల్యాంకనం చేయాలి.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 మూల్యాంకన అవసరం
@@ -1296,16 +1296,16 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 వ్యవస్థపై భౌతికంగా ఆధారపడే నిర్ణయ మార్గాలు కింది వాటి ఆధారంగా సంజ్ఞ ప్రాణులపై భౌతిక భారాలు, మినహాయింపులు లేదా హానులు మోపుతున్నాయా అని ధృవీకరణ ప్రక్రియ నిర్ణయించాలి:
 
-- [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics);
+- [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics);
 - వాటికి ప్రతినిధి సూచకాలు; లేదా
 - [భాష, సంస్కృతి, వారసత్వం](../../core_05.040_band_continuity.md#language-culture-and-heritage) కింద ప్రత్యేకతలతో సహా, వాటికి కార్యాచరణలో ప్రత్యామ్నాయంగా వాడే ఏకపక్ష సమూహ విభజనలు.
 
 [భౌతిక పణం](core_00_preamble.md#material-stake)ను బట్టి స్థాయిని నిర్ణయించి, మూల్యాంకనం:
 
-- [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness) కింద భారాలు, ప్రయోజనాల నమూనాలను పరీక్షించాలి; మరియు
-- [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) కింద ప్రతినిధి సూచకాల లేదా అసమాన ప్రభావ ప్రమాదాన్ని పరీక్షించాలి.
+- [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness) కింద భారాలు, ప్రయోజనాల నమూనాలను పరీక్షించాలి; మరియు
+- [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) కింద ప్రతినిధి సూచకాల లేదా అసమాన ప్రభావ ప్రమాదాన్ని పరీక్షించాలి.
 
-పత్రబద్ధమైన [అవసరత](../../core_05.035_band_accountability.md#necessity), [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality), వాస్తవ న్యాయం సమర్థించినప్పుడే భిన్నమైన వ్యవహారం ఆమోదయోగ్యం. నామమాత్ర తటస్థత, ప్రకటించిన ఉద్దేశం లేదా లేబుల్ ఒక్కటిని కాకుండా, కార్యాచరణ ప్రభావాన్ని మూల్యాంకనం ప్రతిబింబించాలి.
+పత్రబద్ధమైన [అవసరత](../../definitions/harm_and_proportionality.md#necessity), [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality), వాస్తవ న్యాయం సమర్థించినప్పుడే భిన్నమైన వ్యవహారం ఆమోదయోగ్యం. నామమాత్ర తటస్థత, ప్రకటించిన ఉద్దేశం లేదా లేబుల్ ఒక్కటిని కాకుండా, కార్యాచరణ ప్రభావాన్ని మూల్యాంకనం ప్రతిబింబించాలి.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 వ్యవస్థ వర్గ స్థాయి, పెంపు
@@ -1346,15 +1346,15 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 - పూర్వస్రోతాలు:
   - [భాగం C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*రికార్డు విషయాలు*);
   - [§2](#2-system-class-evaluation) (*వ్యవస్థ వర్గ మూల్యాంకనం*); భాగస్వామ్య కొలతల కుటుంబం (*రాజ్యాంగ కొలతగా అందుబాటు*); **అనుచ్ఛేదం VI-D** (*అందుబాటు*);
-  - [అందుబాటు](../../core_05.055_band_participation.md#accessibility),
-  - [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality),
+  - [అందుబాటు](../../definitions/community_and_fairness.md#accessibility),
+  - [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality),
   - [ఆధారం](../../core_05.040_band_continuity.md#dependency),
-  - [అర్థవంతమైన అభికర్తృత్వం](../../core_05.055_band_participation.md#meaningful-agency),
-  - [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics),
-  - [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness),
-  - [అవసరత](../../core_05.035_band_accountability.md#necessity), మరియు
-  - [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality) (అధ్యాయం ఐదు).
+  - [అర్థవంతమైన అభికర్తృత్వం](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [అవసరత](../../definitions/harm_and_proportionality.md#necessity), మరియు
+  - [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality) (అధ్యాయం ఐదు).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
   - [§3.1.5 ప్రస్తుత సామర్థ్యం, ముందస్తు సహాయం](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2లో మారుతున్న అవసరాలు; §5.5.3లో స్పందనలేమికి రక్షణలు*),
   - [§7.1 పరిమితి క్రమశిక్షణ](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1395,7 +1395,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 
 విద్యలో అందుబాటు **అనుచ్ఛేదం IV-A** (*సమాన విద్యా ప్రాప్యత*) కిందే ఉంటుంది; ఇక్కడి ఏదీ దాన్ని సంకుచితం చేయదు.
 
-ఇది వర్తించినప్పుడు, **అనుచ్ఛేదం VI-D** (*అందుబాటు*), [అందుబాటు](../../core_05.055_band_participation.md#accessibility) కింద ధృవీకరణ **అందుబాటును** మూల్యాంకనం చేయాలి. ఈ విభాగం కింది వాటిని నిర్దేశించదు:
+ఇది వర్తించినప్పుడు, **అనుచ్ఛేదం VI-D** (*అందుబాటు*), [అందుబాటు](../../definitions/community_and_fairness.md#accessibility) కింద ధృవీకరణ **అందుబాటును** మూల్యాంకనం చేయాలి. ఈ విభాగం కింది వాటిని నిర్దేశించదు:
 
 - సౌకర్యాల జాబితాలు;
 - ఇంటర్‌ఫేస్ ప్రమాణాలు;
@@ -1407,7 +1407,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 మూల్యాంకన అవసరం
 
-కేవలం అధికారిక ఫీచర్లు, డిఫాల్ట్ ఇంటర్‌ఫేసులు లేదా కాగితంపై ఉన్న సౌకర్యాలు ఉన్నాయా అని మాత్రమే కాకుండా, వ్యవస్థ నియంత్రించే రంగాల్లో సంజ్ఞ ప్రాణులు నిజంగా పాల్గొనగలరా అని ధృవీకరణ తనిఖీ చేయాలి. [అందుబాటు](../../core_05.055_band_participation.md#accessibility) కింద భాగస్వామ్యంపై వాస్తవ ప్రభావాన్ని పరీక్షించాలి; [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality), [ఆధారం](../../core_05.040_band_continuity.md#dependency) ప్రకారం దాని స్థాయిని నిర్ణయించాలి.
+కేవలం అధికారిక ఫీచర్లు, డిఫాల్ట్ ఇంటర్‌ఫేసులు లేదా కాగితంపై ఉన్న సౌకర్యాలు ఉన్నాయా అని మాత్రమే కాకుండా, వ్యవస్థ నియంత్రించే రంగాల్లో సంజ్ఞ ప్రాణులు నిజంగా పాల్గొనగలరా అని ధృవీకరణ తనిఖీ చేయాలి. [అందుబాటు](../../definitions/community_and_fairness.md#accessibility) కింద భాగస్వామ్యంపై వాస్తవ ప్రభావాన్ని పరీక్షించాలి; [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality), [ఆధారం](../../core_05.040_band_continuity.md#dependency) ప్రకారం దాని స్థాయిని నిర్ణయించాలి.
 
 సమీక్షకులు వీటిని గమనించాలి:
 
@@ -1417,12 +1417,12 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 - [సంజ్ఞ ప్రాణుల మినహాయింపు-నిషేధం](../../core_05.055_band_participation.md#sentience-non-exclusion)కు విరుద్ధమైన మినహాయింపులు; మరియు
 - సమయ పట్టిక, వేదిక ఎంపిక, ఆధారపత్రం, గణన వనరుల ప్రాప్యత లేదా ఇలాంటి యంత్రాంగాల ద్వారా సంజ్ఞ ప్రాణులను పరోక్షంగా వెలుపల ఉంచే రూపకల్పన (ప్రతినిధి సూచకం ద్వారా నిరాకరణ).
 
-సౌకర్యాల రూపకల్పనలో [రక్షిత లక్షణాలు](../../core_05.055_band_participation.md#protected-characteristics), [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)నూ ధృవీకరణ వర్తింపజేయాలి. సౌకర్యంపై ఏ పరిమితినైనా పత్రబద్ధం చేసి, [అవసరత](../../core_05.035_band_accountability.md#necessity), [అనుపాతికత](../../core_05.035_band_accountability.md#proportionality), [వాస్తవ న్యాయం](../../core_05.055_band_participation.md#substantive-fairness) నెరవేర్చాలి.
+సౌకర్యాల రూపకల్పనలో [రక్షిత లక్షణాలు](../../definitions/community_and_fairness.md#protected-characteristics), [రక్షిత లక్షణాల ప్రతినిధి సూచకాలు, అసమాన ప్రభావం](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)నూ ధృవీకరణ వర్తింపజేయాలి. సౌకర్యంపై ఏ పరిమితినైనా పత్రబద్ధం చేసి, [అవసరత](../../definitions/harm_and_proportionality.md#necessity), [అనుపాతికత](../../definitions/harm_and_proportionality.md#proportionality), [వాస్తవ న్యాయం](../../definitions/community_and_fairness.md#substantive-fairness) నెరవేర్చాలి.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 పరిధిలోని ప్రొఫైళ్లు
 
-[అందుబాటు](../../core_05.055_band_participation.md#accessibility) కింద పరిధిలో ఉన్న ప్రతి సంజ్ఞ ప్రాణి రూపం, సామర్థ్య ప్రొఫైల్‌కు కాగితపు అనుసరణను కాకుండా వాస్తవ భాగస్వామ్యాన్ని మూల్యాంకనం పరీక్షించాలి:
+[అందుబాటు](../../definitions/community_and_fairness.md#accessibility) కింద పరిధిలో ఉన్న ప్రతి సంజ్ఞ ప్రాణి రూపం, సామర్థ్య ప్రొఫైల్‌కు కాగితపు అనుసరణను కాకుండా వాస్తవ భాగస్వామ్యాన్ని మూల్యాంకనం పరీక్షించాలి:
 
 - **లెక్కించే ప్రొఫైళ్లు:** ఇంద్రియ, జ్ఞాన, చలన, సంభాషణ ప్రొఫైళ్లు; సంజ్ఞ ప్రాణి తన ఆధార-పదార్థం (**ఆధార-పదార్థ ఇంటర్‌ఫేస్**) ద్వారా లేదా గణన (**గణన ఇంటర్‌ఫేస్**) ద్వారా ఎలా అనుసంధానమవుతాడో తెలిపే ప్రొఫైళ్లు; అలాగే ఇలాంటి ప్రొఫైళ్లు.
 - **కాలంతో అవసరాలు మారడం:** ప్రొఫైళ్లు **స్థిరమైనవి** (అలాగే ఉంటాయి), **అప్పుడప్పుడు వచ్చేవి** (వచ్చి పోతాయి) లేదా **అభివృద్ధి చెందేవి** (సంజ్ఞ ప్రాణి ఎదుగుదలతో మారుతాయి) కావచ్చు. మూడింటినీ ఒకే విధంగా కవర్ చేస్తారు; [అధ్యాయం ఒకటి §3.1.5 ప్రస్తుత సామర్థ్యం, ముందస్తు సహాయం](core_01_a_values_principles.md#315-present-capability-and-proactive-help) ప్రకారం, ముందు ఏమి చేయగలిగారు లేదా ఒక లేబుల్ ఆధారంగా కాకుండా, ఇప్పుడు సంజ్ఞ ప్రాణి ఏమి చేయగలరో బట్టి ఒక్కొక్కదాన్నీ అంచనా వేస్తారు.
@@ -1469,11 +1469,11 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
   - [నమ్మదగినత](../../core_05.040_band_continuity.md#trustworthiness),
   - [నమ్మకం](../../core_05.040_band_continuity.md#trust),
   - [నమ్మకం క్షీణత, తప్పుదారి పట్టించే ఆధారపడటం](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [సవాలు చేయగలగడం](../../core_05.035_band_accountability.md#contestability),
-  - [పరిహారం, సరిదిద్దడం](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [ప్రోత్సాహకాల అనుసరణ](core_05_band_integrative.md#incentive-alignment),
+  - [సవాలు చేయగలగడం](../../definitions/accountability_and_redress.md#contestability),
+  - [పరిహారం, సరిదిద్దడం](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [ప్రోత్సాహకాల అనుసరణ](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [తిరోగమనయోగ్యత](../../core_05.040_band_continuity.md#reversibility),
-  - [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality),
+  - [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality),
   - [ఆధారం](../../core_05.040_band_continuity.md#dependency), మరియు
   - [ప్రమాదం](../../core_05.040_band_continuity.md#risk) (అధ్యాయం ఐదు).
 - పూర్వస్రోతాలు: సూత్రాలు: అధ్యాయం ఒకటి
@@ -1531,7 +1531,7 @@ L, P వర్గాలతో సహా ప్రతి వ్యవస్థ �
 - వ్యవస్థలోని బహుమతులు మోసాన్ని లేదా నిబంధనలు ఉల్లంఘించడాన్ని ప్రోత్సహిస్తున్నాయా (**అనుచ్ఛేదం XIII-D** (*ప్రోత్సాహకాల అనుసరణ పరిమితి*)); మరియు
 - ప్రాముఖ్యత ఉన్న చోట, వైఫల్యాలను దాచకుండా లేదా ఎవరి హక్కులనైనా నిశ్శబ్దంగా తొలగించకుండా వ్యవస్థ నిజాయితీగా కోలుకోగలదా (**అనుచ్ఛేదం XIII-F** (*స్థైర్యం, స్వీయ-స్వస్థత కనీస ప్రమాణం*)).
 
-పరీక్ష స్థాయిని [భౌతిక ప్రాముఖ్యత](../../core_05.050_band_oversight.md#materiality), [ఆధారం](../../core_05.040_band_continuity.md#dependency), [ప్రమాదం](../../core_05.040_band_continuity.md#risk) ప్రకారం నిర్ణయిస్తారు.
+పరీక్ష స్థాయిని [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality), [ఆధారం](../../core_05.040_band_continuity.md#dependency), [ప్రమాదం](../../core_05.040_band_continuity.md#risk) ప్రకారం నిర్ణయిస్తారు.
 
 కాలం, స్థాయి, ఆధార సంబంధాలన్నింటిలోనూ కార్యాచరణ ప్రభావాన్ని మూల్యాంకనం ప్రతిబింబించాలి; కిందివాటిని కాదు:
 

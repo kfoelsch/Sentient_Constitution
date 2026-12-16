@@ -77,19 +77,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সাংবিধানিক বিচার ও বিরোধ নিষ্পত্তি](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [প্রক্রিয়াগত ন্যায্যতা](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [সময়োচিত নিষ্পত্তি](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [পুনরুদ্ধারমূলক ন্যায়বিচার](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [নিরীক্ষণযোগ্যতা](core_05_band_oversight.md#নরকষযগযত) · [O](core_05_band_oversight.md#নরকষযগযত) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [চ্যালেঞ্জযোগ্যতা](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [স্বচ্ছতা](core_05_band_oversight.md#সবচছত) · [O](core_05_band_oversight.md#সবচছত) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [সাংবিধানিক বিচার ও বিরোধ নিষ্পত্তি](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [প্রক্রিয়াগত ন্যায্যতা](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [সময়োচিত নিষ্পত্তি](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [পুনরুদ্ধারমূলক ন্যায়বিচার](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [নিরীক্ষণযোগ্যতা](definitions/transparency_and_audit.md#নরকষযগযত) · [O](definitions/transparency_and_audit.md#নরকষযগযত) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [চ্যালেঞ্জযোগ্যতা](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [স্বচ্ছতা](definitions/transparency_and_audit.md#সবচছত) · [O](definitions/transparency_and_audit.md#সবচছত) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
 <br>
 
-*সহজ কথায়: **Article XXVI** (*সময়মতো পশ্চাৎদৃষ্টিমূলক পর্যালোচনা ও পুনরুদ্ধারমূলক সামঞ্জস্য*) হলো দ্বন্দ্ব-সমাধান ও পর্যালোচনার Rights Floor, এবং **Article XX** (*যাচাইকৃত লঙ্ঘনের পর ন্যায়বিচার*)-এর পরিপূরক। sentient, system বা institution-গুলোর মধ্যে সাংবিধানিক Rights Floor নিয়ে সংঘাত হলে উত্তর হওয়া উচিত ন্যায্য, ব্যবহারযোগ্য ও বিতর্কযোগ্য প্রক্রিয়া — অনির্দিষ্ট বিলম্ব বা স্থায়ী জরুরি অবস্থা নয়। জরুরি অবস্থা বা গুরুতর অধিকার-সংঘাতের পর system-গুলোকে সৎভাবে ফিরে দেখতে হবে, যা প্রকাশ করা যায় তা প্রকাশ করতে হবে, Constitutional Collision Record-এ অধিকার-সংঘাত মেটাতে হবে এবং বাস্তব সুরক্ষার সঙ্গে পুনরুদ্ধারকে যুক্ত রাখতে হবে — ঝুঁকির গুরুত্বের সঙ্গে সামঞ্জস্যপূর্ণ সময়সীমায়। [সময়ানুবর্তিতা](core_05_apex_timeliness_leg.md#timeliness-constitutional) প্রতিটি ধাপকে বাধ্য করে: তা না হলে ক্ষতি অমীমাংসিত থাকা অবস্থায় অন্য কর্তব্যগুলো অর্থহীন হয়ে পড়ে.*
+*সহজ কথায়: **Article XXVI** (*সময়মতো পশ্চাৎদৃষ্টিমূলক পর্যালোচনা ও পুনরুদ্ধারমূলক সামঞ্জস্য*) হলো দ্বন্দ্ব-সমাধান ও পর্যালোচনার Rights Floor, এবং **Article XX** (*যাচাইকৃত লঙ্ঘনের পর ন্যায়বিচার*)-এর পরিপূরক। sentient, system বা institution-গুলোর মধ্যে সাংবিধানিক Rights Floor নিয়ে সংঘাত হলে উত্তর হওয়া উচিত ন্যায্য, ব্যবহারযোগ্য ও বিতর্কযোগ্য প্রক্রিয়া — অনির্দিষ্ট বিলম্ব বা স্থায়ী জরুরি অবস্থা নয়। জরুরি অবস্থা বা গুরুতর অধিকার-সংঘাতের পর system-গুলোকে সৎভাবে ফিরে দেখতে হবে, যা প্রকাশ করা যায় তা প্রকাশ করতে হবে, Constitutional Collision Record-এ অধিকার-সংঘাত মেটাতে হবে এবং বাস্তব সুরক্ষার সঙ্গে পুনরুদ্ধারকে যুক্ত রাখতে হবে — ঝুঁকির গুরুত্বের সঙ্গে সামঞ্জস্যপূর্ণ সময়সীমায়। [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-constitutional) প্রতিটি ধাপকে বাধ্য করে: তা না হলে ক্ষতি অমীমাংসিত থাকা অবস্থায় অন্য কর্তব্যগুলো অর্থহীন হয়ে পড়ে.*
 
 এই Article, [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) প্রয়োগ করে **Article XX** (*যাচাইকৃত লঙ্ঘনের পর ন্যায়বিচার*)-এর অধীনে ন্যায়বিচারমূলক ব্যবস্থার পরে বা পাশাপাশি এবং [Chapter Fifteen §6.1 জরুরি ব্যবস্থা ও তা চালিয়ে যাওয়ার দায়](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden)-এর অধীনে জরুরি ব্যবস্থার পরে বা পাশাপাশি সমাধানের জীবনচক্রে কাজ করে; এটি [দুই সাংবিধানিক লক্ষ্য](../../core_00.000_preamble.md#two-constitutional-aims) — **সমৃদ্ধি** ও **ধারাবাহিকতা** — অনুসারে, [বস্তুগত স্বার্থের](../../core_00.000_preamble.md#material-stake) গুরুত্ব অনুযায়ী সমন্বিত হয়:
 
@@ -97,7 +97,7 @@ flowchart TB
 - **অংশগ্রহণ** — ব্যবহারযোগ্য অধিকার-সংঘাত ও পুনরুদ্ধারমূলক সামঞ্জস্যের পথের মাধ্যমে (**অনুচ্ছেদ XXVI-B** (*অধিকার-সংঘাত পদ্ধতি ও পুনরুদ্ধারমূলক সামঞ্জস্য*));
 - **জবাবদিহি** — যুক্তিসহ নথি, আনুপাতিক প্রতিকার, এবং প্রতীকী মেরামতকে প্রকৃত সুরক্ষার বিকল্প হতে না দেওয়ার মাধ্যমে (**অনুচ্ছেদ XXVI-B** (*অধিকার-সংঘাত পদ্ধতি ও পুনরুদ্ধারমূলক সামঞ্জস্য*)).
 
-[সময়োচিততা](core_05_apex_timeliness_leg.md#timeliness-constitutional) উপরের স্তম্ভগুলিকে অতিক্রম করে এবং কার্যকর করে: গুরুত্বপূর্ণ সমস্যাগুলি **অনুচ্ছেদ XXVI-C** (*সময়োচিত নিষ্পত্তি ও বিলম্ব-বিরোধী ন্যূনতম মান*) অনুযায়ী গুরুত্ব-নির্ভর সময়সীমায় এগোতে হবে। পর্যালোচনা, সংঘাত নিষ্পত্তি বা প্রতিকার বৈধ কারণ ছাড়া থেমে গেলে আনুষ্ঠানিক অংশগ্রহণ, তদারকি বা জবাবদিহির কাঠামো এই অনুচ্ছেদের শর্ত পূরণ করে না ([সময়োচিততা](core_05_apex_timeliness_leg.md#timeliness-constitutional-a), অধ্যায় পাঁচ)।
+[সময়োচিততা](definitions/apex_timeliness_leg.md#timeliness-constitutional) উপরের স্তম্ভগুলিকে অতিক্রম করে এবং কার্যকর করে: গুরুত্বপূর্ণ সমস্যাগুলি **অনুচ্ছেদ XXVI-C** (*সময়োচিত নিষ্পত্তি ও বিলম্ব-বিরোধী ন্যূনতম মান*) অনুযায়ী গুরুত্ব-নির্ভর সময়সীমায় এগোতে হবে। পর্যালোচনা, সংঘাত নিষ্পত্তি বা প্রতিকার বৈধ কারণ ছাড়া থেমে গেলে আনুষ্ঠানিক অংশগ্রহণ, তদারকি বা জবাবদিহির কাঠামো এই অনুচ্ছেদের শর্ত পূরণ করে না ([সময়োচিততা](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), অধ্যায় পাঁচ)।
 
 সাংবিধানিক অধিকার-ন্যূনতম মানকে প্রভাবিত করে এমন সংবেদনশীল সত্তা, ব্যবস্থা ও প্রতিষ্ঠানের বিরোধ এমন প্রক্রিয়ায় নিষ্পত্তিযোগ্য হতে হবে যা:
 - স্বচ্ছ;
@@ -106,7 +106,7 @@ flowchart TB
 - চ্যালেঞ্জযোগ্য;
 - বাস্তবে ব্যবহারযোগ্য।
 
-সাংবিধানিক অর্থে বিচার ও বিরোধ নিষ্পত্তি **অধ্যায় পাঁচ**-এ [*বিচার ও বিরোধ নিষ্পত্তি*](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) এবং [*সময়োচিত নিষ্পত্তি*](../../core_05.035_band_accountability.md#timely-resolution-constitutional) হিসেবে সংজ্ঞায়িত; এগুলি [*জবাবদিহি, চ্যালেঞ্জযোগ্যতা, বিচার ও বিরোধ নিষ্পত্তি, সম্মিলিত জবাবদিহি ব্যর্থতা এবং অনিবার্য দুর্যোগ*](core_05_apex_accountability_leg.md#accountability) গুচ্ছের অন্তর্ভুক্ত।
+সাংবিধানিক অর্থে বিচার ও বিরোধ নিষ্পত্তি **অধ্যায় পাঁচ**-এ [*বিচার ও বিরোধ নিষ্পত্তি*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) এবং [*সময়োচিত নিষ্পত্তি*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) হিসেবে সংজ্ঞায়িত; এগুলি [*জবাবদিহি, চ্যালেঞ্জযোগ্যতা, বিচার ও বিরোধ নিষ্পত্তি, সম্মিলিত জবাবদিহি ব্যর্থতা এবং অনিবার্য দুর্যোগ*](definitions/apex_accountability_leg.md#accountability) গুচ্ছের অন্তর্ভুক্ত।
 
 *অনুচ্ছেদের পার্শ্ববর্তী বিধান:*
 
@@ -133,9 +133,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [নিরীক্ষণযোগ্যতা](core_05_band_oversight.md#নরকষযগযত) · [O](core_05_band_oversight.md#নরকষযগযত) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [জবাবদিহি](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [সত্য (সাংবিধানিক বাধ্যবাধকতা)](core_05_band_oversight.md#সতয-সবধনক-বনধন) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [নিরীক্ষণযোগ্যতা](definitions/transparency_and_audit.md#নরকষযগযত) · [O](definitions/transparency_and_audit.md#নরকষযগযত) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [সত্য (সাংবিধানিক বাধ্যবাধকতা)](definitions/truth_and_publication.md#সতয-সবধনক-বনধন) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -174,9 +174,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [পুনরুদ্ধারমূলক ন্যায়বিচার](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [আনুপাতিকতা](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [চ্যালেঞ্জযোগ্যতা](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [পুনরুদ্ধারমূলক ন্যায়বিচার](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [চ্যালেঞ্জযোগ্যতা](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -215,12 +215,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সময়োচিত নিষ্পত্তি](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [বিচার ও বিরোধ নিষ্পত্তি](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [সময়োচিত নিষ্পত্তি](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [বিচার ও বিরোধ নিষ্পত্তি](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [এড়ানো যায় এমন বোঝা](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [নিষ্পত্তির পথ দখল](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [গুরুত্ব](core_05_band_oversight.md#তৎপরয-নরণয) · [O](core_05_band_oversight.md#তৎপরয-নরণয) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [নিষ্পত্তির পথ দখল](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [গুরুত্ব](definitions/materiality_and_scrutiny.md#তৎপরয-নরণয) · [O](definitions/materiality_and_scrutiny.md#তৎপরয-নরণয) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -276,9 +276,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [জবাবদিহি](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [স্বচ্ছতা](core_05_band_oversight.md#সবচছত) · [O](core_05_band_oversight.md#সবচছত) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [অংশীজন](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
+- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [স্বচ্ছতা](definitions/transparency_and_audit.md#সবচছত) · [O](definitions/transparency_and_audit.md#সবচছত) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [অংশীজন](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -308,9 +308,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [স্বচ্ছতা](core_05_band_oversight.md#সবচছত) · [O](core_05_band_oversight.md#সবচছত) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [চ্যালেঞ্জযোগ্যতা](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [জবাবদিহি](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [স্বচ্ছতা](definitions/transparency_and_audit.md#সবচছত) · [O](definitions/transparency_and_audit.md#সবচছত) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [চ্যালেঞ্জযোগ্যতা](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -375,11 +375,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [Accountability](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Proportionality](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Proportionality](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [Wellbeing](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [Evidence Preservation](core_05_band_oversight.md#পরমণ-সরকষণ) · [O](core_05_band_oversight.md#পরমণ-সরকষণ) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [Necessity](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [Evidence Preservation](definitions/transparency_and_audit.md#পরমণ-সরকষণ) · [O](definitions/transparency_and_audit.md#পরমণ-সরকষণ) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [Necessity](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -454,9 +454,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [জবাবদিহি](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [প্রয়োজনীয়তা](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [আনুপাতিকতা](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [প্রয়োজনীয়তা](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -498,8 +498,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [নিরীক্ষণযোগ্যতা](core_05_band_oversight.md#নরকষযগযত) · [O](core_05_band_oversight.md#নরকষযগযত) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [জবাবদিহি](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [নিরীক্ষণযোগ্যতা](definitions/transparency_and_audit.md#নরকষযগযত) · [O](definitions/transparency_and_audit.md#নরকষযগযত) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [প্রত্যাবর্তনযোগ্যতা](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
 </details>
@@ -535,10 +535,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [বস্তুগত ন্যায্যতা](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [প্রয়োজনীয়তা](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [আনুপাতিকতা](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [বস্তুগত ন্যায্যতা](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [প্রয়োজনীয়তা](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -560,7 +560,7 @@ flowchart TB
 - **আবশ্যিক সুরক্ষা:** রূপান্তর-সীমিত বঞ্চনা বা প্রণোদনা কর্মসূচিকে পূরণ করতে হবে:
   - [**সর্বনিম্ন সীমাবদ্ধ, সময়সীমাবদ্ধ ও পর্যালোচনাযোগ্য বিধিনিষেধ নীতি**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle), এবং প্রমাণযোগ্য **প্রয়োজনীয়তা** ও **আনুপাতিকতা**;
   - দ্রুত নোটিশ, ঘোষিত কারণ ও বাস্তবসম্মত চ্যালেঞ্জ-পথ; এবং
-  - **অনুচ্ছেদ VI-C** ও **V-B** এবং [বস্তুগত ন্যায্যতা](../../core_05.055_band_participation.md#substantive-fairness-constitutional)-র অধীন **বৈষম্যমূলক**, **ছুতোয়** বা **নির্বাচিত** প্রয়োগের বিরুদ্ধে সুরক্ষা।
+  - **অনুচ্ছেদ VI-C** ও **V-B** এবং [বস্তুগত ন্যায্যতা](../../definitions/community_and_fairness.md#substantive-fairness-constitutional)-র অধীন **বৈষম্যমূলক**, **ছুতোয়** বা **নির্বাচিত** প্রয়োগের বিরুদ্ধে সুরক্ষা।
 - **সীমাবদ্ধ প্রভাবের নিয়ম:** যে বঞ্চনা বা সীমাবদ্ধতার প্রধান প্রভাব প্রতিকার, ক্ষতিপূরণ, সংরক্ষণ বা ভবিষ্যৎ সুরক্ষার বাইরে যায়, তার ওপর **অনুচ্ছেদ XX-B** (*সীমাবদ্ধতার ন্যূনতম মান*) প্রযোজ্য।
 - **ধ্বংসাত্মক নিষ্পত্তির ন্যূনতম মান:** ক্ষতি থামাতে রূপান্তর সম্পত্তি পৃথক বা আটকে রাখতে পারে — কিন্তু স্থায়ীভাবে কেড়ে নেওয়া, ধ্বংস করা বা সংবেদনশীল সত্তার আর্থিক স্বার্থ মুছে দেওয়ার জন্য অনেক উচ্চ মানদণ্ড দরকার। প্রয়োজন:
   - আরও শক্তিশালী নথিবদ্ধ কারণ;

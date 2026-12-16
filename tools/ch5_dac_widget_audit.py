@@ -33,7 +33,7 @@ audits. It enforces two invariants:
    the four Chapter Fourteen parts), every line inside a O/M/A/C widget that appears
    to be a widget row must match the canonical shape:
 
-       - [Subcore 3-K — Name](subcore_03.070_band_accountability.md#slug) · [O](...) · [M](...) · [A](...) · [C](...)
+       - [Subcore 3-K — Name](core_03.000_definitions_home.md#slug) · [O](...) · [M](...) · [A](...) · [C](...)
 
    and every anchor in that row must resolve to a live Chapter Three anchor.
    The single-concept inline form is also recognized:
@@ -186,7 +186,7 @@ DETAILS_CLOSE_RE = re.compile(r"^\s*</details>\s*$")
 # middle-dot with single spaces. Each href must point into Chapter Three.
 #
 # Example:
-#   - [Subcore 3-L — Wellbeing](subcore_03.075_band_continuity_2.md#wellbeing) · [Subcore 3-L — O](subcore_03.075_band_continuity_2.md#wellbeing) · [Subcore 3-L — M](subcore_03.075_band_continuity_2.md#wellbeing-a) · [Subcore 3-L — A](subcore_03.075_band_continuity_2.md#wellbeing-a) · [Subcore 3-L — C](subcore_03.075_band_continuity_2.md#wellbeing-c)
+#   - [Subcore 3-L — Wellbeing](definitions/safety_resilience_emergency.md#wellbeing) · [Subcore 3-L — O](definitions/safety_resilience_emergency.md#wellbeing) · [Subcore 3-L — M](definitions/safety_resilience_emergency.md#wellbeing-a) · [Subcore 3-L — A](definitions/safety_resilience_emergency.md#wellbeing-a) · [Subcore 3-L — C](definitions/safety_resilience_emergency.md#wellbeing-c)
 # M targets #{slug}-m when present (aim/leg apex heads); otherwise #{slug}-a
 # (leaf guidepost form interweaves Measurement with Assessment).
 ROW_RE = re.compile(
@@ -334,7 +334,7 @@ def resolve_entry_slug(lines: list[str], heading_idx: int) -> str:
     Explicit ``<a id="..."></a>`` immediately above (allowing blank lines)
     wins; otherwise auto-slug the heading text.
     """
-    m = H4_RE.match(lines[heading_idx]) or H5_RE.match(lines[heading_idx])
+    m = re.match(r"^#{3,5} (.+)$", lines[heading_idx])
     assert m is not None
     heading = m.group(1)
 
@@ -429,7 +429,10 @@ def audit_chapter_five(ch5_path: Path) -> list[str]:
     violations: list[str] = []
 
     for idx, line in enumerate(lines):
-        m = H4_RE.match(line)
+        # Independent terms and semi-independent members were H4 in the band layout.
+        # Dependent components may still carry only a partial set of bullets.
+        m = (re.match(r"^#{3,4} Def\.[A-Z]-(?:I\d+|S\d+\.\d+) ", line)
+             if ch5_path.parent.name == "definitions" else H4_RE.match(line))
         if not m:
             continue
         slug = resolve_entry_slug(lines, idx)

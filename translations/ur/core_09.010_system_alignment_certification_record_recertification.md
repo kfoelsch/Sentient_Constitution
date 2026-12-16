@@ -20,13 +20,13 @@
   - [باب دو تا چار](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (*تعریف، بوجھ، سراغ رسانی اور تصدیق کی بنیاد*);
   - [سسٹم سرٹیفکیشن ریکارڈ](../../core_05.040_band_continuity.md#system-certification-record) (*باب پانچ میں اس کا مفہوم*);
   - [مادی طور پر پابند عمل کا ریکارڈ](../../core_05.035_band_accountability.md#materially-binding-act-record);
-  - [ریکارڈ کی سالمیت](../../core_05.035_band_accountability.md#record-integrity) (*سسٹم سرٹیفکیشن ریکارڈ پر لاگو ہونے والا قابلِ اعتماد ہونے کا اصول*);
+  - [ریکارڈ کی سالمیت](../../definitions/accountability_and_redress.md#record-integrity) (*سسٹم سرٹیفکیشن ریکارڈ پر لاگو ہونے والا قابلِ اعتماد ہونے کا اصول*);
   - [باب آٹھ §8 عمل کے ریکارڈ اور قابلِ انتساب حوالگیاں](../../core_08.000_functional_independence_separation_of_duties.md#8-act-records-and-attributable-handoffs) (8.000 §8); سچائی اور علمی سالمیت کو آئینی پیمائش بنانے والا نگرانی پیمائش خاندان;
-  - [**Def.O1** *آرٹیکل XVI: آڈٹ، شفافیت اور آزاد تصدیق*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification).
+  - [**Def.O1** *آرٹیکل XVI: آڈٹ، شفافیت اور آزاد تصدیق*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - زیریں: [§9](#9-دوبارہ-سرٹیفکیشن-اور-دوبارہ-کھولنا) (*دوبارہ تصدیق اور دوبارہ کھولنا*); [§11.3](#113-تصدیق-شدہ-ان-پٹ-دروازہ-سرٹیفیکیشن-ریکارڈ-باب-ہشتم-کیفیت-تب-کھلا-سکتا-ہے-جب-وہ-محدود-سراغ-کے-قابل-چیلنج-کے-قابل-اور-ان-کے-تحت-تصدیق-شدہ-ہو) (*تصدیق شدہ اِن پٹ گیٹ*); [باب پندرہ §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*فورم کے مقدماتی ریکارڈ اور standing ریکارڈ کے تنازعات*) (15.000 §2.3).
 - ساتھ پڑھیں:
   - [آرٹیکل XVI: آڈٹ، شفافیت اور آزاد تصدیق](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification);
-  - [شواہد کا تحفظ](../../core_05.050_band_oversight.md#evidence-preservation);
+  - [شواہد کا تحفظ](../../definitions/transparency_and_audit.md#evidence-preservation);
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*معلومات کی اقسام اور برتاؤ*) اور [CS-6.310 — ڈیٹا کی درجہ بندیاں](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**;
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*سسٹم درجہ بندی کا طریقۂ کار*) اور [CS-9.310 — سسٹم اثرات کی درجہ بندیاں](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**;
   - **CS-6.345** (*سسٹم کا دورِ حیات*);
@@ -111,7 +111,7 @@
 <a id="82-transparency-and-auditability-of-the-system-certification-record"></a>
 #### 8.2 نظامی سرٹیفکیشن ریکارڈ کی شفافیت اور قابلِ آڈٹ ہونا
 *سادہ الفاظ میں: نظامی سرٹیفکیشن ریکارڈ تبھی کام کرتا ہے جب sentients اسے پڑھ اور جانچ سکیں۔ یہ حصہ شفافیت اور قابلِ آڈٹ ہونے کو ریکارڈ کے ٹھوس تقاضے بناتا ہے، محض تجریدی تصورات نہیں۔ ٹیٹراڈ کی **نگرانی** شاخ کے تحت نگرانی کے لیے آڈٹ لازم ہے۔ نظامی ہم آہنگی کی سرٹیفکیشن خاصا بڑا آڈٹ عمل ہے اور اسے یہ کم از کم معیار پورے کرنا ہوں گے۔ یہ [Article XVI](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*آڈٹ، شفافیت، اور آزادانہ توثیق*) یا آڈٹ کے دوسرے طریقوں کی مالک یا متبادل نہیں۔ تیسری شرط، کہ sentients جواب دے سکیں، [§10 سرٹیفکیشن کو چیلنج کرنا](#10-سرٹیفکیشن-کو-چیلنج-کرنا) میں ہے۔*
-یہ حصہ [شفافیت](../../core_05.050_band_oversight.md#transparency) اور [قابلِ آڈٹ ہونا](../../core_05.050_band_oversight.md#auditability) کو نظامی سرٹیفکیشن ریکارڈز پر لاگو کرتا ہے۔ یہ [ریکارڈ کی سالمیت](../../core_05.035_band_accountability.md#record-integrity) کے “قابلِ رسائی” اور “دوبارہ تشکیل پذیر” حصے ہیں؛ ریکارڈ کی سالمیت پورے نظامی سرٹیفکیشن ریکارڈ کا احاطہ کرتی ہے ([§8 نظامی سرٹیفکیشن ریکارڈ](#8-نظام-سرٹیفیکیشن-ریکارڈ))۔ معیاری اصطلاحات کا مقام اور ملکیت کی حدیں [تمہید — آئینی مالک رجسٹر](../../core_00.000_preamble.md#4-principles-definitions-and-rights) اور [اتھارٹی اسٹیک اور داخلی درجہ بندی](../../core_05.045_band_integrative.md#owner-non-relocation) میں ہیں۔ [آئینی ٹیٹراڈ](../../core_00.000_preamble.md#constitutional-tetrad) کے تحت:
+یہ حصہ [شفافیت](../../definitions/transparency_and_audit.md#transparency) اور [قابلِ آڈٹ ہونا](../../definitions/transparency_and_audit.md#auditability) کو نظامی سرٹیفکیشن ریکارڈز پر لاگو کرتا ہے۔ یہ [ریکارڈ کی سالمیت](../../definitions/accountability_and_redress.md#record-integrity) کے “قابلِ رسائی” اور “دوبارہ تشکیل پذیر” حصے ہیں؛ ریکارڈ کی سالمیت پورے نظامی سرٹیفکیشن ریکارڈ کا احاطہ کرتی ہے ([§8 نظامی سرٹیفکیشن ریکارڈ](#8-نظام-سرٹیفیکیشن-ریکارڈ))۔ معیاری اصطلاحات کا مقام اور ملکیت کی حدیں [تمہید — آئینی مالک رجسٹر](../../core_00.000_preamble.md#4-principles-definitions-and-rights) اور [اتھارٹی اسٹیک اور داخلی درجہ بندی](../../definitions/corpus_and_authority.md#owner-non-relocation) میں ہیں۔ [آئینی ٹیٹراڈ](../../core_00.000_preamble.md#constitutional-tetrad) کے تحت:
 **قابلِ آڈٹ ہونا** — sentients نظامی سرٹیفکیشن ریکارڈ کو دوبارہ تشکیل اور جانچ سکیں:
   - ریکارڈ ورژنز میں کیا بدلا، ہر تبدیلی کس نے، کس اختیار کے تحت، اور کس کی درخواست پر کی؛ نئے ریکارڈ کے لیے یہ بھی کہ اس کے پچھلے مکمل شدہ ریکارڈ سے کیا بدلا؛
   - [§8](#8-نظام-سرٹیفیکیشن-ریکارڈ) (*مکمل شدہ نظامی سرٹیفکیشن ریکارڈ جس کی ہر دوبارہ سرٹیفکیشن یا دوبارہ کھلی نظرثانی پیروی کرتی ہے*);
@@ -198,7 +198,7 @@
   - نظام کلاس عدمِ ہم آہنگی یا **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** کے تحت تاخیر شدہ دوبارہ جائزہ؛
   - ڈیٹا-قسم یا ہینڈلنگ عدمِ ہم آہنگی، **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** کے تحت تاخیر شدہ یا چھوٹا وقفہ وار ڈیٹا-قسم دوبارہ جائزہ؛
   - درجہ بندی عدمِ ہم آہنگی؛
-  - [منشور](../../core_05.040_band_continuity.md) ترمیم، منشور–رویہ عدمِ میل، منشور دائرے سے مادی طور پر باہر عمل، یا تاخیر شدہ وقفہ وار منشور جائزہ؛
+  - [منشور](../../core_03.000_definitions_home.md#continuity-band) ترمیم، منشور–رویہ عدمِ میل، منشور دائرے سے مادی طور پر باہر عمل، یا تاخیر شدہ وقفہ وار منشور جائزہ؛
   - اس ادارے کی حکمرانی کی خلاف ورزی جس کے پورٹ فولیو میں نظام شامل ہے (حکمرانی کی ناکامی کا تعین، حکمرانی سے متعلق بنیاد پر انکار یا منسوخی، یا کسی دوسرے نظام کی عدم مطابقت کی وجہ ادارے کو قرار دینا)؛ صرف مادی ہونے پر دوبارہ کھلے گی — [باب دہم §9.6](../../core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems) کے مطابق؛
 - **دائرہ عدمِ ہم آہنگی** سرٹیفیکیشن ریکارڈ پر عکس، بشمول:
   - [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-نظامی-دائرہ-اور-خطرے-کے-عوامل) کے تحت مادی خطرہ جائزہ یا خطرہ انکشاف نقص یا عدمِ ہم آہنگی؛
@@ -221,8 +221,8 @@
 
 تصدیق کی دو میں سے ایک حیثیت ہوتی ہے۔ ہر حیثیت کا اپنا تصدیقی وقفہ ہے، جسے [§8.1 ریکارڈ کے کم از کم مندرجات](#81-ریکارڈ-کے-کم-از-کم-مندرجات) کے مطابق نظامی تصدیقی ریکارڈ میں درج کیا جاتا ہے:
 
-- **[عارضی تصدیق](../../core_05.040_band_continuity.md#provisional-certification)** نظام کی پہلی تصدیق (نئے نافذ کردہ نظام سمیت) کی حیثیت ہے؛ اور اس نظام کی بھی جو ناکام ازسرِنو تصدیق، دوبارہ کھولی گئی جانچ یا عدم مطابقت پانے والی نئی جانچ کے بعد تصدیق حاصل کرے۔ عارضی وقفہ اسی نظامی درجے کے مکمل تصدیقی وقفے سے مختصر ہوتا ہے۔ انحصار کی حدود ریکارڈ میں درج ہوتی ہیں۔
-- **[مکمل تصدیق](../../core_05.040_band_continuity.md#full-certification)** صرف عارضی تصدیق رکھنے والے نظام کی ازسرِنو تصدیق پر، اور صرف اس صورت میں ملتی ہے جب یہ تینوں شرطیں پوری ہوں:
+- **[عارضی تصدیق](../../definitions/system_certification.md#provisional-certification)** نظام کی پہلی تصدیق (نئے نافذ کردہ نظام سمیت) کی حیثیت ہے؛ اور اس نظام کی بھی جو ناکام ازسرِنو تصدیق، دوبارہ کھولی گئی جانچ یا عدم مطابقت پانے والی نئی جانچ کے بعد تصدیق حاصل کرے۔ عارضی وقفہ اسی نظامی درجے کے مکمل تصدیقی وقفے سے مختصر ہوتا ہے۔ انحصار کی حدود ریکارڈ میں درج ہوتی ہیں۔
+- **[مکمل تصدیق](../../definitions/system_certification.md#full-certification)** صرف عارضی تصدیق رکھنے والے نظام کی ازسرِنو تصدیق پر، اور صرف اس صورت میں ملتی ہے جب یہ تینوں شرطیں پوری ہوں:
   1. منظور شدہ دستاویز کے مطابق درکار تعداد میں مسلسل صاف عارضی ازسرِنو تصدیقیں مکمل ہوں: کم از کم ایک، اور بلند نظامی درجوں کے لیے زیادہ؛
   2. فی الحال کوئی عدم مطابقت نہ ہو: ریکارڈ میں کوئی کھلی عدم مطابقت، غیر درست نقص، زائد المیعاد جانچ یا ناکام رجعتی آزمائش نہ ہو؛ اور
   3. نگرانی کا کوئی اشارہ قریب آتی عدم مطابقت نہ دکھائے: ریکارڈ کے محرکات اور رجحانی پیمانے نہ حد سے تجاوز دکھائیں، نہ اس طرف بڑھتا رجحان۔
@@ -272,7 +272,7 @@
 اگر عدم مطابقت ڈیزائن کی وجہ سے ہو:
 
 - نئے ڈیزائن کے نافذ اور تصدیق ہونے تک صاف ازسرِنو تصدیقوں کی تعداد صفر رہتی ہے؛
-- وجہ معلوم کرنے والا فورم، یا [حصہ B §6.2 نگرانی کی ترتیب](core_09.005_system_alignment_certification_record_process.md#62-نگرانی-کی-ترتیب) کے تحت اگلا مقررہ فورم، نئے ڈیزائن کو [مطابق ابتدائی وصولی کی مدت](../../core_05.040_band_continuity.md#tier-window) کے اندر تصدیق کرتا ہے، اور یہ پہلی عارضی ازسرِنو تصدیق پر بھی ہو سکتا ہے؛
+- وجہ معلوم کرنے والا فورم، یا [حصہ B §6.2 نگرانی کی ترتیب](core_09.005_system_alignment_certification_record_process.md#62-نگرانی-کی-ترتیب) کے تحت اگلا مقررہ فورم، نئے ڈیزائن کو [مطابق ابتدائی وصولی کی مدت](../../definitions/timing_and_urgency.md#tier-window) کے اندر تصدیق کرتا ہے، اور یہ پہلی عارضی ازسرِنو تصدیق پر بھی ہو سکتا ہے؛
 - نئے ڈیزائن کی تصدیق سے پہلے کی گئی **جزو جانچ** (تصدیقی مرحلے میں ایک جزو کا حصہ، جیسا کہ [حصہ B §6.1 فورم کی نگرانی اور جزو کے کردار](core_09.005_system_alignment_certification_record_process.md#61-فورم-کی-نگرانی-اور-اجزائی-کردار) میں تعریف ہے) صاف ہونے کے باوجود صاف مجموعے میں شمار نہیں ہوتی؛ اور
 - نظام چلانے کا طریقہ بدلنا اس شرط کو پورا نہیں کرتا۔
 
@@ -343,7 +343,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفات · جائزہ · تعمیل</span></strong></summary>
 
-- [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -352,7 +352,7 @@
 
 یہ دفعہ مرحلہ VI (عمل) کے ذیلی مرحلہ VIa میں [§9 دوبارہ سرٹیفکیشن اور دوبارہ کھولنا](#9-دوبارہ-سرٹیفکیشن-اور-دوبارہ-کھولنا) کے ساتھ ہے۔ یہ بتاتی ہے کہ متاثرہ فریق نظامی سرٹیفکیشن ریکارڈ کو کیسے چیلنج کریں۔ شائع شدہ ریکارڈ کا راستہ نتیجہ شائع ہونے پر کھلتا ہے ([§10.1 راستہ کب کھلتا ہے](#101-راستہ-کب-کھلتا-ہے)).
 
-[آئینی چہارگانہ](../../core_00.000_preamble.md#constitutional-tetrad) کے تحت [چیلنج پذیری](../../core_05.035_band_accountability.md#contestability) جواب دہی کو عملی بناتی اور شرکت کھلی رکھتی ہے۔ [آرٹیکل XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) کی مدتیں بروقتی نافذ کرتی ہیں۔
+[آئینی چہارگانہ](../../core_00.000_preamble.md#constitutional-tetrad) کے تحت [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability) جواب دہی کو عملی بناتی اور شرکت کھلی رکھتی ہے۔ [آرٹیکل XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) کی مدتیں بروقتی نافذ کرتی ہیں۔
 
 متاثرہ فریقوں کے پاس حقیقی چیلنج راستے ہوں۔ ریکارڈ §10.2 کے راستے بتائے، جو مواد، دائرۂ کار، درجہ بندی کے مفروضوں، شواہد پر انحصار، نگرانی کی سالمیت، نتیجے اور جاری انحصار کو چیلنج کرنے کے لیے کافی ہوں۔ طریقے مؤثر اور قابلِ رسائی ہوں، محض رسمی نہیں۔ چیلنج جائزہ دوبارہ کھولے، قابلِ اعتبار مادی غلطی یا سالمیت کے خطرے پر انحصار روک یا محدود کرے، اور قانونی اختیار والے فورم خاندان تک پہنچے۔ ذمہ داریاں نظامی کلاس اور مادی اثر کے مطابق ہوں؛ مادی اثر کے باوجود تجرباتی، اندرونی، ذاتی، الگ تھلگ یا صرف تکنیکی لیبل سے ختم نہیں ہوتیں۔
 

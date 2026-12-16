@@ -60,14 +60,14 @@
 <a id="812-classification-and-whole-system-findings"></a>
 ##### 8.1.2 분류 및 전체 시스템 조사결과
 
-- **체계 정체, 범위, 상태:** 체계, 판본, 운영자 또는 책임 있는 관리자, 범위, 주관하는 [범위 증서](../../core_05.040_band_continuity.md) 또는 동등한 공개 범위 기구 (또는 실질이 아닌 곳의 이유 있는 부재), 영향받는 공동체, 의존, 검토 상태 — 범위 증서가 있는 곳에서 인증된 범위가 증서가 말한 범위와 맞는지 포함;
+- **체계 정체, 범위, 상태:** 체계, 판본, 운영자 또는 책임 있는 관리자, 범위, 주관하는 [범위 증서](../../core_03.000_definitions_home.md#continuity-band) 또는 동등한 공개 범위 기구 (또는 실질이 아닌 곳의 이유 있는 부재), 영향받는 공동체, 의존, 검토 상태 — 범위 증서가 있는 곳에서 인증된 범위가 증서가 말한 범위와 맞는지 포함;
 <a id="813-system-data-types-record"></a>
 ##### 8.1.3 시스템 데이터 유형 기록
 
 <a id="814-rights-floor-and-domain-findings"></a>
 ##### 8.1.4 권리 바닥 및 영역 조사결과
 
-- **전체 체계 평가 소견:** [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) 아래 실질 소견, 걸리는 곳에서 체계 범위, 접근성, 프라이버시 공동 호출, 출구, 집회, 시간 일관성, 거버넌스, 유인, 다툴 수 있음 소견을 포함 — 그리고 [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) 아래 체계 위험이 범위에 있는 곳, [위험 평가](../../core_05.040_band_continuity.md#risk-evaluation) 소견과 [위험 공개](../../core_05.050_band_oversight.md#risk-disclosure) 자세 (청중 또는 라우팅, 시기, 보류와 대체, 미해결 결함 또는 조건)를, 따로 이름 붙은 위험 공개 기록이 아니라 이 기록 위에 말함;
+- **전체 체계 평가 소견:** [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) 아래 실질 소견, 걸리는 곳에서 체계 범위, 접근성, 프라이버시 공동 호출, 출구, 집회, 시간 일관성, 거버넌스, 유인, 다툴 수 있음 소견을 포함 — 그리고 [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) 아래 체계 위험이 범위에 있는 곳, [위험 평가](../../core_05.040_band_continuity.md#risk-evaluation) 소견과 [위험 공개](../../definitions/transparency_and_audit.md#risk-disclosure) 자세 (청중 또는 라우팅, 시기, 보류와 대체, 미해결 결함 또는 조건)를, 따로 이름 붙은 위험 공개 기록이 아니라 이 기록 위에 말함;
 - **체계 분류 기록:** [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)가 요구하는 [체계 분류 기록](../../core_05.040_band_continuity.md#system-classification-record) — 또는 CS-3 아래 요구되는 내용 — 다음을 포함:
   - 체계 등급 배정;
   - 의존 유형;
@@ -76,8 +76,8 @@
 - **체계 데이터 유형 기록:** [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)가 요구하는 [체계 데이터 유형 기록](../../core_05.040_band_continuity.md#system-data-types-record) — 또는 CS-2 아래 요구되는 내용 — 다음을 포함:
   - 실질로 범위에 있는 데이터 유형과 의지한 취급, 분리, 수명주기, 기반시설 보증 가정;
   - 가장 최근의 주기적 데이터 유형 재평가 (날짜 또는 주기 식별자, 등급과 영향에 맞춰 세기 조절된 주기, 실질 재유형) **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**와 **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** 아래;
-  - [귀속 가능 행위](../../core_05.035_band_accountability.md#attributable-action)와 [귀속 완전성](../../core_05.035_band_accountability.md#attribution-integrity)을 받칠 충분한 귀속 능력; 그리고
-  - Type O 기준선이 적용되는 곳, [공개 감독 기준선 공개](../../core_05.050_band_oversight.md#public-oversight-baseline-disclosure)가 인증된 범위를 어떻게 덮는지 (의지한 범위 증서 칸, 경계 소견, 덮임 공백 또는 조건);
+  - [귀속 가능 행위](../../definitions/accountability_and_redress.md#attributable-action)와 [귀속 완전성](../../definitions/accountability_and_redress.md#attribution-integrity)을 받칠 충분한 귀속 능력; 그리고
+  - Type O 기준선이 적용되는 곳, [공개 감독 기준선 공개](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)가 인증된 범위를 어떻게 덮는지 (의지한 범위 증서 칸, 경계 소견, 덮임 공백 또는 조건);
 - **생태 발자국 평가:** [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)가 요구하는 귀속 가능한 환경 부담, 수명주기와 의존 귀속 가정, 공개 자세, 발자국 구성 요소 소견;
 - **체계 간 자원의 책임 있는 관리 평가:** **제 IV조** (*자원 배분, 의존, 생태계 자금*) 실질성 방아쇠가 적용되는 곳에서 [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)이 요구하는 의존 체계 지도와 자원 흐름 소견, [비례하는 체계 간 기여](../../core_05.040_band_continuity.md#proportionate-cross-system-support) 충분성 소견, 체계 간 공정 구성 요소 소견;
 <a id="815-technical-evidence-and-review-findings"></a>
@@ -200,18 +200,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [§11](#8-시스템-인증-기록) (*기록 내용*); [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*등급, 데이터, 발자국, 체계 간 지원, 차별 금지, 접근성, 교육 능력, 신뢰할 수 있음 평가 입력*); 감독 측정 가족 (*헌법 측정으로서의 진실과 인식 완전성*); 적시성 측정 가족 (*제때 해결과 지연 금지 규율*); 제2장부터 제4장 (*부담, 추적, 확인, 증거 보존*); [헌법 사원(四元)](../../core_00.000_preamble.md#constitutional-tetrad) — **감독**, **책무**, **참여**, **적시성**; [**Def.O1** *투명, 감사 가능성, 확인*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification); [다툴 수 있음](../../core_05.035_band_accountability.md#contestability).
+- 상류: [§11](#8-시스템-인증-기록) (*기록 내용*); [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*등급, 데이터, 발자국, 체계 간 지원, 차별 금지, 접근성, 교육 능력, 신뢰할 수 있음 평가 입력*); 감독 측정 가족 (*헌법 측정으로서의 진실과 인식 완전성*); 적시성 측정 가족 (*제때 해결과 지연 금지 규율*); 제2장부터 제4장 (*부담, 추적, 확인, 증거 보존*); [헌법 사원(四元)](../../core_00.000_preamble.md#constitutional-tetrad) — **감독**, **책무**, **참여**, **적시성**; [**Def.O1** *투명, 감사 가능성, 확인*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification); [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability).
 - 하류: [§14](../../core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*감독 순서와 다툴 수 있음 사슬*); [§15](#11-스탠딩과의-관계) (*확인된 입력 게이트*); [제11장 §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*포럼 사건 기록, 궤적 기록 다툼*); [제11장 §5](../../core_15.000_forum.md#5-escalation-and-questions-for-ruling) (*격상과 인증 세부*).
-- 함께 읽기: [제 XV조: 감사, 투명, 독립 확인](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification); [제 XIII-B조: 다툼, 검토, 구제에 대한 권리](../../core_06.010_rights_part_c.md); [증거 보존](../../core_05.050_band_oversight.md#evidence-preservation); [corpus_systems.md](../../corpus_systems.md), **CS-2 — 정보 유형과 취급**과 **CS-3 — 체계 분류와 취급**; **CJS-3.4** (*층진 투명과 감사 접근 조건*).
+- 함께 읽기: [제 XV조: 감사, 투명, 독립 확인](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification); [제 XIII-B조: 다툼, 검토, 구제에 대한 권리](../../core_06.010_rights_part_c.md); [증거 보존](../../definitions/transparency_and_audit.md#evidence-preservation); [corpus_systems.md](../../corpus_systems.md), **CS-2 — 정보 유형과 취급**과 **CS-3 — 체계 분류와 취급**; **CJS-3.4** (*층진 투명과 감사 접근 조건*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [투명](../../core_05.050_band_oversight.md#transparency) · [O](../../core_05.050_band_oversight.md#transparency) · [M](../../core_05.050_band_oversight.md#transparency-a) · [A](../../core_05.050_band_oversight.md#transparency-a) · [C](../../core_05.050_band_oversight.md#transparency-c)
-- [감사 가능성](../../core_05.050_band_oversight.md#auditability) · [O](../../core_05.050_band_oversight.md#auditability) · [M](../../core_05.050_band_oversight.md#auditability-a) · [A](../../core_05.050_band_oversight.md#auditability-a) · [C](../../core_05.050_band_oversight.md#auditability-c)
-- [다툴 수 있음](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [투명](../../definitions/transparency_and_audit.md#transparency) · [O](../../definitions/transparency_and_audit.md#transparency) · [M](../../definitions/transparency_and_audit.md#transparency-a) · [A](../../definitions/transparency_and_audit.md#transparency-a) · [C](../../definitions/transparency_and_audit.md#transparency-c)
+- [감사 가능성](../../definitions/transparency_and_audit.md#auditability) · [O](../../definitions/transparency_and_audit.md#auditability) · [M](../../definitions/transparency_and_audit.md#auditability-a) · [A](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
+- [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -219,7 +219,7 @@
 
 *쉬운 말로: 인증 기록은 감지자가 읽고, 확인하고, 틀렸을 때 밀어붙일 수 있어야 작동합니다. 이 절은 그 세 요건 — 투명, 감사 가능성, 다툴 수 있음 — 을 추상 이상이 아니라 기록 자체 위에 둡니다. 사원(四元)의 **감독** 다리 아래, 감독은 감사를 요구합니다; 체계 정합 인증은 그 바닥을 여기서 충족해야 하는 특히 큰 감사 과정 하나입니다 — **제 XV조**나 형제 감사 방식을 주관하거나 대체하지 않습니다.*
 
-이 절은 [투명](../../core_05.050_band_oversight.md#transparency), [감사 가능성](../../core_05.050_band_oversight.md#auditability), [다툴 수 있음](../../core_05.035_band_accountability.md#contestability)을 체계 정합 인증 기록에 적용합니다. 정전 용어 거처와 주관 경계는 [전문 — 원칙, 정의, 권리](../../core_00.000_preamble.md#4-principles-definitions-and-rights)와 [권위 스택과 내부 위계](../../core_05.045_band_integrative.md#owner-non-relocation) 아래에 있습니다. [헌법 사원(四元)](../../core_00.000_preamble.md#constitutional-tetrad) 아래:
+이 절은 [투명](../../definitions/transparency_and_audit.md#transparency), [감사 가능성](../../definitions/transparency_and_audit.md#auditability), [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability)을 체계 정합 인증 기록에 적용합니다. 정전 용어 거처와 주관 경계는 [전문 — 원칙, 정의, 권리](../../core_00.000_preamble.md#4-principles-definitions-and-rights)와 [권위 스택과 내부 위계](../../definitions/corpus_and_authority.md#owner-non-relocation) 아래에 있습니다. [헌법 사원(四元)](../../core_00.000_preamble.md#constitutional-tetrad) 아래:
 
 - **투명**과 **감사 가능성**은 **감독**을 시행합니다;
 - **다툴 수 있음**은 **책무**를 시행하고 다툼 경로에서 **참여**를 지킵니다;
@@ -235,13 +235,13 @@
   - 조건;
   - 결과; 그리고
   - 의존 한도;
-- 안전·보안으로 정당화된 한도는 [인식 완전성](../../core_05.050_band_oversight.md#epistemic-integrity)과 제1장 공개 제약과 일관할 때만 허용됩니다;
+- 안전·보안으로 정당화된 한도는 [인식 완전성](../../definitions/truth_and_publication.md#epistemic-integrity)과 제1장 공개 제약과 일관할 때만 허용됩니다;
 - 분량, 형식, 또는 기술 모호함이 결정에 관련되는 분명함을 대체해서는 안 됩니다;
-- 온라인 공개 기준선, [공개 감독 기준선 공개](../../core_05.050_band_oversight.md#public-oversight-baseline-disclosure)에 대한 유료벽 금지, 실행 가능한 최대 공개 대체 규율은 [투명](../../core_05.050_band_oversight.md#transparency)과 [공개 감독 기준선 공개](../../core_05.050_band_oversight.md#public-oversight-baseline-disclosure)가 다스리며, **[corpus_systems.md](../../corpus_systems.md), CS-2 — 정보 유형과 취급** 아래 **Type O** 데이터로 시행되고 **CJS-3.4** (*층진 투명과 감사 접근 조건*)와 함께 읽힙니다.
+- 온라인 공개 기준선, [공개 감독 기준선 공개](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)에 대한 유료벽 금지, 실행 가능한 최대 공개 대체 규율은 [투명](../../definitions/transparency_and_audit.md#transparency)과 [공개 감독 기준선 공개](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)가 다스리며, **[corpus_systems.md](../../corpus_systems.md), CS-2 — 정보 유형과 취급** 아래 **Type O** 데이터로 시행되고 **CJS-3.4** (*층진 투명과 감사 접근 조건*)와 함께 읽힙니다.
 
 **감사 가능성** — 감지자는 기록을 재구성하고 점검할 수 있어야 합니다:
 
-- 인증 기록은 제2장부터 제4장과 [증거 보존](../../core_05.050_band_oversight.md#evidence-preservation) 아래 귀속 가능하고, 재구성 가능하며, 독립으로 검토 가능해야 합니다;
+- 인증 기록은 제2장부터 제4장과 [증거 보존](../../definitions/transparency_and_audit.md#evidence-preservation) 아래 귀속 가능하고, 재구성 가능하며, 독립으로 검토 가능해야 합니다;
 - 다음을 밝혀야 합니다:
   - 누가 각 실질 구성 요소를 발행, 채택, 회부, 인증, [정지](../../core_05.035_band_accountability.md#stay), 또는 검토했는지;
   - 어떤 증거에 실질로 의지했는지;
@@ -297,7 +297,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (*잘못된 분류와 어긋남*); [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*위험 평가와 위험 공개 결함*); [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) (*발자국 왜곡과 어긋남*); [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) (*자원 흐름 왜곡, 추출 어긋남, 지원 부족*); [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation) (*차별 패턴 어긋남과 대리 회피*); [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation) (*접근성 어긋남과 종이뿐인 편의*); [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation) (*평가 불투명 어긋남, 자격 증명 문지기, 부과된 진부화 어긋남*); [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*거짓 신뢰 어긋남, 왜곡된 유인 어긋남, 회복 완전성 어긋남*); [§12](#82-시스템-인증-기록의-투명성과-감사-가능성) (*다툴 수 있음*); [§14](../../core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*믿을 다툼과 재개방*); [제3장 §1](../../core_03.000_definition_integrity.md#1-definition-integrity-and-anti-evasion-constraints)과 [§2](../../core_03.000_definition_integrity.md#2-non-compliance-from-observable-system-behavior) (*정의 완전성과 회피*); [제3장 §2.1 흔한 회피 패턴](../../core_03.000_definition_integrity.md#21-common-evasion-patterns) (*범위와 경계 회피*); [범위 증서](../../core_05.040_band_continuity.md) (*증서–행위 불일치와 기한 지난 검토*).
+- 상류: [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (*잘못된 분류와 어긋남*); [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*위험 평가와 위험 공개 결함*); [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) (*발자국 왜곡과 어긋남*); [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) (*자원 흐름 왜곡, 추출 어긋남, 지원 부족*); [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation) (*차별 패턴 어긋남과 대리 회피*); [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation) (*접근성 어긋남과 종이뿐인 편의*); [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation) (*평가 불투명 어긋남, 자격 증명 문지기, 부과된 진부화 어긋남*); [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*거짓 신뢰 어긋남, 왜곡된 유인 어긋남, 회복 완전성 어긋남*); [§12](#82-시스템-인증-기록의-투명성과-감사-가능성) (*다툴 수 있음*); [§14](../../core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*믿을 다툼과 재개방*); [제3장 §1](../../core_03.000_definition_integrity.md#1-definition-integrity-and-anti-evasion-constraints)과 [§2](../../core_03.000_definition_integrity.md#2-non-compliance-from-observable-system-behavior) (*정의 완전성과 회피*); [제3장 §2.1 흔한 회피 패턴](../../core_03.000_definition_integrity.md#21-common-evasion-patterns) (*범위와 경계 회피*); [범위 증서](../../core_03.000_definitions_home.md#continuity-band) (*증서–행위 불일치와 기한 지난 검토*).
 - 하류: [제11장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (*재개방된 포럼 감독*); [제8장](../../core_11.000_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened) (*사실이 불리한 소견을 받치는 곳의 확인된 입력 게이트*).
 - 함께 읽기: [corpus_systems.md](../../corpus_systems.md) (*편입된 체계 시행 의무*), 주기적 데이터 유형 재평가를 위한 **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*재분류와 수명주기 거버넌스*), 체계 등급 재평가 방아쇠와 SAC 확인을 위한 **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** (*재분류 요건*)를 포함.
 
@@ -321,7 +321,7 @@
   - **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** 아래 체계 등급 어긋남 또는 기한 지난 재평가;
   - **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** 아래 데이터 유형 또는 취급 어긋남, 기한 지났거나 건너뛴 주기적 데이터 유형 재평가;
   - 분류 어긋남;
-  - [범위 증서](../../core_05.040_band_continuity.md) 개정, 증서–행위 불일치, 증서된 범위 밖의 실질 운영, 또는 기한 지난 주기 증서 검토;
+  - [범위 증서](../../core_03.000_definitions_home.md#continuity-band) 개정, 증서–행위 불일치, 증서된 범위 밖의 실질 운영, 또는 기한 지난 주기 증서 검토;
 - 인증 기록에 반영된 **영역 어긋남**, 다음을 포함:
   - [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) 아래 실질 위험 평가 또는 위험 공개 결함이나 어긋남;
   - [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) 아래 실질 발자국 왜곡이나 어긋남;
@@ -343,12 +343,12 @@
 
 인증은 두 상태 가운데 하나로 유지된다. 각 상태에는 별도의 인증 간격이 있으며, [§8.1 최소 기록 내용](#81-최소-기록-내용)에 따라 시스템 인증 기록에 기재한다.
 
-- **[잠정 인증](../../core_05.040_band_continuity.md#provisional-certification)** 상태는 다음에 해당한다:
+- **[잠정 인증](../../definitions/system_certification.md#provisional-certification)** 상태는 다음에 해당한다:
   - 새로 배치된 시스템을 포함한 시스템의 최초 인증; 그리고
   - 재인증에 실패한 뒤, 또는 재개된 검토나 새 검토에서 정렬 불일치가 확인된 뒤 인증된 시스템.
 
   잠정 인증 간격은 같은 시스템 등급의 완전 인증 간격보다 짧다. 의존 제한은 시스템 인증 기록에 명시한다.
-- **[완전 인증](../../core_05.040_band_continuity.md#full-certification)**은 잠정 인증 중인 시스템의 재인증 때만 취득할 수 있으며, 다음 세 조건을 모두 충족해야 한다:
+- **[완전 인증](../../definitions/system_certification.md#full-certification)**은 잠정 인증 중인 시스템의 재인증 때만 취득할 수 있으며, 다음 세 조건을 모두 충족해야 한다:
   1. 연속해서 요구되는 수의 무결점 잠정 재인증을 마쳤다. 최소 한 번이어야 하며, 더 높은 시스템 등급은 채택 문서가 정한 추가 횟수가 필요하다;
   2. 현재 정렬 불일치가 없다. 기록에 미해결 정렬 불일치, 시정되지 않은 결함, 기한이 지난 점검, 실패한 회귀 테스트가 없어야 한다; 그리고
   3. 정렬 불일치가 임박했음을 나타내는 모니터링 지표가 없다. 기록의 모니터링 트리거와 추세 지표상 임계치를 넘지 않았고 임계치 쪽으로 향하는 추세도 없어야 한다.
@@ -399,7 +399,7 @@
 설계 원인인 경우:
 
 - 재설계가 적용되고 검증될 때까지 무결점 재인증 횟수는 0으로 유지된다;
-- 원인을 확인한 포럼 또는 [Part B §6.2 감독 순서](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)에 따라 다음에 지정된 포럼은 [해당 접수 목표시간](../../core_05.040_band_continuity.md#tier-window) 안에 재설계를 검증한다. 첫 잠정 재인증 때 검증할 수도 있다;
+- 원인을 확인한 포럼 또는 [Part B §6.2 감독 순서](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)에 따라 다음에 지정된 포럼은 [해당 접수 목표시간](../../definitions/timing_and_urgency.md#tier-window) 안에 재설계를 검증한다. 첫 잠정 재인증 때 검증할 수도 있다;
 - 재설계 검증 전에 수행된 **구성요소 평가**(인증 단계 중 한 구성요소의 평가 부분으로, [Part B §6.1 포럼 감독과 구성요소 역할](../../core_09.005_system_alignment_certification_record_process.md#61-forum-supervision-and-component-roles)이 정의)는 결과가 아무리 무결점이어도 무결점 횟수에 포함되지 않는다; 그리고
 - 시스템 운영 방식을 바꾸는 것만으로는 이 단계를 충족하지 못한다.
 
@@ -455,7 +455,7 @@
 
 이 절은 제VI단계(운영)의 하위 단계 VIa에 해당하며 [§9 재인증 및 재개](#9-재인증-및-재개)와 함께 적용된다. 영향을 받는 당사자가 시스템 인증 기록에 이의를 제기하는 방법을 다룬다. §10.1에 따라 공개된 기록 이의 경로는 결과가 공표될 때 열린다.
 
-[헌법 테트라드](../../core_00.000_preamble.md#constitutional-tetrad) 아래 [다툴 수 있음](../../core_05.035_band_accountability.md#contestability)은 **책임성**을 실행하고 이의 경로에서 **참여**를 열어 둔다. [제XXVI-C조](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)의 이의 기간은 **적시성**을 실행한다.
+[헌법 테트라드](../../core_00.000_preamble.md#constitutional-tetrad) 아래 [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability)은 **책임성**을 실행하고 이의 경로에서 **참여**를 열어 둔다. [제XXVI-C조](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)의 이의 기간은 **적시성**을 실행한다.
 
 영향을 받는 당사자에게는 기록에 이의를 제기할 실질적인 방법이 있어야 한다:
 
@@ -576,7 +576,7 @@
 **경계** — 인증은 궤적이 아닙니다:
 
 - 인증 기록은 궤적 효과를 **적용하지 않습니다**;
-- 이 장은 **체계 정합 인증과 관련 기록**만 주관합니다 — [권위 스택](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy)과 함께 읽는 [전문 — 원칙, 정의, 권리](../../core_00.000_preamble.md#4-principles-definitions-and-rights)를 보십시오;
+- 이 장은 **체계 정합 인증과 관련 기록**만 주관합니다 — [권위 스택](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)과 함께 읽는 [전문 — 원칙, 정의, 권리](../../core_00.000_preamble.md#4-principles-definitions-and-rights)를 보십시오;
 - [제8장](../../core_11.000_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)이 궤적 기록과 축 순수 측정을 주관합니다;
 - [제9장](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)이 궤적 통합과 효과를 주관합니다;
 - 이 장은 위 게이트를 통해서만 확인된 입력을 공급할 수 있습니다;

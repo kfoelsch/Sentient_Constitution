@@ -156,7 +156,7 @@ Seul **ce chapitre** peut émettre une désignation finale d’**inconduite anti
 
 </details>
 
-<strong><span style="color: #2563eb;">Définition :</span></strong> [Nécessité](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">Définition :</span></strong> [Nécessité](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *En termes simples : les évaluateurs acceptent d’abord le créneau d’impact du Chapitre huit, puis construisent un tableau cohérent de ce qui s’est passé : un épisode, une campagne soutenue, ou un autre incident unifié. Ils utilisent six contrôles — intention, registres, recul, blocage dans le monde réel, prise de contrôle par la force, et nullification pratique des recours — pour décider si la désignation anticonstitutionnelle s’applique. Une véritable erreur de rédaction promptement corrigée peut faire échec à la désignation dans certains cas de changement ou de registre, mais elle n’excuse pas une véritable voie de coup. Ils ne doivent pas fractionner un seul schéma pour jouer la désignation.*
 
@@ -251,7 +251,7 @@ Une fois qu’elle s’attache :
 Une désignation finale exige :
 
 - un examen renforcé ;
-- la [Préservation de la preuve](core_05_band_oversight.md#evidence-preservation) ;
+- la [Préservation de la preuve](definitions/transparency_and_audit.md#evidence-preservation) ;
 - des contrôles de remédiation publiés ;
 - des sanctions ou une réparation proportionnées là où c’est confirmé ; et
 - les conséquences de trajectoire correspondantes du Chapitre neuf.
@@ -304,10 +304,10 @@ Après désignation finale sous la **section 3** avec ces sauvegardes remplies, 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Réparation et remédiation](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Justice restaurative](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [Reddition de comptes](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Proportionnalité](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Réparation et remédiation](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Justice restaurative](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [Reddition de comptes](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Proportionnalité](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

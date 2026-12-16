@@ -65,7 +65,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
-- మూలం: [అధ్యాయం పదమూడు](#chapter-thirteen-non-regression-and-substantive-amendment-validity) ప్రారంభ నేల జాబితా (అధ్యాయాలు ఒకటి నుండి నాలుగు, పది, పదకొండు); అనుసంధాన నిర్వచనాలు — [భద్రత (పరిమితి)](../../core_05_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](core_05_band_oversight.md#truth-constitutional-constraint), [జ్ఞాన సమగ్రత](core_05_band_oversight.md#epistemic-integrity) ([సత్యం మరియు జ్ఞాన సమగ్రత](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster) కింద ప్రామాణిక O/M/A/C), [గౌరవం మరియు సమాన నైతిక స్థానం](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [అర్థవంతమైన కర్తృత్వం](../../core_05_band_participation.md#meaningful-agency), మరియు సంచాలక పాఠంలో పేరుపెట్టిన సంబంధిత నేలలు ([అధ్యాయం ఐదు నిర్వచనాలు](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- మూలం: [అధ్యాయం పదమూడు](#chapter-thirteen-non-regression-and-substantive-amendment-validity) ప్రారంభ నేల జాబితా (అధ్యాయాలు ఒకటి నుండి నాలుగు, పది, పదకొండు); అనుసంధాన నిర్వచనాలు — [భద్రత (పరిమితి)](../../core_05_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#truth-constitutional-constraint), [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#epistemic-integrity) ([సత్యం మరియు జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster) కింద ప్రామాణిక O/M/A/C), [గౌరవం మరియు సమాన నైతిక స్థానం](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [అర్థవంతమైన కర్తృత్వం](../../core_05_band_participation.md#meaningful-agency), మరియు సంచాలక పాఠంలో పేరుపెట్టిన సంబంధిత నేలలు ([అధ్యాయం ఐదు నిర్వచనాలు](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - గమ్యం: [§2](#2-test-1-substantive-non-regression-validity) పరీక్ష 1 జాబితా; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) తప్పించుకోవడం-నిరోధం మరియు పంపు ప్రేరకాలు.
 - దీనితో చదవండి: హక్కుల-నేల వివరాలకు [అధ్యాయం ఆరు](core_06_rights_part_a.md#chapter-six-foundational-rights); ధృవీకరణ, ప్రస్థితి గేట్లు, మరియు పరోక్ష సంకుచిత వెక్టర్లుగా పరిశీలనీయతకు [అధ్యాయాలు రెండు నుండి నాలుగు](core_02_definition_structure.md).
 
@@ -158,7 +158,7 @@
 
 - మూలం: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) పంపు-మాత్రమే క్రమశిక్షణ; [అధ్యాయం ఎనిమిది](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) మరియు [అధ్యాయం పది](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) ప్రామాణిక యజమానులు.
 - గమ్యం: [అధ్యాయం పదిహేను §12](../../core_17_amendment_ratification.md#12-layer-scope) అద్దం ప్రక్రియ-పొర క్రమశిక్షణ; సమీక్ష అమలు యంత్రాంగానికి అమలు పాఠం.
-- దీనితో చదవండి: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation) మరియు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-principles-definitions-and-rights); మార్పు-మార్గం మరియు అంగీకారంపై [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); స్లాట్-వర్గీకరణ వర్గీకరణను నకిలీ చేయని చెల్లుబాటు పరీక్షలకు [అధ్యాయం పదిహేను](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
+- దీనితో చదవండి: [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation) మరియు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-principles-definitions-and-rights); మార్పు-మార్గం మరియు అంగీకారంపై [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md); స్లాట్-వర్గీకరణ వర్గీకరణను నకిలీ చేయని చెల్లుబాటు పరీక్షలకు [అధ్యాయం పదిహేను](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity).
 
 </details>
 
@@ -169,14 +169,14 @@
 ఈ అధ్యాయం తక్షణ చెల్లుబాటు-రక్షణ నియంత్రణలు విధించవచ్చు. ఆ నియంత్రణల్లో ఇవి ఉన్నాయి:
 - పెంచిన సమీక్ష;
 - భౌతికంగా అవసరమైన చోట తాత్కాలిక నిలిపివేత;
-- [సాక్ష్యం సంరక్షణ](core_05_band_oversight.md#evidence-preservation); మరియు
+- [సాక్ష్యం సంరక్షణ](definitions/transparency_and_audit.md#evidence-preservation); మరియు
 - పరిహార ప్రచురణ.
 
-[అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation) కింద, ఈ అధ్యాయం మరో రాజ్యాంగ యజమాని పొర సొంతం చేసుకున్న కర్తవ్యాలను మింగకూడదు, తిరిగి చెప్పకూడదు, లేదా తరలించకూడదు — తుది నేర వర్గీకరణ, శిక్ష వర్గీకరణ, ప్రస్థితి కొలత, తీర్పు కార్యప్రవాహం, లేదా వరుసగా అధ్యాయాలు ఎనిమిది, పది, పదకొండు, మరియు పదిహేను సొంతం చేసుకున్న ప్రక్రియ సవరణ చెల్లుబాటు సహా. ఈ అధ్యాయంలో లేదా **అధ్యాయం పదిహేను**లో స్లాట్-రుచి లేదా వర్గీకరణ-రుచి భాష ప్రామాణిక యజమానులకు మార్గం పెట్టే **ప్రేరకం లేదా పంపు హ్యూరిస్టిక్**గా మాత్రమే పని చేస్తుంది మరియు తుది నేర వర్గీకరణకు **ప్రామాణికం-కాదు**.
+[అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation) కింద, ఈ అధ్యాయం మరో రాజ్యాంగ యజమాని పొర సొంతం చేసుకున్న కర్తవ్యాలను మింగకూడదు, తిరిగి చెప్పకూడదు, లేదా తరలించకూడదు — తుది నేర వర్గీకరణ, శిక్ష వర్గీకరణ, ప్రస్థితి కొలత, తీర్పు కార్యప్రవాహం, లేదా వరుసగా అధ్యాయాలు ఎనిమిది, పది, పదకొండు, మరియు పదిహేను సొంతం చేసుకున్న ప్రక్రియ సవరణ చెల్లుబాటు సహా. ఈ అధ్యాయంలో లేదా **అధ్యాయం పదిహేను**లో స్లాట్-రుచి లేదా వర్గీకరణ-రుచి భాష ప్రామాణిక యజమానులకు మార్గం పెట్టే **ప్రేరకం లేదా పంపు హ్యూరిస్టిక్**గా మాత్రమే పని చేస్తుంది మరియు తుది నేర వర్గీకరణకు **ప్రామాణికం-కాదు**.
 
 మరో యజమాని పొర నుండి తీర్పు కార్యప్రవాహం, శిక్ష యంత్రాంగం, లేదా వర్గీకరణ వస్తువును **అధ్యాయం పదమూడు** లేదా **అధ్యాయం పదిహేను**లోకి దిగుమతి చేసే పొరల-మధ్య రాజ్యాంగ అసమతుల్యం — నేరుగా పాఠంగా, సంచాలక ప్రభావానికి ఎత్తబడిన పాఠక-మార్గదర్శక గద్యంగా, లేదా సమీక్ష-ప్రేరక భాష నుండి అనుమానంగా — ఈ విభాగం కింద **అనుసరణ-కాదు**.
 
-నేర-రుచి, శిక్ష-రుచి, లేదా వర్గీకరణ-రుచి భాషను తాకే భవిష్యత్ జోడింపులు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-principles-definitions-and-rights)లోని ప్రామాణిక యజమాని ఇంటికి స్పష్టమైన తరలింపు-నిషేధ పాయింటర్ ఉంచాలి, [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](core_05_band_integrative.md#owner-non-relocation)తో చదవబడి.
+నేర-రుచి, శిక్ష-రుచి, లేదా వర్గీకరణ-రుచి భాషను తాకే భవిష్యత్ జోడింపులు [ప్రస్తావన — సానుకూల యజమాని నమోదు](core_00_preamble.md#4-principles-definitions-and-rights)లోని ప్రామాణిక యజమాని ఇంటికి స్పష్టమైన తరలింపు-నిషేధ పాయింటర్ ఉంచాలి, [అధికార స్టాక్ మరియు అంతర్గత క్రమానుగతం](definitions/corpus_and_authority.md#owner-non-relocation)తో చదవబడి.
 
 <details>
 <summary><strong><span style="color: #2563eb;">పాఠక మార్గదర్శకం (అసంచాలకం): అధ్యాయం పదమూడు పొర మార్గనిర్దేశ సూచిక</span></strong></summary>

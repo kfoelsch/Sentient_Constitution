@@ -50,7 +50,7 @@
 | **4 — セキュリティ上の制限** | 実際のセキュリティ制限は認められるが、口実による遮断は認められない | [§4 セキュリティ制約付き可観測性・検証規則](#4-security-constrained-observability-and-verification-rule) |
 | **5 — 何が認められるか** | 証拠は実在し、完全で、独立しており、継続的でなければならない | [§5 適合証拠基準](#5-compliance-evidence-standard) |
 
-**平たい言葉のアクセス。** [第一章 §3.4 — 平たい言葉のアクセス可能性（参加と責務ある管理の義務）](core_01_a_values_principles.md)は、感知者が権利を行使し、決定に異議を申し立て、または遵守を検証するために用いる統治、裁定、運用の材料に適用される。平たい言葉は、第二から第四章が求めるものを**変えず**、減らさない。平たい言葉の版が、ここでの定義または検証の規則と食い違うなら、それらの規則が統治する。専門用語、積み重ねた複雑さ、または不透明さを用いて[争訟可能性](../../core_05.035_band_accountability.md#contestability)または[Article XVI：監査、透明性、独立検証](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)へのアクセスを遮断することは、本章および**第一章 §3.4**のもとで不遵守である。
+**平たい言葉のアクセス。** [第一章 §3.4 — 平たい言葉のアクセス可能性（参加と責務ある管理の義務）](core_01_a_values_principles.md)は、感知者が権利を行使し、決定に異議を申し立て、または遵守を検証するために用いる統治、裁定、運用の材料に適用される。平たい言葉は、第二から第四章が求めるものを**変えず**、減らさない。平たい言葉の版が、ここでの定義または検証の規則と食い違うなら、それらの規則が統治する。専門用語、積み重ねた複雑さ、または不透明さを用いて[争訟可能性](../../definitions/accountability_and_redress.md#contestability)または[Article XVI：監査、透明性、独立検証](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)へのアクセスを遮断することは、本章および**第一章 §3.4**のもとで不遵守である。
 
 <a id="2-definition-traceability-requirement"></a>
 ### 2. 定義の追跡可能性要件
@@ -90,12 +90,12 @@
 
 - 上流：原則：[第四章、第 2 節 — 定義の追跡可能性要件](#2-定義の追跡可能性要件)。
 - 下流：[第四章、第 4 節 — 安全保障に制約された観測可能性と検証の規則](#4-安全保障に制約された観測可能性と検証の規則)；[第四章、第 5 節 — 遵守証拠の標準](#5-遵守証拠の標準)。
-- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 合理的に予見可能な条件のもとで実務上達成可能でない理論上の検証可能性は不遵守である。
-- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 設計に駆動された不透明さは、最良の場合の運用ではなく、合理的に予見可能な条件に対して評価されなければならない。
+- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 合理的に予見可能な条件のもとで実務上達成可能でない理論上の検証可能性は不遵守である。
+- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 設計に駆動された不透明さは、最良の場合の運用ではなく、合理的に予見可能な条件に対して評価されなければならない。
 
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *平たい言葉で言えば：第 2 節は追跡地図を求める — 本節は、授権された、または影響を受ける当事者が、理論だけではなく実務で地図を点検できるほど、システムが自らを晒すことを求める。不透明なアーキテクチャ、外部依存、ブラックボックス構成要素に通行証は出ない。*
 
@@ -125,11 +125,11 @@
 
 - 上流：原則：[第四章、第 3 節 — 追跡可能性の観測可能性要件](#3-追跡可能性の観測可能性要件)；[第一章、第 8.2 節 — 認識的開示の制約](core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)。
 - 下流：[第四章、第 5 節 — 遵守証拠の標準](#5-遵守証拠の標準)；[corpus_systems.md](../../corpus_systems.md)、**CS-2 — 情報の種類と取扱い**、および **CS-5** — 運用暗号、資格情報、および情報の種類の取扱い。
-- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 合理的に予見可能な条件のもとで検証を予測可能に妨げる設計の選択は、述べられた安全保障の根拠にかかわらず不遵守である；[第五章 真理（憲法上の制約）](../../core_05.050_band_oversight.md#truth-constitutional-constraint)および[第五章 安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — 暗号および情報の種類の取扱いは、**第 2** 節、**第 3** 節、または**第 5** 節を置き換えてはならない；環境分離の制約が実質的なところでは **Articles VII-A**、**VII-B**、**XVI-A**、および **XVII-A**。
+- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 合理的に予見可能な条件のもとで検証を予測可能に妨げる設計の選択は、述べられた安全保障の根拠にかかわらず不遵守である；[第五章 真理（憲法上の制約）](../../definitions/truth_and_publication.md#truth-constitutional-constraint)および[第五章 安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — 暗号および情報の種類の取扱いは、**第 2** 節、**第 3** 節、または**第 5** 節を置き換えてはならない；環境分離の制約が実質的なところでは **Articles VII-A**、**VII-B**、**XVI-A**、および **XVII-A**。
 
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *平たい言葉で言えば：安全保障は、開示または監査がどう、いつ、誰に対して起きるかを狭めうる — 追跡し、検証し、独立した点検を許す義務を消すことはできない。*
 
@@ -150,7 +150,7 @@
 - その判定が独立して正当化され、監査可能である
 - 残る方法が、遵守判定のための十分な認識的誠実性を保全する
 
-暗号および情報の種類の取扱いは、この憲法および **[corpus_systems.md](../../corpus_systems.md)、CS-2 — 情報の種類と取扱い** と整合しなければならない；実質的に関連するところでは、なお本章のもとでの完全な遵守検証を許さなければならない。暗号および情報の種類の取扱いは、[真理（憲法上の制約）](../../core_05.050_band_oversight.md#truth-constitutional-constraint)または[安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、あるいは**第 2** 節、**第 3** 節、または**第 5** 節の義務を置き換えてはならない。
+暗号および情報の種類の取扱いは、この憲法および **[corpus_systems.md](../../corpus_systems.md)、CS-2 — 情報の種類と取扱い** と整合しなければならない；実質的に関連するところでは、なお本章のもとでの完全な遵守検証を許さなければならない。暗号および情報の種類の取扱いは、[真理（憲法上の制約）](../../definitions/truth_and_publication.md#truth-constitutional-constraint)または[安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、あるいは**第 2** 節、**第 3** 節、または**第 5** 節の義務を置き換えてはならない。
 
 <a id="5-compliance-evidence-standard"></a>
 ### 5. 遵守証拠の標準
@@ -159,7 +159,7 @@
 
 - 上流：[第四章、第 1 節から第 4 節](#1-排他的執行と負担の割当)；[第二章、§1 — 目的と役割](core_02_definition_structure.md#1-目的と役割)；[第二章、§2 定義の誠実性要件](core_02_definition_structure.md#2-定義の誠実性要件)；[第二章、§3 定義スタックを通じた一貫性](core_02_definition_structure.md#3-定義スタックを通じた一貫性)；[第三章、第 1 節 — 定義の誠実性と回避防止の制約](core_03_definition_integrity.md#1-定義の誠実性と回避防止の制約)；[第三章、第 2 節 — 観察可能なシステム振る舞いからの不遵守](core_03_definition_integrity.md#2-観察可能なシステム振る舞いからの不遵守)；[第三章、§2.6 不確実性の誠実性と非搾取の制約](core_03_definition_integrity.md#26-不確実性の誠実性と非搾取の制約) — 実体的な定義と不遵守の規則；**§4** は証拠層の要件のみを述べ、それらの規則を再述しない。
 - 下流：[第十一章 — スタンディング記録](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)（11.000）。
-- あわせて読む：[第四章、第 2 節 — 定義の追跡可能性要件](#2-定義の追跡可能性要件) — 実質的に求められるいかなる**第五章**定義の呼び出しまたは正しい適用の失敗も、関連する評価、証拠、および遵守判定を全面的に無効にする；[第一章、§6 — 過程衝突の解決](core_01_b_interaction_interpretation.md)；尺度合わせが感知者の福祉と長期地平の安定のあいだの取引に影響するところでは[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)；[第五章 安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[第五章 真理（憲法上の制約）](../../core_05.050_band_oversight.md#truth-constitutional-constraint)、および[第五章 認識的誠実性](../../core_05.050_band_oversight.md#epistemic-integrity) — 経験的、予測的、または因果的主張についての科学に基づく証拠の整合。
+- あわせて読む：[第四章、第 2 節 — 定義の追跡可能性要件](#2-定義の追跡可能性要件) — 実質的に求められるいかなる**第五章**定義の呼び出しまたは正しい適用の失敗も、関連する評価、証拠、および遵守判定を全面的に無効にする；[第一章、§6 — 過程衝突の解決](core_01_b_interaction_interpretation.md)；尺度合わせが感知者の福祉と長期地平の安定のあいだの取引に影響するところでは[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)；[第五章 安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[第五章 真理（憲法上の制約）](../../definitions/truth_and_publication.md#truth-constitutional-constraint)、および[第五章 認識的誠実性](../../definitions/truth_and_publication.md#epistemic-integrity) — 経験的、予測的、または因果的主張についての科学に基づく証拠の整合。
 
 </details>
 

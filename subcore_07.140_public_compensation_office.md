@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-N**. It was added on 2026-12-13.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-N**. It was added on 2026-12-13.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards), and [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay).
@@ -33,7 +33,7 @@
 **Role:** Subcore 7-N is the constitutional owner of the **public pay schedule**, the **outcome reward designs** behind it, and the **deferred reward accounts**. Where it sits:
 
 - **The duties it serves:** [Chapter Two §19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement) says what incentives must and must not do. This office applies those duties to the pay of public roles.
-- **The floor beneath it:** the [Fair Compensation](subcore_03.075_band_continuity_4.md#fair-compensation) standard of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
+- **The floor beneath it:** the [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) standard of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
 - **What stays elsewhere:**
   - assembly members' pay is fixed by [Chapter Eighteen §10 Members' Pay](core_18.000_assemblies.md#10-members-pay), and this office does not change it;
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards); and
@@ -80,7 +80,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): a system fails when doing right goes unrewarded or is penalized, and when doing wrong pays;
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](subcore_03.040_apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
 - Chapter Two principles:
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
@@ -133,7 +133,7 @@ The office publishes one **public pay schedule** for its adopter, by formula:
 
 **Protection of pay:** pay may not be used to pressure any body:
 
-- **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](subcore_03.075_band_continuity.md#funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
+- **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
 - **No body sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
 - **No pay for findings:** no change to the schedule may single out a body, or a role in one body, because of what that body found, decided, or published.
 
@@ -178,7 +178,7 @@ Wherever outcomes can be measured, the office designs, with each institution, th
 
 The office reviews each outcome measure for gaming and for proxy divergence:
 
-- **Proxy review:** it reviews each measure for [Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence) under [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), on a published cycle and whenever a credible report suggests a measure is being gamed.
+- **Proxy review:** it reviews each measure for [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) under [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), on a published cycle and whenever a credible report suggests a measure is being gamed.
 - **Retired when it fails:** a measure that no longer tracks its outcome is replaced from the next funding cycle, and rewards already earned under it stand unless a forum finds misconduct.
 - **Reports welcome:** any sentient may report that a measure is being gamed, under the protections for reporters in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 

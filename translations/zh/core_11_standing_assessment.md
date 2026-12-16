@@ -116,9 +116,9 @@
 
 - 上游：[第一章 §16 — 尽责管理详述](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)；[第二至第四章](core_02_definition_structure.md)；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)。
 - 下游：[§2](#2-question-1--what-happened)（*问题 1*）；[§4](#4-standing-record-operational-requirements)（*核实与记录要求*）；[§5](#5-record-custody-and-opening-authority)（*记录保管与开启权限*）；[§6](#6-handling-a-standing-record)（*轨迹记录的处理*）；[第十二章 §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it)（*问题 2 测量*）；[第十二章 §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions)（*测量输入维度*）；[第十二章 §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles)（*路径描述符目录*）；[第十二章 §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling)（*槽位语法与共同缩放*）；[第十二章 §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment)（*宪法来源的路径分配*）；[第十二章 §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes)（*适用于两个轴的统一比例 LEQU 标度*）；[第十三章](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)（*问题 3*）。
-- [实质性](core_05_band_oversight.md#materiality) · [O](core_05_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [实质性](definitions/materiality_and_scrutiny.md#materiality) · [O](definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -243,7 +243,7 @@ flowchart TB
   - 普通商业活动；或
   - 以受影响方身份参与。
   对特定、信任敏感的受控路径公布的能力门槛属于例外，见[第十三章 §7.2 能力门槛与许可](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)；这些门槛必须说明受控路径为何对信任敏感。
-- 开启涉及某个对象的轨迹记录时，必须按**第 4 节**要求通知该对象。只有记录在案的[证据保全](core_05_band_oversight.md#evidence-preservation)或安全需要能够证明延迟通知有正当理由，而且延迟时间必须有限并预先确定。通知使轨迹记录具有可质疑性：不知道记录存在的对象就无法质疑或更正它。
+- 开启涉及某个对象的轨迹记录时，必须按**第 4 节**要求通知该对象。只有记录在案的[证据保全](definitions/transparency_and_audit.md#evidence-preservation)或安全需要能够证明延迟通知有正当理由，而且延迟时间必须有限并预先确定。通知使轨迹记录具有可质疑性：不知道记录存在的对象就无法质疑或更正它。
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -671,7 +671,7 @@ flowchart TB
   - [§4.4](#44-versioning)（*版本化*）；
   - [§2.7](#27-forum-boundary)（*评议所可开启、更新、纠正或撤销*）；
   - [第二章至第四章](core_02_definition_structure.md)（*记录、核验与可追溯性*）；
-  - [证据保全](core_05_band_oversight.md#evidence-preservation)（*证据保管链*）。
+  - [证据保全](definitions/transparency_and_audit.md#evidence-preservation)（*证据保管链*）。
 - 四元支柱：**问责**（具名行为者对每项记录负责）；**监督**（任何一方不得核验自己的主张）。首要目标：**繁盛**与**延续**。
 - 配合阅读：
   - [第五章 *系统章程*](../../core_05.040_band_continuity.md#system-charter) (5.040) 以及
@@ -733,7 +733,7 @@ flowchart TB
 
 每条轨迹记录都须有具名的[**记录保管人**](../../core_05.035_band_accountability.md#record-custodian)，负责保管记录、依照**§4.4**控制版本、依照**§4.1**公布质疑路径，并对记录连续性负责。保管人占据独立于记录开启权限的席位（[§5.1 职责分离](#51-separation-of-duties)）。
 
-- **保管不得中断：**保管人解散、存在利益冲突或被替换时，须依据[证据保全](core_05_band_oversight.md#evidence-preservation)，连同完整审计轨迹，将保管职责移交给系统章程、机构章程或后备指定所列的继任者；若未指定，则移交给备用记录保管人（**CF-15.415 §9**（*备用记录保管人*））。
+- **保管不得中断：**保管人解散、存在利益冲突或被替换时，须依据[证据保全](definitions/transparency_and_audit.md#evidence-preservation)，连同完整审计轨迹，将保管职责移交给系统章程、机构章程或后备指定所列的继任者；若未指定，则移交给备用记录保管人（**CF-15.415 §9**（*备用记录保管人*））。
 - **备用记录保管人无法履职时：**依照**§2.7**负责监督的评议所保管该记录，或指定符合**CI-8.205 §6**（*系统与机构章程内容、审查及成立模板*）第10项测试的持有人。主题方、申诉人或质疑方可立即将轨迹记录提交该评议所；保管轨迹记录或指定其持有人的评议所不得审理对该记录的质疑。
 - **单条记录或全部记录：**只有一条轨迹记录发生利益冲突时，仅转移该条记录（见下文*单条轨迹记录上的利益冲突保管人*）；若保管人自身终止或无法继续履职，则其保管的全部轨迹记录均连同相应轨迹移交。
 
@@ -778,7 +778,7 @@ flowchart TB
 
 - **被排除的保管人：**被排除的保管人须：
   - **记录：**依照下文*归属化录入*，在轨迹记录上记录请求和冲突。
-  - **保全：**依据[证据保全](core_05_band_oversight.md#evidence-preservation)，原样保全轨迹记录及其证据。
+  - **保全：**依据[证据保全](definitions/transparency_and_audit.md#evidence-preservation)，原样保全轨迹记录及其证据。
   - **维持开放：**保持已公布的质疑路径可用。
   - **不得录入：**冲突持续期间，不得录入该轨迹记录的新版本。
 - **保管职责转往何处：**该条轨迹记录连同完整审计轨迹移交给：
@@ -944,12 +944,12 @@ flowchart TB
   - [§2.2](#22-silence-is-the-default)（*已核实的触发条件；向主题方通知*）；
   - [§4.1](#41-minimum-record-contents)（*最低内容；审查状态*）；
   - [§4.4](#44-versioning)（*版本化*）；
-  - [证据保全](core_05_band_oversight.md#evidence-preservation)（*证据保管链*）。
+  - [证据保全](definitions/transparency_and_audit.md#evidence-preservation)（*证据保管链*）。
 - 四元支柱：**问责**（具名行为者对每项录入负责）；**监督**（任何一方不得核验自己的主张）。首要目标：**繁盛**与**延续**。
 - 配合阅读：
   - [第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5)（*核验席位对记录员与当事方陈述所用的证据标准*）；
-  - [善意](../../core_05.035_band_accountability.md#good-faith)（*推定坦诚，不推定准确*）；
-  - [可质疑性](../../core_05.035_band_accountability.md#contestability)以及
+  - [善意](../../definitions/truth_and_publication.md#good-faith)（*推定坦诚，不推定准确*）；
+  - [可质疑性](../../definitions/accountability_and_redress.md#contestability)以及
   - [Article XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline)（*对轨迹记录提出的质疑须在任何立案前记录并路由*）；
   - [第十五章 §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3)（*轨迹记录进入评议所后所受的质疑*）；
   - [第十五章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6)（*保管不得延长的分级时限窗口*）以及
@@ -972,7 +972,7 @@ flowchart TB
 - **支持、反驳、同意：**先前记录员的支持本身不能核验贡献；其反驳本身不能推翻贡献；其同意主题方或质疑方的说法本身也不能解决任何问题。
 - **是否可联系：**先前记录员是否可联系，都不会冻结或完成轨迹记录。若无法联系，应在轨迹记录中如实说明，并根据现存的其他核验材料继续处理。
 - **谁决定证明力：**记录员陈述有多大证明力，属于核验席位依照第二章至第四章处理的问题，不是保管问题。
-- **善意与准确性：**除非有相反迹象，核验权限将记录员陈述视为依据[善意](../../core_05.035_band_accountability.md#good-faith)提出；善意关系到坦诚，而非准确性。准确性须依照[第四章 §5 合规证据标准](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)，通过佐证确立。
+- **善意与准确性：**除非有相反迹象，核验权限将记录员陈述视为依据[善意](../../definitions/truth_and_publication.md#good-faith)提出；善意关系到坦诚，而非准确性。准确性须依照[第四章 §5 合规证据标准](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)，通过佐证确立。
 - **有佐证的陈述：**与同期日志、先前版本、审计或独立验证相符的陈述，其证明力以这些材料为依据。
 - **孤立陈述：**孤立陈述属于证明性陈述，本身不能承担举证责任。申诉人、主题方、质疑方或其控制链内办公室所作的陈述，在此意义上属于自我证明。
 - **解释遗漏的陈述：**若陈述解释轨迹记录当时*为何*维持原状——例如先前记录员表示某项目因尚未核验而被省略——该陈述是有关当时轨迹记录状态及当时哪些内容尚未核验的证据；但它不能裁定被省略事实此后是否已获核验，这由核验席位根据当前材料作答。
@@ -999,8 +999,8 @@ flowchart TB
 
 质疑自收到之刻起按以下条件处理：
 
-- **状态，而非暂停：**[*受质疑中*](../../core_05.035_band_accountability.md#under-challenge)是一种状态，并非暂停：轨迹记录仍可检查，先前版本继续保留。只有质疑席位或评议所下令时，才暂停依赖被质疑版本产生第十三章效果。
-- **记录、设置状态、通知、路由：**[可质疑性](../../core_05.035_band_accountability.md#contestability)并非到评议所阶段才开始。受影响方就轨迹记录、某个版本或据此主张的效果提出异议——无论向保管人、记录开启权限还是机构的任何办公室提出——保管人收到后须立即：
+- **状态，而非暂停：**[*受质疑中*](../../definitions/accountability_and_redress.md#under-challenge)是一种状态，并非暂停：轨迹记录仍可检查，先前版本继续保留。只有质疑席位或评议所下令时，才暂停依赖被质疑版本产生第十三章效果。
+- **记录、设置状态、通知、路由：**[可质疑性](../../definitions/accountability_and_redress.md#contestability)并非到评议所阶段才开始。受影响方就轨迹记录、某个版本或据此主张的效果提出异议——无论向保管人、记录开启权限还是机构的任何办公室提出——保管人收到后须立即：
   - **记录：**按上文*归属化录入*在轨迹记录上记载质疑；
   - **设置状态：**依照**§4.1**将审查状态设为*受质疑中*；
   - **通知：**通知主题方和任何申诉人；以及

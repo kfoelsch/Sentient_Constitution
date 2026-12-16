@@ -2471,7 +2471,7 @@
           ]
         },
         {
-          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
+          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
           "line": 1217,
           "has_what_it_is": false,
           "has_how_to_measure": true,
@@ -2484,7 +2484,7 @@
           ]
         },
         {
-          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../subcore_03.075_band_continuity_2.md#system-classification-record), the [System Data Types Record](../subcore_03.075_band_continuity_2.md#system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
+          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
           "line": 1233,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -3767,7 +3767,7 @@
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
         "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
         "line": 1217,
-        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../subcore_03.075_band_continuity.md#correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../subcore_03.090_band_participation.md#commercial-compliance).",
+        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
         "missing": [
           "What it is"
         ]

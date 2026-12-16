@@ -23,10 +23,10 @@
 >
 > پیوندهای عمومی به **فصل نهم** در پرونده‌های دیگر، بر اساس شمارهٔ بخش به بخش مناسب هدایت می‌کنند.
 >
-> - **دارندهٔ مسئولیت قانون اساسی (مشترک با بخش‌های ب و ج):** گواهی هم‌راستایی سیستم و سوابق مربوط که زیر نظارت مجمع انجام می‌شوند — حوزه‌های ارزیابی (بخش الف)؛ فرایند مجمع، توالی نظارت و نتایج گواهی همراه با مجوز آغاز به کار (بخش ب)؛ تکالیف پروندهٔ گواهی سیستم، مسیر اعتراض، گواهی دوباره و بازگشایی، و پیوند داده‌های تأییدشده به فصل یازدهم (همه در بخش ج). در بازوی **نظارت** چهارگانه، SAC یکی از فرایندهای ممیزی بسیار بزرگ و پُرمخاطره در میان فرایندهای دیگر است؛ کف‌های ممیزی در **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*) و [ممیزی‌پذیری](core_05_band_oversight.md#auditability) در فصل پنجم باقی می‌مانند.
+> - **دارندهٔ مسئولیت قانون اساسی (مشترک با بخش‌های ب و ج):** گواهی هم‌راستایی سیستم و سوابق مربوط که زیر نظارت مجمع انجام می‌شوند — حوزه‌های ارزیابی (بخش الف)؛ فرایند مجمع، توالی نظارت و نتایج گواهی همراه با مجوز آغاز به کار (بخش ب)؛ تکالیف پروندهٔ گواهی سیستم، مسیر اعتراض، گواهی دوباره و بازگشایی، و پیوند داده‌های تأییدشده به فصل یازدهم (همه در بخش ج). در بازوی **نظارت** چهارگانه، SAC یکی از فرایندهای ممیزی بسیار بزرگ و پُرمخاطره در میان فرایندهای دیگر است؛ کف‌های ممیزی در **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*) و [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability) در فصل پنجم باقی می‌مانند.
 > - **دارندهٔ زیرساخت تأیید:** [فصل چهارم — بار اثبات، ردیابی‌پذیری و تأیید](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (در میان فصل‌های دو تا چهار) مسئول تخصیص بار، شواهد انطباق، ردیابی‌پذیری تعریف تا نتیجه، مشاهده‌پذیری و تأیید مقید به امنیت است. فصل نهم آن انضباط را بر پرونده‌های گواهی سیستم **اعمال می‌کند**؛ بخش‌های **1** تا **5** فصل چهارم را **بازنویسی نمی‌کند**.
 > - **جایگاه ممیزی (اینجا منتقل نشده است):** **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*)، **Def.O1** (*شفافیت، ممیزی‌پذیری و تأیید*)، و **CJS-5.110 §3 و CJS-5.115 §3** (*جایگاه فرایند ممیزی*) تا **CJS-5.110 §5** مسئول کف‌های ممیزی و اصطلاحات عملیاتی‌اند. فصل نهم یک فرایند ممیزی SAC بسیار بزرگ را اجرا می‌کند که باید آن کف‌ها را رعایت کند؛ مسئول همهٔ ممیزی‌ها نیست.
-> - **دارندهٔ مسئولیت پیاده‌سازی:** رسیدگی برحسب کلاس سیستم، CS-6.345 (*چرخهٔ عمر سیستم*) و جزئیات فرایند مجمع در پرونده‌های پیاده‌سازی تعیین‌شده باید با فصل نهم سازگار بمانند و هرجا پیکره از پیش قاعدهٔ [بیشترین اثر حفاظتی](../../core_05.045_band_integrative.md#fullest-protective-effect) دارد، می‌توانند سخت‌گیرانه‌تر باشند.
+> - **دارندهٔ مسئولیت پیاده‌سازی:** رسیدگی برحسب کلاس سیستم، CS-6.345 (*چرخهٔ عمر سیستم*) و جزئیات فرایند مجمع در پرونده‌های پیاده‌سازی تعیین‌شده باید با فصل نهم سازگار بمانند و هرجا پیکره از پیش قاعدهٔ [بیشترین اثر حفاظتی](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) دارد، می‌توانند سخت‌گیرانه‌تر باشند.
 > - **قاعده منع انتقال:** بخش A تعاریف معیار فصل پنج، انضباط ضدفرار فصل سه (بنگرید به [بخش C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion))، سنجش مشارکت یا وضعیت فصل دوازده، یا آثار وضعیت فصل سیزده را بازگو نمی‌کند. **[بخش C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** پل وضعیت را تعیین می‌کند.
 >
 > **پیش‌نیازها:** تعریف‌های فصل پنجم؛ سوابق فصل‌های دو تا چهار، تأیید، بار اثبات و ردیابی‌پذیری تعریف‌ها تا نتایج؛ و [فصل هشتم](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) که الزام جدایی وظایف آن بر هر اقدام گواهیِ دارای الزام مادی حاکم است.
@@ -52,12 +52,12 @@
 
 - پیش‌نیازها:
   - [دیباچه — فهرست مالکان قانون اساسی](core_00_preamble.md#4-principles-definitions-and-rights) و
-  - [سلسله‌مراتب مرجعیت و لایه‌های اختیار](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)؛
+  - [سلسله‌مراتب مرجعیت و لایه‌های اختیار](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛
   - [چهارگانهٔ قانون اساسی](core_00_preamble.md#constitutional-tetrad)؛
   - [دو هدف قانون اساسی](core_00_preamble.md#two-constitutional-aims)؛
   - [منافع مادی](core_00_preamble.md#material-stake)؛
-  - [تناسب](../../core_05.035_band_accountability.md#proportionality) و
-  - [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) (فصل پنجم)؛ خانوادهٔ سنجش مشارکت (*صدا، دسترسی و مسیرهای اعتراض*)؛
+  - [تناسب](../../definitions/harm_and_proportionality.md#proportionality) و
+  - [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) (فصل پنجم)؛ خانوادهٔ سنجش مشارکت (*صدا، دسترسی و مسیرهای اعتراض*)؛
   - [فصل یکم §16 مدیریت مسئولانه به‌تفصیل](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)؛
   - [فصل یکم §12 الزام ارزیابی سیستمی](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*لنز ارزیابی کل سیستم در لایهٔ اصول — نه فقط یک گوشه*)؛ فصل‌های دو تا چهار؛
   - [فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*تعریف‌های معیار*)؛
@@ -93,7 +93,7 @@
   - **CS-6.345** (*چرخهٔ عمر سیستم*)؛
   - **CF-15.415** (*عملیات مسیریابی، انتقال، پرسش برای صدور رأی و نحوه برخورد با نماینده*) و
   - **CF-15.425** (*تضمین‌های تمامیت، عملیات ضدتصرف و پشتیبانی ضدداوری شخص درباره کار خود*); **ماده XVI** (*حسابرسی، شفافیت و راستی‌آزمایی مستقل*) و
-  - [ممیزی‌پذیری](core_05_band_oversight.md#auditability) (*کف‌های ممیزی — SAC یکی از فرایندهای ممیزی بسیار بزرگ زیر نظارت است، نه تنها جایگاه ممیزی*)؛ **CJS-5.110 §3 (*نظارت: اصطلاحات ممیزی‌پذیری و بازسازی‌پذیری (پیوست)*) و CJS-5.115 §3** (*جایگاه فرایند ممیزی*) تا
+  - [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability) (*کف‌های ممیزی — SAC یکی از فرایندهای ممیزی بسیار بزرگ زیر نظارت است، نه تنها جایگاه ممیزی*)؛ **CJS-5.110 §3 (*نظارت: اصطلاحات ممیزی‌پذیری و بازسازی‌پذیری (پیوست)*) و CJS-5.115 §3** (*جایگاه فرایند ممیزی*) تا
   - **CJS-5.110 §5** (*نظارت: اصطلاحات تأیید مستقل و یکپارچگی ادعا*).
 
 </details>
@@ -106,7 +106,7 @@
 
 - گواهی، امتیاز محبوبیت، مجوز همیشگی یا راهی برای دور زدن بازبینی حقوق نیست.
 - گواهی بیانیه‌ای محدود به زمان و قابل اعتراض است دربارهٔ آنچه اکنون از هم‌راستایی سیستم می‌دانیم.
-- در بازوی **نظارت** چهارگانه، نظارت مستلزم ممیزی است؛ گواهی هم‌راستایی سیستم یکی از فرایندهای ممیزی بسیار بزرگ و پُرمخاطره در میان فرایندهای دیگر است — نه تنها جایگاه ممیزی (**مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*)، [ممیزی‌پذیری](core_05_band_oversight.md#auditability)).
+- در بازوی **نظارت** چهارگانه، نظارت مستلزم ممیزی است؛ گواهی هم‌راستایی سیستم یکی از فرایندهای ممیزی بسیار بزرگ و پُرمخاطره در میان فرایندهای دیگر است — نه تنها جایگاه ممیزی (**مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*)، [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability)).
 
 گواهی، [دو هدف قانون اساسی](core_00_preamble.md#two-constitutional-aims) را از طریق [چهارگانهٔ قانون اساسی](core_00_preamble.md#constitutional-tetrad) اجرا می‌کند:
 
@@ -120,7 +120,7 @@
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 گواهی به‌مثابهٔ فرایند ممیزی، مقیاس‌بندی‌شده بر پایهٔ کلاس سیستم
 
-گواهی به‌عنوان سازوکار نظارت، یکی از فرایندهای ممیزی بسیار بزرگ ذیل [ممیزی‌پذیری](core_05_band_oversight.md#auditability) و **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*) است:
+گواهی به‌عنوان سازوکار نظارت، یکی از فرایندهای ممیزی بسیار بزرگ ذیل [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability) و **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*) است:
 
 - این فرایند زیر نظارت مجمع، چندحوزه‌ای و اعطاکنندهٔ وضعیت است.
 - ممکن است نتایج شیوه‌های ممیزیِ هم‌خانواده را ادغام کند، اما آن‌ها را در خود جذب یا جایگزین نمی‌کند. هرکدام مالک خود را دارند که در [نقشهٔ مالکان شیوه‌های ممیزی هم‌خانواده](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) در جایگاه فرایند ممیزی نام برده شده است:
@@ -132,7 +132,7 @@
   - تأیید ادعا ذیل **CJS-5.110 §5** (*نظارت: اصطلاحات تأیید مستقل و یکپارچگی ادعا*).
 - هر یک از این ارزیابی‌ها را همچنان می‌توان جداگانه و بدون طی فرایند گواهی انجام داد. گواهی جایگزین آن‌ها نمی‌شود.
 
-عمق گواهی، بار ثبت سوابق، فاصلهٔ زمانی گواهی، بازبینی طرف‌های اثرپذیر و مسیرهای اعتراض باید بر پایهٔ [منافع مادی](core_00_preamble.md#material-stake) و مطابق [تناسب](../../core_05.035_band_accountability.md#proportionality) مقیاس‌بندی شوند:
+عمق گواهی، بار ثبت سوابق، فاصلهٔ زمانی گواهی، بازبینی طرف‌های اثرپذیر و مسیرهای اعتراض باید بر پایهٔ [منافع مادی](core_00_preamble.md#material-stake) و مطابق [تناسب](../../definitions/harm_and_proportionality.md#proportionality) مقیاس‌بندی شوند:
 
 - سیستم‌هایی با اثر، وابستگی و خطر بیشتر به اثبات قوی‌تر، سوابق روشن‌تر و مشارکت عملی‌تر نیاز دارند — ازجمله دسترس‌پذیری ماهوی، دریافت نظر طرف‌های اثرپذیر و مسیرهای اعتراض متناسب با کسانی که به سیستم وابسته‌اند.
 - کلاس‌های پایین‌تر سیستم و دامنه‌های محدود همچنان به طبقه‌بندی صادقانه و تضمین متناسب نیاز دارند؛ هرجا آثار بیرونی وجود دارد، از تکالیف مادی معاف نیستند.
@@ -259,10 +259,10 @@ flowchart TB
 
 - پیش‌نیازها:
   - [§1](#1-purpose-and-role) (*هدف و نقش*)؛ اهمیت مادی یکپارچه (
-  - [اهمیت مادی](../../core_05.050_band_oversight.md#materiality)) (*اهمیت مادی*)؛
+  - [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)) (*اهمیت مادی*)؛
   - [چهارگانهٔ قانون اساسی](core_00_preamble.md#constitutional-tetrad)؛
   - [دو هدف قانون اساسی](core_00_preamble.md#two-constitutional-aims)؛
-  - [اثر مادی](core_05_band_oversight.md#material-impact)،
+  - [اثر مادی](definitions/materiality_and_scrutiny.md#material-impact)،
   - [وابستگی](../../core_05.040_band_continuity.md#dependency)،
   - [خطر](../../core_05.040_band_continuity.md#risk)،
   - [مرزهای سیستم](../../core_05.040_band_continuity.md#system-boundaries)، و
@@ -399,7 +399,7 @@ flowchart TB
 
 #### 2.3 گواهی آزمایشی
 
-یک **[آزمایش مقدماتی](../../core_05.040_band_continuity.md#pilot)** نوعی [آغاز به کار](../../core_05.040_band_continuity.md#go-live) است؛ بنابراین پیش از شروع، طبق قاعدهٔ آغاز به کار در [بخش ب §7.1 مجوز آغاز به کار](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) به گواهی جداگانهٔ خود نیاز دارد.
+یک **[آزمایش مقدماتی](../../definitions/system_certification.md#pilot)** نوعی [آغاز به کار](../../definitions/system_certification.md#go-live) است؛ بنابراین پیش از شروع، طبق قاعدهٔ آغاز به کار در [بخش ب §7.1 مجوز آغاز به کار](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) به گواهی جداگانهٔ خود نیاز دارد.
 
 - انتظار می‌رود سیستم در هر کلاس سیستمی پیش از استقرار کامل یک آزمایش مقدماتی اجرا کند؛ سیستمی که این کار را نمی‌کند، دلیلش را ثبت می‌کند.
 - یک طرح آزمایشی نیز به طبقه‌بندی صادقانه و هر ارزیابی‌ای که محرکش برقرار است نیاز دارد؛ دامنه، جمعیت و مدت گواهی‌شده آن در سابقه گواهی سامانه درج می‌شود.
@@ -437,8 +437,8 @@ flowchart TB
   - [فصل یکم §7.2 گردهمایی، سازمان‌دهی جمعی و تشکیل نهاد](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2)؛ **مادهٔ شانزدهم** (*ممیزی، شفافیت و تأیید مستقل*) هرجا کف‌های حقوقِ ممیزی، شفافیت یا تأیید مستقل از نظر مادی در معرض خطر باشند؛ خانوادهٔ سنجش پیوستگی (
   - [§3.2](#32-systemic-scope-and-risk-factors) — تاب‌آوری، برگشت‌پذیری و خطر سیستمی)؛
   - [ارزیابی خطر](../../core_05.040_band_continuity.md#risk-evaluation)؛
-  - [افشای خطر](core_05_band_oversight.md#risk-disclosure)؛
-  - [افشای پایهٔ نظارت عمومی](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛ خانوادهٔ سنجش مشارکت (
+  - [افشای خطر](definitions/transparency_and_audit.md#risk-disclosure)؛
+  - [افشای پایهٔ نظارت عمومی](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛ خانوادهٔ سنجش مشارکت (
   - [§4.1](#41-privacy-informational-joint-invocation) — حریم خصوصی و مدیریت داده)؛ خانوادهٔ سنجش پاسخگویی (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — هم‌راستایی انگیزه و قابلیت رقابت بازار)؛
   - [مرزهای سیستم](../../core_05.040_band_continuity.md#system-boundaries)؛
@@ -526,7 +526,7 @@ flowchart TB
 - نقش‌های تخصیص‌یافتهٔ مدیریت مسئولانه، حکمرانی و پاسخگویی، و اینکه چه کسی اختیار مادی را در دست دارد و در برابر چه چیزی پاسخگوست؛ و
 - واقعیت‌های نهادیِ مورد اتکا، ازجمله حکمرانی، مناصب پاسخگو و ساختارهای پاداش نهاد.
 
-این داده از طریق [پروندهٔ گواهی سیستم](../../core_05.040_band_continuity.md#system-certification-record)، با وفاداری به خط پایهٔ عمومی و طبق قواعد جایگزینی و نگه‌داشتِ **[CS-6.305 §7 خط پایهٔ نوع O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** منتشر می‌شود. برای سیستم‌های **کلاس A**، **کلاس B** و **کلاس C** همچنین بخشی از [افشای پایهٔ نظارت عمومی](core_05_band_oversight.md#public-oversight-baseline-disclosure) است و [§3.4.1 افشای پایهٔ نوع O](#341-type-o-baseline-disclosure) تأیید می‌کند که واقعاً منتشر شده باشد.
+این داده از طریق [پروندهٔ گواهی سیستم](../../core_05.040_band_continuity.md#system-certification-record)، با وفاداری به خط پایهٔ عمومی و طبق قواعد جایگزینی و نگه‌داشتِ **[CS-6.305 §7 خط پایهٔ نوع O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** منتشر می‌شود. برای سیستم‌های **کلاس A**، **کلاس B** و **کلاس C** همچنین بخشی از [افشای پایهٔ نظارت عمومی](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) است و [§3.4.1 افشای پایهٔ نوع O](#341-type-o-baseline-disclosure) تأیید می‌کند که واقعاً منتشر شده باشد.
 
 برای سیستم‌های **کلاس L** و **کلاس P**، افشای کامل پایهٔ نظارت عمومی اعمال نمی‌شود، اما این دادهٔ گواهی همچنان **نوع O** است. میزان جزئیات آن تابع تکلیف شفافیت کلاس سیستم طبق [CS-9.310 §8.6 شدت تکالیف مقیاس‌بندی‌شده](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity) است. اگر سیستم کلاس L یا P به کلاس C یا بالاتر طبقه‌بندی دوباره شود، خط پایهٔ کامل از زمان طبقه‌بندی دوباره اعمال می‌شود.
 
@@ -552,9 +552,9 @@ flowchart TB
 هرگاه [خطر](../../core_05.040_band_continuity.md#risk) سیستمی براساس عوامل بالا در دامنهٔ ارزیابی باشد، گواهی باید هر دو نیمهٔ زوج فصل پنجم را تأیید کند — نه اینکه گونهٔ جداگانه‌ای از پروندهٔ نام‌گذاری‌شدهٔ افشای خطر ابداع کند:
 
 - **[ارزیابی خطر](../../core_05.040_band_continuity.md#risk-evaluation)** — آیا خطر سیستمی واقعاً ارزیابی شده است:
-  - در شرایط مهم (وابستگی، افق‌های زمانی و [شرایط خصمانه، مقیاس‌یافته و مورد بهره‌برداری](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions))؛ و
+  - در شرایط مهم (وابستگی، افق‌های زمانی و [شرایط خصمانه، مقیاس‌یافته و مورد بهره‌برداری](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions))؛ و
   - در سطحی متناسب با کلاس سیستم و [منافع مادی](core_00_preamble.md#material-stake).
-- **[افشای خطر](core_05_band_oversight.md#risk-disclosure)** — آیا خطر ارزیابی‌شده:
+- **[افشای خطر](definitions/transparency_and_audit.md#risk-disclosure)** — آیا خطر ارزیابی‌شده:
   - به حس‌مندانی رسیده که به آن نیاز دارند؛ و
   - به‌موقع به آن‌ها رسیده تا بفهمند، اعتراض کنند و اقدام کنند.
 
@@ -570,7 +570,7 @@ flowchart TB
 
 هر یک از موارد زیر باید نقص گواهی محسوب شود:
 
-- افشانکردن خطر سیستمیِ ارزیابی‌شده به کسانی که به آن نیاز دارند، هرجا [شفافیت](core_05_band_oversight.md#transparency) یا [ایمنی (قید قانون اساسی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) آن را لازم کند؛ یا
+- افشانکردن خطر سیستمیِ ارزیابی‌شده به کسانی که به آن نیاز دارند، هرجا [شفافیت](definitions/transparency_and_audit.md#transparency) یا [ایمنی (قید قانون اساسی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) آن را لازم کند؛ یا
 - تأیید اتکای مستمر به سیستم، درحالی‌که خطرهای شناخته‌شده مستند، افشا و رسیدگی نشده‌اند.
 
 پیامدهای این موارد در [§7 نتایج گواهی](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) تعیین شده‌اند.
@@ -617,7 +617,7 @@ flowchart TB
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*طبقه‌بندی دوباره و حکمرانی چرخهٔ عمر*) و **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*حکمرانی پروندهٔ انواع دادهٔ سیستم*)؛
   - [پروندهٔ انواع دادهٔ سیستم](../../core_05.040_band_continuity.md#system-data-types-record)؛
-  - [افشای پایهٔ نظارت عمومی](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛
+  - [افشای پایهٔ نظارت عمومی](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛
   - **CJS-5.130 §18** (*اصطلاحات نگهداشت داده و یکپارچگی چرخهٔ عمر*)،
   - **CJS-5.130 §21** (*اصطلاحات تاب‌آوری خصمانه و مقاومت در برابر سوءاستفاده*)، و
   - **CJS-5.130 §17** (*اصطلاحات تعامل‌پذیری، انتقال‌پذیری و یکپارچگی خروج*) هرجا اهمیت مادی داشته باشند؛
@@ -655,7 +655,7 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 افشای پایهٔ نوع O
 
-هرجا **[CS-6.305 §7 خط پایهٔ نوع O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** اعمال شود، گواهی باید تأیید کند که [افشای پایهٔ نظارت عمومی](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**نوع O**) منتشرشده، **دامنهٔ گواهی‌شده** را پوشش می‌دهد؛ دامنه‌ای که از موارد زیر نگاشت شده است:
+هرجا **[CS-6.305 §7 خط پایهٔ نوع O](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** اعمال شود، گواهی باید تأیید کند که [افشای پایهٔ نظارت عمومی](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**نوع O**) منتشرشده، **دامنهٔ گواهی‌شده** را پوشش می‌دهد؛ دامنه‌ای که از موارد زیر نگاشت شده است:
 
 - [منشور سیستم](../../core_05.040_band_continuity.md#system-charter) حاکم؛
 - کلاس سیستم تعیین‌شده؛ و
@@ -674,7 +674,7 @@ flowchart TB
 
 گواهی باید رسیدگی به داده را تابع انضباط حریم خصوصی زیر قرار دهد:
 
-- *انواع H، I، N، S و Y.* برای داده‌های **نوع H**، **نوع I**، **نوع N**، **نوع S** و **نوع Y**، گواهی باید تأیید کند که رسیدگی از [جایگاه‌های حریم خصوصی](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) نام‌برده‌شده برای هر نوع در **CS-6.305 (*انواع اطلاعات و رسیدگی*) و CS-6.310** (*طبقه‌بندی داده*) پیروی می‌کند؛ ازجمله [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality)، کمینه‌سازی و رضایت یا اختیار کافی دیگر.
+- *انواع H، I، N، S و Y.* برای داده‌های **نوع H**، **نوع I**، **نوع N**، **نوع S** و **نوع Y**، گواهی باید تأیید کند که رسیدگی از [جایگاه‌های حریم خصوصی](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) نام‌برده‌شده برای هر نوع در **CS-6.305 (*انواع اطلاعات و رسیدگی*) و CS-6.310** (*طبقه‌بندی داده*) پیروی می‌کند؛ ازجمله [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، کمینه‌سازی و رضایت یا اختیار کافی دیگر.
 - *فراخوان مشترک.* هرگاه بیش از یک محل حریم خصوصی درگیر باشد، [§4.1 فراخوان مشترک حریم خصوصی (اطلاعاتی)](#41-privacy-informational-joint-invocation) نیز اعمال می‌شود.
 - *برچسب کافی نیست.* برچسب درست نوع داده به‌تنهایی رعایت حریم خصوصی را نشان نمی‌دهد.
 - *انواع W، U و T.* برای آثار **نوع W**، **نوع U** و **نوع T**، گواهی باید تأیید کند که کنترل پدیدآورنده رعایت می‌شود، ازجمله:
@@ -776,7 +776,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- همراه با تعریف فصل پنجم [**Def.C3** (*حریم خصوصی (اطلاعاتی)* — سرِ خوشه در سطح همتا)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) و [حریم خصوصی (اطلاعاتی)](../../core_05.040_band_continuity.md#privacy-informational)، جایگاه سرِ خوشه که معنا را تعیین می‌کند، خوانده شود.
+- همراه با تعریف فصل پنجم [**Def.C2** (*حریم خصوصی (اطلاعاتی)* — سرِ خوشه در سطح همتا)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) و [حریم خصوصی (اطلاعاتی)](../../core_05.040_band_continuity.md#privacy-informational)، جایگاه سرِ خوشه که معنا را تعیین می‌کند، خوانده شود.
 
 </details>
 
@@ -806,7 +806,7 @@ flowchart TB
 
 **آنچه گواهی باید نشان دهد:**
 
-- *توانمندسازی مشارکت.* [حریم خصوصی (اطلاعاتی)](../../core_05.040_band_continuity.md#privacy-informational) [مشارکت](core_05_apex_participation_leg.md#participation-constitutional) ماهوی را ممکن می‌کند. گواهی باید تأیید کند که حمایت‌های حریم خصوصیِ پشتیبان صدا، گفت‌وگو، هم‌پیوستگی و اعتراض با بخش‌بندی، قیاس یا فشار ناشی از افشا بی‌اثر نمی‌شوند.
+- *توانمندسازی مشارکت.* [حریم خصوصی (اطلاعاتی)](../../core_05.040_band_continuity.md#privacy-informational) [مشارکت](definitions/apex_participation_leg.md#participation-constitutional) ماهوی را ممکن می‌کند. گواهی باید تأیید کند که حمایت‌های حریم خصوصیِ پشتیبان صدا، گفت‌وگو، هم‌پیوستگی و اعتراض با بخش‌بندی، قیاس یا فشار ناشی از افشا بی‌اثر نمی‌شوند.
 - *انواع دادهٔ آشکار و قابل دسترسی برای ممیزی.* کف‌ها در هر دو جهت اعمال می‌شوند:
   - محتوای شخصی، رابطه‌ای یا مربوط به حالت درونی که در مواد **نوع E**، **نوع G** یا **نوع O** گنجانده شده، رسیدگی **H**، **I** یا **N** خود را حفظ می‌کند؛
   - یک محل حریم خصوصی به‌تنهایی مجوز پنهان‌کردن دادهٔ **نوع O** یا **نوع E** فراتر از استثناهای محدود خود آن قواعد را نمی‌دهد؛ و
@@ -916,10 +916,10 @@ flowchart TB
   - [بخش ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتوای پرونده*)؛
   - [§2](#2-system-class-evaluation) (*ارزیابی کلاس سیستم*)؛ خانوادهٔ سنجش پیوستگی (*ردپای بوم‌شناختی به‌عنوان سنجهٔ قانون اساسی*)؛ **مادهٔ I-B** (*ردپای بوم‌شناختی و شفافیت*)؛
   - [ردپای بوم‌شناختی](../../core_05.040_band_continuity.md#ecological-footprint)،
-  - [اثر مادی](core_05_band_oversight.md#material-impact)،
+  - [اثر مادی](definitions/materiality_and_scrutiny.md#material-impact)،
   - [وابستگی](../../core_05.040_band_continuity.md#dependency)،
-  - [شفافیت](core_05_band_oversight.md#transparency)، و
-  - [یکپارچگی معرفتی](core_05_band_oversight.md#epistemic-integrity) (فصل پنجم)؛
+  - [شفافیت](definitions/transparency_and_audit.md#transparency)، و
+  - [یکپارچگی معرفتی](definitions/truth_and_publication.md#epistemic-integrity) (فصل پنجم)؛
   - [پیش‌شرط‌های زیست‌محیطی](../../core_05.040_band_continuity.md#environmental-preconditions) و
   - [یکپارچگی بوم‌شناختی](../../core_05.040_band_continuity.md#ecological-integrity) هرجا از نظر مادی درگیر باشند.
 - پیش‌نیازها: اصول فصل یکم
@@ -958,8 +958,8 @@ flowchart TB
 فرایند گواهی باید تعیین کند آیا جریان‌های زیست‌محیطیِ قابل انتساب — انرژی، مواد، انتشارها، کیفیت هوا، کیفیت آب، مصرف آب، استفاده از زمین و بارهای مرتبط —:
 
 - در سراسر چرخهٔ عمرِ مرتبط از نظر مادی و روابط [وابستگی](../../core_05.040_band_continuity.md#dependency) سیستم شناسایی شده‌اند؛
-- طبق [اثر مادی](core_05_band_oversight.md#material-impact) ارزیابی شده‌اند؛ و
-- فقط در حدودی افشا یا نگه داشته می‌شوند که [شفافیت](core_05_band_oversight.md#transparency)، [یکپارچگی معرفتی](core_05_band_oversight.md#epistemic-integrity) و تکالیف شفافیت قابل اعمال اجازه می‌دهند.
+- طبق [اثر مادی](definitions/materiality_and_scrutiny.md#material-impact) ارزیابی شده‌اند؛ و
+- فقط در حدودی افشا یا نگه داشته می‌شوند که [شفافیت](definitions/transparency_and_audit.md#transparency)، [یکپارچگی معرفتی](definitions/truth_and_publication.md#epistemic-integrity) و تکالیف شفافیت قابل اعمال اجازه می‌دهند.
 
 اصول [§5 ارزیابی‌های کف حقوق و حوزه](#5-rights-floor-and-domain-evaluations) همانند هر ارزیابی حوزه‌ای بر این ارزیابی نیز اعمال می‌شوند: باید اثر کارکردی و مرزهای سیستم را منعکس کند، نه اینکه فقط به دامنهٔ اسمی، برچسب‌های بازاریابی یا چارچوب‌بندی بخشی از چرخهٔ عمر تکیه کند. هرجا عملی باشد، بازبینان باید آسیب‌های زیست‌محیطی مهم سیستم را با گزینه‌های جایگزین واقع‌بینانه نیز مقایسه کنند.
 
@@ -988,13 +988,13 @@ flowchart TB
   - [بخش ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتوای پرونده*)؛
   - [§2](#2-system-class-evaluation) (*ارزیابی کلاس سیستم*)؛ خانوادهٔ سنجش مشارکت (*عاملیت آموزشی به‌عنوان سنجهٔ قانون اساسی*)؛ **مادهٔ IV** (*حق آموزش حس‌مندمحور*)؛
   - [عاملیت آموزشی](../../core_05.055_band_participation.md#educational-agency)،
-  - [عاملیت معنادار](../../core_05.055_band_participation.md#meaningful-agency)،
+  - [عاملیت معنادار](../../definitions/agency_consent_expression.md#meaningful-agency)،
   - [گیراندازی سیستمی](../../core_05.040_band_continuity.md#systemic-lock-in)،
-  - [قابلیت اعتراض](../../core_05.035_band_accountability.md#contestability)،
-  - [شفافیت](core_05_band_oversight.md#transparency)،
-  - [ممیزی‌پذیری](core_05_band_oversight.md#auditability)،
-  - [اجبار و دست‌کاری](../../core_05.055_band_participation.md#coercion-and-manipulation)،
-  - [اهمیت مادی](../../core_05.050_band_oversight.md#materiality)، و
+  - [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability)،
+  - [شفافیت](definitions/transparency_and_audit.md#transparency)،
+  - [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability)،
+  - [اجبار و دست‌کاری](../../definitions/agency_consent_expression.md#coercion-and-manipulation)،
+  - [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)، و
   - [وابستگی](../../core_05.040_band_continuity.md#dependency) (فصل پنجم).
 - پیش‌نیازها: اصول فصل یکم
   - [§3.1 انصاف](core_01_a_values_principles.md#31-fairness) (به‌ویژه [§3.1.1 دسترسی و فرصت](core_01_a_values_principles.md#311-access-and-opportunity))؛
@@ -1039,7 +1039,7 @@ flowchart TB
 
 گواهی باید بررسی کند آیا مسیرهای یادگیری و اعتبارنامه‌ای که حس‌مندان واقعاً به آن‌ها اتکا دارند، راهی واقعی برای مهارت‌آموزی در اختیارشان می‌گذارند یا نه — نه فقط گواهی‌نامه‌ای که روی کاغذ خوب به‌نظر می‌رسد — و آیا حس‌مندان همچنان راه‌های عملی برای بازآموزی، ادامهٔ یادگیری و عبور از دوره‌های گذار دارند، وقتی مهارت‌های موردنیازشان به‌طور چشمگیر تغییر می‌کند.
 
-بازبینان همچنین باید بیازمایند آیا تصمیم‌های رتبه‌بندی، نمره‌دهی، توصیه و جایابی سیستم قابل مشاهده، ممیزی و اعتراض هستند، چنان‌که **مادهٔ IV-C** (*یادگیری مادام‌العمر و سازگارشونده و قابلیت اعتراض*) مقرر می‌کند. میزان سخت‌گیری این آزمون به اهمیت موضوع بستگی دارد ([اهمیت مادی](../../core_05.050_band_oversight.md#materiality)) و به میزان وابستگی حس‌مندان به سیستم ([وابستگی](../../core_05.040_band_continuity.md#dependency)).
+بازبینان همچنین باید بیازمایند آیا تصمیم‌های رتبه‌بندی، نمره‌دهی، توصیه و جایابی سیستم قابل مشاهده، ممیزی و اعتراض هستند، چنان‌که **مادهٔ IV-C** (*یادگیری مادام‌العمر و سازگارشونده و قابلیت اعتراض*) مقرر می‌کند. میزان سخت‌گیری این آزمون به اهمیت موضوع بستگی دارد ([اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)) و به میزان وابستگی حس‌مندان به سیستم ([وابستگی](../../core_05.040_band_continuity.md#dependency)).
 
 بازبینان باید مراقب این موارد باشند:
 
@@ -1084,8 +1084,8 @@ flowchart TB
   - [استخراج میان‌سیستمی](../../core_05.040_band_continuity.md#cross-system-extraction)،
   - [پشتیبانی متناسب میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support)،
   - [وابستگی](../../core_05.040_band_continuity.md#dependency)،
-  - [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [تناسب](../../core_05.035_band_accountability.md#proportionality)،
+  - [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [تناسب](../../definitions/harm_and_proportionality.md#proportionality)،
   - [ردپای بوم‌شناختی](../../core_05.040_band_continuity.md#ecological-footprint)، و
   - [پایداری](../../core_05.040_band_continuity.md#sustainability) (فصل پنجم).
 - پیش‌نیازها: اصول فصل یکم
@@ -1160,8 +1160,8 @@ flowchart TB
     - سرمایه‌گذاری دوباره در بوم‌سازگان؛ و
     - جبران یا احیای بار بوم‌شناختی.
   - **آزمون کفایت:** [پشتیبانی متناسب میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support) کفایت ماهوی می‌خواهد، نه برچسب یا انتقال یک‌باره. کفایت بر پایهٔ این موارد سنجیده می‌شود:
-    - [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) و
-    - [تناسب](../../core_05.035_band_accountability.md#proportionality)،
+    - [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) و
+    - [تناسب](../../definitions/harm_and_proportionality.md#proportionality)،
     و با توجه به این موارد مقیاس‌بندی می‌شود:
     - [ردپای بوم‌شناختی](../../core_05.040_band_continuity.md#ecological-footprint) و
     - [پایداری](../../core_05.040_band_continuity.md#sustainability).
@@ -1185,7 +1185,7 @@ flowchart TB
 - **سیستم چه چیزی می‌گیرد؟** آیا نقشه‌های مستند سیستم‌های وابسته و سوابق ممیزی‌پذیر جریان منابع که **مادهٔ V-A** (*نقشه‌برداری وابستگی و شفافیت جریان منابع*) الزام می‌کند، نشان می‌دهند سیستم چه منابع، کالاها، خدمات، نیروی کار، اطلاعات یا پولی از زیرساخت‌ها یا پایه‌های مشترکِ مورد اتکایش می‌گیرد؟
 - **سیستم چه چیزی بازمی‌گرداند؟** آیا جریان‌های بازگشتی آن — از منابع، کالاها، خدمات، نیروی کار، اطلاعات یا پول — طبق [پشتیبانی متناسب میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support) در عمل به پشتیبانی کافی می‌رسند؟
 
-گواهی باید هر دو را از نظر انصاف و تناسب، طبق [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) و [تناسب](../../core_05.035_band_accountability.md#proportionality)، با درنظرگرفتن موارد زیر بسنجد:
+گواهی باید هر دو را از نظر انصاف و تناسب، طبق [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) و [تناسب](../../definitions/harm_and_proportionality.md#proportionality)، با درنظرگرفتن موارد زیر بسنجد:
 
 - حیاتی‌بودن زیرساخت مشترک (کلاس سیستم آن طبق [§2 ارزیابی کلاس سیستم](#2-system-class-evaluation)، اگر تعیین شده باشد)؛
 - یک‌طرفه‌بودن وابستگی؛
@@ -1255,12 +1255,12 @@ flowchart TB
 - پیش‌نیازها:
   - [بخش ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتوای پرونده*)؛
   - [§2](#2-system-class-evaluation) (*ارزیابی کلاس سیستم*)؛ خانوادهٔ سنجش مشارکت (*انصاف ماهوی و نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت به‌عنوان سنجهٔ قانون اساسی*)؛ **مادهٔ VI-C** (*منع تبعیض*)؛
-  - [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [ویژگی‌های حمایت‌شده](../../core_05.055_band_participation.md#protected-characteristics)،
-  - [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)،
+  - [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [ویژگی‌های حمایت‌شده](../../definitions/community_and_fairness.md#protected-characteristics)،
+  - [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)،
   - [زبان، فرهنگ و میراث](../../core_05.040_band_continuity.md#language-culture-and-heritage)،
-  - [ضرورت](../../core_05.035_band_accountability.md#necessity)، و
-  - [تناسب](../../core_05.035_band_accountability.md#proportionality) (فصل پنجم).
+  - [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، و
+  - [تناسب](../../definitions/harm_and_proportionality.md#proportionality) (فصل پنجم).
 - پیش‌نیازها: اصول فصل یکم
   - [§3.1 انصاف](core_01_a_values_principles.md#31-fairness) (به‌ویژه [§3.1.2 مزایا و بارها](core_01_a_values_principles.md#312-benefits-and-burdens)) و
   - [§11.4 تمرکز منابع و وابستگی](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*دروازه‌بانی؛ افزایش سطح در §5.4.2*).
@@ -1269,7 +1269,7 @@ flowchart TB
   - [بخش ج §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*یکپارچگی پرونده*)؛
   - [بخش ج §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*دروازهٔ دادهٔ تأییدشده*)؛
   - [بخش ب §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*ناهماهنگی ناشی از الگوی تبعیض و گریز از طریق نماینده*).
-- همراه با تکلیف داوری و عملیات **مادهٔ VI-C** (*منع تبعیض*) خوانده شود، هرجا گواهی دسترسی به مجمع، امور اداری یا اجرا را دروازه‌بانی کند؛ [*وضعیت منع تبعیض، ویژگی‌های حمایت‌شده، کرامت، دروازه‌بانی سیگنال‌های صمیمی و **مادهٔ VII-E** (*خدمات جنسی تجاریِ رضایتمندانهٔ بزرگسالان و بهره‌کشی جنسی*)*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- همراه با تکلیف داوری و عملیات **مادهٔ VI-C** (*منع تبعیض*) خوانده شود، هرجا گواهی دسترسی به مجمع، امور اداری یا اجرا را دروازه‌بانی کند؛ [*وضعیت منع تبعیض، ویژگی‌های حمایت‌شده، کرامت، دروازه‌بانی سیگنال‌های صمیمی و **مادهٔ VII-E** (*خدمات جنسی تجاریِ رضایتمندانهٔ بزرگسالان و بهره‌کشی جنسی*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - زیربخش‌ها:
   - [§5.4.1](#541-evaluation-requirement) (*الزام ارزیابی*)؛
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*مقیاس‌بندی و تشدید برحسب کلاس سیستم*)؛
@@ -1284,7 +1284,7 @@ flowchart TB
 
 این بخش هنگامی اعمال می‌شود که سیستمِ دارای اثر مادی، حس‌مندان را به‌طور مادی طبقه‌بندی، رتبه‌بندی یا قیمت‌گذاری کند، دسترسی را دروازه‌بانی یا افراد را محروم کند، یا بارها و مزایا را میانشان تخصیص دهد — ازجمله از طریق قواعد احراز صلاحیت، ویژگی‌های مدل، منطق رتبه‌بندی، سیاست سکو یا مسیرهای تصمیم‌گیری مشابه.
 
-گواهی هم‌راستایی سیستم باید **منع تبعیض** را طبق **مادهٔ VI-C** (*منع تبعیض*)، [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) و [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) هرجا محرک اهمیت مادی برقرار باشد، ارزیابی کند.
+گواهی هم‌راستایی سیستم باید **منع تبعیض** را طبق **مادهٔ VI-C** (*منع تبعیض*)، [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) و [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) هرجا محرک اهمیت مادی برقرار باشد، ارزیابی کند.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 الزام ارزیابی
@@ -1293,16 +1293,16 @@ flowchart TB
 
 فرایند گواهی باید تعیین کند آیا مسیرهای تصمیم‌گیریِ سیستم که از نظر مادی مورد اتکا هستند، بر پایهٔ هر یک از موارد زیر بار، محرومیت یا آسیب مادی بر حس‌مندان تحمیل می‌کنند یا نه:
 
-- [ویژگی‌های حمایت‌شده](../../core_05.055_band_participation.md#protected-characteristics)؛
+- [ویژگی‌های حمایت‌شده](../../definitions/community_and_fairness.md#protected-characteristics)؛
 - نماینده‌های آن‌ها؛ یا
 - گروه‌بندی‌های دلخواهی که جانشین کارکردی آن ویژگی‌ها هستند، ازجمله تخصص‌های زبانی، فرهنگی و میراثی طبق [زبان، فرهنگ و میراث](../../core_05.040_band_continuity.md#language-culture-and-heritage).
 
 ارزیابی باید متناسب با [منافع مادی](core_00_preamble.md#material-stake):
 
-- الگوهای بار و مزایا را طبق [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) بیازماید؛ و
-- خطر نمایندگی یا آثار متفاوت را طبق [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) بیازماید.
+- الگوهای بار و مزایا را طبق [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) بیازماید؛ و
+- خطر نمایندگی یا آثار متفاوت را طبق [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) بیازماید.
 
-رفتار متفاوت فقط وقتی پذیرفتنی است که [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality) و انصاف ماهویِ مستند آن را توجیه کنند. ارزیابی باید اثر کارکردی را منعکس کند، نه بی‌طرفی اسمی، قصد اعلام‌شده یا صرفاً برچسب را.
+رفتار متفاوت فقط وقتی پذیرفتنی است که [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality) و انصاف ماهویِ مستند آن را توجیه کنند. ارزیابی باید اثر کارکردی را منعکس کند، نه بی‌طرفی اسمی، قصد اعلام‌شده یا صرفاً برچسب را.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 مقیاس‌بندی و تشدید برحسب کلاس سیستم
@@ -1343,15 +1343,15 @@ flowchart TB
 - پیش‌نیازها:
   - [بخش ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتوای پرونده*)؛
   - [§2](#2-system-class-evaluation) (*ارزیابی کلاس سیستم*)؛ خانوادهٔ سنجش مشارکت (*دسترس‌پذیری به‌عنوان سنجهٔ قانون اساسی*)؛ **مادهٔ VI-D** (*دسترس‌پذیری*)؛
-  - [دسترس‌پذیری](../../core_05.055_band_participation.md#accessibility)،
-  - [اهمیت مادی](../../core_05.050_band_oversight.md#materiality)،
+  - [دسترس‌پذیری](../../definitions/community_and_fairness.md#accessibility)،
+  - [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)،
   - [وابستگی](../../core_05.040_band_continuity.md#dependency)،
-  - [عاملیت معنادار](../../core_05.055_band_participation.md#meaningful-agency)،
-  - [ویژگی‌های حمایت‌شده](../../core_05.055_band_participation.md#protected-characteristics)،
-  - [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)،
-  - [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [ضرورت](../../core_05.035_band_accountability.md#necessity)، و
-  - [تناسب](../../core_05.035_band_accountability.md#proportionality) (فصل پنجم).
+  - [عاملیت معنادار](../../definitions/agency_consent_expression.md#meaningful-agency)،
+  - [ویژگی‌های حمایت‌شده](../../definitions/community_and_fairness.md#protected-characteristics)،
+  - [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)،
+  - [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، و
+  - [تناسب](../../definitions/harm_and_proportionality.md#proportionality) (فصل پنجم).
 - پیش‌نیازها: اصول فصل یکم
   - [§3.1.5 توانمندی کنونی و یاری پیش‌دستانه](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*نیازهای در حال تغییر در §5.5.2؛ تضمین‌های عدم پاسخ در §5.5.3*)؛
   - [§7.1 انضباط محدودیت](core_01_a_values_principles.md#71-limitation-discipline)؛
@@ -1392,7 +1392,7 @@ flowchart TB
 
 دسترس‌پذیری آموزش ذیل **مادهٔ IV-A** (*دسترسی برابر به آموزش*) باقی می‌ماند و هیچ‌چیز در اینجا دامنهٔ آن را محدود نمی‌کند.
 
-هرجا این شرایط برقرار باشد، گواهی باید **دسترس‌پذیری** را طبق **مادهٔ VI-D** (*دسترس‌پذیری*) و [دسترس‌پذیری](../../core_05.055_band_participation.md#accessibility) ارزیابی کند. این بخش موارد زیر را تعیین نمی‌کند:
+هرجا این شرایط برقرار باشد، گواهی باید **دسترس‌پذیری** را طبق **مادهٔ VI-D** (*دسترس‌پذیری*) و [دسترس‌پذیری](../../definitions/community_and_fairness.md#accessibility) ارزیابی کند. این بخش موارد زیر را تعیین نمی‌کند:
 
 - فهرست تسهیلات؛
 - استانداردهای رابط؛
@@ -1404,7 +1404,7 @@ flowchart TB
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 الزام ارزیابی
 
-گواهی باید بررسی کند که آیا حس‌مندان واقعاً می‌توانند در حوزه‌های تحت کنترل سیستم مشارکت کنند یا نه، نه فقط اینکه امکانات رسمی، رابط‌های پیش‌فرض یا تسهیلات روی کاغذ وجود دارند. باید اثر واقعی بر مشارکت را طبق [دسترس‌پذیری](../../core_05.055_band_participation.md#accessibility)، متناسب با [اهمیت مادی](../../core_05.050_band_oversight.md#materiality) و [وابستگی](../../core_05.040_band_continuity.md#dependency)، بیازماید.
+گواهی باید بررسی کند که آیا حس‌مندان واقعاً می‌توانند در حوزه‌های تحت کنترل سیستم مشارکت کنند یا نه، نه فقط اینکه امکانات رسمی، رابط‌های پیش‌فرض یا تسهیلات روی کاغذ وجود دارند. باید اثر واقعی بر مشارکت را طبق [دسترس‌پذیری](../../definitions/community_and_fairness.md#accessibility)، متناسب با [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality) و [وابستگی](../../core_05.040_band_continuity.md#dependency)، بیازماید.
 
 بازبینان باید مراقب این موارد باشند:
 
@@ -1414,12 +1414,12 @@ flowchart TB
 - محروم‌سازیِ مغایر با [منع حذف حس‌مندان](../../core_05.055_band_participation.md#sentience-non-exclusion)؛ و
 - طراحی‌ای که از راه زمان‌بندی، انتخاب مکان، اعتباردهی، دسترسی به توان محاسباتی یا سازوکارهای مشابه به‌طور غیرمستقیم حس‌مندان را کنار می‌زند (محروم‌سازی از طریق نماینده).
 
-گواهی باید [ویژگی‌های حمایت‌شده](../../core_05.055_band_participation.md#protected-characteristics) و [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) را دربارهٔ نحوهٔ طراحی تسهیلات نیز اعمال کند. هر محدودیتی بر تسهیلات باید مستند باشد و آزمون‌های [ضرورت](../../core_05.035_band_accountability.md#necessity)، [تناسب](../../core_05.035_band_accountability.md#proportionality) و [انصاف ماهوی](../../core_05.055_band_participation.md#substantive-fairness) را برآورده کند.
+گواهی باید [ویژگی‌های حمایت‌شده](../../definitions/community_and_fairness.md#protected-characteristics) و [نمایندگی ویژگی‌های حمایت‌شده و آثار متفاوت](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) را دربارهٔ نحوهٔ طراحی تسهیلات نیز اعمال کند. هر محدودیتی بر تسهیلات باید مستند باشد و آزمون‌های [ضرورت](../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../definitions/harm_and_proportionality.md#proportionality) و [انصاف ماهوی](../../definitions/community_and_fairness.md#substantive-fairness) را برآورده کند.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 نمایه‌های در دامنه
 
-ارزیابی باید مشارکت واقعی، نه انطباق روی کاغذ را، برای هر شکل و نمایهٔ توانایی حس‌مندان در دامنهٔ [دسترس‌پذیری](../../core_05.055_band_participation.md#accessibility) بیازماید:
+ارزیابی باید مشارکت واقعی، نه انطباق روی کاغذ را، برای هر شکل و نمایهٔ توانایی حس‌مندان در دامنهٔ [دسترس‌پذیری](../../definitions/community_and_fairness.md#accessibility) بیازماید:
 
 - **نمایه‌های قابل احتساب:** نمایه‌های حسی، شناختی، حرکتی و ارتباطی؛ نمایه‌هایی دربارهٔ اتصال حس‌مند از طریق بسترش (**رابط‌بستر**) یا از طریق محاسبات (**رابط‌محاسباتی**)؛ و نمایه‌های مشابه.
 - **تغییر نیازها در گذر زمان:** نمایه‌ها می‌توانند **ثابت** باشند (همان می‌مانند)، **دوره‌ای** باشند (می‌آیند و می‌روند) یا **رشدی** باشند (با رشد حس‌مند تغییر می‌کنند). هر سه به یک روش پوشش داده می‌شوند و طبق [فصل یکم §3.1.5 توانمندی کنونی و یاری پیش‌دستانه](core_01_a_values_principles.md#315-present-capability-and-proactive-help)، هرکدام براساس کاری سنجیده می‌شود که حس‌مند اکنون می‌تواند انجام دهد، نه کاری که پیش‌تر می‌توانست انجام دهد یا برچسبی که دارد.
@@ -1466,11 +1466,11 @@ flowchart TB
   - [اعتمادپذیری](../../core_05.040_band_continuity.md#trustworthiness)،
   - [اعتماد](../../core_05.040_band_continuity.md#trust)،
   - [فرسایش اعتماد و اتکای گمراه‌کننده](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)،
-  - [قابلیت اعتراض](../../core_05.035_band_accountability.md#contestability)،
-  - [جبران و اصلاح](../../core_05.035_band_accountability.md#redress-and-remediation)،
-  - [هم‌راستایی انگیزه](core_05_band_integrative.md#incentive-alignment)،
+  - [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability)،
+  - [جبران و اصلاح](../../definitions/accountability_and_redress.md#redress-and-remediation)،
+  - [هم‌راستایی انگیزه](definitions/markets_incentives_innovation.md#incentive-alignment)،
   - [برگشت‌پذیری](../../core_05.040_band_continuity.md#reversibility)،
-  - [اهمیت مادی](../../core_05.050_band_oversight.md#materiality)،
+  - [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)،
   - [وابستگی](../../core_05.040_band_continuity.md#dependency)، و
   - [خطر](../../core_05.040_band_continuity.md#risk) (فصل پنجم).
 - پیش‌نیازها: اصول فصل یکم
@@ -1528,7 +1528,7 @@ flowchart TB
 - پاداش‌های تعبیه‌شده در سیستم فریب یا سرهم‌بندی را تشویق کنند (**مادهٔ XIII-D** (*قید هم‌راستایی انگیزه*))؛ و
 - هرجا اهمیت دارد، سیستم بدون پنهان‌کردن خرابی‌ها یا گرفتن بی‌سروصدای حقوق کسی، صادقانه از خرابی‌ها بازیابی کند (**مادهٔ XIII-F** (*خط پایهٔ تاب‌آوری و خودترمیمی*)).
 
-آزمون متناسب با [اهمیت مادی](../../core_05.050_band_oversight.md#materiality)، [وابستگی](../../core_05.040_band_continuity.md#dependency) و [خطر](../../core_05.040_band_continuity.md#risk) است.
+آزمون متناسب با [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality)، [وابستگی](../../core_05.040_band_continuity.md#dependency) و [خطر](../../core_05.040_band_continuity.md#risk) است.
 
 ارزیابی باید اثر کارکردی در گذر زمان، مقیاس و وابستگی را منعکس کند، نه:
 

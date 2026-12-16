@@ -25,20 +25,20 @@
 
 - [宪法四元结构](core_00_preamble.md#constitutional-tetrad) — **参与**、**监督**、**问责**与**及时性**，并按[重大利益](core_00_preamble.md#material-stake)调整
 - [两项宪法目标](core_00_preamble.md#two-constitutional-aims) — [繁荣](core_00_preamble.md#flourishing)与[延续](core_00_preamble.md#continuity)（宪法上的**延续目标**，有别于语料库其他地方的运营连续性或协议连续性）
-- [重大利益](core_00_preamble.md#material-stake) — 对四元结构义务中的影响、依赖与风险进行尺度调整；应与综合重要性（[重要性](core_05_band_oversight.md#实质性)）及下列第五章条目一并阅读
+- [重大利益](core_00_preamble.md#material-stake) — 对四元结构义务中的影响、依赖与风险进行尺度调整；应与综合重要性（[重要性](definitions/materiality_and_scrutiny.md#实质性)）及下列第五章条目一并阅读
 
 **第五章替代性定义**（满足 O/M/A/C — 在具有实质相关性时，追踪第二至第四章的内容）：
 
 - [福祉](../../core_05.040_band_continuity.md#wellbeing)（繁荣目标）
-- [监督](../../core_05.020_apex_oversight_leg.md#oversight)、[问责](core_05_apex_accountability_leg.md#accountability)、[可争议性](../../core_05.035_band_accountability.md#contestability)、[治理](../../core_05.035_band_accountability.md#governance)、[按分类尺度调整的治理](core_05_band_oversight.md#按分类分级的治理)
-- [重大](core_05_band_oversight.md#实质)、[重大影响](core_05_band_oversight.md#实质影响)、[重大风险](core_05_band_oversight.md#实质风险)、[重要性](core_05_band_oversight.md#实质性)（小组件将其标为**重要性**）、[系统性重要性](../../core_05.040_band_continuity.md#systemic-materiality) — 簇：[重要性、影响、风险与代理指标完整性](core_05_band_oversight.md#实质性影响风险与代理指标完整性)
+- [监督](../../definitions/apex_oversight_leg.md#oversight)、[问责](definitions/apex_accountability_leg.md#accountability)、[可争议性](../../definitions/accountability_and_redress.md#contestability)、[治理](../../core_05.035_band_accountability.md#governance)、[按分类尺度调整的治理](definitions/materiality_and_scrutiny.md#按分类分级的治理)
+- [重大](definitions/materiality_and_scrutiny.md#实质)、[重大影响](definitions/materiality_and_scrutiny.md#实质影响)、[重大风险](definitions/materiality_and_scrutiny.md#实质风险)、[重要性](definitions/materiality_and_scrutiny.md#实质性)（小组件将其标为**重要性**）、[系统性重要性](../../core_05.040_band_continuity.md#systemic-materiality) — 簇：[重要性、影响、风险与代理指标完整性](definitions/materiality_and_scrutiny.md#实质性影响风险与代理指标完整性)
 
 **第五章§3的主要依赖簇**（联合援引组 — 在具有实质相关性时与第二至第四章一并阅读）：
 
-- [利益相关者身份与权重](../../core_05.055_band_participation.md#stakeholder-status-and-weight)（利益相关者系统参与层）
-- [宪法契约层](core_05_band_integrative.md#宪法契约层)以及[治理架构、监督、依赖、去中心化、集中化、市场结构与退出路径完整性](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
-- [语料库与权限层级](core_05_band_integrative.md#defi1-文本库与权威栈)
-- [问责、可争议性与集体问责失灵](core_05_apex_accountability_leg.md#accountability)
+- [利益相关者身份与权重](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)（利益相关者系统参与层）
+- [宪法契约层](definitions/corpus_and_authority.md#宪法契约层)以及[治理架构、监督、依赖、去中心化、集中化、市场结构与退出路径完整性](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- [语料库与权限层级](definitions/corpus_and_authority.md#defi1-文本库与权威栈)
+- [问责、可争议性与集体问责失灵](definitions/apex_accountability_leg.md#accountability)
 
 **CJS-3**（*运营簇库 (oDef)*）——用于跨实施共同运营术语的运营簇指南针；应与本章的四元结构、目标及重大利益尺度调整一并阅读：
 
@@ -55,7 +55,7 @@
 
 - **原则发生冲突时**（[§13 宪法冲突解决程序](#13-宪法冲突解决程序)）：安全与真相优先；任何其他权衡都必须维护四元结构，而不能为了轻易解决问题而削弱它。
 - **某项价值被推得过远时**（[§14 禁止绝对凌驾](#14-prohibition-on-absolute-override)）：不得利用任何价值或任一目标，将某个支柱掏空至低于重大利益所要求的程度。
-- **阅读或适用宪法时**（[§15 宪法解释](#15-constitutional-interpretation)）：重新命名、拆分或改道同一行为，不能规避一项要求；对歧义的解释应趋向[最充分的保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)。
+- **阅读或适用宪法时**（[§15 宪法解释](#15-constitutional-interpretation)）：重新命名、拆分或改道同一行为，不能规避一项要求；对歧义的解释应趋向[最充分的保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)。
 
 **B部分落实各支柱的位置。**每节的追踪会列出该节涉及的所有支柱。本表列明主要出处。
 
@@ -83,7 +83,7 @@
 
 - 与以下内容一并阅读：[宪法四元结构](core_00_preamble.md#constitutional-tetrad) — 程序、披露、宪法冲突处理与救济中的参与、监督、问责和及时性；以及[重大利益](core_00_preamble.md#material-stake)的尺度调整。
 - 上游：原则：[3. 基础目标：福祉](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)、[4 安全](core_01_a_values_principles.md#4-safety-harm-constraint)、[5 真相](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)、[6. 信任](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)、[7. 自由（有界行动能力）](core_01_a_values_principles.md#7-freedom-bounded-agency)，以及[§16 深入理解受托管理](core_01_c_stewardship_capacity_principles.md#16-深入探讨受托管理)。
-- 下游：[13.2.1 维护认识完整性](#1321-维护认知完整性)、[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)、[默认临时立场](#default-interim-posture)，以及[14. 禁止绝对凌驾](#14-prohibition-on-absolute-override)。
+- 下游：[13.2.1 维护认识完整性](#1321-维护认知完整性)、[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)、[默认临时立场](#default-interim-posture)，以及[14. 禁止绝对凌驾](#14-prohibition-on-absolute-override)。
 - 统辖[第六章：基础权利](core_06_rights_part_a.md#第六章基础权利)各条之间的冲突。
   - 与[第二十四条：宪法解释、审查与防俘获保障](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards)及[第二十条：经核实的侵害之后的正义](core_06_rights_part_d.md#article-xx-justice-after-verified-violation)一并阅读。
   - 在出现审查、紧急状态或宪法冲突问题时适用。
@@ -93,11 +93,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [宪法冲突](core_05_band_integrative.md#宪法冲突) · [O](core_05_band_integrative.md#宪法冲突) · [M](core_05_band_integrative.md#constitutional-collision-a) · [A](core_05_band_integrative.md#constitutional-collision-a) · [C](core_05_band_integrative.md#constitutional-collision-c)
-- [参与](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [监督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [问责](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [及时性](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [宪法冲突](definitions/interpretation_and_compliance.md#宪法冲突) · [O](definitions/interpretation_and_compliance.md#宪法冲突) · [M](definitions/interpretation_and_compliance.md#constitutional-collision-a) · [A](definitions/interpretation_and_compliance.md#constitutional-collision-a) · [C](definitions/interpretation_and_compliance.md#constitutional-collision-c)
+- [参与](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [监督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [及时性](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -106,9 +106,9 @@
 *简而言之：宪法冲突必然会发生——**安全**与**真相**优先。此后，限制必须合乎比例、确有必要、尽量减少伤害，并尽可能轻微。不得为了图方便而隐瞒真相；不得为了省事而剥夺隐私；自由限制适用[§7.1 限制纪律](core_01_a_values_principles.md#71-limitation-discipline)；涉及权利的宪法冲突需要有记录的决策检验；歪曲合规情况的指标不予采信。依据[第八章§3.2 时间一致性约束](core_07_a_system_alignment_certification_evaluation.md#32-time-consistency-constraint)，短期优化无法通过评估。**§13.1**（*核心权衡原则*）至**§13.3**（*尽量减少可避免负担*）规定权衡规则、披露和隐私限制以及宪法冲突程序。*
 
 B部分在以下三种情况下维护四元结构的完整性：
-- **[宪法冲突](core_05_band_integrative.md#宪法冲突)（本节）：**解决冲突时不削弱任何一项支柱。
+- **[宪法冲突](definitions/interpretation_and_compliance.md#宪法冲突)（本节）：**解决冲突时不削弱任何一项支柱。
 - **越界（[§14 禁止绝对凌驾](#14-prohibition-on-absolute-override)）：**禁止任何单一价值（包括任一目标）凌驾其他价值，或将某项支柱掏空至低于重大利益所要求的程度。
-- **阅读与适用（[§15 宪法解释](#15-constitutional-interpretation)）：**禁止通过重新命名、拆分或改道同一行为来规避要求，并要求朝向[最充分的保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)解释歧义。
+- **阅读与适用（[§15 宪法解释](#15-constitutional-interpretation)）：**禁止通过重新命名、拆分或改道同一行为来规避要求，并要求朝向[最充分的保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)解释歧义。
 
 价值或约束发生冲突时：
 - **优先顺序：**在无法避免违反**安全**或**真相**的情况下，**安全**与**真相**优先。
@@ -169,8 +169,8 @@ flowchart TB
 
 *范围。* [§13.1 核心权衡原则](#131-核心权衡原则) — 权衡序列中必要性、减少伤害和伤害的定义。
 
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [减少伤害（权衡选择）](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [减少伤害（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -230,10 +230,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [可行性](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [自由（受界定的能动性）](../../core_05.055_band_participation.md#freedom-bounded-agency) · [O](../../core_05.055_band_participation.md#freedom-bounded-agency) · [M](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [A](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [C](../../core_05.055_band_participation.md#freedom-bounded-agency-c)
-- [有意义的能动性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [可行性](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [自由（受界定的能动性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [有意义的能动性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -256,7 +256,7 @@ flowchart TB
 - 在权利受到实质影响时仅以节省成本为由；
 - 限制已经存在这一事实。
 
-**范围。** 本小节适用于任何宪法限制 — 不仅适用于[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)下的宪法冲突情形。如果某项限制实质性地加重了[自由（受界定的能动性）](../../core_05.055_band_participation.md#freedom-bounded-agency)、[有意义的能动性](../../core_05.055_band_participation.md#meaningful-agency)或[同意](../../core_05.055_band_participation.md#consent)的负担，则对必要性的证明也必须相应严格。
+**范围。** 本小节适用于任何宪法限制 — 不仅适用于[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)下的宪法冲突情形。如果某项限制实质性地加重了[自由（受界定的能动性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency)、[有意义的能动性](../../definitions/agency_consent_expression.md#meaningful-agency)或[同意](../../definitions/agency_consent_expression.md#consent)的负担，则对必要性的证明也必须相应严格。
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 将伤害降至最低
 <details>
@@ -269,7 +269,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [伤害最小化（权衡选择）](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [伤害最小化（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [生态完整性](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [生态恢复能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -322,7 +322,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [比例原则](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [风险](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [生存风险](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -330,8 +330,8 @@ flowchart TB
 - [系统性锁定](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [可逆性](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [依赖性](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [问责](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [监督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
+- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [监督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -339,13 +339,13 @@ flowchart TB
 
 *简言之：比例性用于核验限制的规模是否符合其所应对损害的规模。即使某选项必要且能最大限度降低损害，如果其范围、期限或强度与实际利害不成比例，该选项仍不合格。风险越不可逆、越具系统性或越会产生依赖，正当理由和审查就必须越有力。相同的治理不足规则也适用于权力：授权权力越大或角色后果越重大，问责和监督就应越强，而不是越弱。*
 
-对宪法**价值**的限制——包括**第六章**权利底线保护，以及依照[§13 宪法冲突解决程序](#13-宪法冲突解决程序)可权衡的其他原则和保护——必须与其正当应对的**伤害**或**系统性影响**的程度和可能性相称，并符合**第五章**中的[比例原则](../../core_05.035_band_accountability.md#proportionality)。
+对宪法**价值**的限制——包括**第六章**权利底线保护，以及依照[§13 宪法冲突解决程序](#13-宪法冲突解决程序)可权衡的其他原则和保护——必须与其正当应对的**伤害**或**系统性影响**的程度和可能性相称，并符合**第五章**中的[比例原则](../../definitions/harm_and_proportionality.md#proportionality)。
 
 **分类下限。**任何系统的治理级别都不得低于其最高适用分类所要求的级别。较低的行政标签不得降低最高适用风险、依赖性、权利或系统影响分类所要求的审查程度。
 
-**与权限相称的可问责性。**比例原则还禁止对拥有更大经授权权力、重要角色或机构影响力的人治理不足：[问责](core_05_apex_accountability_leg.md#accountability)和[监督](core_05_apex_oversight_leg.md#oversight-constitutional)的强度必须随其权限提高，而不能降低。
+**与权限相称的可问责性。**比例原则还禁止对拥有更大经授权权力、重要角色或机构影响力的人治理不足：[问责](definitions/apex_accountability_leg.md#accountability)和[监督](definitions/apex_oversight_leg.md#oversight-constitutional)的强度必须随其权限提高，而不能降低。
 
-**提高后的门槛。**如果行动会带来不可逆伤害、系统性锁定、生存风险或生态恢复能力不可逆丧失的风险，系统必须采用[强化审查](core_05_band_oversight.md#加强审查)，并在可行时提高正当理由和可逆性门槛。
+**提高后的门槛。**如果行动会带来不可逆伤害、系统性锁定、生存风险或生态恢复能力不可逆丧失的风险，系统必须采用[强化审查](definitions/materiality_and_scrutiny.md#加强审查)，并在可行时提高正当理由和可逆性门槛。
 
 **进一步升级。**若适用具有实质相关性的指标，这些门槛必须再次提高，包括：
 - 不可逆性暴露
@@ -367,12 +367,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [尊严与平等道德地位](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
+- [尊严与平等道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [残酷](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例原则](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -388,7 +388,7 @@ flowchart TB
 
 ###### 尊严原则
 
-**尊严原则**是以下两个原则：[权利底线最低标准原则](#rights-floor-minimums-principle)和[反贬损程序原则](#anti-degrading-process-principle)。二者共同将[尊严与平等道德地位](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing)落实为绝对底线：任何 sentient 永远不得被永久剥夺什么，以及不得在任何程序中以何种方式对待任何 sentient。最低生存保障获取权以及核心质疑、复核和上诉权属于尊严原则，因为它们是将一个人视为其地位受到重视者的最低条件。平等地位本身及不得据以否认平等地位的受保护理由，规定于[第VI-A条](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊严与平等道德地位*）。
+**尊严原则**是以下两个原则：[权利底线最低标准原则](#rights-floor-minimums-principle)和[反贬损程序原则](#anti-degrading-process-principle)。二者共同将[尊严与平等道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing)落实为绝对底线：任何 sentient 永远不得被永久剥夺什么，以及不得在任何程序中以何种方式对待任何 sentient。最低生存保障获取权以及核心质疑、复核和上诉权属于尊严原则，因为它们是将一个人视为其地位受到重视者的最低条件。平等地位本身及不得据以否认平等地位的受保护理由，规定于[第VI-A条](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊严与平等道德地位*）。
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -424,7 +424,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record) · [O](core_05_band_integrative.md#宪法冲突记录collision-record) · [M](core_05_band_integrative.md#constitutional-collision-record-a) · [A](core_05_band_integrative.md#constitutional-collision-record-a) · [C](core_05_band_integrative.md#constitutional-collision-record-c)
+- [宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record) · [O](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record) · [M](definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [A](definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [C](definitions/interpretation_and_compliance.md#constitutional-collision-record-c)
 
 </details>
 
@@ -441,7 +441,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - **除非明确许可，否则为临时措施：**除非更严格的权利底线规则明确许可长期限制，否则限制必须是临时的。
 - **恢复途径：**可行时，限制应规定明确期限或复核频率，并设定与证据、情势变化或观察到的结果偏离预期相关联的恢复、回滚或重新评估条件。
 <a id="1315-rights-collision-decision-test"></a>
-**宪法冲突记录与可重构性。** 将权衡原则序列（§13.1.1（*必要性*）至§13.1.5（*限制最小、期限明确且可审查的限制原则*））适用于实质性限制或宪法冲突时，解决方案必须形成一份有据可查、可审计的[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)（简称**冲突记录**），其内容须足够清晰，使受影响方和审查者能够理解、质疑并独立重构该决定。记录至少应包括：
+**宪法冲突记录与可重构性。** 将权衡原则序列（§13.1.1（*必要性*）至§13.1.5（*限制最小、期限明确且可审查的限制原则*））适用于实质性限制或宪法冲突时，解决方案必须形成一份有据可查、可审计的[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)（简称**冲突记录**），其内容须足够清晰，使受影响方和审查者能够理解、质疑并独立重构该决定。记录至少应包括：
 - **适用规则和判定要件：** 所依据的宪法条款，以及触发该条款的重要事实。
 - **所考虑的替代方案：** 实际可行的替代方案，包括不采取行动，并明确说明拒绝各方案的理由——以满足[§13.1.1 必要性](#1311-必要性)中的替代方案分析要求。
 - **证据与不确定性的处理：** 支持所选方案之必要性、伤害特征和比例适当性的证据，包括如何处理不确定性。
@@ -455,7 +455,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 对冲突记录的保密限制必须符合[§13.2 认知披露约束](#132-认知披露限制)。无法完全公开时，必须维持可行范围内最大程度的部分披露，并确保独立审查者能够访问。
 
 <a id="default-interim-posture"></a>
-**宪法冲突待决期间的默认临时立场。** 在[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)程序和[第XXIV条](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards)（*宪法解释、审查与防止俘获的保障措施*）解决宪法冲突之前，临时处置方式固定如下，以免管理者临场发挥、擅自制造胜方：
+**宪法冲突待决期间的默认临时立场。** 在[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)程序和[第XXIV条](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards)（*宪法解释、审查与防止俘获的保障措施*）解决宪法冲突之前，临时处置方式固定如下，以免管理者临场发挥、擅自制造胜方：
 
 - **保存证据：** 不得通过删除、泄露或不可逆发布使宪法冲突失去实际意义。
 - **冻结不可逆步骤**，以免冲突中的某一种解释因此无法继续适用——如果某一步无法撤销，且会终结宪法冲突、使一方立场失去实际意义，或在解释问题解决前制造胜方，就不得采取。
@@ -480,14 +480,14 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [认知完整性](core_05_band_oversight.md#认识完整性) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [真实（宪法约束）](core_05_band_oversight.md#真相宪法约束) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [认知完整性](definitions/truth_and_publication.md#认识完整性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [信任](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [重要性](core_05_band_oversight.md#实质性) · [O](core_05_band_oversight.md#实质性) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [可预见性](core_05_band_oversight.md#可预见性) · [O](core_05_band_oversight.md#可预见性) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [重要性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [可预见性](definitions/truth_and_publication.md#可预见性) · [O](definitions/truth_and_publication.md#可预见性) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -508,14 +508,14 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
   - 机构利益。
 - **延迟披露**和**有限披露**——仅在以下条件均满足时允许：
   - 符合[§13.2.1 维护认知完整性](#1321-维护认知完整性)的条件；
-  - 满足[必要性](../../core_05.035_band_accountability.md#necessity)与[比例性](../../core_05.035_band_accountability.md#proportionality)；且
-  - 尽可能维护[认知完整性](core_05_band_oversight.md#认识完整性)。
+  - 满足[必要性](../../definitions/harm_and_proportionality.md#necessity)与[比例性](../../definitions/harm_and_proportionality.md#proportionality)；且
+  - 尽可能维护[认知完整性](definitions/truth_and_publication.md#认识完整性)。
 - 根据[§13.2.3 隐私与信息自主决定](#1323-隐私与信息自决)采取的**隐私保护性披露限制**：
   - 仅可依照[限制程度最低、期限有限且可审查的限制原则](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)实施；
-  - 隐私与透明度、审计、安全或问责发生冲突时，应按照[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)的要求解决宪法冲突；
+  - 隐私与透明度、审计、安全或问责发生冲突时，应按照[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)的要求解决宪法冲突；
   - 隐私不会自动处于从属地位。
 
-任何正当限制都必须维护[宪法四元组](core_00_preamble.md#constitutional-tetrad)的**监督**支柱，可通过受保护的记录（包括针对该限制本身的[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)）、独立审查、安全访问、删节、延迟发布或类似保障实现。不得**妨碍**知情的[质疑](../../core_05.035_band_accountability.md#contestability)或适用的**第六章**透明度、审计或审查义务，除非[§13.2.1 维护认知完整性](#1321-维护认知完整性)明确允许。
+任何正当限制都必须维护[宪法四元组](core_00_preamble.md#constitutional-tetrad)的**监督**支柱，可通过受保护的记录（包括针对该限制本身的[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)）、独立审查、安全访问、删节、延迟发布或类似保障实现。不得**妨碍**知情的[质疑](../../definitions/accountability_and_redress.md#contestability)或适用的**第六章**透明度、审计或审查义务，除非[§13.2.1 维护认知完整性](#1321-维护认知完整性)明确允许。
 
 涉及安全敏感的发布、数据访问、方法披露或复制材料限制，适用本节和[§5.1 科学知情的探究与决策支持](core_01_a_values_principles.md#51-science-informed-inquiry-and-decision-support)。此类限制**不得**成为压制不利证据、隐瞒安全缺陷或制造表面共识的手段。
 
@@ -535,12 +535,12 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [认知完整性](core_05_band_oversight.md#认识完整性) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [真实（宪法约束）](core_05_band_oversight.md#真相宪法约束) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [重要性](core_05_band_oversight.md#实质性) · [O](core_05_band_oversight.md#实质性) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [可预见性](core_05_band_oversight.md#可预见性) · [O](core_05_band_oversight.md#可预见性) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [认知完整性](definitions/truth_and_publication.md#认识完整性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [重要性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [可预见性](definitions/truth_and_publication.md#可预见性) · [O](definitions/truth_and_publication.md#可预见性) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -572,8 +572,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [信任](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [真实（宪法约束）](core_05_band_oversight.md#真相宪法约束) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [认知完整性](core_05_band_oversight.md#认识完整性) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [认知完整性](definitions/truth_and_publication.md#认识完整性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -589,9 +589,9 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 - 结合阅读：[宪法四元组](core_00_preamble.md#constitutional-tetrad) — **参与**支柱（隐私是自由表达与结社的基础）；**监督**支柱（对隐私的侵入本身必须可审计）；**问责**支柱（隐私与透明、审计、安全或问责发生冲突时，应根据有记录的宪法冲突记录解决宪法冲突，而不能将隐私视为从属）；按[重大利害](core_00_preamble.md#material-stake)程度衡量。
 - 上游：原则：[7. 自由（有界能动性）](core_01_a_values_principles.md#7-freedom-bounded-agency)、[4 安全](core_01_a_values_principles.md#4-safety-harm-constraint)、[5 真实](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)，以及[§13.2 认知披露约束](#132-认知披露限制)。
-- 下游：[**Def.C3** 隐私（信息）——同级集群首项](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)，包括[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)、[受保护的内部状态边界](../../core_05.040_band_continuity.md#protected-internal-state-boundary)和[监控边界](../../core_05.040_band_continuity.md#surveillance-boundary)。
+- 下游：[**Def.C2** 隐私（信息）——同级集群首项](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)，包括[隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational)、[受保护的内部状态边界](../../core_05.040_band_continuity.md#protected-internal-state-boundary)和[监控边界](../../core_05.040_band_continuity.md#surveillance-boundary)。
 - 下游：[第 VII-A 条](core_06_rights_part_b.md#第-vii-a-条身体的自我所有权)（*身体自主权*）；[第 VII-B 条](core_06_rights_part_b.md#第-vii-b-条心智的自我所有权)（*心智自主权*）；[第 IX 条](core_06_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights)（*肖像、体验数据与发表权*）；[第 X-A 条](core_06_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation)（*能动性与免受操纵的自由*）；[第 XIV-A 条](core_06_rights_part_c.md#第十四条-a-款安全情报与秘密权力限制)（*安全、情报与隐蔽权力限制*）。
-- 结合阅读：[§13.1.5 限制最小、期限明确且可审查的约束原则](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)；隐私与透明、审计、安全或其他宪法利益冲突时，参见[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)。
+- 结合阅读：[§13.1.5 限制最小、期限明确且可审查的约束原则](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)；隐私与透明、审计、安全或其他宪法利益冲突时，参见[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)。
 
 </details>
 
@@ -601,15 +601,15 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - [隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [受保护的内部状态边界](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [监控边界](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [同意](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [相称性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [同意](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
 <br>
 
-*简言之：隐私是一项具有宪法权重的利益——不只是没有披露信息。系统不得收集、推断、汇总、保留或使用超出必要性和相称性所能正当化范围的个人及关系信息。隐私与透明、审计、安全或问责义务冲突时，应按照[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)的要求解决宪法冲突，不得自动将隐私置于从属地位。凡压制能动性、结社或表达的监控，都必须像其他权利限制一样满足必要性和限制最小原则。*
+*简言之：隐私是一项具有宪法权重的利益——不只是没有披露信息。系统不得收集、推断、汇总、保留或使用超出必要性和相称性所能正当化范围的个人及关系信息。隐私与透明、审计、安全或问责义务冲突时，应按照[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)的要求解决宪法冲突，不得自动将隐私置于从属地位。凡压制能动性、结社或表达的监控，都必须像其他权利限制一样满足必要性和限制最小原则。*
 
 **隐私作为宪法利益。**隐私——包括信息隐私、空间与关系隐私，以及免受无正当理由监控的自由——是一项具有宪法权重的利益，支持**自由**（[§7 自由（有界能动性）](core_01_a_values_principles.md#7-freedom-bounded-agency)）、**尊严**（[第 VI-A 条](core_06_rights_part_b.md#第-vi-a-条尊严与平等道德地位)（*尊严与平等道德地位*）），以及实现有意义能动性和不受胁迫参与的条件。在本节的权衡与宪法冲突机制中，它具有独立的宪法分量。
 
@@ -626,7 +626,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 **监控与监察。**对有实质影响的感知主体能动性、结社或表达的监控、观察、日志记录和推断系统，必须遵守[**限制最小、期限明确且可审查的约束原则**](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)。若较温和的方法可行，监控不得不加区分、秘密进行、无限期持续，也不得成为使用感知主体所依赖系统的条件。如果监控使感知主体不愿发言、集会，或以其他方式行使本宪法保护的自由，则不允许进行。
 
 **隐私与其他利益发生宪法冲突时。**隐私与**安全**、**真实**、透明及审计义务、问责义务，或其他权重相当或更高的宪法利益发生实质冲突时，可以对隐私作出限制。
-- 此类限制必须符合[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)的要求，包括：
+- 此类限制必须符合[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)的要求，包括：
   - 记录备选方案；
   - 选择限制最小的方案；
   - 明确期限与范围；以及
@@ -645,15 +645,15 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 结合阅读：[宪法四元组](core_00_preamble.md#constitutional-tetrad) — **监督**支柱（[代理偏离](core_05_band_oversight.md#代理指标偏离)是监督层术语；已不再追踪其宪法目标的指标不能作为合规主张的依据）；**问责**支柱（纠正要求有记录的升级处理和审查）；在重大相关之处按[重大利害](core_00_preamble.md#material-stake)衡量。
+- 结合阅读：[宪法四元组](core_00_preamble.md#constitutional-tetrad) — **监督**支柱（[代理偏离](definitions/materiality_and_scrutiny.md#代理指标偏离)是监督层术语；已不再追踪其宪法目标的指标不能作为合规主张的依据）；**问责**支柱（纠正要求有记录的升级处理和审查）；在重大相关之处按[重大利害](core_00_preamble.md#material-stake)衡量。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [代理偏离](core_05_band_oversight.md#代理指标偏离) · [O](core_05_band_oversight.md#代理指标偏离) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
-- [重大性](core_05_band_oversight.md#实质性) · [O](core_05_band_oversight.md#实质性) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [代理偏离](definitions/materiality_and_scrutiny.md#代理指标偏离) · [O](definitions/materiality_and_scrutiny.md#代理指标偏离) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
+- [重大性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -661,7 +661,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 *简言之：当某项指标偏离其原本要衡量的对象时，继续依赖该指标便不再算作合规。必须在官方记录中纠正偏差，并记录上报和复核过程。*
 
-指标、分数或勾选框都只是某个真实事物的替代指标。如果具有实质相关性的证据表明，替代指标已不再追踪其原本要衡量的对象（即宪法真正关注的事项），则依赖该指标的合规主张不成立。这一差距称为[代理偏离](core_05_band_oversight.md#代理指标偏离)。问题得到纠正之前，该主张始终无效。
+指标、分数或勾选框都只是某个真实事物的替代指标。如果具有实质相关性的证据表明，替代指标已不再追踪其原本要衡量的对象（即宪法真正关注的事项），则依赖该指标的合规主张不成立。这一差距称为[代理偏离](definitions/materiality_and_scrutiny.md#代理指标偏离)。问题得到纠正之前，该主张始终无效。
 
 只有记录在案的纠正才算数：
 - **可追溯：**纠正遵循[第四章](core_04_burden_traceability_verification.md)中的可追溯规则和第五章中的代理定义，使任何人都能看清问题所在及其变更。
@@ -674,7 +674,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
 - 上游： [§13.1 核心权衡原则](#131-核心权衡原则)（权衡次序满足后适用）；[§17 后果导向的治理](core_01_c_stewardship_capacity_principles.md#17-后果导向的治理治理者的角色)；[§9.2 宪法效率](core_01_a_values_principles.md#92-宪法效率)。
-- 配套阅读：宪法绩效衡量系列（*作为宪法衡量的可避免负担*）；[宪法四元结构](core_00_preamble.md#constitutional-tetrad)——**参与**支柱（宪法并不要求的负担会缩小[实质自主能力](../../core_05.055_band_participation.md#meaningful-agency)）；**及时性**支柱（可避免的延误就是可避免负担）；**监督**和**问责**支柱（声称宪法要求的负担必须符合第四章的证据和可追溯性要求，以便核查和质疑）；按[重大利益](core_00_preamble.md#material-stake)调整尺度。
+- 配套阅读：宪法绩效衡量系列（*作为宪法衡量的可避免负担*）；[宪法四元结构](core_00_preamble.md#constitutional-tetrad)——**参与**支柱（宪法并不要求的负担会缩小[实质自主能力](../../definitions/agency_consent_expression.md#meaningful-agency)）；**及时性**支柱（可避免的延误就是可避免负担）；**监督**和**问责**支柱（声称宪法要求的负担必须符合第四章的证据和可追溯性要求，以便核查和质疑）；按[重大利益](core_00_preamble.md#material-stake)调整尺度。
 - 下游：[§19.1.3 治理者与运营者的应用](core_01_c_stewardship_capacity_principles.md#1913-对监管者与操作人员的适用)（激励不得奖励制造不必要的负担）；[第二十二条：可理解性与复杂性治理](core_06_rights_part_d.md#article-xxiii-comprehensibility-and-complexity-stewardship)。
 
 </details>
@@ -683,10 +683,10 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [可避免负担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [比例原则](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真相（宪法约束）](core_05_band_oversight.md#真相宪法约束) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [真相（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -694,7 +694,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 *简而言之：一旦某个方案满足安全、真相、权利以及§13.1（*核心权衡原则*）中的权衡规则，就应选择最少浪费有感知生命时间、注意力和精力的方案。简化或删除不产生宪法效用的步骤。保护权利的程序不是浪费——但没有正当理由的繁文缛节是；便利或惯性不能成为维持它的理由。*
 
-若多个方案均满足安全、真相、**第六章**的权利底线、[§13.1 核心权衡原则](#131-核心权衡原则)、[§13.2 认知披露限制](#132-认知披露限制)、[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)，**以及其他适用的**[宪法约束](core_05_band_integrative.md#宪法约束)，系统必须优先选择对有感知生命的时间、注意力、精力、材料、基础设施和能源施加**最少可避免负担**的方案。
+若多个方案均满足安全、真相、**第六章**的权利底线、[§13.1 核心权衡原则](#131-核心权衡原则)、[§13.2 认知披露限制](#132-认知披露限制)、[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)，**以及其他适用的**[宪法约束](definitions/corpus_and_authority.md#宪法约束)，系统必须优先选择对有感知生命的时间、注意力、精力、材料、基础设施和能源施加**最少可避免负担**的方案。
 
 若可通过简化、整合、自动化、澄清或删除不必要步骤来纠正可避免负担，则该纠正是首选补救措施，除非它会实质性削弱安全、真相、权利底线保护、可审计性、可争议性、正当程序或事后审查。
 
@@ -704,10 +704,10 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 本节：
 - **仅在**已经满足安全、真相、权利底线以及§13.1（*核心权衡原则*）权衡原则的方案范围内适用。它**不**授权通过削弱这些保护来减轻负担。
-- 与[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)要求中的**限制最少的有效选择**相配合。本节适用时，所选行动应同时是限制最少、负担最轻的有效方案。
+- 与[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)要求中的**限制最少的有效选择**相配合。本节适用时，所选行动应同时是限制最少、负担最轻的有效方案。
 - 将无法与宪法利益建立可核查联系的过度程序、过度限制和过度负担当作宪法缺陷。此类缺陷可依据**第九章**接受审查，并可通过**第四章**关于定义到结果的可追溯性要求加以纠正。
 
-声称某项负担为宪法所要求，必须满足**第四章**的证据和可追溯性要求。便利、机构惯性、传统或偏好本身，不足以维持与宪法结果没有可核查联系的负担；这与[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)的要求一致。
+声称某项负担为宪法所要求，必须满足**第四章**的证据和可追溯性要求。便利、机构惯性、传统或偏好本身，不足以维持与宪法结果没有可核查联系的负担；这与[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)的要求一致。
 
 当激励结构影响治理者或运营者时，本节强化[§19.1.3 治理者与运营者的应用](core_01_c_stewardship_capacity_principles.md#1913-对监管者与操作人员的适用)。治理激励不得奖励制造不必要的负担，正如它们不得奖励单纯的原始吞吐量一样。
 <a id="14-prohibition-on-absolute-override"></a>
@@ -728,11 +728,11 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [重大性](core_05_band_oversight.md#实质性) · [O](core_05_band_oversight.md#实质性) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [伤害最小化（权衡选择）](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
-- [代理指标偏离](core_05_band_oversight.md#代理指标偏离) · [O](core_05_band_oversight.md#代理指标偏离) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [重大性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [伤害最小化（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [代理指标偏离](definitions/materiality_and_scrutiny.md#代理指标偏离) · [O](definitions/materiality_and_scrutiny.md#代理指标偏离) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
 
@@ -755,7 +755,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - 下游：[§15.1 宪法禁止规避原则](#151-constitutional-no-bypass-principle)（[§15.1.1](#1511-反拆分原则)）、[§15.2 定义层与必要的专业规范](#152-定义层与必要规范)、[§15.3 歧义消解](#153-歧义的解决)、[§15.4 宪法意义冲突解决](#154-宪法含义冲突的解决)（[§15.4.1](#1541-综合解读) · [§15.4.2](#1542-最后手段内部层级) · [§15.4.3](#1543-纳入层) · [§15.4.4](#1544-共同适用的纳入义务的合并履行)）；从[3. 基础目标：福祉](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)到[20. 综合适用](core_01_c_stewardship_capacity_principles.md#20-综合适用)；宪法冲突程序参见[13. 宪法冲突解决程序](#13-宪法冲突解决程序)；[第六章：基础权利](core_06_rights_part_a.md#第六章基础权利)规定不得缩减的默认规则。
 - 配合阅读：[第二至第四章](core_02_definition_structure.md)和[第五章](core_05__definitions_home.md#第五章基础定义)——本章每个术语的解释与证据层。
 - 配合阅读：[宪法四元框架](core_00_preamble.md#constitutional-tetrad)和[宪法的两个目标](core_00_preamble.md#two-constitutional-aims)——综合价值框架的解释背景；在具有实质相关性时，按[实质利害](core_00_preamble.md#material-stake)确定比例要求。
-- 配合阅读：[权威层级与内部位阶](core_05_band_integrative.md#权威栈与内部层级)（*来源层级状态*）；[第十七章](../../core_20.000_incorporation.md)（*保管、版本、采纳框架——并非第二个冲突顺序依据*）；[第十四章](core_13_non_regression.md)和[第十五章](../../core_18.000_expansion_supremacy.md)（*[§15.4 宪法意义冲突解决](#154-宪法含义冲突的解决)项下的不倒退与采纳者层级门槛*）。
+- 配合阅读：[权威层级与内部位阶](definitions/corpus_and_authority.md#权威栈与内部层级)（*来源层级状态*）；[第十七章](../../core_20.000_incorporation.md)（*保管、版本、采纳框架——并非第二个冲突顺序依据*）；[第十四章](core_13_non_regression.md)和[第十五章](../../core_18.000_expansion_supremacy.md)（*[§15.4 宪法意义冲突解决](#154-宪法含义冲突的解决)项下的不倒退与采纳者层级门槛*）。
 - 配合阅读：[第二十四条：宪法解释、审查与防俘获保障](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards)，了解机构解释保障（不能替代本节）。
 - 配合阅读：[第七章：职能独立与职责分离](core_07_functional_independence_segregation_of_duties.md)——席位架构的底线；[§15.1 宪法禁止规避原则](#151-constitutional-no-bypass-principle)的禁止规避清单保护这一底线（此处不再重述）。
 
@@ -764,16 +764,16 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [语料库](core_05_band_integrative.md#文本库) · [O](core_05_band_integrative.md#文本库) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [权威层级与内部位阶](core_05_band_integrative.md#权威栈与内部层级) · [O](core_05_band_integrative.md#权威栈与内部层级) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [比例原则](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [语料库](definitions/corpus_and_authority.md#文本库) · [O](definitions/corpus_and_authority.md#文本库) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [权威层级与内部位阶](definitions/corpus_and_authority.md#权威栈与内部层级) · [O](definitions/corpus_and_authority.md#权威栈与内部层级) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
 <br>
 
-*通俗地说：应将本宪法作为一个整体来阅读。第一章阐明价值和界限，但只有结合第二至第五章的定义和证据规则来理解，这些文字才有意义。如果某段文字存在多种可能解读，应选择最能保护有感知能力者及宪法整体的解读——优先考虑稳定、尽量减少不可逆的伤害、真实理解和有意义的自主行动能力——而不是仅仅在纸面上限制最严的解读（[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)）。除非本宪法明确允许，否则不得缩减第六章的权利。*
+*通俗地说：应将本宪法作为一个整体来阅读。第一章阐明价值和界限，但只有结合第二至第五章的定义和证据规则来理解，这些文字才有意义。如果某段文字存在多种可能解读，应选择最能保护有感知能力者及宪法整体的解读——优先考虑稳定、尽量减少不可逆的伤害、真实理解和有意义的自主行动能力——而不是仅仅在纸面上限制最严的解读（[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)）。除非本宪法明确允许，否则不得缩减第六章的权利。*
 
 本章每项原则都与[宪法四元框架](core_00_preamble.md#constitutional-tetrad)和[宪法的两个目标](core_00_preamble.md#two-constitutional-aims)一并适用；这两者由[序言第1节“模型”](core_00_preamble.md#the-model)确立。如果某节实质涉及四元框架的某一支柱或某个目标，其追溯关系会说明涉及哪一项，以及其义务是否随[实质利害](core_00_preamble.md#material-stake)按比例扩大。
 
@@ -792,10 +792,10 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [禁止规避](core_05_band_integrative.md#宪法要求不得绕过no-bypass) · [O](core_05_band_integrative.md#宪法要求不得绕过no-bypass) · [M](core_05_band_integrative.md#no-bypass-a) · [A](core_05_band_integrative.md#no-bypass-a) · [C](core_05_band_integrative.md#no-bypass-c)
-- [可争议性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [可审计性](core_05_band_oversight.md#可审计性) · [O](core_05_band_oversight.md#可审计性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [问责](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [禁止规避](definitions/interpretation_and_compliance.md#宪法要求不得绕过no-bypass) · [O](definitions/interpretation_and_compliance.md#宪法要求不得绕过no-bypass) · [M](definitions/interpretation_and_compliance.md#no-bypass-a) · [A](definitions/interpretation_and_compliance.md#no-bypass-a) · [C](definitions/interpretation_and_compliance.md#no-bypass-c)
+- [可争议性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [可审计性](definitions/transparency_and_audit.md#可审计性) · [O](definitions/transparency_and_audit.md#可审计性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -871,7 +871,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [派生信息](core_05_band_integrative.md#派生信息) · [O](core_05_band_integrative.md#派生信息) · [M](core_05_band_integrative.md#derived-information-a) · [A](core_05_band_integrative.md#derived-information-a) · [C](core_05_band_integrative.md#derived-information-c)
+- [派生信息](definitions/privacy_and_information.md#派生信息) · [O](definitions/privacy_and_information.md#派生信息) · [M](definitions/privacy_and_information.md#derived-information-a) · [A](definitions/privacy_and_information.md#derived-information-a) · [C](definitions/privacy_and_information.md#derived-information-c)
 - [隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [受保护的内部状态边界](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -881,7 +881,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 *简而言之：禁止规避原则指出，改变标签不会免除要求；反拆分原则指出，拆分也不会。本节指出，合并处理也一样。信息按其揭示的内容受到保护，而不是按其生成方式处理：单独看似无害、合在一起却暴露敏感内容的片段仍属敏感信息；只要仍能识别有感知能力的个体，或仍能重建受保护内容，“去标识化”或“汇总”的标签就不能使其安全。*
 
-无论信息如何派生，都应按照其所揭示内容对应的保护级别处理。[派生信息](core_05_band_integrative.md#派生信息)应遵守适用于其揭示或促成之事项的规范，而非仅遵守适用于其输入的较低规范。
+无论信息如何派生，都应按照其所揭示内容对应的保护级别处理。[派生信息](definitions/privacy_and_information.md#派生信息)应遵守适用于其揭示或促成之事项的规范，而非仅遵守适用于其输入的较低规范。
 
 **适用情形：** 符合以下任一情形时，派生信息均受本原则约束：
 - **功能效果：** 信息揭示、重建、近似推断或重新识别某种受保护内容，例如敏感个人信息、受保护的内部状态、受保护特征或安全敏感事实。功能效果是首要测试。
@@ -905,9 +905,9 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [按分类分级的治理](core_05_band_oversight.md#按分类分级的治理) · [O](core_05_band_oversight.md#按分类分级的治理) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [按分类分级的治理](definitions/materiality_and_scrutiny.md#按分类分级的治理) · [O](definitions/materiality_and_scrutiny.md#按分类分级的治理) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -952,25 +952,25 @@ flowchart TB
 - **比例性**、**必要性**与**系统性评估**
 - **第四章**关于证据与可追溯性的要求
 - **第三章**关于定义完整性、规避与不合规的规定
-- **[§13 宪法冲突解决程序](#13-宪法冲突解决程序)**，包括在具有实质相关性时，依照**[宪法冲突记录](core_05_band_integrative.md#宪法冲突记录collision-record)**的要求处理宪法冲突
+- **[§13 宪法冲突解决程序](#13-宪法冲突解决程序)**，包括在具有实质相关性时，依照**[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)**的要求处理宪法冲突
 <a id="153-ambiguity-resolution"></a>
 #### 15.3 歧义的解决
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [抽象严格性](core_05_band_integrative.md#抽象严苛性abstract-strictness) · [O](core_05_band_integrative.md#抽象严苛性abstract-strictness) · [M](core_05_band_integrative.md#abstract-strictness-a) · [A](core_05_band_integrative.md#abstract-strictness-a) · [C](core_05_band_integrative.md#abstract-strictness-c)
-- [最充分的保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect) · [O](core_05_band_integrative.md#最大保护效果fullest-protective-effect) · [M](core_05_band_integrative.md#fullest-protective-effect-a) · [A](core_05_band_integrative.md#fullest-protective-effect-a) · [C](core_05_band_integrative.md#fullest-protective-effect-c)
+- [抽象严格性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness) · [O](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness) · [M](definitions/interpretation_and_compliance.md#abstract-strictness-a) · [A](definitions/interpretation_and_compliance.md#abstract-strictness-a) · [C](definitions/interpretation_and_compliance.md#abstract-strictness-c)
+- [最充分的保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect) · [O](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect) · [M](definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
 - [福祉](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [真实（宪法约束）](core_05_band_oversight.md#真相宪法约束) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [有意义的自主性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [有意义的自主性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
 <br>
 
-第一章存在歧义时，解释者必须选择能够同时最佳维护两项内容的解释：宪法的[最充分保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)，以及使共享系统与有感知者福祉保持一致这一宪法目标。不得以[抽象严格性](core_05_band_integrative.md#抽象严苛性abstract-strictness)来消除歧义。涉及**第六章**权利时，解释者**不得**采用会**削减**这些保护的解释来消除歧义，但**第一章**的互动规则和适用定义**明确**允许的情形除外。
+第一章存在歧义时，解释者必须选择能够同时最佳维护两项内容的解释：宪法的[最充分保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)，以及使共享系统与有感知者福祉保持一致这一宪法目标。不得以[抽象严格性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)来消除歧义。涉及**第六章**权利时，解释者**不得**采用会**削减**这些保护的解释来消除歧义，但**第一章**的互动规则和适用定义**明确**允许的情形除外。
 
 综合解读后仍有歧义的，解释还必须优先考虑：
 - 维护系统稳定
@@ -984,9 +984,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [语料库](core_05_band_integrative.md#文本库) · [O](core_05_band_integrative.md#文本库) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [最充分的保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect) · [O](core_05_band_integrative.md#最大保护效果fullest-protective-effect) · [M](core_05_band_integrative.md#fullest-protective-effect-a) · [A](core_05_band_integrative.md#fullest-protective-effect-a) · [C](core_05_band_integrative.md#fullest-protective-effect-c)
-- [权限栈与内部层级](core_05_band_integrative.md#权威栈与内部层级) · [O](core_05_band_integrative.md#权威栈与内部层级) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [语料库](definitions/corpus_and_authority.md#文本库) · [O](definitions/corpus_and_authority.md#文本库) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [最充分的保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect) · [O](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect) · [M](definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
+- [权限栈与内部层级](definitions/corpus_and_authority.md#权威栈与内部层级) · [O](definitions/corpus_and_authority.md#权威栈与内部层级) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 
 </details>
 
@@ -997,8 +997,8 @@ flowchart TB
 本小节是解决由**文本优先顺序和来源层级优先顺序**引起的解释张力的**唯一规范程序**。
 - 适用范围：
   - 有约束力的宪法来源（整合后的 `core_*` 文书）内部；以及
-  - 纳入层，其中纳入文本依照[最充分的保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)选定。
-- 来源层级状态依照第五章中的[权限栈与内部层级](core_05_band_integrative.md#权威栈与内部层级)确定。
+  - 纳入层，其中纳入文本依照[最充分的保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)选定。
+- 来源层级状态依照第五章中的[权限栈与内部层级](definitions/corpus_and_authority.md#权威栈与内部层级)确定。
 - [第十七章](../../core_20.000_incorporation.md)规定保管、版本锁定和采纳框架。它**不**重述本程序。
 - 对于运行中的**宪法冲突**——而非文本层级优先顺序——适用**[§13 宪法冲突解决程序](#13-宪法冲突解决程序)**。
 
@@ -1012,38 +1012,38 @@ flowchart TB
 
 首先适用 **[§15.2 定义层与必需的纪律](#152-定义层与必要规范)** 和 **[§15.3 歧义消解](#153-歧义的解决)**：
 - **第二章至第五章**作为解释与证据层运作。
-- **歧义**规则要求作为一个综合整体实现最充分的**保护**效果，并与有感知生命的福祉保持一致；它**不**允许[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)。
+- **歧义**规则要求作为一个综合整体实现最充分的**保护**效果，并与有感知生命的福祉保持一致；它**不**允许[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)。
 - 除非**第一章**互动规则及适用定义**明确**允许，否则不得缩减**第六章**权利。
 
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 最后手段内部层级
 
-在具有约束力的宪法来源中，**第一章原则**支配高层级的宪法方向。**条款层级义务与权利底线**支配具体的操作要求。本规则的权威表述——包括其与来源层权限之间的界限，以及其对**第十五章**（*采纳者的内部层级*）项下采纳者的适用——载于第五章的[权限栈与内部层级](core_05_band_integrative.md#权威栈与内部层级)专题组。
+在具有约束力的宪法来源中，**第一章原则**支配高层级的宪法方向。**条款层级义务与权利底线**支配具体的操作要求。本规则的权威表述——包括其与来源层权限之间的界限，以及其对**第十五章**（*采纳者的内部层级*）项下采纳者的适用——载于第五章的[权限栈与内部层级](definitions/corpus_and_authority.md#权威栈与内部层级)专题组。
 
 如果按照**§15.4.1**（*综合解读*）进行综合解读后仍存在真正的不相容：
 - 原则优先于条款
 - 条款优先于被视为独立实质性释义的定义
 - 权威定义继续支配各层级所用术语的含义
 
-该层级是一项解释上的最后手段规则。它仅适用于依照**§15.4.1**（*综合解读*）综合解读后仍然存在的真正不相容，而且在通常运作中不允许一个层级代替另一个层级。**[§15.3 歧义消解](#153-歧义的解决)**和**§15.4.1**（*综合解读*）中的限制继续适用。这些限制禁止[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)，也禁止在明确允许的**第一章**互动规则之外缩减**第六章**权利。
+该层级是一项解释上的最后手段规则。它仅适用于依照**§15.4.1**（*综合解读*）综合解读后仍然存在的真正不相容，而且在通常运作中不允许一个层级代替另一个层级。**[§15.3 歧义消解](#153-歧义的解决)**和**§15.4.1**（*综合解读*）中的限制继续适用。这些限制禁止[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)，也禁止在明确允许的**第一章**互动规则之外缩减**第六章**权利。
 
 <a id="1543-incorporation-layer"></a>
 ##### 15.4.3 纳入层
 
 在按照**§15.4.1**（*综合解读*）和**§15.4.2**（*最后手段内部层级*）完成宪法解读后，适用已采纳实施文本中的**指定义务**——即采纳行为实际使其生效的具名操作职责。仅在依照**[第十七章](../../core_20.000_incorporation.md)**所规定的**有效采纳与纳入范围**内适用这些职责（由谁保管记录、固定哪个版本，以及如何表述采纳）。
 
-以下规则根据[最充分保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)在纳入的文本中作出选择；这与**[§15.3 歧义消解](#153-歧义的解决)**中歧义规则使用的标准相同。绝不根据[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)作出选择。
+以下规则根据[最充分保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)在纳入的文本中作出选择；这与**[§15.3 歧义消解](#153-歧义的解决)**中歧义规则使用的标准相同。绝不根据[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)作出选择。
 
 - **纳入文本之间的最充分保护效果：**在与该宪法解读一致的层级上，适用具有最充分保护效果的纳入义务。
   - 该层级是指对同一实质范围义务保留最强**保护、安全、问责与可追溯性**要求的纳入**文本**。
-  - 从仍与根据[权限栈与内部层级](core_05_band_integrative.md#权威栈与内部层级)得出的宪法解读相一致的选项中作出选择。
-  - 这**不是**[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)。
+  - 从仍与根据[权限栈与内部层级](definitions/corpus_and_authority.md#权威栈与内部层级)得出的宪法解读相一致的选项中作出选择。
+  - 这**不是**[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)。
 - **明确采纳的基线：**如果纳入材料的**版本标识或保管记录**缺失、相互矛盾，或在实质上不可靠：
-  - 在依照**第十二章和第十三章**恢复有效性之前，具有[最充分保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)的**明确采纳基线**具有支配效力；
+  - 在依照**第十二章和第十三章**恢复有效性之前，具有[最充分保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)的**明确采纳基线**具有支配效力；
   - **明确采纳的基线**是指在记录不可靠时，采纳链条**明确支持**且可**追溯至采纳行为**的纳入版本或**基线**（依据第十七章的保管纪律与**防止偏移**要求）；
-  - 这**不是**通过[抽象严苛性](core_05_band_integrative.md#抽象严苛性abstract-strictness)来消解实质性宪法歧义。
-- **跨文件最充分保护效果：**如果两个或多个已采纳的实施文件对同一具有实质范围的风险设定不同标准，则具有[最充分保护效果](core_05_band_integrative.md#最大保护效果fullest-protective-effect)的明确采纳规则具有支配效力，并应符合上述两项规则。
-  - 来源层状态仍由[权限栈与内部层级](core_05_band_integrative.md#权威栈与内部层级)支配。
+  - 这**不是**通过[抽象严苛性](definitions/interpretation_and_compliance.md#抽象严苛性abstract-strictness)来消解实质性宪法歧义。
+- **跨文件最充分保护效果：**如果两个或多个已采纳的实施文件对同一具有实质范围的风险设定不同标准，则具有[最充分保护效果](definitions/interpretation_and_compliance.md#最大保护效果fullest-protective-effect)的明确采纳规则具有支配效力，并应符合上述两项规则。
+  - 来源层状态仍由[权限栈与内部层级](definitions/corpus_and_authority.md#权威栈与内部层级)支配。
   - 保管、版本和采纳表述仍由**[第十七章](../../core_20.000_incorporation.md)**支配。
   - 如果被引用的配置文件与被引用的实施标签似乎就该风险发生冲突，也适用同一规则。
 

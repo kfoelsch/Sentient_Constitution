@@ -73,7 +73,7 @@ It leaves:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-F §2 Why Certification Records and Recertification Exist](subcore_08.060_system_alignment_certification_records_recertification.md#2-why-certification-records-and-recertification-exist).
-- Read with: [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record).
+- Read with: [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record).
 
 </details>
 
@@ -87,9 +87,9 @@ Institutions merge, split, change owners, and change leaders. A certification th
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): the Institutional Certification Record is held by someone the institution does not control;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): an institution keeps its certification only by showing, again and again, that it still meets the standard;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): recertification comes on time as the institution changes;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): the Institutional Certification Record is held by someone the institution does not control;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): an institution keeps its certification only by showing, again and again, that it still meets the standard;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): recertification comes on time as the institution changes;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep the protection the certification promised;
     - [Continuity](core_00.000_preamble.md#continuity): certification stays true through changes of leadership and structure;
@@ -115,12 +115,12 @@ Institutions merge, split, change owners, and change leaders. A certification th
 - Upstream:
   - [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3), including [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) and [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record);
   - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
-  - [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record);
+  - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
   - [Subcore 4-A §12.3 Type O](subcore_04.070_data_types.md#123-type-o-open-public-oversight-baseline-disclosure-data).
 - Downstream: [§4](#4-recertification-and-reopening); [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing).
 - Read with:
-  - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record);
-  - [Charter Role Map](subcore_03.075_band_continuity_3.md#charter-role-map).
+  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record);
+  - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
 
 </details>
 
@@ -130,7 +130,7 @@ Institutions merge, split, change owners, and change leaders. A certification th
 
 This section is **Phase V, Record** for an Institution.
 
-An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, one Institutional Charter version, one certified scope, one record span, and one decision context. It satisfies and extends the [Materially Binding Act Record](subcore_03.070_band_accountability_2.md#materially-binding-act-record) and [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). It is opened by the record seat holder at step 1 of the sequence and completed with the outcome. No second record is opened for the decision. The record-keeping rules of [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) apply to it (Record Versions, no change in place to a completed Institutional Certification Record, change requests logged, and a challenge that does not freeze the Institutional Certification Record), with the Institutional Charter version in place of the System Version.
+An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, one Institutional Charter version, one certified scope, one record span, and one decision context. It satisfies and extends the [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) and [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). It is opened by the record seat holder at step 1 of the sequence and completed with the outcome. No second record is opened for the decision. The record-keeping rules of [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) apply to it (Record Versions, no change in place to a completed Institutional Certification Record, change requests logged, and a challenge that does not freeze the Institutional Certification Record), with the Institutional Charter version in place of the System Version.
 
 <a id="31-minimum-record-contents"></a>
 
@@ -194,9 +194,9 @@ The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the S
     - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6).
 - Downstream: [§5](#5-challenging-a-certification); [§6](#6-relationship-to-standing); [Chapter Sixteen](core_16.000_forum.md#chapter-sixteen-standards-routing-and-forum-cases) (21.000).
 - Read with:
-  - [Recertification](subcore_03.075_band_continuity.md#recertification);
-  - [Provisional Certification](subcore_03.075_band_continuity.md#provisional-certification);
-  - [Full Certification](subcore_03.075_band_continuity.md#full-certification);
+  - [Recertification](definitions/system_certification.md#defc-i36-recertification);
+  - [Provisional Certification](definitions/system_certification.md#defc-i35-provisional-certification);
+  - [Full Certification](definitions/system_certification.md#defc-i16-full-certification);
   - [Subcore 6-A §7 No Self-Investigation](subcore_06.010_constitutional_lanes.md#7-no-self-investigation).
 
 </details>
@@ -254,7 +254,7 @@ Each Institution's class sets its recertification interval under [Chapter Sevent
     - a System added, retired, merged, split, or transferred to or from the Institution; or
     - a change in who controls one;
 - **Authority, control, and rewards:**
-  - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
+  - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
   - **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
   - **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
 - **Offices and readiness:**
@@ -265,7 +265,7 @@ Each Institution's class sets its recertification interval under [Chapter Sevent
   - **Office-holder events:**
     - a change of holder in a covered office;
     - a change in who controls one;
-    - a verified standing lock or an [Interim Hold](subcore_03.070_band_accountability.md#interim-hold) on a holder; or
+    - a verified standing lock or an [Interim Hold](definitions/accountability_and_redress.md#defa-s112-interim-hold) on a holder; or
     - a finding that the formation check statement was false or incomplete;
   - **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
     - a missed proof step or certification condition deadline; or
@@ -281,7 +281,7 @@ A material and timely trigger requires timely forum review and does not wait for
 
 What counts as new material authority is set out in full in [Subcore 9-E §3.1 What Counts as New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority). Its guarantees are:
 
-- **Both tests:** authority is new material authority only when it is material to others under [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality) and neither the Institutional Charter nor the current Institutional Certification Record covers it.
+- **Both tests:** authority is new material authority only when it is material to others under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and neither the Institutional Charter nor the current Institutional Certification Record covers it.
 - **Counted together, pilots included:** reach that is material only when counted with Operating Parties under common control, or with others on the same shared system, counts; and a pilot that is itself material waits like the full authority.
 - **No gate on forming or growing:** authority stated in the first Institutional Charter, growth within the scope its Institutional Certification Record already evaluated, and a new System going live on its own certification are not new material authority.
 - **No splitting:** splitting or staging an authority into parts does not avoid the wait, and where it is unclear the Institution gives notice and the lead forum decides.
@@ -469,11 +469,11 @@ When an Institution has a **governance violation**, review of each System in its
   - [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (S8-F §5), including [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths);
   - [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) (*the order the challenge paths run in*);
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-  - [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality).
+  - [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality).
 - Downstream: [§6](#6-relationship-to-standing).
 - Read with:
-  - [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record);
-  - [Contestability](subcore_03.070_band_accountability.md#contestability).
+  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record);
+  - [Contestability](definitions/accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 
@@ -486,7 +486,7 @@ This section is **Phase VI, Operate** for an Institution. It covers how affected
 In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 - **Real ways to challenge:** the Institutional Certification Record must state the contestability paths of [§5.2 Contestability Paths](#52-contestability-paths), enough to contest its content, scope, classification assumptions, evidence reliance, supervisory integrity, outcome, and continued reliance. The paths must work and be easy to use, and not be ceremonial.
-- **What a challenge can do:** it must be able to reopen review, [freeze](subcore_03.070_band_accountability.md#freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
+- **What a challenge can do:** it must be able to reopen review, [freeze](definitions/accountability_and_redress.md#defa-s111-freeze) or limit reliance where material error or integrity risk is credibly shown, and route to the forum family with lawful jurisdiction over the challenged point.
 - **Scale:** these duties scale with institution class and material impact, and they do not go away because of how the Institution or its activity is labeled, where material impact is present.
 
 <a id="51-when-the-path-opens"></a>
@@ -497,7 +497,7 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. When the path opens, and how long it stays open:
 
-- **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](subcore_03.075_band_continuity.md#certification-pass).
+- **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](definitions/system_certification.md#defc-i8-certification-pass).
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, from the start. Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
 These two provisions replace the provisions of Subcore 8-F §5.1 When the Path Opens that depend on a System's go-live. The rest is as Subcore 8-F §5.1 When the Path Opens states it. Stakeholders are the sentients the Institution materially affects or who materially rely on it, as found in evaluation and not as the Institution identifies them. The path stays open while the Institution has stakeholders, and an Institution that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening). A claim that an Institution is aligned is unsupported while it has stakeholders but no open path for challenging the Institutional Certification Record.
@@ -520,7 +520,7 @@ Direct access to a forum path remains available when delay would materially enda
 Two points are specific to an Institution:
 
 - A challenge to a System's own certification goes to that System's record. It is not heard in the Institution's certification pass.
-- A challenge to the Institution's class goes by the Challenge route in [Domain-Specific Materiality](subcore_03.085_band_oversight.md#domain-specific-materiality). Challenges on related points are heard together as one matter.
+- A challenge to the Institution's class goes by the Challenge route in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Challenges on related points are heard together as one matter.
 
 <a id="6-relationship-to-standing"></a>
 
@@ -533,7 +533,7 @@ Two points are specific to an Institution:
   - [Subcore 9-D §3](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) through [Subcore 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
-  - [Verified Inputs for Standing](subcore_03.070_band_accountability_3.md#verified-inputs-for-standing).
+  - [Verified Inputs for Standing](definitions/standing.md#defa316-verified-inputs-for-standing).
 - Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
 - Read with:
   - **Article III-A** (*Survival*);
@@ -551,14 +551,14 @@ This section is **Phase VI, Operate** for an Institution. It is the standing bri
 
 #### 6.1 What May Pass to Standing
 
-For an Institution, verified standing input can come only from its [Institutional Certification Record](subcore_03.075_band_continuity.md#institutional-certification-record); the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) govern axis placement. Nothing counts until it clears the verified-input gate ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), as [§6.3 Verified-Input Gate](#63-verified-input-gate) below sets out:
+For an Institution, verified standing input can come only from its [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record); the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) govern axis placement. Nothing counts until it clears the verified-input gate ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), as [§6.3 Verified-Input Gate](#63-verified-input-gate) below sets out:
 
 - An Institutional Certification Record showing that the Institution's own conduct really lines up with the Rights Floor can supply verified **Flourishing**-side input, for a **contribution Standing Record** ([§6.4 Contribution Standing Record](#64-contribution-standing-record)).
 - An Institutional Certification Record documenting that the Institution was misclassified, hid defects, or operated in ways that defeat the Rights Floor can supply verified **Accountability**-side input, for a **violation Standing Record** ([§6.5 Violation Standing Record](#65-violation-standing-record)).
 
 This bridge covers only what the Institutional Certification Record can pass on. Any other verified input about an Institution, such as a standing finding made in a forum case, reaches standing by its own route under Chapter Ten. Chapter Ten decides which other inputs it accepts, and this bridge neither adds to them nor limits them.
 
-**What the bridge carries, and what it does not:** it carries facts from the Institutional Certification Record and nothing else. An operation that passes any other information on to the standing process, whether the Institution runs it directly or through a System, is not covered by this bridge or by the Institutional Certification Record. It is its own [System](subcore_03.075_band_continuity_3.md#system), because a System is identified by what it actually does and not by the label or the certification next to it, and it is evaluated, classified, and certified as a System on its own, as [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing) states. What it passes on still has to clear the verified-input gate in [§6.3 Verified-Input Gate](#63-verified-input-gate).
+**What the bridge carries, and what it does not:** it carries facts from the Institutional Certification Record and nothing else. An operation that passes any other information on to the standing process, whether the Institution runs it directly or through a System, is not covered by this bridge or by the Institutional Certification Record. It is its own [System](definitions/systems_institutions_charters.md#defc-s98-system), because a System is identified by what it actually does and not by the label or the certification next to it, and it is evaluated, classified, and certified as a System on its own, as [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing) states. What it passes on still has to clear the verified-input gate in [§6.3 Verified-Input Gate](#63-verified-input-gate).
 
 <a id="62-every-certification-outcome"></a>
 

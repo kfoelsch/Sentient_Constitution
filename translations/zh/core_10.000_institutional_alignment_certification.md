@@ -47,8 +47,8 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创建*）。
 - 下游：[§1](#1-purpose-and-role)至[§11](#11-relationship-to-standing)；第十一章（[11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)）；[Chapter Fourteen](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000)。
 - 配合阅读：
-  - [Institutional Alignment Certification](../../core_05.040_band_continuity.md#institutional-alignment-certification)和
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record)（*第五章含义*）；
+  - [Institutional Alignment Certification](../../definitions/institutional_certification.md#institutional-alignment-certification)和
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record)（*第五章含义*）；
   - **CI-8.205 §6**（*System和Institutional Charter内容、审查与成立模板*）；
   - **CF-14.425**（*完整性保障、反俘获运营及防止自我裁判支持*）。
 
@@ -84,7 +84,7 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Institution](../../core_05.040_band_continuity.md#institution)；
   - [Institutional Charter](../../core_05.040_band_continuity.md#institutional-charter)；
   - [System Charter](../../core_05.040_band_continuity.md#system-charter)；
-  - [Business Creation](../../core_05.055_band_participation.md#business-creation)。
+  - [Business Creation](../../definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -127,7 +127,7 @@ System方面：
 
 #### 1.1 哪些对象接受认证
 
-Class L或更高类别的机构属于本章范围，类别依照[§2.1 Institution class](#21-institution-class)确定。这也包括完全不运行System的机构：它没有System Certification Record可供引用，其类别根据自身影响确定。机构的**组合**是其运营、尽责管理或实质控制的System集合（[Portfolio](../../core_05.040_band_continuity.md#portfolio)）。
+Class L或更高类别的机构属于本章范围，类别依照[§2.1 Institution class](#21-institution-class)确定。这也包括完全不运行System的机构：它没有System Certification Record可供引用，其类别根据自身影响确定。机构的**组合**是其运营、尽责管理或实质控制的System集合（[Portfolio](../../definitions/efficiency_capacity_dependency.md#portfolio)）。
 
 - **Class A、B、C和L：**流程适用，并依照[§2.2 Scaling by class](#22-scaling-by-class)按类别调整。
 - **Class P：**鼓励采用该流程，也可以自愿使用。若重新分类为Class L或更高类别，或机构自愿声称符合宪法要求，流程即变为强制。Class P机构决定承担新的实质权限时，在依照[§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)发出通知时，即重新分类为至少Class L；因为该权限按定义具有实质意义（[§9.2.1 What counts as new material authority](#921-what-counts-as-new-material-authority)），而在任何领域具有实质影响的机构至少属于Class L（[§2.1 Institution class](#21-institution-class)，第2项）。重新分类自发出通知起持续有效，直至在核准前撤回通知，或该权限未获核准为止，前提是尚未行使该权限。此时机构恢复为Class P，有限的首次认证结束。新通知会重新启动该流程；未经核准便行使权限，仍依照[§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)（*未通知或尚未核准*）作出认定。这与[Chapter Nine Part A §1 Purpose and Role](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role)一致。
@@ -152,7 +152,7 @@ Class L或更高类别的机构属于本章范围，类别依照[§2.1 Instituti
 - **等待取得新的实质权限：**机构决定取得新的实质权限时，必须依照[§9.2.2 新的实质权限的再认证](#922-recertification-for-new-material-authority)，等该权限通过再认证后才能行使。**Article XI-E**（*机构成立与企业创建*）规定了这项等待要求。它不属于三项狭义门槛，也不限制机构的成立或运营。它只针对新的权限，机构的其他活动均继续进行。[§9.2.2 新的实质权限的再认证](#922-recertification-for-new-material-authority)中的图示总结了各步骤。
 - **不得设置后门：**评议所、采纳者或现任权力者都不得将本章用作授权门槛，借此排斥创始者或保护现任者。这样做会违背[Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创建*）。
   - [Avoidable Burden](../../core_05.040_band_continuity.md#avoidable-burden)适用于流程成本。
-  - [Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance)适用于审查深度。
+  - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance)适用于审查深度。
   - 新的实质权限等待要求对每个同类别机构均按相同条件适用，并且只针对已对他人产生实质影响的权限。
 
 System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Nine Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)，新System或System的实质扩展，只有经过其自身认证才能上线，无论机构处于何种状态。
@@ -163,7 +163,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 
 机构必须在采纳文件为其类别规定的期限内提交首份Institutional Certification Record。
 
-- **新机构：**期限从机构首次对他人产生实质影响之日起计算，依照[Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)判定；其首次认证为临时认证。
+- **新机构：**期限从机构首次对他人产生实质影响之日起计算，依照[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)判定；其首次认证为临时认证。
 - **通知后重新分类的Class P机构：**期限从机构依据[§9.2.2 新的实质权限的再认证](#922-recertification-for-new-material-authority)发出通知之日起计算，与新机构相同，绝不从已经结束的Adoption Transition期限起算。
 - **已经运营的机构：**期限为依据[Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）设定的Adoption Transition期限，并符合[Chapter Seven §1.5 When a System Charter or Institutional Charter is due](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due)中的默认规则。
 - **错过期限：**机构未在期限届满前完成首次认证流程，且不符合下述豁免条件时，须记录并纠正该缺陷；错过期限本身会启动该认证流程。已运营的Class L或更高类别机构还会出现下述里程碑违约。由于没有门槛，机构不会因此被停止或禁止运营（[§1.2 设立或运营无需许可且不设门槛](#12-no-permission-and-no-gate-on-forming-or-running)）。
@@ -208,14 +208,14 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
      - 机构如何决定其他感知者获取生存必需品、教育、安全、生计、权利或轨迹的渠道；以及
      - 机构持有什么，例如资金、记录、成员资格、轨迹记录保管职责，或评议所、认证者或记录办公室的职能。
    - **影响是否具有实质意义：**
-     - 机构自身活动是否在[Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)的任何领域具有实质意义，包括作出他人必须遵守或可以视为已确定事项加以依赖的[Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act)；
+     - 机构自身活动是否在[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)的任何领域具有实质意义，包括作出他人必须遵守或可以视为已确定事项加以依赖的[Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act)；
      - 依据**CS-9.305（*系统分类机制*）和CS-9.310**（*系统影响分类*），在任何一个领域具有实质影响的机构至少属于Class L；以及
      - 提供他人可以自由接受或拒绝，且不会控制任何人获取所需事物渠道的援助、商品、劳动力或服务，不会约束任何人。这属于行为，而非Materially Binding Act，并且只有通过其他因素才计入类别评估。
    - **有多少主体依赖该机构：**
      - 依赖机构的感知者人数，以及机构的可替代程度；
      - 机构权限的集中程度，依照Material Control Line的含义判断；以及
      - 机构决定的可逆性。
-3. **共同控制：**依照[Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality)的合并规则（在[Material Control Line](../../core_05.035_band_accountability.md#material-control-line)内形成共同的实际控制；单凭资金关系不算），若若干Operating Parties在实践中作为一个机构行事，则合并分类。如果拆分Operating Party、其组合或权限，使得任何部分都达不到Class L，则依据[Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns)构成范围和边界规避。
+3. **共同控制：**依照[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality)的合并规则（在[Material Control Line](../../core_05.035_band_accountability.md#material-control-line)内形成共同的实际控制；单凭资金关系不算），若若干Operating Parties在实践中作为一个机构行事，则合并分类。如果拆分Operating Party、其组合或权限，使得任何部分都达不到Class L，则依据[Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns)构成范围和边界规避。
 4. **重新分类：**依照[§9.2 Reopening triggers](#92-reopening-triggers)中的触发条件重新评估类别。Institutional Certification Record须记录分类及其理由。
 
 <a id="22-scaling-by-class"></a>
@@ -225,7 +225,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 机构类别决定证据深度、审查独立性、默认认证期限及记录披露内容，其方式与[Chapter Nine Part A §2.2 How system class scales every evaluation](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation)相同。认证期限见[Chapter Fourteen §6 Timely resolution, materiality tiers, and anti-delay discipline](../../core_15.000_forum.md#review-cadence)（*复查周期*）；采纳文件可以规定更短的期限，并决定所需的临时认证无缺陷再认证次数。
 
 - **Class A、B和C：**[§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation)中的八项内容全部适用，证据和独立性要求按类别调整。
-- **Class L：**同样适用八项内容，但流程可简化，记录可更简要；在[Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance)允许时，默认认证期限可更长。Class L认证流程的核心是将Institutional Charter与实际情况对照，检查Role Map、成立核验声明以及所引用System认证的有效性。不得省略任何项目；若某项目无可发现事项，也须用一句话说明。
+- **Class L：**同样适用八项内容，但流程可简化，记录可更简要；在[Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance)允许时，默认认证期限可更长。Class L认证流程的核心是将Institutional Charter与实际情况对照，检查Role Map、成立核验声明以及所引用System认证的有效性。不得省略任何项目；若某项目无可发现事项，也须用一句话说明。
 - **Class P：**自愿采用，依照[§1.1 Who is certified](#11-who-is-certified)执行。
 
 **联合专业执业中的托管机构。** 若机构是托管方（[**CI-15.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory)（*执业许可证、执业核准与联合专业执业*）），认证还须抽查成员的行为是否符合托管方承担的席位，并将成员的采纳通知与托管方实际行动对照。关于某一成员行为的认定，属于对该成员的认定；只有托管方承担的席位出现失职时，才会涉及托管方。
@@ -291,7 +291,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
      - 谁实际指挥该职务担任者；
      - 该担任者因何获得薪酬和晋升；
      - 该担任者在该职能中可核验地做过什么；以及
-     - 任何曾提出[受保护举报](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)或拒绝非法或违宪指令（[Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）的人——包括该职务担任者本人——是否因此受到惩罚。
+     - 任何曾提出[受保护举报](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)或拒绝非法或违宪指令（[Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）的人——包括该职务担任者本人——是否因此受到惩罚。
    - 不逐一核验未担任受涵盖职务的工作人员。工作人员保障核查（[Chapter Seven §5.6 Staff safeguards check](core_07_charters.md#56-staff-safeguards-check)）涵盖这些工作人员；评议所也以同样方式对照观察到的运行情况检验该核查。它须询问：
      - 机构的任命、薪酬、晋升和免职规则是否未奖励违背机构既定宗旨的行为；
      - 是否存在受保护举报渠道，且使用该渠道或拒绝非法或违宪指令的工作人员是否均未受惩罚；以及
@@ -704,7 +704,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 
      只有该评议所有权裁定任何暂停、接管、结构性分离或解散。本章不创设上述任何措施。
 - **移送至对具名有感知者有管辖权的论坛：**如果认证结论依据的是职位持有人不真实，或某有感知者使用该机构实施违规，主论坛也应将事实移送至对该有感知者有管辖权的论坛。
-   - **转往锁定或临时限制：**若已核实的认定涉及违规，则应依据[第十二章 §5.5 特别锁定](../../core_13.000_standing_integration.md#65-special-locks)将事项转交至机构权限资格锁定机制。若只满足[临时限制](../../core_05.035_band_accountability.md#interim-hold)的理由，则应依据[第十四章 §5 对具名感知者路径的临时限制](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转交至临时限制程序。该限制针对的是该感知者的权限，绝不针对机构。
+   - **转往锁定或临时限制：**若已核实的认定涉及违规，则应依据[第十二章 §5.5 特别锁定](../../core_13.000_standing_integration.md#65-special-locks)将事项转交至机构权限资格锁定机制。若只满足[临时限制](../../definitions/accountability_and_redress.md#interim-hold)的理由，则应依据[第十四章 §5 对具名感知者路径的临时限制](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转交至临时限制程序。该限制针对的是该感知者的权限，绝不针对机构。
 6. **资格地位：**影响仅通过[§11 与资格地位的关系](#11-relationship-to-standing)产生。首次认证遭拒也适用此规则：其背后的认定可以按照[§11.2 每一种认证结果](#112-every-certification-outcome)提供输入，条件与其他认证结果相同。
 
 未认证的机构可以继续存在、公布其机构章程、运营，并按照第九章 B 部分 §7.4（*并非永久禁入*）的条件重新申请。在再认证为新实质权限扫清障碍之前，该机构不得行使此类权限（[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)）。
@@ -731,7 +731,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - [CS-6.310 B 部分 §9.3 O 类](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)。
 - 下游：[§9](#9-recertification-and-reopening)；[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)。
 - 配合阅读：
-  - [机构认证记录](../../core_05.040_band_continuity.md#institutional-certification-record)；
+  - [机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)；
   - [章程角色图](../../core_05.040_band_continuity.md#charter-role-map)。
 
 </details>
@@ -796,9 +796,9 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - [第一章 §19.6 所有权或结构变化时继续承担责任](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes)（1.010 §19.6）。
 - 下游：[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)；[第十四章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)（14.000）。
 - 配合阅读：
-  - [再认证](../../core_05.040_band_continuity.md#recertification)；
-  - [临时认证](../../core_05.040_band_continuity.md#provisional-certification)；
-  - [完整认证](../../core_05.040_band_continuity.md#full-certification)；
+  - [再认证](../../definitions/system_certification.md#recertification)；
+  - [临时认证](../../definitions/system_certification.md#provisional-certification)；
+  - [完整认证](../../definitions/system_certification.md#full-certification)；
   - **CF-14.435 §6**（*不得自行调查*）。
 
 </details>
@@ -847,7 +847,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 - **系统组合发生变化：**
   - 新增、退役、合并、拆分系统，或将系统转入或转出该机构；或
   - 系统控制者发生变化；
-- **新的实质权限：**机构承担对他人的权限，且该权限依据[领域特定实质性](core_05_band_oversight.md#domain-specific-materiality)属于实质权限，而其机构章程和现行记录均未涵盖此权限（定义见[§9.2.1 什么属于新的实质权限](#921-what-counts-as-new-material-authority)；所需再认证见[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)）；
+- **新的实质权限：**机构承担对他人的权限，且该权限依据[领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)属于实质权限，而其机构章程和现行记录均未涵盖此权限（定义见[§9.2.1 什么属于新的实质权限](#921-what-counts-as-new-material-authority)；所需再认证见[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)）；
 - **所有权、控制权或结构变化，**包括任何使权限移出已评估权限链的变化（[第一章 §19.6 所有权或结构变化时继续承担责任](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes)）；
 - **奖励与激励发生变化：**机构的薪酬、晋升、目标或奖励结构发生实质变化；
 - **角色图或保管安排存在缺陷：**
@@ -857,7 +857,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 - **职务担任者事件：**
   - 涉及职务的担任者发生变化；
   - 职务的控制者发生变化；
-  - 对某担任者实施经核实的资格锁定或[临时限制](../../core_05.035_band_accountability.md#interim-hold)；或
+  - 对某担任者实施经核实的资格锁定或[临时限制](../../definitions/accountability_and_redress.md#interim-hold)；或
   - 认定成立审查陈述为虚假或不完整；
 - **准备度事件，**依据[第九章 B 部分 §7.3 补救准备度：纠正的意愿与能力](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct)：
   - 未在期限内完成证明步骤或认证条件；或
@@ -872,7 +872,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 
 同时满足以下两项时，该权限即为**新的实质权限**：
 
-- **具有实质性：**该权限可为他人作出决定、发出指令、分配、限制或控制某项事物，且依据[领域特定实质性](core_05_band_oversight.md#domain-specific-materiality)，该权限对他们具有实质影响。
+- **具有实质性：**该权限可为他人作出决定、发出指令、分配、限制或控制某项事物，且依据[领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)，该权限对他们具有实质影响。
 - **未被涵盖：**机构的机构章程和现行机构认证记录均未涵盖该权限。
 
 这包括：
@@ -880,8 +880,8 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 - 对他人新增一项职能或一种新的决策类型；
 - 机构治理或影响的感知者群体有所扩大；
 - 机构控制新的领域、资源或共享系统；
-- 单独看来并不具有实质性，但与共同控制下的运营方或同一共享系统中的其他方合并计算后才具有实质影响的范围（[实质性完整性约束](core_05_band_oversight.md#materiality-integrity-constraint)；[系统性实质性](../../core_05.040_band_continuity.md#systemic-materiality)）；以及
-- 对上述任何事项进行试点或试验，且该试点或试验本身具有实质性；应依据[领域特定实质性](core_05_band_oversight.md#domain-specific-materiality)，按其实际范围、涉及群体和持续时间判断。此类试点行使了相关权限，因此必须像完整权限一样等待再认证；正如[第九章 A 部分 §2.3 试点认证](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)将系统试点视为上线一样。再认证应按试点的实际范围、涉及群体和持续时间调整。按这些条件判断不具实质性的试点，不属于新的实质权限。
+- 单独看来并不具有实质性，但与共同控制下的运营方或同一共享系统中的其他方合并计算后才具有实质影响的范围（[实质性完整性约束](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint)；[系统性实质性](../../core_05.040_band_continuity.md#systemic-materiality)）；以及
+- 对上述任何事项进行试点或试验，且该试点或试验本身具有实质性；应依据[领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)，按其实际范围、涉及群体和持续时间判断。此类试点行使了相关权限，因此必须像完整权限一样等待再认证；正如[第九章 A 部分 §2.3 试点认证](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)将系统试点视为上线一样。再认证应按试点的实际范围、涉及群体和持续时间调整。按这些条件判断不具实质性的试点，不属于新的实质权限。
 
 这不包括：
 
@@ -904,7 +904,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - **只核准，不拒绝：**自动筛查可以核准新权限，也可以按现行记录已有依据的认证条件核准。自动筛查不得自行指出阻碍事项（即[§9.2.3 阻止核准新实质权限的事项](#923-blockers-to-clearing-new-material-authority)所列事项），也不得拒绝核准。筛查可以标记潜在阻碍事项，但只有牵头评议所中的感知者审查员，在查看标记内容之后，才能认定存在阻碍事项。
   - **A、B 和 C 类：**牵头评议所中的感知者审查员应确认每项核准，核准之后才算正式答复。这适用于属于上述类别的机构，也适用于新权限将使其归入上述类别的机构。确认仍受受理目标期限约束。审查员隶属牵头评议所；该评议所已经持有核验或授权席位，且必须独立于该机构（[§6.1 机构认证中的四个席位](#61-four-seats-in-an-institutional-certification)）。
   - **L 和 P 类：**自动核准即为正式答复，无需确认。P 类机构发出通知时会被重新分类为至少 L 类（[§1.1 谁接受认证](#11-who-is-certified)），因此对该机构适用 L 类规则。
-  - **特殊情况：**在任何类别中，若筛查标记了潜在阻碍事项、无法判断该权限是否已被涵盖或是否具有实质性，或者机构或受影响的感知者要求审查，则改由感知者审查员处理。审查请求应在[相应受理目标期限](../../core_05.040_band_continuity.md#tier-window)内答复，期限从提出请求之日起算。提出审查请求不会延长期限窗口。
+  - **特殊情况：**在任何类别中，若筛查标记了潜在阻碍事项、无法判断该权限是否已被涵盖或是否具有实质性，或者机构或受影响的感知者要求审查，则改由感知者审查员处理。审查请求应在[相应受理目标期限](../../definitions/timing_and_urgency.md#tier-window)内答复，期限从提出请求之日起算。提出审查请求不会延长期限窗口。
   - **同一记录与同一时钟：**记录应说明已执行的检查，因此可以像质疑其他决定一样质疑自动核准。自动化不会延长受理目标期限或分级期限窗口；筛查系统停机或未能答复，视为错过下方要点所述的答复期限。评议所应像对其使用的任何系统一样，对筛查系统负责（[§6.3 评议所、认证方与记录办公室作为机构](#63-forums-certifiers-and-record-offices-as-institutions)）。
 - **等待要求：**再认证核准该权限之前，机构不得行使新权限。
   - **所有类别都要等待：**任何类别都不豁免；紧急情形或情况紧迫都不能免除等待。
@@ -953,7 +953,7 @@ flowchart TD
 
 牵头评议所只有在存在以下某一阻碍事项时，才可以拒绝核准新的实质权限。阻碍事项 2 大多属于简单的事实问题，可根据章程角色图和权限链读取，并可由自动筛查执行（[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)）。阻碍事项 1、3、4 和 5 需要作出判断，因此筛查可以标记这些事项，但只有感知者审查员可以认定其存在。每项阻碍事项都必须以有关新权限或机构持有该权限准备度的证据证明，评议所应在记录中说明该事项及消除该事项所需的条件：
 
-1. **权限错位：**新权限将违反[宪法约束](core_05_band_integrative.md#constitutional-constraint)或权利底线保护，或者[§3 全机构认证评估](#3-whole-institution-certification-evaluation)至[§5 权利底线与领域评估](#5-rights-floor-and-domain-evaluations)中的评估发现其中存在认证缺陷，且没有任何认证条件能够控制该问题。
+1. **权限错位：**新权限将违反[宪法约束](definitions/corpus_and_authority.md#constitutional-constraint)或权利底线保护，或者[§3 全机构认证评估](#3-whole-institution-certification-evaluation)至[§5 权利底线与领域评估](#5-rights-floor-and-domain-evaluations)中的评估发现其中存在认证缺陷，且没有任何认证条件能够控制该问题。
 2. **缺乏问责安排：**无法为新权限指定承担问责责任的职位，或者任何独立途径都无法触及该权限，违反了[§3 全机构认证评估](#3-whole-institution-certification-evaluation)（项目 3 和 5）的要求。
 3. **错位尚未解决且无意愿纠正：**机构当前存在与新权限相关的未解决错位，且[§7.3 机构的补救准备度](#73-remediation-readiness-for-an-institution)中的准备度检查认定，机构不愿意或无能力在分级期限窗口内纠正该问题。
 4. **隐瞒：**通知或机构提供的说明存在虚假、伪造或重大隐瞒。
@@ -966,7 +966,7 @@ flowchart TD
 - 评议所进行再认证的成本或工作量；或
 - 通过已公布途径对认定提出的善意争议（[第九章 B 部分 §7.3.1 意愿](core_09.005_system_alignment_certification_record_process.md#731-willingness)）。
 
-**限制措施与锁定仍然适用。** **第 XI-E 条**（*机构形成与企业创设*）中的三项有限门槛各自依其规定适用。针对具名感知者的[临时限制](../../core_05.035_band_accountability.md#interim-hold)或资格锁定，会在所指明的路径范围内禁止该感知者取得或行使新权限。限制针对感知者，而非机构；它也不是针对机构的阻碍事项，因此仍可核准由其他持有方行使该权限。
+**限制措施与锁定仍然适用。** **第 XI-E 条**（*机构形成与企业创设*）中的三项有限门槛各自依其规定适用。针对具名感知者的[临时限制](../../definitions/accountability_and_redress.md#interim-hold)或资格锁定，会在所指明的路径范围内禁止该感知者取得或行使新权限。限制针对感知者，而非机构；它也不是针对机构的阻碍事项，因此仍可核准由其他持有方行使该权限。
 
 在评议所决定不予核准之前，应将阻碍事项及证据告知机构，并给予机构在分级期限窗口内答复的机会。决定应在记录中说明理由（[第九章 C 部分 §8.1 记录的最低内容](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)）。
 
@@ -1104,11 +1104,11 @@ flowchart TD
   - [第九章 C 部分 §10 对认证提出质疑](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification)（9.010 §10），包括[§10.1 质疑途径何时开放](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens)和[§10.2 可质疑途径](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths)；
   - [第九章 B 部分 §6.3 可质疑性链条](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain)（*质疑途径的运行顺序*）；
   - [第 XXVI-C 条](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)（*及时解决与反拖延底线*）；
-  - [领域特定实质性](core_05_band_oversight.md#domain-specific-materiality)。
+  - [领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)。
 - 下游：[§11](#11-relationship-to-standing)。
 - 配合阅读：
-  - [机构认证记录](../../core_05.040_band_continuity.md#institutional-certification-record)；
-  - [可质疑性](../../core_05.035_band_accountability.md#contestability)。
+  - [机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)；
+  - [可质疑性](../../definitions/accountability_and_redress.md#contestability)。
 
 </details>
 
@@ -1132,7 +1132,7 @@ flowchart TD
 
 [第九章 C 部分 §10.1 质疑途径何时开放](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens)适用；其中将系统理解为机构。质疑途径开放的时间及其持续开放的期限如下：
 
-- **已有利益相关者的机构：**其质疑途径已经开放，或在记录开启时开放。本规则适用于处于[第 XXVIII-A 条](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）过渡期的机构，也适用于正在进行[后续认证审查](../../core_05.040_band_continuity.md#certification-pass)的机构。
+- **已有利益相关者的机构：**其质疑途径已经开放，或在记录开启时开放。本规则适用于处于[第 XXVIII-A 条](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）过渡期的机构，也适用于正在进行[后续认证审查](../../definitions/system_certification.md#certification-pass)的机构。
 - **尚无利益相关者的机构：**首次认证结果公布时，即开放已公布的记录质疑途径，无论结果为何。这样从一开始就能提出质疑并暂停依赖。在此之前，记录中仍须列明质疑途径（[§6.2 评议所职责与顺序](#62-forum-roles-and-sequence)），且审查期间始终可以使用[§10.2 可质疑途径](#102-contestability-paths)中的其他途径。
 
 上述两项取代了第九章 C 部分 §10.1 质疑途径何时开放中依赖系统上线的条款；其余规定仍按该节执行。利益相关者是机构对其产生实质影响或实质依赖机构的感知者，应由评估认定，而非由机构自行界定。只要机构有利益相关者，质疑途径就必须持续开放。若机构在认证后新增利益相关者，应依照[§9 再认证与重新开启](#9-recertification-and-reopening)重新开启审查。机构有利益相关者，却没有开放的记录质疑途径时，声称机构已实现对齐即缺乏依据。
@@ -1155,7 +1155,7 @@ flowchart TD
 以下两点为机构特有规定：
 
 - 对系统自身认证提出的质疑，应提交至该系统的记录处理，不应在机构的认证审查中审理。
-- 对机构类别提出的质疑，应通过[领域特定实质性](core_05_band_oversight.md#domain-specific-materiality)中的质疑途径处理。相关事项的质疑应合并作为同一案件审理。
+- 对机构类别提出的质疑，应通过[领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)中的质疑途径处理。相关事项的质疑应合并作为同一案件审理。
 
 <a id="11-relationship-to-standing"></a>
 
@@ -1186,7 +1186,7 @@ flowchart TD
 
 #### 11.1 可以纳入资格地位评估的内容
 
-只有[机构认证记录](../../core_05.040_band_continuity.md#institutional-certification-record)可以向资格地位评估传递事实；事实归入哪一方，应依照[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)决定。任何内容都必须先通过第十一章的经核实输入门槛（[第十一章 §3 核实与记录要求](core_11_standing_assessment.md#25-verified-input-gate)）；具体见下文[§11.3 经核实输入门槛](#113-verified-input-gate)：
+只有[机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)可以向资格地位评估传递事实；事实归入哪一方，应依照[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)决定。任何内容都必须先通过第十一章的经核实输入门槛（[第十一章 §3 核实与记录要求](core_11_standing_assessment.md#25-verified-input-gate)）；具体见下文[§11.3 经核实输入门槛](#113-verified-input-gate)：
 
 - 若机构认证记录显示机构自身行为确实符合权利底线，则可为**繁盛**一方提供经核实的输入，用于建立**贡献型资格记录**（[§11.4 贡献型资格记录](#114-contribution-standing-record)）。
 - 若机构认证记录证明机构被错误分类、隐瞒缺陷，或以损害权利底线的方式运营，则可为**问责**一方提供经核实的输入，用于建立**违规型资格记录**（[§11.5 违规型资格记录](#115-violation-standing-record)）。

@@ -204,7 +204,7 @@ Một **khóa quỹ đạo** là biện pháp phòng và giảm rủi ro. Nó ch
 **Phân biệt đường dẫn — bỏ phiếu quản trị so với tham gia của bên bị ảnh hưởng:**
 
 - **bỏ phiếu quản trị** phủ tham gia bỏ phiếu quản trị và lựa chọn tập thể ràng buộc bằng cơ chế chính danh tương đương dưới [Chương Mười Hai §4.1](../../core_14_governance.md#41-entitlement-and-eligibility), kể cả **Lựa chọn Hiến pháp Nền tảng**. Nó **không** gồm tiếng nói trọng-lợi-hại bên trong một hệ thống, thể chế, hoặc miền quyết đã được ủy.
-- **tham gia của bên bị ảnh hưởng** phủ ảnh hưởng trọng-lợi-hại, lựa chọn ràng buộc của bên bị ảnh hưởng, và các đường Tham gia hệ thống của bên bị ảnh hưởng tương đương dưới [Trọng số bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder-weight) và [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster). Nó **không** xóa chính trạng thái [Bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder), và **không** thế một khóa **bỏ phiếu quản trị**.
+- **tham gia của bên bị ảnh hưởng** phủ ảnh hưởng trọng-lợi-hại, lựa chọn ràng buộc của bên bị ảnh hưởng, và các đường Tham gia hệ thống của bên bị ảnh hưởng tương đương dưới [Trọng số bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder-weight) và [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster). Nó **không** xóa chính trạng thái [Bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder), và **không** thế một khóa **bỏ phiếu quản trị**.
 
 Nơi tham nhũng đường dẫn bên bị ảnh hưởng đã xác minh, chiếm, lạm dụng lợi hại giả, hoặc chơi trọng-tham-gia cưỡng là cò, áp [Khóa quỹ đạo tham gia của bên bị ảnh hưởng](#55-special-locks) dưới [§5.5](#55-special-locks).
 
@@ -257,7 +257,7 @@ Chuyên biệt hành vi sai phản hiến pháp — kể cả quy tắc kích b�
 
 **Miễn.** Cò không nới khóa đặc biệt [§5.5](#55-special-locks), khóa gắn vào phát hiện ô Trục Vi phạm **7**, **8**, hoặc **9**, hay bảo đảm cưỡng hoặc hạn chế tự do dưới [§5.4](#54-special-violation-rules). Nộp đã xác minh là làm ngập đường tranh biện dưới [§10.10](#1010-contest-pathway-or-info-sphere-flooding) không đếm vào tồn đọng kích quy tắc này.
 
-**Đo lường.** Tỷ lệ khóa cấp trên biện pháp khắc phục đã bắt và khôi phục đã quyết là chỉ số hiệu năng hiến pháp dưới [gia đình đo lường Hiệu năng hiến pháp](core_05_band_performance.md#performance-measurement-family). Một tỷ lệ nới qua các kỳ liên tiếp là bằng chứng [Gánh nặng có thể tránh](../../core_05.040_band_continuity.md#avoidable-burden) phía vi phạm và thất đường-giấy [§9](#9-enforcement-realism) phía biện pháp khắc phục; nó không phải thước vận hành trung tính.
+**Đo lường.** Tỷ lệ khóa cấp trên biện pháp khắc phục đã bắt và khôi phục đã quyết là chỉ số hiệu năng hiến pháp dưới [gia đình đo lường Hiệu năng hiến pháp](definitions/apex_constitutional_performance.md#performance-measurement-family). Một tỷ lệ nới qua các kỳ liên tiếp là bằng chứng [Gánh nặng có thể tránh](../../core_05.040_band_continuity.md#avoidable-burden) phía vi phạm và thất đường-giấy [§9](#9-enforcement-realism) phía biện pháp khắc phục; nó không phải thước vận hành trung tính.
 
 <a id="5-lock-design-and-enforcement"></a>
 ### 5. Thiết kế và cưỡng khóa
@@ -467,9 +467,9 @@ Những khóa này bắt buộc khi cò đã xác minh của chúng được th�
   - ảnh hưởng trọng-lợi-hại;
   - tham gia lựa chọn ràng buộc của bên bị ảnh hưởng;
   - thẩm quyền đại diện bên bị ảnh hưởng; và
-  - các đường Tham gia hệ thống của bên bị ảnh hưởng tương đương trong hệ thống, thể chế, hoặc miền quyết bị ảnh hưởng dưới [Trọng số bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder-weight) và [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster).
+  - các đường Tham gia hệ thống của bên bị ảnh hưởng tương đương trong hệ thống, thể chế, hoặc miền quyết bị ảnh hưởng dưới [Trọng số bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder-weight) và [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster).
 - **Tự nó không hạn:**
-  - trạng thái [Bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder) hay ghi nhận rằng hữu tri bị ảnh hưởng có trọng;
+  - trạng thái [Bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder) hay ghi nhận rằng hữu tri bị ảnh hưởng có trọng;
   - đường **bỏ phiếu quản trị**, **Lựa chọn Hiến pháp Nền tảng**, hoặc lựa chọn tập thể ràng buộc bằng cơ chế chính danh tương đương dưới [Chương Mười Hai §4.1](../../core_14_governance.md#41-entitlement-and-eligibility);
   - tối thiểu Sàn Quyền, lối vào then chốt cho sinh tồn, hoặc đường kiểm toán, tranh biện, và biện pháp khắc phục hiến pháp đòi.
 - **Rủi ro:** chiếm hoặc méo tiếng nói bên bị ảnh hưởng tiếp, thống trị lợi hại giả, trọng tham gia bị cưỡng, và tái diễn lạm dụng đường dẫn bên bị ảnh hưởng trong cùng hoặc miền liên quan.
@@ -707,7 +707,7 @@ Nó cũng phải lộ đầu vào, trọng, quy tắc, và đường rà soát �
   - thời lượng kỳ vọng hoặc nhịp rà soát; và
   - đường tranh biện dưới **Điều XIII-B** (*Quyền tranh biện, rà soát, và khắc phục*).
 - **Chi phí thật:** Một khóa quỹ đạo đóng cửa thật và một bổn phận hành động kiểm được là gánh thật trên người quản trị có trách nhiệm mang nó. Bên tiếp nhận phải nêu những chi phí đó thẳng trong tư liệu mô tả quỹ đạo cho hữu tri bị ảnh hưởng, cạnh điều quỹ đạo không phải. Chỉ mô tả giới hạn của quỹ đạo mà bỏ trọng của nó là khuyết [Sự thật](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint).
-- **Thước gánh cảm:** Bên tiếp nhận phải đo, dưới [gia đình đo lường Tham gia](core_05_apex_participation_leg.md#participation-measurement-family), liệu hữu tri bị ảnh hưởng trải hiệu ứng quỹ đạo như hạng giá trị chung, điểm danh tiếng, hay trạng thái vĩnh viễn chứ không như điều kiện đường dẫn được đặt tên có biên. Lệch có trọng giữa hạng pháp lý và hạng sống là [Lệch chỉ số thay thế](core_05_band_oversight.md#proxy-divergence) dưới [Chương Một §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation): nó phải được ghi, leo thang, và sửa qua thiết kế, công bố, hoặc cưỡng [§7.1](#71-anti-aggregation-of-named-pathway-effects) — không giải thích đi.
+- **Thước gánh cảm:** Bên tiếp nhận phải đo, dưới [gia đình đo lường Tham gia](definitions/apex_participation_leg.md#participation-measurement-family), liệu hữu tri bị ảnh hưởng trải hiệu ứng quỹ đạo như hạng giá trị chung, điểm danh tiếng, hay trạng thái vĩnh viễn chứ không như điều kiện đường dẫn được đặt tên có biên. Lệch có trọng giữa hạng pháp lý và hạng sống là [Lệch chỉ số thay thế](definitions/materiality_and_scrutiny.md#proxy-divergence) dưới [Chương Một §6.2.4](core_01_b_interaction_interpretation.md#1324-proxy-divergence-invalidation): nó phải được ghi, leo thang, và sửa qua thiết kế, công bố, hoặc cưỡng [§7.1](#71-anti-aggregation-of-named-pathway-effects) — không giải thích đi.
 
 <a id="8-restoration-and-reassessment"></a>
 ### 8. Khôi phục và tái đánh giá
@@ -734,7 +734,7 @@ Khôi phục không phải tha thứ tự động, xóa hồ sơ, hay bù đóng
 - phát hiện ô **4**, **5**, hoặc **6** được lưu trữ sau một kỳ đã công bố không được vượt nửa đời đóng góp [§6.1](#61-recency-and-currentness);
 - phát hiện ô **7**, **8**, hoặc **9** ở hiệu vô hạn, chịu quy tắc khôi phục [§5.5](#55-special-locks) và Chương Mười.
 
-Lưu trữ không phải xóa. [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation) tiếp; hồ sơ lưu trữ vẫn với tới một diễn đàn trên chứng minh đã ghi rằng nó chạm rủi ro tái diễn trong một vụ đang sống; và lưu trữ được ghi trong lịch sử phiên dưới [Chương Tám §3.4](core_08_standing_assessment.md#34-versioning). Một hồ sơ lưu trữ không sản hiệu ứng đường dẫn được đặt tên, không được công bố cho người gác cổng đường dẫn được đặt tên, và không phải đầu vào cho thanh năng lực, trừ nơi một thanh đã công bố cho một đường dẫn được đặt tên độ nhạy cao cụ thể nêu nhìn lại dài hơn và tuyên đó tự thỏa [Sự cần thiết](../../core_05.035_band_accountability.md#necessity) và [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality).
+Lưu trữ không phải xóa. [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation) tiếp; hồ sơ lưu trữ vẫn với tới một diễn đàn trên chứng minh đã ghi rằng nó chạm rủi ro tái diễn trong một vụ đang sống; và lưu trữ được ghi trong lịch sử phiên dưới [Chương Tám §3.4](core_08_standing_assessment.md#34-versioning). Một hồ sơ lưu trữ không sản hiệu ứng đường dẫn được đặt tên, không được công bố cho người gác cổng đường dẫn được đặt tên, và không phải đầu vào cho thanh năng lực, trừ nơi một thanh đã công bố cho một đường dẫn được đặt tên độ nhạy cao cụ thể nêu nhìn lại dài hơn và tuyên đó tự thỏa [Sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) và [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality).
 
 <a id="9-enforcement-realism"></a>
 <a id="9-enforcement-realism-and-remedy-systems"></a>
@@ -742,7 +742,7 @@ Lưu trữ không phải xóa. [Bảo toàn bằng chứng](core_05_band_oversig
 
 *Nói thẳng: hệ quả quỹ đạo và khắc phục chỉ đếm khi thể chế thật có thể giao chúng. Mục này là sàn hiến pháp cho máy đó. Quy tắc nhân sự, tài trợ, tồn đọng, và kế hàng ngày sống ở tầng thể chế.*
 
-Chương Chín nắm sàn hiến pháp rằng hệ quả Câu hỏi 3 và khắc phục liên quan phải thực về mặt thể chế. Một [Hệ thống biện pháp khắc phục](../../core_05.035_band_accountability.md#remedy-system-constitutional) là năng lực bền giao tranh biện, tiếp nhận, bảo toàn, rà soát, sửa chữa, giám sát, cưỡng bảo đảm, và rà soát khóa — không phải đường giấy. Chi tiết triển khai do [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*Hệ thống biện pháp khắc phục và năng lực khắc phục thể chế*) nắm. Đọc cùng **Điều XIII-B** (*Quyền tranh biện, rà soát, và khắc phục*) và [Chương Mười Một](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) cho giám sát diễn đàn.
+Chương Chín nắm sàn hiến pháp rằng hệ quả Câu hỏi 3 và khắc phục liên quan phải thực về mặt thể chế. Một [Hệ thống biện pháp khắc phục](../../definitions/accountability_and_redress.md#remedy-system-constitutional) là năng lực bền giao tranh biện, tiếp nhận, bảo toàn, rà soát, sửa chữa, giám sát, cưỡng bảo đảm, và rà soát khóa — không phải đường giấy. Chi tiết triển khai do [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md) (*Hệ thống biện pháp khắc phục và năng lực khắc phục thể chế*) nắm. Đọc cùng **Điều XIII-B** (*Quyền tranh biện, rà soát, và khắc phục*) và [Chương Mười Một](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) cho giám sát diễn đàn.
 
 Tích hợp quỹ đạo thất nếu hệ quả chỉ tồn trên giấy. Bên tiếp nhận phải giữ năng lực thực tiễn, kịp để triển khai sửa, tài trợ biện pháp khắc phục, rà soát hạn chế, bảo toàn hồ sơ, cưỡng bảo đảm, và ngăn thoát qua chi phí, trì hoãn, biên, tái cấu trúc, hoặc đổi danh tính hình thức.
 
@@ -821,7 +821,7 @@ Diễn đàn và hệ thống triển khai phải có thể nhìn qua cấu trú
 <a id="95-timely-implementation"></a>
 #### 9.5 Triển khai kịp thời
 
-Bắt biện pháp khắc phục, mốc sửa, rà soát khóa, và tái đánh giá phải thỏa [Kịp thời](core_05_apex_timeliness_leg.md#timeliness-constitutional), [Chương Mười Một §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline), và **Điều XXV-C** (*Giải quyết kịp thời và sàn chống trì hoãn*). Trì hoãn làm cộng hại, che không thực hiện, hoặc đánh bại rà soát là sự kiện mới đã xác minh cho Câu hỏi 3 và có thể biện minh bảo đảm leo thang mà không đổi ô Chương Tám gốc.
+Bắt biện pháp khắc phục, mốc sửa, rà soát khóa, và tái đánh giá phải thỏa [Kịp thời](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chương Mười Một §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline), và **Điều XXV-C** (*Giải quyết kịp thời và sàn chống trì hoãn*). Trì hoãn làm cộng hại, che không thực hiện, hoặc đánh bại rà soát là sự kiện mới đã xác minh cho Câu hỏi 3 và có thể biện minh bảo đảm leo thang mà không đổi ô Chương Tám gốc.
 
 Quyền và hệ quả quỹ đạo chỉ thật khi hữu tri có thể viện chúng, xác minh chúng, tài trợ sửa chữa thực tiễn, nhận rà soát kịp, và cưỡng nghĩa vụ đối với các tác nhân chức năng chịu trách nhiệm.
 
@@ -968,7 +968,7 @@ Các tiểu mục dưới cho thấy tình huống Câu hỏi 3 thường dùng 
   - [§4](#4-violation-correction-and-prevention) (*biện pháp khắc phục, sửa, và phòng*);
   - [§4.2](#42-general-standing-locks) (*phân biệt đường dẫn — bỏ phiếu quản trị so với tham gia của bên bị ảnh hưởng*); và
   - [§5.5](#55-special-locks) (*Khóa quỹ đạo tham gia của bên bị ảnh hưởng*).
-- **Không thương lượng:** Khóa quỹ đạo tham gia của bên bị ảnh hưởng gắn khi cò đã xác minh của nó được thỏa. Nó hạn ảnh hưởng trọng-lợi-hại và lựa chọn ràng buộc của bên bị ảnh hưởng trong miền bị ảnh hưởng. Nó tự không tước **bỏ phiếu quản trị**, **Lựa chọn Hiến pháp Nền tảng**, hay trạng thái [Bên bị ảnh hưởng](../../core_05.055_band_participation.md#stakeholder). Một khóa **bỏ phiếu quản trị** không thế khóa này.
+- **Không thương lượng:** Khóa quỹ đạo tham gia của bên bị ảnh hưởng gắn khi cò đã xác minh của nó được thỏa. Nó hạn ảnh hưởng trọng-lợi-hại và lựa chọn ràng buộc của bên bị ảnh hưởng trong miền bị ảnh hưởng. Nó tự không tước **bỏ phiếu quản trị**, **Lựa chọn Hiến pháp Nền tảng**, hay trạng thái [Bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder). Một khóa **bỏ phiếu quản trị** không thế khóa này.
 
 <a id="1013-obstruction-of-accountability"></a>
 #### 10.13 Cản trở trách nhiệm giải trình
@@ -980,7 +980,7 @@ Các tiểu mục dưới cho thấy tình huống Câu hỏi 3 thường dùng 
   - [§5.4](#54-special-violation-rules) (*định hình che giấu, lẩn tránh, lừa, và gắn bổn phận*);
   - [§5.5](#55-special-locks) (*Khóa quỹ đạo dịch vụ diễn đàn chỉ khi cò toàn vẹn diễn đàn / rút-lui-đòi được thỏa dưới [§10.3](#103-forum-integrity-deception-or-recusal-failure)*); và
   - [§10.8](#108-anti-constitutional-misconduct-allegation) (*cổng Chương Mười khi `s` = 7–9 và hành vi sai phản hiến pháp bị cáo có trọng*).
-- **Không thương lượng:** Tín hiệu này không tạo Khóa Cản hay loại [§5.5](#55-special-locks) khác. Tính chất cản không bao giờ dịch ô Trục Vi phạm. Khóa đường dẫn được đặt tên thường tiến từ hồ sơ cố định ở mọi ô. Định tuyến tiêu chí phía chỉ định ở lại [Chương Mười §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction); chỉ một chỉ định cuối kích Khóa Tin cậy Phản Hiến pháp dưới [§10.8](#108-anti-constitutional-misconduct-allegation). Phân biệt hành vi cản đã xác minh với [Chiếm đường dẫn giải quyết](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) như điều kiện cấu trúc.
+- **Không thương lượng:** Tín hiệu này không tạo Khóa Cản hay loại [§5.5](#55-special-locks) khác. Tính chất cản không bao giờ dịch ô Trục Vi phạm. Khóa đường dẫn được đặt tên thường tiến từ hồ sơ cố định ở mọi ô. Định tuyến tiêu chí phía chỉ định ở lại [Chương Mười §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction); chỉ một chỉ định cuối kích Khóa Tin cậy Phản Hiến pháp dưới [§10.8](#108-anti-constitutional-misconduct-allegation). Phân biệt hành vi cản đã xác minh với [Chiếm đường dẫn giải quyết](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) như điều kiện cấu trúc.
 
 <a id="1014-verified-cruelty-character"></a>
 #### 10.14 Tính chất tàn nhẫn đã xác minh

@@ -152,7 +152,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [ఆవశ్యకత](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *సాధారణ మాటల్లో: అంచనాదారులు ముందు అధ్యాయం ఎనిమిది ప్రభావ స్లాట్ అంగీకరిస్తారు, తర్వాత ఏమి జరిగిందో ఒక సంగత చిత్రం నిర్మిస్తారు: ఒక ఎపిసోడ్, ఒక నిలకడైన ప్రచారం, లేదా మరో ఏకీకృత సంఘటన. రాజ్యాంగ-విరుద్ధ నియామకం వర్తిస్తుందో నిర్ణయించడానికి ఆరు తనిఖీలు వాడతారు—ఉద్దేశం, రికార్డులు, రోల్‌బ్యాక్, వాస్తవ-ప్రపంచ అడ్డంకి, బలవంతపు స్వాధీనం, మరియు పరిహారాల ఆచరణాత్మక రద్దు. త్వరగా సరిదిద్దిన నిజమైన ముసాయిదా పొరపాటు కొన్ని మార్పు లేదా రికార్డు కేసుల్లో నియామకాన్ని ఓడించవచ్చు, కానీ అది నిజమైన కూడు మార్గాన్ని క్షమించదు. నియామకాన్ని ఆటలాడటానికి ఒక పథకాన్ని చీల్చకూడదు.*
 
@@ -247,7 +247,7 @@
 తుది నియామకానికి కావాలి:
 
 - పెంచిన సమీక్ష;
-- [సాక్ష్యం సంరక్షణ](core_05_band_oversight.md#evidence-preservation);
+- [సాక్ష్యం సంరక్షణ](definitions/transparency_and_audit.md#evidence-preservation);
 - ప్రచురించిన పునరుద్ధరణ నియంత్రణలు;
 - నిర్ధారించిన చోట అనుపాత శిక్షలు లేదా మరమ్మత్తు; మరియు
 - సరిపోలే అధ్యాయం తొమ్మిది ప్రస్థితి పరిణామాలు.
@@ -300,10 +300,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [పరిహారం మరియు సరిదిద్దుట](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [పునరుద్ధరణ న్యాయం](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [జవాబుదారీతనం](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [అనుపాతత](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [పరిహారం మరియు సరిదిద్దుట](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [పునరుద్ధరణ న్యాయం](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

@@ -26,10 +26,10 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 >
 > تحيل الإشارات العامة إلى **الفصل التاسع** في الملفات الأخرى إلى الجزء المناسب بحسب رقم القسم.
 >
-> - **المالك الدستوري (بالاشتراك مع الجزأين ب وج):** **اعتماد مواءمة النظام والسجلات المرتبطة به** تحت إشراف المنتدى — مجالات التقييم (الجزء أ)؛ وإجراءات المنتدى، وتسلسل الإشراف، ونتائج الاعتماد مع بوابة بدء التشغيل (الجزء ب)؛ وواجبات سجل اعتماد النظام، ومسار الطعن، وإعادة الاعتماد وإعادة الفتح، وجسر المدخلات المتحققة إلى الفصل الحادي عشر (كلها في الجزء ج). وفي ضلع **الرقابة** من الرباعية، يُعد SAC عملية تدقيق كبرى وعالية المخاطر من بين عمليات أخرى؛ وتظل الحدود الدنيا للتدقيق ضمن **المادة XVI** (*التدقيق والشفافية والتحقق المستقل*) وفي الفصل الخامس [قابلية التدقيق](core_05_band_oversight.md#auditability).
+> - **المالك الدستوري (بالاشتراك مع الجزأين ب وج):** **اعتماد مواءمة النظام والسجلات المرتبطة به** تحت إشراف المنتدى — مجالات التقييم (الجزء أ)؛ وإجراءات المنتدى، وتسلسل الإشراف، ونتائج الاعتماد مع بوابة بدء التشغيل (الجزء ب)؛ وواجبات سجل اعتماد النظام، ومسار الطعن، وإعادة الاعتماد وإعادة الفتح، وجسر المدخلات المتحققة إلى الفصل الحادي عشر (كلها في الجزء ج). وفي ضلع **الرقابة** من الرباعية، يُعد SAC عملية تدقيق كبرى وعالية المخاطر من بين عمليات أخرى؛ وتظل الحدود الدنيا للتدقيق ضمن **المادة XVI** (*التدقيق والشفافية والتحقق المستقل*) وفي الفصل الخامس [قابلية التدقيق](definitions/transparency_and_audit.md#auditability).
 > - **مالك قاعدة التحقق:** [الفصل الرابع — عبء الإثبات وإمكانية التتبع والتحقق](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (ضمن الفصول من الثاني إلى الرابع) يتولى توزيع الأعباء، وأدلة الامتثال، وإمكانية تتبع التعريفات، وقابلية الرصد، والتحقق المقيد بالأمن. ويُطبّق الفصل التاسع هذا النهج على سجلات اعتماد النظام؛ لكنه **لا** يعيد صياغة الأقسام **1** إلى **5** من الفصل الرابع.
 > - **موضع التدقيق (ولا يُنقل إلى هنا):** تتولى **المادة XVI** (*التدقيق والشفافية والتحقق المستقل*) و**Def.O1** (*الشفافية وقابلية التدقيق والتحقق*) و**CJS-5.110 §3 وCJS-5.115 §3** (*موضع عملية التدقيق*) إلى **CJS-5.110 §5** الحدود الدنيا للتدقيق ومصطلحاته التشغيلية. ويجري الفصل التاسع عملية تدقيق SAC كبرى يجب أن تستوفي تلك الحدود؛ لكنه لا يتولى جميع أعمال التدقيق.
-> - **مالك التنفيذ:** يجب أن تظل معالجة فئات الأنظمة، وCS-6.345 (*دورة حياة النظام*)، وتفاصيل إجراءات المنتدى في ملفات التنفيذ المحددة متسقة مع الفصل التاسع، ويجوز أن تكون أشد صرامة حيث ينص المتن بالفعل على قاعدة [أقصى أثر وقائي](../../core_05.045_band_integrative.md#fullest-protective-effect).
+> - **مالك التنفيذ:** يجب أن تظل معالجة فئات الأنظمة، وCS-6.345 (*دورة حياة النظام*)، وتفاصيل إجراءات المنتدى في ملفات التنفيذ المحددة متسقة مع الفصل التاسع، ويجوز أن تكون أشد صرامة حيث ينص المتن بالفعل على قاعدة [أقصى أثر وقائي](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **قاعدة منع نقل الاختصاص:** لا يعيد الجزء أ صياغة التعريفات المعيارية في الفصل الخامس، أو انضباط منع التحايل في الفصل الثالث (انظر [الجزء ج §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion))، أو قياس المساهمة أو الصفة في الفصل الحادي عشر، أو آثار الصفة في الفصل الثاني عشر. وتبين **[§11 من الجزء ج](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** جسر الصفة.
 >
 > **ما يسبقه:** تعريفات الفصل الخامس؛ وسجلات الفصول من الثاني إلى الرابع والتحقق والعبء وإمكانية تتبع التعريفات إلى النتائج؛ و[الفصل الثامن](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)، الذي يحكم شرط الفصل بين الواجبات كل فعل اعتماد ملزم جوهرياً.
@@ -54,12 +54,12 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - ما يسبقه:
   - [الديباجة — سجل المالك الدستوري](core_00_preamble.md#4-principles-definitions-and-rights) و
-  - [تسلسل السلطات والتراتبية الداخلية](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)؛
+  - [تسلسل السلطات والتراتبية الداخلية](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛
   - [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)؛
   - [الغايتان الدستوريتان](core_00_preamble.md#two-constitutional-aims)؛
   - [المصلحة الجوهرية](core_00_preamble.md#material-stake)؛
-  - [التناسب](../../core_05.035_band_accountability.md#proportionality) و
-  - [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness) (الفصل الخامس)؛ وعائلة قياس المشاركة (*الصوت وإمكانية الوصول ومسارات الاعتراض*)؛
+  - [التناسب](../../definitions/harm_and_proportionality.md#proportionality) و
+  - [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness) (الفصل الخامس)؛ وعائلة قياس المشاركة (*الصوت وإمكانية الوصول ومسارات الاعتراض*)؛
   - [الفصل الأول §16: الإشراف المتعمق](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)؛
   - [الفصل الأول §12: متطلب التقييم المنظومي](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*منظور تقييم النظام بأكمله على مستوى المبادئ — لا يقتصر على جانب واحد*)؛ والفصول من الثاني إلى الرابع؛
   - [الفصل الخامس](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*التعريفات المعيارية*)؛
@@ -95,7 +95,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CS-6.345** (*دورة حياة النظام*)؛
   - **CF-14.415** (*عمليات التوجيه والنقل وأسئلة طلب الحكم ومعاملة الممثلين*) و
   - **CF-14.425** (*ضمانات النزاهة وعمليات منع الاستحواذ والدعم المضاد للتحكيم الذاتي*)؛ و**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*)؛ و
-  - [قابلية التدقيق](core_05_band_oversight.md#auditability) (*الحدود الدنيا للتدقيق — SAC عملية تدقيق كبيرة بوجه خاص تحت الإشراف، وليست الموضع الوحيد للتدقيق*)؛ و**CJS-5.110 §3 (*الإشراف: مصطلحات قابلية التدقيق وإعادة البناء (ملحق)*) وCJS-5.115 §3** (*موضع عملية التدقيق*)–
+  - [قابلية التدقيق](definitions/transparency_and_audit.md#auditability) (*الحدود الدنيا للتدقيق — SAC عملية تدقيق كبيرة بوجه خاص تحت الإشراف، وليست الموضع الوحيد للتدقيق*)؛ و**CJS-5.110 §3 (*الإشراف: مصطلحات قابلية التدقيق وإعادة البناء (ملحق)*) وCJS-5.115 §3** (*موضع عملية التدقيق*)–
   - **CJS-5.110 §5** (*الإشراف: مصطلحات التحقق المستقل ونزاهة الادعاءات*).
 
 </details>
@@ -107,7 +107,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 - الاعتماد ليس مقياساً للشعبية، ولا تصريحاً أبدياً، ولا وسيلة لتجاوز مراجعة الحقوق.
 - بل هو بيان محدد المدة وقابل للطعن بشأن ما هو معلوم حالياً عن مواءمة النظام.
-- ووفق ضلع **الرقابة** في الرباعية، تقتضي الرقابة التدقيق؛ واعتماد مواءمة النظام عملية تدقيق كبرى وعالية المخاطر من بين عمليات أخرى — وليس موضع التدقيق الوحيد (**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*)، [قابلية التدقيق](core_05_band_oversight.md#auditability)).
+- ووفق ضلع **الرقابة** في الرباعية، تقتضي الرقابة التدقيق؛ واعتماد مواءمة النظام عملية تدقيق كبرى وعالية المخاطر من بين عمليات أخرى — وليس موضع التدقيق الوحيد (**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*)، [قابلية التدقيق](definitions/transparency_and_audit.md#auditability)).
 
 ينفذ الاعتماد [الغايتين الدستوريتين](core_00_preamble.md#two-constitutional-aims) من خلال [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad):
 
@@ -122,7 +122,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 
 #### 1.1 الاعتماد كعملية تدقيق متدرجة بحسب فئة النظام
 
-بوصفه آلية رقابية، يُعد الاعتماد عملية تدقيق كبرى بوجه خاص بموجب [قابلية التدقيق](core_05_band_oversight.md#auditability) و**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*):
+بوصفه آلية رقابية، يُعد الاعتماد عملية تدقيق كبرى بوجه خاص بموجب [قابلية التدقيق](definitions/transparency_and_audit.md#auditability) و**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*):
 - يخضع لإشراف المنتدى، ويغطي مجالات متعددة، ويمنح صفة.
 - يجوز له دمج نتائج أساليب التدقيق النظيرة، لكنه لا يستوعبها ولا يحل محلها. ويظل لكل أسلوب مالكه الخاص، كما هو مسمى في [خريطة ملاك أساليب التدقيق النظيرة](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) ضمن موضع عملية التدقيق:
   - تدقيقات سجل أنواع بيانات النظام بموجب **CS-6.305 (*أنواع المعلومات والتعامل معها*) وCS-6.310** (*تصنيفات البيانات*)؛
@@ -133,7 +133,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - التحقق من الادعاءات بموجب **CJS-5.110 §5** (*الإشراف: مصطلحات التحقق المستقل ونزاهة الادعاءات*).
 - ويظل من الممكن إجراء أي من هذه التقييمات منفرداً دون المرور بالاعتماد. فالاعتماد لا يحل محلها.
 
-يجب أن يتدرج عمق الاعتماد وعبء السجل وفترة الاعتماد ومراجعة أصحاب المصلحة ومسارات الاعتراض مع [المصلحة الجوهرية](core_00_preamble.md#material-stake) بموجب [التناسب](../../core_05.035_band_accountability.md#proportionality):
+يجب أن يتدرج عمق الاعتماد وعبء السجل وفترة الاعتماد ومراجعة أصحاب المصلحة ومسارات الاعتراض مع [المصلحة الجوهرية](core_00_preamble.md#material-stake) بموجب [التناسب](../../definitions/harm_and_proportionality.md#proportionality):
 
 - تتطلب الأنظمة الأعلى أثراً أو اعتماداً أو خطراً أدلة أقوى وسجلات أوضح ومشاركة عملية أكبر — بما في ذلك إمكانية وصول فعلية، ومدخلات أصحاب المصلحة، ومسارات اعتراض تتناسب مع من يعتمدون على النظام.
 - وتتطلب فئات الأنظمة الأدنى والنطاقات المحدودة أيضاً تصنيفاً أميناً وضماناً متناسباً؛ ولا تُعفى من الالتزامات الجوهرية حين توجد آثار خارجية.
@@ -259,10 +259,10 @@ flowchart TB
 
 - ما يسبقه:
   - [§1](#1-purpose-and-role) (*الغرض والدور*)؛ ومادية التكامل (
-  - [المادية](core_05_band_oversight.md#materiality)) (*المادية*)؛
+  - [المادية](definitions/materiality_and_scrutiny.md#materiality)) (*المادية*)؛
   - [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)؛
   - [الغايتان الدستوريتان](core_00_preamble.md#two-constitutional-aims)؛
-  - [الأثر الجوهري](core_05_band_oversight.md#material-impact)،
+  - [الأثر الجوهري](definitions/materiality_and_scrutiny.md#material-impact)،
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency)،
   - [المخاطر](../../core_05.040_band_continuity.md#risk)،
   - [حدود النظام](../../core_05.040_band_continuity.md#system-boundaries)، و
@@ -398,7 +398,7 @@ flowchart TB
 
 #### 2.3 الاعتماد التجريبي
 
-**[التجربة](../../core_05.040_band_continuity.md#pilot)** هي [بدء تشغيل](../../core_05.040_band_continuity.md#go-live)، ولذلك تحتاج إلى اعتماد خاص بها قبل بدئها بموجب قاعدة بدء التشغيل في [الجزء ب §7.1 بوابة بدء التشغيل](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
+**[التجربة](../../definitions/system_certification.md#pilot)** هي [بدء تشغيل](../../definitions/system_certification.md#go-live)، ولذلك تحتاج إلى اعتماد خاص بها قبل بدئها بموجب قاعدة بدء التشغيل في [الجزء ب §7.1 بوابة بدء التشغيل](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
 
 - يُتوقع من أي نظام، أياً كانت فئته، أن يجري تجربة قبل النشر الكامل؛ وإذا لم يفعل، فعليه تسجيل السبب.
 - وتحتاج التجربة إلى تصنيف أمين وإلى كل تقييم ينطبق محفزه، كما يجب بيان نطاقها والفئة السكانية التي تشملها ومدتها في سجلها.
@@ -436,8 +436,8 @@ flowchart TB
   - [الفصل الأول §7.2 التجمع والتنظيم الجماعي وتشكيل المؤسسات](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2)؛ و**المادة XVI** (*التدقيق والشفافية والتحقق المستقل*) عند وجود مصلحة جوهرية في أرضيات حقوق التدقيق أو الشفافية أو التحقق المستقل؛ وعائلة قياس الاستمرارية (
   - [§3.2](#32-systemic-scope-and-risk-factors) — المرونة وقابلية العكس والمخاطر المنظومية)؛
   - [تقييم المخاطر](../../core_05.040_band_continuity.md#risk-evaluation)؛
-  - [الإفصاح عن المخاطر](core_05_band_oversight.md#risk-disclosure)؛
-  - [الإفصاح الأساسي للرقابة العامة](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛ وعائلة قياس المشاركة (
+  - [الإفصاح عن المخاطر](definitions/transparency_and_audit.md#risk-disclosure)؛
+  - [الإفصاح الأساسي للرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛ وعائلة قياس المشاركة (
   - [§4.1](#41-privacy-informational-joint-invocation) — الخصوصية والإشراف على البيانات)؛ وعائلة قياس المساءلة (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — مواءمة الحوافز وقابلية المنافسة في السوق)؛
   - [حدود النظام](../../core_05.040_band_continuity.md#system-boundaries)؛
@@ -524,7 +524,7 @@ flowchart TB
 - أدوار الإشراف والحوكمة والمساءلة المسندة، ومن يملك السلطة الجوهرية ومن يُسأل عن ماذا؛ و
 - الوقائع المؤسسية المستند إليها، بما فيها الحوكمة والمكاتب الخاضعة للمساءلة وهياكل المكافآت.
 
-وتُنشر هذه البيانات عبر [سجل اعتماد النظام](../../core_05.040_band_continuity.md#system-certification-record) بمستوى أمانة خط الأساس العام، بموجب قواعد البديل والحجب في **[خط أساس النوع O في CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. وبالنسبة إلى الأنظمة من **الفئة A** و**الفئة B** و**الفئة C**، فهي أيضاً جزء من [الإفصاح الأساسي للرقابة العامة](core_05_band_oversight.md#public-oversight-baseline-disclosure)، ويؤكد [§3.4.1 الإفصاح الأساسي لبيانات النوع O](#341-type-o-baseline-disclosure) أنها منشورة فعلاً.
+وتُنشر هذه البيانات عبر [سجل اعتماد النظام](../../core_05.040_band_continuity.md#system-certification-record) بمستوى أمانة خط الأساس العام، بموجب قواعد البديل والحجب في **[خط أساس النوع O في CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. وبالنسبة إلى الأنظمة من **الفئة A** و**الفئة B** و**الفئة C**، فهي أيضاً جزء من [الإفصاح الأساسي للرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)، ويؤكد [§3.4.1 الإفصاح الأساسي لبيانات النوع O](#341-type-o-baseline-disclosure) أنها منشورة فعلاً.
 
 ولا ينطبق الإفصاح الأساسي الكامل للرقابة العامة على أنظمة **الفئة L** و**الفئة P**، لكن بيانات الاعتماد هذه تظل **من النوع O**. ويتبع مقدار التفاصيل واجب الشفافية بحسب فئة النظام بموجب [CS-9.310 §8.6 شدة الواجبات المتدرجة](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity). وإذا أعيد تصنيف نظام من الفئة L أو P إلى الفئة C أو أعلى، ينطبق خط الأساس الكامل بدءاً من إعادة التصنيف.
 
@@ -550,9 +550,9 @@ flowchart TB
 عندما يكون [الخطر](../../core_05.040_band_continuity.md#risk) المنظومي داخلاً في النطاق بموجب العوامل أعلاه، يجب أن يتحقق الاعتماد من كلا جانبي الاقتران الوارد في الفصل الخامس — من دون اختراع نوع مستقل مسمى لسجل الإفصاح عن المخاطر:
 
 - **[تقييم المخاطر](../../core_05.040_band_continuity.md#risk-evaluation)** — هل جرى بالفعل تقييم الخطر المنظومي:
-  - في ظل الظروف ذات الصلة (الاعتماد والآفاق الزمنية و[الظروف الخصومية والمتوسعة والمستغلة](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions))؛ و
+  - في ظل الظروف ذات الصلة (الاعتماد والآفاق الزمنية و[الظروف الخصومية والمتوسعة والمستغلة](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions))؛ و
   - بمستوى يتناسب مع فئة النظام و[المصلحة الجوهرية](core_00_preamble.md#material-stake).
-- **[الإفصاح عن المخاطر](core_05_band_oversight.md#risk-disclosure)** — هل وصل الخطر الذي جرى تقييمه:
+- **[الإفصاح عن المخاطر](definitions/transparency_and_audit.md#risk-disclosure)** — هل وصل الخطر الذي جرى تقييمه:
   - إلى الكائنات الواعية التي تحتاج إليه؛ و
   - في الوقت المناسب لفهمه والاعتراض عليه والتصرف حياله.
 <a id="322-defects-and-misalignment"></a>
@@ -567,7 +567,7 @@ flowchart TB
 
 ويجب التعامل مع كل مما يلي بوصفه عيباً في الاعتماد:
 
-- عدم الإفصاح عن المخاطر المنظومية التي جرى تقييمها لمن يحتاج إليها، حيثما تقتضي [الشفافية](core_05_band_oversight.md#transparency) أو [السلامة (قيد دستوري)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) ذلك؛ أو
+- عدم الإفصاح عن المخاطر المنظومية التي جرى تقييمها لمن يحتاج إليها، حيثما تقتضي [الشفافية](definitions/transparency_and_audit.md#transparency) أو [السلامة (قيد دستوري)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) ذلك؛ أو
 - إقرار استمرار الاتكال على النظام مع بقاء مخاطر معلومة دون توثيق أو إفصاح أو معالجة.
 
 وترد عواقب ذلك في [§7 نتائج الاعتماد](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes).
@@ -614,7 +614,7 @@ flowchart TB
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*حوكمة إعادة التصنيف ودورة الحياة*) و**
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*حوكمة سجل أنواع بيانات النظام*)؛
   - [سجل أنواع بيانات النظام](../../core_05.040_band_continuity.md#system-data-types-record)؛
-  - [الإفصاح الأساسي للرقابة العامة](core_05_band_oversight.md#public-oversight-baseline-disclosure)؛
+  - [الإفصاح الأساسي للرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)؛
   - **CJS-5.130 §18** (*مصطلحات الاحتفاظ بالبيانات ونزاهة دورة الحياة*)،
   - **CJS-5.130 §21** (*مصطلحات المتانة أمام الخصومة ومقاومة إساءة الاستخدام*)، و
   - **CJS-5.130 §17** (*مصطلحات التشغيل البيني وقابلية النقل ونزاهة الخروج*) حيثما كان ذلك منطبقاً جوهرياً؛
@@ -651,7 +651,7 @@ flowchart TB
 
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 الإفصاح الأساسي للنوع O
-حيث ينطبق **[خط أساس النوع O في CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**، يجب على الاعتماد أن يتحقق أيضاً من أن [الإفصاح الأساسي للرقابة العامة](core_05_band_oversight.md#public-oversight-baseline-disclosure) المنشور (**النوع O**) يغطي **النطاق المعتمد**، المستمد من:
+حيث ينطبق **[خط أساس النوع O في CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**، يجب على الاعتماد أن يتحقق أيضاً من أن [الإفصاح الأساسي للرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) المنشور (**النوع O**) يغطي **النطاق المعتمد**، المستمد من:
 
 - [ميثاق النظام](../../core_05.040_band_continuity.md#system-charter) الحاكم؛
 - فئة النظام المسندة؛ و
@@ -670,7 +670,7 @@ flowchart TB
 
 يجب أن يخضع التعامل مع البيانات في الاعتماد لانضباط الخصوصية التالي:
 
-- *الأنواع H وI وN وS وY.* بالنسبة إلى بيانات **النوع H** و**النوع I** و**النوع N** و**النوع S** و**النوع Y**، يجب أن يتحقق الاعتماد من استيفاء التعامل [لمواضع الخصوصية](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) التي يسميها كل نوع في **CS-6.305 (*أنواع المعلومات والتعامل معها*) وCS-6.310** (*تصنيفات البيانات*)، بما في ذلك [الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality) وتقليل البيانات والموافقة أو أي سلطة كافية أخرى.
+- *الأنواع H وI وN وS وY.* بالنسبة إلى بيانات **النوع H** و**النوع I** و**النوع N** و**النوع S** و**النوع Y**، يجب أن يتحقق الاعتماد من استيفاء التعامل [لمواضع الخصوصية](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) التي يسميها كل نوع في **CS-6.305 (*أنواع المعلومات والتعامل معها*) وCS-6.310** (*تصنيفات البيانات*)، بما في ذلك [الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality) وتقليل البيانات والموافقة أو أي سلطة كافية أخرى.
 - *الاستدعاء المشترك.* حين يشمل الأمر أكثر من موضع واحد للخصوصية، ينطبق أيضاً [§4.1 الاستدعاء المشترك للخصوصية (المعلوماتية)](#41-privacy-informational-joint-invocation).
 - *التسميات لا تكفي.* لا يثبت تصنيف النوع الصحيح وحده الامتثال للخصوصية.
 - *الأعمال من الأنواع W وU وT.* بالنسبة إلى الأعمال من **النوع W** و**النوع U** و**النوع T**، يجب أن يتحقق الاعتماد من احترام سيطرة المبدع، بما في ذلك:
@@ -772,7 +772,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- يُقرأ مع: [**Def.C3** (*الخصوصية (المعلوماتية)* — رأس المجموعة النظيرة)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) في الفصل الخامس و[الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational)، وهي موضع رأس المجموعة الذي يتولى المعنى.
+- يُقرأ مع: [**Def.C2** (*الخصوصية (المعلوماتية)* — رأس المجموعة النظيرة)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) في الفصل الخامس و[الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational)، وهي موضع رأس المجموعة الذي يتولى المعنى.
 
 </details>
 
@@ -801,7 +801,7 @@ flowchart TB
 - **المادة XIV-A** (*الأمن والاستخبارات وحدود السلطة السرية*) — [**النوع S**](../../corpus_systems/cs_06.310_data_classifications.md#97-type-s-safety-security-and-restricted-investigation-data) لمواد الأمن والتحقيق المقيدة، وتحتفظ مكونات **H** أو **I** أو **N** فيها بحماية نوعها حتى بعد انتهاء القيد.
 **ما يجب على الاعتماد إثباته:**
 
-- *تمكين المشاركة.* تتيح [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational) [المشاركة الجوهرية](core_05_apex_participation_leg.md#participation-constitutional). ويجب أن يؤكد الاعتماد عدم هزيمة حمايات الخصوصية الداعمة للتعبير والتداول وتكوين الجمعيات والطعن، من خلال التجزئة أو القراءة عبر المواضع أو الضغط الناشئ عن كشف المعلومات.
+- *تمكين المشاركة.* تتيح [الخصوصية (المعلوماتية)](../../core_05.040_band_continuity.md#privacy-informational) [المشاركة الجوهرية](definitions/apex_participation_leg.md#participation-constitutional). ويجب أن يؤكد الاعتماد عدم هزيمة حمايات الخصوصية الداعمة للتعبير والتداول وتكوين الجمعيات والطعن، من خلال التجزئة أو القراءة عبر المواضع أو الضغط الناشئ عن كشف المعلومات.
 - *الأنواع المفتوحة والقابلة للتدقيق.* تسري الحدود الدنيا في الاتجاهين:
   - يحتفظ المحتوى الشخصي أو العلائقي أو المتعلق بالحالات الداخلية داخل مواد **النوع E** أو **النوع G** أو **النوع O** بمعاملة **H** أو **I** أو **N**؛
   - لا يبرر موضع الخصوصية وحده حجب بيانات **النوع O** أو **النوع E** بما يتجاوز أضيق حالات الحجب التي تسمح بها قواعدها؛ و
@@ -910,10 +910,10 @@ flowchart TB
   - [الجزء ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتويات السجل*)؛
   - [§2](#2-system-class-evaluation) (*تقييم فئة النظام*)؛ وعائلة قياس الاستمرارية (*البصمة البيئية كقياس دستوري*)؛ و**المادة I-B** (*البصمة البيئية والشفافية*)؛
   - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint)،
-  - [الأثر الجوهري](core_05_band_oversight.md#material-impact)،
+  - [الأثر الجوهري](definitions/materiality_and_scrutiny.md#material-impact)،
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency)،
-  - [الشفافية](core_05_band_oversight.md#transparency)، و
-  - [النزاهة المعرفية](core_05_band_oversight.md#epistemic-integrity) (الفصل الخامس)؛
+  - [الشفافية](definitions/transparency_and_audit.md#transparency)، و
+  - [النزاهة المعرفية](definitions/truth_and_publication.md#epistemic-integrity) (الفصل الخامس)؛
   - [المتطلبات البيئية السابقة](../../core_05.040_band_continuity.md#environmental-preconditions) و
   - [النزاهة البيئية](../../core_05.040_band_continuity.md#ecological-integrity) عند وجود أثر جوهري.
 - ما يسبقه: المبادئ في الفصل الأول:
@@ -951,8 +951,8 @@ flowchart TB
 يجب أن تحدد عملية الاعتماد ما إذا كانت التدفقات البيئية القابلة للإسناد — الطاقة والمواد والانبعاثات وجودة الهواء وجودة المياه واستخدام المياه واستخدام الأراضي والأعباء ذات الصلة — قد:
 
 - حُددت على امتداد دورة الحياة ذات الصلة جوهرياً بالنظام وعلاقات [الاعتماد](../../core_05.040_band_continuity.md#dependency)؛
-- قُيّمت بموجب [الأثر الجوهري](core_05_band_oversight.md#material-impact)؛ و
-- أُفصح عنها أو حُجبت فقط وفق ما تسمح به [الشفافية](core_05_band_oversight.md#transparency) و[النزاهة المعرفية](core_05_band_oversight.md#epistemic-integrity) وواجبات الشفافية المنطبقة.
+- قُيّمت بموجب [الأثر الجوهري](definitions/materiality_and_scrutiny.md#material-impact)؛ و
+- أُفصح عنها أو حُجبت فقط وفق ما تسمح به [الشفافية](definitions/transparency_and_audit.md#transparency) و[النزاهة المعرفية](definitions/truth_and_publication.md#epistemic-integrity) وواجبات الشفافية المنطبقة.
 
 تنطبق مبادئ [§5 تقييمات أرضية الحقوق والمجالات](#5-rights-floor-and-domain-evaluations) على هذا التقييم كما تنطبق على كل تقييم مجال: يجب أن يعكس الأثر الوظيفي وحدود النظام، لا النطاق الاسمي أو التسميات التسويقية أو التأطير الجزئي لدورة الحياة وحده. وحيثما كان ذلك عملياً، يجب على المراجعين أيضاً مقارنة الأضرار البيئية الجوهرية للنظام بالبدائل الواقعية.
 
@@ -981,13 +981,13 @@ flowchart TB
   - [الجزء ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتويات السجل*)؛
   - [§2](#2-system-class-evaluation) (*تقييم فئة النظام*)؛ وعائلة قياس المشاركة (*الفاعلية التعليمية كقياس دستوري*)؛ و**المادة IV** (*الحق في التعليم المتمحور حول الكائنات الواعية*)؛
   - [الفاعلية التعليمية](../../core_05.055_band_participation.md#educational-agency)،
-  - [الفاعلية المجدية](../../core_05.055_band_participation.md#meaningful-agency)،
+  - [الفاعلية المجدية](../../definitions/agency_consent_expression.md#meaningful-agency)،
   - [الانغلاق المنظومي](../../core_05.040_band_continuity.md#systemic-lock-in)،
-  - [قابلية الاعتراض](../../core_05.035_band_accountability.md#contestability)،
-  - [الشفافية](core_05_band_oversight.md#transparency)،
-  - [قابلية التدقيق](core_05_band_oversight.md#auditability)،
-  - [الإكراه والتلاعب](../../core_05.055_band_participation.md#coercion-and-manipulation)،
-  - [المادية](core_05_band_oversight.md#materiality)، و
+  - [قابلية الاعتراض](../../definitions/accountability_and_redress.md#contestability)،
+  - [الشفافية](definitions/transparency_and_audit.md#transparency)،
+  - [قابلية التدقيق](definitions/transparency_and_audit.md#auditability)،
+  - [الإكراه والتلاعب](../../definitions/agency_consent_expression.md#coercion-and-manipulation)،
+  - [المادية](definitions/materiality_and_scrutiny.md#materiality)، و
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency) (الفصل الخامس).
 - ما يسبقه: المبادئ في الفصل الأول:
   - [§3.1 الإنصاف](core_01_a_values_principles.md#31-fairness) (ولا سيما [§3.1.1 الوصول والفرص](core_01_a_values_principles.md#311-access-and-opportunity))،
@@ -1032,7 +1032,7 @@ flowchart TB
 
 يجب أن يتحقق الاعتماد مما إذا كانت مسارات التعلم والمؤهلات التي يعتمد عليها الكائنات الواعية فعلاً تتيح لهم سبيلاً حقيقياً لاكتساب المهارات — لا مجرد شهادة تبدو جيدة على الورق — وما إذا ظلت لديهم سبل عملية لإعادة التدريب ومواصلة التعلم واجتياز مراحل الانتقال عندما تتغير المهارات المطلوبة تغيراً كبيراً.
 
-ويجب على المراجعين أيضاً اختبار إمكانية الاطلاع على قرارات النظام في الترتيب والتقييم والتوصية والتسكين وتدقيقها والطعن فيها، وفق ما تقتضيه **المادة IV-C** (*التعلم مدى الحياة والتكيفي وقابلية الاعتراض*). ويتوقف مستوى دقة الاختبار على حجم المصلحة المعرضة ([المادية](core_05_band_oversight.md#materiality)) ومقدار اعتماد الكائنات الواعية على النظام ([الاعتماد](../../core_05.040_band_continuity.md#dependency)).
+ويجب على المراجعين أيضاً اختبار إمكانية الاطلاع على قرارات النظام في الترتيب والتقييم والتوصية والتسكين وتدقيقها والطعن فيها، وفق ما تقتضيه **المادة IV-C** (*التعلم مدى الحياة والتكيفي وقابلية الاعتراض*). ويتوقف مستوى دقة الاختبار على حجم المصلحة المعرضة ([المادية](definitions/materiality_and_scrutiny.md#materiality)) ومقدار اعتماد الكائنات الواعية على النظام ([الاعتماد](../../core_05.040_band_continuity.md#dependency)).
 
 ويجب أن ينتبه المراجعون إلى ما يلي:
 
@@ -1076,8 +1076,8 @@ flowchart TB
   - [الاستخراج بين الأنظمة](../../core_05.040_band_continuity.md#cross-system-extraction)،
   - [الدعم المتناسب بين الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support)،
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency)،
-  - [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [التناسب](../../core_05.035_band_accountability.md#proportionality)،
+  - [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [التناسب](../../definitions/harm_and_proportionality.md#proportionality)،
   - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint)، و
   - [الاستدامة](../../core_05.040_band_continuity.md#sustainability) (الفصل الخامس).
 - ما يسبقه: المبادئ في الفصل الأول:
@@ -1151,8 +1151,8 @@ flowchart TB
     - إعادة الاستثمار في النظام البيئي؛ و
     - تعويض العبء البيئي أو إصلاحه.
   - **اختبار الكفاية:** يطلب [الدعم المتناسب بين الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support) كفاية جوهرية، لا تسميات أو تحويلات لمرة واحدة. ويُحكم عليه بموجب:
-    - [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness) و
-    - [التناسب](../../core_05.035_band_accountability.md#proportionality)،
+    - [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness) و
+    - [التناسب](../../definitions/harm_and_proportionality.md#proportionality)،
     ويتدرج بحسب:
     - [البصمة البيئية](../../core_05.040_band_continuity.md#ecological-footprint) و
     - [الاستدامة](../../core_05.040_band_continuity.md#sustainability).
@@ -1176,7 +1176,7 @@ flowchart TB
 - **ماذا يأخذ النظام؟** هل تبين خرائط الأنظمة المعتمدة الموثقة وسجلات تدفق الموارد القابلة للتدقيق، المطلوبة بموجب **المادة V-A** (*رسم خرائط الاعتماد وشفافية تدفق الموارد*)، الموارد أو السلع أو الخدمات أو العمل أو المعلومات أو الأموال التي يأخذها النظام من البنية التحتية أو الأسس المشتركة التي يعتمد عليها؟
 - **ماذا يعيد النظام؟** هل تضيف تدفقاته العائدة — من موارد أو سلع أو خدمات أو عمل أو معلومات أو أموال — ما يكفي فعلاً من الدعم بموجب [الدعم المتناسب بين الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support)؟
 
-يجب أن يحكم الاعتماد على الأمرين من حيث الإنصاف والتناسب بموجب [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness) و[التناسب](../../core_05.035_band_accountability.md#proportionality)، مع مراعاة ما يلي:
+يجب أن يحكم الاعتماد على الأمرين من حيث الإنصاف والتناسب بموجب [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality)، مع مراعاة ما يلي:
 
 - مدى حيوية البنية التحتية المشتركة (فئة نظامها بموجب [§2 تقييم فئة النظام](#2-system-class-evaluation)، إن كانت مسندة)؛
 - مدى أحادية الاعتماد؛
@@ -1246,12 +1246,12 @@ flowchart TB
 - ما يسبقه:
   - [الجزء ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتويات السجل*)؛
   - [§2](#2-system-class-evaluation) (*تقييم فئة النظام*)؛ وعائلة قياس المشاركة (*الإنصاف الجوهري واستعمال خصائص الحماية كمؤشرات بديلة والأثر المتباين كقياس دستوري*)؛ و**المادة VI-C** (*عدم التمييز*)؛
-  - [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics)،
-  - [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)،
+  - [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics)،
+  - [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)،
   - [اللغة والثقافة والتراث](../../core_05.040_band_continuity.md#language-culture-and-heritage)،
-  - [الضرورة](../../core_05.035_band_accountability.md#necessity)، و
-  - [التناسب](../../core_05.035_band_accountability.md#proportionality) (الفصل الخامس).
+  - [الضرورة](../../definitions/harm_and_proportionality.md#necessity)، و
+  - [التناسب](../../definitions/harm_and_proportionality.md#proportionality) (الفصل الخامس).
 - ما يسبقه: المبادئ في الفصل الأول:
   - [§3.1 الإنصاف](core_01_a_values_principles.md#31-fairness) (ولا سيما [§3.1.2 المنافع والأعباء](core_01_a_values_principles.md#312-benefits-and-burdens)) و
   - [§11.4 تركّز الموارد والاعتماد](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*التحكم في الوصول؛ والتصعيد في §5.4.2*).
@@ -1260,7 +1260,7 @@ flowchart TB
   - [الجزء ج §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*نزاهة السجل*)؛
   - [الجزء ج §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*بوابة المدخلات المتحققة*)؛
   - [الجزء ب §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*اختلال المواءمة بسبب أنماط التمييز والتحايل عبر المؤشرات البديلة*).
-- يُقرأ مع: واجب الفصل والعمليات في **المادة VI-C** (*عدم التمييز*) حيث يتحكم الاعتماد في الوصول إلى المنتدى أو الإدارة أو الإنفاذ؛ و[*عدم التمييز والخصائص المحمية والكرامة والتحكم بإشارات الحميمية وحالة **المادة VII-E** (*الخدمات الجنسية التجارية الرضائية للبالغين والاستغلال الجنسي*)*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- يُقرأ مع: واجب الفصل والعمليات في **المادة VI-C** (*عدم التمييز*) حيث يتحكم الاعتماد في الوصول إلى المنتدى أو الإدارة أو الإنفاذ؛ و[*عدم التمييز والخصائص المحمية والكرامة والتحكم بإشارات الحميمية وحالة **المادة VII-E** (*الخدمات الجنسية التجارية الرضائية للبالغين والاستغلال الجنسي*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - الأقسام الفرعية:
   - [§5.4.1](#541-evaluation-requirement) (*متطلب التقييم*)؛
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*التدرج والتصعيد بحسب فئة النظام*)؛
@@ -1275,7 +1275,7 @@ flowchart TB
 
 ينطبق هذا القسم عندما يصنف نظام ذو أثر جوهري الكائنات الواعية أو يرتبهم أو يسعر لهم أو يتحكم في دخولهم أو يستبعدهم أو يوزع الأعباء والمنافع بينهم على نحو جوهري — بما في ذلك من خلال قواعد الأهلية أو خصائص النموذج أو منطق الترتيب أو سياسة المنصة أو مسارات قرار مماثلة.
 
-يجب أن يقيّم اعتماد مواءمة النظام **عدم التمييز** بموجب **المادة VI-C** (*عدم التمييز*) و[الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness) و[استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) حيث ينطبق محفز المادية.
+يجب أن يقيّم اعتماد مواءمة النظام **عدم التمييز** بموجب **المادة VI-C** (*عدم التمييز*) و[الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness) و[استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) حيث ينطبق محفز المادية.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 متطلب التقييم
@@ -1284,16 +1284,16 @@ flowchart TB
 
 يجب أن تحدد عملية الاعتماد ما إذا كانت مسارات القرار التي يعتمد عليها النظام جوهرياً تفرض أعباء أو استبعادات أو أضراراً جوهرية على الكائنات الواعية بناءً على أي مما يلي:
 
-- [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics)؛
+- [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics)؛
 - المؤشرات البديلة عنها؛ أو
 - تقسيمات اعتباطية تُستخدم كبدائل وظيفية، بما في ذلك تخصصات اللغة والثقافة والتراث بموجب [اللغة والثقافة والتراث](../../core_05.040_band_continuity.md#language-culture-and-heritage).
 
 ويجب أن يقوم التقييم، بالتدرج بحسب [المصلحة الجوهرية](core_00_preamble.md#material-stake)، بما يلي:
 
-- اختبار أنماط الأعباء والمنافع بموجب [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness)؛ و
-- اختبار مخاطر المؤشرات البديلة أو الأثر المتباين بموجب [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
+- اختبار أنماط الأعباء والمنافع بموجب [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness)؛ و
+- اختبار مخاطر المؤشرات البديلة أو الأثر المتباين بموجب [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
-ولا تكون المعاملة المختلفة مقبولة إلا إذا بررتها [الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality) والإنصاف الجوهري الموثقة. ويجب أن يعكس التقييم الأثر الوظيفي، لا الحياد الاسمي أو النية المعلنة أو التسمية وحدها.
+ولا تكون المعاملة المختلفة مقبولة إلا إذا بررتها [الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality) والإنصاف الجوهري الموثقة. ويجب أن يعكس التقييم الأثر الوظيفي، لا الحياد الاسمي أو النية المعلنة أو التسمية وحدها.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 التدرج والتصعيد بحسب فئة النظام
@@ -1334,15 +1334,15 @@ flowchart TB
 - ما يسبقه:
   - [الجزء ج §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*محتويات السجل*)؛
   - [§2](#2-system-class-evaluation) (*تقييم فئة النظام*)؛ وعائلة قياس المشاركة (*إمكانية الوصول كقياس دستوري*)؛ و**المادة VI-D** (*إمكانية الوصول*)؛
-  - [إمكانية الوصول](../../core_05.055_band_participation.md#accessibility)،
-  - [المادية](core_05_band_oversight.md#materiality)،
+  - [إمكانية الوصول](../../definitions/community_and_fairness.md#accessibility)،
+  - [المادية](definitions/materiality_and_scrutiny.md#materiality)،
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency)،
-  - [الفاعلية المجدية](../../core_05.055_band_participation.md#meaningful-agency)،
-  - [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics)،
-  - [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)،
-  - [الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness)،
-  - [الضرورة](../../core_05.035_band_accountability.md#necessity)، و
-  - [التناسب](../../core_05.035_band_accountability.md#proportionality) (الفصل الخامس).
+  - [الفاعلية المجدية](../../definitions/agency_consent_expression.md#meaningful-agency)،
+  - [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics)،
+  - [استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)،
+  - [الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness)،
+  - [الضرورة](../../definitions/harm_and_proportionality.md#necessity)، و
+  - [التناسب](../../definitions/harm_and_proportionality.md#proportionality) (الفصل الخامس).
 - ما يسبقه: المبادئ في الفصل الأول:
   - [§3.1.5 القدرة الحالية والمساعدة الاستباقية](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*الاحتياجات المتغيرة في §5.5.2؛ وضمانات عدم الاستجابة في §5.5.3*)،
   - [§7.1 انضباط القيود](core_01_a_values_principles.md#71-limitation-discipline)،
@@ -1383,7 +1383,7 @@ flowchart TB
 
 وتظل إمكانية الوصول إلى التعليم من اختصاص **المادة IV-A** (*تكافؤ الوصول إلى التعليم*)، ولا يضيّق هذا النص نطاقها.
 
-وعند انطباق ذلك، يجب أن يقيّم الاعتماد **إمكانية الوصول** بموجب **المادة VI-D** (*إمكانية الوصول*) و[إمكانية الوصول](../../core_05.055_band_participation.md#accessibility). ولا يضع هذا القسم:
+وعند انطباق ذلك، يجب أن يقيّم الاعتماد **إمكانية الوصول** بموجب **المادة VI-D** (*إمكانية الوصول*) و[إمكانية الوصول](../../definitions/community_and_fairness.md#accessibility). ولا يضع هذا القسم:
 
 - قوائم للتيسيرات؛
 - معايير للواجهات؛
@@ -1395,7 +1395,7 @@ flowchart TB
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 متطلب التقييم
 
-يجب أن يتحقق الاعتماد مما إذا كان بإمكان الكائنات الواعية المشاركة فعلاً في المجالات التي يتحكم بها النظام، لا مجرد وجود خصائص شكلية أو واجهات افتراضية أو تيسيرات على الورق. ويجب اختبار الأثر الفعلي على المشاركة بموجب [إمكانية الوصول](../../core_05.055_band_participation.md#accessibility)، بالتدرج بحسب [المادية](core_05_band_oversight.md#materiality) و[الاعتماد](../../core_05.040_band_continuity.md#dependency).
+يجب أن يتحقق الاعتماد مما إذا كان بإمكان الكائنات الواعية المشاركة فعلاً في المجالات التي يتحكم بها النظام، لا مجرد وجود خصائص شكلية أو واجهات افتراضية أو تيسيرات على الورق. ويجب اختبار الأثر الفعلي على المشاركة بموجب [إمكانية الوصول](../../definitions/community_and_fairness.md#accessibility)، بالتدرج بحسب [المادية](definitions/materiality_and_scrutiny.md#materiality) و[الاعتماد](../../core_05.040_band_continuity.md#dependency).
 
 ويجب أن ينتبه المراجعون إلى ما يلي:
 
@@ -1404,12 +1404,12 @@ flowchart TB
 - الحجج القائلة إن النظام لا ينطوي إلا على مادية جزئية لتقليص التيسيرات المستحقة؛
 - الاستبعاد المخالف لمبدأ [عدم استبعاد الكائنات الواعية](../../core_05.055_band_participation.md#sentience-non-exclusion)؛ و
 - تصميم يستبعد الكائنات الواعية بصورة غير مباشرة عبر الجدولة أو اختيار المكان أو منح المؤهلات أو الوصول إلى القدرة الحاسوبية أو آليات مماثلة (الحرمان عبر مؤشر بديل).
-يجب أن يطبق الاعتماد أيضاً [الخصائص المحمية](../../core_05.055_band_participation.md#protected-characteristics) و[استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) على طريقة تصميم التيسيرات. ويجب توثيق أي حد على التيسير واستيفاء [الضرورة](../../core_05.035_band_accountability.md#necessity) و[التناسب](../../core_05.035_band_accountability.md#proportionality) و[الإنصاف الجوهري](../../core_05.055_band_participation.md#substantive-fairness).
+يجب أن يطبق الاعتماد أيضاً [الخصائص المحمية](../../definitions/community_and_fairness.md#protected-characteristics) و[استعمال الخصائص المحمية كمؤشرات بديلة والأثر المتباين](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) على طريقة تصميم التيسيرات. ويجب توثيق أي حد على التيسير واستيفاء [الضرورة](../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../definitions/harm_and_proportionality.md#proportionality) و[الإنصاف الجوهري](../../definitions/community_and_fairness.md#substantive-fairness).
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 الملامح الداخلة في النطاق
 
-يجب أن يختبر التقييم المشاركة الفعلية، لا الامتثال الورقي، لكل شكل من أشكال الكائنات الواعية وملامح القدرة الداخلة في النطاق بموجب [إمكانية الوصول](../../core_05.055_band_participation.md#accessibility):
+يجب أن يختبر التقييم المشاركة الفعلية، لا الامتثال الورقي، لكل شكل من أشكال الكائنات الواعية وملامح القدرة الداخلة في النطاق بموجب [إمكانية الوصول](../../definitions/community_and_fairness.md#accessibility):
 
 - **الملامح المحتسبة:** الملامح الحسية والمعرفية والحركية وملامح التواصل؛ والملامح المتعلقة بكيفية اتصال الكائن الواعي عبر دعامته (**واجهة الدعامة**) أو عبر الحوسبة (**واجهة الحوسبة**)؛ والملامح المماثلة.
 - **تغير الاحتياجات بمرور الزمن:** قد تكون الملامح **ثابتة** (تبقى كما هي) أو **عرضية** (تأتي وتذهب) أو **تطورية** (تتغير مع تطور الكائن الواعي). وتُغطى الأنواع الثلاثة بالطريقة نفسها، ويُحكم على كل منها بحسب ما يستطيع الكائن الواعي فعله الآن، لا بحسب ما كان يستطيع فعله سابقاً أو بحسب تسمية، بموجب [الفصل الأول §3.1.5 القدرة الحالية والمساعدة الاستباقية](core_01_a_values_principles.md#315-present-capability-and-proactive-help).
@@ -1456,11 +1456,11 @@ flowchart TB
   - [الجدارة بالثقة](../../core_05.040_band_continuity.md#trustworthiness)،
   - [الثقة](../../core_05.040_band_continuity.md#trust)،
   - [تدهور الثقة والاتكال المضلل](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)،
-  - [قابلية الاعتراض](../../core_05.035_band_accountability.md#contestability)،
-  - [الإنصاف والمعالجة](../../core_05.035_band_accountability.md#redress-and-remediation)،
-  - [مواءمة الحوافز](core_05_band_integrative.md#incentive-alignment)،
+  - [قابلية الاعتراض](../../definitions/accountability_and_redress.md#contestability)،
+  - [الإنصاف والمعالجة](../../definitions/accountability_and_redress.md#redress-and-remediation)،
+  - [مواءمة الحوافز](definitions/markets_incentives_innovation.md#incentive-alignment)،
   - [قابلية العكس](../../core_05.040_band_continuity.md#reversibility)،
-  - [المادية](core_05_band_oversight.md#materiality)،
+  - [المادية](definitions/materiality_and_scrutiny.md#materiality)،
   - [الاعتماد](../../core_05.040_band_continuity.md#dependency)، و
   - [المخاطر](../../core_05.040_band_continuity.md#risk) (الفصل الخامس).
 - ما يسبقه: المبادئ في الفصل الأول:
@@ -1517,7 +1517,7 @@ flowchart TB
 - كانت المكافآت المضمنة في النظام تحفز الخداع أو اختصار الضوابط (**المادة XIII-D** (*قيد مواءمة الحوافز*))؛ و
 - كان النظام يستطيع التعافي من الإخفاقات بأمانة، من دون إخفائها أو سحب حقوق أحد بهدوء، حيث يكون ذلك مهماً (**المادة XIII-F** (*الحد الأساسي للمرونة والتعافي الذاتي*)).
 
-ويتدرج الاختبار بحسب [المادية](core_05_band_oversight.md#materiality) و[الاعتماد](../../core_05.040_band_continuity.md#dependency) و[المخاطر](../../core_05.040_band_continuity.md#risk).
+ويتدرج الاختبار بحسب [المادية](definitions/materiality_and_scrutiny.md#materiality) و[الاعتماد](../../core_05.040_band_continuity.md#dependency) و[المخاطر](../../core_05.040_band_continuity.md#risk).
 
 ويجب أن يعكس التقييم الأثر الوظيفي عبر الزمن والنطاق والاعتماد، لا:
 

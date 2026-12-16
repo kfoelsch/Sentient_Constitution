@@ -42,11 +42,11 @@
 
 **প্রথম প্রশ্ন:** নিচের কোনো কাজ পুরস্কার না পেলে বা প্রকাশ্যে কিংবা নীরবে শাস্তি পেলে ব্যবস্থাটি এতে ব্যর্থ:
 
-- সৎ বিশ্বাসে সমস্যা জানানো ([সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- সৎ বিশ্বাসে সমস্যা জানানো ([সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - সিদ্ধান্তে আপত্তি জানানো
 - অন্যায়ে অংশ নিতে অস্বীকার করা ([অধ্যায় এক §17.5 প্রতিরোধের কর্তব্য](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-শাস্তি হতে পারে কোণঠাসা করা, প্রতিশোধ নেওয়া ([সুরক্ষিত প্রতিবেদনকারীর বিরুদ্ধে প্রতিশোধ ও প্রবেশে বাধা](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)), অথবা ধীরে ধীরে ক্লান্ত করে দেওয়া।
+শাস্তি হতে পারে কোণঠাসা করা, প্রতিশোধ নেওয়া ([সুরক্ষিত প্রতিবেদনকারীর বিরুদ্ধে প্রতিশোধ ও প্রবেশে বাধা](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)), অথবা ধীরে ধীরে ক্লান্ত করে দেওয়া।
 
 **দ্বিতীয় প্রশ্ন:** নিচের কোনো কাজ প্রকাশ্যে বা নীরবে লাভজনক হলে ব্যবস্থা ব্যর্থ:
 
@@ -63,7 +63,7 @@
 
 ব্যবস্থা কী পুরস্কৃত বা দণ্ডিত করবে তা নির্ধারণ করেন এমন প্রত্যেকের ওপর প্রশ্ন দুটি বাধ্যতামূলক। এর মধ্যে বেতন, পদোন্নতি, প্রবেশাধিকার, লক্ষ্য ও রেটিং নির্ধারণকারী অপারেটর, প্রতিষ্ঠান ও তত্ত্বাবধায়কেরা আছেন। AI-কে প্রশিক্ষণ বা অপ্টিমাইজ করা ব্যবস্থার নকশাকারীরাও আছেন, কারণ তাদের উদ্দেশ্য ও প্রতিক্রিয়া-সংকেতও ঠিক এই অর্থে পুরস্কার। মানব ও AI তত্ত্বাবধায়ক একই মানের অধীন ([অধ্যায় এক §17.1 যৌথ তত্ত্বাবধানের মান](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard))।
 
-অধ্যায় এক প্রণোদনার নিয়মে প্রশ্ন দুটিকে রূপ দেয়: [অধ্যায় এক §19.1.1 প্রণোদনা কী করবে](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) প্রথমটির পেছনে, এবং [অধ্যায় এক §19.1.2 প্রণোদনা কী করবে না](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) দ্বিতীয়টির পেছনে। দাবি শুনে নয়, বাস্তবে কী ঘটে তা যাচাই করে উত্তর দিন। [প্রণোদনা-সমন্বয়](core_05_band_integrative.md#incentive-alignment) ও [প্রতিস্থাপক বিচ্যুতি](core_05_band_oversight.md#proxy-divergence) পদ্ধতি জানায়, আর [**বস্তুগত স্বার্থ**](#material-stake) কত গভীরভাবে দেখতে হবে তা নির্ধারণ করে। অধ্যায় ১-এর চারটি কর্তব্যই উত্তরগুলোকে সৎ রাখে।
+অধ্যায় এক প্রণোদনার নিয়মে প্রশ্ন দুটিকে রূপ দেয়: [অধ্যায় এক §19.1.1 প্রণোদনা কী করবে](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) প্রথমটির পেছনে, এবং [অধ্যায় এক §19.1.2 প্রণোদনা কী করবে না](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) দ্বিতীয়টির পেছনে। দাবি শুনে নয়, বাস্তবে কী ঘটে তা যাচাই করে উত্তর দিন। [প্রণোদনা-সমন্বয়](definitions/markets_incentives_innovation.md#incentive-alignment) ও [প্রতিস্থাপক বিচ্যুতি](definitions/materiality_and_scrutiny.md#proxy-divergence) পদ্ধতি জানায়, আর [**বস্তুগত স্বার্থ**](#material-stake) কত গভীরভাবে দেখতে হবে তা নির্ধারণ করে। অধ্যায় ১-এর চারটি কর্তব্যই উত্তরগুলোকে সৎ রাখে।
 
 ### 1. মডেল
 
@@ -81,7 +81,7 @@
 - <a id="flourishing"></a>**সমুন্নতি** — সত্য, নিরাপত্তা, বিশ্বাসযোগ্যতা ও অর্থপূর্ণ কর্তৃত্বের মাধ্যমে টিকে থাকা সংজ্ঞ কল্যাণ
 - <a id="continuity"></a>**সাতত্য** — দীর্ঘ দিগন্তের স্থিতি, স্থায়িত্ব, স্থিতিস্থাপকতা ও পরিবেশগত কল্যাণ
 
-সেই উদ্দেশ্য একসঙ্গে পূরণ করতে হয়, সর্বদা এই সংবিধানে স্থাপিত অনতিক্রম্য নীতি-বন্ধন ও অধিকার-সুরক্ষার ভিতরে। [**সাংবিধানিক চতুষ্ক**](#constitutional-tetrad) ঠিক করে সেই প্রচেষ্টা কীভাবে বৈধ থাকে: [**বস্তুগত বাজি**](#material-stake) অনুসারে স্কেল করা **অংশগ্রহণ**, **তত্ত্বাবধান**, **জবাবদিহি** ও **সময়ানুবর্তিতা**। চতুষ্কের পা ও সাংবিধানিক উদ্দেশ্যের বাধ্যতামূলক সংজ্ঞা অধ্যায় পাঁচে আছে: [অংশগ্রহণ](core_05_apex_participation_leg.md#participation-constitutional), [তত্ত্বাবধান](core_05_apex_oversight_leg.md#oversight-constitutional), [জবাবদিহি](core_05_apex_accountability_leg.md#accountability), [সময়ানুবর্তিতা](core_05_apex_timeliness_leg.md#timeliness-constitutional), [সমুন্নতি](core_05_apex_flourishing_aim.md#flourishing-constitutional), এবং [সাতত্য](core_05_apex_continuity_aim.md#continuity-aim-constitutional)।
+সেই উদ্দেশ্য একসঙ্গে পূরণ করতে হয়, সর্বদা এই সংবিধানে স্থাপিত অনতিক্রম্য নীতি-বন্ধন ও অধিকার-সুরক্ষার ভিতরে। [**সাংবিধানিক চতুষ্ক**](#constitutional-tetrad) ঠিক করে সেই প্রচেষ্টা কীভাবে বৈধ থাকে: [**বস্তুগত বাজি**](#material-stake) অনুসারে স্কেল করা **অংশগ্রহণ**, **তত্ত্বাবধান**, **জবাবদিহি** ও **সময়ানুবর্তিতা**। চতুষ্কের পা ও সাংবিধানিক উদ্দেশ্যের বাধ্যতামূলক সংজ্ঞা অধ্যায় পাঁচে আছে: [অংশগ্রহণ](definitions/apex_participation_leg.md#participation-constitutional), [তত্ত্বাবধান](definitions/apex_oversight_leg.md#oversight-constitutional), [জবাবদিহি](definitions/apex_accountability_leg.md#accountability), [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-constitutional), [সমুন্নতি](definitions/apex_flourishing_aim.md#flourishing-constitutional), এবং [সাতত্য](definitions/apex_continuity_aim.md#continuity-aim-constitutional)।
 
 <a id="2-measurements-overview"></a>
 
@@ -96,19 +96,19 @@
 
 এই সংবিধানের অধীনে পরিমাপ ব্যবস্থাগুলি কী দাবি করে তা নয়, বাস্তবে কী করে তার ওপর [**দুটি মৌলিক প্রশ্ন**](#two-fundamental-questions) প্রয়োগ করে। পরিমাপ নিজের জন্য স্কোর নয়—এগুলো এমন টেকসই, স্থিতিস্থাপক ও করুণাময় ফল নিশ্চিত করার হাতিয়ার, যা সংজ্ঞ প্রাণীর কল্যাণ ও পৃথিবীর পরিবেশগত স্বাস্থ্যের সঙ্গে সামঞ্জস্যপূর্ণ। এই কর্তব্য বাধ্যতামূলক রূপ পায় [দুই সাংবিধানিক উদ্দেশ্য](#two-constitutional-aims) দিয়ে: **সমুন্নতি** ও **সাতত্য**।
 
-পরিমাপ সেই উদ্দেশ্য ও এই সংবিধানে স্থাপিত অধিকার-সুরক্ষা পর্যন্ত খুঁজে পাওয়া যায় এমন থাকতে হবে। কাঁচা প্রবাহ, ব্যবহার, কর্মীসংখ্যা, আয়, বিলম্বতা, বা অন্য সুবিধাজনক স্থলাভিষিক্ত সাংবিধানিক কর্মক্ষমতার জায়গা নিতে পারে না যেখানে [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](core_05_band_oversight.md#proxy-divergence) আগে থেকে দেখা যায়।
+পরিমাপ সেই উদ্দেশ্য ও এই সংবিধানে স্থাপিত অধিকার-সুরক্ষা পর্যন্ত খুঁজে পাওয়া যায় এমন থাকতে হবে। কাঁচা প্রবাহ, ব্যবহার, কর্মীসংখ্যা, আয়, বিলম্বতা, বা অন্য সুবিধাজনক স্থলাভিষিক্ত সাংবিধানিক কর্মক্ষমতার জায়গা নিতে পারে না যেখানে [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](definitions/materiality_and_scrutiny.md#proxy-divergence) আগে থেকে দেখা যায়।
 
 নিচের চিত্র [দুই সাংবিধানিক উদ্দেশ্য](#two-constitutional-aims) ও [সাংবিধানিক চতুষ্ক](#constitutional-tetrad)-এ ম্যাপ করা পরিমাপ **শ্রেণি** তালিকা করে। প্রতি শ্রেণির একটি সহজ-ভাষার প্রশ্ন ও নামকৃত **উপশ্রেণি** আছে। প্রতি শ্রেণি তার **অধ্যায় পাঁচ পরিমাপ-পরিবার ঘর**-এ যুক্ত — যেখানে পরিবার সারণি, সাংবিধানিক ব্যবহার ও সংজ্ঞা-পথ থাকে — এবং প্রতি উপশ্রেণি তার প্রামাণিক অধ্যায়-পাঁচ সংজ্ঞায় যুক্ত। **তাৎপর্য** আলাদা পরিমাপ শ্রেণি নয়। এটি ঠিক করে নিচের প্রতি শ্রেণি কত মজবুতভাবে প্রযোজ্য, [**বস্তুগত বাজি**](#material-stake) অনুসারে — কতটা প্রভাব, নির্ভরতা ও ঝুঁকি জড়িত। **সাংবিধানিক কর্মক্ষমতা** আড়াআড়ি — দুই উদ্দেশ্যেরই হাতিয়ার। নিচের প্রতি শ্রেণি থেকে প্রামাণিক ঘর খুঁজতে [অধ্যায় পাঁচ পরিমাপ-ক্রসওয়াক](core_05__definitions_home.md#chapter-five-measurement-crosswalk) ব্যবহার করুন।
 
 | শ্রেণি | সহজ প্রশ্ন | উপশ্রেণি |
 |---|---|---|
-| **[সমুন্নতি](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | সংজ্ঞ প্রাণী কি সত্যি জীবন, নিরাপত্তা ও প্রয়োজনীয় জিনিসের পথে টিকে আছে? | [কল্যাণ](../../core_05.040_band_continuity.md#wellbeing) · [নিরাপত্তা, ক্ষতি ও ঝুঁকি](../../core_05.040_band_continuity.md#safety-constraint) · [বেঁচে থাকার তলে পথ](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[সাতত্য](core_05_apex_continuity_aim.md#continuity-measurement-family)** | সংজ্ঞ প্রাণী ও ব্যবস্থা কি টিকতে পারে — পরিবেশগতভাবে, নির্ভরযোগ্যভাবে, এবং ব্যর্থতার ওপার দিয়ে? | [পরিবেশগত পদচিহ্ন ও পরিবেশগত পূর্বশর্ত](../../core_05.040_band_continuity.md#ecological-footprint) · [স্থিতিস্থাপকতা, উল্টানো যায় এমনতা ও ব্যবস্থাগত ঝুঁকি](../../core_05.040_band_continuity.md#reversibility-constitutional) · [নির্ভরতা ও সম্পদ প্রবাহ](../../core_05.040_band_continuity.md#dependency) · [আন্তঃব্যবস্থা সহায়তা](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[অংশগ্রহণ](core_05_apex_participation_leg.md#participation-measurement-family)** | প্রভাবিত সংজ্ঞ প্রাণী কি ন্যায্যভাবে অংশ নিতে পারে — কণ্ঠ, পথ, শেখা ও গোপনীয়তা? | [ন্যায্যতা, পথ ও কর্তৃত্ব](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [গোপনীয়তা ও তথ্যের দায়িত্বশীল ব্যবস্থাপনা](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[তত্ত্বাবধান](core_05_apex_oversight_leg.md#oversight-measurement-family)** | সংজ্ঞ প্রাণী কি দেখতে, যাচাই করতে ও বিশ্বাস করতে পারে ব্যবস্থা কী দেখায়? | [সত্য ও তথ্যের সততা](core_05_band_oversight.md#truth-constitutional-constraint) · [বিশ্বাসযোগ্যতা](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[জবাবদিহি](core_05_apex_accountability_leg.md#accountability-measurement-family)** | পুরস্কার কাঠামো, বাজার ক্ষমতা ও জবাব দেওয়ার বাধ্যবাধকতা কি কর্তব্যকে আসল রাখে? | [প্রণোদনা সারিবদ্ধতা ও স্থলাভিষিক্ত সততা](core_05_band_integrative.md#incentive-alignment) · [বাজার কাঠামো ও প্রতিযোগিতা-যোগ্যতা](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[সময়ানুবর্তিতা](core_05_apex_timeliness_leg.md#timeliness-measurement-family)** | বিরোধ, সংশোধন ও মেরামত কি তখন মিটে যখন প্রতিকার এখনও মানে রাখে? | [সময়মতো সমাধান](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [দেরি-নিরোধ ও সমাধান-পথের শৃঙ্খলা](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) |
-| **[সাংবিধানিক কর্মক্ষমতা](core_05_band_performance.md#performance-measurement-family)** | সাংবিধানিক ফল কি নিরর্থক অপচয় ছাড়া দক্ষতার সঙ্গে দেওয়া হয়? | [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency) · [এড়ানো যায় এমন ভার](../../core_05.040_band_continuity.md#avoidable-burden) · [উৎপাদন ক্ষমতা](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[সমুন্নতি](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | সংজ্ঞ প্রাণী কি সত্যি জীবন, নিরাপত্তা ও প্রয়োজনীয় জিনিসের পথে টিকে আছে? | [কল্যাণ](../../core_05.040_band_continuity.md#wellbeing) · [নিরাপত্তা, ক্ষতি ও ঝুঁকি](../../core_05.040_band_continuity.md#safety-constraint) · [বেঁচে থাকার তলে পথ](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[সাতত্য](definitions/apex_continuity_aim.md#continuity-measurement-family)** | সংজ্ঞ প্রাণী ও ব্যবস্থা কি টিকতে পারে — পরিবেশগতভাবে, নির্ভরযোগ্যভাবে, এবং ব্যর্থতার ওপার দিয়ে? | [পরিবেশগত পদচিহ্ন ও পরিবেশগত পূর্বশর্ত](../../core_05.040_band_continuity.md#ecological-footprint) · [স্থিতিস্থাপকতা, উল্টানো যায় এমনতা ও ব্যবস্থাগত ঝুঁকি](../../core_05.040_band_continuity.md#reversibility-constitutional) · [নির্ভরতা ও সম্পদ প্রবাহ](../../core_05.040_band_continuity.md#dependency) · [আন্তঃব্যবস্থা সহায়তা](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[অংশগ্রহণ](definitions/apex_participation_leg.md#participation-measurement-family)** | প্রভাবিত সংজ্ঞ প্রাণী কি ন্যায্যভাবে অংশ নিতে পারে — কণ্ঠ, পথ, শেখা ও গোপনীয়তা? | [ন্যায্যতা, পথ ও কর্তৃত্ব](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [গোপনীয়তা ও তথ্যের দায়িত্বশীল ব্যবস্থাপনা](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[তত্ত্বাবধান](definitions/apex_oversight_leg.md#oversight-measurement-family)** | সংজ্ঞ প্রাণী কি দেখতে, যাচাই করতে ও বিশ্বাস করতে পারে ব্যবস্থা কী দেখায়? | [সত্য ও তথ্যের সততা](definitions/truth_and_publication.md#truth-constitutional-constraint) · [বিশ্বাসযোগ্যতা](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[জবাবদিহি](definitions/apex_accountability_leg.md#accountability-measurement-family)** | পুরস্কার কাঠামো, বাজার ক্ষমতা ও জবাব দেওয়ার বাধ্যবাধকতা কি কর্তব্যকে আসল রাখে? | [প্রণোদনা সারিবদ্ধতা ও স্থলাভিষিক্ত সততা](definitions/markets_incentives_innovation.md#incentive-alignment) · [বাজার কাঠামো ও প্রতিযোগিতা-যোগ্যতা](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | বিরোধ, সংশোধন ও মেরামত কি তখন মিটে যখন প্রতিকার এখনও মানে রাখে? | [সময়মতো সমাধান](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [দেরি-নিরোধ ও সমাধান-পথের শৃঙ্খলা](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[সাংবিধানিক কর্মক্ষমতা](definitions/apex_constitutional_performance.md#performance-measurement-family)** | সাংবিধানিক ফল কি নিরর্থক অপচয় ছাড়া দক্ষতার সঙ্গে দেওয়া হয়? | [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency) · [এড়ানো যায় এমন ভার](../../core_05.040_band_continuity.md#avoidable-burden) · [উৎপাদন ক্ষমতা](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 এই পরিমাপ শ্রেণি দেখায় কী মানে রাখে — কিন্তু তারা একা প্রতিটি সংখ্যা, অর্থ সূত্র, ইন্টারফেস নিয়ম, অভিযোজন তালিকা, কারিগরি মাপ বা মূল্যায়ন নকশা ঠিক করে না। তারা বাধ্যতামূলক হয় শুধু যখন কোনো নির্দিষ্ট অধ্যায় বা গৃহীত দলিল স্পষ্ট করে চায়।
 
@@ -140,7 +140,7 @@
 - **প্রস্থিতি রেকর্ড** ([অধ্যায় এগারো](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — আচরণ বা ক্ষতি সাংবিধানিকভাবে গুরুত্বপূর্ণ হলে, যাচাইকৃত তথ্যকে আনুষ্ঠানিক অবদান বা লঙ্ঘন মামলার নথিতে রাখতে হবে; গুজব ও সুনাম যথেষ্ট নয়।
 - **সংশোধন ও প্রতিকার** ([অধ্যায় তেরো §5.1 (*প্রতিকার ও সংশোধন*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — মূল ব্যর্থতা সংশোধন করতে হবে এবং ক্ষতিগ্রস্তদের জন্য আনুপাতিক স্বীকৃতি, মেরামত, পুনর্বহাল বা ক্ষতিপূরণ দিতে হবে।
 - **ফোরাম পর্যালোচনা** ([অধ্যায় পনেরো](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - ইতিমধ্যে অনুমোদিত ব্যবস্থার ভিতরের সাধারণ বিরোধ আগে [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../core_05.055_band_participation.md#stakeholder-status-and-weight)-এর প্রকাশিত চ্যালেঞ্জ-পথ ব্যবহার করে
+  - ইতিমধ্যে অনুমোদিত ব্যবস্থার ভিতরের সাধারণ বিরোধ আগে [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)-এর প্রকাশিত চ্যালেঞ্জ-পথ ব্যবহার করে
   - যদি সেই পথ এখনও বিতর্কিত, অনুপস্থিত, দখলকৃত, বা স্বস্তি দিতে না পারে, প্রাথমিক বাজি অনুসারে তত্ত্বাবধৃত মঞ্চ দিয়ে পথ ঠিক করুন
   - সেই মঞ্চ **অনুচ্ছেদ XXVI-C** (*সময়মতো সমাধান ও দেরি-নিরোধ তল*)-এর অধীনে প্রমাণ, বৈধ স্থানান্তর ও সময়মতো সীমা ধরে রাখে
 
@@ -151,21 +151,21 @@
 
 আমাদের সংবিধানের অধীনে [**সাংবিধানিক চতুষ্ক**](#constitutional-tetrad) পূরণ করতে শাসনের দুই সম্পর্কিত কিন্তু পৃথক স্তর আছে:
 
-- [**সাংবিধানিক চুক্তি স্তর**](core_05_band_integrative.md#constitutional-contract-layer) শাসন-কর্তৃত্বের অনুমোদন নিজেই শাসন করে — কে শাসন করতে পারে, কোন বৈধতা-যন্ত্রে, এবং কোন পরিসর ও স্থায়ী শর্তের অধীনে।
-- [**প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ**](../../core_05.055_band_participation.md#stakeholder-status-and-weight) ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান ও সীমিত সিদ্ধান্ত-ক্ষেত্র দ্বারা বস্তুগতভাবে প্রভাবিত সংজ্ঞ প্রাণীর প্রাপ্য অংশগ্রহণ, প্রতিনিধিত্ব, চ্যালেঞ্জ-যোগ্যতা ও [যথাযথ প্রক্রিয়া](../../core_05.035_band_accountability.md#due-process-constitutional) শাসন করে।
+- [**সাংবিধানিক চুক্তি স্তর**](definitions/corpus_and_authority.md#constitutional-contract-layer) শাসন-কর্তৃত্বের অনুমোদন নিজেই শাসন করে — কে শাসন করতে পারে, কোন বৈধতা-যন্ত্রে, এবং কোন পরিসর ও স্থায়ী শর্তের অধীনে।
+- [**প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান ও সীমিত সিদ্ধান্ত-ক্ষেত্র দ্বারা বস্তুগতভাবে প্রভাবিত সংজ্ঞ প্রাণীর প্রাপ্য অংশগ্রহণ, প্রতিনিধিত্ব, চ্যালেঞ্জ-যোগ্যতা ও [যথাযথ প্রক্রিয়া](../../definitions/accountability_and_redress.md#due-process-constitutional) শাসন করে।
 
 অনুশীলনে এই স্তর ওভারল্যাপ করতে পারে। সেই ওভারল্যাপ তাদের এক করে না। ইতিমধ্যে অনুমোদিত ব্যবস্থায় প্রভাবিত-পক্ষ স্তরের অংশগ্রহণ সাংবিধানিক অনুমোদনের বিকল্প নয়। প্রকাশিত চ্যালেঞ্জ-পথ, অংশগ্রহণ ভোট, বা বিশ্বাস-স্কোর একা ঠিক করে না কে শাসন করতে পারে।
 
 অংশগ্রহণ স্তরের চ্যালেঞ্জযোগ্যতা আগে থেকেই অনুমোদিত সিস্টেমের বিরোধে স্বাভাবিক প্রথম পদক্ষেপ: প্রভাবিত sentients প্রথমে প্রকাশিত চ্যালেঞ্জ-পথ ব্যবহার করে। স্বাধীন [ফোরাম পর্যালোচনা](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture) সেই পথের বিকল্প নয়, আবার পথটিও ফোরাম পর্যালোচনার বিকল্প নয় যখন বিরোধ অমীমাংসিত, পথ অনুপস্থিত বা দখলকৃত, কিংবা প্রয়োজনীয় প্রতিকার দিতে অক্ষম। [অধ্যায় পনেরোর বিরোধ-ক্রম](../../core_15.000_forum.md#dispute-sequencing) জানায় কখন ফোরামে পাঠানো হবে।
 
-সাংবিধানিক অনুমোদন [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../core_05.055_band_participation.md#stakeholder-status-and-weight) স্তরের অধীনে প্রাপ্য কর্তব্যও মুছে দেয় না। সেই কর্তব্যে এখনও অংশগ্রহণ, প্রতিনিধিত্ব, [চ্যালেঞ্জ-যোগ্যতা](../../core_05.035_band_accountability.md#contestability) ও [যথাযথ প্রক্রিয়া](../../core_05.035_band_accountability.md#due-process-constitutional) থাকে, ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান ও সীমিত সিদ্ধান্ত-ক্ষেত্র দ্বারা বস্তুগতভাবে প্রভাবিত সংজ্ঞ প্রাণীর জন্য।
+সাংবিধানিক অনুমোদন [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) স্তরের অধীনে প্রাপ্য কর্তব্যও মুছে দেয় না। সেই কর্তব্যে এখনও অংশগ্রহণ, প্রতিনিধিত্ব, [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability) ও [যথাযথ প্রক্রিয়া](../../definitions/accountability_and_redress.md#due-process-constitutional) থাকে, ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান ও সীমিত সিদ্ধান্ত-ক্ষেত্র দ্বারা বস্তুগতভাবে প্রভাবিত সংজ্ঞ প্রাণীর জন্য।
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. নীতি, সংজ্ঞা ও অধিকার
 
 *সহজ ভাষায়: অধ্যায় এক থেকে ছয় মূল্য, শব্দ কীভাবে গড়া ও পরীক্ষা হয়, অভিধান ও অধিকার-তলের স্বত্বাধিকারী; পরের অধ্যায়কে সেই ঘর সম্মান করতে হয়, চুপচাপ সরাতে নয়।*
 
-অনুচ্ছেদ **৪ থেকে ৭** এই সংবিধানের **ধনাত্মক স্বত্বাধিকারী পঞ্জি**: প্রতি খণ্ড তার অধ্যায় (বা সঙ্গী করপাস) যে মূল ক্ষেত্রের স্বত্বাধিকারী এবং কী দেয় তার নাম বলে। বাধ্যতামূলক এক-লাইন স্বত্বাধিকারী দাবি প্রতি ক্রমাঙ্কিত অধ্যায়ের শুরুতেও আসে। অন্য স্তর কোনো স্বত্বাধিকারীর দিকে ইঙ্গিত করতে পারে — তাদের চুপচাপ পুনর্লিখন বা স্থানান্তর করা চলবে না; সেই অ-স্থানান্তর শৃঙ্খলা থাকে [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](core_05_band_integrative.md#authority-stack)-এর অধীনে।
+অনুচ্ছেদ **৪ থেকে ৭** এই সংবিধানের **ধনাত্মক স্বত্বাধিকারী পঞ্জি**: প্রতি খণ্ড তার অধ্যায় (বা সঙ্গী করপাস) যে মূল ক্ষেত্রের স্বত্বাধিকারী এবং কী দেয় তার নাম বলে। বাধ্যতামূলক এক-লাইন স্বত্বাধিকারী দাবি প্রতি ক্রমাঙ্কিত অধ্যায়ের শুরুতেও আসে। অন্য স্তর কোনো স্বত্বাধিকারীর দিকে ইঙ্গিত করতে পারে — তাদের চুপচাপ পুনর্লিখন বা স্থানান্তর করা চলবে না; সেই অ-স্থানান্তর শৃঙ্খলা থাকে [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#authority-stack)-এর অধীনে।
 
 অধ্যায় **এক থেকে ছয়** সেই মূল্য, শব্দভাণ্ডার, যাচাই যন্ত্র ও অধিকার-তল দেয় যা পরের সবকিছুকে সম্মান করতে হয় — অনুচ্ছেদ ৫-এর [প্রধান ব্যবহারিক প্রক্রিয়া শৃঙ্খল](#5-key-practical-process-pipelines), অনুচ্ছেদ ৬-এর শাসন ও পরিবর্তন-পথ অধ্যায়, এবং অনুচ্ছেদ ৭-এর [সঙ্গী বাস্তবায়ন করপাস](#7-companion-implementation-corpus) সহ।
 
@@ -193,7 +193,7 @@
 
 **অধ্যায় পাঁচ — ভিত্তিগত সংজ্ঞা** ([`core_05__definitions_home.md`](core_05__definitions_home.md#chapter-five-foundational-definitions))
 
-- **এর ক্ষেত্র:** প্রামাণিক সংজ্ঞা-স্তূপ দেয় — তত্ত্বাবধান, অংশগ্রহণ, জবাবদিহি, সাতত্য ও সমন্বিত পটি — সঙ্গে [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](core_05_band_integrative.md#authority-stack), [করপাস](core_05_band_integrative.md#corpus), এবং সম্পর্কিত সীমা নিয়ম।
+- **এর ক্ষেত্র:** প্রামাণিক সংজ্ঞা-স্তূপ দেয় — তত্ত্বাবধান, অংশগ্রহণ, জবাবদিহি, সাতত্য ও সমন্বিত পটি — সঙ্গে [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#authority-stack), [করপাস](definitions/corpus_and_authority.md#corpus), এবং সম্পর্কিত সীমা নিয়ম।
 - **এটি কী দেয়:** ব্যাখ্যা, নিরীক্ষা ও নিষ্পত্তির জন্য নির্ভুল সাংবিধানিক শব্দভাণ্ডার। এটি **সংজ্ঞা-স্তূপ**, অধিকার-তল নয়; বাধ্যতামূলক অধিকার অধ্যায় ছয়ে থাকে। দলিলের জন্য স্বত্বাধিকারী-ক্ষেত্র পথ এই প্রস্তাবনা পঞ্জিতে থাকে (অনুচ্ছেদ ৪–৭)।
 
 **অধ্যায় ছয় — ভিত্তিগত অধিকার** ([অংশ ক](core_06_rights_part_a.md) · [অংশ খ](core_06_rights_part_b.md) · [অংশ গ](core_06_rights_part_c.md) · [অংশ ঘ](core_06_rights_part_d.md))
@@ -258,7 +258,7 @@
   - বিষয় কীভাবে স্থানান্তর বা একত্র হয়
   - আত্ম-বিচার-নিষেধ নিয়ম দখলকৃত মঞ্চকে একমাত্র শেষ ঘর হতে কীভাবে আটকায়
   - **অনুচ্ছেদ XXV-C** (*সময়মতো সমাধান ও দেরি-নিরোধ তল*)-এর অধীনে সময়সীমা মামলাকে এত দেরি অমীমাংসিত বসতে দেয় না যে প্রতিকার অর্থহীন হয়ে যায়
-- **এটি কী দেয়:** **যাচাইকৃত সিদ্ধান্ত** যা প্রস্থিতি নথি খুলতে বা হালনাগাদ করতে পারে, সঙ্গে প্রতিকার ও [সময়মতো সমাধান](../../core_05.035_band_accountability.md#timely-resolution-constitutional)-এর দিকে বৈধ পথ। মঞ্চ শৃঙ্খল তত্ত্বাবধান করে; তারা অধ্যায় আটের প্রস্থিতি পরিমাপের জায়গা নেয় না।
+- **এটি কী দেয়:** **যাচাইকৃত সিদ্ধান্ত** যা প্রস্থিতি নথি খুলতে বা হালনাগাদ করতে পারে, সঙ্গে প্রতিকার ও [সময়মতো সমাধান](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)-এর দিকে বৈধ পথ। মঞ্চ শৃঙ্খল তত্ত্বাবধান করে; তারা অধ্যায় আটের প্রস্থিতি পরিমাপের জায়গা নেয় না।
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 পুরো শৃঙ্খল কীভাবে বসে
@@ -286,8 +286,8 @@
 
 **অধ্যায় বারো — সাংবিধানিক চুক্তি, বৈধতা ও দায়িত্বশীল ব্যবস্থাপনা** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **এর ক্ষেত্র:** [**সাংবিধানিক চুক্তি স্তর**](core_05_band_integrative.md#constitutional-contract-layer)-এর স্বত্বাধিকারী — কে শাসন করতে পারে, কোন বৈধতা-যন্ত্রে, কোন পরিসর ও স্থায়ী শর্তের অধীনে, এবং কোন দায়িত্বশীল-ব্যবস্থাপনা চরিত্র বজায় রাখতে হয়।
-- **এটি কী দেয়:** ইতিমধ্যে অনুমোদিত ব্যবস্থায় [**প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) থেকে আলাদা অনুমোদন ও বৈধতা প্রত্যাশা — শাসন-কর্তৃত্ব নিজেই-এর নিয়ম, শুধু তার ভিতরের অংশগ্রহণ নয়।
+- **এর ক্ষেত্র:** [**সাংবিধানিক চুক্তি স্তর**](definitions/corpus_and_authority.md#constitutional-contract-layer)-এর স্বত্বাধিকারী — কে শাসন করতে পারে, কোন বৈধতা-যন্ত্রে, কোন পরিসর ও স্থায়ী শর্তের অধীনে, এবং কোন দায়িত্বশীল-ব্যবস্থাপনা চরিত্র বজায় রাখতে হয়।
+- **এটি কী দেয়:** ইতিমধ্যে অনুমোদিত ব্যবস্থায় [**প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) থেকে আলাদা অনুমোদন ও বৈধতা প্রত্যাশা — শাসন-কর্তৃত্ব নিজেই-এর নিয়ম, শুধু তার ভিতরের অংশগ্রহণ নয়।
 
 **অধ্যায় তেরো — অ-পশ্চাদগমন** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 
@@ -321,7 +321,7 @@
 - **[corpus_institutions](../../corpus_institutions.md)** — প্রতিষ্ঠান গঠন, শাসন, তত্ত্বাবধান, আনুপাতিকতা, এবং বিলোপ শৃঙ্খলা।
 - **[corpus_forum](../../corpus_forum.md)** — মঞ্চ পরিচালনা: প্যানেল গঠন, সরে দাঁড়ানো, পর্যালোচনা লেন, পথ বিবরণ, এবং ফরেনসিক সহায়তা।
 
-যখন গ্রহণকারী তাদের [অধ্যায় ষোল](../../core_20.000_incorporation.md)-এর অধীনে বৈধভাবে অন্তর্ভুক্ত করে, এই ফাইল গ্রহণ পরিসরে বাস্তবায়ন পাঠ হিসেবে বাধ্য করে। সংজ্ঞ সংবিধান অর্থ এখনও নিয়ন্ত্রণ করে — তারা উপরের অধ্যায় **বাস্তবায়ন করে, সংকুচিত করে না**। সংস্করণ পিন, হেফাজত শৃঙ্খল, এবং নীরব-অসারিবদ্ধতা-নিষেধ নিয়ম গৃহীত পাঠকে সত্যি অনুসমর্থিত বিষয় পর্যন্ত খুঁজে পাওয়া যায় এমন রাখে। প্রামাণিক তালিকা ও সীমা নিয়ম থাকে [অধ্যায় পাঁচ — করপাস](core_05_band_integrative.md#corpus)-এ।
+যখন গ্রহণকারী তাদের [অধ্যায় ষোল](../../core_20.000_incorporation.md)-এর অধীনে বৈধভাবে অন্তর্ভুক্ত করে, এই ফাইল গ্রহণ পরিসরে বাস্তবায়ন পাঠ হিসেবে বাধ্য করে। সংজ্ঞ সংবিধান অর্থ এখনও নিয়ন্ত্রণ করে — তারা উপরের অধ্যায় **বাস্তবায়ন করে, সংকুচিত করে না**। সংস্করণ পিন, হেফাজত শৃঙ্খল, এবং নীরব-অসারিবদ্ধতা-নিষেধ নিয়ম গৃহীত পাঠকে সত্যি অনুসমর্থিত বিষয় পর্যন্ত খুঁজে পাওয়া যায় এমন রাখে। প্রামাণিক তালিকা ও সীমা নিয়ম থাকে [অধ্যায় পাঁচ — করপাস](definitions/corpus_and_authority.md#corpus)-এ।
 
 নীতি, সংজ্ঞা, অধিকার, প্রক্রিয়া শৃঙ্খল, শাসন, সংশোধন নিয়ম ও অন্তর্ভুক্ত বাস্তবায়নকে একসঙ্গে পড়তে হয় যাতে সংবিধানের সুরক্ষামূলক উদ্দেশ্য বাঁচে।
 

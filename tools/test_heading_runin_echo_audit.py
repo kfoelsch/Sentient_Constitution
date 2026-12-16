@@ -71,7 +71,7 @@ class HeadingRuninEchoTests(unittest.TestCase):
     def test_accepts_heading_term_as_sentence_subject(self) -> None:
         text = (
             "### 14. Market Structure\n\n"
-            "**[Subcore 3-K — Market Structure](subcore_03.070_band_accountability_2.md#market-structure)** "
+            "**[Subcore 3-K — Market Structure](definitions/markets_incentives_innovation.md#market-structure)** "
             "governs whether sentients can take part in productive systems.\n"
         )
         self.assertEqual(self._labels(text), [])

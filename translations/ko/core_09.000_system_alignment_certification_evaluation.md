@@ -23,10 +23,10 @@
 >
 > 다른 파일의 일반적인 **제9장** 링크는 절 번호에 따라 해당 부분으로 연결됩니다.
 >
-> - **헌법상 담당 주체(B부 및 C부와 공동):** 포럼 감독을 받는 **시스템 정렬 인증 및 관련 시스템 인증 기록** — 평가 영역(A부); 포럼 절차, 감독 순서 및 가동 승인 관문이 있는 인증 결과(B부); 시스템 인증 기록 의무, 이의제기 경로, 재인증과 재개, 그리고 제11장으로 이어지는 검증 입력 연결부(모두 C부). 테트라드의 **감독** 축에서 SAC는 여러 감사 절차 가운데 특히 규모가 크고 위험도가 높은 절차 하나이며, 감사의 기본 토대는 **제XVI조** (*감사, 투명성 및 독립 검증*)와 제5장의 [감사가능성](core_05_band_oversight.md#auditability)에 있다.
+> - **헌법상 담당 주체(B부 및 C부와 공동):** 포럼 감독을 받는 **시스템 정렬 인증 및 관련 시스템 인증 기록** — 평가 영역(A부); 포럼 절차, 감독 순서 및 가동 승인 관문이 있는 인증 결과(B부); 시스템 인증 기록 의무, 이의제기 경로, 재인증과 재개, 그리고 제11장으로 이어지는 검증 입력 연결부(모두 C부). 테트라드의 **감독** 축에서 SAC는 여러 감사 절차 가운데 특히 규모가 크고 위험도가 높은 절차 하나이며, 감사의 기본 토대는 **제XVI조** (*감사, 투명성 및 독립 검증*)와 제5장의 [감사가능성](definitions/transparency_and_audit.md#auditability)에 있다.
 > - **검증 기반 담당:** [제4장 — 입증 책임, 추적성 및 검증](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)(제2장부터 제4장까지에 포함)이 입증 책임 배분, 준수 증거, 정의의 추적 가능성, 관측 가능성 및 보안 제약을 고려한 검증을 담당합니다. 제9장은 그 원칙을 시스템 인증 기록에 **적용**하며, 제4장 §§**1–5**를 다시 서술하지 **않습니다**.
 > - **감사 담당처(여기에 이전되지 않음):** **제XVI조**(*감사, 투명성 및 독립 검증*), **Def.O1**(*투명성, 감사가능성 및 검증*), **CJS-5.110 §3 및 CJS-5.115 §3**(*감사 절차 담당처*)–**CJS-5.110 §5**가 감사 하한과 운영 조건을 담당합니다. 제9장은 그 하한을 충족해야 하는 특히 규모가 큰 SAC 감사 절차 하나를 운영하지만, 모든 감사를 담당하지는 않습니다.
-> - **이행 담당:** 시스템 등급별 처리, CS-6.345(*시스템 생애 주기*), 지정된 이행 파일의 포럼 절차 세부 사항은 제9장과 일치해야 하며, 코퍼스에 이미 [가장 완전한 보호 효과](../../core_05.045_band_integrative.md#fullest-protective-effect) 규칙이 있으면 더 엄격할 수 있습니다.
+> - **이행 담당:** 시스템 등급별 처리, CS-6.345(*시스템 생애 주기*), 지정된 이행 파일의 포럼 절차 세부 사항은 제9장과 일치해야 하며, 코퍼스에 이미 [가장 완전한 보호 효과](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) 규칙이 있으면 더 엄격할 수 있습니다.
 > - **이관 금지 규칙:** A부는 제5장의 정본 정의, 제3장의 회피 방지 규율([C부 §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion) 참조), 제12장의 기여 또는 스탠딩 측정, 제13장의 스탠딩 효과를 다시 서술하지 않는다. **[C부 §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)**이 스탠딩 연결부를 정한다.
 >
 > **상위 규범:** 제5장 정의, 기록·검증·입증 및 정의와 결과의 추적성을 다루는 제2장부터 제4장까지, 그리고 모든 실질적 구속력을 갖는 인증 행위에 직무 분리 요건을 적용하는 [제8장](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties).
@@ -51,12 +51,12 @@
 
 - 상위 규범:
   - [전문 — 헌법상 담당자 등록](core_00_preamble.md#4-principles-definitions-and-rights) 및
-  - [권한 층위와 내부 위계](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [권한 층위와 내부 위계](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad);
   - [두 헌법 목적](core_00_preamble.md#two-constitutional-aims);
   - [실질 이해관계](core_00_preamble.md#material-stake);
-  - [비례성](../../core_05.035_band_accountability.md#proportionality) 및
-  - [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness)(제5장); 참여 측정 계열(*목소리, 접근, 다툼 경로*);
+  - [비례성](../../definitions/harm_and_proportionality.md#proportionality) 및
+  - [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness)(제5장); 참여 측정 계열(*목소리, 접근, 다툼 경로*);
   - [제1장 §16 책임 있는 관리 심층](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)(1.010 §16);
   - [제1장 §12 시스템 차원의 평가 요건](core_01_a_values_principles.md#12-systemic-evaluation-requirement)(1.000 §12)(*원칙 층위의 전체 시스템 평가 관점 — 한 모퉁이만 보는 것이 아님*); 제2장부터 제4장까지;
   - [제5장](core_05__definitions_home.md#chapter-five-foundational-definitions)(5.000)(*표준 정의*);
@@ -92,7 +92,7 @@
   - **CS-6.345**(*시스템 생애 주기*);
   - **CF-15.415** (*라우팅 작업, 이관, 판결 요청 사항 및 대표자 처리*) 및
   - **CF-15.425** (*무결성 보호, 포획 방지 작업 및 자기판단 방지 지원*); **제XVI조** (*감사, 투명성 및 독립 검증*) 및
-  - [감사가능성](core_05_band_oversight.md#auditability)(*감사 하한 — SAC는 감독 아래 수행되는 특히 규모가 큰 감사 절차 하나이지, 유일한 감사 담당처가 아님*); **CJS-5.110 §3(*감독: 감사가능성 및 재구성 가능성 조건(부속서)*) 및 CJS-5.115 §3**(*감사 절차 담당처*)–
+  - [감사가능성](definitions/transparency_and_audit.md#auditability)(*감사 하한 — SAC는 감독 아래 수행되는 특히 규모가 큰 감사 절차 하나이지, 유일한 감사 담당처가 아님*); **CJS-5.110 §3(*감독: 감사가능성 및 재구성 가능성 조건(부속서)*) 및 CJS-5.115 §3**(*감사 절차 담당처*)–
   - **CJS-5.110 §5**(*감독: 독립 검증 및 주장 무결성 조건*).
 
 </details>
@@ -105,7 +105,7 @@
 
 - 인증은 인기 점수도, 영구 통과증도, 권리 심사를 건너뛰는 방법도 아닙니다.
 - 현재 시스템의 정렬 상태에 관해 알려진 내용을 나타내는, 기간이 한정되고 다툴 수 있는 진술입니다.
-- 헌법 사원(四元)의 **감독** 다리 아래에서 감독은 감사를 요구합니다. 시스템 정렬 인증은 여러 감사 절차 중 특히 규모가 크고 이해관계가 큰 하나이지, 유일한 감사 담당처는 아닙니다(**제XVI조**(*감사, 투명성 및 독립 검증*), [감사가능성](core_05_band_oversight.md#auditability)).
+- 헌법 사원(四元)의 **감독** 다리 아래에서 감독은 감사를 요구합니다. 시스템 정렬 인증은 여러 감사 절차 중 특히 규모가 크고 이해관계가 큰 하나이지, 유일한 감사 담당처는 아닙니다(**제XVI조**(*감사, 투명성 및 독립 검증*), [감사가능성](definitions/transparency_and_audit.md#auditability)).
 
 인증은 [두 헌법 목적](core_00_preamble.md#two-constitutional-aims)을 [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad)을 통해 이행합니다.
 
@@ -119,7 +119,7 @@
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 시스템 등급에 맞춘 감사 절차로서의 인증
 
-감독 장치로서 인증은 [감사가능성](core_05_band_oversight.md#auditability)과 **제XVI조**(*감사, 투명성 및 독립 검증*)에 따른 특히 규모가 큰 감사 절차 하나입니다.
+감독 장치로서 인증은 [감사가능성](definitions/transparency_and_audit.md#auditability)과 **제XVI조**(*감사, 투명성 및 독립 검증*)에 따른 특히 규모가 큰 감사 절차 하나입니다.
 
 - 포럼의 감독을 받고, 여러 분야를 다루며, 지위를 부여합니다.
 - 자매 감사 방식의 결과를 통합할 수 있지만, 그 방식을 흡수하거나 대체하지 않습니다. 각 방식은 감사 절차 담당처의 [자매 감사 방식 지도](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map)에 명시된 자체 담당자를 유지합니다.
@@ -131,7 +131,7 @@
   - **CJS-5.110 §5**(*감독: 독립 검증 및 주장 무결성 조건*)에 따른 주장 검증
 - 이 평가들은 인증을 거치지 않고도 각각 별도로 수행할 수 있습니다. 인증이 이들을 대체하지 않습니다.
 
-인증의 깊이, 기록 부담, 인증 간격, 이해관계자 검토 및 다툼 경로는 [실질 이해관계](core_00_preamble.md#material-stake)에 따라 [비례성](../../core_05.035_band_accountability.md#proportionality)에 맞춰야 합니다.
+인증의 깊이, 기록 부담, 인증 간격, 이해관계자 검토 및 다툼 경로는 [실질 이해관계](core_00_preamble.md#material-stake)에 따라 [비례성](../../definitions/harm_and_proportionality.md#proportionality)에 맞춰야 합니다.
 
 - 영향·의존·위험이 더 큰 시스템에는 더 강한 입증, 더 명확한 기록, 더 실용적인 참여가 필요합니다. 여기에는 시스템에 의존하는 사람에 맞춘 실질적인 접근성, 이해관계자 의견 및 다툼 경로가 포함됩니다.
 - 시스템 등급이 낮고 범위가 제한되어도 정직한 분류와 비례적인 보증은 필요합니다. 외부 효과가 있을 때 실질적 의무를 면제받는 것은 아닙니다.
@@ -258,10 +258,10 @@ flowchart TB
 
 - 상위 규범:
   - [§1](#1-purpose-and-role)(*목적과 역할*); 통합 중요성(
-  - [중요성](../../core_05.050_band_oversight.md#materiality))(*중요성*);
+  - [중요성](../../definitions/materiality_and_scrutiny.md#materiality))(*중요성*);
   - [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad);
   - [두 헌법 목적](core_00_preamble.md#two-constitutional-aims);
-  - [중대한 영향](core_05_band_oversight.md#material-impact),
+  - [중대한 영향](definitions/materiality_and_scrutiny.md#material-impact),
   - [의존](../../core_05.040_band_continuity.md#dependency),
   - [위험](../../core_05.040_band_continuity.md#risk),
   - [시스템 경계](../../core_05.040_band_continuity.md#system-boundaries), 그리고
@@ -398,7 +398,7 @@ flowchart TB
 
 #### 2.3 파일럿 인증
 
-**[파일럿](../../core_05.040_band_continuity.md#pilot)**은 [가동 개시](../../core_05.040_band_continuity.md#go-live)이므로, [B부분 §7.1 가동 개시 관문](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)의 가동 개시 규칙에 따라 시작 전에 자체 인증을 받아야 합니다.
+**[파일럿](../../definitions/system_certification.md#pilot)**은 [가동 개시](../../definitions/system_certification.md#go-live)이므로, [B부분 §7.1 가동 개시 관문](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)의 가동 개시 규칙에 따라 시작 전에 자체 인증을 받아야 합니다.
 
 - 모든 시스템 등급의 시스템은 전체 배치 전에 파일럿을 운영하는 것이 원칙입니다. 그렇지 않은 경우 그 이유를 기록합니다.
 - 파일럿에도 정직한 분류와 발동 조건이 적용되는 모든 평가가 필요하고, 인증 범위·대상 인구·기간을 자체 시스템 인증 기록에 명시해야 한다.
@@ -436,8 +436,8 @@ flowchart TB
   - [제1장 §7.2 집회, 집단 조직 및 기관 형성](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation)(1.000 §7.2); 감사·투명성·독립 검증에 관한 권리 바닥이 실질적 이해관계일 때 **제XVI조**(*감사, 투명성 및 독립 검증*); 연속 측정 계열(
   - [§3.2](#32-systemic-scope-and-risk-factors) — 회복력, 가역성 및 시스템 위험);
   - [위험 평가](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [위험 공개](core_05_band_oversight.md#risk-disclosure);
-  - [공공 감독 기준 공개](core_05_band_oversight.md#public-oversight-baseline-disclosure); 참여 측정 계열(
+  - [위험 공개](definitions/transparency_and_audit.md#risk-disclosure);
+  - [공공 감독 기준 공개](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); 참여 측정 계열(
   - [§4.1](#41-privacy-informational-joint-invocation) — 사생활 및 데이터 책임 관리); 책무 측정 계열(
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — 인센티브 정렬 및 시장 경쟁 가능성);
   - [시스템 경계](../../core_05.040_band_continuity.md#system-boundaries);
@@ -525,7 +525,7 @@ flowchart TB
 - 배정된 책임 관리·거버넌스·책무 역할, 그리고 누가 실질적 권한을 보유하며 무엇에 답하는지; 및
 - 의존한 기관 사실(거버넌스, 책무를 지는 직위, 보상 구조 포함).
 
-이 정보는 [시스템 인증 기록](../../core_05.040_band_continuity.md#system-certification-record)을 통해 공공 기준 수준의 충실도로 공개합니다. 공개 시 **[CS-6.305 §7 제O유형 기준](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**의 대체 및 보류 규칙을 따릅니다. **A등급**, **B등급**, **C등급** 시스템에서는 [공공 감독 기준 공개](core_05_band_oversight.md#public-oversight-baseline-disclosure)의 일부이기도 하며, [§3.4.1 제O유형 기준 공개](#341-type-o-baseline-disclosure)에서 실제 공개 여부를 검증합니다.
+이 정보는 [시스템 인증 기록](../../core_05.040_band_continuity.md#system-certification-record)을 통해 공공 기준 수준의 충실도로 공개합니다. 공개 시 **[CS-6.305 §7 제O유형 기준](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**의 대체 및 보류 규칙을 따릅니다. **A등급**, **B등급**, **C등급** 시스템에서는 [공공 감독 기준 공개](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)의 일부이기도 하며, [§3.4.1 제O유형 기준 공개](#341-type-o-baseline-disclosure)에서 실제 공개 여부를 검증합니다.
 
 **L등급** 및 **P등급** 시스템에는 완전한 공공 감독 기준 공개가 적용되지 않지만, 이 인증 데이터는 여전히 **제O유형**입니다. 세부 수준은 [CS-9.310 §8.6 의무 강도의 등급별 조정](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity)에 따른 시스템 등급별 투명성 의무를 따릅니다. L등급 또는 P등급 시스템이 C등급 이상으로 재분류되면 재분류 시점부터 전체 기준이 적용됩니다.
 
@@ -551,9 +551,9 @@ flowchart TB
 위 요소에 따라 시스템 [위험](../../core_05.040_band_continuity.md#risk)이 범위에 포함되는 경우, 인증은 별도의 명명된 위험 공개 기록 종류를 만들어 내지 말고 제5장의 쌍을 이루는 두 요소를 모두 검증해야 합니다.
 
 - **[위험 평가](../../core_05.040_band_continuity.md#risk-evaluation)** — 시스템 위험을 실제로 평가했는지 확인합니다.
-  - 중요한 조건(의존, 시간 지평, [적대적·대규모·악용 조건](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions))에 따라 평가했는지; 그리고
+  - 중요한 조건(의존, 시간 지평, [적대적·대규모·악용 조건](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions))에 따라 평가했는지; 그리고
   - 시스템 등급과 [실질 이해관계](core_00_preamble.md#material-stake)에 맞는 수준으로 평가했는지.
-- **[위험 공개](core_05_band_oversight.md#risk-disclosure)** — 평가된 위험이 다음과 같은지 확인합니다.
+- **[위험 공개](definitions/transparency_and_audit.md#risk-disclosure)** — 평가된 위험이 다음과 같은지 확인합니다.
   - 필요한 감지자에게 전달되었는지; 그리고
   - 감지자가 이해하고, 다투고, 행동할 수 있을 만큼 일찍 전달되었는지.
 
@@ -569,7 +569,7 @@ flowchart TB
 
 다음 각 항목은 인증 결함으로 처리해야 합니다.
 
-- [투명성](core_05_band_oversight.md#transparency) 또는 [안전(헌법 제약)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)이 요구하는 경우, 평가된 시스템 위험을 필요한 이들에게 공개하지 않음; 또는
+- [투명성](definitions/transparency_and_audit.md#transparency) 또는 [안전(헌법 제약)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)이 요구하는 경우, 평가된 시스템 위험을 필요한 이들에게 공개하지 않음; 또는
 - 알려진 위험이 문서화·공개·대응되지 않은 상태에서 시스템에 대한 지속적인 의존을 승인함.
 
 그 결과는 [§7 인증 결과](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)에 정해져 있습니다.
@@ -616,7 +616,7 @@ flowchart TB
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)(*재분류 및 생애 주기 거버넌스*) 및
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)(*시스템 데이터 유형 기록 거버넌스*));
   - [시스템 데이터 유형 기록](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [공공 감독 기준 공개](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [공공 감독 기준 공개](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - 실질적으로 적용되는 경우 **CJS-5.130 §18**(*데이터 보유 및 생애 주기 무결성 조건*),
   - **CJS-5.130 §21**(*적대적 견고성 및 악용 저항 조건*), 및
   - **CJS-5.130 §17**(*상호운용성, 이동성 및 퇴장 무결성 조건*);
@@ -654,7 +654,7 @@ flowchart TB
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 제O유형 기준 공개
 
-**[CS-6.305 §7 제O유형 기준](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**이 적용되는 경우, 인증은 공개된 [공공 감독 기준 공개](core_05_band_oversight.md#public-oversight-baseline-disclosure)(**제O유형**)가 다음을 기준으로 산정한 **인증 범위**를 포괄하는지도 검증해야 합니다.
+**[CS-6.305 §7 제O유형 기준](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**이 적용되는 경우, 인증은 공개된 [공공 감독 기준 공개](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)(**제O유형**)가 다음을 기준으로 산정한 **인증 범위**를 포괄하는지도 검증해야 합니다.
 
 - 지배적인 [시스템 헌장](../../core_05.040_band_continuity.md#system-charter);
 - 지정된 시스템 등급; 및
@@ -673,7 +673,7 @@ flowchart TB
 
 인증은 다음 사생활 원칙에 따라 데이터 처리를 검토해야 합니다.
 
-- *H, I, N, S, Y 유형.* **H유형**, **I유형**, **N유형**, **S유형**, **Y유형** 데이터의 경우, 처리가 **CS-6.305(*정보 유형 및 처리*) 및 CS-6.310**(*데이터 분류*)에서 각 유형이 지정한 [사생활 담당처](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)를 충족하는지 검증해야 합니다. 여기에는 [필요성](../../core_05.035_band_accountability.md#necessity), [비례성](../../core_05.035_band_accountability.md#proportionality), 최소화, 동의 또는 그 밖의 적절한 권한이 포함됩니다.
+- *H, I, N, S, Y 유형.* **H유형**, **I유형**, **N유형**, **S유형**, **Y유형** 데이터의 경우, 처리가 **CS-6.305(*정보 유형 및 처리*) 및 CS-6.310**(*데이터 분류*)에서 각 유형이 지정한 [사생활 담당처](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)를 충족하는지 검증해야 합니다. 여기에는 [필요성](../../definitions/harm_and_proportionality.md#necessity), [비례성](../../definitions/harm_and_proportionality.md#proportionality), 최소화, 동의 또는 그 밖의 적절한 권한이 포함됩니다.
 - *공동 발동.* 하나 이상의 사생활 지점이 관련되는 경우 [§4.1 사생활(정보) 공동 발동](#41-privacy-informational-joint-invocation)도 적용됩니다.
 - *표지만으로는 충분하지 않음.* 유형 표지가 정확하다는 사실만으로 사생활 준수가 입증되지는 않습니다.
 - *W, U, T 유형.* **W유형**, **U유형**, **T유형** 저작물의 경우, 인증은 다음을 포함해 창작자의 통제권이 존중되는지 확인해야 합니다.
@@ -776,7 +776,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 <details>
 <summary><strong><span style="color: #2563eb;">추적 경로</span></strong></summary>
 
-- 함께 읽기: 의미를 담당하는 군집 대표부인 제5장 [**Def.C3**(*사생활(정보) — 동료 수준 군집 대표부*)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) 및 [사생활(정보)](../../core_05.040_band_continuity.md#privacy-informational).
+- 함께 읽기: 의미를 담당하는 군집 대표부인 제5장 [**Def.C2**(*사생활(정보) — 동료 수준 군집 대표부*)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) 및 [사생활(정보)](../../core_05.040_band_continuity.md#privacy-informational).
 
 </details>
 
@@ -806,7 +806,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 
 **인증이 입증해야 할 사항:**
 
-- *참여 가능성 보장.* [사생활(정보)](../../core_05.040_band_continuity.md#privacy-informational)은 실질적인 [참여](core_05_apex_participation_leg.md#participation-constitutional)를 가능하게 합니다. 인증은 목소리·숙의·결사·다툼을 뒷받침하는 사생활 보호가 분할, 교차 해석 또는 노출 압력으로 무력화되지 않는지 확인해야 합니다.
+- *참여 가능성 보장.* [사생활(정보)](../../core_05.040_band_continuity.md#privacy-informational)은 실질적인 [참여](definitions/apex_participation_leg.md#participation-constitutional)를 가능하게 합니다. 인증은 목소리·숙의·결사·다툼을 뒷받침하는 사생활 보호가 분할, 교차 해석 또는 노출 압력으로 무력화되지 않는지 확인해야 합니다.
 - *공개 및 감사 접근이 가능한 유형.* 하한은 양방향으로 적용됩니다.
   - **E유형**, **G유형** 또는 **O유형** 자료에 포함된 개인·관계·내부 상태 정보는 **H**, **I** 또는 **N**유형의 처리를 유지합니다.
   - 사생활 지점만을 이유로 자체 규칙에서 허용하는 좁은 비공개를 넘어 **O유형** 또는 **E유형** 데이터를 보류할 수 없습니다. 그리고
@@ -917,10 +917,10 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
   - [C부분 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)(9.010 §8)(*기록 내용*);
   - [§2](#2-system-class-evaluation)(*시스템 등급 평가*); 연속 측정 계열(*헌법상 측정으로서의 생태 발자국*); **제I-B조**(*생태 발자국 및 투명성*);
   - [생태 발자국](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [중대한 영향](core_05_band_oversight.md#material-impact),
+  - [중대한 영향](definitions/materiality_and_scrutiny.md#material-impact),
   - [의존](../../core_05.040_band_continuity.md#dependency),
-  - [투명성](core_05_band_oversight.md#transparency), 및
-  - [인식 무결성](core_05_band_oversight.md#epistemic-integrity)(제5장);
+  - [투명성](definitions/transparency_and_audit.md#transparency), 및
+  - [인식 무결성](definitions/truth_and_publication.md#epistemic-integrity)(제5장);
   - 실질적으로 관련되는 경우 [환경 전제조건](../../core_05.040_band_continuity.md#environmental-preconditions) 및
   - [생태적 무결성](../../core_05.040_band_continuity.md#ecological-integrity).
 - 상위 규범: 원칙 — 제1장
@@ -959,8 +959,8 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 인증 절차는 에너지·자재·배출·대기 질·수질·물 사용·토지 이용 및 관련 부담을 포함하는 귀속 가능한 환경 흐름이 다음과 같은지 판단해야 합니다.
 
 - 시스템의 실질적 관련 생애 주기와 [의존](../../core_05.040_band_continuity.md#dependency) 관계 전반에서 식별되었는지;
-- [중대한 영향](core_05_band_oversight.md#material-impact)에 따라 평가되었는지; 그리고
-- [투명성](core_05_band_oversight.md#transparency), [인식 무결성](core_05_band_oversight.md#epistemic-integrity) 및 적용 가능한 투명성 의무가 허용하는 범위에서 공개되거나 보류되었는지.
+- [중대한 영향](definitions/materiality_and_scrutiny.md#material-impact)에 따라 평가되었는지; 그리고
+- [투명성](definitions/transparency_and_audit.md#transparency), [인식 무결성](definitions/truth_and_publication.md#epistemic-integrity) 및 적용 가능한 투명성 의무가 허용하는 범위에서 공개되거나 보류되었는지.
 
 [§5 권리 바닥 및 분야별 평가](#5-rights-floor-and-domain-evaluations)의 원칙은 모든 분야별 평가와 마찬가지로 이 평가에도 적용됩니다. 즉, 명목상 범위·마케팅 표지·일부 생애 주기만을 고려하지 말고 기능상 효과와 시스템 경계를 반영해야 합니다. 가능한 경우 검토자는 시스템의 중대한 환경 피해를 현실적인 대안과 비교해야 합니다.
 
@@ -989,13 +989,13 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
   - [C부분 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)(9.010 §8)(*기록 내용*);
   - [§2](#2-system-class-evaluation)(*시스템 등급 평가*); 참여 측정 계열(*헌법상 측정으로서의 교육 행위 주체성*); **제IV조**(*감지자 중심 교육권*);
   - [교육 행위 주체성](../../core_05.055_band_participation.md#educational-agency),
-  - [의미 있는 행위 주체성](../../core_05.055_band_participation.md#meaningful-agency),
+  - [의미 있는 행위 주체성](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [시스템 고착](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [다툴 수 있음](../../core_05.035_band_accountability.md#contestability),
-  - [투명성](core_05_band_oversight.md#transparency),
-  - [감사가능성](core_05_band_oversight.md#auditability),
-  - [강압 및 조작](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [중요성](../../core_05.050_band_oversight.md#materiality), 및
+  - [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability),
+  - [투명성](definitions/transparency_and_audit.md#transparency),
+  - [감사가능성](definitions/transparency_and_audit.md#auditability),
+  - [강압 및 조작](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [중요성](../../definitions/materiality_and_scrutiny.md#materiality), 및
   - [의존](../../core_05.040_band_continuity.md#dependency)(제5장).
 - 상위 규범: 원칙 — 제1장
   - [§3.1 공정성](core_01_a_values_principles.md#31-fairness)(특히 [§3.1.1 접근 및 기회](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1040,7 +1040,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 
 인증은 감지자가 실제로 의존하는 학습 및 자격 경로가 서류상 그럴듯해 보이는 증명서만이 아니라 실제로 기술을 쌓을 수 있는 방법을 제공하는지, 그리고 필요한 기술이 크게 바뀔 때 재훈련하고 계속 학습하며 전환을 거칠 실용적인 방법이 여전히 있는지 확인해야 합니다.
 
-검토자는 시스템의 순위화·채점·추천·배치 결정을 **제IV-C조**(*평생·적응 학습 및 다툴 수 있음*)의 요구대로 열람·감사·다툼할 수 있는지도 시험해야 합니다. 시험의 엄격성은 이해관계의 크기([중요성](../../core_05.050_band_oversight.md#materiality))와 감지자가 시스템에 의존하는 정도([의존](../../core_05.040_band_continuity.md#dependency))에 따라 달라집니다.
+검토자는 시스템의 순위화·채점·추천·배치 결정을 **제IV-C조**(*평생·적응 학습 및 다툴 수 있음*)의 요구대로 열람·감사·다툼할 수 있는지도 시험해야 합니다. 시험의 엄격성은 이해관계의 크기([중요성](../../definitions/materiality_and_scrutiny.md#materiality))와 감지자가 시스템에 의존하는 정도([의존](../../core_05.040_band_continuity.md#dependency))에 따라 달라집니다.
 
 검토자는 다음을 살펴야 합니다.
 
@@ -1085,8 +1085,8 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
   - [시스템 간 추출](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [비례적 시스템 간 지원](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [의존](../../core_05.040_band_continuity.md#dependency),
-  - [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness),
-  - [비례성](../../core_05.035_band_accountability.md#proportionality),
+  - [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [비례성](../../definitions/harm_and_proportionality.md#proportionality),
   - [생태 발자국](../../core_05.040_band_continuity.md#ecological-footprint), 및
   - [지속가능성](../../core_05.040_band_continuity.md#sustainability)(제5장).
 - 상위 규범: 원칙 — 제1장
@@ -1161,8 +1161,8 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
     - 생태계 재투자; 및
     - 생태 부담 상쇄 또는 복원.
   - **충분성 기준:** [비례적 시스템 간 지원](../../core_05.040_band_continuity.md#proportionate-cross-system-support)은 표지나 일회성 이전이 아니라 실질적인 충분성을 요구합니다. 다음에 따라 판단합니다.
-    - [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness) 및
-    - [비례성](../../core_05.035_band_accountability.md#proportionality),
+    - [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness) 및
+    - [비례성](../../definitions/harm_and_proportionality.md#proportionality),
     다음에 따라 조정합니다.
     - [생태 발자국](../../core_05.040_band_continuity.md#ecological-footprint) 및
     - [지속가능성](../../core_05.040_band_continuity.md#sustainability).
@@ -1186,7 +1186,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 - **시스템은 무엇을 가져가는가?** 제V-A조(*의존 지도화 및 자원 흐름 투명성*)가 요구하는 의존 시스템 지도와 감사 가능한 자원 흐름 기록은 시스템이 의존하는 공유 인프라나 기반에서 어떤 자원·재화·서비스·노동·정보·자금을 가져가는지 보여 주는가?
 - **시스템은 무엇을 되돌려 주는가?** 자원·재화·서비스·노동·정보·자금의 반환 흐름은 [비례적 시스템 간 지원](../../core_05.040_band_continuity.md#proportionate-cross-system-support)에 따른 충분한 지원을 실제로 구성하는가?
 
-인증은 [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness) 및 [비례성](../../core_05.035_band_accountability.md#proportionality)에 따라 다음을 고려해 두 질문 모두의 공정성과 비례성을 판단해야 합니다.
+인증은 [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness) 및 [비례성](../../definitions/harm_and_proportionality.md#proportionality)에 따라 다음을 고려해 두 질문 모두의 공정성과 비례성을 판단해야 합니다.
 
 - 공유 인프라의 중요성(등급이 지정된 경우 [§2 시스템 등급 평가](#2-system-class-evaluation)에 따른 시스템 등급);
 - 의존이 얼마나 일방적인지;
@@ -1256,12 +1256,12 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 - 상위 규범:
   - [C부분 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)(9.010 §8)(*기록 내용*);
   - [§2](#2-system-class-evaluation)(*시스템 등급 평가*); 참여 측정 계열(*헌법상 측정으로서의 실질적 공정성, 보호 특성 대리 지표화 및 차등 영향*); **제VI-C조**(*차별 금지*);
-  - [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness),
-  - [보호 특성](../../core_05.055_band_participation.md#protected-characteristics),
-  - [보호 특성 대리 지표화 및 차등 영향](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [보호 특성 대리 지표화 및 차등 영향](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [언어·문화·유산](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [필요성](../../core_05.035_band_accountability.md#necessity), 및
-  - [비례성](../../core_05.035_band_accountability.md#proportionality)(제5장).
+  - [필요성](../../definitions/harm_and_proportionality.md#necessity), 및
+  - [비례성](../../definitions/harm_and_proportionality.md#proportionality)(제5장).
 - 상위 규범: 원칙 — 제1장
   - [§3.1 공정성](core_01_a_values_principles.md#31-fairness)(특히 [§3.1.2 혜택과 부담](core_01_a_values_principles.md#312-benefits-and-burdens)) 및
   - [§11.4 자원 및 의존 집중](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable)(*관문 통제; §5.4.2의 상향 단계*).
@@ -1270,7 +1270,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
   - [C부분 §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record)(9.010 §8.2)(*기록 무결성*);
   - [C부분 §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate)(9.010 §11.3)(*검증 입력 관문*);
   - [B부분 §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)(9.005 §7)(*차별 패턴에 따른 정렬 불일치 및 대리 지표 회피*).
-- 인증이 포럼·행정·집행에 대한 접근을 제한하는 경우 **제VI-C조**(*차별 금지*)의 판정 및 운영 의무와 함께 읽기; [*차별 금지, 보호 특성, 존엄성, 친밀 신호 제한, **제VII-E조**(*성인 간 합의된 상업적 성 서비스 및 성 착취*) 지위*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination)와 함께 읽기.
+- 인증이 포럼·행정·집행에 대한 접근을 제한하는 경우 **제VI-C조**(*차별 금지*)의 판정 및 운영 의무와 함께 읽기; [*차별 금지, 보호 특성, 존엄성, 친밀 신호 제한, **제VII-E조**(*성인 간 합의된 상업적 성 서비스 및 성 착취*) 지위*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)와 함께 읽기.
 - 하위 절:
   - [§5.4.1](#541-evaluation-requirement)(*평가 요건*);
   - [§5.4.2](#542-system-class-scaling-and-escalation)(*시스템 등급별 조정 및 상향*);
@@ -1285,7 +1285,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 
 이 절은 실질적 영향을 미치는 시스템이 자격 규칙·모델 특성·순위 논리·플랫폼 정책 또는 이에 준하는 결정 경로를 통해 감지자 사이의 부담과 혜택을 실질적으로 분류·순위화·가격 책정·제한·배제·배분하는 경우 적용됩니다.
 
-시스템 정렬 인증은 중요성 발동 요건이 적용되는 경우 **제VI-C조**(*차별 금지*), [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness), [보호 특성 대리 지표화 및 차등 영향](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)에 따라 **차별 금지**를 평가해야 합니다.
+시스템 정렬 인증은 중요성 발동 요건이 적용되는 경우 **제VI-C조**(*차별 금지*), [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness), [보호 특성 대리 지표화 및 차등 영향](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)에 따라 **차별 금지**를 평가해야 합니다.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 평가 요건
@@ -1294,16 +1294,16 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 
 인증 절차는 시스템이 실질적으로 의존하는 결정 경로가 다음 중 어느 하나를 근거로 감지자에게 실질적 부담·배제·피해를 부과하는지 판단해야 합니다.
 
-- [보호 특성](../../core_05.055_band_participation.md#protected-characteristics);
+- [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics);
 - 그 대리 지표; 또는
 - [언어·문화·유산](../../core_05.040_band_continuity.md#language-culture-and-heritage)에 따른 전문화 등 기능상 대체물로 사용되는 자의적 집단 구분.
 
 평가는 [실질 이해관계](core_00_preamble.md#material-stake)에 비례하여 다음을 수행해야 합니다.
 
-- [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness)에 따른 부담·혜택 패턴을 시험합니다. 그리고
-- [보호 특성 대리 지표화 및 차등 영향](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)에 따른 대리 지표 또는 차등 영향 위험을 시험합니다.
+- [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness)에 따른 부담·혜택 패턴을 시험합니다. 그리고
+- [보호 특성 대리 지표화 및 차등 영향](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)에 따른 대리 지표 또는 차등 영향 위험을 시험합니다.
 
-차등 대우는 문서화된 [필요성](../../core_05.035_band_accountability.md#necessity), [비례성](../../core_05.035_band_accountability.md#proportionality) 및 실질적 공정성이 정당화하는 경우에만 허용됩니다. 평가는 표면상의 중립성·선언된 의도·표지가 아니라 기능상 효과를 반영해야 합니다.
+차등 대우는 문서화된 [필요성](../../definitions/harm_and_proportionality.md#necessity), [비례성](../../definitions/harm_and_proportionality.md#proportionality) 및 실질적 공정성이 정당화하는 경우에만 허용됩니다. 평가는 표면상의 중립성·선언된 의도·표지가 아니라 기능상 효과를 반영해야 합니다.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 시스템 등급별 조정 및 상향
@@ -1344,15 +1344,15 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 - 상위 규범:
   - [C부분 §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)(9.010 §8)(*기록 내용*);
   - [§2](#2-system-class-evaluation)(*시스템 등급 평가*); 참여 측정 계열(*헌법상 측정으로서의 접근성*); **제VI-D조**(*접근성*);
-  - [접근성](../../core_05.055_band_participation.md#accessibility),
-  - [중요성](../../core_05.050_band_oversight.md#materiality),
+  - [접근성](../../definitions/community_and_fairness.md#accessibility),
+  - [중요성](../../definitions/materiality_and_scrutiny.md#materiality),
   - [의존](../../core_05.040_band_continuity.md#dependency),
-  - [의미 있는 행위 주체성](../../core_05.055_band_participation.md#meaningful-agency),
-  - [보호 특성](../../core_05.055_band_participation.md#protected-characteristics),
-  - [보호 특성 대리 지표화 및 차등 영향](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness),
-  - [필요성](../../core_05.035_band_accountability.md#necessity), 및
-  - [비례성](../../core_05.035_band_accountability.md#proportionality)(제5장).
+  - [의미 있는 행위 주체성](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [보호 특성 대리 지표화 및 차등 영향](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [필요성](../../definitions/harm_and_proportionality.md#necessity), 및
+  - [비례성](../../definitions/harm_and_proportionality.md#proportionality)(제5장).
 - 상위 규범: 원칙 — 제1장
   - [§3.1.5 현재 역량과 선제적 도움](core_01_a_values_principles.md#315-present-capability-and-proactive-help)(*§5.5.2의 변화하는 필요; §5.5.3의 무응답 보호조치*),
   - [§7.1 제한 원칙](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1393,7 +1393,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 
 교육 접근성은 **제IV-A조**(*교육에 대한 동등한 접근*)가 계속 담당하며, 여기서 이를 좁히지 않습니다.
 
-그러한 경우 인증은 **제VI-D조**(*접근성*)와 [접근성](../../core_05.055_band_participation.md#accessibility)에 따라 **접근성**을 평가해야 합니다. 이 절은 다음을 정하지 않습니다.
+그러한 경우 인증은 **제VI-D조**(*접근성*)와 [접근성](../../definitions/community_and_fairness.md#accessibility)에 따라 **접근성**을 평가해야 합니다. 이 절은 다음을 정하지 않습니다.
 
 - 편의 제공 목록;
 - 인터페이스 표준;
@@ -1405,7 +1405,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 평가 요건
 
-인증은 형식적인 기능·기본 인터페이스·서류상 편의 제공의 존재만이 아니라 시스템이 통제하는 영역에 감지자가 실제 참여할 수 있는지 확인해야 합니다. [접근성](../../core_05.055_band_participation.md#accessibility)에 따른 참여의 실제 효과를 [중요성](../../core_05.050_band_oversight.md#materiality) 및 [의존](../../core_05.040_band_continuity.md#dependency)에 비례하여 시험해야 합니다.
+인증은 형식적인 기능·기본 인터페이스·서류상 편의 제공의 존재만이 아니라 시스템이 통제하는 영역에 감지자가 실제 참여할 수 있는지 확인해야 합니다. [접근성](../../definitions/community_and_fairness.md#accessibility)에 따른 참여의 실제 효과를 [중요성](../../definitions/materiality_and_scrutiny.md#materiality) 및 [의존](../../core_05.040_band_continuity.md#dependency)에 비례하여 시험해야 합니다.
 
 검토자는 다음을 살펴야 합니다.
 
@@ -1415,12 +1415,12 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 - [감지자 배제 금지](../../core_05.055_band_participation.md#sentience-non-exclusion)에 반하는 배제; 및
 - 일정·장소 선택·자격 증명·연산 접근 또는 유사한 장치를 통해 감지자를 간접적으로 배제하는 설계(대리 수단에 의한 거부).
 
-인증은 편의 제공 설계에 [보호 특성](../../core_05.055_band_participation.md#protected-characteristics) 및 [보호 특성 대리 지표화 및 차등 영향](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact)도 적용해야 합니다. 편의 제공에 제한을 두는 경우 문서화해야 하며 [필요성](../../core_05.035_band_accountability.md#necessity), [비례성](../../core_05.035_band_accountability.md#proportionality), [실질적 공정성](../../core_05.055_band_participation.md#substantive-fairness)을 충족해야 합니다.
+인증은 편의 제공 설계에 [보호 특성](../../definitions/community_and_fairness.md#protected-characteristics) 및 [보호 특성 대리 지표화 및 차등 영향](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)도 적용해야 합니다. 편의 제공에 제한을 두는 경우 문서화해야 하며 [필요성](../../definitions/harm_and_proportionality.md#necessity), [비례성](../../definitions/harm_and_proportionality.md#proportionality), [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness)을 충족해야 합니다.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 범위에 포함되는 프로필
 
-평가는 [접근성](../../core_05.055_band_participation.md#accessibility)에 따라 범위에 포함되는 모든 감지자 형태와 역량 프로필에 대해 서류상 준수가 아니라 실제 참여를 시험해야 합니다.
+평가는 [접근성](../../definitions/community_and_fairness.md#accessibility)에 따라 범위에 포함되는 모든 감지자 형태와 역량 프로필에 대해 서류상 준수가 아니라 실제 참여를 시험해야 합니다.
 
 - **포함되는 프로필:** 감각·인지·이동·의사소통 프로필; 감지자가 기질(**기질 인터페이스**) 또는 연산(**연산 인터페이스**)을 통해 연결되는 방식에 관한 프로필; 그리고 이에 준하는 프로필.
 - **시간에 따른 필요 변화:** 프로필은 **항상 지속**(변하지 않음), **간헐적**(나타났다 사라짐) 또는 **발달적**(감지자의 발달에 따라 변화)일 수 있습니다. 세 유형 모두 같은 방식으로 포함되며 감지자가 과거에 할 수 있었던 일이나 표지가 아니라 지금 할 수 있는 일을 [제1장 §3.1.5 현재 역량과 선제적 도움](core_01_a_values_principles.md#315-present-capability-and-proactive-help)에 따라 판단합니다.
@@ -1467,11 +1467,11 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
   - [신뢰성](../../core_05.040_band_continuity.md#trustworthiness),
   - [신뢰](../../core_05.040_band_continuity.md#trust),
   - [신뢰 저하 및 오도된 의존](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [다툴 수 있음](../../core_05.035_band_accountability.md#contestability),
-  - [구제 및 시정](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [인센티브 정렬](core_05_band_integrative.md#incentive-alignment),
+  - [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability),
+  - [구제 및 시정](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [인센티브 정렬](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [가역성](../../core_05.040_band_continuity.md#reversibility),
-  - [중요성](../../core_05.050_band_oversight.md#materiality),
+  - [중요성](../../definitions/materiality_and_scrutiny.md#materiality),
   - [의존](../../core_05.040_band_continuity.md#dependency), 및
   - [위험](../../core_05.040_band_continuity.md#risk)(제5장).
 - 상위 규범: 원칙 — 제1장
@@ -1529,7 +1529,7 @@ CS-6.305(*정보 유형 및 처리*)와 CS-6.310(*데이터 분류*)의 공익�
 - 시스템에 내재된 보상이 속임수나 지름길을 선호하는지 확인합니다(**제XIII-D조**(*인센티브 정렬 제약*)).
 - 중요한 경우, 시스템이 실패를 숨기거나 누구의 권리도 조용히 빼앗지 않고 정직하게 회복할 수 있는지 확인합니다(**제XIII-F조**(*회복력 및 자기 치유 기준*)).
 
-시험은 [중요성](../../core_05.050_band_oversight.md#materiality), [의존](../../core_05.040_band_continuity.md#dependency), [위험](../../core_05.040_band_continuity.md#risk)에 비례하여 조정합니다.
+시험은 [중요성](../../definitions/materiality_and_scrutiny.md#materiality), [의존](../../core_05.040_band_continuity.md#dependency), [위험](../../core_05.040_band_continuity.md#risk)에 비례하여 조정합니다.
 
 평가는 시간·규모·의존 전반의 기능상 효과를 반영해야 하며 다음을 근거로 해서는 안 됩니다.
 

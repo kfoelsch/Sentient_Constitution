@@ -127,9 +127,9 @@ La mesure prévue au Chapitre douze n’autorise **pas**, à elle seule, le reco
   - [Chapitre douze §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*orientation selon les sources constitutionnelles*) ;
   - [Chapitre douze §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*échelle LEQU proportionnelle unifiée pour les deux axes*) ;
   - [Chapitre treize](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Question 3*).
-- [Matérialité](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Matérialité](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Préjudice](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Proportionnalité](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Proportionnalité](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -254,7 +254,7 @@ L’absence de registre de position est l’état normal d’un sentient, d’un
   - du commerce ordinaire ; ou
   - de la participation en tant que partie concernée.
   L’exception concerne les seuils de compétence publiés pour les voies à accès conditionné spécifiques et sensibles à la confiance, prévus au [Chapitre treize §7.2 Seuils de compétence et habilitations](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) ; ils doivent expliquer pourquoi la voie à accès conditionné est sensible à la confiance.
-- Lorsqu’un registre de position concernant un sujet est ouvert, ce sujet doit en être informé, comme l’exige la **section 4**. La notification ne peut être différée que si un besoin documenté de [Préservation des preuves](core_05_band_oversight.md#evidence-preservation) ou de sécurité le justifie, et uniquement pour une période limitée et déterminée. La notification rend le registre de position contestable : un sujet qui ignore son existence ne peut pas le contester ni le corriger.
+- Lorsqu’un registre de position concernant un sujet est ouvert, ce sujet doit en être informé, comme l’exige la **section 4**. La notification ne peut être différée que si un besoin documenté de [Préservation des preuves](definitions/transparency_and_audit.md#evidence-preservation) ou de sécurité le justifie, et uniquement pour une période limitée et déterminée. La notification rend le registre de position contestable : un sujet qui ignore son existence ne peut pas le contester ni le corriger.
 
 <a id="23-protected-dissent-is-not-a-trigger"></a>
 
@@ -673,7 +673,7 @@ Ces outils doivent rendre distincts, visibles et contestables les champs exigés
   - [§4.4](#44-versioning) (*gestion des versions*) ;
   - [§2.7](#27-forum-boundary) (*les forums peuvent ouvrir, actualiser, corriger ou annuler*) ;
   - [Chapitres deux à quatre](core_02_definition_structure.md) (*dossier, vérification et traçabilité*) ;
-  - [Préservation des éléments de preuve](core_05_band_oversight.md#evidence-preservation) (*chaîne de garde des éléments de preuve*).
+  - [Préservation des éléments de preuve](definitions/transparency_and_audit.md#evidence-preservation) (*chaîne de garde des éléments de preuve*).
 - Pilier(s) de la Tétrade : **reddition de comptes** (un acteur nommé répond de chaque inscription) ; **supervision** (aucune partie ne vérifie sa propre affirmation). Fins principales : **Épanouissement** et **Continuité**.
 - À lire avec :
   - [Chapitre cinq *Charte de système*](../../core_05.040_band_continuity.md#system-charter) (5.040) et
@@ -735,7 +735,7 @@ Toute ouverture, correction, expiration ou substitution d’un registre de posit
 
 Chaque registre de position a un [**dépositaire du registre**](../../core_05.035_band_accountability.md#record-custodian) désigné, qui conserve le registre de position, gère ses versions conformément à la **section 4.4**, publie la voie de contestation conformément à la **section 4.1** et répond de la continuité du registre. Ce siège est distinct de celui de l’autorité d’ouverture du registre ([§5.1 Séparation des fonctions](#51-separation-of-duties)).
 
-- **La garde ne doit pas être interrompue :** Lorsqu’un dépositaire est dissous, se trouve en conflit d’intérêts ou est remplacé, la garde est transférée, avec la piste d’audit complète et conformément à la [Préservation des preuves](core_05_band_oversight.md#evidence-preservation), à son successeur désigné par la Charte du système, la Charte institutionnelle ou la désignation de secours ; si aucun successeur n’est désigné, elle revient au Dépositaire suppléant des registres (**CF-15.415 §9** (*Dépositaire suppléant des registres*)).
+- **La garde ne doit pas être interrompue :** Lorsqu’un dépositaire est dissous, se trouve en conflit d’intérêts ou est remplacé, la garde est transférée, avec la piste d’audit complète et conformément à la [Préservation des preuves](definitions/transparency_and_audit.md#evidence-preservation), à son successeur désigné par la Charte du système, la Charte institutionnelle ou la désignation de secours ; si aucun successeur n’est désigné, elle revient au Dépositaire suppléant des registres (**CF-15.415 §9** (*Dépositaire suppléant des registres*)).
 - **Si le Dépositaire suppléant des registres ne peut pas agir :** Le forum de supervision au titre de la **section 2.7** conserve le registre de position ou désigne un dépositaire satisfaisant aux critères du champ 10 de **CI-8.205 §6** (*Contenu, révision et modèle de formation des Chartes du système et institutionnelles*). Le sujet, un réclamant ou une personne contestant peut saisir immédiatement ce forum du registre de position ; un forum qui conserve le registre ou en désigne le dépositaire n’entend pas la contestation de ce registre.
 - **Un registre ou l’ensemble du dépôt :** Si un seul registre de position est concerné par le conflit, seul ce registre est transféré (voir *Dépositaire en conflit pour un registre de position unique* ci-dessous) ; si le dépositaire lui-même cesse ses activités ou ne peut poursuivre, tous les registres qu’il conservait sont transférés avec leur historique.
 
@@ -780,7 +780,7 @@ Il arrive que l’*Interdiction de l’autogarde* exclue le dépositaire désign
 
 - **Dépositaire exclu :** Le dépositaire exclu :
   - **Consigne :** la demande et le conflit dans le registre de position conformément à *Inscription attribuée* ci-dessous.
-  - **Préserve :** le registre de position et ses preuves, sans les modifier, conformément à la [Préservation des preuves](core_05_band_oversight.md#evidence-preservation).
+  - **Préserve :** le registre de position et ses preuves, sans les modifier, conformément à la [Préservation des preuves](definitions/transparency_and_audit.md#evidence-preservation).
   - **Maintient ouverte :** la voie de contestation publiée.
   - **N’inscrit pas :** de nouvelle version du registre de position pendant la durée du conflit.
 - **Transfert de la garde :** La garde de ce registre de position est transférée, avec sa piste d’audit complète, à :
@@ -946,12 +946,12 @@ Rien de tout cela n’exige qu’un registre de position existe. La **section 2.
   - [§2.2](#22-silence-is-the-default) (*déclencheur vérifié ; notification au sujet*) ;
   - [§4.1](#41-minimum-record-contents) (*contenu minimal ; état de l’examen*) ;
   - [§4.4](#44-versioning) (*gestion des versions*) ;
-  - [Préservation des éléments de preuve](core_05_band_oversight.md#evidence-preservation) (*chaîne de garde des éléments de preuve*).
+  - [Préservation des éléments de preuve](definitions/transparency_and_audit.md#evidence-preservation) (*chaîne de garde des éléments de preuve*).
 - Pilier(s) de la Tétrade : **reddition de comptes** (un acteur nommé répond de chaque inscription) ; **supervision** (aucune partie ne vérifie sa propre affirmation). Fins principales : **Épanouissement** et **Continuité**.
 - À lire avec :
   - [Chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*norme de preuve appliquée par le siège de vérification aux déclarations du consignateur et des parties*) ;
-  - [Bonne foi](../../core_05.035_band_accountability.md#good-faith) (*présomption de franchise, et non d’exactitude*) ;
-  - [Contestabilité](../../core_05.035_band_accountability.md#contestability) et
+  - [Bonne foi](../../definitions/truth_and_publication.md#good-faith) (*présomption de franchise, et non d’exactitude*) ;
+  - [Contestabilité](../../definitions/accountability_and_redress.md#contestability) et
   - [Article XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*une contestation inscrite au dossier de statut est consignée et acheminée avant tout dépôt*) ;
   - [Chapitre quinze §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*contestation de dossiers de statut une fois parvenus à un forum*) ;
   - [Chapitre quinze §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*délais par niveau que la garde ne peut prolonger*) et
@@ -974,7 +974,7 @@ Les propos formulés après coup par un consignateur antérieur sont évalués s
 - **Appui, réfutation, accord :** l’appui du consignateur antérieur ne vérifie pas à lui seul une contribution ; sa réfutation ne la réfute pas à elle seule ; son accord avec le sujet ou avec une partie contestante ne tranche rien à lui seul.
 - **Disponibilité :** la disponibilité ou l’indisponibilité du consignateur antérieur ne suspend ni ne termine le dossier de statut. S’il est impossible de le joindre, le dossier le signale et se poursuit à partir des autres éléments vérifiés.
 - **Qui apprécie le poids :** le poids accordé à une déclaration de consignateur relève des chapitres deux à quatre et du siège de vérification, et non d’une question de garde.
-- **Bonne foi et exactitude :** en l’absence d’indice contraire, l’autorité de vérification reçoit une déclaration du consignateur comme présentée de [bonne foi](../../core_05.035_band_accountability.md#good-faith), mais la bonne foi concerne la franchise, non l’exactitude ; celle-ci s’établit par corroboration conformément à la [Norme de preuve de conformité du chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Bonne foi et exactitude :** en l’absence d’indice contraire, l’autorité de vérification reçoit une déclaration du consignateur comme présentée de [bonne foi](../../definitions/truth_and_publication.md#good-faith), mais la bonne foi concerne la franchise, non l’exactitude ; celle-ci s’établit par corroboration conformément à la [Norme de preuve de conformité du chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Déclarations corroborées :** une déclaration concordant avec les journaux contemporains, les versions antérieures, les audits ou une validation indépendante a le poids de ces éléments.
 - **Déclarations isolées :** une déclaration isolée constitue une attestation et ne satisfait pas à elle seule la charge de la preuve. À cette fin, la déclaration d’un demandeur, d’un sujet, d’une partie contestante ou d’un service situé dans sa ligne de contrôle est une auto-attestation.
 - **Déclarations expliquant une omission :** si une déclaration explique *pourquoi* le dossier de statut est resté inchangé — par exemple si le consignateur antérieur indique qu’un élément a été omis faute de vérification — elle constitue une preuve de l’état du dossier à l’époque et de ce qui n’était pas vérifié alors. Elle ne décide pas si le fait omis a été vérifié depuis ; le siège de vérification tranche cette question à partir des pièces actuelles.
@@ -1001,8 +1001,8 @@ Chaque modification d’un dossier de statut laisse une trace selon les modalit�
 
 Dès sa réception, une contestation est traitée comme suit :
 
-- **Un état, pas une suspension :** l’état [*contesté*](../../core_05.035_band_accountability.md#under-challenge) n’est pas une suspension : le dossier de statut reste consultable et ses versions antérieures restent en place. Le recours à la version contestée pour produire un effet relevant du chapitre treize n’est suspendu que si le siège de contestation ou un forum l’ordonne.
-- **Consigner, définir l’état, notifier, acheminer :** la [contestabilité](../../core_05.035_band_accountability.md#contestability) ne commence pas devant un forum. Lorsqu’une partie affectée conteste un dossier de statut, une version ou un effet qui en découlerait — auprès du gardien, de l’autorité chargée de l’ouverture du dossier ou de tout service de l’institution — le gardien, dès réception :
+- **Un état, pas une suspension :** l’état [*contesté*](../../definitions/accountability_and_redress.md#under-challenge) n’est pas une suspension : le dossier de statut reste consultable et ses versions antérieures restent en place. Le recours à la version contestée pour produire un effet relevant du chapitre treize n’est suspendu que si le siège de contestation ou un forum l’ordonne.
+- **Consigner, définir l’état, notifier, acheminer :** la [contestabilité](../../definitions/accountability_and_redress.md#contestability) ne commence pas devant un forum. Lorsqu’une partie affectée conteste un dossier de statut, une version ou un effet qui en découlerait — auprès du gardien, de l’autorité chargée de l’ouverture du dossier ou de tout service de l’institution — le gardien, dès réception :
   - **Consigne :** consigne la contestation au dossier de statut selon la règle *Inscription attribuée* ci-dessus ;
   - **Définit l’état :** définit l’état de révision comme *contesté* conformément au **§4.1** ;
   - **Notifie :** avise le sujet et tout demandeur ; et

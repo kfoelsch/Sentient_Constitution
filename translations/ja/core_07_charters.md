@@ -10,7 +10,7 @@
 > このファイルは**感知者憲法の一部**であり、他の番号付き `core_*` ファイルと合わせて一つの本文として読まれた場合にのみ拘束力を持つ。本章は**第七章**であり、システムおよび機関が公開する範囲文書、すなわちシステム憲章と機関憲章の最低基準を定める。第六章の権利の床の後、第八章の前に置かれ、第八章は重大な拘束力を持つ行為における各席を分離する。
 >
 > - **憲法上の所管：**システムがシステム憲章を公表しなければならない場合、機関が機関憲章を公表しなければならない場合（L級以上は必須、P級は任意）、各憲章の最低記載事項、変更・審査の方法、および対象職務の保持者の地位と真正性に関する成立審査。
-> - **定義の所在：**[システム憲章](../../core_05.040_band_continuity.md#system-charter)、[機関憲章](../../core_05.040_band_continuity.md#institutional-charter)、[憲章役割図](../../core_05.040_band_continuity.md#charter-role-map)、[憲章主体](../../core_05.040_band_continuity.md#chartered-party)、[運営主体](../../core_05.050_band_oversight.md#operating-party)は第5章で定義される。本章はこれらを適用し、再定義しない。
+> - **定義の所在：**[システム憲章](../../core_05.040_band_continuity.md#system-charter)、[機関憲章](../../core_05.040_band_continuity.md#institutional-charter)、[憲章役割図](../../core_05.040_band_continuity.md#charter-role-map)、[憲章主体](../../core_05.040_band_continuity.md#chartered-party)、[運営主体](../../definitions/materiality_and_scrutiny.md#operating-party)は第5章で定義される。本章はこれらを適用し、再定義しない。
 > - **実装責任者：** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template)（*システム憲章・機関憲章の内容、審査、および成立テンプレート*）には、完全な項目テンプレート、審査チェックリスト、成立手続、および成立審査声明テンプレートが定められている。より厳格にすることや項目を追加することはできるが、本章を狭めることはできない。その本文は、有効な採択範囲内で組み込まれた実施文書としてのみ拘束力を持つ（[第二十章 §4 採択の枠組みと権限の範囲](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority)）。本章の要件は中核本文として拘束力を持つ。
 > - **後続の利用者：** [第八章 §5 公開された配置、空席、および代替](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution)は憲章役割図を要求する。第九章は範囲と境界の所見にあたりシステム憲章を参照し、第十章は機関の成立審査声明を検査する。[第十一章 §5 記録の保管と開始権限](../../core_11.000_standing_assessment.md#5-record-custody-and-opening-authority)はこれを軌跡記録に適用する。[第十五章 §4.3 機関フォーラム](../../core_15.000_forum.md#43-institutional-forums)は機関憲章に関する紛争を扱う。
 >
@@ -24,7 +24,7 @@
 - [第 1 章 §18.1 認可された構造としてのガバナンス](core_01_c_stewardship_capacity_principles.md#181-governance-as-authorized-structure) (1.010 §18.1);
 - 小節：[§1](#1-システム憲章および機関憲章が必要となる場合)；[§2](#2-組織形成の権利と四つの限定)；[§3](#3-システム憲章および機関憲章の記載事項)；[§4](#4-憲章役割図と地位記録の保管)；[§5](#5-成立審査職務保持者の地位と真正性)；[§6](#6-保持者が成立審査に不合格の場合)；[§7](#7-修正審査範囲の不整合)。
 - 下流：[第8章](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)；[第9章](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)；[第10章](../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)；[第13章](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction)；[第14章](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)、および上記の実装文書。
-- 併読：[権限の階層と内部序列](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy)；[システム境界](../../core_05.040_band_continuity.md#system-boundaries)；[システム境界の完全性](../../core_05.040_band_continuity.md#system-boundary-integrity)；[システムの創設](../../core_05.055_band_participation.md#system-creation)；[事業の創設](../../core_05.055_band_participation.md#business-creation)。
+- 併読：[権限の階層と内部序列](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[システム境界](../../core_05.040_band_continuity.md#system-boundaries)；[システム境界の完全性](../../core_05.040_band_continuity.md#system-boundary-integrity)；[システムの創設](../../definitions/collective_choice_and_association.md#system-creation)；[事業の創設](../../definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -46,7 +46,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡関係</span></strong></summary>
 
-- 上流：[§2](#2-組織形成の権利と四つの限定)；[重要な利害](../../core_00.000_preamble.md#material-stake)；[比例性](../../core_05.035_band_accountability.md#proportionality)および章冒頭の所管に関する記載；[第1章 §18 受託者責任の規律下にある統治](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)；[監督](../../core_05.020_apex_oversight_leg.md#oversight-constitutional)；[説明責任](../../core_05.005_apex_accountability_leg.md#accountability)。
+- 上流：[§2](#2-組織形成の権利と四つの限定)；[重要な利害](../../core_00.000_preamble.md#material-stake)；[比例性](../../definitions/harm_and_proportionality.md#proportionality)および章冒頭の所管に関する記載；[第1章 §18 受託者責任の規律下にある統治](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)；[監督](../../definitions/apex_oversight_leg.md#oversight-constitutional)；[説明責任](../../definitions/apex_accountability_leg.md#accountability)。
 - 下流：[§3](#3-システム憲章および機関憲章の記載事項)；[第9章A部 §2 システム級評価](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)（9.005 §2）（*級と認証の深度*）；[第9章D部 §12.1 機関級](core_10.000_institutional_alignment_certification.md#21-institution-class)（9.020 §12.1）（*機関の級*）；級の一覧は**CS-9.305（*システム分類機構*）およびCS-9.310**にある。
 - 併読：**CI-8.205 §6**（*システム憲章および機関憲章の内容、審査、成立テンプレート*）；**CF-13.415 §5**（*機関および地域の登記官*）；**CI-9.210**（*分類に連動する機関の義務*）；[第5章 システム憲章](../../core_05.040_band_continuity.md#system-charter)；[第5章 機関憲章](../../core_05.040_band_continuity.md#institutional-charter)；[第XI-E条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*機関形成と事業創設*）。
 
@@ -57,7 +57,7 @@
 
 - [システム憲章](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [機関憲章](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [分類に応じた統治](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [分類に応じた統治](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -106,11 +106,11 @@ L級以上のシステムは[システム憲章](../../core_05.040_band_continui
 <a id="13-what-class-p-is"></a>
 #### 1.3 P級とは
 
-運営主体がP級であるのは、[領域別重要性](../../core_05.050_band_oversight.md#domain-specific-materiality)の九領域すべてで基準線を下回る間だけであり、実際には行為と影響が[私的単位](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit)の内部に留まることを意味する：
+運営主体がP級であるのは、[領域別重要性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)の九領域すべてで基準線を下回る間だけであり、実際には行為と影響が[私的単位](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)の内部に留まることを意味する：
 
 - **基準線を超える場合：**いずれか一領域で基準線を超えると、規模や名称に関係なく、**CS-9.305（*システム分類機構*）およびCS-9.310**（*システム分類機構*）に従い少なくともL級となる。
 - **全領域で基準線未満の場合：**構成員数にかかわらずP級のままである。
-- **内部にいる者：**P級かどうかは内部の者にも依存する。運営主体が基準線を超えたと知った内部の者は報告義務を負い、その報告は保護される（[領域別重要性](../../core_05.050_band_oversight.md#domain-specific-materiality)）。
+- **内部にいる者：**P級かどうかは内部の者にも依存する。運営主体が基準線を超えたと知った内部の者は報告義務を負い、その報告は保護される（[領域別重要性](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)）。
 
 第 8 章の 4 席の要件は、専用ユニット内に留まるクラス P 運営主体 の行為には適用されないため、コンピューターを持った 1 人の知覚者には 2 番目の席保持者は必要ありません。この要件は、運営主体 が [重大な拘束力のある法](../../core_05.035_band_accountability.md#materially-binding-act) を制定した日から適用され、他者が従わなければならない、または解決済みとして依存する可能性があり、これは他者に対する権限の領域の一線を超え、少なくともクラス L になります。
 
@@ -165,7 +165,7 @@ L級以上である（または新たにその級となった）憲章主体が�
 
 各期間は次のように適用する：
 
-- **応答期間：** 憲章主体は応答期間内に回答する。応答期間とは、**CF-15.445 §3.1**（*段階目標と外側の上限*）の該当ティアの受付目標であり、申立日から数える。システム憲章または機関憲章を公開するか公開日を示すか、既に公開したものを指し示すか、[領域別重要性](core_05_band_oversight.md#domain-specific-materiality)の全境界を下回ると回答し、そのための書面による説明を提出する。
+- **応答期間：** 憲章主体は応答期間内に回答する。応答期間とは、**CF-15.445 §3.1**（*段階目標と外側の上限*）の該当ティアの受付目標であり、申立日から数える。システム憲章または機関憲章を公開するか公開日を示すか、既に公開したものを指し示すか、[領域別重要性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)の全境界を下回ると回答し、そのための書面による説明を提出する。
 - **解決期間：**請求日から **CF-13.445 §3.1**（*段階目標と期限の最低基準*）の該当Tierの最終上限内に、成立審査声明とともに憲章を提出する（[§5 成立審査：職務保持者の地位と真正性](#5-成立審査職務保持者の地位と真正性)）。独立席がまだない憲章主体は、同節の規定に従い、証拠を添えた宣言として声明を提出する。
 - **基準未満だと主張する運営主体：**請求は、該当する項目の*異議申立て経路*に従う分類異議も兼ねる：
   - **期間の進行：**異議が係属中も解決期間は進行する。
@@ -242,7 +242,7 @@ flowchart TB
 
 - 上流: [§1](#1-when-system-and-institutional-charters-are-required); [記事 XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*組織の形成と事業の創出*)。
 - 下流：[§1 システム憲章および機関憲章が必要となる場合](#1-システム憲章および機関憲章が必要となる場合)；[§5 成立審査：職務保持者の地位と真正性](#5-成立審査職務保持者の地位と真正性)。
-- 併読：[臨時留保](../../core_05.035_band_accountability.md#interim-hold)；[第11章 §4.2 予防——一般的な地位ロック](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)（11.000 §4.2）；[第11章 §5.5 特別ロック](../../core_13.000_standing_integration.md#65-special-locks)（11.000 §5.5）；[第13章 §5 特定感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
+- 併読：[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)；[第11章 §4.2 予防——一般的な地位ロック](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)（11.000 §4.2）；[第11章 §5.5 特別ロック](../../core_13.000_standing_integration.md#65-special-locks)（11.000 §5.5）；[第13章 §5 特定感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
 
 </details>
 
@@ -261,7 +261,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 組織形成の権利
 
-誰でも新しいシステム、組織、ビジネスを設立することができます。その権利は [第 XI-E 条](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*組織の形成と事業の創出*) に規定されています。この章では、次に来る義務を追加します。 運営主体 が行うことが、[ドメイン固有の重要性](core_05_band_oversight.md#domain-specific-materiality) の 9 つの領域のいずれかにおいて他の人にとって重要になると、事前に、自分が行う権限を主張していることを公の場で述べなければなりません ([§1 システムと 機関憲章 が必要な場合](#1-when-system-and-institutional-charters-are-required))。 システム憲章 または 機関憲章 を採用することは、その権利や 権利の床 保護を狭める目的で読まれてはなりません。
+誰でも新しいシステム、組織、ビジネスを設立することができます。その権利は [第 XI-E 条](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*組織の形成と事業の創出*) に規定されています。この章では、次に来る義務を追加します。 運営主体 が行うことが、[ドメイン固有の重要性](definitions/materiality_and_scrutiny.md#domain-specific-materiality) の 9 つの領域のいずれかにおいて他の人にとって重要になると、事前に、自分が行う権限を主張していることを公の場で述べなければなりません ([§1 システムと 機関憲章 が必要な場合](#1-when-system-and-institutional-charters-are-required))。 システム憲章 または 機関憲章 を採用することは、その権利や 権利の床 保護を狭める目的で読まれてはなりません。
 
 **組織形成の権利が及ばないもの。**[§2.2 第一の限定：感知者に対する未解除のロック](#22-第一の限定感知者に対する未解除のロック)、[§2.3 第二の限定：具体的な検証済み事実に基づく短期の留保](#23-第二の限定具体的な検証済み事実に基づく短期の留保)、[§2.4 第三の限定：運営主体自体に対するロック](#24-第三の限定運営主体自体に対するロック)という三つの門を除き、**第XI-E条**（*機関形成と事業創設*）は次を保護しない：
 
@@ -282,7 +282,7 @@ flowchart TB
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 第二の限定：具体的な検証済み事実に基づく短期の留保
 
-管轄権を有するフォーラムが、保有者が憲章主体の表明した目的と不整合である可能性の方が高いことを示す具体的かつ検証済みの事実に基づき、特定の[臨時留保](../../core_05.035_band_accountability.md#interim-hold)を命じた場合に、この制限が適用される。命令できるのはそのフォーラムだけである（[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)）。憲章主体が自ら誰かの就任を禁じることはできない。そうすれば構成員自身の裁判官となるからである。完全な根拠は[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)にあり、この短縮形はそれに代わるものではない。
+管轄権を有するフォーラムが、保有者が憲章主体の表明した目的と不整合である可能性の方が高いことを示す具体的かつ検証済みの事実に基づき、特定の[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)を命じた場合に、この制限が適用される。命令できるのはそのフォーラムだけである（[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)）。憲章主体が自ら誰かの就任を禁じることはできない。そうすれば構成員自身の裁判官となるからである。完全な根拠は[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)にあり、この短縮形はそれに代わるものではない。
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 第三の限定：運営主体自体に対するロック
@@ -393,7 +393,7 @@ flowchart TB
 システム憲章または機関憲章には、級に応じて調整される事項とされない事項がある：
 
 - **調整される事項：**憲章の詳細さ、審査頻度、審査の独立性は級と[重要な利害](../../core_00.000_preamble.md#material-stake)に応じて調整する。
-- **L級：**[分類に応じた統治](../../core_05.050_band_oversight.md#classification-scaled-governance)が認める場合、L級のシステムまたは機関の憲章は簡潔にし、記録も簡略化できる。ただし必須項目すべてを扱わなければならない。
+- **L級：**[分類に応じた統治](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)が認める場合、L級のシステムまたは機関の憲章は簡潔にし、記録も簡略化できる。ただし必須項目すべてを扱わなければならない。
 - **審査頻度：**憲章は審査の頻度を決めない。頻度は級に基づく。
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -596,7 +596,7 @@ flowchart TB
 
 - 上流：[§2](#2-組織形成の権利と四つの限定)；[§1.5](#15-システム憲章または機関憲章の期限)；[§3](#3-システム憲章および機関憲章の記載事項)；[§4](#4-憲章役割図と地位記録の保管)；[第XI-E条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*機関形成と事業創設*）；[システムが報いるもの](../../core_00.000_preamble.md#what-systems-reward)と[二つの根本的な問い](../../core_00.000_preamble.md#two-fundamental-questions)；[第1章 §19.1.4 役割の深さと重要責任の経路](../../core_01.010_stewardship_capacity_principles.md#1914-role-depth-and-material-responsibility-pathways)（1.015 §19.1.4）；[第1章 §19.4 不整合の是正と取り込みへの対処](../../core_01.010_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)；[第11章 §4.2 予防—一般的な地位ロック](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)、[§5.5 特別ロック](../../core_13.000_standing_integration.md#65-special-locks)、[§6.2 能力基準と許可](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)。
 - 下流：[§6 保持者が成立審査に不合格の場合](#6-保持者が成立審査に不合格の場合)；[第9章D部 §12.2 常時行う機関評価](../../core_09.015_institutional_alignment_certification.md#122-institutional-evaluation-always)（項目7、*フォーラムが声明を検証する*）；[第9章A部 §3.3 統治、インセンティブ、異議可能性の規律](core_09.000_system_alignment_certification_evaluation.md#31-governance-incentive-and-contestability-discipline)；声明テンプレートは**CI-8.205 §6**（*システム憲章および機関憲章の内容、審査、成立テンプレート*）。
-- 併読：[実質的統制線](../../core_05.035_band_accountability.md#material-control-line)；[地位記録](../../core_05.035_band_accountability.md#standing-record)；[保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)；[第1章 §17.5 抵抗する義務](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)；**CI-14.205 §2**（*役割基準、任命基準、解任経路*）；**CI-8.210**（*利益相反の完全性、取り込み・腐敗の防止*）。
+- 併読：[実質的統制線](../../core_05.035_band_accountability.md#material-control-line)；[地位記録](../../core_05.035_band_accountability.md#standing-record)；[保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)；[第1章 §17.5 抵抗する義務](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)；**CI-14.205 §2**（*役割基準、任命基準、解任経路*）；**CI-8.210**（*利益相反の完全性、取り込み・腐敗の防止*）。
 
 </details>
 
@@ -624,7 +624,7 @@ flowchart TB
 感知者が対象職務に就く前に、憲章主体は次を確認して記録する：
 
 - [軌跡ロック](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks)または[特別ロック](../../core_13.000_standing_integration.md#65-special-locks)（[機関権限軌跡ロック](../../core_13.000_standing_integration.md#65-special-locks)を含む）が有効で、当該役職の対象経路を妨げていないこと（**第XI-E条**（*機関の成立と事業の設立*）における未解除ロックのゲート）；
-- 当該職務について感知者に有効な[臨時留保](../../core_05.035_band_accountability.md#interim-hold)（**第XI-E条**（*機関形成と事業創設*））がないこと。
+- 当該職務について感知者に有効な[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)（**第XI-E条**（*機関形成と事業創設*））がないこと。
 - その対象経路について公表された[能力基準](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances)を満たし、対象経路が適格証明を要求する場合はそれを有すること；および
 - 各利益相反を**CI-8.210**（*利益相反の完全性、取り込み防止、および腐敗防止*）に従って開示し、保有者から独立した席が解消すること、ならびに**CI-16.205 §2**（*役割基準、任命基準、および解任経路*）の待機期間があれば遵守すること。
 
@@ -642,7 +642,7 @@ flowchart TB
 - **行為：**同じ機能において保持者が検証可能な形で行ったこと。これには隠蔽、報告者への報復、同種の審査の無効化に関する検証済み記録、および[§5.5 保持者が述べたこと](#55-保持者が述べたこと)に基づく検証済み発言を含む。
   - 記録がないことは不良記録ではない。初めての創立者は履歴がないという理由だけで真正性審査に不合格にならない。
   - 記録がない場合、成立審査は保持者が今何を約束し、何をするかを見る。憲章主体が行わないと定めた限界に書面で同意し、独立当事者による審査を受け入れ、自分に関する認定に異議があれば異議申立て経路を使う。
-- **保護された発言:** 保持者には、違法または違憲の指示を拒否する実効的な経路（[第1章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）と、憲法違反、重大な危害、安全または真実に関する失敗、腐敗、取り込み、虐待、報復、必要な審査の妨害について合理的な疑いを保護付きで報告する経路（[保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)）があります。憲章主体は、いずれかの経路を誠実に利用した保持者を処罰してはなりません。
+- **保護された発言:** 保持者には、違法または違憲の指示を拒否する実効的な経路（[第1章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）と、憲法違反、重大な危害、安全または真実に関する失敗、腐敗、取り込み、虐待、報復、必要な審査の妨害について合理的な疑いを保護付きで報告する経路（[保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）があります。憲章主体は、いずれかの経路を誠実に利用した保持者を処罰してはなりません。
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 成立審査が証拠として使えるもの
@@ -668,7 +668,7 @@ flowchart TB
 - **重み：**
   - 危害を加える意図と、憲章主体または職務が影響を与える他者の公正な扱いとの不整合を示す証拠となる。
   - 保持者の職務または憲章主体が当該他者に対する権限を与える場合、重みは増す。
-  - 発言だけでは[臨時留保](../../core_05.035_band_accountability.md#interim-hold)の要件を決して満たさない。留保には行為、統制、報酬に関する独立した検証済み事実も必要である。
+  - 発言だけでは[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)の要件を決して満たさない。留保には行為、統制、報酬に関する独立した検証済み事実も必要である。
   - 発言が根拠に含まれる場合、明確な検証済み証拠で示す。疑いが残れば留保に不利に扱い、発言内容を理由とする制限に適用される最高水準の審査を適用したことを記録する（[**第XI-B条**（*表現*）](../../core_06.005_rights_part_b.md#article-xi-b-expression)）。
 - **証拠にならないもの：**集団、考え、機関が誤っているという意見、厳しい批判、合法的な異議、風刺、引用、報道、学術研究は、他者への危害や差別的取扱いを述べたり求めたりしないため証拠とならない。不快感や意見の相違だけでは危害ではない（[**第XI-G条**（*集団的危害の境界と執行インターフェース*）](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)）。
 - **認定方法：**発言を検証し、文脈に沿って読む。すでに公開されている内容、憲章主体または職務について・その場で述べられた内容、または保護された報告から得る。憲章主体は創立者や保持者の私的な発言・交友関係を探るため監視してはならない。
@@ -758,7 +758,7 @@ flowchart TB
 
 - 上流：[§5](#5-成立審査職務保持者の地位と真正性)；[§2](#2-組織形成の権利と四つの限定)；[§1.6](#16-システム憲章機関憲章がない場合)；[第XI-E条](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*機関形成と事業創設*）；[第13章 §5 特定感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)（13.000 §5）。
 - 下流：[第9章D部 §13.5 機関の是正準備、拒否、取消し](core_10.000_institutional_alignment_certification.md#7-certification-outcomes)（9.020 §13.5）；[第8章 §3 独立性、利益相反、統制線](../../core_08.000_functional_independence_separation_of_duties.md#3-independence-conflict-and-control-lines)（8.000 §3）；**CI-11.210**（*機関の失敗と解散*）；**CI-11.215**（*機関の説明責任と制裁*）；**CJS-5.125 §15**（*説明責任：構造審査、是正の緊急性、開示条件*）。
-- 併せて読む：[臨時留保](../../core_05.035_band_accountability.md#interim-hold)；[停止](../../core_05.035_band_accountability.md#stay)；**CI-16.205 §2**（*役割基準、任命基準、および解任経路*）。
+- 併せて読む：[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)；[停止](../../core_05.035_band_accountability.md#stay)；**CI-16.205 §2**（*役割基準、任命基準、および解任経路*）。
 
 </details>
 
@@ -794,7 +794,7 @@ flowchart TB
 成立審査で臨時留保を支持する事実が見つかることがある。その場合、次のように扱う：
 
 - **付託：**事実が具体的かつ検証済みであり、保持者が憲章主体の表明目的と不整合である可能性がより高い場合、憲章主体は管轄フォーラムに付託する。
-- **留保を発令できる者：**[臨時留保](../../core_05.035_band_accountability.md#interim-hold)は、[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)に基づき当該フォーラムだけが発令できる。対象役職の保有者については成立時だけでなく、いつでも発令できる。
+- **留保を発令できる者：**[臨時留保](../../definitions/accountability_and_redress.md#interim-hold)は、[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)に基づき当該フォーラムだけが発令できる。対象役職の保有者については成立時だけでなく、いつでも発令できる。
 - **憲章主体自身の判断ではない：**自らの構成員を自ら裁くことになるため、憲章主体が独自に職務から排除することはできない。
 - **フォーラムに必要なもの：**事実が具体的で検証済みであり、危険が現実である可能性の方が高く、他者に対する重大な危害、または待つことのできない機関、フォーラム、認証の監督を妨げる危険を示し、より狭い保護策では不十分な場合に限り、フォーラムは留保を発令できる。完全な検査基準は[第十五章 §5 指名された感知者の経路に対する臨時留保](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)に定める。
 
@@ -928,7 +928,7 @@ flowchart TB
 
 - **頻度：**級に応じて[第13章 §6 迅速な解決、重要性Tier、遅延防止の規律](../../core_15.000_forum.md#review-cadence)（*審査頻度*）が定める周期で行う。
 - **早期審査の契機：**
-  - 実際または予測上の危害が適用義務を変えるほど重大な事件、または関連事件の連続が発生した（[重要性](../../core_05.050_band_oversight.md#materiality)）。
+  - 実際または予測上の危害が適用義務を変えるほど重大な事件、または関連事件の連続が発生した（[重要性](../../definitions/materiality_and_scrutiny.md#materiality)）。
   - 依存関係が増えた。
   - 級が変わった。
   - 信頼できる異議が出た。
@@ -946,7 +946,7 @@ flowchart TB
   - 対象職務を声明に記載した感知者が今も担っているか。
   - 各保持者に指示、資金提供、交代、報奨を行える者が声明の記載どおりか。
   - 各保持者の給与その他の報酬が声明の記載どおりか。
-- 各保有者には、違法または憲法違反の指示を拒否し ([第 1 章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))、憲法違反、重大な危害、安全性または真実性の欠如、汚職、捕獲、虐待、報復、または必要な審査の妨害の合理的な疑いについて保護された報告を作成する有効な方法がまだあります ([保護された報告(内部告発)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))。
+- 各保有者には、違法または憲法違反の指示を拒否し ([第 1 章 §17.5 抵抗する義務](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))、憲法違反、重大な危害、安全性または真実性の欠如、汚職、捕獲、虐待、報復、または必要な審査の妨害の合理的な疑いについて保護された報告を作成する有効な方法がまだあります ([保護された報告(内部告発)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))。
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 システムの追加、退役、統合

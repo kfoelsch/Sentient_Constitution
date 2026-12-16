@@ -4,7 +4,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*), and its §13 was §4 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen](core_17.000_forum_families_escalation_timeliness_support.md#chapter-seventeen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-16.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-16.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-16.460** (*Emergency adjudication*), and its §13 was §4 of **CF-16.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
 > **Upstream:** [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession).
 > **Read with:** [Chapter Seventeen §5.1 Emergency Measures and Continuation Burden](core_17.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden).
@@ -86,8 +86,8 @@ In any degraded or emergency mode, the system must preserve at minimum:
 
 - intake for urgent matters;
 - emergency interim-relief authority;
-- routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation), and safety-critical cases;
-- record preservation and chain of custody under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+- routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and safety-critical cases;
+- record preservation and chain of custody under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - a way to challenge emergency orders;
 - a path to restore ordinary forum review when feasible.
 
@@ -154,7 +154,7 @@ Restoration from family-capture continuity requires independent findings that th
 Where capacity is insufficient for normal operations, forums must prioritize:
 
 - matters involving imminent loss of life or irreversible harm;
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation) needs likely to become impossible if delayed;
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
 - detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window** ([Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
 - inability-to-form and anti-self-judging cases that block lawful merits adjudication;
 - matters where delay would predictably extinguish practical remedy.
@@ -200,7 +200,7 @@ The following are presumptively non-compliant unless clearly justified and corre
 
 - indefinite emergency forum mode without reauthorization;
 - emergency quorum use that concentrates durable control;
-- loss of docket identity or chain of custody under [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+- loss of docket identity or chain of custody under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - emergency orders with no later review path;
 - continuity activation used to bypass recusal, anti-self-judging, or publication obligations;
 - family-capture restoration controlled by the displaced or compromised family;
@@ -213,13 +213,13 @@ The following are presumptively non-compliant unless clearly justified and corre
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Dependency](subcore_03.075_band_continuity_3.md#dependency) · [O](subcore_03.075_band_continuity_3.md#dependency) · [M](subcore_03.075_band_continuity_3.md#dependency-a) · [A](subcore_03.075_band_continuity_3.md#dependency-a) · [C](subcore_03.075_band_continuity_3.md#dependency-c)
-- [Adjudication and Dispute Resolution](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [O](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution) · [M](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Authority Stack and Internal Hierarchy](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [O](subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy) · [M](subcore_03.080_band_integrative.md#authority-stack-a) · [A](subcore_03.080_band_integrative.md#authority-stack-a) · [C](subcore_03.080_band_integrative.md#authority-stack-c)
-- [Governance](subcore_03.070_band_accountability_2.md#governance) · [O](subcore_03.070_band_accountability_2.md#governance) · [M](subcore_03.070_band_accountability_2.md#governance-a) · [A](subcore_03.070_band_accountability_2.md#governance-a) · [C](subcore_03.070_band_accountability_2.md#governance-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Procedural Fairness](subcore_03.090_band_participation.md#procedural-fairness) · [O](subcore_03.090_band_participation.md#procedural-fairness) · [M](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [A](subcore_03.090_band_participation.md#procedural-fairness-constitutional-a) · [C](subcore_03.090_band_participation.md#procedural-fairness-constitutional-c)
-- [System Capture](subcore_03.075_band_continuity_3.md#system-capture) · [O](subcore_03.075_band_continuity_3.md#system-capture) · [M](subcore_03.075_band_continuity_3.md#system-capture-a) · [A](subcore_03.075_band_continuity_3.md#system-capture-a) · [C](subcore_03.075_band_continuity_3.md#system-capture-c)
+- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Adjudication and Dispute Resolution](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [Governance](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 

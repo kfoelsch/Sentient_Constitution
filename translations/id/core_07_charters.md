@@ -10,7 +10,7 @@
 > Berkas ini **merupakan bagian dari Konstitusi Makhluk Sadar** dan **hanya mengikat bersama-sama** dengan berkas `core_*` bernomor lainnya yang dibaca sebagai satu teks. Berkas ini memuat **Bab Tujuh**: lantai minimum bagi dokumen lingkup terbitan suatu sistem dan institusi: Piagam Sistem dan Piagam Institusi. Bab ini menyusul Lantai Hak Bab Enam dan mendahului [Bab Delapan](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), yang memisahkan kursi-kursi di dalam setiap tindakan yang mengikat secara material.
 >
 > - **Pemilik konstitusional:** kapan sistem wajib menerbitkan Piagam Sistem dan kapan institusi wajib menerbitkan Piagam Institusi (wajib untuk Kelas L atau lebih tinggi, sukarela untuk Kelas P), isi minimum masing-masing, cara mengubah dan meninjaunya, serta pemeriksaan pembentukan atas status dan keaslian pemegang jabatan yang tercakup.
-> - **Rumah definisi:** [Piagam Sistem](../../core_05.040_band_continuity.md#system-charter), [Piagam Institusi](../../core_05.040_band_continuity.md#institutional-charter), [Peta Peran Piagam](../../core_05.040_band_continuity.md#charter-role-map), [Pihak Berpiagam](../../core_05.040_band_continuity.md#chartered-party), dan [Pihak Pengoperasi](../../core_05.050_band_oversight.md#operating-party) didefinisikan di Bab Lima. Bab ini menerapkan istilah-istilah tersebut tanpa mendefinisikannya ulang.
+> - **Rumah definisi:** [Piagam Sistem](../../core_05.040_band_continuity.md#system-charter), [Piagam Institusi](../../core_05.040_band_continuity.md#institutional-charter), [Peta Peran Piagam](../../core_05.040_band_continuity.md#charter-role-map), [Pihak Berpiagam](../../core_05.040_band_continuity.md#chartered-party), dan [Pihak Pengoperasi](../../definitions/materiality_and_scrutiny.md#operating-party) didefinisikan di Bab Lima. Bab ini menerapkan istilah-istilah tersebut tanpa mendefinisikannya ulang.
 > - **Pemilik implementasi:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*isi Piagam Sistem dan Piagam Institusi, peninjauan, dan templat pembentukan*) memuat templat bidang lengkap, daftar periksa peninjauan, prosedur pembentukan, dan templat pernyataan pemeriksaan pembentukan. Isinya boleh lebih ketat dan boleh menambahkan bidang, tetapi tidak boleh mempersempit bab ini. Teksnya mengikat sebagai teks implementasi yang diinkorporasikan hanya dalam lingkup adopsi yang sah (../../[Bab Dua Puluh §4 Kerangka adopsi dan lingkup kewenangan](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority)); persyaratan dalam bab ini mengikat sebagai teks inti.
 > - **Pengguna hilir:** [Bab Delapan §5 Penempatan, kekosongan, dan penggantian yang dipublikasikan](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution) mensyaratkan Peta Peran Piagam. Bab Sembilan membaca Piagam Sistem untuk temuan lingkup dan batas, dan Bab Sepuluh menguji pernyataan pemeriksaan pembentukan suatu Institusi. [Bab Sebelas §5 Penitipan catatan dan kewenangan pembukaan](../../core_11.000_standing_assessment.md#5-record-custody-and-opening-authority) menerapkannya pada catatan status. [Bab Lima Belas §4.3 Forum Institusional](../../core_15.000_forum.md#43-institutional-forums) memeriksa sengketa mengenai Piagam Institusi.
 >
@@ -41,11 +41,11 @@
   - [Bab Lima Belas](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000);
   - [Bab Enam Belas](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship) (16.000); serta teks implementasi yang disebut di atas.
 - Baca bersama:
-  - [Tumpukan Kewenangan dan Hierarki Internal](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Tumpukan Kewenangan dan Hierarki Internal](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Batas Sistem](../../core_05.040_band_continuity.md#system-boundaries);
   - [Integritas Batas Sistem](../../core_05.040_band_continuity.md#system-boundary-integrity);
-  - [Penciptaan Sistem](../../core_05.055_band_participation.md#system-creation);
-  - [Pendirian Usaha](../../core_05.055_band_participation.md#business-creation).
+  - [Penciptaan Sistem](../../definitions/collective_choice_and_association.md#system-creation);
+  - [Pendirian Usaha](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -71,10 +71,10 @@ Bab-bab lain mengatur definisi, aturan kursi, kunci status, serta aturan pengamb
 - Hulu:
   - [§2](#2-hak-untuk-membentuk-dan-empat-batas-sempit);
   - [taruhan material](../../core_00.000_preamble.md#material-stake);
-  - [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality); klaim pemilik pada pembukaan bab;
+  - [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality); klaim pemilik pada pembukaan bab;
 - [Bab Satu §18 Tata Kelola Di Bawah Disiplin pengelolaan bertanggung jawab](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.010 §18);
-  - [Pengawasan](../../core_05.020_apex_oversight_leg.md#oversight-constitutional);
-  - [Pertanggungjawaban](../../core_05.005_apex_accountability_leg.md#accountability).
+  - [Pengawasan](../../definitions/apex_oversight_leg.md#oversight-constitutional);
+  - [Pertanggungjawaban](../../definitions/apex_accountability_leg.md#accountability).
 - Hilir: [§3](#3-hal-yang-wajib-dinyatakan-piagam-sistem-dan-piagam-institusi); [Bab Sembilan Bagian A §2 Evaluasi Kelas Sistem](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9.005 §2) (*kelas dan kedalaman sertifikasi*); [Bab Sembilan Bagian D §12.1 Kelas Institusi](core_10.000_institutional_alignment_certification.md#21-institution-class) (*kelas suatu Institusi*); **CS-9.305 (*Mekanisme klasifikasi sistem*) dan CS-9.310** (*Mekanisme klasifikasi sistem*) untuk katalog kelas.
 - Baca bersama:
   - **CI-8.205 §6** (*Isi Piagam Sistem dan Piagam Institusi, tinjauan, dan templat pembentukan*);
@@ -91,13 +91,13 @@ Bab-bab lain mengatur definisi, aturan kursi, kunci status, serta aturan pengamb
 
 - [Piagam Sistem](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [Piagam Institusi](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [Tata Kelola yang Disesuaikan dengan Klasifikasi](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [Tata Kelola yang Disesuaikan dengan Klasifikasi](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*Dalam istilah sederhana: sebelum siapa pun dapat menilai apakah suatu sistem atau institusi tetap berada dalam batas-batasnya, batas itu harus tertulis dan dapat dibaca semua orang. Sistem yang secara material memengaruhi pihak lain dalam salah satu dari sembilan ranah [Materialitas Spesifik Ranah](../../core_05.050_band_oversight.md#domain-specific-materiality) perlu menerbitkan Piagam Sistem. Institusi menerbitkan piagam yang sesuai dengan sistem yang dijalankannya. Kelas P bersifat sukarela: kelompok menjahit yang memberikan selimut kepada pengungsi menjadi contohnya.*
+*Dalam istilah sederhana: sebelum siapa pun dapat menilai apakah suatu sistem atau institusi tetap berada dalam batas-batasnya, batas itu harus tertulis dan dapat dibaca semua orang. Sistem yang secara material memengaruhi pihak lain dalam salah satu dari sembilan ranah [Materialitas Spesifik Ranah](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) perlu menerbitkan Piagam Sistem. Institusi menerbitkan piagam yang sesuai dengan sistem yang dijalankannya. Kelas P bersifat sukarela: kelompok menjahit yang memberikan selimut kepada pengungsi menjadi contohnya.*
 
 Piagam Sistem atau Piagam Institusi adalah lingkup terbitan suatu Pihak Berpiagam: apa yang diklaimnya berwenang untuk dilakukan, apa yang tidak, dan siapa yang menduduki setiap kursi ketika pihak itu bertindak. Lingkup tersebut menjadi dasar penempatan kursi-kursi di Bab Delapan dan menjadi pembanding sertifikasi Bab Sembilan terhadap operasi nyata. Kewajiban Pihak Pengoperasi untuk menerbitkan piagam bergantung pada kelasnya: **wajib untuk Kelas L atau lebih tinggi, sukarela untuk Kelas P.** Jika wajib menerbitkannya, piagam itu juga harus dijaga agar tetap akurat.
 
@@ -140,11 +140,11 @@ Kelas suatu Pihak Berpiagam menentukan apakah penerbitan piagam diwajibkan atau 
 <a id="13-what-class-p-is"></a>
 #### 1.3 Apa itu Kelas P
 
-Pihak Pengoperasi hanya berkategori Kelas P selama kegiatannya tetap berada di bawah ambang di setiap sembilan ranah [Materialitas Spesifik Ranah](../../core_05.050_band_oversight.md#domain-specific-materiality). Dalam praktiknya, tindakan dan dampaknya harus tetap berada di dalam [unit privat](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit):
+Pihak Pengoperasi hanya berkategori Kelas P selama kegiatannya tetap berada di bawah ambang di setiap sembilan ranah [Materialitas Spesifik Ranah](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality). Dalam praktiknya, tindakan dan dampaknya harus tetap berada di dalam [unit privat](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit):
 
 - **Melintasi garis:** Melintasi garis di salah satu domain menjadikannya setidaknya Kelas L di bawah **CS-9.305 (*Mesin klasifikasi sistem*) dan CS-9.310** (*Klasifikasi dampak sistem*), apa pun ukurannya atau apa sebutannya.
 - **Tetap di bawah setiap ambang:** jumlah anggota tidak mengubah statusnya; ia tetap Kelas P.
-- **Orang-orang di dalamnya:** Kelas P juga bergantung pada pihak yang berada di dalamnya. Siapa pun di dalam yang melihat Pihak Pengoperasi melampaui suatu ambang wajib melaporkannya, dan laporan tersebut dilindungi ([Materialitas Spesifik Ranah](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **Orang-orang di dalamnya:** Kelas P juga bergantung pada pihak yang berada di dalamnya. Siapa pun di dalam yang melihat Pihak Pengoperasi melampaui suatu ambang wajib melaporkannya, dan laporan tersebut dilindungi ([Materialitas Spesifik Ranah](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 Persyaratan Empat Kursi di Bab Delapan tidak berlaku untuk tindakan Pihak Operasi Kelas P, yang tinggal di dalam unit pribadinya, jadi satu orang yang memiliki komputer tidak memerlukan pemegang kursi kedua. Persyaratan ini berlaku sejak Pihak Pengoperasi mengambil [Undang-Undang yang Mengikat Secara Material](../../core_05.035_band_accountability.md#materially-binding-act) yang harus diikuti atau diandalkan oleh pihak lain setelah diselesaikan, yang melewati batas dalam domain otoritas atas pihak lain dan menjadikannya setidaknya Kelas L.
 
@@ -199,7 +199,7 @@ Tingkat yang berlaku berasal dari **CF-15.445 §3.1** (*Target tahap dan batas l
 
 Tenggat-tenggat itu berlaku sebagai berikut:
 
-- **Jendela tanggapan:** Pihak Berpiagam menanggapi dalam jendela tanggapan, yaitu target penerimaan Tingkat yang sesuai dalam **CF-15.445 §3.1** (*Target tahap dan batas luar*), dihitung sejak permintaan. Pihak Berpiagam menerbitkan Piagam Sistem atau Piagam Institusi, menyebutkan tanggal penerbitannya, menunjuk dokumen yang telah diterbitkan, atau menjawab bahwa semua ambang [Materialitas Spesifik-Domain](core_05_band_oversight.md#domain-specific-materiality) belum terlampaui serta menyampaikan bukti tertulis yang diwajibkan untuk hal itu.
+- **Jendela tanggapan:** Pihak Berpiagam menanggapi dalam jendela tanggapan, yaitu target penerimaan Tingkat yang sesuai dalam **CF-15.445 §3.1** (*Target tahap dan batas luar*), dihitung sejak permintaan. Pihak Berpiagam menerbitkan Piagam Sistem atau Piagam Institusi, menyebutkan tanggal penerbitannya, menunjuk dokumen yang telah diterbitkan, atau menjawab bahwa semua ambang [Materialitas Spesifik-Domain](definitions/materiality_and_scrutiny.md#domain-specific-materiality) belum terlampaui serta menyampaikan bukti tertulis yang diwajibkan untuk hal itu.
 - **Jendela penyelesaian:** Piagam Sistem atau Piagam Institusi harus diserahkan dalam jendela penyelesaian, yaitu batas luar Tingkat yang sesuai dalam **CF-15.445 §3.1** (*Target tahap dan batas luar*), dihitung sejak permintaan, bersama pernyataan pemeriksaan pembentukan yang menyertainya ([§5 Pemeriksaan Pembentukan: Status dan Keaslian Pemegang Jabatan](#5-formation-check-office-holder-standing-and-authenticity)). Pihak Berpiagam yang belum memiliki kursi independen mengajukan pernyataan sebagai deklarasi beserta buktinya, sebagaimana diatur dalam bagian tersebut.
 - **Pihak Pengoperasi menyatakan berada di bawah ambang:** permintaan itu juga menjadi tantangan klasifikasi menurut jalur *Challenge route* pada entri terkait:
   - **Tenggat tetap berjalan:** tenggat penyelesaian tetap berjalan selama tantangan menunggu putusan.
@@ -279,7 +279,7 @@ flowchart TB
 - Hulu: [§1](#1-when-system-and-institutional-charters-are-required); [Pasal XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Pembentukan Kelembagaan dan Penciptaan Usaha*).
 - Hilir: [§1](#1-kapan-piagam-sistem-dan-piagam-institusi-diwajibkan); [§5 Pemeriksaan Pembentukan: Status dan Keaslian Pemegang Jabatan](#5-pemeriksaan-pembentukan-status-dan-keaslian-pemegang-jabatan).
 - Baca bersama:
-  - [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold);
+  - [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold);
   - [Bab Sebelas §4.2 Pencegahan — kunci status umum](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) (11.000 §4.2);
   - [Bab Sebelas §5.5 Kunci khusus](../../core_13.000_standing_integration.md#65-special-locks) (11.000 §5.5);
   - [Bab Tiga Belas §5 Penahanan sementara pada jalur makhluk sadar tertentu](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
@@ -301,7 +301,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 Hak untuk membentuk
 
-Siapa pun boleh membentuk sistem, lembaga, atau bisnis baru. Hak itu tertuang dalam [Pasal XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Pembentukan Kelembagaan dan Penciptaan Usaha*). Bab ini menambahkan tugas berikutnya. Ketika apa yang dilakukan suatu Pihak Pengoperasian dianggap penting bagi pihak lain di salah satu dari sembilan bidang [Materialitas Spesifik Domain](core_05_band_oversight.md#domain-specific-materiality), Pihak Pengoperasi harus menyatakan di depan umum, sebelumnya, apa yang menjadi kewenangannya untuk dilakukan ([§1 Ketika Piagam Sistem dan Kelembagaan Diperlukan](#1-when-system-and-institutional-charters-are-required)). Mengadopsi Piagam Sistem atau Piagam Kelembagaan tidak boleh dianggap mempersempit hak tersebut, atau perlindungan Lantai Hak apa pun.
+Siapa pun boleh membentuk sistem, lembaga, atau bisnis baru. Hak itu tertuang dalam [Pasal XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Pembentukan Kelembagaan dan Penciptaan Usaha*). Bab ini menambahkan tugas berikutnya. Ketika apa yang dilakukan suatu Pihak Pengoperasian dianggap penting bagi pihak lain di salah satu dari sembilan bidang [Materialitas Spesifik Domain](definitions/materiality_and_scrutiny.md#domain-specific-materiality), Pihak Pengoperasi harus menyatakan di depan umum, sebelumnya, apa yang menjadi kewenangannya untuk dilakukan ([§1 Ketika Piagam Sistem dan Kelembagaan Diperlukan](#1-when-system-and-institutional-charters-are-required)). Mengadopsi Piagam Sistem atau Piagam Kelembagaan tidak boleh dianggap mempersempit hak tersebut, atau perlindungan Lantai Hak apa pun.
 
 **Hal yang tidak dilindungi hak untuk membentuk.** Selain tiga gerbang dalam [§2.2](#22-batas-pertama-kunci-yang-masih-berlaku-atas-makhluk-sadar), [§2.3](#23-batas-kedua-penahanan-singkat-atas-fakta-tertentu-yang-terverifikasi), dan [§2.4](#24-batas-ketiga-kunci-atas-pihak-pengoperasi-itu-sendiri), **Pasal XI-E** (*Pembentukan Institusi dan Pendirian Usaha*) tidak melindungi:
 
@@ -322,7 +322,7 @@ Forum memutus perkara tersebut berdasarkan Pasal itu. Konsekuensi yang diperbole
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 Batas kedua: penahanan singkat atas fakta tertentu yang terverifikasi
 
-Batas ini berlaku ketika forum yang berwenang telah memerintahkan [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) berdasarkan fakta spesifik terverifikasi yang menunjukkan bahwa pemegang lebih mungkin tidak selaras dengan tujuan yang dinyatakan Pihak Berpiagam. Hanya forum tersebut yang dapat memerintahkannya (../../[Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Pihak Berpiagam tidak dapat memutuskan sendiri untuk melarang seseorang dari suatu jabatan, karena dengan demikian ia menjadi hakim bagi anggotanya sendiri. Dasar lengkapnya adalah yang dinyatakan dalam [Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); bentuk singkat ini tidak menggantikannya.
+Batas ini berlaku ketika forum yang berwenang telah memerintahkan [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) berdasarkan fakta spesifik terverifikasi yang menunjukkan bahwa pemegang lebih mungkin tidak selaras dengan tujuan yang dinyatakan Pihak Berpiagam. Hanya forum tersebut yang dapat memerintahkannya (../../[Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Pihak Berpiagam tidak dapat memutuskan sendiri untuk melarang seseorang dari suatu jabatan, karena dengan demikian ia menjadi hakim bagi anggotanya sendiri. Dasar lengkapnya adalah yang dinyatakan dalam [Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); bentuk singkat ini tidak menggantikannya.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 Batas ketiga: kunci atas Pihak Pengoperasi itu sendiri
@@ -441,7 +441,7 @@ Subbagian ini menjelaskan klaim yang boleh dibuat dalam Piagam Sistem atau Piaga
 Sebagian isi Piagam Sistem atau Piagam Institusi disesuaikan dengan kelas, sebagian lagi tidak:
 
 - **Yang disesuaikan:** kedalaman piagam, frekuensi tinjauan, dan kemandirian peninjauannya disesuaikan dengan kelas dan [kepentingan material](../../core_00.000_preamble.md#material-stake).
-- **Kelas L:** piagam untuk Sistem atau Institusi Kelas L boleh ringkas dan memakai catatan yang lebih sederhana jika diperbolehkan oleh [Tata Kelola yang Diskalakan menurut Klasifikasi](../../core_05.050_band_oversight.md#classification-scaled-governance). Namun, setiap butir wajib tetap harus dicakup.
+- **Kelas L:** piagam untuk Sistem atau Institusi Kelas L boleh ringkas dan memakai catatan yang lebih sederhana jika diperbolehkan oleh [Tata Kelola yang Diskalakan menurut Klasifikasi](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance). Namun, setiap butir wajib tetap harus dicakup.
 - **Frekuensi tinjauan:** Piagam Sistem atau Piagam Institusi tidak menentukan seberapa sering piagam ditinjau; kelaslah yang menetapkannya.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -669,7 +669,7 @@ Tenggat yang sama berlaku bagi kursi sertifikasi. Jika peta tidak menyebutkan pi
 - Baca bersama:
   - [Garis Kendali Material](../../core_05.035_band_accountability.md#material-control-line);
   - [Catatan Status](../../core_05.035_band_accountability.md#standing-record);
-  - [Pelaporan Terlindungi (Peniupan Peluit)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing);
+  - [Pelaporan Terlindungi (Peniupan Peluit)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing);
 - [Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist) (1.010 §17.5);
   - **CI-16.205 §2** (*Kriteria peran, standar pengangkatan, dan jalur pemberhentian*);
   - **CI-8.210** (*Integritas konflik, anti-penguasaan, dan anti-korupsi*).
@@ -700,7 +700,7 @@ Pemeriksaan pembentukan menetapkan jabatan yang dicakup, pihak yang tidak dicaku
 Sebelum makhluk sadar menduduki jabatan tercakup, Pihak Berpiagam memeriksa dan mencatat bahwa:
 
 - tidak ada [kunci status](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) atau [kunci khusus](../../core_13.000_standing_integration.md#65-special-locks), termasuk [Kunci Status Kewenangan Institusional](../../core_13.000_standing_integration.md#65-special-locks), yang berlaku untuk menghalangi jalur berpagar yang dituju jabatan tersebut (gerbang kunci yang masih berlaku dalam **Pasal XI-E** (*Pembentukan Institusi dan Penciptaan Usaha*));
-- tidak ada [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) (**Pasal XI-E**) yang sedang berlaku atas makhluk sadar itu untuk jabatan tersebut;
+- tidak ada [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) (**Pasal XI-E**) yang sedang berlaku atas makhluk sadar itu untuk jabatan tersebut;
 - ambang [kompetensi](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) yang diterbitkan untuk jalur berpagar tersebut telah dipenuhi, termasuk izin kompetensi jika jalurnya memerlukannya; dan
 - setiap konflik diungkapkan berdasarkan **CI-8.210** (*Integritas konflik, anti-capture, dan anti-korupsi*) dan diselesaikan oleh kursi yang independen dari pemegangnya, serta setiap masa jeda berdasarkan **CI-16.205 §2** (*Kriteria peran, standar pengangkatan, dan jalur pemberhentian*) telah dijalani.
 
@@ -718,7 +718,7 @@ Jabatan tercakup bersifat **autentik** jika pemegangnya memegang jabatan atas ha
 - **Perilaku:** hal yang telah dilakukan pemegang jabatan secara terverifikasi dalam fungsi yang sama, termasuk catatan terverifikasi tentang penyembunyian, pembalasan terhadap pelapor, atau penggagalan pemeriksaan sejenis, serta pernyataan terverifikasi menurut [§5.5 Pernyataan pemegang jabatan](#55-pernyataan-pemegang-jabatan).
   - Pemegang tanpa catatan status tidak memiliki catatan buruk, dan pendiri pertama kali tidak dapat gagal dalam pemeriksaan keaslian hanya karena tidak memiliki riwayat.
   - Pemegang tanpa catatan status tidak memiliki riwayat untuk ditinjau, sehingga pemeriksaan pembentukan menilai apa yang mereka janjikan dan lakukan sekarang. Mereka menyetujui secara tertulis batas atas hal-hal yang tidak akan dilakukan Pihak Berpiagam. Mereka menerima pemeriksaan oleh pihak independen. Jika tidak setuju dengan temuan pemeriksaan pembentukan tentang dirinya, mereka menggunakan jalur untuk menggugatnya.
-- **Suara yang dilindungi:** pemegang hak memiliki jalur kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dan membuat laporan yang dilindungi mengenai kecurigaan yang masuk akal atas ketidakpatuhan konstitusional, kerugian material, kegagalan keselamatan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). Chartered Party tidak boleh memberikan sanksi kepada pemegangnya karena menggunakan salah satu rute dengan itikad baik.
+- **Suara yang dilindungi:** pemegang hak memiliki jalur kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dan membuat laporan yang dilindungi mengenai kecurigaan yang masuk akal atas ketidakpatuhan konstitusional, kerugian material, kegagalan keselamatan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). Chartered Party tidak boleh memberikan sanksi kepada pemegangnya karena menggunakan salah satu rute dengan itikad baik.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 Bukti untuk pemeriksaan pembentukan
@@ -744,7 +744,7 @@ Salah satu jenis pernyataan yang bersifat perilaku dan merugikan pemegangnya: pe
 - **Bobotnya:**
   - Pernyataan itu menjadi bukti niat merugikan dan ketidakselarasan dengan perlakuan adil terhadap pihak yang terdampak oleh Pihak Berpiagam atau jabatan tersebut.
   - Bobotnya lebih besar jika jabatan pemegang atau Pihak Berpiagam memberinya kuasa atas pihak-pihak tersebut.
-  - Pernyataan saja tidak pernah memenuhi dasar Penahanan Sementara ([Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold)); penahanan juga memerlukan fakta terverifikasi yang independen tentang perilaku, kendali, atau imbalan.
+  - Pernyataan saja tidak pernah memenuhi dasar Penahanan Sementara ([Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold)); penahanan juga memerlukan fakta terverifikasi yang independen tentang perilaku, kendali, atau imbalan.
   - Jika ucapan menjadi bagian dasar, hal itu harus ditunjukkan dengan bukti jelas dan terverifikasi; keraguan terbuka diperhitungkan menentang penahanan; dan pencatatan harus menyebutkan bahwa standar pemeriksaan tertinggi dalam pembatasan berdasarkan ucapan yang ditetapkan [**Pasal XI-B** (*Ekspresi*)](../../core_06.005_rights_part_b.md#article-xi-b-expression) berlaku.
 - **Hal yang tidak dihitung:** pandangan bahwa suatu kelompok, gagasan, atau Institusi keliru; kritik keras; perbedaan pendapat yang sah; satire; kutipan; pelaporan; dan karya ilmiah tidak dihitung karena tidak satu pun menyatakan atau menyerukan kerugian atau perlakuan diskriminatif terhadap pihak lain. Rasa tersinggung atau perbedaan pendapat saja bukan kerugian ([**Pasal XI-G** (*Batas Kerugian Kolektif dan Antarmuka Penegakan*)](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **Cara menemukannya:** pernyataan harus diverifikasi dan dibaca sesuai konteks. Buktinya berasal dari hal yang telah tersedia untuk umum, hal yang dikatakan di dalam atau tentang Pihak Berpiagam atau jabatannya, atau laporan terlindungi. Pihak Berpiagam dilarang memata-matai ucapan pribadi atau pergaulan pendiri maupun pemegang jabatan untuk mencarinya.
@@ -844,7 +844,7 @@ Pemeriksaan pembentukan dibatasi secara proporsional dengan hal yang dilindungin
   - **CI-11.210** (*Kegagalan dan pembubaran Institusi*);
   - **CI-11.215** (*Pertanggungjawaban dan sanksi Institusi*); dan
   - **CJS-5.125 §15** (*Pertanggungjawaban: tinjauan struktural, urgensi koreksi, dan ketentuan pengungkapan*).
-- Baca bersama: [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold); [Penangguhan](../../core_05.035_band_accountability.md#stay); **CI-16.205 §2** (*Kriteria peran, standar pengangkatan, dan jalur pemberhentian*).
+- Baca bersama: [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold); [Penangguhan](../../core_05.035_band_accountability.md#stay); **CI-16.205 §2** (*Kriteria peran, standar pengangkatan, dan jalur pemberhentian*).
 
 </details>
 
@@ -880,7 +880,7 @@ Jika makhluk sadar gagal dalam pemeriksaan status:
 Pemeriksaan pembentukan dapat menemukan fakta yang mendukung Penahanan Sementara. Penanganannya sebagai berikut:
 
 - **Rujukan:** jika fakta spesifik dan terverifikasi serta menunjukkan kemungkinan lebih besar bahwa pemegang jabatan tidak selaras dengan tujuan Pihak Berpiagam, Pihak Berpiagam merujuknya kepada forum berwenang.
-- **Pihak yang dapat menerbitkan penahanan:** Hanya forum tersebut yang dapat menerbitkan [Penahanan Sementara](../../core_05.035_band_accountability.md#interim-hold) berdasarkan [Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); forum dapat melakukannya terhadap pemegang jabatan yang dicakup kapan saja, bukan hanya saat pembentukan.
+- **Pihak yang dapat menerbitkan penahanan:** Hanya forum tersebut yang dapat menerbitkan [Penahanan Sementara](../../definitions/accountability_and_redress.md#interim-hold) berdasarkan [Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); forum dapat melakukannya terhadap pemegang jabatan yang dicakup kapan saja, bukan hanya saat pembentukan.
 - **Bukan keputusan Pihak Berpiagam:** Pihak Berpiagam tidak boleh melarang seseorang menjabat atas keputusannya sendiri karena tindakan itu akan menjadikannya hakim atas anggotanya.
 - **Yang dibutuhkan forum:** Forum hanya dapat menerbitkan penahanan jika fakta spesifik dan terverifikasi, risikonya lebih mungkin nyata daripada tidak, fakta menunjukkan risiko bahaya serius bagi pihak lain atau risiko menggagalkan pengawasan suatu badan, forum, atau sertifikasi yang tidak dapat menunggu, dan perlindungan yang lebih sempit tidak memadai. Pengujian lengkap terdapat dalam [Bab Lima Belas §5 Penahanan sementara atas jalur makhluk sadar bernama](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1014,7 +1014,7 @@ Pihak Berpiagam meninjau Piagam Sistem atau Piagam Institusinya sesuai jadwal, d
 
 - **Seberapa sering:** Sesuai siklus yang ditetapkan kelasnya dalam [Bab Lima Belas §6 Penyelesaian tepat waktu, tingkat materialitas, dan disiplin anti-penundaan](../../core_15.000_forum.md#review-cadence) (*Siklus peninjauan*).
 - **Tinjauan lebih awal dipicu oleh:**
-  - insiden material, yakni peristiwa atau rangkaian peristiwa terkait yang kerugiannya, nyata atau mungkin terjadi, cukup besar untuk mengubah kewajiban yang berlaku ([Materialitas](../../core_05.050_band_oversight.md#materiality));
+  - insiden material, yakni peristiwa atau rangkaian peristiwa terkait yang kerugiannya, nyata atau mungkin terjadi, cukup besar untuk mengubah kewajiban yang berlaku ([Materialitas](../../definitions/materiality_and_scrutiny.md#materiality));
   - pertumbuhan ketergantungan;
   - perubahan kelas;
   - tantangan yang kredibel; atau
@@ -1032,7 +1032,7 @@ Pihak Berpiagam meninjau Piagam Sistem atau Piagam Institusinya sesuai jadwal, d
   - apakah setiap jabatan tercakup masih dipegang makhluk sadar yang disebutkan dalam pernyataan;
   - apakah makhluk sadar yang dapat mengarahkan, mendanai, mengganti, atau memberi imbalan kepada tiap pemegang masih sama dengan yang disebutkan;
   - apakah gaji dan imbalan lain tiap pemegang masih sesuai uraian; dan
-- masing-masing pemegang masih memiliki cara kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dan untuk membuat laporan yang dilindungi atas kecurigaan yang beralasan atas ketidakpatuhan konstitusional, kerugian material, kegagalan keamanan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+- masing-masing pemegang masih memiliki cara kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) dan untuk membuat laporan yang dilindungi atas kecurigaan yang beralasan atas ketidakpatuhan konstitusional, kerugian material, kegagalan keamanan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 Menambah, menghentikan, atau menggabungkan Sistem

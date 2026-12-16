@@ -21,7 +21,7 @@
 - بالادستی: [چهارگانهٔ قانون اساسی](core_00_preamble.md#constitutional-tetrad) — به‌ویژه **نظارت** و **پاسخ‌گویی**؛ [ذی‌نفعی مادی](core_00_preamble.md#material-stake)؛ [استاندارد سرپرستی مشترک فصل یکم §17.1](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)؛ [حکمرانی تحت انضباط سرپرستی فصل یکم §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)؛ [مادهٔ شانزدهم](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*ممیزی، شفافیت و راستی‌آزمایی مستقل*).
 - زیربخش‌ها: [§1](#1-purpose-scope-and-owner-boundary)؛ [§2](#2-four-seat-constitutional-requirement)؛ [§3](#3-independence-conflict-and-control-lines)؛ [§4](#4-wrong-seat-routing)؛ [§5](#5-published-placement-vacancy-and-substitution)؛ [§6](#6-proportional-scaling-and-merged-hosting)؛ [§7](#7-emergency-and-urgent-action)؛ [§8](#8-act-records-and-attributable-handoffs)؛ [§9](#9-relationship-to-later-processes).
 - پایین‌دستی: [فصل هشتم](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)؛ [فصل نهم](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [فصل دوازدهم](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)؛ [فصل سیزدهم](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)؛ متن اجرایی مشخص‌شده در بالا.
-- همراه با: [کشف ناهم‌راستایی فصل یکم §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*کشف و بازبینی چندگانه*)؛ [اقدام قابل انتساب](../../core_05.035_band_accountability.md#attributable-action)؛ [یکپارچگی انتساب](../../core_05.035_band_accountability.md#attribution-integrity)؛ [ممیزی‌پذیری](core_05_band_oversight.md#auditability)؛ [اعتراض‌پذیری](../../core_05.035_band_accountability.md#contestability)؛ [تناسب](../../core_05.035_band_accountability.md#proportionality).
+- همراه با: [کشف ناهم‌راستایی فصل یکم §19.3](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*کشف و بازبینی چندگانه*)؛ [اقدام قابل انتساب](../../definitions/accountability_and_redress.md#attributable-action)؛ [یکپارچگی انتساب](../../definitions/accountability_and_redress.md#attribution-integrity)؛ [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability)؛ [اعتراض‌پذیری](../../definitions/accountability_and_redress.md#contestability)؛ [تناسب](../../definitions/harm_and_proportionality.md#proportionality).
 
 </details>
 
@@ -35,7 +35,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادستی: ادعای متولی در آغاز فصل؛ [فصل یکم §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)؛ [نظارت](core_05_apex_oversight_leg.md#oversight-constitutional)؛ [پاسخ‌گویی](core_05_apex_accountability_leg.md#accountability).
+- بالادستی: ادعای متولی در آغاز فصل؛ [فصل یکم §18](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)؛ [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional)؛ [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability).
 - پایین‌دستی: از [§2](#2-four-seat-constitutional-requirement) تا [§9](#9-relationship-to-later-processes)؛ هر فرایند بعدی که عمل الزام‌آور مادی را ایجاد یا تغییر می‌دهد.
 - همراه با: [فصل چهارم](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) برای بستر راستی‌آزمایی؛ [مادهٔ XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*کف قابلیت اتکا و اعتمادپذیری*) و [مادهٔ XIII-B](core_06_rights_part_c.md#article-xiii-b-right-to-redress-and-remedy) (*حق جبران و راهکار*) برای اعتراض و جبران؛ [مادهٔ شانزدهم](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*ممیزی، شفافیت و راستی‌آزمایی مستقل*) برای کف‌های حقوق راستی‌آزمایی مستقل.
 
@@ -43,7 +43,7 @@
 
 <br>
 
-*به زبان ساده: پیش از آنکه بتوان به یک فرایند قانون اساسی — یا تصمیمی در سطح ذی‌نفع درون یک سامانه، نهاد یا حوزهٔ تصمیم‌گیری محدود و ازپیش‌مجاز — اعتماد کرد، کارهای درون آن باید از هم جدا باشند. این کف هم بر [لایهٔ قرارداد قانون اساسی](core_05_band_integrative.md#constitutional-contract-layer) و هم بر [مشارکت ذی‌نفع در سامانه](../../core_05.055_band_participation.md#stakeholder-status-and-weight) اعمال می‌شود. یک سِنتینت، مقام، سامانهٔ هوش مصنوعی، بدنهٔ ذی‌نفعان یا نماینده‌ای که در پی نتیجه است نمی‌تواند هم‌زمان بررسیِ ظاهراً مستقل را فراهم کند، سابقهٔ رسمی آن بررسی را کنترل کند یا اعتراض به آن را تصمیم‌گیری کند.*
+*به زبان ساده: پیش از آنکه بتوان به یک فرایند قانون اساسی — یا تصمیمی در سطح ذی‌نفع درون یک سامانه، نهاد یا حوزهٔ تصمیم‌گیری محدود و ازپیش‌مجاز — اعتماد کرد، کارهای درون آن باید از هم جدا باشند. این کف هم بر [لایهٔ قرارداد قانون اساسی](definitions/corpus_and_authority.md#constitutional-contract-layer) و هم بر [مشارکت ذی‌نفع در سامانه](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) اعمال می‌شود. یک سِنتینت، مقام، سامانهٔ هوش مصنوعی، بدنهٔ ذی‌نفعان یا نماینده‌ای که در پی نتیجه است نمی‌تواند هم‌زمان بررسیِ ظاهراً مستقل را فراهم کند، سابقهٔ رسمی آن بررسی را کنترل کند یا اعتراض به آن را تصمیم‌گیری کند.*
 
 این فصل بر هر [عمل الزام‌آور مادی](../../core_05.035_band_accountability.md#materially-binding-act) طبق تعریف فصل پنجم اعمال می‌شود، از جمله:
 
@@ -216,9 +216,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [§2](#2-four-seat-constitutional-requirement)؛ [§3](#3-independence-conflict-and-control-lines)؛ [شفافیت](core_05_band_oversight.md#transparency)؛ [ممیزی‌پذیری](core_05_band_oversight.md#auditability).
+- بالادست: [§2](#2-four-seat-constitutional-requirement)؛ [§3](#3-independence-conflict-and-control-lines)؛ [شفافیت](definitions/transparency_and_audit.md#transparency)؛ [ممیزی‌پذیری](definitions/transparency_and_audit.md#auditability).
 - پایین‌دست: [§8](#8-act-records-and-attributable-handoffs)؛ [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*مسیرهای جداسازی کارکردی*)؛ [CI-4.5](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-16205-5-authorized-roles-and-accountability-chains) (*نقش‌های مجاز و زنجیره‌های پاسخ‌گویی*)؛ سوابق فصل هشتم و نهم.
-- همراه با این بخش بخوانید: [منشور](../../core_05.040_band_continuity.md) و [فصل سیزدهم §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
+- همراه با این بخش بخوانید: [منشور](../../core_03.000_definitions_home.md#continuity-band) و [فصل سیزدهم §5](core_12_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -244,7 +244,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [§2](#2-four-seat-constitutional-requirement)؛ [ذی‌نفعی مادی](core_00_preamble.md#material-stake)؛ [ضرورت](../../core_05.035_band_accountability.md#necessity)؛ [تناسب](../../core_05.035_band_accountability.md#proportionality).
+- بالادست: [§2](#2-four-seat-constitutional-requirement)؛ [ذی‌نفعی مادی](core_00_preamble.md#material-stake)؛ [ضرورت](../../definitions/harm_and_proportionality.md#necessity)؛ [تناسب](../../definitions/harm_and_proportionality.md#proportionality).
 - پایین‌دست: [فصل نهم §3.7](core_11_standing_assessment.md#59-informal-and-small-scope-records)؛ [CJS-2.4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*نیروی انسانی مسیر و افزونگی صلاحیت متناسب با طبقه*)؛ [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*مسیرهای جداسازی کارکردی*).
 - همراه با این بخش بخوانید: [بار قابل‌اجتناب](../../core_05.040_band_continuity.md#avoidable-burden) و [فصل یکم §3.3 فرایند ضدتحقیر](core_01_a_values_principles.md#33-anti-degrading-process).
 
@@ -277,7 +277,7 @@ flowchart TB
 
 - بالادست: [§2](#2-four-seat-constitutional-requirement)؛ [§6](#6-proportional-scaling-and-merged-hosting)؛ [فصل دوازدهم §6.1 اقدامات اضطراری و بار ادامه‌دادن](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden)؛ [موضع موقت پیش‌فرض](core_01_b_interaction_interpretation.md#default-interim-posture).
 - پایین‌دست: فرایندهای رخداد، مهار، انتشار، ادامه و بازبینی پس از رخداد در متن اجراییِ تعیین‌شده.
-- همراه با این بخش بخوانید: [به‌موقع‌بودن](core_05_apex_timeliness_leg.md#timeliness-constitutional)، [حفظ شواهد](core_05_band_oversight.md#evidence-preservation) و [فهرست جایگاه CI-4.6 — گونه‌های نقش فرایندی و مرزهای عملیاتی](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
+- همراه با این بخش بخوانید: [به‌موقع‌بودن](definitions/apex_timeliness_leg.md#timeliness-constitutional)، [حفظ شواهد](definitions/transparency_and_audit.md#evidence-preservation) و [فهرست جایگاه CI-4.6 — گونه‌های نقش فرایندی و مرزهای عملیاتی](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-containment).
 
 </details>
 
@@ -314,7 +314,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: از [§2](#2-four-seat-constitutional-requirement) تا [§7](#7-emergency-and-urgent-action)؛ [سابقهٔ عمل الزام‌آور مادی](../../core_05.035_band_accountability.md#materially-binding-act-record)؛ [اقدام قابل‌انتساب](../../core_05.035_band_accountability.md#attributable-action)؛ [یکپارچگی انتساب](../../core_05.035_band_accountability.md#attribution-integrity).
+- بالادست: از [§2](#2-four-seat-constitutional-requirement) تا [§7](#7-emergency-and-urgent-action)؛ [سابقهٔ عمل الزام‌آور مادی](../../core_05.035_band_accountability.md#materially-binding-act-record)؛ [اقدام قابل‌انتساب](../../definitions/accountability_and_redress.md#attributable-action)؛ [یکپارچگی انتساب](../../definitions/accountability_and_redress.md#attribution-integrity).
 - پایین‌دست: [CS-4 §10 اقدام قابل‌انتسابِ قابل‌بازرسی](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action)؛ [قواعد جایگاه مشترک CI-4.6](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules)؛ هر سابقهٔ فرایندی که §8 بر آن حاکم است؛ [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*قالب پایهٔ قابل‌بررسی ماشینی؛ پشتیبانی فرایندی، نه تعریفی دوم*).
 - همراه با این بخش بخوانید: [§4 ارجاع به جایگاه نادرست](#4-wrong-seat-routing) و [فصل چهارم §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 
@@ -352,7 +352,7 @@ flowchart TB
 
 - بالادست: از [§1](#1-purpose-scope-and-owner-boundary) تا [§8](#8-act-records-and-attributable-handoffs).
 - پایین‌دست: [فصل هشتم](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)؛ [فصل نهم](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [فصل دوازدهم](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)؛ [فصل سیزدهم](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- همراه با این بخش بخوانید: [سلسله‌مراتب داخلی و پشتهٔ اختیارات](core_05_band_integrative.md#owner-non-relocation) و [دفتر ثبت مالکیت دیباچه](core_00_preamble.md#4-principles-definitions-and-rights).
+- همراه با این بخش بخوانید: [سلسله‌مراتب داخلی و پشتهٔ اختیارات](definitions/corpus_and_authority.md#owner-non-relocation) و [دفتر ثبت مالکیت دیباچه](core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

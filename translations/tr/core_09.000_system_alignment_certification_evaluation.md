@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 Source commit: eb2e7a0b39e7e93611fb8ab439652661b411013e; SHA-256 ca982edf4c396c52eb050b4709ed03882cc2abbecd9ee63a8f7a3b833c2d8653
 > - **Doğrulama altyapısının sorumlusu:** [Dördüncü Bölüm — İspat Yükü, İzlenebilirlik ve Doğrulama](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (İkinci ila Dördüncü Bölümler içinde), ispat yükünün dağılımını, uyum kanıtını, tanımların izlenebilirliğini, gözlemlenebilirliği ve güvenlikle sınırlı doğrulamayı düzenler. Dokuzuncu Bölüm bu disiplini Sistem Sertifikasyon Kayıtlarına **uygular**; Dördüncü Bölümün **1–5** bölümlerini yeniden ifade **etmez**.
 > - **Denetimin yeri (buraya taşınmamıştır):** **Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*), **Def.O1** (*Şeffaflık, Denetlenebilirlik ve Doğrulama*) ve **CJS-5.110 §3 ile CJS-5.115 §3** (*Denetim sürecinin yeri*)–**CJS-5.110 §5**, denetim tabanlarını ve işleyiş koşullarını düzenler. Dokuzuncu Bölüm, bu tabanları karşılaması gereken özellikle büyük bir SAC denetim süreci yürütür; bütün denetimlerin sahibi değildir.
-> - **Uygulama sorumlusu:** Sistem sınıfına göre işleme, CS-6.345 (*Sistem yaşam döngüsü*) ve belirlenmiş uygulama dosyalarındaki forum süreci ayrıntıları, Dokuzuncu Bölümle tutarlı kalmalı; Corpusun zaten [En Geniş Koruyucu Etki](../../core_05.045_band_integrative.md#fullest-protective-effect) kuralı sağladığı yerlerde daha sıkı olabilir.
+> - **Uygulama sorumlusu:** Sistem sınıfına göre işleme, CS-6.345 (*Sistem yaşam döngüsü*) ve belirlenmiş uygulama dosyalarındaki forum süreci ayrıntıları, Dokuzuncu Bölümle tutarlı kalmalı; Corpusun zaten [En Geniş Koruyucu Etki](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) kuralı sağladığı yerlerde daha sıkı olabilir.
 Baseline commit: 247e2180509e5e029c1106878cf225067339e010; SHA-256 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 >
 > **Üst akış:** Beşinci Bölüm tanımları; kayıt, doğrulama, ispat yükü ve tanımların sonuçlara kadar izlenmesi bakımından İkinci ila Dördüncü Bölümler; ayrıca maddi açıdan bağlayıcı her sertifikasyon işlemini düzenleyen görev ayrılığı gerekliliğiyle [Sekizinci Bölüm](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties).
@@ -54,12 +54,12 @@ Dokuzuncu Bölümün **A Kısmı**, **sistem uyum sertifikasyonu değerlendirmes
 
 - Üst akış:
   - [Önsöz — anayasal sorumlu sicili](core_00_preamble.md#4-principles-definitions-and-rights) ve
-  - [Yetki Katmanı ve İç Hiyerarşi](core_05_band_integrative.md#authority-stack-and-internal-hierarchy)；
+  - [Yetki Katmanı ve İç Hiyerarşi](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；
   - [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad)；
   - [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims)；
   - [maddi pay](core_00_preamble.md#material-stake)；
-  - [Orantılılık](../../core_05.035_band_accountability.md#proportionality) ve
-  - [Esasa İlişkin Adalet](../../core_05.055_band_participation.md#substantive-fairness) (Beşinci Bölüm); Katılım ölçüm ailesi (*ses, erişim ve itiraz yolları*)；
+  - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) ve
+  - [Esasa İlişkin Adalet](../../definitions/community_and_fairness.md#substantive-fairness) (Beşinci Bölüm); Katılım ölçüm ailesi (*ses, erişim ve itiraz yolları*)；
   - [Birinci Bölüm §16 Sorumlu Yönetimin Derinlemesine Ele Alınması](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)；
   - [Birinci Bölüm §12 Sistemik Değerlendirme Gerekliliği](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*ilke düzeyinde bütün-sistem değerlendirme merceği — tek bir köşe değil*); İkinci ila Dördüncü Bölümler；
   - [Beşinci Bölüm](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*kanonik tanımlar*)；
@@ -95,7 +95,7 @@ Dokuzuncu Bölümün **A Kısmı**, **sistem uyum sertifikasyonu değerlendirmes
   - **CS-6.345** (*Sistem yaşam döngüsü*)；
   - **CF-14.415** (*Yönlendirme işlemleri, devir, karar için sorular ve temsilci işlemleri*) ve
   - **CF-14.425** (*Bütünlük güvenceleri, ele geçirilme karşıtı işlemler ve kendi kendini yargılamayı önleme desteği*)；**Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) ve
-  - [Denetlenebilirlik](core_05_band_oversight.md#auditability) (*denetim tabanları — SAC, gözetim altındaki özellikle büyük denetim süreçlerinden biridir; denetimin tek yeri değildir*); **CJS-5.110 §3 (*Gözetim: denetlenebilirlik ve yeniden oluşturulabilirlik koşulları (ek)*) ile CJS-5.115 §3** (*Denetim sürecinin yeri*)–
+  - [Denetlenebilirlik](definitions/transparency_and_audit.md#auditability) (*denetim tabanları — SAC, gözetim altındaki özellikle büyük denetim süreçlerinden biridir; denetimin tek yeri değildir*); **CJS-5.110 §3 (*Gözetim: denetlenebilirlik ve yeniden oluşturulabilirlik koşulları (ek)*) ile CJS-5.115 §3** (*Denetim sürecinin yeri*)–
   - **CJS-5.110 §5** (*Gözetim: bağımsız doğrulama ve iddia bütünlüğü koşulları*).
 
 </details>
@@ -108,7 +108,7 @@ Dokuzuncu Bölümün **A Kısmı**, **sistem uyum sertifikasyonu değerlendirmes
 
 - Sertifikasyon popülerlik puanı, süresiz geçiş izni veya hakların incelenmesini atlama yolu değildir.
 - Sistemin şu anki uyumu hakkında bilinenleri açıklayan, süreye bağlı ve itiraza açık bir beyandır.
-- **Gözetim** Dörtlü ayağı uyarınca gözetim denetim gerektirir; sistem uyum sertifikasyonu, diğerlerinin yanında özellikle büyük ve yüksek riskli bir denetim sürecidir — denetimin tek yeri değildir (**Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*), [Denetlenebilirlik](core_05_band_oversight.md#auditability)).
+- **Gözetim** Dörtlü ayağı uyarınca gözetim denetim gerektirir; sistem uyum sertifikasyonu, diğerlerinin yanında özellikle büyük ve yüksek riskli bir denetim sürecidir — denetimin tek yeri değildir (**Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*), [Denetlenebilirlik](definitions/transparency_and_audit.md#auditability)).
 
 Sertifikasyon, [İki Anayasal Amacı](core_00_preamble.md#two-constitutional-aims), [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad) aracılığıyla uygular:
 
@@ -122,7 +122,7 @@ Sertifikasyon, [İki Anayasal Amacı](core_00_preamble.md#two-constitutional-aim
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 Sistem Sınıfına Göre Ölçeklenen Bir Denetim Süreci Olarak Sertifikasyon
 
-Bir gözetim mekanizması olarak sertifikasyon, [Denetlenebilirlik](core_05_band_oversight.md#auditability) ve **Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) kapsamında özellikle büyük bir denetim sürecidir:
+Bir gözetim mekanizması olarak sertifikasyon, [Denetlenebilirlik](definitions/transparency_and_audit.md#auditability) ve **Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) kapsamında özellikle büyük bir denetim sürecidir:
 
 - Forum gözetimindedir, birçok alanı kapsar ve statü verir.
 - Kardeş denetim biçimlerinin sonuçlarını bütünleştirebilir; ancak onları içine almaz veya onların yerine geçmez. Her birinin sahibi, denetim sürecinin ana yeri olan [kardeş denetim biçimleri haritasında](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) belirtilir:
@@ -134,7 +134,7 @@ Bir gözetim mekanizması olarak sertifikasyon, [Denetlenebilirlik](core_05_band
   - **CJS-5.110 §5** (*Gözetim: bağımsız doğrulama ve iddia bütünlüğü koşulları*) kapsamındaki iddia doğrulaması
 - Bu değerlendirmelerin her biri, sertifikasyondan bağımsız olarak yine yürütülebilir. Sertifikasyon onların yerine geçmez.
 
-Sertifikasyonun derinliği, kayıt yükü, sertifikasyon aralığı, paydaş incelemesi ve itiraz yolları, [maddi paya](core_00_preamble.md#material-stake) göre [Orantılılık](../../core_05.035_band_accountability.md#proportionality) uyarınca ölçeklenmelidir:
+Sertifikasyonun derinliği, kayıt yükü, sertifikasyon aralığı, paydaş incelemesi ve itiraz yolları, [maddi paya](core_00_preamble.md#material-stake) göre [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) uyarınca ölçeklenmelidir:
 
 - Daha yüksek etkili, daha bağımlılık yaratan ve daha yüksek riskli sistemler daha güçlü kanıt, daha açık kayıtlar ve uygulamada daha elverişli katılım gerektirir. Bu, sistemi kullanan kişilere göre ölçeklenen esaslı erişilebilirlik, paydaş girdisi ve itiraz yollarını içerir.
 - Daha düşük sistem sınıfları ve sınırları belirli kapsamlar da dürüst sınıflandırma ve orantılı güvence gerektirir; dış etkilerin olduğu yerde maddi yükümlülüklerden muaf tutulmaz.
@@ -261,10 +261,10 @@ flowchart TB
 
 - Üst akış:
   - [§1](#1-purpose-and-role) (*amaç ve rol*); Bütünleştirici Maddilik (
-  - [Maddilik](../../core_05.050_band_oversight.md#materiality)) (*Maddilik*)；
+  - [Maddilik](../../definitions/materiality_and_scrutiny.md#materiality)) (*Maddilik*)；
   - [Anayasal Dörtlü](core_00_preamble.md#constitutional-tetrad)；
   - [İki Anayasal Amaç](core_00_preamble.md#two-constitutional-aims)；
-  - [Maddi Etki](core_05_band_oversight.md#material-impact),
+  - [Maddi Etki](definitions/materiality_and_scrutiny.md#material-impact),
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency),
   - [Risk](../../core_05.040_band_continuity.md#risk),
   - [Sistem Sınırları](../../core_05.040_band_continuity.md#system-boundaries) ve
@@ -401,7 +401,7 @@ Katılım ve orantılılık gereklilikleri de aynı şekilde ölçeklenir:
 
 #### 2.3 Pilot sertifikasyon
 
-Bir **[pilot](../../core_05.040_band_continuity.md#pilot)** bir [devreye almadır](../../core_05.040_band_continuity.md#go-live); bu nedenle [B Kısmı §7.1 Devreye Alma Kapısı](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) içindeki devreye alma kuralı uyarınca başlamadan önce kendine ait sertifikasyonu gerektirir.
+Bir **[pilot](../../definitions/system_certification.md#pilot)** bir [devreye almadır](../../definitions/system_certification.md#go-live); bu nedenle [B Kısmı §7.1 Devreye Alma Kapısı](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) içindeki devreye alma kuralı uyarınca başlamadan önce kendine ait sertifikasyonu gerektirir.
 
 - Herhangi bir sistem sınıfındaki sistemin tam devreye almadan önce pilot yürütmesi beklenir; yürütmeyen sistem bunun nedenini kaydeder.
 - Bir pilotta da dürüst sınıflandırma ve tetikleyici koşulu karşılanan her değerlendirme gerekir; kapsamı, nüfusu ve süresi kaydında belirtilir.
@@ -439,8 +439,8 @@ Bir **[pilot](../../core_05.040_band_continuity.md#pilot)** bir [devreye almadı
   - [Birinci Bölüm §7.2 Toplanma, Kolektif Örgütlenme ve Kurumsal Oluşum](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); denetim, şeffaflık veya bağımsız doğrulamaya ilişkin Hak Tabanları maddi biçimde söz konusu olduğunda **Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*); Süreklilik ölçüm ailesi (
   - [§3.2](#32-systemic-scope-and-risk-factors) — dayanıklılık, geri döndürülebilirlik ve sistemik risk)；
   - [Risk Değerlendirmesi](../../core_05.040_band_continuity.md#risk-evaluation)；
-  - [Risk Açıklaması](core_05_band_oversight.md#risk-disclosure)；
-  - [Kamusal Gözetim Tabanı Açıklaması](core_05_band_oversight.md#public-oversight-baseline-disclosure); Katılım ölçüm ailesi (
+  - [Risk Açıklaması](definitions/transparency_and_audit.md#risk-disclosure)；
+  - [Kamusal Gözetim Tabanı Açıklaması](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); Katılım ölçüm ailesi (
   - [§4.1](#41-privacy-informational-joint-invocation) — mahremiyet ve veri sorumlu yönetimi); Hesap Verebilirlik ölçüm ailesi (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — teşvik uyumu ve pazarda itiraz edilebilirlik)；
   - [Sistem Sınırları](../../core_05.040_band_continuity.md#system-boundaries)；
@@ -526,7 +526,7 @@ Bir sistemin kendi yönetişimi, teşvikleri ve itiraz edilebilirliği burada yi
 - atanmış sorumlu yönetim, yönetişim ve hesap verebilirlik rolleri; maddi yetkiyi kimin elinde tuttuğu ve kimin neyden sorumlu olduğu；ve
 - yönetişim, hesap verebilirlik taşıyan makamlar ve ödül yapıları dâhil dayanılan kurumsal olgular。
 
-Bu bilgiler, [Sistem Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#system-certification-record) üzerinden kamuya açık temel düzeyde, **[CS-6.305 §7 Type O temel düzeyi](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** kapsamındaki ikame ve saklı tutma kurallarına göre yayımlanır. **A, B ve C Sınıfı** sistemler için ayrıca [Kamusal Gözetim Tabanı Açıklamasının](core_05_band_oversight.md#public-oversight-baseline-disclosure) bir parçasıdır; [§3.4.1 Type O Taban Açıklaması](#341-type-o-baseline-disclosure), gerçekten yayımlandığını doğrular.
+Bu bilgiler, [Sistem Sertifikasyon Kaydı](../../core_05.040_band_continuity.md#system-certification-record) üzerinden kamuya açık temel düzeyde, **[CS-6.305 §7 Type O temel düzeyi](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** kapsamındaki ikame ve saklı tutma kurallarına göre yayımlanır. **A, B ve C Sınıfı** sistemler için ayrıca [Kamusal Gözetim Tabanı Açıklamasının](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) bir parçasıdır; [§3.4.1 Type O Taban Açıklaması](#341-type-o-baseline-disclosure), gerçekten yayımlandığını doğrular.
 
 **L ve P Sınıfı** sistemler için Kamusal Gözetim Tabanı Açıklamasının tamamı uygulanmaz; ancak bu sertifikasyon verisi yine **Type O**’dur. Taşıdığı ayrıntı miktarı, [CS-9.310 §8.6 Ölçeklenmiş görev yoğunluğu](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity) uyarınca sistem sınıfının şeffaflık görevine bağlıdır. L veya P Sınıfı bir sistem C Sınıfına ya da üstüne yeniden sınıflandırılırsa tam taban, yeniden sınıflandırma tarihinden itibaren uygulanır.
 
@@ -552,9 +552,9 @@ Sertifikasyon değerlendirmeleri şunları dikkate almalıdır:
 Yukarıdaki etkenler uyarınca sistemik [Risk](../../core_05.040_band_continuity.md#risk) kapsam içindeyse sertifikasyon, Beşinci Bölümdeki eşleşmenin her iki tarafını da doğrulamalıdır; ayrı adlandırılmış yeni bir risk açıklaması kayıt türü yaratmamalıdır:
 
 - **[Risk Değerlendirmesi](../../core_05.040_band_continuity.md#risk-evaluation)** — sistemik riskin gerçekten değerlendirilip değerlendirilmediği:
-  - önemli koşullar (bağımlılık, zaman ufukları ve [Hasmane, Ölçeklenmiş ve İstismar Edilen Koşullar](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)) altında；ve
+  - önemli koşullar (bağımlılık, zaman ufukları ve [Hasmane, Ölçeklenmiş ve İstismar Edilen Koşullar](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)) altında；ve
   - sistem sınıfı ile [maddi paya](core_00_preamble.md#material-stake) uygun düzeyde。
-- **[Risk Açıklaması](core_05_band_oversight.md#risk-disclosure)** — değerlendirilmiş riskin:
+- **[Risk Açıklaması](definitions/transparency_and_audit.md#risk-disclosure)** — değerlendirilmiş riskin:
   - buna ihtiyaç duyan algılayanlara ulaşıp ulaşmadığı；ve
   - anlamaları, itiraz etmeleri ve harekete geçmeleri için zamanında ulaşıp ulaşmadığı。
 
@@ -570,7 +570,7 @@ Dâhili bir not, eklerin arasına gömülmüş bir bölüm, kontrol listesi veya
 
 Aşağıdakilerin her biri sertifikasyon kusuru sayılmalıdır:
 
-- [Şeffaflık](core_05_band_oversight.md#transparency) veya [Güvenlik (Anayasal Kısıt)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) gerektirdiği hâlde değerlendirilmiş sistemik riski buna ihtiyaç duyanlara açıklamamak；veya
+- [Şeffaflık](definitions/transparency_and_audit.md#transparency) veya [Güvenlik (Anayasal Kısıt)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) gerektirdiği hâlde değerlendirilmiş sistemik riski buna ihtiyaç duyanlara açıklamamak；veya
 - bilinen riskler belgelenmeden, açıklanmadan ve giderilmeden sistemin kullanılmaya devam edilmesini onaylamak。
 
 Bu kusurların sonuçları [§7 Sertifikasyon Sonuçları](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) bölümünde belirlenir。
@@ -617,7 +617,7 @@ Kısa vadeli sonuçların peşinden gitmek, zarar yavaşça birikse, geç ortaya
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*Yeniden sınıflandırma ve yaşam döngüsü yönetişimi*) ile **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*Sistem Veri Türleri Kaydı yönetişimi*));
   - [Sistem Veri Türleri Kaydı](../../core_05.040_band_continuity.md#system-data-types-record)；
-  - [Kamusal Gözetim Tabanı Açıklaması](core_05_band_oversight.md#public-oversight-baseline-disclosure)；
+  - [Kamusal Gözetim Tabanı Açıklaması](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)；
   - maddi olarak uygulanabildiği yerlerde **CJS-5.130 §18** (*veri saklama ve yaşam döngüsü bütünlüğü koşulları*),
   - **CJS-5.130 §21** (*hasmane dayanıklılık ve kötüye kullanıma direnç koşulları*) ve
   - **CJS-5.130 §17** (*birlikte çalışabilirlik, taşınabilirlik ve çıkış bütünlüğü koşulları*)；
@@ -657,7 +657,7 @@ Değerlendirme, yalnızca etiketi, biçimi veya işlem hattındaki aşamayı de�
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 Type O Taban Açıklaması
 
-**[CS-6.305 §7 Type O tabanı](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** uygulandığında sertifikasyon, yayımlanmış [Kamusal Gözetim Tabanı Açıklamasının](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**Type O**) aşağıdakilerden eşleştirilen **sertifikalı kapsamı** içerdiğini de doğrulamalıdır:
+**[CS-6.305 §7 Type O tabanı](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** uygulandığında sertifikasyon, yayımlanmış [Kamusal Gözetim Tabanı Açıklamasının](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**Type O**) aşağıdakilerden eşleştirilen **sertifikalı kapsamı** içerdiğini de doğrulamalıdır:
 
 - yönetici [Sistem Beyannamesi](../../core_05.040_band_continuity.md#system-charter)；
 - atanmış sistem sınıfı；ve
@@ -676,7 +676,7 @@ Gerekçelendirilmiş her saklı tutma, makul biçimde mümkün olan en güçlü 
 
 Sertifikasyon, veri işlemeyi aşağıdaki mahremiyet disiplinine tabi tutmalıdır:
 
-- *H, I, N, S ve Y Türleri.* **H**, **I**, **N**, **S** ve **Y Türü** verilerde sertifikasyon, **CS-6.305 (*Bilgi türleri ve işleme*) ile CS-6.310** (*Veri sınıflandırmaları*) içinde her türün belirttiği [mahremiyet düzenlemelerine](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) uygun işleme yapıldığını doğrulamalıdır. Buna [Gereklilik](../../core_05.035_band_accountability.md#necessity), [Orantılılık](../../core_05.035_band_accountability.md#proportionality), veri minimizasyonu ve rıza ya da başka yeterli yetki dâhildir。
+- *H, I, N, S ve Y Türleri.* **H**, **I**, **N**, **S** ve **Y Türü** verilerde sertifikasyon, **CS-6.305 (*Bilgi türleri ve işleme*) ile CS-6.310** (*Veri sınıflandırmaları*) içinde her türün belirttiği [mahremiyet düzenlemelerine](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) uygun işleme yapıldığını doğrulamalıdır. Buna [Gereklilik](../../definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality), veri minimizasyonu ve rıza ya da başka yeterli yetki dâhildir。
 - *Birlikte uygulama.* Birden fazla mahremiyet alanı söz konusu olduğunda, [§4.1 Mahremiyetin (Bilgisel) Birlikte Uygulanması](#41-privacy-informational-joint-invocation) da geçerlidir。
 - *Etiketler tek başına yetmez.* Doğru tür etiketi tek başına mahremiyet kurallarına uyulduğunu göstermez。
 - *W, U ve T Türleri.* **W**, **U** ve **T Türü** eserlerde sertifikasyon, aşağıdakiler dâhil yaratıcının denetimine saygı gösterildiğini doğrulamalıdır:
@@ -813,7 +813,7 @@ Bir sertifikasyon konusu Altıncı Bölümdeki birden fazla mahremiyet odağın�
 
 **Sertifikasyonun göstermesi gerekenler:**
 
-- *Katılıma olanak sağlama.* [Mahremiyet (Bilgisel)](../../core_05.040_band_continuity.md#privacy-informational), esaslı [Katılıma](core_05_apex_participation_leg.md#participation-constitutional) olanak sağlar. Sertifikasyon; söz hakkını, müzakereyi, örgütlenmeyi ve itirazı destekleyen mahremiyet korumalarının bölümlere ayırma, başka kaynaktan okuma veya ifşa baskısı yoluyla etkisiz kılınmadığını doğrulamalıdır.
+- *Katılıma olanak sağlama.* [Mahremiyet (Bilgisel)](../../core_05.040_band_continuity.md#privacy-informational), esaslı [Katılıma](definitions/apex_participation_leg.md#participation-constitutional) olanak sağlar. Sertifikasyon; söz hakkını, müzakereyi, örgütlenmeyi ve itirazı destekleyen mahremiyet korumalarının bölümlere ayırma, başka kaynaktan okuma veya ifşa baskısı yoluyla etkisiz kılınmadığını doğrulamalıdır.
 - *Açık ve denetime erişilebilir türler.* Asgari güvenceler her iki yönde de geçerlidir:
   - **Tür E**, **Tür G** veya **Tür O** kapsamındaki malzemede bulunan kişisel, ilişkisel ya da iç durumlara ilişkin içerik, **H**, **I** veya **N** işleme gereklerini korur;
   - bir mahremiyet odağı tek başına, **Tür O** veya **Tür E** verisinin kendi kurallarının izin verdiği dar kapsamlı alıkoymaların ötesinde saklanmasını haklı çıkarmaz; ve
@@ -923,10 +923,10 @@ Her alan değerlendirmesi:
   - [Kısım C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*kayıt içeriği*);
   - [§2](#2-system-class-evaluation) (*sistem sınıfı değerlendirmesi*); Süreklilik ölçüm ailesi (*anayasal ölçüm olarak Ekolojik Ayak İzi*); **Madde I-B** (*Ekolojik Ayak İzi ve Şeffaflık*);
   - [Ekolojik Ayak İzi](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [Esaslı Etki](core_05_band_oversight.md#material-impact),
+  - [Esaslı Etki](definitions/materiality_and_scrutiny.md#material-impact),
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency),
-  - [Şeffaflık](core_05_band_oversight.md#transparency) ve
-  - [Epistemik Bütünlük](core_05_band_oversight.md#epistemic-integrity) (Beşinci Bölüm);
+  - [Şeffaflık](definitions/transparency_and_audit.md#transparency) ve
+  - [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemic-integrity) (Beşinci Bölüm);
   - esaslı biçimde ilgili olduğu durumlarda [Çevresel Ön Koşullar](../../core_05.040_band_continuity.md#environmental-preconditions) ve
   - [Ekolojik Bütünlük](../../core_05.040_band_continuity.md#ecological-integrity).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
@@ -965,8 +965,8 @@ Sistem uyumu sertifikasyonu, atfedilebilir çevresel yüklerin [Ekolojik Ayak İ
 Sertifikasyon süreci, atfedilebilir çevresel akışların — enerji, malzeme, emisyon, hava kalitesi, su kalitesi, su kullanımı, arazi kullanımı ve ilgili yüklerin — aşağıdaki koşulları sağlayıp sağlamadığını belirlemelidir:
 
 - sistemin esaslı açıdan ilgili yaşam döngüsü ve [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ilişkileri boyunca belirlenmiş olması;
-- [Esaslı Etki](core_05_band_oversight.md#material-impact) uyarınca değerlendirilmesi; ve
-- [Şeffaflık](core_05_band_oversight.md#transparency), [Epistemik Bütünlük](core_05_band_oversight.md#epistemic-integrity) ve uygulanabilir şeffaflık yükümlülüklerinin izin verdiği ölçüde açıklanması veya açıklanmamasının gerekçelendirilmesi.
+- [Esaslı Etki](definitions/materiality_and_scrutiny.md#material-impact) uyarınca değerlendirilmesi; ve
+- [Şeffaflık](definitions/transparency_and_audit.md#transparency), [Epistemik Bütünlük](definitions/truth_and_publication.md#epistemic-integrity) ve uygulanabilir şeffaflık yükümlülüklerinin izin verdiği ölçüde açıklanması veya açıklanmamasının gerekçelendirilmesi.
 
 [§5 Hak Tabanı ve Alan Değerlendirmeleri](#5-rights-floor-and-domain-evaluations) ilkeleri, her alan değerlendirmesinde olduğu gibi bu değerlendirme için de geçerlidir: değerlendirme, yalnızca görünürdeki kapsamı, pazarlama etiketlerini veya yaşam döngüsünün kısmi çerçevelenmesini değil, işlevsel etkiyi ve sistem sınırlarını yansıtmalıdır. Uygulanabilir olduğunda incelemeyi yapanlar, sistemin önemli çevresel zararlarını gerçekçi alternatiflerle de karşılaştırmalıdır.
 
@@ -995,13 +995,13 @@ Bir sistemin sınıfı, çevresel zararının ne kadar derinlemesine izleneceği
   - [Kısım C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*kayıt içeriği*);
   - [§2](#2-system-class-evaluation) (*sistem sınıfı değerlendirmesi*); Katılım ölçüm ailesi (*anayasal ölçüm olarak Eğitim Eyleme Geçme Yetisi*); **Madde IV** (*Algılayan Merkezli Eğitim Hakkı*);
   - [Eğitim Eyleme Geçme Yetisi](../../core_05.055_band_participation.md#educational-agency),
-  - [Anlamlı Eyleme Geçme Yetisi](../../core_05.055_band_participation.md#meaningful-agency),
+  - [Anlamlı Eyleme Geçme Yetisi](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [Sistemik Kilitlenme](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability),
-  - [Şeffaflık](core_05_band_oversight.md#transparency),
-  - [Denetlenebilirlik](core_05_band_oversight.md#auditability),
-  - [Zorlama ve Manipülasyon](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [Esaslılık](../../core_05.050_band_oversight.md#materiality) ve
+  - [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability),
+  - [Şeffaflık](definitions/transparency_and_audit.md#transparency),
+  - [Denetlenebilirlik](definitions/transparency_and_audit.md#auditability),
+  - [Zorlama ve Manipülasyon](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality) ve
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency) (Beşinci Bölüm).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
   - [§3.1 Adalet](core_01_a_values_principles.md#31-fairness) (özellikle [§3.1.1 Erişim ve Fırsat](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1046,7 +1046,7 @@ Bu bölüm, eğitimin nasıl yürütüleceğine ilişkin kuralları belirlemez. 
 
 Sertifikasyon, algılayanların gerçekten dayandığı öğrenim ve yeterlilik yollarının onlara beceri geliştirmek için gerçek bir yol sunup sunmadığını — yalnızca kâğıt üzerinde iyi görünen bir sertifika değil — ve ihtiyaç duydukları beceriler önemli ölçüde değiştiğinde yeniden eğitim alabilmek, öğrenmeyi sürdürebilmek ve geçişleri tamamlayabilmek için hâlâ işleyen yolları olup olmadığını denetlemelidir.
 
-İncelemeyi yapanlar ayrıca **Madde IV-C** (*Yaşam Boyu ve Uyarlanabilir Öğrenme ve İtiraz Edilebilirlik*) uyarınca sistemin sıralama, not verme, öneri ve yerleştirme kararlarının görülebilir, denetlenebilir ve itiraz edilebilir olup olmadığını sınamalıdır. Bu sınamanın ne kadar kapsamlı olacağı, neyin tehlikede olduğuna ([Esaslılık](../../core_05.050_band_oversight.md#materiality)) ve algılayanların sisteme ne ölçüde bağımlı olduğuna ([Bağımlılık](../../core_05.040_band_continuity.md#dependency)) bağlıdır.
+İncelemeyi yapanlar ayrıca **Madde IV-C** (*Yaşam Boyu ve Uyarlanabilir Öğrenme ve İtiraz Edilebilirlik*) uyarınca sistemin sıralama, not verme, öneri ve yerleştirme kararlarının görülebilir, denetlenebilir ve itiraz edilebilir olup olmadığını sınamalıdır. Bu sınamanın ne kadar kapsamlı olacağı, neyin tehlikede olduğuna ([Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality)) ve algılayanların sisteme ne ölçüde bağımlı olduğuna ([Bağımlılık](../../core_05.040_band_continuity.md#dependency)) bağlıdır.
 
 İncelemeyi yapanlar şunlara dikkat etmelidir:
 
@@ -1091,8 +1091,8 @@ Sertifikasyon, algılayanların gerçekten dayandığı öğrenim ve yeterlilik 
   - [Sistemler Arası Kaynak Çekme](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [Orantılı Sistemler Arası Destek](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency),
-  - [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Orantılılık](../../core_05.035_band_accountability.md#proportionality),
+  - [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality),
   - [Ekolojik Ayak İzi](../../core_05.040_band_continuity.md#ecological-footprint) ve
   - [Sürdürülebilirlik](../../core_05.040_band_continuity.md#sustainability) (Beşinci Bölüm).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
@@ -1167,8 +1167,8 @@ Ayrıntılar başka yerlerde tutulur:
     - ekosisteme yeniden yatırım; ve
     - ekolojik yükün dengelenmesi veya onarılması.
   - **Yeterlilik sınaması:** [Orantılı Sistemler Arası Destek](../../core_05.040_band_continuity.md#proportionate-cross-system-support), etiketleri veya tek seferlik aktarımları değil, özlü yeterliliği arar. Bu yeterlilik şu ilkeler uyarınca değerlendirilir:
-    - [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness) ve
-    - [Orantılılık](../../core_05.035_band_accountability.md#proportionality),
+    - [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness) ve
+    - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality),
     ve şu ölçütlere göre ölçeklendirilir:
     - [Ekolojik Ayak İzi](../../core_05.040_band_continuity.md#ecological-footprint) ve
     - [Sürdürülebilirlik](../../core_05.040_band_continuity.md#sustainability).
@@ -1192,7 +1192,7 @@ Sertifikasyon iki soruyu yanıtlamalıdır:
 - **Sistem ne alıyor?** **Madde V-A** (*Bağımlılık Haritalama ve Kaynak Akışı Şeffaflığı*) uyarınca gerekli olan bağımlı sistem haritaları ve denetlenebilir kaynak akışı kayıtları, sistemin bağımlı olduğu ortak altyapı veya temellerden aldığı kaynakları, malları, hizmetleri, emeği, bilgiyi veya parayı gösteriyor mu?
 - **Sistem neyi geri veriyor?** Kaynak, mal, hizmet, emek, bilgi veya para biçimindeki geri akışları, [Orantılı Sistemler Arası Destek](../../core_05.040_band_continuity.md#proportionate-cross-system-support) kapsamında yeterli destek oluşturuyor mu?
 
-Sertifikasyon her ikisini [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness) ve [Orantılılık](../../core_05.035_band_accountability.md#proportionality) uyarınca adillik ve orantılılık bakımından değerlendirmeli; aşağıdakileri hesaba katmalıdır:
+Sertifikasyon her ikisini [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness) ve [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) uyarınca adillik ve orantılılık bakımından değerlendirmeli; aşağıdakileri hesaba katmalıdır:
 
 - ortak altyapının ne kadar kritik olduğu (sınıfı belirlenmişse [§2 Sistem Sınıfı Değerlendirmesi](#2-system-class-evaluation) uyarınca sistem sınıfı);
 - bağımlılığın ne ölçüde tek taraflı olduğu;
@@ -1262,12 +1262,12 @@ Destekteki belgelenmiş eksiklikler [Birinci Bölüm §6 Güven ve Güvenilirlik
 - Üst kaynaklar:
   - [Kısım C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*kayıt içeriği*);
   - [§2](#2-system-class-evaluation) (*sistem sınıfı değerlendirmesi*); Katılım ölçüm ailesi (*anayasal ölçüm olarak Özlü Adalet ve Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki*); **Madde VI-C** (*Ayrımcılık Yapmama*);
-  - [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Korunan Özellikler](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Korunan Özellikler](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [Dil, Kültür ve Miras](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [Gereklilik](../../core_05.035_band_accountability.md#necessity) ve
-  - [Orantılılık](../../core_05.035_band_accountability.md#proportionality) (Beşinci Bölüm).
+  - [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) ve
+  - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) (Beşinci Bölüm).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
   - [§3.1 Adalet](core_01_a_values_principles.md#31-fairness) (özellikle [§3.1.2 Yararlar ve Yükler](core_01_a_values_principles.md#312-benefits-and-burdens)) ve
   - [§11.4 Kaynak ve Bağımlılık Yoğunlaşması](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*kapı bekçiliği; §5.4.2'deki üst düzeye geçiş*).
@@ -1276,7 +1276,7 @@ Destekteki belgelenmiş eksiklikler [Birinci Bölüm §6 Güven ve Güvenilirlik
   - [Kısım C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*kayıt bütünlüğü*);
   - [Kısım C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*doğrulanmış girdi kapısı*);
   - [Kısım B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*ayrımcılık örüntüsünden kaynaklanan uyumsuzluk ve dolaylı göstergelerle kaçınma*).
-- Şunlarla birlikte okuyun: sertifikasyon forum, idari veya yaptırım erişimine koşul koyduğunda **Madde VI-C** (*Ayrımcılık Yapmama*) kapsamındaki hükme bağlama ve işleyiş yükümlülüğü; [*Ayrımcılık Yapmama, Korunan Özellikler, Haysiyet, Mahrem Sinyallere Dayalı Erişim Koşulları ve **Madde VII-E** (*Yetişkinlerin rızaya dayalı ticari cinsel hizmetleri ve cinsel sömürü*) Durumu*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- Şunlarla birlikte okuyun: sertifikasyon forum, idari veya yaptırım erişimine koşul koyduğunda **Madde VI-C** (*Ayrımcılık Yapmama*) kapsamındaki hükme bağlama ve işleyiş yükümlülüğü; [*Ayrımcılık Yapmama, Korunan Özellikler, Haysiyet, Mahrem Sinyallere Dayalı Erişim Koşulları ve **Madde VII-E** (*Yetişkinlerin rızaya dayalı ticari cinsel hizmetleri ve cinsel sömürü*) Durumu*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - Alt bölümler:
   - [§5.4.1](#541-evaluation-requirement) (*değerlendirme gerekliliği*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*sistem sınıfına göre ölçeklendirme ve yükseltme*);
@@ -1291,7 +1291,7 @@ Destekteki belgelenmiş eksiklikler [Birinci Bölüm §6 Güven ve Güvenilirlik
 
 Bu bölüm, esaslı etki yaratan bir sistemin uygunluk kuralları, model özellikleri, sıralama mantığı, platform politikası veya benzer karar yolları aracılığıyla algılayanları esaslı biçimde sınıflandırdığı, sıraladığı, fiyatlandırdığı, erişime koşul koyduğu, dışladığı veya aralarında yük ve yarar tahsis ettiği durumlarda uygulanır.
 
-Esaslılık tetikleyicisi geçerliyse sistem uyumu sertifikasyonu, **Madde VI-C** (*Ayrımcılık Yapmama*), [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness) ve [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) uyarınca **ayrımcılık yapmamayı** değerlendirmelidir.
+Esaslılık tetikleyicisi geçerliyse sistem uyumu sertifikasyonu, **Madde VI-C** (*Ayrımcılık Yapmama*), [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness) ve [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) uyarınca **ayrımcılık yapmamayı** değerlendirmelidir.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 Değerlendirme Gerekliliği
@@ -1300,16 +1300,16 @@ Esaslılık tetikleyicisi geçerliyse sistem uyumu sertifikasyonu, **Madde VI-C*
 
 Sertifikasyon süreci, sistemin esaslı biçimde dayandığı karar yollarının aşağıdakilerden herhangi birine dayanarak algılayanlara esaslı yükler, dışlama veya zarar getirip getirmediğini belirlemelidir:
 
-- [Korunan Özellikler](../../core_05.055_band_participation.md#protected-characteristics);
+- [Korunan Özellikler](../../definitions/community_and_fairness.md#protected-characteristics);
 - bunların ikame özellikleri; veya
 - [Dil, Kültür ve Miras](../../core_05.040_band_continuity.md#language-culture-and-heritage) kapsamında uzmanlaşmalar dâhil, işlevsel ikame olarak kullanılan keyfî gruplamalar.
 
 Değerlendirme, [maddi pay](core_00_preamble.md#material-stake) ölçüsünde ölçeklendirilerek şunları yapmalıdır:
 
-- [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness) uyarınca yük ve yarar örüntülerini sınamak; ve
-- [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) uyarınca ikame özellik veya farklı etki riskini sınamak.
+- [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness) uyarınca yük ve yarar örüntülerini sınamak; ve
+- [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) uyarınca ikame özellik veya farklı etki riskini sınamak.
 
-Farklı muameleye yalnızca belgelenmiş [Gereklilik](../../core_05.035_band_accountability.md#necessity), [Orantılılık](../../core_05.035_band_accountability.md#proportionality) ve özlü adalet gerekçe oluşturduğunda izin verilir. Değerlendirme, görünürdeki tarafsızlığı, açıklanan niyeti veya etiketi tek başına değil işlevsel etkiyi yansıtmalıdır.
+Farklı muameleye yalnızca belgelenmiş [Gereklilik](../../definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) ve özlü adalet gerekçe oluşturduğunda izin verilir. Değerlendirme, görünürdeki tarafsızlığı, açıklanan niyeti veya etiketi tek başına değil işlevsel etkiyi yansıtmalıdır.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 Sistem Sınıfına Göre Ölçeklendirme ve Yükseltme
@@ -1350,15 +1350,15 @@ Belgelenmiş ikame özellikler yoluyla ayrımcılık veya özlü adaletsizlik [B
 - Üst kaynaklar:
   - [Kısım C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*kayıt içeriği*);
   - [§2](#2-system-class-evaluation) (*sistem sınıfı değerlendirmesi*); Katılım ölçüm ailesi (*anayasal ölçüm olarak Erişilebilirlik*); **Madde VI-D** (*Erişilebilirlik*);
-  - [Erişilebilirlik](../../core_05.055_band_participation.md#accessibility),
-  - [Esaslılık](../../core_05.050_band_oversight.md#materiality),
+  - [Erişilebilirlik](../../definitions/community_and_fairness.md#accessibility),
+  - [Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency),
-  - [Anlamlı Eyleme Geçme Yetisi](../../core_05.055_band_participation.md#meaningful-agency),
-  - [Korunan Özellikler](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Gereklilik](../../core_05.035_band_accountability.md#necessity) ve
-  - [Orantılılık](../../core_05.035_band_accountability.md#proportionality) (Beşinci Bölüm).
+  - [Anlamlı Eyleme Geçme Yetisi](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [Korunan Özellikler](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Gereklilik](../../definitions/harm_and_proportionality.md#necessity) ve
+  - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) (Beşinci Bölüm).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
   - [§3.1.5 Mevcut Kapasite ve Önleyici Yardım](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2'de değişen ihtiyaçlar; §5.5.3'te yanıtsızlığa ilişkin güvenceler*),
   - [§7.1 Sınırlama Disiplini](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1399,7 +1399,7 @@ Bu kontrol aşağıdakiler yoluyla sağlanabilir:
 
 Eğitimde erişilebilirlik **Madde IV-A** (*Eğitime Eşit Erişim*) kapsamındadır ve buradaki hiçbir şey bunu daraltmaz.
 
-Bu durumlarda sertifikasyon, **Madde VI-D** (*Erişilebilirlik*) ve [Erişilebilirlik](../../core_05.055_band_participation.md#accessibility) uyarınca **erişilebilirliği** değerlendirmelidir. Bu bölüm şunları belirlemez:
+Bu durumlarda sertifikasyon, **Madde VI-D** (*Erişilebilirlik*) ve [Erişilebilirlik](../../definitions/community_and_fairness.md#accessibility) uyarınca **erişilebilirliği** değerlendirmelidir. Bu bölüm şunları belirlemez:
 
 - düzenlemelerin listelerini;
 - arayüz standartlarını;
@@ -1411,7 +1411,7 @@ Bunlar, dâhil edilebilecek başka belgelerde yer alır.
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Değerlendirme Gerekliliği
 
-Sertifikasyon, biçimsel özelliklerin, varsayılan arayüzlerin veya kâğıt üzerindeki düzenlemelerin var olup olmadığını değil, algılayanların sistemin kontrol ettiği alanlara gerçekten katılıp katılamadığını denetlemelidir. [Erişilebilirlik](../../core_05.055_band_participation.md#accessibility) uyarınca, [Esaslılık](../../core_05.050_band_oversight.md#materiality) ve [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ölçüsünde ölçeklendirerek katılım üzerindeki gerçek etkiyi sınamalıdır.
+Sertifikasyon, biçimsel özelliklerin, varsayılan arayüzlerin veya kâğıt üzerindeki düzenlemelerin var olup olmadığını değil, algılayanların sistemin kontrol ettiği alanlara gerçekten katılıp katılamadığını denetlemelidir. [Erişilebilirlik](../../definitions/community_and_fairness.md#accessibility) uyarınca, [Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality) ve [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ölçüsünde ölçeklendirerek katılım üzerindeki gerçek etkiyi sınamalıdır.
 
 İncelemeyi yapanlar şunlara dikkat etmelidir:
 
@@ -1421,12 +1421,12 @@ Sertifikasyon, biçimsel özelliklerin, varsayılan arayüzlerin veya kâğıt �
 - [Algılayan Olmayanı Dışlamama](../../core_05.055_band_participation.md#sentience-non-exclusion) ilkesiyle çelişen dışlama; ve
 - zamanlama, mekân seçimi, yeterlilik belgelendirme, hesaplama erişimi veya benzer yöntemler aracılığıyla algılayanları dolaylı olarak dışlayan tasarım (ikame yoluyla ret).
 
-Sertifikasyon, düzenlemelerin nasıl tasarlandığına [Korunan Özellikler](../../core_05.055_band_participation.md#protected-characteristics) ile [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) ilkelerini de uygulamalıdır. Düzenlemelere getirilen her sınır belgelenmeli ve [Gereklilik](../../core_05.035_band_accountability.md#necessity), [Orantılılık](../../core_05.035_band_accountability.md#proportionality) ve [Özlü Adalet](../../core_05.055_band_participation.md#substantive-fairness) koşullarını karşılamalıdır.
+Sertifikasyon, düzenlemelerin nasıl tasarlandığına [Korunan Özellikler](../../definitions/community_and_fairness.md#protected-characteristics) ile [Korunan Özelliklerin Dolaylı Göstergelerle Kullanımı ve Farklı Etki](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) ilkelerini de uygulamalıdır. Düzenlemelere getirilen her sınır belgelenmeli ve [Gereklilik](../../definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality) ve [Özlü Adalet](../../definitions/community_and_fairness.md#substantive-fairness) koşullarını karşılamalıdır.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 Kapsam İçindeki Profiller
 
-Değerlendirme, [Erişilebilirlik](../../core_05.055_band_participation.md#accessibility) uyarınca kapsam içindeki her algılayan biçimi ve yeti profili için kâğıt üzerindeki uyumu değil gerçek katılımı sınamalıdır:
+Değerlendirme, [Erişilebilirlik](../../definitions/community_and_fairness.md#accessibility) uyarınca kapsam içindeki her algılayan biçimi ve yeti profili için kâğıt üzerindeki uyumu değil gerçek katılımı sınamalıdır:
 
 - **Sayılan profiller:** duyusal, bilişsel, hareketlilik ve iletişim profilleri; algılayanın taşıyıcısı (**taşıyıcı-arayüzü**) veya hesaplama (**hesaplama-arayüzü**) yoluyla nasıl bağlandığına ilişkin profiller ve benzer profiller.
 - **İhtiyaçların zaman içinde değişmesi:** profiller **sabit** (aynı kalır), **dönemsel** (gelip gider) veya **gelişimsel** (algılayan geliştikçe değişir) olabilir. Üçü de aynı biçimde kapsanır ve her biri, [Birinci Bölüm §3.1.5 Mevcut Kapasite ve Önleyici Yardım](core_01_a_values_principles.md#315-present-capability-and-proactive-help) uyarınca, algılayanın daha önce neler yapabildiğine veya bir etikete göre değil şimdi neler yapabildiğine bakılarak değerlendirilir.
@@ -1473,11 +1473,11 @@ Katılım engellerinin belgelenmesi [Birinci Bölüm §6 Güven ve Güvenilirlik
   - [Güvenilirlik](../../core_05.040_band_continuity.md#trustworthiness),
   - [Güven](../../core_05.040_band_continuity.md#trust),
   - [Güven Aşınması ve Yanıltıcı Güven](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [İtiraz Edilebilirlik](../../core_05.035_band_accountability.md#contestability),
-  - [Telafi ve Giderim](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [Teşvik Uyumu](core_05_band_integrative.md#incentive-alignment),
+  - [İtiraz Edilebilirlik](../../definitions/accountability_and_redress.md#contestability),
+  - [Telafi ve Giderim](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Teşvik Uyumu](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Geri Döndürülebilirlik](../../core_05.040_band_continuity.md#reversibility),
-  - [Esaslılık](../../core_05.050_band_oversight.md#materiality),
+  - [Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ve
   - [Risk](../../core_05.040_band_continuity.md#risk) (Beşinci Bölüm).
 - Üst kaynaklar: İlkeler: Birinci Bölüm
@@ -1535,7 +1535,7 @@ Değerlendirme ayrıca şunları sınamalıdır:
 - sistemin içine yerleştirilmiş ödüllerin aldatmayı veya kestirmeden gitmeyi destekleyip desteklemediği (**Madde XIII-D** (*Teşvik Uyumu Kısıtı*)); ve
 - önemli olduğu yerlerde sistemin arızaları gizlemeden veya kimsenin haklarını sessizce elinden almadan dürüstçe toparlanıp toparlanamadığı (**Madde XIII-F** (*Dayanıklılık ve Kendi Kendini Onarma Taban Çizgisi*)).
 
-Sınama [Esaslılık](../../core_05.050_band_oversight.md#materiality), [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ve [Risk](../../core_05.040_band_continuity.md#risk) ölçütlerine göre ölçeklendirilir.
+Sınama [Esaslılık](../../definitions/materiality_and_scrutiny.md#materiality), [Bağımlılık](../../core_05.040_band_continuity.md#dependency) ve [Risk](../../core_05.040_band_continuity.md#risk) ölçütlerine göre ölçeklendirilir.
 
 Değerlendirme, zaman, ölçek ve bağımlılık boyunca işlevsel etkiyi yansıtmalıdır; aşağıdakileri değil:
 

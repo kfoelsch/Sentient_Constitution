@@ -26,10 +26,10 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 >
 > Các liên kết chung tới **Chương Chín** trong những tệp khác được chuyển tới phần phù hợp theo số mục.
 >
-> - **Chủ thể chịu trách nhiệm theo Hiến pháp (phối hợp với Phần B và C):** chứng nhận sự phù hợp của hệ thống do diễn đàn giám sát và các Hồ sơ Chứng nhận Hệ thống liên quan — các lĩnh vực đánh giá (Phần A); quy trình diễn đàn, trình tự giám sát và kết quả chứng nhận cùng cổng cho phép đưa vào vận hành (Phần B); nghĩa vụ về Hồ sơ Chứng nhận Hệ thống, quy trình khiếu nghị, tái chứng nhận và mở lại, cùng cầu nối đầu vào đã xác minh tới Chương Mười Một (tất cả thuộc Phần C). Trong nhánh **giám sát** của Tetrad, SAC là một quy trình kiểm toán đặc biệt lớn và có mức độ rủi ro cao trong số các quy trình khác; các mức sàn kiểm toán vẫn được quy định tại **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*) và Chương Năm [Khả năng kiểm toán](core_05_band_oversight.md#auditability).
+> - **Chủ thể chịu trách nhiệm theo Hiến pháp (phối hợp với Phần B và C):** chứng nhận sự phù hợp của hệ thống do diễn đàn giám sát và các Hồ sơ Chứng nhận Hệ thống liên quan — các lĩnh vực đánh giá (Phần A); quy trình diễn đàn, trình tự giám sát và kết quả chứng nhận cùng cổng cho phép đưa vào vận hành (Phần B); nghĩa vụ về Hồ sơ Chứng nhận Hệ thống, quy trình khiếu nghị, tái chứng nhận và mở lại, cùng cầu nối đầu vào đã xác minh tới Chương Mười Một (tất cả thuộc Phần C). Trong nhánh **giám sát** của Tetrad, SAC là một quy trình kiểm toán đặc biệt lớn và có mức độ rủi ro cao trong số các quy trình khác; các mức sàn kiểm toán vẫn được quy định tại **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*) và Chương Năm [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability).
 > - **Chủ thể phụ trách nền tảng xác minh:** [Chương Bốn — Gánh nặng chứng minh, Truy xuất nguồn gốc và Xác minh](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (trong các Chương Hai đến Bốn) quy định việc phân bổ gánh nặng, bằng chứng tuân thủ, truy xuất nguồn gốc định nghĩa, khả năng quan sát và xác minh có ràng buộc bảo mật. Chương Chín **áp dụng** kỷ luật đó cho Hồ sơ Chứng nhận Hệ thống; chương này **không** nhắc lại các mục **1** đến **5** của Chương Bốn.
 > - **Nơi quy định kiểm toán (không chuyển sang đây):** **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*), **Def.O1** (*Minh bạch, Khả năng kiểm toán và Xác minh*), và **CJS-5.110 §3 cùng CJS-5.115 §3** (*Nơi quy định quy trình kiểm toán*)–**CJS-5.110 §5** quy định các chuẩn sàn kiểm toán và điều khoản vận hành. Chương Chín vận hành một quy trình kiểm toán SAC đặc biệt lớn phải đáp ứng các chuẩn sàn đó; chương này không quản lý toàn bộ hoạt động kiểm toán.
-> - **Chủ thể triển khai:** cách xử lý theo lớp hệ thống, CS-6.345 (*Vòng đời hệ thống*) và chi tiết quy trình diễn đàn trong các tệp triển khai được chỉ định phải nhất quán với Chương Chín và có thể nghiêm ngặt hơn khi kho văn bản đã có quy tắc [Hiệu lực Bảo vệ Cao nhất](../../core_05.045_band_integrative.md#fullest-protective-effect).
+> - **Chủ thể triển khai:** cách xử lý theo lớp hệ thống, CS-6.345 (*Vòng đời hệ thống*) và chi tiết quy trình diễn đàn trong các tệp triển khai được chỉ định phải nhất quán với Chương Chín và có thể nghiêm ngặt hơn khi kho văn bản đã có quy tắc [Hiệu lực Bảo vệ Cao nhất](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **Quy tắc chống di dời:** Phần A không nhắc lại các định nghĩa chuẩn tắc của Chương Năm, kỷ luật chống né tránh của Chương Ba (xem [Phần C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), việc đo lường đóng góp hoặc vị thế của Chương Mười Hai, hay tác động tới vị thế của Chương Mười Ba. **[Phần C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** nêu cầu nối vị thế.
 >
 > **Thượng nguồn:** các định nghĩa của Chương Năm; hồ sơ, xác minh, gánh nặng và truy xuất nguồn gốc từ định nghĩa đến kết quả của các Chương Hai đến Bốn; và [Chương Tám](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), nơi yêu cầu phân tách nhiệm vụ chi phối mọi hành vi chứng nhận ràng buộc về mặt vật chất.
@@ -54,12 +54,12 @@ Chương Chín, **Phần A**, là chủ thể hiến pháp quy định **đánh 
 
 - Thượng nguồn:
   - [Lời nói đầu — sổ đăng ký chủ thể hiến pháp](core_00_preamble.md#4-principles-definitions-and-rights) và
-  - [Thứ bậc Thẩm quyền và Hệ thống Phân cấp Nội bộ](core_05_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Thứ bậc Thẩm quyền và Hệ thống Phân cấp Nội bộ](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Tứ diện Hiến pháp](core_00_preamble.md#constitutional-tetrad);
   - [Hai Mục tiêu Hiến pháp](core_00_preamble.md#two-constitutional-aims);
   - [lợi hại vật chất](core_00_preamble.md#material-stake);
-  - [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) và
-  - [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness) (Chương Năm); nhóm đo lường sự tham gia (*tiếng nói, quyền tiếp cận và đường dẫn tranh biện*);
+  - [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) và
+  - [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness) (Chương Năm); nhóm đo lường sự tham gia (*tiếng nói, quyền tiếp cận và đường dẫn tranh biện*);
   - [Chương Một §16 Quản trị có trách nhiệm chuyên sâu](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [Chương Một §12 Yêu cầu Đánh giá Hệ thống](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*lăng kính đánh giá toàn hệ thống ở tầng nguyên tắc — không chỉ một khía cạnh riêng lẻ*); các Chương Hai đến Bốn;
   - [Chương Năm](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*các định nghĩa chuẩn tắc*);
@@ -95,7 +95,7 @@ Chương Chín, **Phần A**, là chủ thể hiến pháp quy định **đánh 
   - **CS-6.345** (*Vòng đời hệ thống*);
   - **CF-14.415** (*Hoạt động định tuyến, chuyển giao, câu hỏi yêu cầu phán quyết và cách xử lý người đại diện*) và
   - **CF-14.425** (*Biện pháp bảo vệ tính toàn vẹn, hoạt động chống chi phối và hỗ trợ chống tự xét xử*); **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*) và
-  - [Khả năng kiểm toán](core_05_band_oversight.md#auditability) (*các chuẩn sàn kiểm toán — SAC là một quy trình kiểm toán đặc biệt lớn thuộc hoạt động giám sát, không phải nơi duy nhất quy định về kiểm toán*); **CJS-5.110 §3 (*Giám sát: điều khoản về khả năng kiểm toán và tái dựng (phụ lục)*) và CJS-5.115 §3** (*Nơi quy định quy trình kiểm toán*)–
+  - [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability) (*các chuẩn sàn kiểm toán — SAC là một quy trình kiểm toán đặc biệt lớn thuộc hoạt động giám sát, không phải nơi duy nhất quy định về kiểm toán*); **CJS-5.110 §3 (*Giám sát: điều khoản về khả năng kiểm toán và tái dựng (phụ lục)*) và CJS-5.115 §3** (*Nơi quy định quy trình kiểm toán*)–
   - **CJS-5.110 §5** (*Giám sát: điều khoản về xác minh độc lập và tính toàn vẹn của khẳng định*).
 
 </details>
@@ -108,7 +108,7 @@ Chương Chín, **Phần A**, là chủ thể hiến pháp quy định **đánh 
 
 - Chứng nhận không phải điểm phổ biến, giấy thông hành vĩnh viễn hay cách bỏ qua việc rà soát quyền.
 - Đây là tuyên bố có thời hạn và có thể bị tranh biện về những gì hiện biết về mức độ phù hợp của hệ thống.
-- Theo trụ cột **giám sát** của Tứ diện, giám sát đòi hỏi kiểm toán; chứng nhận mức độ phù hợp của hệ thống là một quy trình kiểm toán đặc biệt lớn và có mức độ rủi ro cao trong số nhiều quy trình — không phải nơi duy nhất quy định về kiểm toán (**Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*), [Khả năng kiểm toán](core_05_band_oversight.md#auditability)).
+- Theo trụ cột **giám sát** của Tứ diện, giám sát đòi hỏi kiểm toán; chứng nhận mức độ phù hợp của hệ thống là một quy trình kiểm toán đặc biệt lớn và có mức độ rủi ro cao trong số nhiều quy trình — không phải nơi duy nhất quy định về kiểm toán (**Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*), [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability)).
 
 Chứng nhận thực hiện [Hai Mục tiêu Hiến pháp](core_00_preamble.md#two-constitutional-aims) thông qua [Tứ diện Hiến pháp](core_00_preamble.md#constitutional-tetrad):
 
@@ -122,7 +122,7 @@ Chứng nhận thực hiện [Hai Mục tiêu Hiến pháp](core_00_preamble.md#
 <a id="11-certification-as-an-audit-process-scaled-by-system-class"></a>
 #### 1.1 Chứng nhận như một Quy trình Kiểm toán, được Điều chỉnh theo Lớp Hệ thống
 
-Là một cơ chế giám sát, chứng nhận là một quy trình kiểm toán đặc biệt lớn theo [Khả năng kiểm toán](core_05_band_oversight.md#auditability) và **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*):
+Là một cơ chế giám sát, chứng nhận là một quy trình kiểm toán đặc biệt lớn theo [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability) và **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*):
 
 - Quy trình do diễn đàn giám sát, bao gồm nhiều lĩnh vực và cấp trạng thái.
 - Quy trình có thể tích hợp kết quả của các hình thức kiểm toán liên quan, nhưng không hấp thụ hoặc thay thế chúng. Mỗi hình thức vẫn có chủ thể phụ trách riêng, được nêu trong [bản đồ các hình thức kiểm toán liên quan](../../corpus_joint_structure/cjs_05.115_audit_process.md#sibling-audit-modes-owner-map) tại nơi quy định quy trình kiểm toán:
@@ -134,7 +134,7 @@ Là một cơ chế giám sát, chứng nhận là một quy trình kiểm toán
   - xác minh khẳng định theo **CJS-5.110 §5** (*Giám sát: điều khoản về xác minh độc lập và tính toàn vẹn của khẳng định*).
 - Vẫn có thể thực hiện riêng từng đánh giá này mà không qua chứng nhận. Chứng nhận không thay thế chúng.
 
-Mức độ sâu của chứng nhận, gánh nặng hồ sơ, chu kỳ chứng nhận, việc rà soát của các bên liên quan và đường dẫn tranh biện phải tương xứng với [lợi hại vật chất](core_00_preamble.md#material-stake) theo [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality):
+Mức độ sâu của chứng nhận, gánh nặng hồ sơ, chu kỳ chứng nhận, việc rà soát của các bên liên quan và đường dẫn tranh biện phải tương xứng với [lợi hại vật chất](core_00_preamble.md#material-stake) theo [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality):
 
 - Hệ thống có tác động, mức độ phụ thuộc và rủi ro cao hơn cần bằng chứng chặt chẽ hơn, hồ sơ rõ ràng hơn và sự tham gia khả thi hơn — bao gồm khả năng tiếp cận thực chất, ý kiến của các bên liên quan và các đường dẫn tranh biện được điều chỉnh theo những người phụ thuộc vào hệ thống.
 - Các lớp hệ thống thấp hơn và phạm vi giới hạn vẫn cần được phân loại trung thực và bảo đảm tương xứng; khi có tác động bên ngoài, chúng không được miễn các nghĩa vụ trọng yếu.
@@ -261,10 +261,10 @@ flowchart TB
 
 - Thượng nguồn:
   - [§1](#1-purpose-and-role) (*mục đích và vai trò*); Tính trọng yếu Tích hợp (
-  - [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality)) (*Tính trọng yếu*);
+  - [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality)) (*Tính trọng yếu*);
   - [Tứ diện Hiến pháp](core_00_preamble.md#constitutional-tetrad);
   - [Hai Mục tiêu Hiến pháp](core_00_preamble.md#two-constitutional-aims);
-  - [Tác động Trọng yếu](core_05_band_oversight.md#material-impact),
+  - [Tác động Trọng yếu](definitions/materiality_and_scrutiny.md#material-impact),
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency),
   - [Rủi ro](../../core_05.040_band_continuity.md#risk),
   - [Ranh giới Hệ thống](../../core_05.040_band_continuity.md#system-boundaries), và
@@ -401,7 +401,7 @@ Yêu cầu về sự tham gia và tính tương xứng cũng được điều ch
 
 #### 2.3 Chứng nhận thí điểm
 
-**[Thí điểm](../../core_05.040_band_continuity.md#pilot)** là một lần [đưa vào vận hành](../../core_05.040_band_continuity.md#go-live), nên cần được chứng nhận riêng trước khi bắt đầu, theo quy tắc đưa vào vận hành tại [Phần B §7.1 Điều kiện Đưa vào Vận hành](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
+**[Thí điểm](../../definitions/system_certification.md#pilot)** là một lần [đưa vào vận hành](../../definitions/system_certification.md#go-live), nên cần được chứng nhận riêng trước khi bắt đầu, theo quy tắc đưa vào vận hành tại [Phần B §7.1 Điều kiện Đưa vào Vận hành](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
 
 - Hệ thống thuộc bất kỳ lớp nào được kỳ vọng sẽ chạy thí điểm trước khi triển khai đầy đủ; hệ thống không làm vậy phải ghi rõ lý do.
 - Thí điểm vẫn cần được phân loại trung thực và phải thực hiện mọi đánh giá có gatilho áp dụng; phạm vi, nhóm dân số và thời lượng của thí điểm được nêu trong hồ sơ.
@@ -439,8 +439,8 @@ Yêu cầu về sự tham gia và tính tương xứng cũng được điều ch
   - [Chương Một §7.2 Hội họp, Tổ chức Tập thể và Thành lập Tổ chức](core_01_a_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (1.000 §7.2); **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*) khi các Sàn Quyền về kiểm toán, minh bạch hoặc xác minh độc lập có lợi ích trọng yếu; nhóm đo lường Liên tục (
   - [§3.2](#32-systemic-scope-and-risk-factors) — khả năng chống chịu, khả năng đảo ngược và rủi ro hệ thống);
   - [Đánh giá Rủi ro](../../core_05.040_band_continuity.md#risk-evaluation);
-  - [Công bố Rủi ro](core_05_band_oversight.md#risk-disclosure);
-  - [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](core_05_band_oversight.md#public-oversight-baseline-disclosure); nhóm đo lường Sự tham gia (
+  - [Công bố Rủi ro](definitions/transparency_and_audit.md#risk-disclosure);
+  - [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure); nhóm đo lường Sự tham gia (
   - [§4.1](#41-privacy-informational-joint-invocation) — quyền riêng tư và quản trị dữ liệu); nhóm đo lường Trách nhiệm giải trình (
   - [§3.1](#31-governance-incentive-and-contestability-discipline) — điều chỉnh ưu đãi và khả năng tranh biện của thị trường);
   - [Ranh giới Hệ thống](../../core_05.040_band_continuity.md#system-boundaries);
@@ -528,7 +528,7 @@ Quản trị, ưu đãi và khả năng tranh biện của chính hệ thống v
 - các vai trò quản trị có trách nhiệm, quản trị và trách nhiệm giải trình được phân công, cùng người nắm quyền hạn trọng yếu và người chịu trách nhiệm về việc gì; và
 - các sự kiện về Tổ chức được sử dụng làm căn cứ, gồm hoạt động quản trị, các chức vụ chịu trách nhiệm giải trình và cơ cấu khen thưởng của Tổ chức.
 
-Nội dung được công bố thông qua [Hồ sơ Chứng nhận Hệ thống](../../core_05.040_band_continuity.md#system-certification-record) với độ trung thực theo chuẩn sàn công khai, theo các quy tắc thay thế và giữ lại thông tin của **[chuẩn sàn Loại O tại CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Với hệ thống **Lớp A**, **Lớp B** và **Lớp C**, nội dung này cũng là một phần của [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](core_05_band_oversight.md#public-oversight-baseline-disclosure), và [§3.4.1 Công bố Thông tin Chuẩn Sàn Loại O](#341-type-o-baseline-disclosure) xác minh rằng thông tin thực sự được công bố.
+Nội dung được công bố thông qua [Hồ sơ Chứng nhận Hệ thống](../../core_05.040_band_continuity.md#system-certification-record) với độ trung thực theo chuẩn sàn công khai, theo các quy tắc thay thế và giữ lại thông tin của **[chuẩn sàn Loại O tại CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**. Với hệ thống **Lớp A**, **Lớp B** và **Lớp C**, nội dung này cũng là một phần của [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure), và [§3.4.1 Công bố Thông tin Chuẩn Sàn Loại O](#341-type-o-baseline-disclosure) xác minh rằng thông tin thực sự được công bố.
 
 Đối với hệ thống **Lớp L** và **Lớp P**, Công bố Thông tin Chuẩn Sàn Giám sát Công khai đầy đủ không áp dụng, nhưng dữ liệu chứng nhận này vẫn là **Loại O**. Mức độ chi tiết tùy theo nghĩa vụ minh bạch của lớp hệ thống tại [CS-9.310 §8.6 Cường độ Nghĩa vụ Theo Cấp độ](../../corpus_systems/cs_09.310_system_impact_classifications.md#86-scaled-duties-intensity). Nếu hệ thống Lớp L hoặc Lớp P được phân loại lại thành Lớp C trở lên, chuẩn sàn đầy đủ áp dụng từ thời điểm phân loại lại.
 
@@ -554,9 +554,9 @@ Nội dung được công bố thông qua [Hồ sơ Chứng nhận Hệ thống]
 Khi [Rủi ro](../../core_05.040_band_continuity.md#risk) hệ thống thuộc phạm vi xem xét theo các yếu tố trên, việc chứng nhận phải xác minh cả hai phần của cặp yêu cầu tại Chương Năm — không tự đặt ra một loại hồ sơ công bố rủi ro riêng có tên gọi khác:
 
 - **[Đánh giá Rủi ro](../../core_05.040_band_continuity.md#risk-evaluation)** — liệu rủi ro hệ thống đã thực sự được đánh giá hay chưa:
-  - trong các điều kiện quan trọng (sự phụ thuộc, khung thời gian và [Điều kiện Đối kháng, Mở rộng quy mô và Bị Khai thác](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions)); và
+  - trong các điều kiện quan trọng (sự phụ thuộc, khung thời gian và [Điều kiện Đối kháng, Mở rộng quy mô và Bị Khai thác](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions)); và
   - ở mức độ tương xứng với lớp hệ thống và [lợi hại vật chất](core_00_preamble.md#material-stake).
-- **[Công bố Rủi ro](core_05_band_oversight.md#risk-disclosure)** — liệu rủi ro đã đánh giá có:
+- **[Công bố Rủi ro](definitions/transparency_and_audit.md#risk-disclosure)** — liệu rủi ro đã đánh giá có:
   - đến được các hữu tri cần biết; và
   - đến kịp thời để họ hiểu, tranh biện và hành động hay không.
 
@@ -572,7 +572,7 @@ Ghi chú nội bộ, phụ lục bị chôn vùi, danh sách kiểm tra hay tuy�
 
 Mỗi trường hợp sau đây phải được xử lý như một sai sót chứng nhận:
 
-- không công bố rủi ro hệ thống đã đánh giá cho những người cần biết khi [Tính minh bạch](core_05_band_oversight.md#transparency) hoặc [An toàn (Ràng buộc Hiến pháp)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) yêu cầu; hoặc
+- không công bố rủi ro hệ thống đã đánh giá cho những người cần biết khi [Tính minh bạch](definitions/transparency_and_audit.md#transparency) hoặc [An toàn (Ràng buộc Hiến pháp)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) yêu cầu; hoặc
 - chấp thuận tiếp tục dựa vào hệ thống trong khi các rủi ro đã biết không được ghi lại, công bố và xử lý.
 
 Hậu quả của các sai sót này được quy định tại [§7 Kết quả Chứng nhận](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes).
@@ -619,7 +619,7 @@ Không thể chấp nhận việc chạy theo kết quả ngắn hạn nếu có
   - [CS-6.305 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** (*Quản trị phân loại lại và vòng đời*) và **
   - [CS-6.305 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** (*Quản trị Hồ sơ Loại Dữ liệu Hệ thống*));
   - [Hồ sơ Loại Dữ liệu Hệ thống](../../core_05.040_band_continuity.md#system-data-types-record);
-  - [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](core_05_band_oversight.md#public-oversight-baseline-disclosure);
+  - [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure);
   - **CJS-5.130 §18** (*các điều khoản về lưu giữ dữ liệu và tính toàn vẹn vòng đời*),
   - **CJS-5.130 §21** (*các điều khoản về khả năng chống đối kháng và chống lạm dụng*), và
   - **CJS-5.130 §17** (*các điều khoản về khả năng tương tác, tính di động và tính toàn vẹn của quyền rút lui*) khi có liên quan trọng yếu;
@@ -657,7 +657,7 @@ Việc đánh giá phải phản ánh hiệu ứng chức năng, không chỉ d�
 <a id="341-type-o-baseline-disclosure"></a>
 ##### 3.4.1 Công bố Thông tin Chuẩn Sàn Loại O
 
-Khi **[chuẩn sàn Loại O tại CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** áp dụng, chứng nhận cũng phải xác minh rằng [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](core_05_band_oversight.md#public-oversight-baseline-disclosure) (**Loại O**) đã công bố bao quát **phạm vi được chứng nhận**, được xác định dựa trên:
+Khi **[chuẩn sàn Loại O tại CS-6.305 §7](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)** áp dụng, chứng nhận cũng phải xác minh rằng [Công bố Thông tin Chuẩn Sàn Giám sát Công khai](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) (**Loại O**) đã công bố bao quát **phạm vi được chứng nhận**, được xác định dựa trên:
 
 - [Điều lệ Hệ thống](../../core_05.040_band_continuity.md#system-charter) đang quản lý;
 - lớp hệ thống được chỉ định; và
@@ -676,7 +676,7 @@ Mỗi trường hợp giữ lại thông tin có căn cứ phải đi kèm phư�
 
 Việc chứng nhận phải yêu cầu xử lý dữ liệu tuân theo kỷ luật về quyền riêng tư sau:
 
-- *Các Loại H, I, N, S và Y.* Đối với dữ liệu **Loại H**, **Loại I**, **Loại N**, **Loại S** và **Loại Y**, chứng nhận phải xác minh cách xử lý đáp ứng các [cơ sở về quyền riêng tư](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) mà từng loại dữ liệu nêu trong **CS-6.305 (*Loại thông tin và cách xử lý*) và CS-6.310** (*Phân loại dữ liệu*), bao gồm [Tính cần thiết](../../core_05.035_band_accountability.md#necessity), [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality), giảm thiểu dữ liệu và sự đồng ý hoặc thẩm quyền phù hợp khác.
+- *Các Loại H, I, N, S và Y.* Đối với dữ liệu **Loại H**, **Loại I**, **Loại N**, **Loại S** và **Loại Y**, chứng nhận phải xác minh cách xử lý đáp ứng các [cơ sở về quyền riêng tư](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) mà từng loại dữ liệu nêu trong **CS-6.305 (*Loại thông tin và cách xử lý*) và CS-6.310** (*Phân loại dữ liệu*), bao gồm [Tính cần thiết](../../definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality), giảm thiểu dữ liệu và sự đồng ý hoặc thẩm quyền phù hợp khác.
 - *Kích hoạt chung.* Khi có nhiều hơn một điểm phát sinh quyền riêng tư liên quan, [§4.1 Quyền riêng tư (thông tin) — Kích hoạt chung](#41-privacy-informational-joint-invocation) cũng áp dụng.
 - *Chỉ có nhãn là chưa đủ.* Nhãn loại dữ liệu chính xác tự nó không chứng minh được việc tuân thủ quyền riêng tư.
 - *Các Tác phẩm Loại W, U và T.* Đối với tác phẩm **Loại W**, **Loại U** và **Loại T**, chứng nhận phải xác minh quyền kiểm soát của người sáng tạo được tôn trọng, bao gồm:
@@ -778,7 +778,7 @@ Mục này là tiểu giai đoạn **IIb** của Giai đoạn II (Đánh giá). 
 <details>
 <summary><strong><span style="color: #2563eb;">Truy xuất nguồn gốc</span></strong></summary>
 
-- Đọc cùng với: Chương Năm [**Def.C3** (*Quyền riêng tư (thông tin)* — đầu cụm cấp ngang hàng)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) và [Quyền riêng tư (thông tin)](../../core_05.040_band_continuity.md#privacy-informational), nơi quy định đầu cụm và ý nghĩa chuẩn tắc.
+- Đọc cùng với: Chương Năm [**Def.C2** (*Quyền riêng tư (thông tin)* — đầu cụm cấp ngang hàng)](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) và [Quyền riêng tư (thông tin)](../../core_05.040_band_continuity.md#privacy-informational), nơi quy định đầu cụm và ý nghĩa chuẩn tắc.
 
 </details>
 
@@ -808,7 +808,7 @@ Khi một vấn đề chứng nhận có liên quan trọng yếu đến nhiều
 
 **Chứng nhận phải thể hiện những gì:**
 
-- *Tạo điều kiện cho sự tham gia.* [Quyền riêng tư (thông tin)](../../core_05.040_band_continuity.md#privacy-informational) tạo điều kiện cho [Sự tham gia](core_05_apex_participation_leg.md#participation-constitutional) thực chất. Chứng nhận phải xác nhận các biện pháp bảo vệ quyền riêng tư hỗ trợ tiếng nói, thảo luận, liên kết và tranh biện không bị vô hiệu hóa do chia tách, đối chiếu hoặc áp lực phơi lộ thông tin.
+- *Tạo điều kiện cho sự tham gia.* [Quyền riêng tư (thông tin)](../../core_05.040_band_continuity.md#privacy-informational) tạo điều kiện cho [Sự tham gia](definitions/apex_participation_leg.md#participation-constitutional) thực chất. Chứng nhận phải xác nhận các biện pháp bảo vệ quyền riêng tư hỗ trợ tiếng nói, thảo luận, liên kết và tranh biện không bị vô hiệu hóa do chia tách, đối chiếu hoặc áp lực phơi lộ thông tin.
 - *Loại dữ liệu công khai và có thể kiểm toán.* Các chuẩn sàn áp dụng theo cả hai chiều:
   - nội dung cá nhân, quan hệ hoặc trạng thái nội tâm trong tài liệu **Loại E**, **Loại G** hoặc **Loại O** vẫn phải được xử lý theo **Loại H**, **Loại I** hoặc **Loại N** tương ứng;
   - bản thân một điểm phát sinh quyền riêng tư không đủ căn cứ để giữ lại dữ liệu **Loại O** hoặc **Loại E** ngoài phạm vi giữ lại hẹp mà quy tắc riêng của các loại đó cho phép; và
@@ -918,10 +918,10 @@ Mỗi đánh giá lĩnh vực:
   - [Phần C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*nội dung hồ sơ*);
   - [§2](#2-system-class-evaluation) (*đánh giá lớp hệ thống*); nhóm đo lường Liên tục (*Dấu chân Sinh thái như một thước đo hiến pháp*); **Điều I-B** (*Dấu chân Sinh thái và Minh bạch*);
   - [Dấu chân Sinh thái](../../core_05.040_band_continuity.md#ecological-footprint),
-  - [Tác động Trọng yếu](core_05_band_oversight.md#material-impact),
+  - [Tác động Trọng yếu](definitions/materiality_and_scrutiny.md#material-impact),
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency),
-  - [Tính minh bạch](core_05_band_oversight.md#transparency), và
-  - [Tính toàn vẹn Nhận thức](core_05_band_oversight.md#epistemic-integrity) (Chương Năm);
+  - [Tính minh bạch](definitions/transparency_and_audit.md#transparency), và
+  - [Tính toàn vẹn Nhận thức](definitions/truth_and_publication.md#epistemic-integrity) (Chương Năm);
   - [Điều kiện Tiên quyết về Môi trường](../../core_05.040_band_continuity.md#environmental-preconditions) và
   - [Tính toàn vẹn Sinh thái](../../core_05.040_band_continuity.md#ecological-integrity) khi có liên quan trọng yếu.
 - Thượng nguồn: Nguyên tắc: Chương Một
@@ -960,8 +960,8 @@ Chứng nhận mức độ phù hợp của hệ thống phải đánh giá **d�
 Quy trình chứng nhận phải xác định liệu các luồng môi trường có thể quy thuộc — năng lượng, vật liệu, khí thải, chất lượng không khí, chất lượng nước, việc sử dụng nước, sử dụng đất và các gánh nặng liên quan — có được:
 
 - nhận diện trong toàn bộ vòng đời có liên quan trọng yếu của hệ thống và các quan hệ [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency);
-- đánh giá theo [Tác động Trọng yếu](core_05_band_oversight.md#material-impact); và
-- công bố, hoặc chỉ giữ lại trong phạm vi được [Tính minh bạch](core_05_band_oversight.md#transparency), [Tính toàn vẹn Nhận thức](core_05_band_oversight.md#epistemic-integrity) và các nghĩa vụ minh bạch áp dụng cho phép hay không.
+- đánh giá theo [Tác động Trọng yếu](definitions/materiality_and_scrutiny.md#material-impact); và
+- công bố, hoặc chỉ giữ lại trong phạm vi được [Tính minh bạch](definitions/transparency_and_audit.md#transparency), [Tính toàn vẹn Nhận thức](definitions/truth_and_publication.md#epistemic-integrity) và các nghĩa vụ minh bạch áp dụng cho phép hay không.
 
 Các nguyên tắc tại [§5 Đánh giá Sàn Quyền và Lĩnh vực](#5-rights-floor-and-domain-evaluations) áp dụng cho đánh giá này, như đối với mọi đánh giá lĩnh vực: đánh giá phải phản ánh hiệu ứng chức năng và ranh giới hệ thống, không chỉ phạm vi danh nghĩa, nhãn tiếp thị hoặc cách định khung một phần vòng đời. Khi khả thi, người rà soát cũng phải so sánh các tổn hại môi trường đáng kể của hệ thống với các phương án thay thế thực tế.
 
@@ -990,13 +990,13 @@ Các nguyên tắc và sai sót trong [§5](#5-rights-floor-and-domain-evaluatio
   - [Phần C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*nội dung hồ sơ*);
   - [§2](#2-system-class-evaluation) (*đánh giá lớp hệ thống*); nhóm đo lường Sự tham gia (*Quyền chủ động Giáo dục như một thước đo hiến pháp*); **Điều IV** (*Quyền được Giáo dục Lấy Hữu tri làm trung tâm*);
   - [Quyền chủ động Giáo dục](../../core_05.055_band_participation.md#educational-agency),
-  - [Quyền chủ động Thực chất](../../core_05.055_band_participation.md#meaningful-agency),
+  - [Quyền chủ động Thực chất](../../definitions/agency_consent_expression.md#meaningful-agency),
   - [Mắc kẹt Hệ thống](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [Khả năng tranh biện](../../core_05.035_band_accountability.md#contestability),
-  - [Tính minh bạch](core_05_band_oversight.md#transparency),
-  - [Khả năng kiểm toán](core_05_band_oversight.md#auditability),
-  - [Cưỡng ép và Thao túng](../../core_05.055_band_participation.md#coercion-and-manipulation),
-  - [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality), và
+  - [Khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability),
+  - [Tính minh bạch](definitions/transparency_and_audit.md#transparency),
+  - [Khả năng kiểm toán](definitions/transparency_and_audit.md#auditability),
+  - [Cưỡng ép và Thao túng](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality), và
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency) (Chương Năm).
 - Thượng nguồn: Nguyên tắc: Chương Một
   - [§3.1 Công bằng](core_01_a_values_principles.md#31-fairness) (đặc biệt là [§3.1.1 Tiếp cận và Cơ hội](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1041,7 +1041,7 @@ Mục này không đặt ra quy tắc về cách tổ chức giáo dục. Quyế
 
 Chứng nhận phải kiểm tra xem các lộ trình học tập và cấp chứng chỉ mà hữu tri thực sự dựa vào có đem lại cách thức thực chất để xây dựng kỹ năng hay không — chứ không chỉ cấp chứng chỉ trông đẹp trên giấy — và liệu hữu tri có còn cách khả thi để đào tạo lại, tiếp tục học tập và vượt qua giai đoạn chuyển tiếp khi các kỹ năng họ cần thay đổi đáng kể hay không.
 
-Người rà soát cũng phải kiểm tra liệu các quyết định xếp hạng, chấm điểm, đề xuất và bố trí của hệ thống có thể được xem xét, kiểm toán và tranh biện theo yêu cầu của **Điều IV-C** (*Học tập Suốt đời và Thích ứng, cùng Khả năng Tranh biện*) hay không. Mức độ nghiêm ngặt của kiểm tra phụ thuộc vào lợi ích bị đặt cược ([Tính trọng yếu](../../core_05.050_band_oversight.md#materiality)) và mức độ hữu tri phụ thuộc vào hệ thống ([Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency)).
+Người rà soát cũng phải kiểm tra liệu các quyết định xếp hạng, chấm điểm, đề xuất và bố trí của hệ thống có thể được xem xét, kiểm toán và tranh biện theo yêu cầu của **Điều IV-C** (*Học tập Suốt đời và Thích ứng, cùng Khả năng Tranh biện*) hay không. Mức độ nghiêm ngặt của kiểm tra phụ thuộc vào lợi ích bị đặt cược ([Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality)) và mức độ hữu tri phụ thuộc vào hệ thống ([Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency)).
 
 Người rà soát phải chú ý đến:
 
@@ -1086,8 +1086,8 @@ Các vấn đề đã ghi nhận được tính theo [Chương Một §6 Niềm 
   - [Khai thác Liên Hệ thống](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [Hỗ trợ Liên Hệ thống Tương xứng](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency),
-  - [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality),
+  - [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality),
   - [Dấu chân Sinh thái](../../core_05.040_band_continuity.md#ecological-footprint), và
   - [Tính bền vững](../../core_05.040_band_continuity.md#sustainability) (Chương Năm).
 - Thượng nguồn: Nguyên tắc: Chương Một
@@ -1162,8 +1162,8 @@ Chi tiết được quy định ở nơi khác:
     - tái đầu tư vào hệ sinh thái; và
     - bù đắp hoặc phục hồi gánh nặng sinh thái.
   - **Phép thử mức độ đầy đủ:** [Hỗ trợ Liên Hệ thống Tương xứng](../../core_05.040_band_continuity.md#proportionate-cross-system-support) yêu cầu sự đầy đủ thực chất, không chấp nhận nhãn gọi hay chuyển giao một lần. Đánh giá dựa trên:
-    - [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness) và
-    - [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality),
+    - [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness) và
+    - [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality),
     đồng thời được điều chỉnh theo:
     - [Dấu chân Sinh thái](../../core_05.040_band_continuity.md#ecological-footprint) và
     - [Tính bền vững](../../core_05.040_band_continuity.md#sustainability).
@@ -1187,7 +1187,7 @@ Chứng nhận phải trả lời hai câu hỏi:
 - **Hệ thống lấy đi những gì?** Bản đồ các hệ thống phụ thuộc đã ghi lại và hồ sơ luồng tài nguyên có thể kiểm toán theo yêu cầu của **Điều V-A** (*Lập bản đồ Sự phụ thuộc và Minh bạch Luồng Tài nguyên*) có cho thấy hệ thống lấy tài nguyên, hàng hóa, dịch vụ, lao động, thông tin hoặc tiền nào từ cơ sở hạ tầng hoặc nền tảng dùng chung mà nó phụ thuộc hay không?
 - **Hệ thống hoàn trả những gì?** Các luồng hoàn trả — gồm tài nguyên, hàng hóa, dịch vụ, lao động, thông tin hoặc tiền — có thực sự tạo thành hỗ trợ đầy đủ theo [Hỗ trợ Liên Hệ thống Tương xứng](../../core_05.040_band_continuity.md#proportionate-cross-system-support) hay không?
 
-Chứng nhận phải đánh giá cả hai câu hỏi về tính công bằng và tương xứng theo [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness) và [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality), có tính đến:
+Chứng nhận phải đánh giá cả hai câu hỏi về tính công bằng và tương xứng theo [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness) và [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality), có tính đến:
 
 - mức độ trọng yếu của cơ sở hạ tầng dùng chung (lớp hệ thống theo [§2 Đánh giá Lớp Hệ thống](#2-system-class-evaluation), nếu đã được chỉ định);
 - mức độ một chiều của sự phụ thuộc;
@@ -1257,12 +1257,12 @@ Thiếu sót hỗ trợ được ghi lại sẽ được tính theo [Chương M�
 - Thượng nguồn:
   - [Phần C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*nội dung hồ sơ*);
   - [§2](#2-system-class-evaluation) (*đánh giá lớp hệ thống*); nhóm đo lường Sự tham gia (*Công bằng Thực chất và việc Dùng Đặc điểm được Bảo vệ làm Biến Đại diện cùng Tác động Khác biệt như một thước đo hiến pháp*); **Điều VI-C** (*Không phân biệt đối xử*);
-  - [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Đặc điểm được Bảo vệ](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Đặc điểm được Bảo vệ](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [Ngôn ngữ, Văn hóa và Di sản](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [Tính cần thiết](../../core_05.035_band_accountability.md#necessity), và
-  - [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) (Chương Năm).
+  - [Tính cần thiết](../../definitions/harm_and_proportionality.md#necessity), và
+  - [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) (Chương Năm).
 - Thượng nguồn: Nguyên tắc: Chương Một
   - [§3.1 Công bằng](core_01_a_values_principles.md#31-fairness) (đặc biệt là [§3.1.2 Lợi ích và Gánh nặng](core_01_a_values_principles.md#312-benefits-and-burdens)) và
   - [§11.4 Tập trung Tài nguyên và Sự phụ thuộc](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*kiểm soát điều kiện; việc nâng cấp xử lý tại §5.4.2*).
@@ -1271,7 +1271,7 @@ Thiếu sót hỗ trợ được ghi lại sẽ được tính theo [Chương M�
   - [Phần C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*tính toàn vẹn của hồ sơ*);
   - [Phần C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*yêu cầu dữ liệu đã xác minh*);
   - [Phần B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*sai lệch theo mô hình phân biệt đối xử và né tránh qua biến đại diện*).
-- Đọc cùng với: nghĩa vụ phân xử và vận hành theo **Điều VI-C** (*Không phân biệt đối xử*) khi chứng nhận là điều kiện tiếp cận diễn đàn, hành chính hoặc thực thi; [*Không phân biệt đối xử, Đặc điểm được Bảo vệ, Phẩm giá, Kiểm soát Điều kiện theo Tín hiệu Thân mật và Trạng thái theo **Điều VII-E** (*Dịch vụ tình dục thương mại có sự đồng thuận giữa người trưởng thành và bóc lột tình dục*)*](../../core_05.055_band_participation.md#fairness-protected-characteristics-and-nondiscrimination).
+- Đọc cùng với: nghĩa vụ phân xử và vận hành theo **Điều VI-C** (*Không phân biệt đối xử*) khi chứng nhận là điều kiện tiếp cận diễn đàn, hành chính hoặc thực thi; [*Không phân biệt đối xử, Đặc điểm được Bảo vệ, Phẩm giá, Kiểm soát Điều kiện theo Tín hiệu Thân mật và Trạng thái theo **Điều VII-E** (*Dịch vụ tình dục thương mại có sự đồng thuận giữa người trưởng thành và bóc lột tình dục*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - Các tiểu mục:
   - [§5.4.1](#541-evaluation-requirement) (*yêu cầu đánh giá*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*điều chỉnh và nâng cấp xử lý theo lớp hệ thống*);
@@ -1286,7 +1286,7 @@ Thiếu sót hỗ trợ được ghi lại sẽ được tính theo [Chương M�
 
 Mục này áp dụng khi một hệ thống có tác động trọng yếu phân loại, xếp hạng, định giá, kiểm soát điều kiện, loại trừ hoặc phân bổ gánh nặng và lợi ích giữa các hữu tri theo cách có ý nghĩa trọng yếu — bao gồm thông qua quy tắc về điều kiện, đặc tính mô hình, logic xếp hạng, chính sách nền tảng hoặc lộ trình quyết định tương tự.
 
-Khi gatilho trọng yếu được đáp ứng, chứng nhận mức độ phù hợp của hệ thống phải đánh giá **việc không phân biệt đối xử** theo **Điều VI-C** (*Không phân biệt đối xử*), [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness) và [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
+Khi gatilho trọng yếu được đáp ứng, chứng nhận mức độ phù hợp của hệ thống phải đánh giá **việc không phân biệt đối xử** theo **Điều VI-C** (*Không phân biệt đối xử*), [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness) và [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 Yêu cầu Đánh giá
@@ -1295,16 +1295,16 @@ Khi gatilho trọng yếu được đáp ứng, chứng nhận mức độ phù 
 
 Quy trình chứng nhận phải xác định liệu các lộ trình quyết định mà hệ thống dựa vào ở mức trọng yếu có áp đặt gánh nặng, loại trừ hoặc tổn hại trọng yếu lên hữu tri dựa trên bất kỳ căn cứ nào sau đây hay không:
 
-- [Đặc điểm được Bảo vệ](../../core_05.055_band_participation.md#protected-characteristics);
+- [Đặc điểm được Bảo vệ](../../definitions/community_and_fairness.md#protected-characteristics);
 - các biến đại diện của chúng; hoặc
 - các nhóm tùy tiện được sử dụng làm vật thay thế về chức năng, bao gồm chuyên biệt hóa ngôn ngữ, văn hóa và di sản theo [Ngôn ngữ, Văn hóa và Di sản](../../core_05.040_band_continuity.md#language-culture-and-heritage).
 
 Đánh giá phải tương xứng với [lợi hại vật chất](core_00_preamble.md#material-stake), và phải:
 
-- kiểm tra mô hình gánh nặng và lợi ích theo [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness); và
-- kiểm tra rủi ro dùng đặc điểm làm biến đại diện hoặc tác động khác biệt theo [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact).
+- kiểm tra mô hình gánh nặng và lợi ích theo [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness); và
+- kiểm tra rủi ro dùng đặc điểm làm biến đại diện hoặc tác động khác biệt theo [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
-Chỉ chấp nhận cách đối xử khác biệt khi được chứng minh bằng [Tính cần thiết](../../core_05.035_band_accountability.md#necessity), [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) và công bằng thực chất đã ghi lại. Đánh giá phải phản ánh hiệu ứng chức năng, không chỉ sự trung lập danh nghĩa, ý định được tuyên bố hoặc nhãn gọi.
+Chỉ chấp nhận cách đối xử khác biệt khi được chứng minh bằng [Tính cần thiết](../../definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) và công bằng thực chất đã ghi lại. Đánh giá phải phản ánh hiệu ứng chức năng, không chỉ sự trung lập danh nghĩa, ý định được tuyên bố hoặc nhãn gọi.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 Điều chỉnh và Nâng cấp Xử lý theo Lớp Hệ thống
@@ -1345,15 +1345,15 @@ Phân biệt đối xử qua biến đại diện hoặc bất công thực ch�
 - Thượng nguồn:
   - [Phần C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*nội dung hồ sơ*);
   - [§2](#2-system-class-evaluation) (*đánh giá lớp hệ thống*); nhóm đo lường Sự tham gia (*Khả năng Tiếp cận như một thước đo hiến pháp*); **Điều VI-D** (*Khả năng tiếp cận*);
-  - [Khả năng tiếp cận](../../core_05.055_band_participation.md#accessibility),
-  - [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality),
+  - [Khả năng tiếp cận](../../definitions/community_and_fairness.md#accessibility),
+  - [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency),
-  - [Quyền chủ động Thực chất](../../core_05.055_band_participation.md#meaningful-agency),
-  - [Đặc điểm được Bảo vệ](../../core_05.055_band_participation.md#protected-characteristics),
-  - [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness),
-  - [Tính cần thiết](../../core_05.035_band_accountability.md#necessity), và
-  - [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) (Chương Năm).
+  - [Quyền chủ động Thực chất](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [Đặc điểm được Bảo vệ](../../definitions/community_and_fairness.md#protected-characteristics),
+  - [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness),
+  - [Tính cần thiết](../../definitions/harm_and_proportionality.md#necessity), và
+  - [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) (Chương Năm).
 - Thượng nguồn: Nguyên tắc: Chương Một
   - [§3.1.5 Năng lực Hiện tại và Hỗ trợ Chủ động](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*nhu cầu thay đổi tại §5.5.2; biện pháp bảo vệ khi không hồi đáp tại §5.5.3*),
   - [§7.1 Kỷ luật về Giới hạn](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1394,7 +1394,7 @@ Việc kiểm soát có thể thực hiện thông qua:
 
 Khả năng tiếp cận trong giáo dục thuộc **Điều IV-A** (*Tiếp cận Giáo dục Bình đẳng*); không điều gì ở đây thu hẹp nội dung đó.
 
-Khi mục này áp dụng, chứng nhận phải đánh giá **khả năng tiếp cận** theo **Điều VI-D** (*Khả năng tiếp cận*) và [Khả năng tiếp cận](../../core_05.055_band_participation.md#accessibility). Mục này không quy định:
+Khi mục này áp dụng, chứng nhận phải đánh giá **khả năng tiếp cận** theo **Điều VI-D** (*Khả năng tiếp cận*) và [Khả năng tiếp cận](../../definitions/community_and_fairness.md#accessibility). Mục này không quy định:
 
 - danh sách hỗ trợ;
 - tiêu chuẩn giao diện;
@@ -1406,7 +1406,7 @@ Các nội dung đó nằm trong tài liệu khác có thể được dẫn chi�
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Yêu cầu Đánh giá
 
-Chứng nhận phải kiểm tra xem hữu tri có thể thực sự tham gia vào các lĩnh vực do hệ thống kiểm soát hay không, chứ không chỉ xem có tính năng chính thức, giao diện mặc định hoặc hỗ trợ trên giấy hay không. Chứng nhận phải kiểm tra hiệu ứng thực tế đối với sự tham gia theo [Khả năng tiếp cận](../../core_05.055_band_participation.md#accessibility), tương xứng với [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality) và [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency).
+Chứng nhận phải kiểm tra xem hữu tri có thể thực sự tham gia vào các lĩnh vực do hệ thống kiểm soát hay không, chứ không chỉ xem có tính năng chính thức, giao diện mặc định hoặc hỗ trợ trên giấy hay không. Chứng nhận phải kiểm tra hiệu ứng thực tế đối với sự tham gia theo [Khả năng tiếp cận](../../definitions/community_and_fairness.md#accessibility), tương xứng với [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality) và [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency).
 
 Người rà soát phải chú ý đến:
 
@@ -1416,12 +1416,12 @@ Người rà soát phải chú ý đến:
 - việc loại trừ trái với [Nguyên tắc Không Loại trừ Hữu tri](../../core_05.055_band_participation.md#sentience-non-exclusion); và
 - thiết kế gián tiếp loại hữu tri khỏi hệ thống thông qua lịch trình, lựa chọn địa điểm, cấp chứng chỉ, quyền truy cập năng lực tính toán hoặc cơ chế tương tự (từ chối thông qua biến đại diện).
 
-Chứng nhận cũng phải áp dụng [Đặc điểm được Bảo vệ](../../core_05.055_band_participation.md#protected-characteristics) và [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../core_05.055_band_participation.md#protected-characteristic-proxying-and-disparate-impact) để đánh giá cách thiết kế hỗ trợ. Mọi giới hạn đối với hỗ trợ phải được ghi lại và đáp ứng [Tính cần thiết](../../core_05.035_band_accountability.md#necessity), [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) và [Công bằng Thực chất](../../core_05.055_band_participation.md#substantive-fairness).
+Chứng nhận cũng phải áp dụng [Đặc điểm được Bảo vệ](../../definitions/community_and_fairness.md#protected-characteristics) và [Dùng Đặc điểm được Bảo vệ làm Biến Đại diện và Tác động Khác biệt](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) để đánh giá cách thiết kế hỗ trợ. Mọi giới hạn đối với hỗ trợ phải được ghi lại và đáp ứng [Tính cần thiết](../../definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) và [Công bằng Thực chất](../../definitions/community_and_fairness.md#substantive-fairness).
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 Các Hồ sơ Năng lực thuộc Phạm vi
 
-Việc đánh giá phải kiểm tra sự tham gia thực tế, không phải tuân thủ trên giấy, đối với mọi hình thức hữu tri và hồ sơ năng lực thuộc phạm vi theo [Khả năng tiếp cận](../../core_05.055_band_participation.md#accessibility):
+Việc đánh giá phải kiểm tra sự tham gia thực tế, không phải tuân thủ trên giấy, đối với mọi hình thức hữu tri và hồ sơ năng lực thuộc phạm vi theo [Khả năng tiếp cận](../../definitions/community_and_fairness.md#accessibility):
 
 - **Các hồ sơ được tính:** hồ sơ giác quan, nhận thức, vận động và giao tiếp; hồ sơ về cách hữu tri kết nối qua cơ chất của mình (**giao diện cơ chất**) hoặc qua tính toán (**giao diện tính toán**); và các hồ sơ tương đương.
 - **Nhu cầu thay đổi theo thời gian ra sao:** hồ sơ có thể **ổn định** (không đổi), **theo đợt** (xuất hiện rồi biến mất) hoặc **phát triển** (thay đổi khi hữu tri phát triển). Cả ba đều được xem xét theo cùng một cách; đánh giá từng hồ sơ dựa trên khả năng hiện tại của hữu tri, không dựa trên khả năng trước đây hoặc nhãn gọi, theo [Chương Một §3.1.5 Năng lực Hiện tại và Hỗ trợ Chủ động](core_01_a_values_principles.md#315-present-capability-and-proactive-help).
@@ -1468,11 +1468,11 @@ Rào cản tham gia được ghi lại sẽ được tính theo [Chương Một 
   - [Độ đáng tin](../../core_05.040_band_continuity.md#trustworthiness),
   - [Niềm tin](../../core_05.040_band_continuity.md#trust),
   - [Sự suy giảm Niềm tin và Sự phụ thuộc Gây hiểu lầm](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Khả năng tranh biện](../../core_05.035_band_accountability.md#contestability),
-  - [Bồi hoàn và Khắc phục](../../core_05.035_band_accountability.md#redress-and-remediation),
-  - [Điều chỉnh Ưu đãi](core_05_band_integrative.md#incentive-alignment),
+  - [Khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability),
+  - [Bồi hoàn và Khắc phục](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Điều chỉnh Ưu đãi](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility),
-  - [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality),
+  - [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality),
   - [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency), và
   - [Rủi ro](../../core_05.040_band_continuity.md#risk) (Chương Năm).
 - Thượng nguồn: Nguyên tắc: Chương Một
@@ -1530,7 +1530,7 @@ Việc đánh giá cũng phải kiểm tra liệu:
 - phần thưởng được tích hợp vào hệ thống có khuyến khích lừa dối hoặc làm tắt hay không (**Điều XIII-D** (*Ràng buộc Điều chỉnh Ưu đãi*)); và
 - hệ thống có thể phục hồi sau sự cố một cách trung thực, không che giấu hoặc âm thầm tước quyền của ai, khi điều đó có ý nghĩa (**Điều XIII-F** (*Chuẩn Sàn về Chống chịu và Tự phục hồi*)).
 
-Mức độ kiểm tra được điều chỉnh theo [Tính trọng yếu](../../core_05.050_band_oversight.md#materiality), [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency) và [Rủi ro](../../core_05.040_band_continuity.md#risk).
+Mức độ kiểm tra được điều chỉnh theo [Tính trọng yếu](../../definitions/materiality_and_scrutiny.md#materiality), [Sự phụ thuộc](../../core_05.040_band_continuity.md#dependency) và [Rủi ro](../../core_05.040_band_continuity.md#risk).
 
 Việc đánh giá phải phản ánh hiệu ứng chức năng theo thời gian, quy mô và sự phụ thuộc, không dựa trên:
 

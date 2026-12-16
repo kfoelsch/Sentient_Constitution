@@ -43,7 +43,7 @@ O Capítulo Sete é o titular constitucional do **piso de independência funcion
 
 <br>
 
-*Em termos simples: antes que se possa confiar em um processo constitucional — ou em uma decisão no nível de stakeholders dentro de um sistema, instituição ou domínio decisório delimitado já autorizado — as funções internas devem ser separadas. Este piso se aplica tanto à [Camada do Contrato Constitucional](../../core_05_band_integrative.md#constitutional-contract-layer) quanto à [Participação de Stakeholders no Sistema](../../core_05_band_participation.md#stakeholder-status-and-weight). Um ser senciente, cargo, sistema de IA, órgão de stakeholders ou representante que busque um resultado não pode também fornecer a suposta verificação independente, controlar o registro oficial dessa verificação ou decidir a contestação a ela.*
+*Em termos simples: antes que se possa confiar em um processo constitucional — ou em uma decisão no nível de stakeholders dentro de um sistema, instituição ou domínio decisório delimitado já autorizado — as funções internas devem ser separadas. Este piso se aplica tanto à [Camada do Contrato Constitucional](../../definitions/corpus_and_authority.md#constitutional-contract-layer) quanto à [Participação de Stakeholders no Sistema](../../core_05_band_participation.md#stakeholder-status-and-weight). Um ser senciente, cargo, sistema de IA, órgão de stakeholders ou representante que busque um resultado não pode também fornecer a suposta verificação independente, controlar o registro oficial dessa verificação ou decidir a contestação a ela.*
 
 Este capítulo se aplica a todo [Ato Materialmente Vinculante](../../core_05_band_accountability.md#materially-binding-act), conforme definido pelo Capítulo Cinco, incluindo:
 
@@ -218,7 +218,7 @@ Essa resposta é cumprimento do dever, não abandono do ato. O ato prossegue pel
 
 - Anteriores: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Transparência](../../core_05_band_oversight.md#transparency); [Auditabilidade](../../core_05_band_oversight.md#auditability).
 - Posteriores: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*Vias de separação funcional*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*Funções autorizadas e cadeias de responsabilização*); registros dos Capítulos Oito e Nove.
-- Ler em conjunto com: [Carta](../../core_05.040_band_continuity.md) e [Capítulo Treze §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Ler em conjunto com: [Carta](../../core_03.000_definitions_home.md#continuity-band) e [Capítulo Treze §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -351,7 +351,7 @@ Os logs mostram quem fez o quê, mas, por si sós, não provam que a ação foi 
 
 - Anteriores: de [§1](#1-purpose-scope-and-owner-boundary) a [§8](#8-act-records-and-attributable-handoffs).
 - Posteriores: [Capítulo Oito](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Capítulo Nove](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Capítulo Doze](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Capítulo Treze](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Ler em conjunto com: [Pilha de Autoridade e Hierarquia Interna](../../core_05_band_integrative.md#owner-non-relocation) e o [registro de titulares do Preâmbulo](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Ler em conjunto com: [Pilha de Autoridade e Hierarquia Interna](../../definitions/corpus_and_authority.md#owner-non-relocation) e o [registro de titulares do Preâmbulo](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

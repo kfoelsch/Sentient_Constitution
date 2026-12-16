@@ -20,13 +20,13 @@
   - [Chương Hai đến Chương Bốn](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (*nền tảng về định nghĩa, gánh nặng, truy vết và xác minh*);
   - [Hồ sơ Chứng nhận Hệ thống](../../core_05.040_band_continuity.md#system-certification-record) (*ý nghĩa tại Chương Năm*);
   - [Hồ sơ Hành vi Ràng buộc Về Thực chất](../../core_05.035_band_accountability.md#materially-binding-act-record);
-  - [Tính toàn vẹn của hồ sơ](../../core_05.035_band_accountability.md#record-integrity) (*quy tắc độ tin cậy áp dụng cho Hồ sơ Chứng nhận Hệ thống*);
+  - [Tính toàn vẹn của hồ sơ](../../definitions/accountability_and_redress.md#record-integrity) (*quy tắc độ tin cậy áp dụng cho Hồ sơ Chứng nhận Hệ thống*);
   - [Chương Tám §8 Hồ sơ Hành vi và Chuyển giao có thể quy thuộc](../../core_08.000_functional_independence_separation_of_duties.md#8-act-records-and-attributable-handoffs) (8.000 §8); họ đo lường giám sát về sự thật và tính toàn vẹn nhận thức như một phép đo hiến định;
-  - [**Def.O1** *Điều XVI: Kiểm toán, Minh bạch và Xác minh Độc lập*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification).
+  - [**Def.O1** *Điều XVI: Kiểm toán, Minh bạch và Xác minh Độc lập*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Hạ nguồn: [§9](#9-tái-chứng-nhận-và-mở-lại) (*tái chứng nhận và mở lại*); [§11.3](#113-cổng-đầu-vào-đã-xác-minh-một-hồ-sơ-chứng-nhận-chỉ-được-nuôi-quỹ-đạo-chương-tám-khi-nó-có-giới-hạn-truy-vết-được-tranh-biện-được-và-đã-xác-minh-dưới) (*cổng đầu vào đã xác minh*); [Chương Mười lăm §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*hồ sơ vụ việc của diễn đàn và tranh chấp hồ sơ tư cách*) (15.000 §2.3).
 - Đọc cùng:
   - [Điều XVI: Kiểm toán, Minh bạch và Xác minh Độc lập](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification);
-  - [Bảo toàn Chứng cứ](../../core_05.050_band_oversight.md#evidence-preservation);
+  - [Bảo toàn Chứng cứ](../../definitions/transparency_and_audit.md#evidence-preservation);
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*Các loại thông tin và xử lý*) và [CS-6.310 — Phân loại dữ liệu](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**;
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*Cơ chế phân loại hệ thống*) và [CS-9.310 — Phân loại tác động hệ thống](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**;
   - **CS-6.345** (*Vòng đời hệ thống*);
@@ -111,7 +111,7 @@ Hồ sơ thiếu đầy đủ nếu bỏ sót kết luận của bất kỳ đá
 <a id="82-transparency-and-auditability-of-the-system-certification-record"></a>
 #### 8.2 Tính minh bạch và khả năng kiểm toán của Hồ sơ Chứng nhận Hệ thống
 *Nói đơn giản: Hồ sơ Chứng nhận Hệ thống chỉ có tác dụng khi sentient có thể đọc và kiểm tra. Phần này đặt ra các yêu cầu cụ thể về minh bạch và khả năng kiểm toán ngay trên hồ sơ, thay vì các lý tưởng trừu tượng. Trong nhánh **giám sát** của Tứ trụ, giám sát đòi hỏi kiểm toán. Chứng nhận mức độ phù hợp của hệ thống là một quy trình kiểm toán đặc biệt lớn và phải đáp ứng các chuẩn tối thiểu ở đây. Phần này không sở hữu hoặc thay thế [Article XVI](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*Kiểm toán, minh bạch và xác minh độc lập*) hay các hình thức kiểm toán khác. Yêu cầu thứ ba, để sentient có thể phản hồi, nằm ở [§10 Khiếu nại chứng nhận](#10-khiếu-nại-chứng-nhận).*
-Phần này áp dụng [Tính minh bạch](../../core_05.050_band_oversight.md#transparency) và [Khả năng kiểm toán](../../core_05.050_band_oversight.md#auditability) cho Hồ sơ Chứng nhận Hệ thống. Đây là phần “có thể tiếp cận” và “có thể tái dựng” của [Tính toàn vẹn hồ sơ](../../core_05.035_band_accountability.md#record-integrity), áp dụng cho toàn bộ hồ sơ ([§8 Hồ sơ Chứng nhận Hệ thống](#8-hồ-sơ-chứng-nhận-hệ-thống)). Nơi quy định các thuật ngữ chuẩn tắc và ranh giới trách nhiệm là [Lời mở đầu — Sổ đăng ký chủ thể chịu trách nhiệm theo Hiến pháp](../../core_00.000_preamble.md#4-principles-definitions-and-rights) và [Thứ bậc thẩm quyền và trật tự nội bộ](../../core_05.045_band_integrative.md#owner-non-relocation). Theo [Tứ trụ Hiến pháp](../../core_00.000_preamble.md#constitutional-tetrad):
+Phần này áp dụng [Tính minh bạch](../../definitions/transparency_and_audit.md#transparency) và [Khả năng kiểm toán](../../definitions/transparency_and_audit.md#auditability) cho Hồ sơ Chứng nhận Hệ thống. Đây là phần “có thể tiếp cận” và “có thể tái dựng” của [Tính toàn vẹn hồ sơ](../../definitions/accountability_and_redress.md#record-integrity), áp dụng cho toàn bộ hồ sơ ([§8 Hồ sơ Chứng nhận Hệ thống](#8-hồ-sơ-chứng-nhận-hệ-thống)). Nơi quy định các thuật ngữ chuẩn tắc và ranh giới trách nhiệm là [Lời mở đầu — Sổ đăng ký chủ thể chịu trách nhiệm theo Hiến pháp](../../core_00.000_preamble.md#4-principles-definitions-and-rights) và [Thứ bậc thẩm quyền và trật tự nội bộ](../../definitions/corpus_and_authority.md#owner-non-relocation). Theo [Tứ trụ Hiến pháp](../../core_00.000_preamble.md#constitutional-tetrad):
 **Khả năng kiểm toán** — sentient phải tái dựng và kiểm tra được Hồ sơ Chứng nhận Hệ thống:
   - điều gì thay đổi giữa các Phiên bản Hồ sơ, ai thực hiện mỗi thay đổi, theo thẩm quyền nào và theo yêu cầu của ai; với Hồ sơ mới, điều gì thay đổi kể từ hồ sơ hoàn tất trước đó mà nó tiếp nối;
   - [§8](#8-hồ-sơ-chứng-nhận-hệ-thống) (*Hồ sơ Chứng nhận Hệ thống hoàn tất mà mỗi lần tái chứng nhận hoặc xem xét mở lại tiếp nối*);
@@ -199,7 +199,7 @@ Một **Hồ sơ chứng nhận hệ thống** bị **buộc phạm vi** và **b
   - lệch lạc lớp hệ thống hoặc đánh giá lại quá hạn dưới **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)**;
   - lệch lạc loại dữ liệu hoặc xử lý, tái đánh giá loại dữ liệu định kỳ quá hạn hoặc bị bỏ dưới **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**;
   - lệch lạc phân loại;
-  - sửa [Điều lệ](../../core_05.040_band_continuity.md), lệch Điều lệ–hành vi, vận hành có trọng ngoài phạm vi Điều lệ, hoặc rà Điều lệ định kỳ quá hạn;
+  - sửa [Điều lệ](../../core_03.000_definitions_home.md#continuity-band), lệch Điều lệ–hành vi, vận hành có trọng ngoài phạm vi Điều lệ, hoặc rà Điều lệ định kỳ quá hạn;
   - vi phạm quản trị của một Tổ chức có Hệ thống trong danh mục của mình (xác định quản trị thất bại, từ chối hoặc thu hồi vì lý do quản trị, hoặc kết luận nguyên nhân quy sự lệch lạc của Hệ thống khác cho Tổ chức); chỉ mở lại khi có tính trọng yếu, theo [Chương Mười §9.6](../../core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems);
 - **Lệch lạc miền** phản ánh trên hồ sơ chứng nhận, kể cả:
   - khiếm khuyết hoặc lệch lạc đánh giá rủi ro hoặc công bố rủi ro có trọng dưới [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-phạm-vi-hệ-thống-và-yếu-tố-rủi-ro);
@@ -222,8 +222,8 @@ Một **Hồ sơ chứng nhận hệ thống** bị **buộc phạm vi** và **b
 
 Chứng nhận có một trong hai trạng thái; khoảng thời gian của từng trạng thái phải được ghi trong Hồ sơ Chứng nhận Hệ thống theo [§8.1 Nội dung tối thiểu của hồ sơ](#81-nội-dung-hồ-sơ-tối-thiểu):
 
-- **[Chứng nhận tạm thời](../../core_05.040_band_continuity.md#provisional-certification)** áp dụng cho lần chứng nhận đầu tiên (kể cả hệ thống mới triển khai), và cho hệ thống được chứng nhận sau lần tái chứng nhận không đạt, rà soát mở lại hoặc rà soát mới phát hiện sai lệch. Khoảng thời gian tạm thời ngắn hơn khoảng thời gian chứng nhận đầy đủ của cùng hạng hệ thống. Hồ sơ nêu giới hạn được phép dựa vào hệ thống.
-- **[Chứng nhận đầy đủ](../../core_05.040_band_continuity.md#full-certification)** chỉ được đạt trong lần tái chứng nhận khi hệ thống đang có chứng nhận tạm thời và đáp ứng cả ba điều kiện:
+- **[Chứng nhận tạm thời](../../definitions/system_certification.md#provisional-certification)** áp dụng cho lần chứng nhận đầu tiên (kể cả hệ thống mới triển khai), và cho hệ thống được chứng nhận sau lần tái chứng nhận không đạt, rà soát mở lại hoặc rà soát mới phát hiện sai lệch. Khoảng thời gian tạm thời ngắn hơn khoảng thời gian chứng nhận đầy đủ của cùng hạng hệ thống. Hồ sơ nêu giới hạn được phép dựa vào hệ thống.
+- **[Chứng nhận đầy đủ](../../definitions/system_certification.md#full-certification)** chỉ được đạt trong lần tái chứng nhận khi hệ thống đang có chứng nhận tạm thời và đáp ứng cả ba điều kiện:
   1. hoàn thành số lần tái chứng nhận tạm thời liên tiếp đạt yêu cầu, ít nhất một lần và nhiều hơn đối với hạng hệ thống cao hơn, theo văn bản được thông qua;
   2. hiện không có sai lệch: hồ sơ không ghi sai lệch đang mở, khiếm khuyết chưa khắc phục, lần kiểm tra quá hạn hoặc kiểm thử hồi quy không đạt; và
   3. không chỉ báo giám sát nào cho thấy sai lệch sắp xảy ra: các ngưỡng và số liệu xu hướng trong hồ sơ không vượt ngưỡng và không có xu hướng tiến tới ngưỡng.
@@ -273,7 +273,7 @@ Kết luận về nguyên nhân tuân theo các giới hạn sau:
 Nếu sai lệch do thiết kế:
 
 - số lần tái chứng nhận sạch vẫn bằng không cho tới khi thiết kế lại được triển khai và xác minh;
-- diễn đàn xác định nguyên nhân, hoặc diễn đàn kế tiếp được phân công theo [Hợp phần B §6.2 Trình tự giám sát](core_09.005_system_alignment_certification_record_process.md#62-trình-tự-giám-sát), xác minh thiết kế lại trong [mục tiêu tiếp nhận tương ứng](../../core_05.040_band_continuity.md#tier-window), và có thể làm việc đó ngay trong lần tái chứng nhận tạm thời đầu tiên;
+- diễn đàn xác định nguyên nhân, hoặc diễn đàn kế tiếp được phân công theo [Hợp phần B §6.2 Trình tự giám sát](core_09.005_system_alignment_certification_record_process.md#62-trình-tự-giám-sát), xác minh thiết kế lại trong [mục tiêu tiếp nhận tương ứng](../../definitions/timing_and_urgency.md#tier-window), và có thể làm việc đó ngay trong lần tái chứng nhận tạm thời đầu tiên;
 - **đánh giá cấu phần** (phần đánh giá chứng nhận của một cấu phần, theo định nghĩa tại [Hợp phần B §6.1 Giám sát diễn đàn và vai trò cấu phần](core_09.005_system_alignment_certification_record_process.md#61-giám-sát-diễn-đàn-và-vai-trò-thành-phần)) trước khi thiết kế lại được xác minh sẽ không tính vào số lần sạch, dù kết quả sạch; và
 - thay đổi cách vận hành hệ thống không đáp ứng bước này.
 
@@ -344,7 +344,7 @@ Trạng thái hệ thống, số lần tái chứng nhận sạch và chỉ báo
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [khả năng tranh biện](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -353,7 +353,7 @@ Hồ sơ Chứng nhận Hệ thống chỉ có tác dụng khi sentient có th�
 
 Mục này thuộc tiểu giai đoạn VIa của Giai đoạn VI (Vận hành), cùng với [§9 Tái chứng nhận và mở lại](#9-tái-chứng-nhận-và-mở-lại). Mục này quy định cách bên bị ảnh hưởng khiếu nại Hồ sơ Chứng nhận Hệ thống. Đường khiếu nại hồ sơ đã công bố mở khi kết quả được công bố ([§10.1 Khi nào đường khiếu nại mở](#101-khi-nào-con-đường-mở-ra)).
 
-Theo [Tứ trụ Hiến pháp](../../core_00.000_preamble.md#constitutional-tetrad), [khả năng tranh biện](../../core_05.035_band_accountability.md#contestability) thực hiện trách nhiệm giải trình và giữ sự tham gia rộng mở. Thời hạn khiếu nại theo [Điều XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) thực hiện yêu cầu đúng hạn.
+Theo [Tứ trụ Hiến pháp](../../core_00.000_preamble.md#constitutional-tetrad), [khả năng tranh biện](../../definitions/accountability_and_redress.md#contestability) thực hiện trách nhiệm giải trình và giữ sự tham gia rộng mở. Thời hạn khiếu nại theo [Điều XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) thực hiện yêu cầu đúng hạn.
 
 Bên bị ảnh hưởng phải có cách thực sự để khiếu nại. Hồ sơ phải nêu các đường tại §10.2 đủ để tranh biện nội dung, phạm vi, giả định phân loại, việc dựa vào bằng chứng, tính liêm chính của giám sát, kết quả và việc tiếp tục dựa vào hệ thống. Cơ chế phải hoạt động và dễ tiếp cận, không mang tính nghi thức. Khiếu nại phải có thể mở lại xem xét; đình chỉ hoặc giới hạn sự phụ thuộc khi có bằng chứng đáng tin về sai sót trọng yếu hoặc rủi ro liêm chính; và chuyển đến nhóm diễn đàn có thẩm quyền pháp lý. Nghĩa vụ tăng theo loại hệ thống và tác động trọng yếu; không biến mất chỉ vì gắn nhãn thử nghiệm, nội bộ, cá nhân, biệt lập hoặc chỉ kỹ thuật khi vẫn có tác động trọng yếu.
 

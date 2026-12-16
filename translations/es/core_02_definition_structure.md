@@ -20,7 +20,7 @@
 > - **Capítulo Dos (este archivo)** — estructura de las definiciones O/M/A/C y alineación de componentes: cada definición enlaza **Ontológico (O)** (qué es), el registro de **Medición (M)** entretejido con el deber de **Evaluación (A)** (cómo debe medirse y evaluarse), y **Cumplimiento (C)** (qué debe sostenerse) ([§1 Finalidad y función](#1-finalidad-y-función); [§2 Requisito de integridad de la definición](#2-requisito-de-integridad-de-la-definición)).
 > - **Capítulo Tres** — integridad de las definiciones, evasión e incumplimiento ([Capítulo Tres](core_03_definition_integrity.md#capítulo-tres-integridad-de-la-definición-evasión-e-incumplimiento)).
 > - **Capítulo Cuatro** — carga de la prueba, trazabilidad de las definiciones, observabilidad, verificación bajo límites de seguridad y accesibilidad de la verificación ([Capítulo Cuatro — Carga de la prueba, trazabilidad y verificación](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification)).
-> - **Capítulo Cinco** — vocabulario compartido para medición, evaluación y cumplimiento (definiciones independientes, agrupadas y de paquetes en las secciones 1–3 de los cinco archivos de bandas de la Tétrada y de los archivos de finalidades constitucionales: [Finalidad de florecimiento](../../core_05.015_apex_flourishing_aim.md), [Supervisión](../../core_05.050_band_oversight.md), [Participación](../../core_05.055_band_participation.md), [Rendición de cuentas](../../core_05.035_band_accountability.md), [Continuidad](../../core_05.040_band_continuity.md), [Integración](../../core_05.045_band_integrative.md)); orden de lectura y mapa en [Capítulo Cinco, Parte A](../../core_05.000_definitions_home.md#chapter-five-compass-and-definition-map).
+> - **Capítulo Cinco** — vocabulario compartido para medición, evaluación y cumplimiento (definiciones independientes, agrupadas y de paquetes en las secciones 1–3 de los cinco archivos de bandas de la Tétrada y de los archivos de finalidades constitucionales: [Finalidad de florecimiento](../../definitions/apex_flourishing_aim.md), [Supervisión](../../core_03.000_definitions_home.md#oversight-band), [Participación](../../core_03.000_definitions_home.md#participation-band), [Rendición de cuentas](../../core_03.000_definitions_home.md#accountability-band), [Continuidad](../../core_03.000_definitions_home.md#continuity-band), [Integración](../../core_03.000_definitions_home.md#integrative-band)); orden de lectura y mapa en [Capítulo Cinco, Parte A](../../core_05.000_definitions_home.md#chapter-five-compass-and-definition-map).
 > - **CJS** — definiciones operativas de términos transversales a la implementación (la biblioteca de agrupaciones operativas [CJS-5.105](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)); aplica los hogares canónicos del Capítulo Cinco; no los redefinas. Las taxonomías de dominio y los protocolos de **CS**, **CI** y **CF** siguen la misma regla.
 >
 > Navegación adicional:
@@ -59,8 +59,8 @@ El Capítulo Dos es el titular constitucional de la **estructura de las definici
   - [Brújula y mapa de definiciones del Capítulo Cinco](core_05__definitions_home.md#brújula-y-mapa-de-definiciones-del-capítulo-cinco) (5.000).
 - Leer con:
   - [Preámbulo — registro positivo de titulares constitucionales](core_00_preamble.md#4-principios-definiciones-y-derechos) y
-  - [Pila de autoridad y jerarquía interna](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Restricción constitucional](../../core_05.045_band_integrative.md#constitutional-constraint) — la ejecución, la gobernanza, la implementación, la medición, la auditoría y la mecánica de clasificación posteriores deben cumplir;
+  - [Pila de autoridad y jerarquía interna](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
+  - [Restricción constitucional](../../definitions/corpus_and_authority.md#constitutional-constraint) — la ejecución, la gobernanza, la implementación, la medición, la auditoría y la mecánica de clasificación posteriores deben cumplir;
   - [CJS-5.105 §1 Brújula constitucional y mapa de agrupaciones](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — las definiciones operativas se aplican y NO DEBEN redefinir los hogares canónicos del Capítulo Cinco.
 
 </details>
@@ -75,7 +75,7 @@ Toda definición constitucional DEBE construirse a partir de partes enlazadas, c
 - **Evaluación (A)** — cómo debe evaluarse el término. En las definiciones hoja del Capítulo Cinco, el registro de **Medición (M)** está tejido en el componente de **Evaluación (A)**. Véase [§1.3 Componentes de evaluación](#13-assessment-components).
 - **Cumplimiento (C)** — qué debe ser verdad en la práctica.
 
-Esas partes DEBEN permanecer consistentes dentro de cada definición. La ejecución, la gobernanza, la implementación, las operaciones de medición, la auditoría y la mecánica de clasificación más allá del ámbito definicional pertenecen a capítulos posteriores; DEBEN cumplir las [Restricciones constitucionales](../../core_05.045_band_integrative.md#constitutional-constraint) establecidas aquí.
+Esas partes DEBEN permanecer consistentes dentro de cada definición. La ejecución, la gobernanza, la implementación, las operaciones de medición, la auditoría y la mecánica de clasificación más allá del ámbito definicional pertenecen a capítulos posteriores; DEBEN cumplir las [Restricciones constitucionales](../../definitions/corpus_and_authority.md#constitutional-constraint) establecidas aquí.
 
 Toda definición DEBE cumplirse para el sistema entero tal como realmente opera — incluidos los sistemas extendidos a través de sencientes, máquinas y lugares. Las partes O, M, A y C DEBEN aprobar juntas, sobre el mismo ámbito y bajo las mismas condiciones de prueba. Aprobar una parte recortando piezas del sistema, estrechando lo que cuenta o debilitando otra parte no cuenta.
 
@@ -210,7 +210,7 @@ Las definiciones hoja del Capítulo Cinco deben llevar esos requisitos C usando 
   - [Capítulo Tres, sección 1 — Integridad de la definición y restricciones antievasión](core_03_definition_integrity.md#1-integridad-de-la-definición-y-restricciones-antievasión) (3.000);
   - [Capítulo Cuatro, sección 1 — Ejecución exclusiva y asignación de la carga](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation) (4.000);
   - [Capítulo Cuatro, sección 5 — Estándar de evidencia de cumplimiento](../../core_04.000_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000).
-- Leer con: [Definiciones agrupadas del Capítulo Cinco (Previsibilidad)](../../core_05.050_band_oversight.md#foreseeability) (5.050) — significado operativo de todo «razonablemente previsible» en los capítulos Dos a Cuatro.
+- Leer con: [Definiciones agrupadas del Capítulo Cinco (Previsibilidad)](../../definitions/truth_and_publication.md#foreseeability) (5.050) — significado operativo de todo «razonablemente previsible» en los capítulos Dos a Cuatro.
 
 </details>
 
@@ -239,7 +239,7 @@ Una definición no se cumple si el modo en que se construye, se lee o se aplica 
 Las definiciones deben escribirse de modo que:
 - todas las partes (O, M, A, C) solo puedan cumplirse juntas bajo condiciones que reflejen cómo el sistema realmente se comporta y lo que realmente produce
 - ninguna parte pueda cumplirse generalizando, partiendo las cosas, estrechando el ámbito o describiéndolas de un modo que deje fuera elementos del sistema, interacciones o efectos que realmente importan
-- ninguna medida sustituya el resultado que está destinada a capturar; una medida que se aparta del resultado del mundo real que representa (véase [Divergencia de proxy](../../core_05.050_band_oversight.md#proxy-divergence)) no puede cumplir la definición, y la elección de medidas no debe encoger lo que tiene que evaluarse ni lo que tiene que sostenerse en la práctica
+- ninguna medida sustituya el resultado que está destinada a capturar; una medida que se aparta del resultado del mundo real que representa (véase [Divergencia de proxy](../../definitions/materiality_and_scrutiny.md#proxy-divergence)) no puede cumplir la definición, y la elección de medidas no debe encoger lo que tiene que evaluarse ni lo que tiene que sostenerse en la práctica
 - ningún supuesto no enunciado, dependencia oculta o condición omitida cambie o debilite lo que debe evaluarse o lo que debe sostenerse en la práctica
 
 <a id="24-interpretation-rule-under-ambiguity"></a>
@@ -259,11 +259,11 @@ Si una lectura razonable debilitaría las salvaguardas, estrecharía lo que debe
 
 - Origen: Principios: [§2 Requisito de integridad de la definición](#2-requisito-de-integridad-de-la-definición); [§1 Finalidad y función](#1-finalidad-y-función).
 - Destino: [Capítulo Tres, sección 2 — Incumplimiento a partir de conducta observable del sistema](core_03_definition_integrity.md#2-incumplimiento-a-partir-de-conducta-observable-del-sistema) (3.000); [Capítulo Cuatro, sección 2 — Requisito de trazabilidad de la definición](../../core_04.000_burden_traceability_verification.md#2-definition-traceability-requirement) (4.000); secciones **4**, **3**, **5** y **6** del Capítulo Cuatro, donde aparece «razonablemente previsible» sin un puntero en línea al Capítulo Cinco.
-- Leer con: [Definiciones agrupadas del Capítulo Cinco (Previsibilidad)](../../core_05.050_band_oversight.md#foreseeability) (5.050) — regla para todo «razonablemente previsible» en los capítulos Dos a Cuatro. El término se define en [Razonablemente previsible](../../core_05.050_band_oversight.md#reasonably-foreseeable), en el Capítulo Cinco, sección 3 — Agrupaciones dependientes (agrupación Verdad e integridad epistémica; Previsibilidad).
+- Leer con: [Definiciones agrupadas del Capítulo Cinco (Previsibilidad)](../../definitions/truth_and_publication.md#foreseeability) (5.050) — regla para todo «razonablemente previsible» en los capítulos Dos a Cuatro. El término se define en [Razonablemente previsible](../../definitions/truth_and_publication.md#reasonably-foreseeable), en el Capítulo Cinco, sección 3 — Agrupaciones dependientes (agrupación Verdad e integridad epistémica; Previsibilidad).
 
 </details>
 
-<strong><span style="color: #2563eb;">Definición:</span></strong> [Previsibilidad](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definición:</span></strong> [Previsibilidad](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *En términos sencillos: una definición no solo tiene que sostenerse junta en el papel — tiene que sostenerse junta a través de la pila de definiciones en el mundo real. Sus partes deben alinearse del mismo modo a través de la operación normal, degradada y adversaria, a lo largo del tiempo, a través de sistemas conectados, en cada situación que razonablemente podría verse venir y bajo cada lectura justa de sus palabras.*
 

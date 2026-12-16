@@ -42,11 +42,11 @@
 
 **السؤال الأول:** يفشل النظام فيه عندما لا يكافأ أي مما يلي أو يُعاقب عليه، علنًا أو خفية:
 
-- الإبلاغ بحسن نية عن مشكلة ([الإبلاغ المحمي (كشف المخالفات)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing))
+- الإبلاغ بحسن نية عن مشكلة ([الإبلاغ المحمي (كشف المخالفات)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - الاعتراض على قرار
 - رفض المشاركة في مخالفة ([الفصل الأول §17.5 واجب المقاومة](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-وقد تكون العقوبة تهميشًا أو انتقامًا ([الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference)) أو إنهاكًا تدريجيًا.
+وقد تكون العقوبة تهميشًا أو انتقامًا ([الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) أو إنهاكًا تدريجيًا.
 
 **السؤال الثاني:** يفشل النظام فيه عندما يكافأ أي مما يلي، علنًا أو خفية:
 
@@ -63,7 +63,7 @@
 
 تلزم الأسئلة كل من يقرر ما تكافئه الأنظمة أو تعاقب عليه. ويشمل ذلك المشغلين والمؤسسات والقائمين على الرعاية ممن يحددون الأجر والترقية والوصول والأهداف والتقييمات. ويشمل أيضًا مصممي الأنظمة التي تدرّب الذكاء الاصطناعي أو تحسّنه، إذ إن أهدافها وإشارات التغذية الراجعة مكافآت بهذا المعنى تمامًا. ويخضع القائمون على الرعاية من البشر والذكاء الاصطناعي لمعيار واحد ([الفصل الأول §17.1 معيار الرعاية المشتركة](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)).
 
-يحوّل الفصل الأول هذين السؤالين إلى قواعد للحوافز: [الفصل الأول §19.1.1 ما يجب أن تفعله الحوافز](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) وراء الأول، و[الفصل الأول §19.1.2 ما يجب ألا تفعله الحوافز](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) وراء الثاني. أجب عنهما بفحص ما يحدث فعلًا، لا بتصديق الادعاءات. يوضح [مواءمة الحوافز](core_05_band_integrative.md#incentive-alignment) و[تباعد المؤشرات البديلة](core_05_band_oversight.md#proxy-divergence) الكيفية، وتحدد [**المصلحة المادية**](#material-stake) مدى التدقيق. والواجبات الأربعة في القسم 1 هي ما يبقي الإجابات نزيهة.
+يحوّل الفصل الأول هذين السؤالين إلى قواعد للحوافز: [الفصل الأول §19.1.1 ما يجب أن تفعله الحوافز](core_01_c_stewardship_capacity_principles.md#1911-what-incentives-must-do) وراء الأول، و[الفصل الأول §19.1.2 ما يجب ألا تفعله الحوافز](core_01_c_stewardship_capacity_principles.md#1912-what-incentives-must-not-do) وراء الثاني. أجب عنهما بفحص ما يحدث فعلًا، لا بتصديق الادعاءات. يوضح [مواءمة الحوافز](definitions/markets_incentives_innovation.md#incentive-alignment) و[تباعد المؤشرات البديلة](definitions/materiality_and_scrutiny.md#proxy-divergence) الكيفية، وتحدد [**المصلحة المادية**](#material-stake) مدى التدقيق. والواجبات الأربعة في القسم 1 هي ما يبقي الإجابات نزيهة.
 
 ### 1. النموذج
 
@@ -81,7 +81,7 @@
 - <a id="flourishing"></a>**الازدهار** — عافية الكائنات الواعية مستدامة عبر الحقيقة والسلامة والجدارة بالثقة والوكالة ذات المعنى
 - <a id="continuity"></a>**الاستمرارية** — استقرار الأفق الطويل والاستدامة والمرونة والعافية البيئية
 
-يجب السعي إلى هذين المقصدين معًا، دائمًا داخل قيود المبادئ غير القابلة للمساومة وحمايات الحقوق المقررة في هذا الدستور. [**الرباعية الدستورية**](#constitutional-tetrad) تحكم كيف يبقى ذلك السعي شرعيًا: **المشاركة** و**الرقابة** و**المساءلة** و**حسن التوقيت** مُقاسة على [**الرهان المادي**](#material-stake). والتعريفات الملزمة لأرجل الرباعية والمقاصد الدستورية تعيش في الفصل الخامس: [المشاركة](core_05_apex_participation_leg.md#participation-constitutional)، [الرقابة](core_05_apex_oversight_leg.md#oversight-constitutional)، [المساءلة](core_05_apex_accountability_leg.md#accountability)، [حسن التوقيت](core_05_apex_timeliness_leg.md#timeliness-constitutional)، [الازدهار](core_05_apex_flourishing_aim.md#flourishing-constitutional)، و[الاستمرارية](core_05_apex_continuity_aim.md#continuity-aim-constitutional).
+يجب السعي إلى هذين المقصدين معًا، دائمًا داخل قيود المبادئ غير القابلة للمساومة وحمايات الحقوق المقررة في هذا الدستور. [**الرباعية الدستورية**](#constitutional-tetrad) تحكم كيف يبقى ذلك السعي شرعيًا: **المشاركة** و**الرقابة** و**المساءلة** و**حسن التوقيت** مُقاسة على [**الرهان المادي**](#material-stake). والتعريفات الملزمة لأرجل الرباعية والمقاصد الدستورية تعيش في الفصل الخامس: [المشاركة](definitions/apex_participation_leg.md#participation-constitutional)، [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional)، [المساءلة](definitions/apex_accountability_leg.md#accountability)، [حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness-constitutional)، [الازدهار](definitions/apex_flourishing_aim.md#flourishing-constitutional)، و[الاستمرارية](definitions/apex_continuity_aim.md#continuity-aim-constitutional).
 
 <a id="2-measurements-overview"></a>
 
@@ -96,19 +96,19 @@
 
 القياس بموجب هذا الدستور يطرح [**السؤالين الأساسيين**](#two-fundamental-questions) على ما تفعله الأنظمة فعلًا، لا على ما تدّعيه. والقياسات ليست درجات لذاتها، بل أدوات لضمان نتائج مستدامة ومرنة ورحيمة تتوافق مع عافية الكائنات الواعية والصحة البيئية للأرض. ويتخذ هذا الواجب شكله الملزم عبر [المقصدين الدستوريين](#two-constitutional-aims): **الازدهار** و**الاستمرارية**.
 
-يجب أن تبقى القياسات قابلة للتتبع إلى تلك المقاصد وإلى حمايات الحقوق المقررة في هذا الدستور. التدفق الخام أو معدل الاستغلال أو عدد العاملين أو الإيرادات أو زمن الاستجابة أو غيرها من البدائل المريحة لا تقوم مقام الأداء الدستوري حيث يكون [تباعد المؤشرات البديلة](core_05_band_oversight.md#proxy-divergence) متوقعًا.
+يجب أن تبقى القياسات قابلة للتتبع إلى تلك المقاصد وإلى حمايات الحقوق المقررة في هذا الدستور. التدفق الخام أو معدل الاستغلال أو عدد العاملين أو الإيرادات أو زمن الاستجابة أو غيرها من البدائل المريحة لا تقوم مقام الأداء الدستوري حيث يكون [تباعد المؤشرات البديلة](definitions/materiality_and_scrutiny.md#proxy-divergence) متوقعًا.
 
 النظرة أدناه تسرد **فئات** قياس مُرتَّبة على [المقصدين الدستوريين](#two-constitutional-aims) و[الرباعية الدستورية](#constitutional-tetrad). لكل فئة سؤال بلغة بسيطة و**فئات فرعية** مسمّاة. كل فئة ترتبط بـ**موطن أسرة القياس في الفصل الخامس** — حيث تعيش جدول الأسرة والاستخدام الدستوري وتوجيه التعريفات — وكل فئة فرعية ترتبط بتعريفها القانوني في الفصل الخامس. **الأهمية المادية** ليست فئة قياس منفصلة. هي تضبط مدى قوة انطباق كل فئة أدناه، استنادًا إلى [**الرهان المادي**](#material-stake) — كم من الأثر والاعتماد والمخاطر داخل في الأمر. **الأداء الدستوري** عرضي — أداتي لكلا المقصدين. استخدم [معبر قياسات الفصل الخامس](core_05__definitions_home.md#chapter-five-measurement-crosswalk) لتتبع المواطن القانونية من كل فئة أدناه.
 
 | الفئة | السؤال البسيط | الفئات الفرعية |
 |---|---|---|
-| **[الازدهار](core_05_apex_flourishing_aim.md#flourishing-measurement-family)** | هل تُسنَد الكائنات الواعية فعلًا في الحياة والسلامة والوصول إلى الضروريات؟ | [العافية](../../core_05.040_band_continuity.md#wellbeing) · [السلامة والضرر والمخاطر](../../core_05.040_band_continuity.md#safety-constraint) · [الوصول إلى أرضية البقاء](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
-| **[الاستمرارية](core_05_apex_continuity_aim.md#continuity-measurement-family)** | هل تدوم الكائنات الواعية والأنظمة — بيئيًا وبموثوقية وعبر الإخفاق؟ | [البصمة البيئية والشروط البيئية المسبقة](../../core_05.040_band_continuity.md#ecological-footprint) · [المرونة والقابلية للعكس والمخاطر المنظومية](../../core_05.040_band_continuity.md#reversibility-constitutional) · [الاعتماد وتدفقات الموارد](../../core_05.040_band_continuity.md#dependency) · [الدعم عبر الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[المشاركة](core_05_apex_participation_leg.md#participation-measurement-family)** | هل تستطيع الكائنات الواعية المتأثرة أن تشارك بعدل — صوتًا ووصولًا وتعلّمًا وخصوصية؟ | [الإنصاف والوصول والوكالة](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [الخصوصية والإدارة المسؤولة للبيانات](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
-| **[الرقابة](core_05_apex_oversight_leg.md#oversight-measurement-family)** | هل تستطيع الكائنات الواعية أن ترى وتتحقق وتعتمد على ما تمثّله الأنظمة؟ | [الحقيقة ونزاهة الوقائع](core_05_band_oversight.md#truth-constitutional-constraint) · [الجدارة بالثقة](../../core_05.040_band_continuity.md#trustworthiness) |
-| **[المساءلة](core_05_apex_accountability_leg.md#accountability-measurement-family)** | هل تُبقي بنى المكافأة وقوة السوق وواجب الجواب الواجبات حقيقية؟ | [مواءمة الحوافز ونزاهة البدائل](core_05_band_integrative.md#incentive-alignment) · [بنية السوق وقابلية المنافسة](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[حسن التوقيت](core_05_apex_timeliness_leg.md#timeliness-measurement-family)** | هل تُحَل النزاعات والتصحيحات والإصلاحات بينما ما زال الانتصاف يهم؟ | [الحل في وقته](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ضبط منع التأخير ومسارات الحل](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) |
-| **[الأداء الدستوري](core_05_band_performance.md#performance-measurement-family)** | هل تُسلَّم النتائج الدستورية بكفاءة ومن دون هدر عديم الجدوى؟ | [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency) · [العبء القابل للتجنّب](../../core_05.040_band_continuity.md#avoidable-burden) · [القدرة الإنتاجية](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
+| **[الازدهار](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | هل تُسنَد الكائنات الواعية فعلًا في الحياة والسلامة والوصول إلى الضروريات؟ | [العافية](../../core_05.040_band_continuity.md#wellbeing) · [السلامة والضرر والمخاطر](../../core_05.040_band_continuity.md#safety-constraint) · [الوصول إلى أرضية البقاء](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
+| **[الاستمرارية](definitions/apex_continuity_aim.md#continuity-measurement-family)** | هل تدوم الكائنات الواعية والأنظمة — بيئيًا وبموثوقية وعبر الإخفاق؟ | [البصمة البيئية والشروط البيئية المسبقة](../../core_05.040_band_continuity.md#ecological-footprint) · [المرونة والقابلية للعكس والمخاطر المنظومية](../../core_05.040_band_continuity.md#reversibility-constitutional) · [الاعتماد وتدفقات الموارد](../../core_05.040_band_continuity.md#dependency) · [الدعم عبر الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
+| **[المشاركة](definitions/apex_participation_leg.md#participation-measurement-family)** | هل تستطيع الكائنات الواعية المتأثرة أن تشارك بعدل — صوتًا ووصولًا وتعلّمًا وخصوصية؟ | [الإنصاف والوصول والوكالة](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [الخصوصية والإدارة المسؤولة للبيانات](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[الرقابة](definitions/apex_oversight_leg.md#oversight-measurement-family)** | هل تستطيع الكائنات الواعية أن ترى وتتحقق وتعتمد على ما تمثّله الأنظمة؟ | [الحقيقة ونزاهة الوقائع](definitions/truth_and_publication.md#truth-constitutional-constraint) · [الجدارة بالثقة](../../core_05.040_band_continuity.md#trustworthiness) |
+| **[المساءلة](definitions/apex_accountability_leg.md#accountability-measurement-family)** | هل تُبقي بنى المكافأة وقوة السوق وواجب الجواب الواجبات حقيقية؟ | [مواءمة الحوافز ونزاهة البدائل](definitions/markets_incentives_innovation.md#incentive-alignment) · [بنية السوق وقابلية المنافسة](../../core_05.035_band_accountability.md#market-structure-constitutional) |
+| **[حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | هل تُحَل النزاعات والتصحيحات والإصلاحات بينما ما زال الانتصاف يهم؟ | [الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ضبط منع التأخير ومسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[الأداء الدستوري](definitions/apex_constitutional_performance.md#performance-measurement-family)** | هل تُسلَّم النتائج الدستورية بكفاءة ومن دون هدر عديم الجدوى؟ | [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency) · [العبء القابل للتجنّب](../../core_05.040_band_continuity.md#avoidable-burden) · [القدرة الإنتاجية](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 تُظهر فئات القياس هذه ما يهم — لكنها لا تضع وحدها كل رقم أو صيغة تمويل أو قاعدة واجهة أو قائمة تيسير أو مقياس تقني أو تصميم تقييم. تصبح ملزمة فقط عندما يطلبها فصل معيّن أو صك معتمَد صراحة.
 
@@ -140,7 +140,7 @@
 - **السجلات الدائمة** ([الفصل الحادي عشر](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — عندما يكون للسلوك أو الضرر شأن دستوري، تُدرج الوقائع المتحقق منها في ملفات قضايا رسمية للمساهمة أو المخالفة؛ فالشائعات والسمعة لا تكفيان.
 - **التصحيح والتعويض** ([الفصل الثالث عشر §5.1 (*التعويض والتصحيح*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — يُصحح الإخفاق الأساسي ويُقدم إقرار أو إصلاح أو استعادة أو تعويض متناسب للمتضررين.
 - **مراجعة المنتدى** ([الفصل الخامس عشر](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction))
-  - النزاعات العادية داخل الأنظمة المصرح بها بالفعل تستخدم أولًا مسار الطعن المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../core_05.055_band_participation.md#stakeholder-status-and-weight)
+  - النزاعات العادية داخل الأنظمة المصرح بها بالفعل تستخدم أولًا مسار الطعن المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)
   - إذا ظل المسار مطعونًا فيه أو كان مفقودًا أو مستولى عليه أو عاجزًا عن منح الانتصاف، يوجَّه النزاع حسب الرهان الأولي عبر منتديات خاضعة للإشراف
   - تسند هذه المنتديات الأدلة والنقل المشروع والمهل في وقتها بموجب **المادة XXVI-C** (*الحل في وقته وأرضية منع التأخير*)
 
@@ -151,21 +151,21 @@
 
 للحوكمة التي تفي بـ[**الرباعية الدستورية**](#constitutional-tetrad) تحت دستورنا طبقتان مرتبطتان لكن متمايزتان:
 
-- [**طبقة العقد الدستوري**](core_05_band_integrative.md#constitutional-contract-layer) تحكم ترخيص سلطة الحكم ذاتها — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة.
-- [**المشاركة النظامية للأطراف المتأثرة**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) تحكم المشاركة والتمثيل وقابلية الطعن و[الإجراءات الواجبة](../../core_05.035_band_accountability.md#due-process-constitutional) المستحقة للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
+- [**طبقة العقد الدستوري**](definitions/corpus_and_authority.md#constitutional-contract-layer) تحكم ترخيص سلطة الحكم ذاتها — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة.
+- [**المشاركة النظامية للأطراف المتأثرة**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) تحكم المشاركة والتمثيل وقابلية الطعن و[الإجراءات الواجبة](../../definitions/accountability_and_redress.md#due-process-constitutional) المستحقة للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
 
 قد تتداخل هذه الطبقات في الممارسة. ذلك التداخل لا يدمجها في واحدة. المشاركة على مستوى الأطراف المتأثرة في أنظمة سبق الترخيص لها ليست بديلًا عن الترخيص الدستوري. مسار طعن منشور أو تصويت مشاركة أو درجة ثقة لا يقرر وحده من يجوز له أن يحكم.
 
 تُعد قابلية الطعن في طبقة المشاركة الخطوة الأولى المعتادة للنزاعات داخل الأنظمة المصرح بها بالفعل: يستخدم العاقلون المتأثرون مسار الطعن المنشور أولًا. ولا تحل [مراجعة المنتدى المستقلة](core_11_forum.md#1-purpose-and-role--participation-architecture) محل ذلك المسار، كما لا يحل المسار محل مراجعة المنتدى حين يظل النزاع قائمًا، أو يكون المسار مفقودًا أو مستولى عليه، أو يتعذر عليه منح الانتصاف اللازم. ويحدد [تسلسل النزاعات](core_11_forum.md#dispute-sequencing) في الفصل الخامس عشر متى تتولى إحالة المنتدى الأمر.
 
-الترخيص الدستوري أيضًا لا يمحو الواجبات المستحقة تحت طبقة [المشاركة النظامية للأطراف المتأثرة](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster). ما زالت تلك الواجبات تشمل المشاركة والتمثيل و[قابلية الطعن](../../core_05.035_band_accountability.md#contestability) و[الإجراءات الواجبة](../../core_05.035_band_accountability.md#due-process-constitutional) للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
+الترخيص الدستوري أيضًا لا يمحو الواجبات المستحقة تحت طبقة [المشاركة النظامية للأطراف المتأثرة](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). ما زالت تلك الواجبات تشمل المشاركة والتمثيل و[قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) و[الإجراءات الواجبة](../../definitions/accountability_and_redress.md#due-process-constitutional) للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. المبادئ والتعريفات والحقوق
 
 *بعبارات بسيطة: الفصول من الأول إلى السادس تملك القيم وكيف تُبنى الكلمات وتُفحَص والقاموس وأرضية الحقوق؛ وعلى الفصول اللاحقة أن تحترم تلك المواطن، لا أن تحرّكها بهدوء.*
 
-الأقسام **4 إلى 7** هي **سجل المالكين الإيجابي** لهذا الدستور: كل كتلة تسمّي المجال الموضوعي الذي يملكه فصلها (أو المتن المرافق) وما يُنتجه. وتظهر أيضًا ادعاءات المالك الملزمة بسطر واحد عند افتتاح كل فصل مرقّم. يجوز لطبقات أخرى أن تشير إلى مالك — ويجب ألا تعيد كتابته أو تنقله بهدوء؛ ذلك انضباط عدم النقل يعيش تحت [رصّة السلطة والتسلسل الداخلي](core_05_band_integrative.md#authority-stack).
+الأقسام **4 إلى 7** هي **سجل المالكين الإيجابي** لهذا الدستور: كل كتلة تسمّي المجال الموضوعي الذي يملكه فصلها (أو المتن المرافق) وما يُنتجه. وتظهر أيضًا ادعاءات المالك الملزمة بسطر واحد عند افتتاح كل فصل مرقّم. يجوز لطبقات أخرى أن تشير إلى مالك — ويجب ألا تعيد كتابته أو تنقله بهدوء؛ ذلك انضباط عدم النقل يعيش تحت [رصّة السلطة والتسلسل الداخلي](definitions/corpus_and_authority.md#authority-stack).
 
 الفصول **من الأول إلى السادس** تمدّ بالقيم والمفردات وآلة التحقق وأرضية الحقوق التي يجب أن يحترمها كل ما يأتي بعدها — بما في ذلك [سلاسل الإجراءات العملية الرئيسية](#5-key-practical-process-pipelines) في القسم 5، وفصول الحوكمة ومسار التغيير في القسم 6، و[متن التنفيذ المرافق](#7-companion-implementation-corpus) في القسم 7.
 
@@ -193,7 +193,7 @@
 
 **الفصل الخامس — التعريفات التأسيسية** ([`core_05__definitions_home.md`](core_05__definitions_home.md#chapter-five-foundational-definitions))
 
-- **ما يخصّه:** يمدّ برصّة التعريف القانونية — نطاقات الرقابة والمشاركة والمساءلة والاستمرارية والتكامل — إضافة إلى [رصّة السلطة والتسلسل الداخلي](core_05_band_integrative.md#authority-stack) و[المتن](core_05_band_integrative.md#corpus) وقواعد الحدود ذات الصلة.
+- **ما يخصّه:** يمدّ برصّة التعريف القانونية — نطاقات الرقابة والمشاركة والمساءلة والاستمرارية والتكامل — إضافة إلى [رصّة السلطة والتسلسل الداخلي](definitions/corpus_and_authority.md#authority-stack) و[المتن](definitions/corpus_and_authority.md#corpus) وقواعد الحدود ذات الصلة.
 - **ماذا يُنتج:** مفردات دستورية دقيقة للتفسير والتدقيق والفصل. هي **رصّة التعريف** لا أرضية الحقوق؛ الحقوق الملزمة تعيش في الفصل السادس. توجيه مجال المالك للصك كله يعيش في سجل الديباجة هذا (الأقسام 4–7).
 
 **الفصل السادس — الحقوق التأسيسية** ([الجزء أ](core_06_rights_part_a.md) · [الجزء ب](core_06_rights_part_b.md) · [الجزء ج](core_06_rights_part_c.md) · [الجزء د](core_06_rights_part_d.md))
@@ -258,7 +258,7 @@
   - كيف تُنقَل المسائل أو تُدمَج
   - كيف تمنع قواعد منع أن يحكم المنتدى في نفسه المنتديات المستولى عليها من أن تكون الموطن النهائي الوحيد
   - المهل تحت **المادة XXV-C** (*الحل في وقته وأرضية منع التأخير*) تمنع القضايا من الجلوس بلا حل طويلًا حتى لا يعود الانتصاف ذا شأن
-- **ماذا يُنتج:** **نتائج موثّقة** قد تفتح سجلات الوضعية أو تحدّثها، إضافة إلى توجيه مشروع نحو الانتصاف و[الحل في وقته](../../core_05.035_band_accountability.md#timely-resolution-constitutional). المنتديات تراقب السلسلة؛ ولا تحل محل قياس الوضعية في الفصل الثامن.
+- **ماذا يُنتج:** **نتائج موثّقة** قد تفتح سجلات الوضعية أو تحدّثها، إضافة إلى توجيه مشروع نحو الانتصاف و[الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional). المنتديات تراقب السلسلة؛ ولا تحل محل قياس الوضعية في الفصل الثامن.
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 كيف تلتئم السلسلة كاملة
@@ -286,8 +286,8 @@
 
 **الفصل الثاني عشر — العقد الدستوري والشرعية والإدارة المسؤولة** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
-- **ما يخصّه:** يملك [**طبقة العقد الدستوري**](core_05_band_integrative.md#constitutional-contract-layer) — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة، وبأي طابع إدارة مسؤولة يجب حفظه.
-- **ماذا يُنتج:** متطلبات ترخيص وشرعية متميزة عن [**المشاركة النظامية للأطراف المتأثرة**](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) في أنظمة سبق الترخيص لها — قواعد سلطة الحكم ذاتها، لا المشاركة داخلها فقط.
+- **ما يخصّه:** يملك [**طبقة العقد الدستوري**](definitions/corpus_and_authority.md#constitutional-contract-layer) — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة، وبأي طابع إدارة مسؤولة يجب حفظه.
+- **ماذا يُنتج:** متطلبات ترخيص وشرعية متميزة عن [**المشاركة النظامية للأطراف المتأثرة**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) في أنظمة سبق الترخيص لها — قواعد سلطة الحكم ذاتها، لا المشاركة داخلها فقط.
 
 **الفصل الثالث عشر — عدم التراجع** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 
@@ -321,7 +321,7 @@
 - **[corpus_institutions](../../corpus_institutions.md)** — تكوين المؤسسات والحوكمة والرقابة والتناسب وانضباط الحل.
 - **[corpus_forum](../../corpus_forum.md)** — عمليات المنتدى: تشكيل الأفرقة والتنحي ومسارب المراجعة وتفصيل التوجيه والدعم الاستدلالي.
 
-عندما يدمجها من يعتمد إدماجًا صحيحًا تحت [الفصل السادس عشر](../../core_20.000_incorporation.md)، تُلزم هذه الملفات كنص تنفيذ داخل نطاق الاعتماد. معنى دستور الكائنات الواعية ما زال يتحكم — هي **تنفّذ ولا تضيّق** الفصول أعلاه. تثبيت الطبعة وسلاسل الحفظ وقاعدة منع سوء المواءمة الصامت تُبقي النص المعتمَد قابلًا للتتبع إلى ما صُودق عليه فعلًا. القائمة القانونية وقواعد الحدود تعيش في [الفصل الخامس — المتن](core_05_band_integrative.md#corpus).
+عندما يدمجها من يعتمد إدماجًا صحيحًا تحت [الفصل السادس عشر](../../core_20.000_incorporation.md)، تُلزم هذه الملفات كنص تنفيذ داخل نطاق الاعتماد. معنى دستور الكائنات الواعية ما زال يتحكم — هي **تنفّذ ولا تضيّق** الفصول أعلاه. تثبيت الطبعة وسلاسل الحفظ وقاعدة منع سوء المواءمة الصامت تُبقي النص المعتمَد قابلًا للتتبع إلى ما صُودق عليه فعلًا. القائمة القانونية وقواعد الحدود تعيش في [الفصل الخامس — المتن](definitions/corpus_and_authority.md#corpus).
 
 يجب قراءة المبادئ والتعريفات والحقوق وسلاسل الإجراءات والحوكمة وقواعد التعديل والتنفيذ المُدمَج معًا لحفظ الغرض الحمائي للدستور.
 

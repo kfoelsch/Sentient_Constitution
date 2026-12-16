@@ -15,7 +15,7 @@ TRACE_BLOCK_RE = re.compile(
     r"<details>\s*\n<summary><strong><span style=\"color: #2563eb;\">Trace</span></strong></summary>\s*\n(.*?)\n</details>",
     re.DOTALL,
 )
-CLUSTER_HEADING_RE = re.compile(r"^#### (Def\.[OPACI]\d+) .+$", re.MULTILINE)
+CLUSTER_HEADING_RE = re.compile(r"^### (Def\.[OPACI]\d+) .+$", re.MULTILINE)
 
 EXPECTED_CLUSTER_IDS = [
     "Def.O1", "Def.O2",
@@ -26,17 +26,37 @@ EXPECTED_CLUSTER_IDS = [
 ]
 
 BAND_CLUSTER_RANGES = {
-    "subcore_03.085_band_oversight.md": {"Def.O1", "Def.O2"},
-    "subcore_03.090_band_participation.md": set(),
-    "subcore_03.090_band_participation_2.md": {"Def.P1", "Def.P2", "Def.P3", "Def.P4"},
-    "subcore_03.070_band_accountability.md": set(),
-    "subcore_03.070_band_accountability_2.md": set(),
-    "subcore_03.070_band_accountability_3.md": {"Def.A1", "Def.A2", "Def.A3", "Def.A4"},
-    "subcore_03.075_band_continuity.md": set(),
-    "subcore_03.075_band_continuity_2.md": set(),
-    "subcore_03.075_band_continuity_3.md": set(),
-    "subcore_03.075_band_continuity_4.md": {"Def.C1", "Def.C2", "Def.C3", "Def.C4"},
-    "subcore_03.080_band_integrative.md": {"Def.I1"},
+    'definitions/accountability_and_redress.md': set(),
+    'definitions/adoption_and_transition.md': set(),
+    'definitions/agency_consent_expression.md': {'Def.P4'},
+    'definitions/capture_and_resistance.md': set(),
+    'definitions/collective_choice_and_association.md': {'Def.P2'},
+    'definitions/community_and_fairness.md': set(),
+    'definitions/corpus_and_authority.md': {'Def.I1'},
+    'definitions/development_family_care.md': {'Def.P3'},
+    'definitions/ecology_and_sustainability.md': set(),
+    'definitions/efficiency_capacity_dependency.md': set(),
+    'definitions/force_and_coercion.md': {'Def.A4'},
+    'definitions/forums_and_routing.md': {'Def.A2'},
+    'definitions/governance_architecture.md': set(),
+    'definitions/harm_and_proportionality.md': {'Def.A1'},
+    'definitions/institutional_certification.md': set(),
+    'definitions/interpretation_and_compliance.md': set(),
+    'definitions/labor_and_economic_floor.md': {'Def.C1'},
+    'definitions/living_conditions_and_belonging.md': set(),
+    'definitions/markets_incentives_innovation.md': set(),
+    'definitions/materiality_and_scrutiny.md': set(),
+    'definitions/privacy_and_information.md': {'Def.C2'},
+    'definitions/reopening_and_review.md': set(),
+    'definitions/safety_resilience_emergency.md': set(),
+    'definitions/sentience_and_personhood.md': {'Def.P1'},
+    'definitions/standing.md': {'Def.A3'},
+    'definitions/stewardship_and_trust.md': {'Def.C3', 'Def.C4'},
+    'definitions/system_certification.md': set(),
+    'definitions/systems_institutions_charters.md': set(),
+    'definitions/timing_and_urgency.md': set(),
+    'definitions/transparency_and_audit.md': {'Def.O1'},
+    'definitions/truth_and_publication.md': {'Def.O2'},
 }
 
 
@@ -60,8 +80,8 @@ def main() -> int:
             failures.append(f"{CH5_INDEX}: missing compass anchor #{COMPASS_ANCHOR}")
         if "**Apex files.**" not in index_text:
             failures.append(f"{CH5_INDEX}: missing apex files table")
-        if "**Band files.**" not in index_text:
-            failures.append(f"{CH5_INDEX}: missing band files table")
+        if "**Topic files.**" not in index_text:
+            failures.append(f"{CH5_INDEX}: missing topic files table")
 
     found_clusters: set[str] = set()
     for band_file in CH5_BANDS:
@@ -78,7 +98,7 @@ def main() -> int:
             )
         found_clusters |= ids
         for cid in ids:
-            block_m = re.search(rf"^#### {re.escape(cid)} .+$", text, re.MULTILINE)
+            block_m = re.search(rf"^### {re.escape(cid)} .+$", text, re.MULTILINE)
             if not block_m:
                 continue
             start = block_m.start()

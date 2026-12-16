@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 > **Read with:** [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Seventeen §3.4 Environment Forums](core_17.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*), [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) (*Public Tax Office*), [Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) (*Public Infrastructure Office*), and [Subcore 18-A §4.3 Taxes on Harm](subcore_18.010_taxation.md#43-taxes-on-harm).
@@ -79,7 +79,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) and [Oversight](subcore_03.055_apex_oversight_leg.md#oversight), because ecological baselines and restoration outcomes are measured and audited in public;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because ecological baselines and restoration outcomes are measured and audited in public;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because living systems recover and sentients gain dignified work during slowdowns;
 - Chapter Two principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
@@ -196,7 +196,7 @@ The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate 
 
 Every restoration project meets three substantive integrity floors:
 
-- **Measured ecological survival, not busywork:** projects must be vetted for native biodiversity, watershed function, and long-term ecological resilience — never monoculture planting or cosmetic offsets. Performance is judged by independently verified ecological survival and recovery outcomes rather than headcount, acres touched, or funds spent ([Proxy Divergence](subcore_03.085_band_oversight.md#proxy-divergence)).
+- **Measured ecological survival, not busywork:** projects must be vetted for native biodiversity, watershed function, and long-term ecological resilience — never monoculture planting or cosmetic offsets. Performance is judged by independently verified ecological survival and recovery outcomes rather than headcount, acres touched, or funds spent ([Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)).
 - **Local and indigenous consultation:** before a project enters the restoration shelf, the office consults affected local communities, assemblies at the lowest capable tier, and indigenous-continuity stewards under [CI-4.260](corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md#ci-4260-place-based-stewardship-indigenous-continuity-and-consultation-routes) (*Place-Based Stewardship, Indigenous Continuity, and Consultation Routes*). Restoration never displaces local stewards without lawful consent and remedy.
 - **Voluntary, fair-pay work:** surge conservation and restoration work — whether run through open local grants, contracts, or a voluntary public conservation reserve — is always voluntary, provides safe training and equipment, and meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 

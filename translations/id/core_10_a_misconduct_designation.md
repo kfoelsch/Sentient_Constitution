@@ -154,7 +154,7 @@ Hanya **bab ini** yang boleh menerbitkan penunjukan **salah laku anti-konstitusi
 
 </details>
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keperluan](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keperluan](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *Dalam bahasa sederhana: penilai pertama menerima slot dampak Bab Delapan, lalu membangun satu gambaran koheren tentang apa yang terjadi: satu episode, satu kampanye yang bertahan, atau insiden terpadu lain. Mereka memakai enam pemeriksaan—niat, catatan, penggulungan mundur, penyumbatan dunia nyata, pengambilalihan paksa, dan peniadaan praktis pemulihan—untuk memutuskan apakah penunjukan anti-konstitusi berlaku. Kesalahan penyusunan yang sungguh dan segera diperbaiki dapat mengalahkan penunjukan dalam beberapa kasus perubahan atau catatan, tetapi tidak memaafkan jalur kudeta yang nyata. Mereka tidak boleh memecah satu skema untuk mempermainkan penunjukan.*
 
@@ -249,7 +249,7 @@ Setelah melekat:
 Penunjukan akhir menuntut:
 
 - tinjauan yang ditingkatkan;
-- [Pelestarian bukti](core_05_band_oversight.md#evidence-preservation);
+- [Pelestarian bukti](definitions/transparency_and_audit.md#evidence-preservation);
 - kendali remediasi yang diterbitkan;
 - sanksi atau perbaikan proporsional di mana dikonfirmasi; dan
 - akibat jejak Bab Sembilan yang berpasangan.
@@ -302,10 +302,10 @@ Setelah penunjukan akhir di bawah **bagian 3** dengan pagar pengaman ini terpenu
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Pemulihan dan remediasi](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Keadilan restoratif](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [Pertanggungjawaban](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Proporsionalitas](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Pemulihan dan remediasi](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Keadilan restoratif](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [Pertanggungjawaban](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Proporsionalitas](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

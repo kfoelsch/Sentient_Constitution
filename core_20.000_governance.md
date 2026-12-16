@@ -29,7 +29,7 @@ Chapter Twenty is the constitutional owner of **constitutional-contract legitima
 
 - Upstream: Principles: [Chapter Two](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) integrated constraint stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Foundational Rights Floor through [Chapter Four Part G](core_04.060_rights_part_g.md) (4.060).
 - Downstream: [§§ 3–7](#3-authorization-and-legitimacy-of-governing-authority) (stewardship and collective-choice requirements in this chapter); [§8](#8-continuity-of-public-functions-and-handover) (continuity of public functions); [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) general **contribution, violation, and standing** measurement (Contribution Axis and Violation Axis), including all numeric impact slots; [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)final anti-constitutional-misconduct designation for qualifying **Violation Axis slot 7, 8, or 9** findings.
-- Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (integrity, tracing, verification); [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (canonical definitions); [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](subcore_03.070_band_accountability_2.md#governance-architecture-decentralization-and-concentration) (joint-invocation cluster where authority placement, oversight design, dependency, decentralization, concentration, incentive routing, or exit-path analysis materially affect compliance).
+- Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (integrity, tracing, verification); [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (canonical definitions); [*Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) (joint-invocation cluster where authority placement, oversight design, dependency, decentralization, concentration, incentive routing, or exit-path analysis materially affect compliance).
 </details>
 
 <br>
@@ -63,10 +63,10 @@ Every system of rules rests on someone's authority to make them. If that authori
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): those governed have a say in who governs them and how;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): governing power must be earned, kept, and answered for;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): legitimacy is open to review, not simply claimed;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): authority lapses or is renewed on time, not held forever;
+    - [Participation](definitions/apex_participation_leg.md#participation): those governed have a say in who governs them and how;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): governing power must be earned, kept, and answered for;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): legitimacy is open to review, not simply claimed;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): authority lapses or is renewed on time, not held forever;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): governing power is used for sentients, not over them;
     - [Continuity](core_00.000_preamble.md#continuity): legitimate governance keeps shared systems stable across generations;
@@ -106,7 +106,7 @@ Every system of rules rests on someone's authority to make them. If that authori
 
 <br>
 
-**Governing authority** is the power to make or enforce decisions that materially affect sentients under this Constitution. It must rest on a [**documented legitimacy mechanism**](subcore_03.080_band_integrative.md#documented-legitimacy-mechanism) chosen and published by the adopter.
+**Governing authority** is the power to make or enforce decisions that materially affect sentients under this Constitution. It must rest on a [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) chosen and published by the adopter.
 
 #### 3.1 Mechanism Families, Auditability, and Pluralism
 
@@ -140,7 +140,7 @@ Sortition is governed by these rules:
 - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The bodies it may serve and the capture routes it guards against are listed in [Subcore 20-D §3 Anti-Capture Uses](subcore_20.040_sortition_integrity.md#3-anti-capture-uses).
 - **Required use for Independent Bodies:** The decision-makers of every Independent Body are drawn by lot from the candidates who pass its competency gate, under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 - **Integrity requirement:** A sortition mechanism that exercises or materially shapes **governing authority** must publish auditable rules for how members are selected, excluded, replaced, supported, briefed, and protected, and contest routes for selection failure, manipulation, capture, or procedural distortion. The full list is in [Subcore 20-D §4 Published Integrity Rules](subcore_20.040_sortition_integrity.md#4-published-integrity-rules).
-  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XVI-A**](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](subcore_03.070_band_accountability_2.md#interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
+  - Private contact with selected members about the matter is barred except through the open briefing record, applying the **Influence-contact boundaries** of [**Article XVI-A**](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) at their strictest. For a standing assembly drawn from an elected pool, the bar applies to [**interested parties**](definitions/governance_architecture.md#defa-s46-interested-party), and contact from members of the authorizing community in their own capacity is allowed when logged in the open briefing record, as [Subcore 20-D §6 Lot Drawn from an Elected Pool](subcore_20.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool) sets out.
 - **No legitimacy laundering:** A civic lottery, citizens' assembly, or randomly selected panel must not be used as legitimacy theater for decisions when an interested authority controls, in a way that defeats meaningful deliberation, contestability, or the participation gates of **Article XIV-A** (*Stakeholder System Participation and Representation*) and **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*):
   - the agenda;
   - the evidence record;
@@ -159,7 +159,7 @@ The active mechanism must be open to verification, and nothing short of it count
   - scope;
   - renewal or reauthorization cadence; and
   - material limits on delegated power.
-  Auditability must be proportionate to the classification under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and to **material impact** under Chapter Three ([*Material*](subcore_03.085_band_oversight.md#material), [*Dependency*](subcore_03.075_band_continuity_3.md#dependency), [*Stakeholder*](subcore_03.090_band_participation.md#stakeholder)).
+  Auditability must be proportionate to the classification under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and to **material impact** under Chapter Three ([*Material*](definitions/materiality_and_scrutiny.md#defo-s12-material), [*Dependency*](definitions/efficiency_capacity_dependency.md#defc-s32-dependency), [*Stakeholder*](definitions/collective_choice_and_association.md#defp-s61-stakeholder)).
 - **Non-Usurpation:** Governing bodies may not treat silence, usage alone, or **marketing alignment** as substitute authorization. Deliberate adoption remains governed by [**Chapter twenty-two §12** (*Ratification and Adoption*)](core_22.000_amendment_ratification.md#12-ratification-and-adoption).
 
 <a id="314-contestation-correction-and-pluralism"></a>
@@ -186,7 +186,7 @@ Authorization can fail, and more than one legitimate arrangement can exist:
 
 The democratic-institution minimum checks in [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) reach every authorization and every design:
 
-- These minimum checks apply to [**Foundational Constitutional Choice**](subcore_03.080_band_integrative.md#foundational-constitutional-choice) (Chapter Three) and to any other authorization action within the mechanism's scope.
+- These minimum checks apply to [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Chapter Three) and to any other authorization action within the mechanism's scope.
 - The minimum checks are **mechanism-neutral**: they do not mandate a single polity type, and they apply across representative, sortition, federated-ratification, **treaty, compact, or Constitutional Charter** designs, and hybrid designs alike.
 - Dissenting from or peacefully protesting against those in power, as **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) protects ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), must never cost anyone their part in governance. It must not:
     - reduce their right to vote in governance, run for office, hold office, serve on a forum, or take part in a recall; or
@@ -206,7 +206,7 @@ Age is not a qualification for governing or for critical stewardship:
     - Roles that exercise **governing authority** under this chapter must not impose a **calendar age** or a **life-stage ceiling** as an eligibility condition.
     - The same prohibition applies to roles under **Critical System Stewardship** as defined in **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**.
     - **Competency**, **succession readiness**, and **fitness** standards remain governed by **Chapter Twenty**, section **6** (*Authorized Roles, Competency Development, and Contribution*), **[CS-20.305 — Critical system stewardship](corpus_systems/cs_20.305_critical_system_stewardship.md#cs-20305-critical-system-stewardship)**, designated implementation text, and the institutional family (e.g. appointment and role-pathway mechanics under **[CI-20.205](corpus_institutions/ci_20.205_appointment_competency_rotation_removal.md#ci-20205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and related sections) as applicable.
-    - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](subcore_03.090_band_participation.md#substantive-fairness), [**Proportionality**](subcore_03.070_band_accountability.md#proportionality), and [**Necessity**](subcore_03.070_band_accountability.md#necessity) in Chapter Three, and not used as **proxies** for age-based exclusion.
+    - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality), and [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) in Chapter Three, and not used as **proxies** for age-based exclusion.
 
 <a id="323-contested-selection-opposition-protection-and-peaceful-succession"></a>
 
@@ -245,7 +245,7 @@ Money given or spent to influence a selection is limited by these rules:
     - **Third-party spending:** Anyone other than a candidate or nominee who spends to influence a selection must register, identify themselves, report sources and spending, stay within a published limit, and not coordinate with a candidate, nominee, or appointer. Their funders are bound by the eligible-source rules and the cap. The default limit is in [Subcore 20-B §6 Third-Party Spending Limits](subcore_20.020_selection_funding.md#6-third-party-spending-limits).
     - **Public support (optional):** An adopter may, but need not, offer public support to candidates. If it does, its access rules must not lock in established candidates or parties. A default design is in [Subcore 20-B §7 Public Support Default Design](subcore_20.020_selection_funding.md#7-public-support-default-design).
 - **Openness and conflicts:**
-    - **Disclosure:** Material money, in-kind support, or organized campaigning by an [**interested party**](subcore_03.070_band_accountability_2.md#interested-party) for a candidate, nominee, or appointer must be disclosed publicly before the selection is decided, in time for the authorizing community to weigh it. [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) explains how gifts are listed publicly, and how a donor who could face retaliation can keep their name private while the amount stays public.
+    - **Disclosure:** Material money, in-kind support, or organized campaigning by an [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) for a candidate, nominee, or appointer must be disclosed publicly before the selection is decided, in time for the authorizing community to weigh it. [Subcore 20-B §3 Disclosure Register and Protected-Identity Route](subcore_20.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) explains how gifts are listed publicly, and how a donor who could face retaliation can keep their name private while the amount stays public.
     - **Dependency:** Support that creates material dependency between the selected sentient and the supporter is a conflict under **Article XV-A** (*Non-Capture Structure*). It must be disclosed, and the selected sentient must recuse from matters in which the supporter has a material stake.
 - **Enforcement and review:**
     - **Enforcement:** Compliance must be audited by a body structurally separate from the candidates and appointers, which is an [**Integrity**](core_17.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum or an equivalent independent check. It may order correction, clawback of ineligible funds, and disqualification where a violation is material. Violations route as integrity triggers under **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) and **CJS-3.110 §6** (*integrity assurance and resilience operations*).
@@ -288,7 +288,7 @@ Forums judge the very authorities that govern, so those authorities must not get
         - authority that is materially misaligned or captured;
         - denial of the peaceful-succession pathway; or
         - a threat to the **Rights Floor**, handled under **Chapter Four** and adopted implementation procedure.
-    - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](subcore_03.090_band_participation.md#substantive-fairness), [**Necessity**](subcore_03.070_band_accountability.md#necessity), and [**Proportionality**](subcore_03.070_band_accountability.md#proportionality) under **Chapter Two** and **Chapter Three, including its subcore**.
+    - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity), and [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) under **Chapter Two** and **Chapter Three, including its subcore**.
 - **Procedural fairness:** Recall-class procedures must meet:
     - the applicable **Chapter Four** requirements of the **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) family; and
     - **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*) where internal role process applies.
@@ -311,8 +311,8 @@ Forums judge the very authorities that govern, so those authorities must not get
 - Upstream:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) authorization premise;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) definitional lenses for
-  - [Epistemic Integrity](subcore_03.085_band_oversight.md#epistemic-integrity),
-  - [Materiality](subcore_03.085_band_oversight.md#materiality), and related clustered definitions in federated contexts.
+  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality), and related clustered definitions in federated contexts.
 - Downstream: Legitimacy sufficiency ties to [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); observable integrity feeds **Axis I / II** evaluation under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) where applicable.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) traceability of definitions to results, observability, and verification requirements referenced above.
 </details>
@@ -336,21 +336,21 @@ Forums judge the very authorities that govern, so those authorities must not get
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), and
   - [5.3](#53-public-institutions-supporting-stewardship); canonical definitions for stewardship requirements in
-  - [*Strategic Stewardship Obligation*](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation),
-  - [*Review and Correction Duty*](subcore_03.075_band_continuity_4.md#review-and-correction-duty),
-  - [*Burden-Reduction Duty*](subcore_03.075_band_continuity_2.md#burden-reduction-duty), and
-  - [*Stewardship Failure*](subcore_03.075_band_continuity_4.md#stewardship-failure), read through the
-  - [**Def.C2** stewardship compound cluster](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity), including cross-references to
+  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), and
+  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), read through the
+  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), including cross-references to
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) and (
-  - [*Avoidable Burden*](subcore_03.075_band_continuity_2.md#avoidable-burden);
-  - [*Productive Capacity*](subcore_03.075_band_continuity_2.md#productive-capacity);
-  - [*Constitutional Efficiency*](subcore_03.075_band_continuity_2.md#constitutional-efficiency)) where applicable.
+  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) where applicable.
 - Read with:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) for
-  - [*Productive Capacity*](subcore_03.075_band_continuity_2.md#productive-capacity),
-  - [*Constitutional Efficiency*](subcore_03.075_band_continuity_2.md#constitutional-efficiency),
-  - [*Avoidable Burden*](subcore_03.075_band_continuity_2.md#avoidable-burden), and stewardship-duty definitions named in text.
+  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), and stewardship-duty definitions named in text.
 </details>
 
 <br>
@@ -363,12 +363,12 @@ Those commitments include the **Foundational Objective: Wellbeing** (Chapter Two
 
 That alignment applies across time, classification levels, and federated boundaries, **within the scope of authorized rule-making** under section 3 of this chapter.
 
-Stewardship requirements for this section are stated in **Chapter Three** under the following titles; they are binding here for stewards within that authorized scope. **Strategic Stewardship Obligation** and **Stewardship Failure** are read together through the [Stewardship, Governance Discipline, and Shared-System Capacity](subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity) compound cluster.
+Stewardship requirements for this section are stated in **Chapter Three** under the following titles; they are binding here for stewards within that authorized scope. **Strategic Stewardship Obligation** and **Stewardship Failure** are read together through the [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) compound cluster.
 
-- [**Strategic Stewardship Obligation**](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation)
-- [**Review and Correction Duty**](subcore_03.075_band_continuity_4.md#review-and-correction-duty)
-- [**Burden-Reduction Duty**](subcore_03.075_band_continuity_2.md#burden-reduction-duty)
-- [**Stewardship Failure**](subcore_03.075_band_continuity_4.md#stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
 
 #### 5.1 Stewardship Direction
 <details>
@@ -391,7 +391,7 @@ Direction must remain outcome-oriented rather than institution-preserving for it
 
 - Upstream: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*Productive Capacity* as instrumental good).
 - Downstream: Outcome and proxy discipline continues through [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution); Chapter Three (*Proxy Divergence*; *Constitutional Efficiency*; *Avoidable Burden*) as named in operative text.
-- Read with: [*Productive Capacity*](subcore_03.075_band_continuity_2.md#productive-capacity) and related bounding definitions in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
+- Read with: [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and related bounding definitions in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 </details>
 
 <br>
@@ -400,7 +400,7 @@ Direction must remain outcome-oriented rather than institution-preserving for it
 
 **Value** is the durable creation and maintenance of constitutional outcomes. Those outcomes include survival-relevant and dignity-respecting conditions, trustworthy coordination, ecological and informational integrity, meaningful agency, and **preservation and durable expansion of productive capacity** as defined in **Chapter Three** (*Productive Capacity*) and **Chapter Two**, section 7.1.
 
-Productive capacity enters ecosystem value as an **instrumental good** supporting the other outcomes named in this subsection. It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four**, and it is not satisfied by raw throughput, utilization, headcount, revenue, or other proxies that diverge from the underlying outcomes ([*Proxy Divergence*](subcore_03.085_band_oversight.md#proxy-divergence); [*Constitutional Efficiency*](subcore_03.075_band_continuity_2.md#constitutional-efficiency); [*Avoidable Burden*](subcore_03.075_band_continuity_2.md#avoidable-burden)).
+Productive capacity enters ecosystem value as an **instrumental good** supporting the other outcomes named in this subsection. It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four**, and it is not satisfied by raw throughput, utilization, headcount, revenue, or other proxies that diverge from the underlying outcomes ([*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 Proxy indicators (financial or otherwise) may inform decisions only where they remain traceable to these outcomes and do not substitute for them.
 
@@ -416,7 +416,7 @@ Proxy indicators (financial or otherwise) may inform decisions only where they r
   - [§5.2](#52-ecosystem-value-orientation);
   - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Downstream: the Independent Bodies listed in [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (7.000 §4) and their subcore files, including [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) and [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
-- Read with: [*Review and Correction Duty*](subcore_03.075_band_continuity_4.md#review-and-correction-duty); [*Strategic Stewardship Obligation*](subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation); [*Proxy Divergence*](subcore_03.085_band_oversight.md#proxy-divergence).
+- Read with: [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty); [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation); [*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
 </details>
 
 <br>
@@ -426,7 +426,7 @@ Proxy indicators (financial or otherwise) may inform decisions only where they r
 Stewardship direction under this section draws on public institutions that the governing authority does not control. Where [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) lists an Independent Body for one of the following functions, the governing authority uses that body's work as stated:
 
 - **Long-horizon outlook and guidance:** the body that publishes the long-term outlook and stewardship guidance, the Public Stewardship Office of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here). The governing authority's published strategy under this section takes account of the outlook, and the authority publishes a reasoned response to the guidance.
-- **Policy impact evaluation:** the body that evaluates proposed binding policy before the final decision and reviews it after adoption, the Public Policy Office of [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do). Its reviews are an input to the [*Review and Correction Duty*](subcore_03.075_band_continuity_4.md#review-and-correction-duty), and the authority answers each material finding as that body's subcore file requires.
+- **Policy impact evaluation:** the body that evaluates proposed binding policy before the final decision and reviews it after adoption, the Public Policy Office of [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do). Its reviews are an input to the [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty), and the authority answers each material finding as that body's subcore file requires.
 - **Official statistics:** the [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Public Information Office*), which produces official statistics. The indicators that show direction is outcome-oriented under [§5.1 Stewardship Direction](#51-stewardship-direction), and the proxies used under [§5.2 Ecosystem Value Orientation](#52-ecosystem-value-orientation), come from that body's published figures or can be checked against them.
 - **Present risk:** the [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Public Risk Office*), which watches material risks to others and warns of them. The authority answers each warning that names a public body as that body's subcore file requires, and its strategy takes account of the Public Risk Register.
 - **Safety data:** the [Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Public Safety Office*), which gathers reports of incidents, injuries, near misses, and outcomes and publishes safety statistics. The authority's strategy takes account of those statistics.
@@ -462,7 +462,7 @@ Where an adopter's legitimacy mechanism includes collective voting or an analogo
 - Downstream: Governance participation and standing in
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); foundational constitutional choice and stakeholder machinery in
-  - [Chapter Three — Foundational Constitutional Choice](subcore_03.080_band_integrative.md#foundational-constitutional-choice) (S3-L) and related
+  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (S3-L) and related
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) entries as operative text routes;
   - **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final anti-constitutional-misconduct designation (ACMD)** on qualifying **Violation Axis slot 7, 8, or 9** findings and due-process safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause in this subsection.
 - Read with:
@@ -527,12 +527,12 @@ This subsection sets the requirements for the outcome records, gates, and method
 - Upstream: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) entitlement, records, and legitimacy-gate requirements.
 - Downstream: Rights-collision discipline under [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) and [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) as referenced; challenge and reopening pathways in Chapter Four.
 - Read with:
-  - [Def.P2 Binding Stakeholder Choice](subcore_03.090_band_participation_2.md#defp2-binding-stakeholder-choice), including
-  - [Binding Stakeholder Choice — Decision-Resolution Requirements](subcore_03.090_band_participation_2.md#binding-collective-choice-decision-resolution-process),
-  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), and
-  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](subcore_03.090_band_participation_2.md#rights-collision-record-binding-stakeholder-choice); read also with
+  - [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), including
+  - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), and
+  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); read also with
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) for materially rights-affecting process design and
-  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice).
+  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>
@@ -665,7 +665,7 @@ This section is read with the following:
 
 A public function never lapses because the institution that holds it cannot carry it out. A **public institution** here is any body that holds a duty or power on behalf of the public under this Constitution or adopted implementation: a governing authority, a public body, an Independent Body, including a forum, and a public issuer of last resort. When one of them cannot do its work in time or fairly, the work is handed over under this section. The full rules are in [Subcore 20-G](subcore_20.070_public_function_handover.md#subcore-20-g-public-function-handover) (*Public Function Handover*), and the Public Backup Office of [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*) keeps general reserve capacity for it.
 
-**Funding cycle:** every public institution's [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) is one year, the adopter's fiscal year, counted under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*). Every rule that counts in funding cycles, in this chapter or elsewhere, uses that year.
+**Funding cycle:** every public institution's [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) is one year, the adopter's fiscal year, counted under [Chapter Seventeen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_17.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*). Every rule that counts in funding cycles, in this chapter or elsewhere, uses that year.
 
 **When a handover happens:** a handover happens automatically, with no order needed, where a public institution misses a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), passes its published capacity, cannot act because of recusal, conflict, or credibly alleged capture, or stops before its work is done because it is dissolved, suspended, or loses its adopter.
 

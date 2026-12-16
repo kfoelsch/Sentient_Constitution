@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Three](../../core_23.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **515** of **797** headings carry a gloss (65%).
+Coverage: **515** of **802** headings carry a gloss (64%).
 
 ## Contents
 
@@ -18,7 +18,7 @@ Coverage: **515** of **797** headings carry a gloss (65%).
 - [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](#chapter-02-part-d-constitutional-interpretation) — `core_02.030_constitutional_interpretation.md` (5/12 glossed)
 - [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
 - [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
-- [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/23 glossed)
+- [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (29/36 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (28/30 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.020_rights_part_c.md` (30/32 glossed)
@@ -656,7 +656,7 @@ where trust and truth pull in different directions, truth wins. Trust cannot be 
 
 ###### 12.2.3 Privacy and Informational Self-Determination
 
-privacy is a constitutionally weighted interest — not merely the absence of disclosure. Systems may not collect, infer, aggregate, retain, or use personal and relational information beyond what necessity and proportionality justify. Where privacy collides with transparency, audit, safety, or accountability obligations, the Constitutional Collision is resolved under the [Constitutional Collision Record](../../subcore_03.080_band_integrative.md#constitutional-collision-record) requirements, not by treating privacy as automatically subordinate. Surveillance that chills agency, association, or expression must satisfy the same necessity and least-restrictive discipline as any other rights restriction.
+privacy is a constitutionally weighted interest — not merely the absence of disclosure. Systems may not collect, infer, aggregate, retain, or use personal and relational information beyond what necessity and proportionality justify. Where privacy collides with transparency, audit, safety, or accountability obligations, the Constitutional Collision is resolved under the [Constitutional Collision Record](../../definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements, not by treating privacy as automatically subordinate. Surveillance that chills agency, association, or expression must satisfy the same necessity and least-restrictive discipline as any other rights restriction.
 
 [Source](../../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination)
 
@@ -684,7 +684,7 @@ Source file: [`core_02.030_constitutional_interpretation.md`](../../core_02.030_
 
 #### 14. Constitutional Interpretation
 
-read this Constitution as one whole. Chapter Two states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three, including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](../../subcore_03.080_band_integrative.md#abstract-strictness)). Rights in Chapter Four may not be narrowed unless this Constitution clearly allows it.
+read this Constitution as one whole. Chapter Two states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three, including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](../../definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)). Rights in Chapter Four may not be narrowed unless this Constitution clearly allows it.
 
 [Source](../../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)
 
@@ -932,7 +932,7 @@ in large private institutions, one sentient may not hold seats with real power i
 
 #### 18. Systemic Evaluation Requirement
 
-this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../subcore_03.085_band_oversight.md#auditability)).
+this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../definitions/transparency_and_audit.md#defo11-auditability)).
 
 [Source](../../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)
 
@@ -1046,7 +1046,7 @@ every later chapter, institutional design, and system is read through this chapt
 
 ## CHAPTER THREE: FOUNDATIONAL DEFINITIONS
 
-Source file: [`core_03.000_definitions_home.md`](../../core_03.000_definitions_home.md) · 18/23 headings glossed
+Source file: [`core_03.000_definitions_home.md`](../../core_03.000_definitions_home.md) · 18/28 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -1132,6 +1132,36 @@ Chapter Three is sorted by the two aims and the four Tetrad legs. The first tabl
 
 [Source](../../core_03.000_definitions_home.md#6-compass-and-definition-map)
 
+##### Accountability band
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_03.000_definitions_home.md#accountability-band)
+
+##### Continuity band
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_03.000_definitions_home.md#continuity-band)
+
+##### Integrative band
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_03.000_definitions_home.md#integrative-band)
+
+##### Oversight band
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_03.000_definitions_home.md#oversight-band)
+
+##### Participation band
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_03.000_definitions_home.md#participation-band)
+
 #### 7. Two Complete Definitions
 
 two real definitions, copied in full, to show what every definition in this Constitution looks like. There is no short version of any definition: a definition applies only as its full text.
@@ -1144,11 +1174,11 @@ two real definitions, copied in full, to show what every definition in this Cons
 
 [Source](../../core_03.000_definitions_home.md#71-an-independent-definition-no-bypass)
 
-###### No-Bypass
+###### Def.I-I10 No-Bypass
 
 a constitutional requirement follows the act, not its packaging. Changing the label, route, owner, forum, document, or timing of the same act does not lift the requirement. Emergency, contract, certification, and similar framings are allowed only when the step itself follows this Constitution. Whether a requirement was met is judged on checkable evidence of what the act does, not on its own label or paperwork.
 
-[Source](../../core_03.000_definitions_home.md#no-bypass)
+[Source](../../core_03.000_definitions_home.md#defi-i10-no-bypass)
 
 ##### 7.2 A Dependent Cluster: Binding Stakeholder Choice
 
@@ -1162,23 +1192,23 @@ when sentients who are affected by a system disagree about a decision that will 
 
 [Source](../../core_03.000_definitions_home.md#defp2-binding-stakeholder-choice)
 
-###### Binding Stakeholder Choice — Decision-Resolution Requirements
+###### Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements
 
 when material disagreement requires a binding stakeholder choice inside an already-authorized domain, there must be a published, transparent, auditable sequence for participation, representation, contest, and any proportional influence — not ad hoc power.
 
-[Source](../../core_03.000_definitions_home.md#binding-stakeholder-choice--decision-resolution-requirements)
+[Source](../../core_03.000_definitions_home.md#defp21-binding-stakeholder-choice--decision-resolution-requirements)
 
-###### Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
+###### Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)
 
 within already-authorized governance, weighting by impact, dependency, standing, or similar factors must be published, bounded against single-factor dominance, and open to contest and revalidation — and must not replace foundational equal-weight authorization rules.
 
-[Source](../../core_03.000_definitions_home.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
+[Source](../../core_03.000_definitions_home.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)
 
-###### Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
+###### Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)
 
 when a binding stakeholder choice turns on a material conflict among rights or structural duties, the Stakeholder Rights-Collision Record must show the tension, alternatives, least-restrictive rationale, trade-offs, uncertainty treatment, and review or reversal triggers.
 
-[Source](../../core_03.000_definitions_home.md#stakeholder-rights-collision-record-binding-stakeholder-choice)
+[Source](../../core_03.000_definitions_home.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice)
 
 ## CHAPTER FOUR: FOUNDATIONAL RIGHTS
 
@@ -1222,7 +1252,7 @@ Chapter Four states the basic Rights Floors no sentient may be pushed below. Tho
 
 ##### 2.2 Owner Non-Relocation
 
-Chapter Four states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One — constitutional owner register](../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](../../subcore_03.080_band_integrative.md#owner-non-relocation).
+Chapter Four states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One — constitutional owner register](../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](../../definitions/corpus_and_authority.md#owner-non-relocation).
 
 [Source](../../core_04.000_rights_part_a.md#22-owner-non-relocation)
 
@@ -1390,7 +1420,7 @@ systems must keep an honest, up-to-date picture of what they rely on, who relies
 
 ##### Article V-B: Cross-System Fairness and Sustainability
 
-systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](../../subcore_03.075_band_continuity_2.md#system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two non-concentration rules add further scrutiny on top.
+systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two non-concentration rules add further scrutiny on top.
 
 [Source](../../core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability)
 
@@ -1822,7 +1852,7 @@ when something goes wrong, a system must notice it, stop the damage from spreadi
 
 #### Article XVIII: Audit, Transparency, and Independent Verification
 
-when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../subcore_03.075_band_continuity_2.md#system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.
+when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence.
 
 [Source](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)
 
@@ -2262,7 +2292,7 @@ killing or irreversibly terminating a sentient is never permitted as a penalty, 
 
 #### Article XXX: Timely Retrospective Review and Restorative Alignment
 
-**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
+**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../definitions/apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
 
@@ -2420,7 +2450,7 @@ no one can tell whether a system or institution stayed within its limits unless 
 
 #### 3. When System and Institutional Charters Are Required
 
-before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. A system that is material to others in any of the nine areas of [Domain-Specific Materiality](../../subcore_03.085_band_oversight.md#domain-specific-materiality) needs a published System Charter. An institution publishes the one that fits the systems it runs. Class P is voluntary: a quilting circle that gives quilts to refugees is the pattern.
+before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. A system that is material to others in any of the nine areas of [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) needs a published System Charter. An institution publishes the one that fits the systems it runs. Class P is voluntary: a quilting circle that gives quilts to refugees is the pattern.
 
 [Source](../../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)
 
@@ -2796,7 +2826,7 @@ Source file: [`core_06.000_functional_independence_separation_of_duties.md`](../
 
 #### 1. Purpose, Role, and Scope
 
-before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](../../subcore_03.080_band_integrative.md#constitutional-contract-layer) and to [Stakeholder System Participation](../../subcore_03.090_band_participation.md#stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.
+before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](../../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](../../definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.
 
 [Source](../../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope)
 

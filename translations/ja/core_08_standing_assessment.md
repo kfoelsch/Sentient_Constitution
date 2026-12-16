@@ -93,9 +93,9 @@
 
 - 上流：[第一章 §9 — 責務ある管理と分散した理解](core_01_c_stewardship_capacity_principles.md)；[第二章から第四章](core_02_definition_structure.md)；[第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)。
 - 下流：[§2](#2-standing-records)（*問い 1*）；[§3](#3-standing-record-operational-requirements)（*検証と記録の要件*）；[§4](#4-standing-measurement-evaluation-dimensions)（*問い 2 の測定*）；[§5](#5-slot-grammar-and-lequ-calibration)（*箱の文法と共有の尺度合わせ*）；[§6](#6-constitutional-inputs-to-axis-assignment)（*憲法源の経路づけ*）；[§7](#7-unified-proportional-lequ-scale)（*両軸の統一比例 LEQU 尺度*）；[第九章](../../core_11_standing_integration.md#chapter-eleven-standing-effects-and-integration)（*問い 3*）。
-- [実質性の決定](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [実質性の決定](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [危害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -153,7 +153,7 @@
   - 通常の通商；または
   - 影響を受ける側としての参加。
   [第九章 §6.2](../../core_11_standing_integration.md#62-competency-bars-and-clearances) のもとでの、特定の信頼に敏感な指名された経路についての公表された能力の閾が例外であり、その指名された経路がなぜ信頼に敏感かを述べなければならない。
-- 対象に関する記録が開かれるとき、対象は**第 3 節**のもとで通知されなければならない — 文書化された [証拠保全](core_05_band_oversight.md#evidence-preservation) または安全の示しが時間有界の遅れを正当化する場合を除く；対象が知りえない記録は争訟可能ではない。
+- 対象に関する記録が開かれるとき、対象は**第 3 節**のもとで通知されなければならない — 文書化された [証拠保全](definitions/transparency_and_audit.md#evidence-preservation) または安全の示しが時間有界の遅れを正当化する場合を除く；対象が知りえない記録は争訟可能ではない。
 
 後の軌跡効果は第九章に属し、記録そのものの一部になることなく、関連する軌跡記録へたどられなければならない。
 
@@ -410,9 +410,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：[第一章 §10.2 *職務の分離*](core_01_c_stewardship_capacity_principles.md)（*本節が軌跡記録に適用する原則層の床；ここで狭めてはならない*）；[第一章 §11.3 *複数の検出と審査*](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)；[§2.1](#21-silence-is-the-default)（*検証済みの引き金；対象への通知*）；[§3.1](#31-minimum-record-contents)（*最小内容と検証済み入力の門*）；[§3.4](#34-versioning)（*版管理*）；[§3.6](#36-forum-boundary)（*フォーラムは開き、更新し、訂正し、または脇へ置いてよい*）；[第二章から第四章](core_02_definition_structure.md)（*記録、検証、追跡可能性*）；[証拠保全](core_05_band_oversight.md#evidence-preservation)（*証拠の保管の鎖*）。
+- 上流：[第一章 §10.2 *職務の分離*](core_01_c_stewardship_capacity_principles.md)（*本節が軌跡記録に適用する原則層の床；ここで狭めてはならない*）；[第一章 §11.3 *複数の検出と審査*](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)；[§2.1](#21-silence-is-the-default)（*検証済みの引き金；対象への通知*）；[§3.1](#31-minimum-record-contents)（*最小内容と検証済み入力の門*）；[§3.4](#34-versioning)（*版管理*）；[§3.6](#36-forum-boundary)（*フォーラムは開き、更新し、訂正し、または脇へ置いてよい*）；[第二章から第四章](core_02_definition_structure.md)（*記録、検証、追跡可能性*）；[証拠保全](definitions/transparency_and_audit.md#evidence-preservation)（*証拠の保管の鎖*）。
 - 四元の脚：**説明責任**（名指された行為者がすべての記入に答える）；**監督**（いかなる当事者も自らの主張を検証しない）。第一次の目的：**繁栄**と**継続**。
-- あわせて読む：[第五章 *チャーター*](../../core_05.040_band_continuity.md)（*チャーターされた範囲についての記録開設当局と保管者を名指し、または指す公表された範囲文書*）；**CI-3.6**（*チャーターの内容 — 軌跡記録の保管欄*）；[**CJS-3.11** *憲法上のレーンと機能分離*](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#constitutional-lane-and-functional-separation)（*記録の義務が置かれる五つのレーン；職務の分離*）；**CI-3.2**（*機能分離レーン — 公表されたレーン地図、チャーターが沈黙するときの予備*）；**CI-3.3**（*権限の鎖と委任の制御*）；**CI-4.6**（*座席カタログ — 四つの記録座席を座席型 1–4 として、誤座席規則とともに*）；**CF-9.6**（*自己調査の禁止*）および **CF-9.8**（*検証済み認定の引き渡し*）；[第十一章 §2.1](core_11_forum.md#21-lead-default-limits)（*自己裁定禁止の予備*）；[CS-4 §10](../../corpus_systems/cs_14.305_critical_system_stewardship.md#cs-14305-103-inspectable-attributable-action)（*誰が認可したか；ログは記録ではない*）；[第九章 §5.4](../../core_11_standing_integration.md#54-duty-to-resist-unlawful-or-unconstitutional-instructions)（*停止、拒否、文書化、段階引き上げ*）；[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)（*検証座席が記録者と当事者の陳述に適用する証拠標準*）；[誠実](../../core_05.035_band_accountability.md#good-faith)（*率直さの推定であり、正確さではない*）；[争訟可能性](../../core_05.035_band_accountability.md#contestability) および [Article XIII-B](core_06_rights_part_c.md)（*記録上で挙げられた異議は、申し立ての前に記録され経路づけられる*）；[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（*フォーラムに達した軌跡記録への異議*）。
+- あわせて読む：[第五章 *チャーター*](../../core_03.000_definitions_home.md#continuity-band)（*チャーターされた範囲についての記録開設当局と保管者を名指し、または指す公表された範囲文書*）；**CI-3.6**（*チャーターの内容 — 軌跡記録の保管欄*）；[**CJS-3.11** *憲法上のレーンと機能分離*](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#constitutional-lane-and-functional-separation)（*記録の義務が置かれる五つのレーン；職務の分離*）；**CI-3.2**（*機能分離レーン — 公表されたレーン地図、チャーターが沈黙するときの予備*）；**CI-3.3**（*権限の鎖と委任の制御*）；**CI-4.6**（*座席カタログ — 四つの記録座席を座席型 1–4 として、誤座席規則とともに*）；**CF-9.6**（*自己調査の禁止*）および **CF-9.8**（*検証済み認定の引き渡し*）；[第十一章 §2.1](core_11_forum.md#21-lead-default-limits)（*自己裁定禁止の予備*）；[CS-4 §10](../../corpus_systems/cs_14.305_critical_system_stewardship.md#cs-14305-103-inspectable-attributable-action)（*誰が認可したか；ログは記録ではない*）；[第九章 §5.4](../../core_11_standing_integration.md#54-duty-to-resist-unlawful-or-unconstitutional-instructions)（*停止、拒否、文書化、段階引き上げ*）；[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)（*検証座席が記録者と当事者の陳述に適用する証拠標準*）；[誠実](../../definitions/truth_and_publication.md#good-faith)（*率直さの推定であり、正確さではない*）；[争訟可能性](../../definitions/accountability_and_redress.md#contestability) および [Article XIII-B](core_06_rights_part_c.md)（*記録上で挙げられた異議は、申し立ての前に記録され経路づけられる*）；[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（*フォーラムに達した軌跡記録への異議*）。
 - 下流：[§4](#4-standing-measurement-evaluation-dimensions)（*問い 2 は本節のもとで入力された記録のみを測る*）；[第九章](../../core_11_standing_integration.md#chapter-eleven-standing-effects-and-integration)（*問い 3 の効果は帰属された記録へたどる*）。
 
 </details>
@@ -451,11 +451,11 @@
 
 <a id="371-named-record-opening-authority"></a>
 
-**指名された記録開設当局。** すべての軌跡記録は、**記録開設当局**によって開かれ、訂正され、失効され、または後継される：第二章から第四章のもとで事実基盤を検証し記録を入力する権限が、行為する前に公表されている役割、事務所、フォーラム、または機関。記録が [チャーター](../../core_05.040_band_continuity.md) を保つシステム、制度、または事業に関するとき、そのチャーターは、チャーターされた範囲に関する記録についての記録開設当局と記録保管者を名指すか、それらを名指す公表された文書を指す（**CI-3.6**（《チャーターの内容、審査、形成ひな型》））。フォーラムは **第 3.6 節** の条件で記録開設当局として行為する；記録を検証したフォーラムは、その記録の異議を聴かない。異議は [第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) および **CF-6**（《上訴、二次審査、および尽尽経路》）のもとでの二次審査へ行く。チャーターもフォーラム指定も記録に届かないところでは、上の *チャーターが沈黙するときの予備* が適用され、[第十五章](../../core_17_amendment_ratification.md) のもとでの採択文書または軌跡の鎖を運用する機関の公表規則が、その後に一つを名指さなければならない。指名された当局なしに行われた記入は**暫定**と印される：それは **第 2.1 節** のもとで証拠と通知を保存するが、指名された当局がそれを確認し、訂正し、または脇へ置くまで、**第 3.1 節** のもとでの検証済み入力も第九章の効果も供給しない。
+**指名された記録開設当局。** すべての軌跡記録は、**記録開設当局**によって開かれ、訂正され、失効され、または後継される：第二章から第四章のもとで事実基盤を検証し記録を入力する権限が、行為する前に公表されている役割、事務所、フォーラム、または機関。記録が [チャーター](../../core_03.000_definitions_home.md#continuity-band) を保つシステム、制度、または事業に関するとき、そのチャーターは、チャーターされた範囲に関する記録についての記録開設当局と記録保管者を名指すか、それらを名指す公表された文書を指す（**CI-3.6**（《チャーターの内容、審査、形成ひな型》））。フォーラムは **第 3.6 節** の条件で記録開設当局として行為する；記録を検証したフォーラムは、その記録の異議を聴かない。異議は [第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) および **CF-6**（《上訴、二次審査、および尽尽経路》）のもとでの二次審査へ行く。チャーターもフォーラム指定も記録に届かないところでは、上の *チャーターが沈黙するときの予備* が適用され、[第十五章](../../core_17_amendment_ratification.md) のもとでの採択文書または軌跡の鎖を運用する機関の公表規則が、その後に一つを名指さなければならない。指名された当局なしに行われた記入は**暫定**と印される：それは **第 2.1 節** のもとで証拠と通知を保存するが、指名された当局がそれを確認し、訂正し、または脇へ置くまで、**第 3.1 節** のもとでの検証済み入力も第九章の効果も供給しない。
 
 <a id="372-record-custodian"></a>
 
-**記録保管者。** すべての軌跡記録は、記録を保ち、**第 3.4 節**のもとで版管理を制御し、**第 3.1 節**のもとで異議の経路を公表し、記録の継続に答える、名指された**記録保管者**を持つ。保管者は、上の *職務の分離* のもとで記録開設当局から別の座席である：当局が検証したものを入力し、検証しない。保管は途絶えてはならない：保管者が解散、利害衝突、または交代されるとき、保管は [証拠保全](core_05_band_oversight.md#evidence-preservation) のもとで完全な監査の跡とともに、チャーターまたは指定が名指す後継者へ移る。名指されないところでは、**第 3.6 節** のもとでの監督フォーラムへ。
+**記録保管者。** すべての軌跡記録は、記録を保ち、**第 3.4 節**のもとで版管理を制御し、**第 3.1 節**のもとで異議の経路を公表し、記録の継続に答える、名指された**記録保管者**を持つ。保管者は、上の *職務の分離* のもとで記録開設当局から別の座席である：当局が検証したものを入力し、検証しない。保管は途絶えてはならない：保管者が解散、利害衝突、または交代されるとき、保管は [証拠保全](definitions/transparency_and_audit.md#evidence-preservation) のもとで完全な監査の跡とともに、チャーターまたは指定が名指す後継者へ移る。名指されないところでは、**第 3.6 節** のもとでの監督フォーラムへ。
 
 <a id="373-no-self-custody"></a>
 
@@ -463,13 +463,13 @@
 
 <a id="37-conflicted-custodian-on-a-single-record"></a>
 
-**単一記録上の利害衝突した保管者。** 名指された保管者が、ある一つの記録については *自己保管の禁止* のもとで排除されるが範囲については排除されないとき — 通例は申立人、対象、または異議者が保管者の報告線に座るから — 排除は記録ごとであり、衝突が続く限り続き、代替保管によって答えられる：記録が座るあいだ保管者が棄権することでも、保管庫全体を移すことでもない。排除された保管者は、下の *帰属された記入* のもとで請求と衝突を記録に載せ、[証拠保全](core_05_band_oversight.md#evidence-preservation) のもとで記録とその証拠を変えずに保全し、公表された異議の経路を開き、いかなる版も入力しない。その記録の保管は、完全な監査の跡とともに、範囲についてチャーターまたはレーン地図が名指す代替保有者へ渡る（**CI-3.6**（《チャーターの内容、審査、形成ひな型》）欄 11；支配線の外の **CI-3.2**（《機能分離レーン》）公表と証拠レーン）。名指されないところでは、**第 3.6 節** のもとでの監督フォーラムへ。フォーラムは記録を保つか、保有者を指定する。代替は記録上で名指される。衝突が終わるとき — 利害のある当事者が支配線を去るか、記録がその決定の文脈について閉じる — 保管は、上の *記録保管者* のもとでの記録された移譲によって戻ってよい。衝突は形式にすぎないとの見方で版を入力し続ける保管者は、*自己保管の禁止* の失敗を犯す；それは彼らに開かれた比例性の判断ではない。あるシステムのすべての保管者を、それを走らせる事務所の報告線の内側に置くレーン地図を持つ制度は、訂正すべき **CI-3.2** 欠陥を持ち、当面その記録はフォーラムへ経路づけられる。
+**単一記録上の利害衝突した保管者。** 名指された保管者が、ある一つの記録については *自己保管の禁止* のもとで排除されるが範囲については排除されないとき — 通例は申立人、対象、または異議者が保管者の報告線に座るから — 排除は記録ごとであり、衝突が続く限り続き、代替保管によって答えられる：記録が座るあいだ保管者が棄権することでも、保管庫全体を移すことでもない。排除された保管者は、下の *帰属された記入* のもとで請求と衝突を記録に載せ、[証拠保全](definitions/transparency_and_audit.md#evidence-preservation) のもとで記録とその証拠を変えずに保全し、公表された異議の経路を開き、いかなる版も入力しない。その記録の保管は、完全な監査の跡とともに、範囲についてチャーターまたはレーン地図が名指す代替保有者へ渡る（**CI-3.6**（《チャーターの内容、審査、形成ひな型》）欄 11；支配線の外の **CI-3.2**（《機能分離レーン》）公表と証拠レーン）。名指されないところでは、**第 3.6 節** のもとでの監督フォーラムへ。フォーラムは記録を保つか、保有者を指定する。代替は記録上で名指される。衝突が終わるとき — 利害のある当事者が支配線を去るか、記録がその決定の文脈について閉じる — 保管は、上の *記録保管者* のもとでの記録された移譲によって戻ってよい。衝突は形式にすぎないとの見方で版を入力し続ける保管者は、*自己保管の禁止* の失敗を犯す；それは彼らに開かれた比例性の判断ではない。あるシステムのすべての保管者を、それを走らせる事務所の報告線の内側に置くレーン地図を持つ制度は、訂正すべき **CI-3.2** 欠陥を持ち、当面その記録はフォーラムへ経路づけられる。
 
 <a id="374-recorder-statements-are-inputs"></a>
 
 **記録者の陳述は入力である。** 記録を開き、検証し、または以前に保った感知者または事務所の後の陳述 — 主張された貢献、申し立てられた欠落、または異議を支え、または反駁する — は、**第 3.1 節** のもとでの検証資料として記録に入り、他の入力と同じ検証済み入力の門を通る。先行する記録者は記録の証人であり、その判定者ではない。その支えはそれ自体では貢献を検証せず、その反駁はそれ自体では一つを反証せず、対象または異議者との合意はそれ自体では何も決着しない。その利用可能性または不可能性は、記録を凍結も完成もしない：先行する記録者に到達できないところでは、記録はそう述べ、残る検証済み資料のうえで進む。
 
-記録者の陳述がどれほど重いかは、検証座席についての第二章から第四章の問いであり、保管の問いではない。検証者は、反対の示しがない限り [誠実](../../core_05.035_band_accountability.md#good-faith) で提出されたものとして読むが、誠実は率直さに行き、正確さには行かない；正確さは [第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) のもとでの裏付けによって確立される。同時期のログ、先行する版、監査、または独立検証と一致する陳述は、それらの資料の重みを運ぶ。単独で立つ陳述は証明であり、それ自体では負担を運ばない。申立人、対象、異議者、またはその支配線上の事務所からの陳述は、その目的では自己証明である。陳述が記録がなぜそのままであったかを説明するところでは — 先行する記録者が、項目が検証されていなかったから省かれたと言うときのように — それはそのときの記録の状態と、当時未検証であったことの証拠である；省かれた事実がその後検証されたかを決めない。検証座席は現在の資料のうえでそれに答える。
+記録者の陳述がどれほど重いかは、検証座席についての第二章から第四章の問いであり、保管の問いではない。検証者は、反対の示しがない限り [誠実](../../definitions/truth_and_publication.md#good-faith) で提出されたものとして読むが、誠実は率直さに行き、正確さには行かない；正確さは [第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) のもとでの裏付けによって確立される。同時期のログ、先行する版、監査、または独立検証と一致する陳述は、それらの資料の重みを運ぶ。単独で立つ陳述は証明であり、それ自体では負担を運ばない。申立人、対象、異議者、またはその支配線上の事務所からの陳述は、その目的では自己証明である。陳述が記録がなぜそのままであったかを説明するところでは — 先行する記録者が、項目が検証されていなかったから省かれたと言うときのように — それはそのときの記録の状態と、当時未検証であったことの証拠である；省かれた事実がその後検証されたかを決めない。検証座席は現在の資料のうえでそれに答える。
 
 <a id="375-attributed-entry"></a>
 
@@ -477,7 +477,7 @@
 
 <a id="37-challenge-received-on-the-record"></a>
 
-**記録上で受け取られた異議。** [争訟可能性](../../core_05.035_band_accountability.md#contestability) はフォーラムで始まらない。影響を受ける側が記録、版、またはそれから主張される効果を争うとき — 保管者へ、記録開設当局へ、または制度のいかなる事務所へ — 保管者は、受け取られた瞬間に上の *帰属された記入* のもとで異議を記録に載せ、**第 3.1 節** のもとでの審査地位を *異議中* に設定し、対象と申立人に通知し、異議座席へ経路づける：**CI-3.2**（《機能分離レーン》）のもとで異議と審査レーンを保つ事務所、または **第 3.6 節** および [第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（《軌跡記録への異議》）のもとでの権限あるフォーラムのうち、記録の公表された異議の経路が名指すもの。その公表された経路は、[紛争の順序付け](core_11_forum.md#dispute-sequencing) のもとでの通常の第一歩である；その経路がなお争われ、欠け、捕捉され、または必要な救済を与えられないとき、権限あるフォーラムは利用可能なままである。保管者と当局は異議を決めない。*異議中* は地位であり、停止ではない：記録は点検可能なままであり、先行する版はその場にとどまり、争われた版への第九章の効果の依拠は、異議座席またはフォーラムがそう命じるところでだけ休む。異議は訂正の請求ではなく、訂正を凍結しない：異議者の説明は、申立人の説明と同様、*記録者の陳述は入力である* および **第 3.1 節** のもとでの検証への入力であり、決して検証ではなく、いかなる当事者も、未了の異議を、記録開設当局が他に検証した版を入力する理由、または入力を拒む理由として扱ってはならない。[第十一章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) および [Article XXV-C](core_06_rights_part_d.md) のもとでの段階の時計は、受領から走る。異議座席が名指されないために経路づけられない異議は、記録に載せられ **第 3.6 節** のもとで監督フォーラムへ経路づけられる **CI-3.6** 欄 11 の欠陥である；会場がないために閉じられず、その理由で閉じることは [Article XIII-B](core_06_rights_part_c.md) および **第 2.3.2 節**（《説明責任の妨害》）のもとでの妨害である。
+**記録上で受け取られた異議。** [争訟可能性](../../definitions/accountability_and_redress.md#contestability) はフォーラムで始まらない。影響を受ける側が記録、版、またはそれから主張される効果を争うとき — 保管者へ、記録開設当局へ、または制度のいかなる事務所へ — 保管者は、受け取られた瞬間に上の *帰属された記入* のもとで異議を記録に載せ、**第 3.1 節** のもとでの審査地位を *異議中* に設定し、対象と申立人に通知し、異議座席へ経路づける：**CI-3.2**（《機能分離レーン》）のもとで異議と審査レーンを保つ事務所、または **第 3.6 節** および [第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（《軌跡記録への異議》）のもとでの権限あるフォーラムのうち、記録の公表された異議の経路が名指すもの。その公表された経路は、[紛争の順序付け](core_11_forum.md#dispute-sequencing) のもとでの通常の第一歩である；その経路がなお争われ、欠け、捕捉され、または必要な救済を与えられないとき、権限あるフォーラムは利用可能なままである。保管者と当局は異議を決めない。*異議中* は地位であり、停止ではない：記録は点検可能なままであり、先行する版はその場にとどまり、争われた版への第九章の効果の依拠は、異議座席またはフォーラムがそう命じるところでだけ休む。異議は訂正の請求ではなく、訂正を凍結しない：異議者の説明は、申立人の説明と同様、*記録者の陳述は入力である* および **第 3.1 節** のもとでの検証への入力であり、決して検証ではなく、いかなる当事者も、未了の異議を、記録開設当局が他に検証した版を入力する理由、または入力を拒む理由として扱ってはならない。[第十一章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) および [Article XXV-C](core_06_rights_part_d.md) のもとでの段階の時計は、受領から走る。異議座席が名指されないために経路づけられない異議は、記録に載せられ **第 3.6 節** のもとで監督フォーラムへ経路づけられる **CI-3.6** 欄 11 の欠陥である；会場がないために閉じられず、その理由で閉じることは [Article XIII-B](core_06_rights_part_c.md) および **第 2.3.2 節**（《説明責任の妨害》）のもとでの妨害である。
 
 <a id="376-custody-is-not-delay"></a>
 
@@ -513,7 +513,7 @@
 
 **一生等価の憲法上の便益**は、一人の感知者の生涯全体の、非瑣末で権利と整合する福祉を保全し、復元し、または解放することに比肩する検証済み便益を意味する。**一生等価の憲法上の損失**は、一生等価の憲法上の便益を破壊し、不正に消費し、または防ぐことに比肩する、検証済みの危害、浪費、破壊、閉鎖、剥奪、またはリスクの実現を意味する。**寿命等価単位**（**LEQU**）は、採択された実施が数値較正を必要とするときの、その一生等価の憲法上の便益または損失の略単位である。単位は基体に中立である。現在の採択者は、生物学的人間の文脈についての較正例として通常の人間の寿命を用いてよいが、拘束力ある基準は感知者かつ憲法上のものであり、種に縛られない。
 
-**感知性地位の橋（Article V-E とあわせて読む）。** 軌跡測定は、実体が**感知者**であるかを**決めない**。地位の紛争は [感知性地位の裁定](../../core_05.055_band_participation.md#sentience-status-adjudication-constitutional) および [Article V-E](core_06_rights_part_b.md)（《感知性地位の裁定の床》）へ経路づけられ、LEQU 得点または分類記録へではない。地位が [争われる感知者の生命](../../core_05.055_band_participation.md#contested-sentient-life-constitutional) のもとで生きて争われているあいだ、Article V-E の既定包摂は、裁定待ちの軌跡測定適格と軌跡記録提出能力を保存する — 運用者は、未解決の地位だけを軌跡不適格として扱ってはならない。肯定された [感知者](../../core_05.055_band_participation.md#sentient) 地位、または裁定後の審査可能な狭窄または復元は、これから先の軌跡記録の対象同一性を更新する；不正な排除は、[是正と修復](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) なしに、中間の軌跡測定適格を消すために遡及してはならない。
+**感知性地位の橋（Article V-E とあわせて読む）。** 軌跡測定は、実体が**感知者**であるかを**決めない**。地位の紛争は [感知性地位の裁定](../../core_05.055_band_participation.md#sentience-status-adjudication-constitutional) および [Article V-E](core_06_rights_part_b.md)（《感知性地位の裁定の床》）へ経路づけられ、LEQU 得点または分類記録へではない。地位が [争われる感知者の生命](../../core_05.055_band_participation.md#contested-sentient-life-constitutional) のもとで生きて争われているあいだ、Article V-E の既定包摂は、裁定待ちの軌跡測定適格と軌跡記録提出能力を保存する — 運用者は、未解決の地位だけを軌跡不適格として扱ってはならない。肯定された [感知者](../../core_05.055_band_participation.md#sentient) 地位、または裁定後の審査可能な狭窄または復元は、これから先の軌跡記録の対象同一性を更新する；不正な排除は、[是正と修復](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) なしに、中間の軌跡測定適格を消すために遡及してはならない。
 
 **LEQU を用いるうえでの重要な限度：**
 
@@ -547,7 +547,7 @@
 | **次元** | **問い 2 での役割** | **コーパスの錨** |
 | --- | --- | --- |
 | **憲法上の成果の大きさ（LEQU）** | 第一次の便益の錨 — 統合された検証済み憲法上の利得 | [第八章 §7](#7-unified-proportional-lequ-scale)；`s` = 7 は ≥1 LEQU の救済または変容から始まる |
-| **感知者の範囲（数、深さ、脆弱性）** | LEQU 評価と実質性を変調する | [第八章 §5.2](#52-shared-impact-scaling-rules)；[実質性の決定](core_05_band_oversight.md#materiality-determination) |
+| **感知者の範囲（数、深さ、脆弱性）** | LEQU 評価と実質性を変調する | [第八章 §5.2](#52-shared-impact-scaling-rules)；[実質性の決定](definitions/materiality_and_scrutiny.md#materiality-determination) |
 | **時間の範囲（持続、耐久）** | LEQU 評価を変調する | 持続する責務ある管理、世代横断の便益、`s` = 8–9 へ向かう耐久する制度修復 |
 | **空間／制度の範囲** | LEQU 評価を変調する | 共同体横断、制度横断、または文明規模の便益 |
 | **便益経路の積み重ね** | 検証済み便益の経路を名指す；積み重ね可能 | [**便益経路記述子カタログ**](#43-route-descriptor-measurement-roles) |
@@ -578,7 +578,7 @@
 | **次元** | **問い 2 での役割** | **コーパスの錨** |
 | --- | --- | --- |
 | **憲法上の成果の大きさ（LEQU）** | 第一次かつ統治する箱入力 — 統合された検証済み憲法上の損失 | [第八章 §7](#7-unified-proportional-lequ-scale)；第十章の指定は分かれたまま |
-| **感知者の範囲（数、深さ、脆弱性）** | LEQU 評価と実質性を変調する | [第八章 §5.2](#52-shared-impact-scaling-rules)；[実質性の決定](core_05_band_oversight.md#materiality-determination) |
+| **感知者の範囲（数、深さ、脆弱性）** | LEQU 評価と実質性を変調する | [第八章 §5.2](#52-shared-impact-scaling-rules)；[実質性の決定](definitions/materiality_and_scrutiny.md#materiality-determination) |
 | **時間の範囲（持続、不可逆）** | LEQU 評価を変調する | 持続する外傷、不可逆な損失、耐久する行為主体性の損ないは、統合損失の見積もりを増す |
 | **空間／制度の範囲** | LEQU 評価を変調する | 共同体横断、制度横断、または文明規模の到達は、統合損失の見積もりを増してよい |
 | **危害経路の積み重ね** | 検証済み危害の経路を名指す；積み重ね可能 | [**危害経路記述子カタログ**](#44-violation-route-descriptor-measurement-roles) |
@@ -863,13 +863,13 @@
 | 典範源 | 貢献軸の役割 | 違反軸の役割 |
 | --- | --- | --- |
 | [軌跡状態、貢献、違反](../../core_05.035_band_accountability.md#standing-state-contribution-and-violation-cluster) | 貢献の性質、検証済み入力、軸純粋な軌跡記録についての共同定義界面を供給する。 | 違反の性質、軌跡記録、反憲法的不正行為審査の経路づけについての共同定義界面を供給する。 |
-| [説明責任](core_05_apex_accountability_leg.md#accountability) | 主張された責務ある管理または修復が、帰属、答えること、審査、是正、訂正を影響に比例して保つかを試す。 | 帰属と答えることの失敗を識別する。責任が組織または形式構造の変化を通じて機能したままかを含む。 |
+| [説明責任](definitions/apex_accountability_leg.md#accountability) | 主張された責務ある管理または修復が、帰属、答えること、審査、是正、訂正を影響に比例して保つかを試す。 | 帰属と答えることの失敗を識別する。責任が組織または形式構造の変化を通じて機能したままかを含む。 |
 | [危害](../../core_05.035_band_accountability.md#harm) | 外部化されたまたは隠された危害は、主張された便益を上限し、または失格してよい；危害の検証済み修復は、独立に示されるとき便益を支えてよい。 | 損失と重大さの測定に入る、直接、間接、遅延、累積、システム横断、心理的に媒介された不利な効果を定義する。 |
-| [実質性の決定](core_05_band_oversight.md#materiality-determination) および [寿命等価単位（LEQU）](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) | 検証済み便益、範囲、脆弱性、持続、および適用される LEQU 較正を尺度合わせする。 | 検証済み損失、危険、範囲、脆弱性、持続、不可逆、および適用される LEQU 較正を尺度合わせする。 |
+| [実質性の決定](definitions/materiality_and_scrutiny.md#materiality-determination) および [寿命等価単位（LEQU）](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 検証済み便益、範囲、脆弱性、持続、および適用される LEQU 較正を尺度合わせする。 | 検証済み損失、危険、範囲、脆弱性、持続、不可逆、および適用される LEQU 較正を尺度合わせする。 |
 | [貢献の性質](../../core_05.035_band_accountability.md#contribution-nature) | 貢献軸の割当に求められる、積極のみの分類と示しうる検証済み貢献記録の基盤を供給する。 | 不利な認定を分類せず、違反の重大さを減らさない。 |
 | [違反の性質](../../core_05.035_band_accountability.md#violation-nature-chapter-six) | 否定的貢献にならず、無関係な検証済み便益を消さない。 | 違反軸の割当に求められる、不利な分類と検証済み違反認定の基盤を供給する。 |
-| [憲法上の制約](core_05_band_integrative.md#constitutional-constraint)、[権限スタックと内部階層](core_05_band_integrative.md#authority-stack)、および [監査可能性](core_05_band_oversight.md#auditability) | 主張された便益が憲法上の打ち負け、回避、狭窄された権利の床、または紙だけの遵守に依ることを防ぐ。 | 実質的重大さに関連する、実質的制約、最高性効果、回避防止、または執行可能性の打ち負けを識別する。 |
-| [監査可能性](core_05_band_oversight.md#auditability) および [争訟可能性](../../core_05.035_band_accountability.md#contestability) | 示しうる、審査可能な便益と機能する異議の経路を求める。 | 監査可能で争訟可能な認定を求め、申立てまたは不透明なラベルが重大さを供給することを防ぐ。 |
+| [憲法上の制約](definitions/corpus_and_authority.md#constitutional-constraint)、[権限スタックと内部階層](definitions/corpus_and_authority.md#authority-stack)、および [監査可能性](definitions/transparency_and_audit.md#auditability) | 主張された便益が憲法上の打ち負け、回避、狭窄された権利の床、または紙だけの遵守に依ることを防ぐ。 | 実質的重大さに関連する、実質的制約、最高性効果、回避防止、または執行可能性の打ち負けを識別する。 |
+| [監査可能性](definitions/transparency_and_audit.md#auditability) および [争訟可能性](../../definitions/accountability_and_redress.md#contestability) | 示しうる、審査可能な便益と機能する異議の経路を求める。 | 監査可能で争訟可能な認定を求め、申立てまたは不透明なラベルが重大さを供給することを防ぐ。 |
 
 <a id="62-principle-inputs"></a>
 

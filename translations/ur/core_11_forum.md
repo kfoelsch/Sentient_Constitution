@@ -76,7 +76,7 @@
    - **باب ہشتم** شراکت اور خلاف ورزی ریکارڈ §7 متحد متناسب LEQU پیمانے پر ناپے گئے، کردار واصف، اور کیفیت اثر — تصدیق شدہ دریافتیں کیفیت ریکارڈ **کھول، اپ ڈیٹ، یا درست** کر سکتی ہیں — یا **چیلنج پر برا ریکارڈ الگ رکھ سکتی ہیں** — [باب ہشتم §3](core_08_standing_assessment.md#3-standing-record-operational-requirements) کے تحت جب وہ تصدیق شدہ-ان پٹ دروازہ پورا کریں؛ دائر کیا گیا کیس بذاتِ خود کیفیت نہیں، اور فورم کی کہانی باب ہشتم کی کیفیت پیمائش کی جگہ نہیں لے سکتی ([باب ہشتم §3.6](core_08_standing_assessment.md#36-forum-boundary))۔
    - **باب نہم** کیفیت اثرات اور انضمام جہاں یہ باب تدارک اور ترتیب کی فورم نگرانی تفویض کرے۔
    - **باب دہم** آئین مخالف-بدسلوکی نامزدگی جہاں وہ نامزدگی باب ہشتم خانہ 7–9 ریکارڈ کے لیے زیرِ بحث ہو۔
-   - **ابواب یکم تا ششم** اور نامزد [کارپس](core_05_band_integrative.md#corpus) نفاذ تہوں کی اطلاق بطور ہنجار جو وہ تنازعات لاگو کریں۔
+   - **ابواب یکم تا ششم** اور نامزد [کارپس](definitions/corpus_and_authority.md#corpus) نفاذ تہوں کی اطلاق بطور ہنجار جو وہ تنازعات لاگو کریں۔
 
 2. **نظام ہم آہنگی سرٹیفیکیشن** ([باب ہفتم](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-system-alignment-certification))
    - فورم زیرِ نگرانی تسلیم، مشروط تسلیم، توثیق، دوبارہ توثیق، واپسی، اور متعلقہ سرٹیفیکیشن-ریکارڈ نتائج [باب ہفتم حصہ ب](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process) کے تحت۔
@@ -91,7 +91,7 @@
 **فورم خاندان** وہ بنیادی ادارے ہیں جن کے ذریعے یہ دستاویز ان پٹریوں کی **نگرانی** کرتی ہے۔ وہ نافذ قواعد کی معمول کی عملی انتظامیہ سے الگ ہیں۔
 
 <a id="dispute-sequencing"></a>
-**تنازعے کی ترتیب۔** پہلے سے مجاز نظام، ادارہ، یا محدود فیصلہ دائرے کے اندر، عام تنازعہ پہلے شائع شدہ [متاثر فریقوں کی نظامی شرکت](../../core_05.055_band_participation.md#stakeholder-status-and-weight-cluster) چیلنج اور واجب العمل کارروائی راستہ استعمال کرتا ہے۔ اگر وہ راستہ اب بھی متنازع نتیجہ دے، غائب ہو، قبضے میں ہو، یا مطلوبہ راحت جائز طور پر نہ دے سکے، یہ باب معاملہ **قطعہ 2** کے تحت بنیادی داؤ سے رخ دیتا ہے۔ **سالمیت**، **تکنیکی فورم دائرے**، **ماحول**، اور **آئینی** اس بنیادی داؤ پر طے شدہ لیڈ خاندان ہیں — ترتیب چھوڑنے والے استثنیٰ نہیں۔ ناتمام داخلی عمل، تکمیل لیبل، یا یہ دعویٰ کہ داخلی جائزہ ناتمام ہے ان لیڈ کو نہیں روک سکتا، ان کی اساس نہیں ہٹا سکتا، یا **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) گھڑیاں نہیں کھا سکتا۔ براہ راست رسائی دستیاب رہتی ہے جب تاخیر حقوق، ثبوت، آزادی، یا عملی بحالی کو مادی طور پر خطرے میں ڈالے۔
+**تنازعے کی ترتیب۔** پہلے سے مجاز نظام، ادارہ، یا محدود فیصلہ دائرے کے اندر، عام تنازعہ پہلے شائع شدہ [متاثر فریقوں کی نظامی شرکت](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) چیلنج اور واجب العمل کارروائی راستہ استعمال کرتا ہے۔ اگر وہ راستہ اب بھی متنازع نتیجہ دے، غائب ہو، قبضے میں ہو، یا مطلوبہ راحت جائز طور پر نہ دے سکے، یہ باب معاملہ **قطعہ 2** کے تحت بنیادی داؤ سے رخ دیتا ہے۔ **سالمیت**، **تکنیکی فورم دائرے**، **ماحول**، اور **آئینی** اس بنیادی داؤ پر طے شدہ لیڈ خاندان ہیں — ترتیب چھوڑنے والے استثنیٰ نہیں۔ ناتمام داخلی عمل، تکمیل لیبل، یا یہ دعویٰ کہ داخلی جائزہ ناتمام ہے ان لیڈ کو نہیں روک سکتا، ان کی اساس نہیں ہٹا سکتا، یا **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) گھڑیاں نہیں کھا سکتا۔ براہ راست رسائی دستیاب رہتی ہے جب تاخیر حقوق، ثبوت، آزادی، یا عملی بحالی کو مادی طور پر خطرے میں ڈالے۔
 
 ```mermaid
 flowchart TD
@@ -359,7 +359,7 @@ flowchart TD
 
 - بالائی: [§1](#1-purpose-and-role) (*مقصد، بنیادی اطلاق کردار، جوابدہی تقاضے، شائع شدہ حد رخ بندی، تفصیل کی عدمِ منتقلی، آزادی اور جائزہ توقعات*)؛ [§2](#2-default-venue-and-primary-stakes) (*طے شدہ مقام جدول، بنیادی داؤ جانچ، انٹیک ٹرائیج، مخلوط داؤ، اور فوری چیلنج کے قابل حد رسائی*)؛ [§3](#3-transfer-consolidation-and-coordination) (*منتقلی، یکجا کاری، اور خود فیصلہ مخالف*)۔
 - زیریں: [§5](#5-escalation-and-certification) (*خاندان-تا-خاندان بلندی؛ سرٹیفیکیشن جب عملی اور آئینی داؤ ملیں؛ ہم آہنگی فیصلے اور عمومی عقیدہ*)؛ [§6](#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*مادیت درجات اور تاخیر مخالف ضبط*)؛ [§7](#7-forum-support-before-during-and-after-review) (*جائزے سے پہلے، دوران، اور بعد فورم سہارا*)۔
-- ساتھ پڑھیں: [تمہید §3.1](core_00_preamble.md#31-using-measurements-in-governance) (*پیمائش معیارات حراست اور حکمرانی پل*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-3** (*فورم تشکیل — خاندان فہرست، عنوان لچک، اور عدمِ گلاؤ*)؛ **CF-7** ہم آہنگی فیصلے)؛ [corpus_institutions.md](../../corpus_institutions.md) (*ادارہ فرائض اور زیرِ نگرانی-دائرہ زبان ادارہ جاتی خاندان میں عکس*)؛ [باب پنجم — کارپس](core_05_band_integrative.md#corpus) (*شمول کردہ ادارہ قواعد کے لیے نفاذ-فائل نامزدگی اور حراست اصطلاحات*)۔
+- ساتھ پڑھیں: [تمہید §3.1](core_00_preamble.md#31-using-measurements-in-governance) (*پیمائش معیارات حراست اور حکمرانی پل*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-3** (*فورم تشکیل — خاندان فہرست، عنوان لچک، اور عدمِ گلاؤ*)؛ **CF-7** ہم آہنگی فیصلے)؛ [corpus_institutions.md](../../corpus_institutions.md) (*ادارہ فرائض اور زیرِ نگرانی-دائرہ زبان ادارہ جاتی خاندان میں عکس*)؛ [باب پنجم — کارپس](definitions/corpus_and_authority.md#corpus) (*شمول کردہ ادارہ قواعد کے لیے نفاذ-فائل نامزدگی اور حراست اصطلاحات*)۔
 - §4 کے اندر: [§4.1](#41-sentient-forums)؛ [§4.2](#42-technical-forum-domains)؛ [§4.3](#43-institutional-forums)؛ [§4.4](#44-environment-forums)؛ [§4.5](#45-integrity-forums)؛ [§4.6](#46-constitutional-forums)؛ [§4.7](#47-provisional-implementation-operational-law)۔
 
 </details>
@@ -454,7 +454,7 @@ flowchart TD
 **مثالی معاملات۔** اس خاندان میں چیلنج شامل ہیں:
 - ادارہ جاتی مینڈیٹ، اجازت شدہ عمل، یا سونپا ہوا فعل؛
 - اختیار شدہ آلات کے تحت زیرِ نگرانی-دائرہ حدیں اور درجہ بندی؛
-- [منشور](../../core_05.040_band_continuity.md) دائرہ، منشور ترمیم اختیار، منشور–رویہ عدمِ میل، یا منشور دائرے سے باہر چلن؛
+- [منشور](../../core_03.000_definitions_home.md#continuity-band) دائرہ، منشور ترمیم اختیار، منشور–رویہ عدمِ میل، یا منشور دائرے سے باہر چلن؛
 - **`corpus_institutions.md`** اور ہم معنی تہوں کے تحت ادارہ جاتی-فرض اطاعت اور کارکردگی؛
 - مشترکہ دائرہ پار یا ادارہ پار معیارات کا مقامی نفاذ؛
 - نظام-ہم آہنگی کارروائیوں میں ادارہ جاتی-مینڈیٹ اور حقوق کی تہہ جزو سوال جہاں ادارہ ضروری فریق ہو یا ادارہ جاتی مینڈیٹ بنیادی ہو۔
@@ -484,7 +484,7 @@ flowchart TD
 - ملتی جلتی **ماحولیاتی** **اساس**۔
 - اس میں **نمونہ** یا **نظامی** ماحولیاتی ناکامی شامل ہے جہاں **باب ہشتم** پیمائش، **باب ششم** حقوق کی تہہ نفاذ، یا **باب پنجم** (*ماحولیاتی سالمیت*، *ماحولیاتی پیش شرائط*) اس تعین پر منحصر ہو۔
 
-**نمائندہ دائرہ۔** وہ کیس جس کا بنیادی داؤ [قدرتی نظاموں کی کیفیت](../../core_05.055_band_participation.md#natural-systems-standing) یا ماحولیاتی سالمیت ہو شائع شدہ نمائندے — متاثر برادری، دیسی-استمرار حامل، یا نامزد محافظ — زندگی سہارا نظام کے اپنے مفاد میں کھول سکتا ہے۔ یہ نظام کو شعوری وجود نہیں بناتا۔ نمائندوں کی تقرری، دستبرداری، اور اشاعت [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*رخ بندی آپریشن، منتقلی، سرٹیفیکیشن، اور نمائندہ سلوک*)) میں رہتی ہے اور اس تہہ کو **نافذ کرے، تنگ نہ کرے**۔
+**نمائندہ دائرہ۔** وہ کیس جس کا بنیادی داؤ [قدرتی نظاموں کی کیفیت](../../definitions/sentience_and_personhood.md#natural-systems-standing) یا ماحولیاتی سالمیت ہو شائع شدہ نمائندے — متاثر برادری، دیسی-استمرار حامل، یا نامزد محافظ — زندگی سہارا نظام کے اپنے مفاد میں کھول سکتا ہے۔ یہ نظام کو شعوری وجود نہیں بناتا۔ نمائندوں کی تقرری، دستبرداری، اور اشاعت [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*رخ بندی آپریشن، منتقلی، سرٹیفیکیشن، اور نمائندہ سلوک*)) میں رہتی ہے اور اس تہہ کو **نافذ کرے، تنگ نہ کرے**۔
 
 **مثالی معاملات۔** اس خاندان میں چیلنج شامل ہیں:
 - ماحولیاتی سالمیت یا ماحولیاتی-پیش شرط بنیادیں اور خلاف ورزیاں؛
@@ -687,7 +687,7 @@ flowchart TD
 
 - کوئی مجاز خاندان عبوری راحت جاری کر سکتا ہے جو ضروری ہو:
   - قریب ناقابلِ واپسی نقصان روکنے کے لیے؛
-  - [ثبوت حفاظت](core_05_band_oversight.md#evidence-preservation) کے تحت ثبوت بچانے کے لیے؛
+  - [ثبوت حفاظت](definitions/transparency_and_audit.md#evidence-preservation) کے تحت ثبوت بچانے کے لیے؛
   - **ماحولیاتی بحالی کی صلاحیت** برقرار رکھنے کے لیے؛
   - رخ بندی، سرٹیفیکیشن، یا تکنیکی جائزہ **مکمل** ہوتے ہوئے مادی بلندی روکنے کے لیے؛ یا
   - **اساس** زیرِ التوا **موجودہ حال** بچانے کے لیے۔
@@ -790,7 +790,7 @@ flowchart TD
 - بالائی: [دفعہ XXV-C](core_06_rights_part_d.md) (*بروقت، کارآمد، اور منصفانہ تہہ*)؛ [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)؛ [دفعہ XIII-B](core_06_rights_part_c.md) (*چیلنج اور تدارک رسائی*)؛ [دفعہ XXIV-D](core_06_rights_part_d.md) (*استمرار ضبط*)؛ [§5](#5-escalation-and-certification) (*بلندی اور سرٹیفیکیشن گھڑیاں تعامل کرتی ہیں*)۔
 - زیریں: [§7](#7-forum-support-before-during-and-after-review) (*معائنہ، فورینزک، اور پیروی سہارا*)؛ [§5](#interim-protection) (*عبوری حفاظت*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*ہدف کھڑکیاں اور وقتی تہیں*))؛ [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*قابلِ رسائی راستے*))؛ [ابواب ہشتم–یازدهم اطلاق منظرنامے](../../core_10.005_application_vignettes.md)؛ [دفعہ XXIV-D](core_06_rights_part_d.md) (*طے شدہ بحالی-چیلنج کھڑکیوں جیسی بیرونی حدیں*)۔
 - چوکڑی ٹانگ(یں): **بروقت کارروائی** (کراس کٹنگ نفاذ)؛ **شرکت** اور **نگرانی** (قابلِ رسائی انٹیک اور شائع شدہ سنگ میل)۔ بنیادی مقصد: **شگفتگی** اور **استمرار**۔
-- ساتھ پڑھیں: بروقت کارروائی پیمائش خاندان (*بروقت حل اور تاخیر مخالف اور حل-راستہ ضبط*)؛ [مادیت تعین](core_05_band_oversight.md#materiality-determination)؛ [بروقت حل](../../core_05.035_band_accountability.md#timely-resolution-constitutional)؛ [حل راستوں کا قبضہ](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)؛ [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency)۔
+- ساتھ پڑھیں: بروقت کارروائی پیمائش خاندان (*بروقت حل اور تاخیر مخالف اور حل-راستہ ضبط*)؛ [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency)۔
 - ذمہ دارانہ انتظام کا دروازہ (غیرِ عملی): پابند اگلے قدم کا بیان: [عملی ذمہ دارانہ انتظام کا بیان (دفعہ XXV-C)](core_06_rights_part_d.md)۔ معاون اشارے اسے تنگ نہیں کر سکتے۔
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · اطاعت</span></strong></summary>
 
-- [بروقت حل](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [مادیت تعین](core_05_band_oversight.md#materiality-determination) · [O](core_05_band_oversight.md#materiality-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [حل راستوں کا قبضہ](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -811,7 +811,7 @@ flowchart TD
 
 یہ قطعہ **ابواب ہشتم تا یازدهم** کیفیت زنجیر کی فورم نگرانی کے لیے **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) نافذ کرتا ہے۔ اختیار شدہ آلات اس قطعے یا **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) کو **نافذ کریں، تنگ نہ کریں**۔
 
-- **مادیت درجات:** اختیار کنندگان کو ہر مادی تنازعہ پانچ درجات (A/B/C/L/P) میں سے ایک میں [مادیت تعین](core_05_band_oversight.md#materiality-determination) کے تحت درجہ بند کرنا چاہیے، **CS-3** کے نظام درجہ بندی حروف تہجی کا عکس، اور نیچے طے شدہ کھڑکیاں لاگو کرنی چاہییں جب تک **حقوق کی تہہ** فوری ضرورت تنگ تر کھڑکی نہ مانگے یا **دفعہ XXIV-D** (*استمرار ضبط*) کے تحت دستاویز شدہ توسیع مجاز نہ ہو:
+- **مادیت درجات:** اختیار کنندگان کو ہر مادی تنازعہ پانچ درجات (A/B/C/L/P) میں سے ایک میں [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination) کے تحت درجہ بند کرنا چاہیے، **CS-3** کے نظام درجہ بندی حروف تہجی کا عکس، اور نیچے طے شدہ کھڑکیاں لاگو کرنی چاہییں جب تک **حقوق کی تہہ** فوری ضرورت تنگ تر کھڑکی نہ مانگے یا **دفعہ XXIV-D** (*استمرار ضبط*) کے تحت دستاویز شدہ توسیع مجاز نہ ہو:
   - **درجہ A — قریب یا انحصار-کمزور جاری نقصان، یا حتمی اعلیٰ-اثر جائزہ**
     - نقصان کا دائرہ:
       - شدید یا جاری چوٹ جہاں تاخیر خود نقصان بڑھائے؛
@@ -823,7 +823,7 @@ flowchart TD
       - انحصار-غیر متوازن سیاق میں شرکت-رکاوٹ چوٹ؛
       - حتمی باب ہشتم **خلاف ورزی محور s = 7، 8، یا 9** اثر-خانہ جائزہ؛ یا
       - جہاں لاگو ہو مماثل **باب دہم** نامزدگی۔
-    - توقع: جائز **عبوری حفاظت** پوری اساس کا انتظار کیے بغیر دستیاب ہونی چاہیے؛ انٹیک، اعتراف، اور ثبوت حفاظت **دنوں** میں شروع ہونے چاہییں، ہفتوں میں نہیں، جب تک [قہر خداوندی](../../core_05.035_band_accountability.md#force-majeure-constitutional) یا دستاویز شدہ حفاظت پابندی نہ روکے۔
+    - توقع: جائز **عبوری حفاظت** پوری اساس کا انتظار کیے بغیر دستیاب ہونی چاہیے؛ انٹیک، اعتراف، اور ثبوت حفاظت **دنوں** میں شروع ہونے چاہییں، ہفتوں میں نہیں، جب تک [قہر خداوندی](../../definitions/accountability_and_redress.md#force-majeure-constitutional) یا دستاویز شدہ حفاظت پابندی نہ روکے۔
   - **درجہ B — مادی حقوق اثر، غیر-قریب**
     - نقصان کا دائرہ: مادی حقوق، کیفیت، یا ادارہ جاتی چوٹ جو اب معنی رکھے، مگر ابھی درجہ A فوری ضرورت کا شدید جاری نقصان نہ ہو۔
     - مثالیں:
@@ -855,7 +855,7 @@ flowchart TD
       - کلاس P–محدود اختلاف جو نجی حد سے باہر نہ نکلے۔
     - توقع: سادہ ترین طریقہ کار راستہ؛ رسمی فورم عمل کم از کم یا معاف ہو سکتا ہے جہاں بیرونی حقوق داؤ پر نہ ہوں؛ کھیل مخالف اور تاخیر مخالف قواعد صرف وہاں لاگو ہوتے ہیں جہاں بیرونی آئینی مفادات شامل ہوں۔
 <a id="urgency-classification-and-time-scale"></a>
-- **فوری ضرورت درجہ بندی اور وقتی پیمانہ:** A/B/C/L/P لیبل تنازعے کی فوری ضرورت اور مادیت دریافت ہے۔ [§5](#5-escalation-and-certification) فورم-خاندان بلندی، جوڑے گئے فریق، سرحد پار ہم آہنگی، یا باب دہم ڈاکٹ بذاتِ خود معاملہ مختلف فوری ضرورت درجے میں **نہیں** لے جاتا۔ وہ حقائق بعد کے مرحلے کی کھڑکیاں (**سوال 1** تا مربوط حل) لمبے شائع شدہ وقتی پیمانے پر بڑھا سکتے ہیں، بشرطیکہ انٹیک، ثبوت حفاظت، اور کوئی مطلوب **عبوری حفاظت** درجہ بند درجے کی تہہ پر رہے۔ اس دریافت کے بدل کے طور پر سستے درجے کی گھڑیاں استعمال کرنا عدمِ اطاعت ہے۔ فوری ضرورت لیبل خود بدلنے سے پہلے نیا [مادیت تعین](core_05_band_oversight.md#materiality-determination) مطلوب ہے — عام طور پر **درجہ A** کی طرف **اوپر** جب نقصان قریب ہو یا جب حتمی باب ہشتم **خلاف ورزی محور s = 7، 8، یا 9** جائزہ یا مماثل **باب دہم** نامزدگی داؤ ہو۔
+- **فوری ضرورت درجہ بندی اور وقتی پیمانہ:** A/B/C/L/P لیبل تنازعے کی فوری ضرورت اور مادیت دریافت ہے۔ [§5](#5-escalation-and-certification) فورم-خاندان بلندی، جوڑے گئے فریق، سرحد پار ہم آہنگی، یا باب دہم ڈاکٹ بذاتِ خود معاملہ مختلف فوری ضرورت درجے میں **نہیں** لے جاتا۔ وہ حقائق بعد کے مرحلے کی کھڑکیاں (**سوال 1** تا مربوط حل) لمبے شائع شدہ وقتی پیمانے پر بڑھا سکتے ہیں، بشرطیکہ انٹیک، ثبوت حفاظت، اور کوئی مطلوب **عبوری حفاظت** درجہ بند درجے کی تہہ پر رہے۔ اس دریافت کے بدل کے طور پر سستے درجے کی گھڑیاں استعمال کرنا عدمِ اطاعت ہے۔ فوری ضرورت لیبل خود بدلنے سے پہلے نیا [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination) مطلوب ہے — عام طور پر **درجہ A** کی طرف **اوپر** جب نقصان قریب ہو یا جب حتمی باب ہشتم **خلاف ورزی محور s = 7، 8، یا 9** جائزہ یا مماثل **باب دہم** نامزدگی داؤ ہو۔
 - **زنجیر-مرحلہ سنگ میل:** **ابواب ہشتم تا یازدهم** سے رخ دیے تنازعات کے لیے، اختیار کنندگان کو ہر مرحلے کے لیے شعوری-قابلِ رسائی طے شدہ کھڑکیاں شائع کرنی چاہییں، درجے پر پیمانہ۔ عددی تہہ جداول [CF-11.3.1](../../corpus_forum/cf_13.445_performance_backlog_publication_accessibility.md) میں رہتی ہیں اور اس قطعے کی بیرونی حدوں کے اندر فٹ ہونی چاہییں:
   1. فورم رسائی اور انٹیک؛
   2. ثبوت حفاظت؛
@@ -877,7 +877,7 @@ flowchart TD
   - تاخیر نظام دعوے دار تھکانے کے لیے ڈیزائن؛
   - خود بنائی تاخیر، طریقہ کار تہہ کاری، فورم خریداری، یا ریکارڈ ٹکڑے جو بغیر سنگ میل جواز حل لمبا کریں؛
   - الزامات کو وقت خریدنے کے لیے تصدیق شدہ کیفیت ان پٹ سمجھنا ([باب ہشتم §3.1](core_08_standing_assessment.md#verified-inputs-for-standing))؛
-  - تاخیر، مبہمیت، یا حل کنندہ جانب داری سے [حل راستوں کا قبضہ](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)؛
+  - تاخیر، مبہمیت، یا حل کنندہ جانب داری سے [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
   - باب یکم [§12.2 آئینی کارآمدگی](core_01_c_stewardship_capacity_principles.md) کے خلاف کارآمدگی دعوے جو:
     - حقائق جانچ چھوڑیں؛
     - غلط فریق سزا دیں؛

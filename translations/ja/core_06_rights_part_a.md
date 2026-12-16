@@ -10,7 +10,7 @@
 >
 > **第六章、A部**を含む。条の番号づけと相互参照は統合文書と一致する。
 >
-> **前（本言語）：** [core_05_band_performance.md](core_05_band_performance.md)
+> **前（本言語）：** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 >
 > **次（本言語）：** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 > **読みの弧：** §1 目的と役割 → Articles I–V（環境、物質の責務ある管理、生存、平等な教育通路、資源流の透明性）
@@ -49,7 +49,7 @@
 - 上流：第二章から第四章；第五章の定義。
 - 下流：本章の **A部からD部**；[システム整合認証](../../core_05.040_band_continuity.md#system-alignment-certification)；[第九章](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)。
 - 下流：[README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)；[§1.2 層の範囲](#12-層の範囲)。
-- あわせて読む：[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation) および [前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)；[Article XIII-B](core_06_rights_part_c.md#第xiii-b条救済を受ける権利)（《異議、審査、救済への権利》）。
+- あわせて読む：[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation) および [前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)；[Article XIII-B](core_06_rights_part_c.md#第xiii-b条救済を受ける権利)（《異議、審査、救済への権利》）。
 - あわせて読む：[Article XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)（《監査、透明性、独立検証》）。
 - あわせて読む：[Article XIX-B](../../core_06.015_rights_part_d.md#article-xix-b-contestability-and-proportional-restriction-limits)（《争訟可能性と比例的制限の限度》）；[Article XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)（《適時の解決と遅延防止の床》）。
 
@@ -110,13 +110,13 @@
 
 #### 1.2 層の範囲
 
-*平たい言葉で言えば：第六章は、権利の床の水準で感知者が何を受ける資格があるかを述べる。軌跡、フォーラム、統治、改正、日常の実施は、それぞれの所管の章に住む — 本章はそこを指してよいが、再述してはならない。所管の経路づけ：[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)；非移転：[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation)。*
+*平たい言葉で言えば：第六章は、権利の床の水準で感知者が何を受ける資格があるかを述べる。軌跡、フォーラム、統治、改正、日常の実施は、それぞれの所管の章に住む — 本章はそこを指してよいが、再述してはならない。所管の経路づけ：[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)；非移転：[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation)。*
 
-本節は **A部からD部**（Articles **I** から **XXVI**、すべての副条を含む）に適用される。[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation)のもとで、本章は他の憲法上の所管層が所管する義務を吸収し、再述し、または移してはならない。ポインタの相互参照 — あわせて読む指示、既定の制約スタックの呼び出し、解釈拠点の錨、「実施は〜に属する」または「狭めてはならない」といった統合文を含む — は許され、期待される。過程、統治、実施の力学を権利層の本文へ **実質的に再述すること** は **不遵守** である。
+本節は **A部からD部**（Articles **I** から **XXVI**、すべての副条を含む）に適用される。[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation)のもとで、本章は他の憲法上の所管層が所管する義務を吸収し、再述し、または移してはならない。ポインタの相互参照 — あわせて読む指示、既定の制約スタックの呼び出し、解釈拠点の錨、「実施は〜に属する」または「狭めてはならない」といった統合文を含む — は許され、期待される。過程、統治、実施の力学を権利層の本文へ **実質的に再述すること** は **不遵守** である。
 
 他の所管層から義務を **第六章** へ持ち込む層横断の不整合 — 直接の本文として、操作性の効果に上げられた読者向け案内の散文として、または相互参照からの推論として — は、本節のもとで **不遵守** である。逆に、第六章の権利の床を **狭め、再定義し、または移す** と称する所管層の章または実施本文は、**第十三章** の非回帰および本節のもとで不遵守である。
 
-過程味、統治味、実施味の言語に触れる **第六章** への将来の追加は、[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利) の典範の所管本拠（および適用されるところでは対応する第五章の定義項目）への明示の非移転ポインタを含まなければならず、[権限スタックと内部階層](core_05_band_integrative.md#owner-non-relocation) とあわせて読む。
+過程味、統治味、実施味の言語に触れる **第六章** への将来の追加は、[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利) の典範の所管本拠（および適用されるところでは対応する第五章の定義項目）への明示の非移転ポインタを含まなければならず、[権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation) とあわせて読む。
 
 <a id="part-a-planetary-preconditions-material-stewardship-survival-equal-educational-access-and-shared-resources"></a>
 ### A部：惑星の前提条件、物質の責務ある管理、生存、平等な教育通路、共有資源
@@ -164,7 +164,7 @@
 - [環境的前提条件](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-c)
 - [生態的誠実性](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [持続可能性](../../core_05.040_band_continuity.md#sustainability) · [O](../../core_05.040_band_continuity.md#sustainability) · [M](../../core_05.040_band_continuity.md#sustainability-a) · [A](../../core_05.040_band_continuity.md#sustainability-a) · [C](../../core_05.040_band_continuity.md#sustainability-c)
-- [自然システムの軌跡](../../core_05.055_band_participation.md#natural-systems-standing) · [O](../../core_05.055_band_participation.md#natural-systems-standing) · [M](../../core_05.055_band_participation.md#natural-systems-standing-a) · [A](../../core_05.055_band_participation.md#natural-systems-standing-a) · [C](../../core_05.055_band_participation.md#natural-systems-standing-c)
+- [自然システムの軌跡](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [O](../../definitions/sentience_and_personhood.md#natural-systems-standing) · [M](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](../../definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](../../definitions/sentience_and_personhood.md#natural-systems-standing-c)
 - [動物の生命](../../core_05.055_band_participation.md#animal-life) · [O](../../core_05.055_band_participation.md#animal-life) · [M](../../core_05.055_band_participation.md#animal-life-constitutional-a) · [A](../../core_05.055_band_participation.md#animal-life-constitutional-a) · [C](../../core_05.055_band_participation.md#animal-life-constitutional-c)
 - [高められたコミュニケーション生命](../../core_05.055_band_participation.md#elevated-communicative-life) · [O](../../core_05.055_band_participation.md#elevated-communicative-life) · [M](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-a) · [A](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-a) · [C](../../core_05.055_band_participation.md#elevated-communicative-life-constitutional-c)
 - [争われた感知者の生命](../../core_05.055_band_participation.md#contested-sentient-life) · [O](../../core_05.055_band_participation.md#contested-sentient-life) · [M](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-a) · [A](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-a) · [C](../../core_05.055_band_participation.md#contested-sentient-life-constitutional-c)
@@ -192,7 +192,7 @@
   - その問いを[感知性地位の裁定](../../core_05.055_band_participation.md#sentience-status-adjudication)手続へ経路づける（所管条は**Article VI-B**（《感知性地位の裁定の床》））。
   - **Article VI-B**（《感知性地位の裁定の床》）のもとで、実質的に未解決の感知性の地位は、保護を差し控え、狭め、または取り消そうとする側が適用される負担を満たさない限り、第六章の権利の床のもとでの包摂を既定とする。
 - **How these protections fit together:** The following may all apply at once:
-  - [自然システムの軌跡](../../core_05.055_band_participation.md#natural-systems-standing);
+  - [自然システムの軌跡](../../definitions/sentience_and_personhood.md#natural-systems-standing);
   - [動物の生命](../../core_05.055_band_participation.md#animal-life);
   - [高められたコミュニケーション生命](../../core_05.055_band_participation.md#elevated-communicative-life);
   - [争われた感知者の生命](../../core_05.055_band_participation.md#contested-sentient-life); and
@@ -213,9 +213,9 @@
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [生態的足跡](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [実質的影響](core_05_band_oversight.md#実質的影響) · [O](core_05_band_oversight.md#実質的影響) · [M](core_05_band_oversight.md#material-impact-a) · [A](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
-- [透明性](core_05_band_oversight.md#透明性) · [O](core_05_band_oversight.md#透明性) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [認識的誠実性](core_05_band_oversight.md#認識的誠実性) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [実質的影響](definitions/materiality_and_scrutiny.md#実質的影響) · [O](definitions/materiality_and_scrutiny.md#実質的影響) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
+- [透明性](definitions/transparency_and_audit.md#透明性) · [O](definitions/transparency_and_audit.md#透明性) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [認識的誠実性](definitions/truth_and_publication.md#認識的誠実性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -243,7 +243,7 @@
 
 - [世代間責任](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
 - [環境的前提条件](../../core_05.040_band_continuity.md#environmental-preconditions) · [O](../../core_05.040_band_continuity.md#environmental-preconditions) · [M](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#environmental-preconditions-constitutional-c)
-- [実質性の判定](core_05_band_oversight.md#実質性の判定) · [O](core_05_band_oversight.md#実質性の判定) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [実質性の判定](definitions/materiality_and_scrutiny.md#実質性の判定) · [O](definitions/materiality_and_scrutiny.md#実質性の判定) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -265,7 +265,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流： 原則： 第一章 [§4 安全](../../core_01.000_values_principles.md#4-safety-harm-constraint), [§13.1 中核の取引原則](../../core_01.005_interaction_interpretation.md#131-core-tradeoff-principles), and [§12 システム評価の要件](../../core_01.000_values_principles.md#12-systemic-evaluation-requirement).
-- あわせて読む： [安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint), [真理（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約), [環境的前提条件](../../core_05.040_band_continuity.md#environmental-preconditions), [生態的回復能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity), [世代間責任](../../core_05.040_band_continuity.md#intergenerational-responsibility), and [実存的リスク](../../core_05.040_band_continuity.md#existential-risk).
+- あわせて読む： [安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint), [真理（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約), [環境的前提条件](../../core_05.040_band_continuity.md#environmental-preconditions), [生態的回復能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity), [世代間責任](../../core_05.040_band_continuity.md#intergenerational-responsibility), and [実存的リスク](../../core_05.040_band_continuity.md#existential-risk).
 - 下流：**Article XXVIII-D**（《緊急措置と継続の負担》） — 実存的リスクまたは緊急の枠づけが呼び出されるところでの反口実および期限付き審査の規律。
 
 </details>
@@ -275,7 +275,7 @@
 
 - [実存的リスク](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
 - [生態的回復能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
-- [予見可能性の勤勉](core_05_band_oversight.md#予見可能性の勤勉) · [O](core_05_band_oversight.md#予見可能性の勤勉) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
+- [予見可能性の勤勉](definitions/truth_and_publication.md#予見可能性の勤勉) · [O](definitions/truth_and_publication.md#予見可能性の勤勉) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -352,7 +352,7 @@ Procedural detail for **Article II**（《物質の責務ある管理と耐久�
 
 - [生態的足跡](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 - [世代間責任](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [実質性の判定](core_05_band_oversight.md#実質性の判定) · [O](core_05_band_oversight.md#実質性の判定) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [実質性の判定](definitions/materiality_and_scrutiny.md#実質性の判定) · [O](definitions/materiality_and_scrutiny.md#実質性の判定) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -384,8 +384,8 @@ Procedural detail for **Article II**（《物質の責務ある管理と耐久�
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -418,10 +418,10 @@ Procedural detail for **Article II**（《物質の責務ある管理と耐久�
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [誘因整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
-- [予見可能性の勤勉](core_05_band_oversight.md#予見可能性の勤勉) · [O](core_05_band_oversight.md#予見可能性の勤勉) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [誘因整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
+- [予見可能性の勤勉](definitions/truth_and_publication.md#予見可能性の勤勉) · [O](definitions/truth_and_publication.md#予見可能性の勤勉) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -449,11 +449,11 @@ Procedural detail for **Article II**（《物質の責務ある管理と耐久�
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [同意](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [真理（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [同意](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [真理（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [意味ある行為主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [強制と操作](../../core_05.055_band_participation.md#coercion-and-manipulation) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
+- [意味ある行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [強制と操作](../../definitions/agency_consent_expression.md#coercion-and-manipulation) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 - [信頼の劣化と誤解を招く依拠](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance) · [O](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance) · [M](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [A](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-a) · [C](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance-c)
 
 </details>
@@ -483,9 +483,9 @@ Procedural detail for **Article II**（《物質の責務ある管理と耐久�
 
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [世代間責任](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [O](../../core_05.040_band_continuity.md#intergenerational-responsibility) · [M](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#intergenerational-responsibility-constitutional-c)
-- [実質性の判定](core_05_band_oversight.md#実質性の判定) · [O](core_05_band_oversight.md#実質性の判定) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [過失](../../core_05.035_band_accountability.md#negligence) · [O](../../core_05.035_band_accountability.md#negligence) · [M](../../core_05.035_band_accountability.md#negligence-a) · [A](../../core_05.035_band_accountability.md#negligence-a) · [C](../../core_05.035_band_accountability.md#negligence-c)
+- [実質性の判定](definitions/materiality_and_scrutiny.md#実質性の判定) · [O](definitions/materiality_and_scrutiny.md#実質性の判定) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [過失](../../definitions/accountability_and_redress.md#negligence) · [O](../../definitions/accountability_and_redress.md#negligence) · [M](../../definitions/accountability_and_redress.md#negligence-a) · [A](../../definitions/accountability_and_redress.md#negligence-a) · [C](../../definitions/accountability_and_redress.md#negligence-c)
 
 </details>
 
@@ -581,8 +581,8 @@ This Article states **constitutional floors** for survival and equal access unde
 
 - [福祉](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [意味ある行為主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [情報圏](../../core_05.055_band_participation.md#info-sphere) · [O](../../core_05.055_band_participation.md#info-sphere) · [M](../../core_05.055_band_participation.md#info-sphere-a) · [A](../../core_05.055_band_participation.md#info-sphere-a) · [C](../../core_05.055_band_participation.md#info-sphere-c)
+- [意味ある行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [情報圏](../../definitions/privacy_and_information.md#info-sphere) · [O](../../definitions/privacy_and_information.md#info-sphere) · [M](../../definitions/privacy_and_information.md#info-sphere-a) · [A](../../definitions/privacy_and_information.md#info-sphere-a) · [C](../../definitions/privacy_and_information.md#info-sphere-c)
 
 </details>
 
@@ -599,15 +599,15 @@ This Article states **constitutional floors** for survival and equal access unde
   - Those environments must be protected against destructive threats arising from other 感知者, systems, or preventable infrastructure failure.
 - **Protection against arbitrary eviction and essential-environment non-commodification:** Stable shelter and operating environments carry a floor against arbitrary eviction, displacement, or termination of the essential-environment relationship.
   - Eviction, displacement, or termination of an essential shelter or operating-environment relationship — including physical dwelling, substrate hosting, compute tenancy, and comparable substrate-agnostic arrangements for synthetic and hybrid 感知者 — must:
-    - apply only for a specific reason that applies to that 感知者 — not a blanket or group rule — with fair process under [手続的公正](../../core_05.055_band_participation.md#procedural-fairness);
+    - apply only for a specific reason that applies to that 感知者 — not a blanket or group rule — with fair process under [手続的公正](../../definitions/community_and_fairness.md#procedural-fairness);
     - reach the 感知者 with meaningful notice and contest opportunity;
-    - satisfy [必要性](../../core_05.035_band_accountability.md#necessity) and [比例性](../../core_05.035_band_accountability.md#proportionality).
+    - satisfy [必要性](../../definitions/harm_and_proportionality.md#necessity) and [比例性](../../definitions/harm_and_proportionality.md#proportionality).
   - Commodification pressure — pricing, speculative reallocation, or comparable market-structured pressure — は不遵守である where it defeats essential-environment access at a scale that 実質的に implicates the survival floor.
-  - Essential-environment access carries a non-commodification floor governed by [必須環境の非商品化](../../core_05.040_band_continuity.md#essential-environment-non-commodification). Ordinary market-structuring instruments may not narrow that floor.
+  - Essential-environment access carries a non-commodification floor governed by [必須環境の非商品化](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification). Ordinary market-structuring instruments may not narrow that floor.
 - **Connectivity:** Access to the info-sphere and to core information and communication systems is a foundational requirement for participation in modern 感知者 society.
   - Sentients must have access sufficient to maintain agency, awareness, and meaningful participation.
-  - Any limit on that access must satisfy [必要性](../../core_05.035_band_accountability.md#necessity), [比例性](../../core_05.035_band_accountability.md#proportionality), and [安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) where security, safety, or lawful operational limits 実質的に require narrower access.
-Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) transitional-stewardship discipline for essential-environment continuity across transition — operative detail in [[**CI-14.1**](../../corpus_institutions/ci_06.275_adoption_transition_governance_institutional_evolution.md) through **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives); **第五章** [占有の継続](../../core_05.040_band_continuity.md#occupancy-continuity), [必須環境の非商品化](../../core_05.040_band_continuity.md#essential-environment-non-commodification),とjoint-invocation cluster at [**§3.7** *身体維持へのアクセス、安全な条件、占有の継続、環境的前提条件、文化の継続、休息、および反立ち退きの床*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where applicable.
+  - Any limit on that access must satisfy [必要性](../../definitions/harm_and_proportionality.md#necessity), [比例性](../../definitions/harm_and_proportionality.md#proportionality), and [安全（制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) where security, safety, or lawful operational limits 実質的に require narrower access.
+Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) transitional-stewardship discipline for essential-environment continuity across transition — operative detail in [[**CI-14.1**](../../corpus_institutions/ci_06.275_adoption_transition_governance_institutional_evolution.md) through **CI-14.3**](../../corpus_institutions/ci_14_transitional_governance_institutional_evolution.md#ci-141-interface-article-xxviii-d-non-compliant-property-seizure-voluntary-incentives); **第五章** [占有の継続](../../core_05.040_band_continuity.md#occupancy-continuity), [必須環境の非商品化](../../definitions/living_conditions_and_belonging.md#essential-environment-non-commodification),とjoint-invocation cluster at [**§3.7** *身体維持へのアクセス、安全な条件、占有の継続、環境的前提条件、文化の継続、休息、および反立ち退きの床*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where applicable.
 
 <a id="article-iii-b-bodily-maintenance-and-healthcare-access"></a>
 #### Article III-B： 身体維持と医療へのアクセス
@@ -625,10 +625,10 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [身体維持へのアクセス](../../core_05.040_band_continuity.md#bodily-maintenance-access) · [O](../../core_05.040_band_continuity.md#bodily-maintenance-access) · [M](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [A](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-a) · [C](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional-c)
-- [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) · [O](../../core_05.055_band_participation.md#substantive-fairness) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [保護された特性](../../core_05.055_band_participation.md#protected-characteristics) · [O](../../core_05.055_band_participation.md#protected-characteristics) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) · [O](../../definitions/community_and_fairness.md#substantive-fairness) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [保護された特性](../../definitions/community_and_fairness.md#protected-characteristics) · [O](../../definitions/community_and_fairness.md#protected-characteristics) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -665,7 +665,7 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 
 - 上流： 原則： 第一章 [§3 基礎目標：福祉](../../core_01.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [第一章 §5 自由](../../core_01.000_values_principles.md#7-freedom-bounded-agency), [§5.1 制限の規律](../../core_01.000_values_principles.md#71-limitation-discipline), [§11.1.3 責務ある管理と運用者への適用](../../core_01.010_stewardship_capacity_principles.md#1913-stewardship-and-operator-application).
 - 下流： **Article III-A**（《生存》） survival floor (read-on-top-of, not substitute-for), **Article IV-A**（《平等な教育通路》） educational access, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article X-C** (*Stakeholder Role and 参加 Rights*) free association, **Article XIII-A** (*Reliability and Trustworthiness Baseline*) reliability (as it bears on safe conditions), **Article XIX** (*Standing and 参加 Status*) standing and participation, **第一章 §13** non-concentration (explicit: §6 alone does not satisfy this floor).
-- あわせて読む： 第五章 *公正補償*, *集団的組織化*, *安全な条件*, *反立ち退きの床*, *余暇と休息*, *先住民の継続*, and *言語、文化、遺産*; [§3.7 *身体維持へのアクセス、安全な条件、占有の継続、環境的前提条件、文化の継続、休息、および反立ち退きの床*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where survival, bodily-maintenance access, occupancy continuity, rest, safe labor conditions, anti-displacement, environmental preconditions, or place-linked continuity are 実質的に implicated together); [第五章 *集会、集団的組織化、および制度形成*](../../core_05.055_band_participation.md#assembly-collective-organization-and-institutional-formation) (where assembly and collective-organization pathways are jointly implicated). Implementation routing: `corpus_institutions.md` CI-9 / CI-10 / CI-11 fiscal material; `corpus_systems.md` CS-5 safety profile for *安全な条件*.
+- あわせて読む： 第五章 *公正補償*, *集団的組織化*, *安全な条件*, *反立ち退きの床*, *余暇と休息*, *先住民の継続*, and *言語、文化、遺産*; [§3.7 *身体維持へのアクセス、安全な条件、占有の継続、環境的前提条件、文化の継続、休息、および反立ち退きの床*](../../core_05.040_band_continuity.md#survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where survival, bodily-maintenance access, occupancy continuity, rest, safe labor conditions, anti-displacement, environmental preconditions, or place-linked continuity are 実質的に implicated together); [第五章 *集会、集団的組織化、および制度形成*](../../definitions/collective_choice_and_association.md#assembly-collective-organization-and-institutional-formation) (where assembly and collective-organization pathways are jointly implicated). Implementation routing: `corpus_institutions.md` CI-9 / CI-10 / CI-11 fiscal material; `corpus_systems.md` CS-5 safety profile for *安全な条件*.
 
 </details>
 
@@ -673,8 +673,8 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [公正補償](../../core_05.040_band_continuity.md#fair-compensation) · [O](../../core_05.040_band_continuity.md#fair-compensation) · [M](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [A](../../core_05.040_band_continuity.md#fair-compensation-constitutional-a) · [C](../../core_05.040_band_continuity.md#fair-compensation-constitutional-c)
-- [集団的組織化](../../core_05.055_band_participation.md#collective-organization) · [O](../../core_05.055_band_participation.md#collective-organization) · [M](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [A](../../core_05.055_band_participation.md#collective-organization-constitutional-a) · [C](../../core_05.055_band_participation.md#collective-organization-constitutional-c)
-- [事業の創出](../../core_05.055_band_participation.md#business-creation) · [O](../../core_05.055_band_participation.md#business-creation) · [M](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [A](../../core_05.055_band_participation.md#business-creation-constitutional-a) · [C](../../core_05.055_band_participation.md#business-creation-constitutional-c)
+- [集団的組織化](../../definitions/collective_choice_and_association.md#collective-organization) · [O](../../definitions/collective_choice_and_association.md#collective-organization) · [M](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#collective-organization-constitutional-c)
+- [事業の創出](../../definitions/collective_choice_and_association.md#business-creation) · [O](../../definitions/collective_choice_and_association.md#business-creation) · [M](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#business-creation-constitutional-c)
 - [安全な条件](../../core_05.040_band_continuity.md#safe-conditions) · [O](../../core_05.040_band_continuity.md#safe-conditions) · [M](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [A](../../core_05.040_band_continuity.md#safe-conditions-constitutional-a) · [C](../../core_05.040_band_continuity.md#safe-conditions-constitutional-c)
 - [反立ち退きの床](../../core_05.040_band_continuity.md#anti-displacement-floor) · [O](../../core_05.040_band_continuity.md#anti-displacement-floor) · [M](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [A](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-a) · [C](../../core_05.040_band_continuity.md#anti-displacement-floor-constitutional-c)
 - [余暇と休息](../../core_05.040_band_continuity.md#leisure-and-rest) · [O](../../core_05.040_band_continuity.md#leisure-and-rest) · [M](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [A](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-a) · [C](../../core_05.040_band_continuity.md#leisure-and-rest-constitutional-c)
@@ -689,15 +689,15 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 
 - **Labor and economic floor:** This Article protects four basics for anyone who contributes productive work — whether through wages, contracts, platforms, cooperatives, or comparable arrangements, on any substrate under **感知性の非排除**:
   - [公正補償](../../core_05.040_band_continuity.md#fair-compensation);
-  - [集団的組織化](../../core_05.055_band_participation.md#collective-organization);
+  - [集団的組織化](../../definitions/collective_choice_and_association.md#collective-organization);
   - [安全な条件](../../core_05.040_band_continuity.md#safe-conditions); and
   - [余暇と休息](../../core_05.040_band_continuity.md#leisure-and-rest) (each defined in 第五章).
 
   この床は**Article III-A**（《生存》） survival floor; it does not replace it. Meeting survival requirements alone is not enough to satisfy this Article. Meeting **第一章 §13** non-concentration rules alone is not enough either.
 - **Fair compensation:** Compensation for productive activity must:
   - reach substantive adequacy under [公正補償](../../core_05.040_band_continuity.md#fair-compensation);
-  - track [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) across comparable activity;
-  - not be used to manipulate workers into choices they would not freely make under **Article X-A** (*Agency and Freedom from Manipulation*), or to trap them through pay or benefits when they lack real alternatives under [意味ある行為主体性](../../core_05.055_band_participation.md#meaningful-agency).
+  - track [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) across comparable activity;
+  - not be used to manipulate workers into choices they would not freely make under **Article X-A** (*Agency and Freedom from Manipulation*), or to trap them through pay or benefits when they lack real alternatives under [意味ある行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency).
 
   Compensation schemes whose effects track **保護された特性** or their material proxies under **Protected Characteristic Proxying and Disparate Impact** are 不遵守.
 - **Collective organization:** Sentients have the right to form, join, participate in, and act through collective-organization pathways for the purpose of contesting and shaping the terms of productive activity.
@@ -716,7 +716,7 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
   - apply substrate-agnostically;
   - reach substantive effect, not just formal compliance;
   - integrate with **Article XIII-A** (*Reliability and Trustworthiness Baseline*) reliability and with `corpus_systems.md` CS-5 safety profiles where applicable;
-  - apply [敵対的、拡大、搾取された条件](core_05_band_oversight.md#敵対的拡大搾取された条件) to foreseeable risk.
+  - apply [敵対的、拡大、搾取された条件](definitions/materiality_and_scrutiny.md#敵対的拡大搾取された条件) to foreseeable risk.
 
   Withholding **安全な条件** from 感知者, or applying a weaker standard to them, because of substrate or implementation classification rather than 実質的に comparable risk は不遵守である under **感知性の非排除**.
 - **限界と実施経路：** Article III の限界に加え、安全な条件への制限は**実質的公正**も満たさなければならない。安全な条件の基準設定は、`corpus_systems.md` CS-5（*ユーザー向け機能面*）および `corpus_institutions.md` の CI-9 から CI-11 の文書に、第十八章の編入規律に従って委ねられる。これらの実施文書で本条の床を狭めてはならない。
@@ -724,7 +724,7 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 <a id="article-iii-e-rest-and-recuperation"></a>
 #### Article III-E： 休息と回復
 
-- **余暇と休息:** Sentients hold a 権利の床 entitlement to rest, recuperation, and non-productive time sufficient to preserve [意味ある行為主体性](../../core_05.055_band_participation.md#meaningful-agency), wellbeing, and participation capacity.
+- **余暇と休息:** Sentients hold a 権利の床 entitlement to rest, recuperation, and non-productive time sufficient to preserve [意味ある行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency), wellbeing, and participation capacity.
   - Compensation and productivity-requirement schemes must not be structured to defeat this floor.
   - Treating rest and recuperation as optional based on substrate or implementation classification は不遵守である under **感知性の非排除**.
 - **Non-concentration, pro-competition, and consolidation-ceiling interaction:** **第一章 §13** non-concentration discipline, **§13.2** pro-competition / anti-domination discipline, and **§13.3** consolidation-ceiling discipline apply to productive-activity power structures, but they are distinct from this floor.
@@ -772,12 +772,12 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [保護された特性](../../core_05.055_band_participation.md#protected-characteristics) · [O](../../core_05.055_band_participation.md#protected-characteristics) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [アクセス可能性](../../core_05.055_band_participation.md#accessibility) · [O](../../core_05.055_band_participation.md#accessibility) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
-- [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) · [O](../../core_05.055_band_participation.md#substantive-fairness) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
+- [保護された特性](../../definitions/community_and_fairness.md#protected-characteristics) · [O](../../definitions/community_and_fairness.md#protected-characteristics) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [アクセス可能性](../../definitions/community_and_fairness.md#accessibility) · [O](../../definitions/community_and_fairness.md#accessibility) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
+- [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) · [O](../../definitions/community_and_fairness.md#substantive-fairness) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
 - [教育的行為主体性](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.055_band_participation.md#educational-agency) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -789,7 +789,7 @@ Cross-reference: **Article XXVIII-D** (*Non-Compliant Property and Systems; Volu
   - grounds prohibited by **第五章** (*保護された特性*), including disability and variation in sensory, cognitive, or functional capability;
   - arbitrary groupings.
 
-  Systems must provide [アクセス可能性](../../core_05.055_band_participation.md#accessibility) — including disability-related accommodations — sufficient for substantive participation and for constitution-relevant educational capability.
+  Systems must provide [アクセス可能性](../../definitions/community_and_fairness.md#accessibility) — including disability-related accommodations — sufficient for substantive participation and for constitution-relevant educational capability.
   - Any material limitation or differential treatment must satisfy **Necessity** and **Proportionality** and remain consistent with **Articles VI-A**, **VI-C**, and **第五章** (*Substantive Fairness*) where applicable.
 - **Public-benefit orientation:** Education should prepare 感知者 to apply knowledge in ways that:
   - advance collective wellbeing and ecological integrity;
@@ -880,7 +880,7 @@ Those requirements protect shared infrastructureとsystems that depend on it fro
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [透明性](core_05_band_oversight.md#透明性) · [O](core_05_band_oversight.md#透明性) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [透明性](definitions/transparency_and_audit.md#透明性) · [O](definitions/transparency_and_audit.md#透明性) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [システム境界の誠実性](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
 
 </details>
@@ -917,8 +917,8 @@ Those requirements protect shared infrastructureとsystems that depend on it fro
 
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [比例的なシステム横断貢献](../../core_05.040_band_continuity.md#proportionate-cross-system-support) · [O](../../core_05.040_band_continuity.md#proportionate-cross-system-support) · [M](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [A](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-a) · [C](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional-c)
-- [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) · [O](../../core_05.055_band_participation.md#substantive-fairness) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [実質性の判定](core_05_band_oversight.md#実質性の判定) · [O](core_05_band_oversight.md#実質性の判定) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) · [O](../../definitions/community_and_fairness.md#substantive-fairness) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [実質性の判定](definitions/materiality_and_scrutiny.md#実質性の判定) · [O](definitions/materiality_and_scrutiny.md#実質性の判定) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [生態的足跡](../../core_05.040_band_continuity.md#ecological-footprint) · [O](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [A](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
 
 </details>
@@ -939,7 +939,7 @@ Those requirements protect shared infrastructureとsystems that depend on it fro
   - long-term sustainability.
 
   Systems must not persistently extract from shared infrastructure or foundational dependencies without [比例的なシステム横断貢献](../../core_05.040_band_continuity.md#proportionate-cross-system-support).
-- **対応する支援:** **対応する支援** means support that reaches substantive adequacy under [比例的なシステム横断貢献](../../core_05.040_band_continuity.md#proportionate-cross-system-support), evaluated under [実質的公正](../../core_05.055_band_participation.md#substantive-fairness) and [比例性](../../core_05.035_band_accountability.md#proportionality) and scaled to the factors listed under **Cross-system fairness**. At minimum, evaluate whether documented resource flows include, where material:
+- **対応する支援:** **対応する支援** means support that reaches substantive adequacy under [比例的なシステム横断貢献](../../core_05.040_band_continuity.md#proportionate-cross-system-support), evaluated under [実質的公正](../../definitions/community_and_fairness.md#substantive-fairness) and [比例性](../../definitions/harm_and_proportionality.md#proportionality) and scaled to the factors listed under **Cross-system fairness**. At minimum, evaluate whether documented resource flows include, where material:
   - continuity of operations for the shared or foundational dependency;
   - remedy and resilience capacity where extraction 実質的に increases collective harm risk;
   - ecosystem reinvestment for shared infrastructure and interoperability the extracting system relies on; and
@@ -963,7 +963,7 @@ Those requirements protect shared infrastructureとsystems that depend on it fro
 - **十分性の評価と禁止される代替：** 十分性は**Article V-A**に基づき現在地図化されている流入・流出で評価し、配分公式や数値目標を前提条件としてはならない。プレス発表、一度限りの助成、不透明または地図外の移転、生存の床を満たすこと、集中制限を守ることは、比例的なシステム横断貢献の代わりにならない。不足は認証上の欠陥であり、第九章所定の帰結を伴う。持続する不均衡は、認証待ちの案件がなくても **Article XVI-A** および **Article XIII-A** に基づく監査・異議申立ての対象であり、この義務は認証の合間および認証基準未満にも適用される。
 ---
 
-**前のファイル（本言語）：** [core_05_band_performance.md](core_05_band_performance.md)
+**前のファイル（本言語）：** [core_05_band_performance.md](definitions/apex_constitutional_performance.md)
 
 **次のファイル（本言語）：** [core_06_rights_part_b.md](core_06_rights_part_b.md)
 

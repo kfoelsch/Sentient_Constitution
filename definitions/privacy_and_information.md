@@ -1,0 +1,429 @@
+<a id="definitions-privacy-and-information"></a>
+# DEFINITIONS: PRIVACY AND INFORMATION
+<details>
+<summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **privacy and information**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+
+</details>
+
+<br>
+
+### Contents
+
+| ID | Definition |
+|---|---|
+| Def.C2 | Privacy (Informational) — Peer-Level Cluster Head |
+| Def.I-I5 | Derived Information |
+| Def.O-I8 | Press and Journalistic Activity |
+| Def.P-I5 | Info-Sphere |
+
+---
+
+
+<a id="defc3"></a>
+<a id="defc3-privacy-informational--peer-level-cluster-head"></a>
+<a id="privacy-informational-cluster"></a>
+
+### Def.C2 Privacy (Informational) — Peer-Level Cluster Head
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream: Participation measurement family (*Privacy and data stewardship as constitutional measurement*); Principles: [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3), and Chapter Four privacy-distribution articles where informational handling affects agency, dignity, security, or truth.
+- Downstream:
+  - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*self-ownership of body*);
+  - [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*self-ownership of mind*);
+  - [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*likeness, experiential data, and publication rights*);
+  - [Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*agency and freedom from manipulation*);
+  - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*security, intelligence, and covert-power limits*).
+- Read with:
+  - [Consent](agency_consent_expression.md#defp-s12-consent),
+  - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
+  - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
+  - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality),
+  - [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary),
+  - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), and **
+  - [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where Type H, Type I, Type N, Type S, Type Y, or comparable handling is implicated.
+
+- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Cross-leg note: integrative with **Participation** and **Oversight**.
+- Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+</details>
+
+<br>
+
+**Dependent cluster context** (joint invocation under admission scope):
+
+- **Admission scope:** privacy matters that materially implicate more than one article-level locus in the members list, or where informational handling, internal-state protection, or surveillance-boundary analysis is materially interdependent. Outside that cluster's scope, individual definitions may operate alone.
+- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**, and the peer-level joint-invocation home for distributed privacy coverage across Chapter Four articles under [§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
+- **Operational alignment:** data handling must align with **[Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*), which is the systems-layer rulebook for this cluster (see the [privacy paragraph](../subcore_04.070_data_types.md#privacy-owner-link) in its purpose and scope).
+  - The restricted and non-accessible types name their privacy homes in the [Subcore 4-A privacy link](../subcore_04.070_data_types.md#privacy-link): **Type I** for personal, relational, behavioral, likeness, and metadata information, with **Type H** for non-personal system history; **Type K** for identity and verification information, which is also **Type I** where it concerns a sentient; **Type N** for internal states; **Type S** for protected-party data during justified investigations; and **Type Y** for a creator's private and shared works, whose protections carry into **Type W**, **Type U**, and **Type T**.
+  - Proportional safeguards apply to all [Subcore 4-A](../subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data types, and personal content inside open or audit-accessible material keeps its protective type.
+- **Anti-bypass:** privacy analysis must not be separated across articles or definitions, or from internal-state-boundary or surveillance-boundary assessment, where that satisfies one standard while evading another materially implicated discipline (see [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)). No member's standard is loosened by importing a laxer standard from another member (same section, *No relaxation by read-across*).
+
+See **Anti-Segmentation Principle**.
+
+**Cluster members.** This cluster comprises the **Def.C2** enumeration:
+- [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) — lifecycle protection of personal, relational, experiential, likeness, metadata, internal-state-adjacent, and comparable information;
+- [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary) — protection of cognitive, emotional, motivational, memory, preference, identity, and volitional internal states from unauthorized extraction, compelled disclosure, inference, or bypass;
+- [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection) — the ban on using identity-linked data to infer or reconstruct protected internal states;
+- [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary) — the line between permissible observation or logging and surveillance that impairs agency, privacy, or Rights-Floor access;
+- [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
+- [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*);
+- [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*);
+- [Article X-A](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
+- [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+
+*Measurements (family routing):* Measured under the Participation measurement family (*Privacy and data stewardship*). Find the concrete measures on the member definitions below.
+
+---
+
+
+<a id="identity-data-protection"></a>
+
+#### Def.C2.1 Identity Data Protection
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** use of personal identity, attribution, activity, or relational information (**Type I**), or non-personal system history (**Type H**) linked to an identity, to expose or reconstruct internal and cognitive data (**Type N**). This includes inference from identity-linked signals.
+    - **Rule:** no system may use identity-linked data to infer internal states without **explicit consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+    - **Not a defense:** a claim of domain separation does not satisfy the rule while identity-linked signals still feed internal-state inference, scoring, or reconstruction.
+  - **Out of scope:** ordinary identity or credential use that does not link to, infer, or reconstruct Type N internal states.
+<a id="identity-data-protection-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+
+    **Primary assessment:** Check whether identity-linked records, credentials, or attribution chains are used to infer, score, or reconstruct protected internal states, and whether any such linkage rests on explicit consent or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+  - **Secondary measure:** [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures that can defeat the restricted-linkage ban even when nominal domain separation exists.
+
+    **Secondary assessment:** When evaluating the primary trace, apply **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** domain-separation mechanics and ask whether Type H/I → Type N linkage is blocked in practice.
+<a id="identity-data-protection-c"></a>
+- **What must hold**
+  - **Primary failure:** using identity or attribution data to expose, infer, or reconstruct Type N internal states without explicit consent or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
+  - **Secondary failure:** claiming domain separation while identity-linked signals still feed internal-state inference, scoring, or reconstruction.
+
+---
+
+
+<a id="privacy-informational"></a>
+
+#### Def.C2.2 Privacy (Informational)
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** constitutional protection for personal, relational, experiential, behavioral, likeness, metadata, internal-state-adjacent, and comparable information.
+    - **Rule:** collection, inference, exposure, retention, transfer, or use that materially impairs dignity, agency, safety, consent, or Rights-Floor access requires adequate authority and safeguards.
+    - **Not a defense:** availability, observability, platform possession, or prior disclosure does not grant blanket permission. Indirect inference and aggregation do not remove privacy duties.
+  - **Data types:** Each category above is typed under [Subcore 4-A §12](../subcore_04.070_data_types.md#12-data-classifications) (*Data Classifications*). Where more than one type fits, the most protective governs ([Subcore 4-A §3](../subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*)):
+    - personal — **Type I** where it concerns an identified or reasonably identifiable sentient;
+    - relational and metadata — **Type I** where personal; non-personal system history may be **Type H**;
+    - experiential and behavioral — **Type I** where personal; also **Type N** where it can reconstruct or infer internal states;
+    - likeness — **Type I**;
+    - identity, credential, and verification material — **Type K**, and also **Type I** where it concerns an identified or reasonably identifiable sentient;
+    - internal-state-adjacent — **Type N**;
+    - comparable — typed by functional effect under [Subcore 4-A §3](../subcore_04.070_data_types.md#3-determination-of-classification) (*Determination of Classification*).
+
+    Personal content inside **Type E**, **Type G**, **Type O**, or **Type S** material keeps these types. The surrounding type does not open it up.
+  - **Out of scope:** technical telemetry or public facts that never enter personal, relational, experiential, likeness, metadata, or comparable informational domains in a way that impairs dignity, agency, safety, consent, or Rights-Floor access — including ordinary operational aggregates not traced to specific sentients, such as:
+    - anonymous traffic totals; and
+    - anonymous sales totals.
+  - **Not out of scope:** a fact tied to an identified sentient, such as an address, a phone number, or a purchase, stays in scope when it is publicly listed or came from a public record, a directory, or an earlier publication. Public availability does not take it out of the personal, relational, or metadata domains.
+<a id="privacy-informational-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+
+    **Primary assessment:** Evaluate the complete information lifecycle, including:
+    - collection;
+    - inference;
+    - aggregation;
+    - retention;
+    - access;
+    - publication;
+    - secondary use;
+    - model training;
+    - reconstruction; and
+    - cross-context combination.
+  - **Secondary measure:** [Consent](agency_consent_expression.md#defp-s12-consent), [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures that can defeat privacy even when nominal consent or segmentation exists.
+
+    **Secondary assessment:** When evaluating the primary trace, apply, scaled with sensitivity, dependency, material impact, and risk:
+    - [Consent](agency_consent_expression.md#defp-s12-consent);
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+    - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+    - data-minimization;
+    - contestability; and
+    - protected-status safeguards.
+  - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where availability, possession, or prior disclosure metrics substitute for lifecycle privacy discipline.
+
+    **Tertiary assessment:** Where operators rely on availability, possession, or prior-disclosure claims, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — distinguish durable privacy from segmentation or read-across evasion.
+<a id="privacy-informational-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - treating availability, observability, platform possession, or prior disclosure as blanket permission; and
+    - using indirect inference or aggregation to evade privacy duties, or handling [Derived Information](privacy_and_information.md#defi-i5-derived-information) at a lower level than what it reveals.
+  - **Secondary failure:** handling sensitive information in ways that defeat consent, agency, dignity, safety, or contestability.
+  - **Tertiary failure:** closing under one privacy locus alone where joint invocation requires cross-locus discipline under this cluster.
+
+---
+
+
+<a id="protected-internal-state-boundary"></a>
+<a id="protected-internal-state-boundary-constitutional"></a>
+
+#### Def.C2.3 Protected Internal-State Boundary
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** a sentient's cognitive, emotional, motivational, memory, preference, identity, volitional, and comparable internal states.
+    - **Rule:** extraction, compelled disclosure, inference, reconstruction, publication, coercive use, and operational bypass require the specific authority and safeguards set by the Constitution and incorporated handling rules.
+    - **Not a defense:** security framing or proxy inference does not authorize access to protected internal states without the required safeguards and contestability.
+  - **Out of scope:**
+    - ordinary external behavior observation that does not extract, compel, infer, or reconstruct protected internal states; and
+    - voluntary self-expression without compelled extraction.
+<a id="protected-internal-state-boundary-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+
+    **Primary assessment:** Count anything that effectively reads or rebuilds protected inner states — even when it never records them directly — including:
+    - inferring thoughts, feelings, or motives from behavior;
+    - biometric or substrate sensor and telemetry data;
+    - reconstructing inner states with models or AI;
+    - scoring intimate signals (emotion, stress, arousal, and comparable scores);
+    - forcing sentients to report their own inner states; and
+    - security or productivity tools that expose those states.
+  - **Secondary measure:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection), [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), [Consent](agency_consent_expression.md#defp-s12-consent), and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) — co-measures that can defeat boundary protection even when direct recording is avoided.
+
+    **Secondary assessment:** When evaluating the primary trace, evaluate whether:
+    - the practice reconstructs or pressures protected states even if it avoids direct recording; and
+    - Type N is implicated — if so, apply **[Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**.
+<a id="protected-internal-state-boundary-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:** obtaining or exploiting protected internal states without the required narrow predicate, safeguards, and contestability, by means including:
+    - proxy inference;
+    - Type N handling;
+    - consent bundling;
+    - security framing;
+    - employment or standing gates; or
+    - publication workflows.
+  - **Secondary failure:** meeting one article's standard by splitting the issue across articles, while dodging the internal-state protections this cluster still requires.
+
+---
+
+
+<a id="surveillance-boundary"></a>
+
+#### Def.C2.4 Surveillance Boundary
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient agency, association, privacy, internal state, or Rights-Floor access.
+    - **Rule:** blanket, covert, indefinite, or dependency-backed monitoring that materially impairs privacy, internal-state protection, consent, expression, association, or meaningful agency must satisfy necessity, proportionality, minimization, and contestability requirements.
+    - **Not a defense:** security or productivity framing does not authorize reconstruction of protected internal states contrary to [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary).
+  - **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.070_data_types.md#126-type-i-personal-data) (Subcore 4-A) where they concern an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](../subcore_04.070_data_types.md#125-type-h-non-personal-system-and-operational-history); monitoring that infers or reconstructs internal states is [**Type N**](../subcore_04.070_data_types.md#128-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](../subcore_04.070_data_types.md#129-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **I** or **N** type, and non-personal system history keeps its **H** type, when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
+  - **Out of scope:**
+    - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
+    - ordinary operational aggregates not traced to specific sentients, such as:
+      - anonymous traffic totals; and
+      - anonymous sales totals.
+<a id="surveillance-boundary-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?*
+
+    **Primary assessment:** Consider:
+    - scope;
+    - duration;
+    - granularity;
+    - purpose;
+    - notice;
+    - consent;
+    - aggregation;
+    - inference;
+    - retention;
+    - access;
+    - alternatives; and
+    - dependency.
+  - **Secondary measure:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) — co-measures that can defeat boundary discipline even when monitoring is formally authorized.
+
+    **Secondary assessment:** When evaluating the primary trace, assess whether a monitoring practice crosses the boundary because:
+    - less intrusive means were feasible;
+    - it reconstructs protected states; or
+    - it materially alters conduct through coercive visibility without adequate justification.
+<a id="surveillance-boundary-c"></a>
+- **What must hold**
+  - **Primary failure:** monitoring that materially impairs privacy, internal-state protection, consent, expression, association, or meaningful agency without satisfying necessity, proportionality, minimization, and contestability requirements, where the monitoring is:
+    - blanket;
+    - covert;
+    - indefinite; or
+    - dependency-backed.
+  - **Secondary failure:** monitoring framed as security or productivity that reconstructs protected internal states contrary to [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary).
+
+---
+
+
+<a id="derived-information"></a>
+
+### Def.I-I5 Derived Information
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - Principles:
+    - [Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2)
+    - [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
+- Read with:
+  - the protections derived information may reach:
+    - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational);
+    - [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary);
+    - [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection);
+    - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
+  - how its data type is set: [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types);
+  - related tests:
+    - [Protected Characteristic Proxying and Disparate Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact);
+    - [No-Bypass](interpretation_and_compliance.md#defi-i10-no-bypass).
+
+</details>
+
+<br>
+
+*In plain terms: derived information is anything produced by combining, linking, inferring from, modeling, or de-identifying other information. It is treated by what it reveals, not by how harmless its inputs looked. Pieces that add up to something sensitive are sensitive, and a "de-identified" or "aggregate" label does not change that while the output can still be traced back to a sentient or used to reconstruct something protected.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** information produced by aggregating, combining, linking, inferring from, modeling, transforming, or de-identifying other information, including scores, profiles, model outputs, and aggregate or de-identified releases.
+    - **Rule:**
+      - **when it is covered:** derived information is protected by what it can do, not by how harmless its inputs looked. It is covered when any of these holds:
+        - **effect:** it reveals, reconstructs, approximates, or re-identifies something protected (the main test);
+        - **use:** it is used to do any of those things; or
+        - **capability:** the holder, or a recipient with means reasonably at hand, could readily use it to do any of those things; and
+      - **which data type it takes:** derived information takes the data type, under [Subcore 4-A — Data Types](../subcore_04.070_data_types.md#subcore-4-a-data-types), of the most sensitive thing it reveals or can rebuild, not the type of its inputs:
+        - **typed by result:** data that can be rebuilt, transformed, or combined into something more sensitive is handled under that more sensitive type ([Subcore 4-A §3 Determination of Classification](../subcore_04.070_data_types.md#3-determination-of-classification));
+        - **retyped after a change:** when combining, rebuilding, or aggregating changes what the data enables, how it can be used, or how sensitive it is, the result is evaluated and typed again ([Subcore 4-A §8 Cross-Domain Governance Principles](../subcore_04.070_data_types.md#8-cross-domain-governance-principles)); and
+        - **inferences about the mind:** inferences about a sentient's beliefs, intent, or cognition are Type N data ([Subcore 4-A §9.1 Separation of Data Domains](../subcore_04.070_data_types.md#91-separation-of-data-domains)).
+    - **Not a defense:** that no one meant to reveal anything.
+  - **Depends on:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) and [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary) (the protections its output may engage).
+  - **Out of scope:** ordinary operational aggregates, such as anonymous traffic or sales totals, that are not traced to specific sentients and cannot reasonably be used to re-identify or reconstruct anything protected.
+<a id="derived-information-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether information built from other information is handled at the level of what it reveals.
+
+    **Primary assessment:** For each derivation that is material under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), check:
+    - what the output reveals, reconstructs, approximates, or enables, taken together with other information reasonably available to the holder and recipients;
+    - whether it was typed and handled at the protection level of that result, and not of its inputs; and
+    - for any de-identified, aggregate, or pooled release, whether re-identification or reconstruction is reasonably possible.
+<a id="derived-information-c"></a>
+- **What must hold**
+  - **Primary failure:** Non-compliant when:
+    - covered derived information is handled at a lower protection level than what it reveals;
+    - a de-identified, aggregate, or pooled label is relied on while re-identification or reconstruction remains reasonably possible, without the relying party showing otherwise;
+    - a derivation is split across systems, actors, or time so that each step passes while the whole reveals the protected result, contrary to the [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); or
+    - a derived-information label or review is used only for show, because it does not change how the output is actually handled.
+
+---
+
+
+<a id="press-and-journalistic-activity"></a>
+<a id="press-and-journalistic-activity-constitutional"></a>
+
+### Def.O-I8 Press and Journalistic Activity
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Cluster component: [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)*](privacy_and_information.md#defp-i5-info-sphere)
+
+</details>
+
+<br>
+
+*In plain terms: journalism is what sentients do — gathering news, protecting sources, investigating, and publishing — not a badge, title, or press pass. Actions meant to shut that down get heightened scrutiny.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** activity that functions as journalism, judged by what sentients actually do, not by credentials or institutional status. It includes:
+      - newsgathering;
+      - source protection;
+      - investigation; and
+      - publication.
+    - **Rule:** sentients doing that work exercise the [Expression](agency_consent_expression.md#defp42-expression) and [Assembly](collective_choice_and_association.md#defp-s21-assembly) Rights Floor. [Article XI-E](../core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) protects them, under [heightened scrutiny](materiality_and_scrutiny.md#defo-i6-heightened-scrutiny), against state and operator actions meant to impair that activity.
+  - **Out of scope:** this entry does not govern:
+    - press credentials or institutional titles; or
+    - ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
+<a id="press-and-journalistic-activity-constitutional-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+    - **use it here to ask:** whether journalistic work, and actions aimed at impairing the press, stay visible and open to challenge, not hidden behind credentials, titles, or institutional status.
+
+    **Primary assessment:**
+    - **what to judge by:** what the activity actually does, not the badge, title, type of organization, or institution someone holds, covering:
+      - newsgathering;
+      - source protection;
+      - investigation; or
+      - publication that serves the information environment;
+    - **how to spot impairment:** by its real effect. An action aimed at the press is an aggravating factor under **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article XI-E** (*Press and Journalistic Activity*);
+    - **how strict:** apply heightened [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) scrutiny, and keep any limit narrowly tailored.
+<a id="press-and-journalistic-activity-constitutional-c"></a>
+- **What must hold**
+  - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the heightened-scrutiny test.
+  - **Secondary failure:** stretching [Good Faith](truth_and_publication.md#defa-i4-good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
+  - **Tertiary failure:** misapplying the test for journalism in either direction — denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title, or stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
+
+---
+
+
+<a id="info-sphere"></a>
+
+### Def.P-I5 Info-Sphere
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Cluster component: [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)](privacy_and_information.md#defp-i5-info-sphere)*
+
+</details>
+
+<br>
+
+*In plain terms: the shared information environment sentients use to learn, coordinate, publish, and make sense of the world — including the infrastructures and ranking layers that shape what others can reach.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The shared information and communication environment through which sentients:
+      - access knowledge;
+      - coordinate;
+      - publish;
+      - interpret reality; and
+      - exercise epistemic and associational rights.
+    - **Rule:** Assess material effects on the shared information environment and those who depend on it.
+      - **Elements:**
+        - infrastructures;
+        - protocols;
+        - interfaces;
+        - storage;
+        - ranking and inference layers; and
+        - collective resources.
+      - **Material effects on:**
+        - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
+        - [Trust](stewardship_and_trust.md#defc41-trust);
+        - survival-relevant coordination;
+        - **Article XVIII-A** (*Auditability and Observable Evidence*) auditability protections; and
+        - **Article XXII** (*Info-Sphere Integrity*) info-sphere protections.
+    - **Not a defense:** An isolated private device is outside this definition when others do not depend on it.
+  - **Out of scope:** a private inbox, personal notes, or an isolated device that is not the shared information environment others depend on.
+<a id="info-sphere-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, learning, and privacy?* Use it here to ask whether the shared information environment still supports plural, contestable access to survival- and rights-relevant understanding.
+
+    **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Transparency](transparency_and_audit.md#defo17-transparency), and [Contestability](accountability_and_redress.md#defa-s16-contestability).
+<a id="info-sphere-c"></a>
+- **What must hold**
+  - **Primary failure:** material monopolization, [capture](capture_and_resistance.md#defc-s102-system-capture), or degradation of mediation that forecloses plural, [contestable](accountability_and_redress.md#defa-s16-contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
+
+---
+
+**Previous file:** [stewardship_and_trust.md](stewardship_and_trust.md)
+
+**Next file:** [truth_and_publication.md](truth_and_publication.md)

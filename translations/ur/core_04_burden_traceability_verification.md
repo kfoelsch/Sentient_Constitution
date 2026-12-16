@@ -50,7 +50,7 @@
 | **4 — سلامتی کی حدود** | حقیقی سلامتی کی حدود جائز ہیں؛ بہانے کے طور پر رکاوٹیں نہیں | [§4 سلامتی کی پابندیوں کے تحت مشاہدہ پذیری اور تصدیق کا اصول](#4-security-constrained-observability-and-verification-rule) |
 | **5 — کیا شمار ہوتا ہے** | ثبوت حقیقی، مکمل، آزاد اور مسلسل ہونا چاہیے | [§5 تعمیل کے ثبوت کا معیار](#5-compliance-evidence-standard) |
 
-**سادہ زبان تک رسائی۔** [باب اول §5.2 — سادہ زبان میں رسائی (شرکت اور نگہبانی کی ذمہ داری)](core_01_a_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) ان حکمرانی، فیصلہ سازی اور عملی مواد پر لاگو ہے جنہیں sentients حقوق استعمال کرنے، فیصلوں کو چیلنج کرنے یا تعمیل کی تصدیق کے لیے استعمال کرتے ہیں۔ سادہ زبان باب دو تا چار کے تقاضوں کو **نہ بدلتی ہے نہ کم کرتی ہے**۔ اگر سادہ زبان کا نسخہ یہاں کی تعریف یا تصدیقی قواعد سے متفق نہ ہو تو وہ قواعد حاکم ہوں گے۔ [قابلِ اعتراض ہونے](../../core_05.035_band_accountability.md#contestability) یا [آرٹیکل XVI: آڈٹ، شفافیت اور آزادانہ تصدیق](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) تک رسائی روکنے کے لیے اصطلاحات، تہہ در تہہ پیچیدگی یا ابہام استعمال کرنا اس باب اور **باب اول §5.2 سادہ زبان تک رسائی (شرکت اور نگہبانی کی ذمہ داری)** کے تحت عدم تعمیل ہے۔
+**سادہ زبان تک رسائی۔** [باب اول §5.2 — سادہ زبان میں رسائی (شرکت اور نگہبانی کی ذمہ داری)](core_01_a_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) ان حکمرانی، فیصلہ سازی اور عملی مواد پر لاگو ہے جنہیں sentients حقوق استعمال کرنے، فیصلوں کو چیلنج کرنے یا تعمیل کی تصدیق کے لیے استعمال کرتے ہیں۔ سادہ زبان باب دو تا چار کے تقاضوں کو **نہ بدلتی ہے نہ کم کرتی ہے**۔ اگر سادہ زبان کا نسخہ یہاں کی تعریف یا تصدیقی قواعد سے متفق نہ ہو تو وہ قواعد حاکم ہوں گے۔ [قابلِ اعتراض ہونے](../../definitions/accountability_and_redress.md#contestability) یا [آرٹیکل XVI: آڈٹ، شفافیت اور آزادانہ تصدیق](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) تک رسائی روکنے کے لیے اصطلاحات، تہہ در تہہ پیچیدگی یا ابہام استعمال کرنا اس باب اور **باب اول §5.2 سادہ زبان تک رسائی (شرکت اور نگہبانی کی ذمہ داری)** کے تحت عدم تعمیل ہے۔
 
 <a id="2-definition-traceability-requirement"></a>
 ### 2. تعریف سراغ کا تقاضا
@@ -90,12 +90,12 @@
 
 - بالادست: اصول: [باب چہارم، دفعہ 3 — سراغ رسانی کی مشاہدہ پذیری کی شرط](#3-observability-of-traceability-requirement)؛ [باب اول، دفعہ 6.2 — علمی انکشاف کی پابندیاں](core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints) (1.005)۔
 - ماتحت: [باب چہارم، دفعہ 5 — تعمیل کے ثبوت کا معیار](#5-compliance-evidence-standard)؛ **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*معلومات کی اقسام اور ان کا نظم*) اور [CS-6.310 — ڈیٹا کی درجہ بندیاں](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**، اور **[CS-6.340](../../corpus_systems/cs_06.340_system_requirements.md#cs-6340-system-requirements)** (*نظامی تقاضے*) — صارف کے سامنے آنے والی صلاحیتی سطحیں، اسناد، اور معلوماتی اقسام کا نظم۔
-- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../core_05.050_band_oversight.md#foreseeability) — نظری تصدیق پذیری جو معقول طور پر پیش بینی کے قابل شرائط کے تحت عملی طور پر حاصل نہ ہو عدمِ اطاعت ہے۔
-- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../core_05.050_band_oversight.md#foreseeability) — ڈیزائن سے چلنے والی دھند کا جائزہ معقول طور پر پیش بینی کے قابل شرائط کے خلاف لینا چاہیے، بہترین صورت کے چلن کے خلاف نہیں۔
+- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../definitions/truth_and_publication.md#foreseeability) — نظری تصدیق پذیری جو معقول طور پر پیش بینی کے قابل شرائط کے تحت عملی طور پر حاصل نہ ہو عدمِ اطاعت ہے۔
+- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../definitions/truth_and_publication.md#foreseeability) — ڈیزائن سے چلنے والی دھند کا جائزہ معقول طور پر پیش بینی کے قابل شرائط کے خلاف لینا چاہیے، بہترین صورت کے چلن کے خلاف نہیں۔
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش بینی](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش بینی](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *سادہ الفاظ میں: قطعہ 2 سراغ نقشہ مانگتا ہے — یہ قطعہ مانگتا ہے کہ نظام اتنا کھلے کہ مجاز یا متاثر فریق نقشہ عمل میں جانچ سکیں، صرف نظریہ میں نہیں۔ غیر شفاف تعمیر، بیرونی انحصار، اور بلیک باکس اجزا چھوٹ نہیں پاتے۔*
 
@@ -125,11 +125,11 @@
 
 - بالائی: اصول: [باب چہارم، قطعہ 3 — سراغ کی مشاہدہ پذیری کا تقاضا](#3-سراغ-کی-مشاہدہ-پذیری-کا-تقاضا)؛ [باب یکم، قطعہ 6.2 — حقائق کے انکشاف کی پابندیاں](core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)۔
 - زیریں: [باب چہارم، قطعہ 5 — اطاعت ثبوت کا معیار](#5-اطاعت-ثبوت-کا-معیار)؛ [corpus_systems.md](../../corpus_systems.md)، **CS-2 — معلومات کی اقسام اور ہینڈلنگ**، اور **CS-5** — عملی رمز نگاری، اسناد، اور معلومات کی قسم ہینڈلنگ۔
-- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../core_05.050_band_oversight.md#foreseeability) — ڈیزائن انتخاب جو معقول طور پر پیش بینی کے قابل شرائط کے تحت تصدیق کو پیش بینی کے قابل طور پر روکیں بیان کردہ سیکیورٹی جواز سے قطع نظر عدمِ اطاعت ہیں؛ [باب پنجم سچائی (آئینی پابندی)](../../core_05.050_band_oversight.md#truth-constitutional-constraint) اور [باب پنجم حفاظت (پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — رمز نگاری اور معلومات کی قسم ہینڈلنگ **قطعوں 2**، **3**، یا **5** کی جگہ نہیں لے سکتی؛ **Articles VII-A**، **VII-B**، **XVI-A**، اور **XVII-A** جہاں ماحول علیحدگی پابندیاں مادی ہوں۔
+- ساتھ پڑھیں: [باب پنجم کی جھرمٹ تعریفیں (پیش بینی کی مستعدی)](../../definitions/truth_and_publication.md#foreseeability) — ڈیزائن انتخاب جو معقول طور پر پیش بینی کے قابل شرائط کے تحت تصدیق کو پیش بینی کے قابل طور پر روکیں بیان کردہ سیکیورٹی جواز سے قطع نظر عدمِ اطاعت ہیں؛ [باب پنجم سچائی (آئینی پابندی)](../../definitions/truth_and_publication.md#truth-constitutional-constraint) اور [باب پنجم حفاظت (پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — رمز نگاری اور معلومات کی قسم ہینڈلنگ **قطعوں 2**، **3**، یا **5** کی جگہ نہیں لے سکتی؛ **Articles VII-A**، **VII-B**، **XVI-A**، اور **XVII-A** جہاں ماحول علیحدگی پابندیاں مادی ہوں۔
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش بینی](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش بینی](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *سادہ الفاظ میں: سیکیورٹی یہ تنگ کر سکتی ہے کہ انکشاف یا آڈٹ کیسے، کب، اور کس کے لیے ہو — سراغ، تصدیق، اور آزاد جانچ کا فرض مٹا نہیں سکتی۔*
 
@@ -150,7 +150,7 @@
 - وہ تعین آزادانہ طور پر جائز اور آڈٹ کے قابل ہو
 - باقی طریقہ اطاعت تعین کے لیے کافی حقائق کی دیانت بچائے
 
-رمزنگ اور معلوماتی اقسام کا نظم آئین اور **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*معلومات کی اقسام اور ان کا نظم*) اور [CS-6.310 — ڈیٹا کی درجہ بندیاں](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)** سے ہم آہنگ ہوں؛ جہاں اہم ہو، اس باب کے تحت مکمل تعمیل کی تصدیق پھر بھی ممکن بنائیں۔ رمزنگ اور معلوماتی اقسام کا نظم [سچائی (آئینی پابندی)](core_05_band_oversight.md#truth-constitutional-constraint) یا [حفاظت (آئینی پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، یا **دفعہ 2، 3، یا 5** کے فرائض کا متبادل نہیں بن سکتے۔
+رمزنگ اور معلوماتی اقسام کا نظم آئین اور **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*معلومات کی اقسام اور ان کا نظم*) اور [CS-6.310 — ڈیٹا کی درجہ بندیاں](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)** سے ہم آہنگ ہوں؛ جہاں اہم ہو، اس باب کے تحت مکمل تعمیل کی تصدیق پھر بھی ممکن بنائیں۔ رمزنگ اور معلوماتی اقسام کا نظم [سچائی (آئینی پابندی)](definitions/truth_and_publication.md#truth-constitutional-constraint) یا [حفاظت (آئینی پابندی)](../../core_05.040_band_continuity.md#safety-constitutional-constraint)، یا **دفعہ 2، 3، یا 5** کے فرائض کا متبادل نہیں بن سکتے۔
 
 <a id="5-compliance-evidence-standard"></a>
 ### 5. اطاعت ثبوت کا معیار

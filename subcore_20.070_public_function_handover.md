@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-G**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twenty](core_20.000_governance.md#chapter-twenty-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 20-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Read with:** [Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) (*Public Backup Office*), [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
@@ -56,7 +56,7 @@
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Seventeen §5.2 Escalation Chain, Capacity, and Emergency Succession](core_17.000_forum_families_escalation_timeliness_support.md#52-escalation-chain-capacity-and-emergency-succession) sets.
 
-**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](subcore_03.075_band_continuity.md#funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Twenty §8 Continuity of Public Functions and Handover](core_20.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
@@ -78,9 +78,9 @@ This Constitution gives many institutions windows to act and says that a missed 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - Chapter Two principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

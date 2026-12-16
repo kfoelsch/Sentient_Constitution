@@ -20,13 +20,13 @@
   - [第二至第四章](../../core_04.000_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (*定义、举证责任、可追溯性和核验基础*);
   - [系统认证记录](../../core_05.040_band_continuity.md#system-certification-record) (*第五章中的含义*);
   - [实质约束性行为记录](../../core_05.035_band_accountability.md#materially-binding-act-record);
-  - [记录完整性](../../core_05.035_band_accountability.md#record-integrity) (*适用于系统认证记录的可靠性规则*);
+  - [记录完整性](../../definitions/accountability_and_redress.md#record-integrity) (*适用于系统认证记录的可靠性规则*);
   - [第八章 §8 行为记录与可归责交接](../../core_08.000_functional_independence_separation_of_duties.md#8-act-records-and-attributable-handoffs) (8.000 §8); 监督测量系列：作为宪法测量的真实与认识论完整性;
-  - [**Def.O1** *第XVI条：审计、透明度与独立核验*](../../core_05.050_band_oversight.md#defo1-transparency-auditability-and-verification).
+  - [**Def.O1** *第XVI条：审计、透明度与独立核验*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - 下游: [§9](#9-再认证与重新开启) (*重新认证与重新开启*); [§11.3](#113-经核实输入门-一份认证记录仅当其有界可追溯可质疑并在下列项下经核实时才可以向第八章轨迹供料) (*已核验输入门槛*); [第十五章 §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*论坛案件记录与 standing 记录争议*) (15.000 §2.3).
 - 一并阅读:
   - [第XVI条：审计、透明度与独立核验](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification);
-  - [证据保存](../../core_05.050_band_oversight.md#evidence-preservation);
+  - [证据保存](../../definitions/transparency_and_audit.md#evidence-preservation);
   - **[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling) (*信息类型与处理*) 并且 [CS-6.310 — 数据分类](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**;
   - **[CS-9.305](../../corpus_systems/cs_09.305_system_classification_machinery.md#cs-9305-part-a-system-classification-machinery) (*系统分类机制*) 并且 [CS-9.310 — 系统影响分类](../../corpus_systems/cs_09.310_system_impact_classifications.md#cs-9310-part-b-system-impact-classifications)**;
   - **CS-6.345** (*系统生命周期*);
@@ -113,7 +113,7 @@
 <a id="82-transparency-and-auditability-of-the-system-certification-record"></a>
 #### 8.2 系统认证记录的透明度与可审计性
 *通俗地说：系统认证记录只有在感知者能够阅读和核查时才有用。本节把透明度和可审计性落实为系统认证记录自身的具体要求，而非抽象理想。在四元组的**监督**支柱下，监督要求审计。系统一致性认证是规模尤其大的审计程序之一，必须达到此处的底线。它不拥有也不取代[第XVI条](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)（*审计、透明度与独立核验*）或其他审计模式。感知者能够提出异议的第三项要求见[§10 质疑认证](#10-对认证提出质疑)。*
-本节将[透明度](../../core_05.050_band_oversight.md#transparency)和[可审计性](../../core_05.050_band_oversight.md#auditability)适用于系统认证记录。它们是[记录完整性](../../core_05.035_band_accountability.md#record-integrity)中“可查阅”和“可重构”的部分；记录完整性涵盖整份系统认证记录（[§8 系统认证记录](#8-系统认证记录)）。规范术语的归属及责任边界见[序言——宪法责任登记册](../../core_00.000_preamble.md#4-principles-definitions-and-rights)和[权限层级与内部序列](../../core_05.045_band_integrative.md#owner-non-relocation)。依照[宪法四元组](../../core_00.000_preamble.md#constitutional-tetrad)：
+本节将[透明度](../../definitions/transparency_and_audit.md#transparency)和[可审计性](../../definitions/transparency_and_audit.md#auditability)适用于系统认证记录。它们是[记录完整性](../../definitions/accountability_and_redress.md#record-integrity)中“可查阅”和“可重构”的部分；记录完整性涵盖整份系统认证记录（[§8 系统认证记录](#8-系统认证记录)）。规范术语的归属及责任边界见[序言——宪法责任登记册](../../core_00.000_preamble.md#4-principles-definitions-and-rights)和[权限层级与内部序列](../../definitions/corpus_and_authority.md#owner-non-relocation)。依照[宪法四元组](../../core_00.000_preamble.md#constitutional-tetrad)：
 **可审计性**——感知者必须能够重构并核查系统认证记录：
   - 记录版本之间发生了什么变化、由谁作出每项变更、依据何种权限、应谁请求；对于新系统认证记录，还须说明它相较于所承接的已完成系统认证记录发生了什么变化；
   - [§8](#8-系统认证记录)（*每次再认证或重新开启审查所承接的已完成系统认证记录*）；
@@ -200,7 +200,7 @@
   - **[CS-3 §3.5](../../corpus_systems/cs_09.305_system_classification_machinery.md#35-reclassification-requirement)** 下的系统类错位或逾期再评估；
   - 数据类型或处理错位，以及 **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** 下逾期或跳过的定期数据类型再评价；
   - 分类错位；
-  - [章程](../../core_05.040_band_continuity.md) 修订、章程—行为不匹配、实质在章程范围之外运行，或逾期的定期章程审查；
+  - [章程](../../core_03.000_definitions_home.md#continuity-band) 修订、章程—行为不匹配、实质在章程范围之外运行，或逾期的定期章程审查；
   - 其组合中包含该系统的机构发生治理违规（认定治理失败、基于治理理由拒绝或撤销，或认定另一系统的错位由该机构造成）；仅在具有实质性时重新开启，依 [第十章§9.6](../../core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems);
 - **反映在认证记录上的域错位**，包括：
   - [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-系统范围与风险因素) 下的实质性风险评价或风险披露缺陷或错位；
@@ -223,8 +223,8 @@
 
 认证有两种状态，每种都有自己的认证周期，并按[§8.1 Minimum record contents](#81-记录最低内容)载于系统认证记录：
 
-- **[Provisional certification](../../core_05.040_band_continuity.md#provisional-certification)**：系统首次认证（包括新部署系统）；或系统在再认证未通过、重新开启审查或新审查发现不一致后取得认证。临时周期短于同一系统类别的完整认证周期，依赖限制列于记录。
-- **[Full certification](../../core_05.040_band_continuity.md#full-certification)**：只有持有临时认证的系统在再认证时，且同时满足以下条件才能取得：
+- **[Provisional certification](../../definitions/system_certification.md#provisional-certification)**：系统首次认证（包括新部署系统）；或系统在再认证未通过、重新开启审查或新审查发现不一致后取得认证。临时周期短于同一系统类别的完整认证周期，依赖限制列于记录。
+- **[Full certification](../../definitions/system_certification.md#full-certification)**：只有持有临时认证的系统在再认证时，且同时满足以下条件才能取得：
   1. 完成规定数量连续、无问题的临时再认证，至少一次；较高类别须依采纳文件规定完成更多次；
   2. 当前没有不一致：记录中没有未解决的不一致、未补救缺陷、逾期检查或未通过的回归测试；以及
   3. 监测指标没有指向即将发生的不一致：记录所列触发条件/趋势指标没有越过阈值，也没有朝阈值发展的趋势。
@@ -262,7 +262,7 @@
 
 原因认定受以下限制：系统持续产生不一致结果即属不一致，纸面设计看似合理不是抗辩；会产生不一致结果的设计在结果出现前已构成不一致；原因认定决定寻求的补救和重新审查范围，但不决定系统是否不一致。
 
-设计所致时：重新设计实施并核验前，无问题再认证计数保持零；查明原因的论坛或依[Part B §6.2 Supervisory sequence](core_09.005_system_alignment_certification_record_process.md#62-监督顺序)指定的后续论坛，在[matching intake target](../../core_05.040_band_continuity.md#tier-window)期限内核验重新设计，最早可在首次临时再认证时进行；重新设计核验前的组成部分评估不计入无问题总数；改变运行方式不满足此步骤。
+设计所致时：重新设计实施并核验前，无问题再认证计数保持零；查明原因的论坛或依[Part B §6.2 Supervisory sequence](core_09.005_system_alignment_certification_record_process.md#62-监督顺序)指定的后续论坛，在[matching intake target](../../definitions/timing_and_urgency.md#tier-window)期限内核验重新设计，最早可在首次临时再认证时进行；重新设计核验前的组成部分评估不计入无问题总数；改变运行方式不满足此步骤。
 
 这些规则补充但不取代上述降级规则。运营者或受影响的sentient可请求论坛复核原因认定；若原因改变，本组规则停止适用。
 
@@ -324,7 +324,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [可质疑性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [可质疑性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -333,7 +333,7 @@
 
 本节属于第六阶段（运行）的子阶段VIa，并与[§9 再认证与重新开启](#9-再认证与重新开启)配套。它规定受影响方如何质疑系统认证记录。已公布记录的质疑路径在结果公布时开启，见[§10.1 路径何时开启](#101-何时开启该途径)。
 
-依照[宪法四元](../../core_00.000_preamble.md#constitutional-tetrad)，[可质疑性](../../core_05.035_band_accountability.md#contestability)落实**问责**并保持挑战路径中的**参与**。依据[第二十六-C条](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)的质疑期限落实及时性。
+依照[宪法四元](../../core_00.000_preamble.md#constitutional-tetrad)，[可质疑性](../../definitions/accountability_and_redress.md#contestability)落实**问责**并保持挑战路径中的**参与**。依据[第二十六-C条](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)的质疑期限落实及时性。
 
 受影响方必须有真实的质疑方式。记录须列明§10.2的质疑路径，足以质疑记录内容、范围、分类假设、对证据的依赖、监督完整性、结果及持续依赖。机制须有效且可及，不得流于仪式。质疑必须能够重新开启审查；在可信地证明重大错误或完整性风险时暂停或限制依赖；并转交给对争议事项有合法管辖权的论坛家族。义务随系统类别和重大影响而定；存在重大影响时，称系统为实验性、内部、个人、孤立或仅技术用途不能免除义务。
 

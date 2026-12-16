@@ -154,7 +154,7 @@ Chỉ **chương này** được ban chỉ định **hành vi sai phản hiến 
 
 </details>
 
-<strong><span style="color: #2563eb;">Định nghĩa:</span></strong> [Sự cần thiết](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">Định nghĩa:</span></strong> [Sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 *Nói thẳng: người đánh giá trước hết chấp ô tác động Chương Tám, rồi dựng một bức tranh mạch lạc về điều đã xảy ra: một đợt, một chiến dịch bền, hoặc sự cố thống nhất khác. Họ dùng sáu kiểm — ý định, hồ sơ, hiệu ứng thoái, tắc thực, chiếm cưỡng, và vô hiệu hóa thực tiễn biện pháp khắc phục — để quyết liệu chỉ định phản hiến pháp áp. Một lỗi soạn thật được sửa kịp có thể đánh bại chỉ định ở một số vụ đổi hoặc hồ sơ, nhưng không miễn một đường đảo chính thật. Họ không được tách một mưu để chơi chỉ định.*
 
@@ -249,7 +249,7 @@ Một khi gắn:
 Một chỉ định cuối đòi:
 
 - rà soát tăng;
-- [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation);
+- [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation);
 - kiểm soát khắc phục đã công bố;
 - chế tài hoặc sửa tỷ lệ nơi được khẳng; và
 - hệ quả quỹ đạo Chương Chín khớp.
@@ -302,10 +302,10 @@ Sau chỉ định cuối dưới **mục 3** với những bảo vệ này đư�
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Khắc phục và sửa chữa](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [O](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [A](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Công lý phục hồi](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [Trách nhiệm giải trình](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Tính tương xứng](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Khắc phục và sửa chữa](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Công lý phục hồi](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Tính tương xứng](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

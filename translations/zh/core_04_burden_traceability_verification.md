@@ -50,7 +50,7 @@
 | **4——安全限制** | 允许真实的安全限制；不允许借口式阻碍 | [§4 受安全约束的可观察性与核验规则](#4-security-constrained-observability-and-verification-rule) |
 | **5——何为证据** | 证据必须真实、完整、独立且持续 | [§5 合规证据标准](#5-compliance-evidence-standard) |
 
-**通俗语言可及性。**[第一章§5.2——通俗语言可及性（参与和管理责任）](core_01_a_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)适用于感知主体为行使权利、质疑决定或核验合规而使用的治理、裁决和操作材料。通俗语言**不会**改变或降低第二至第四章的要求。若通俗语言版本与此处的定义或核验规则不一致，以这些规则为准。使用术语堆砌、层层复杂化或晦涩表达来阻碍[可质疑性](../../core_05.035_band_accountability.md#contestability)或[第十六条：审计、透明度与独立核验](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)的访问，违反本章及**第一章§5.2 通俗语言可及性（参与和管理责任）**。
+**通俗语言可及性。**[第一章§5.2——通俗语言可及性（参与和管理责任）](core_01_a_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)适用于感知主体为行使权利、质疑决定或核验合规而使用的治理、裁决和操作材料。通俗语言**不会**改变或降低第二至第四章的要求。若通俗语言版本与此处的定义或核验规则不一致，以这些规则为准。使用术语堆砌、层层复杂化或晦涩表达来阻碍[可质疑性](../../definitions/accountability_and_redress.md#contestability)或[第十六条：审计、透明度与独立核验](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)的访问，违反本章及**第一章§5.2 通俗语言可及性（参与和管理责任）**。
 
 <a id="2-definition-traceability-requirement"></a>
 ### 2. 定义可追溯性要求
@@ -90,12 +90,12 @@
 
 - 上游：原则：[第四章第3节——追溯性的可观察性要求](#3-observability-of-traceability-requirement)；[第一章第6.2节——认知披露限制](core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)（1.005）。
 - 下游：[第四章第5节——合规证据标准](#5-compliance-evidence-standard)；**[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling)（*信息类型与处理*）和[CS-6.310——数据分类](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**，以及**[CS-6.340](../../corpus_systems/cs_06.340_system_requirements.md#cs-6340-system-requirements)（*系统要求*）**——面向用户的能力界面、凭证及信息类型处理。
-- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 在合理可预见条件下并非实践上可达成的理论可核验性，即不合规。
-- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 由设计驱动的不透明必须对照合理可预见条件来评估，而不是对照最佳情形运行。
+- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 在合理可预见条件下并非实践上可达成的理论可核验性，即不合规。
+- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 由设计驱动的不透明必须对照合理可预见条件来评估，而不是对照最佳情形运行。
 
 </details>
 
-<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *用直白的话说：第 2 节要求一张追溯图 — 本节要求系统暴露足够的自身，使经授权或受影响的各方能够在实践中、而不只是在理论上核对该图。不透明的架构、外部依赖与黑箱组件不能过关。*
 
@@ -125,11 +125,11 @@
 
 - 上游：原则：[第四章，第 3 节 — 可追溯性的可观察性要求](#3-可追溯性的可观察性要求)；[第一章，第 6.2 节 — 认识披露约束](core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)。
 - 下游：[第四章，第 5 节 — 合规证据标准](#5-合规证据标准)；[corpus_systems.md](../../corpus_systems.md)，**CS-2 — 信息类型与处理**，以及 **CS-5** — 操作性密码学、凭证与信息类型处理。
-- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../core_05.050_band_oversight.md#foreseeability) — 在合理可预见条件下可预见地阻止核验的设计选择，不论所声称的安全理由为何，即不合规；[第五章 真理（宪法约束）](../../core_05.050_band_oversight.md#truth-constitutional-constraint)与[第五章 安全（约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — 密码学与信息类型处理不得取代第 **2**、**3** 或 **5** 节；凡环境隔离约束具有实质性之处，适用 **Articles VII-A**、**VII-B**、**XVI-A** 与 **XVII-A**。
+- 一并阅读：[第五章聚类定义（可预见性勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 在合理可预见条件下可预见地阻止核验的设计选择，不论所声称的安全理由为何，即不合规；[第五章 真理（宪法约束）](../../definitions/truth_and_publication.md#truth-constitutional-constraint)与[第五章 安全（约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) — 密码学与信息类型处理不得取代第 **2**、**3** 或 **5** 节；凡环境隔离约束具有实质性之处，适用 **Articles VII-A**、**VII-B**、**XVI-A** 与 **XVII-A**。
 
 </details>
 
-<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [A](../../core_05.050_band_oversight.md#foreseeability-diligence-a) · [C](../../core_05.050_band_oversight.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定义：</span></strong> [可预见性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *用直白的话说：安全可以收窄披露或审计如何发生、何时发生、向谁发生 — 它不能抹去追溯、核验并允许独立核对的义务。*
 
@@ -150,7 +150,7 @@
 - 该项判定经独立正当化且可审计
 - 剩余方法保全足以作出合规判定的认识完整性
 
-密码学和信息类型处理必须符合宪法以及**[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling)（*信息类型与处理*）和[CS-6.310——数据分类](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**；在具有实质相关性时，仍须允许依本章进行完整的合规核验。密码学和信息类型处理不得取代[真实（宪制约束）](core_05_band_oversight.md#truth-constitutional-constraint)、[安全（宪制约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)，或**第2、3、5节**规定的义务。
+密码学和信息类型处理必须符合宪法以及**[CS-6.305](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-part-a-information-types-and-handling)（*信息类型与处理*）和[CS-6.310——数据分类](../../corpus_systems/cs_06.310_data_classifications.md#cs-6310-part-b-data-classifications)**；在具有实质相关性时，仍须允许依本章进行完整的合规核验。密码学和信息类型处理不得取代[真实（宪制约束）](definitions/truth_and_publication.md#truth-constitutional-constraint)、[安全（宪制约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)，或**第2、3、5节**规定的义务。
 
 <a id="5-compliance-evidence-standard"></a>
 ### 5. 合规证据标准

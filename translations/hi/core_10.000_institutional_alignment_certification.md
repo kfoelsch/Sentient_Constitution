@@ -44,8 +44,8 @@
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)।
 - अनुवर्ती: [§1](#1-purpose-and-role) से [§11](#11-relationship-to-standing) तक; अध्याय ग्यारह ([11.000](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)); [अध्याय पंद्रह](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000)।
 - साथ पढ़ें:
-  - [Institutional Alignment Certification](../../core_05.040_band_continuity.md#institutional-alignment-certification) और
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record) (*अध्याय पाँच के अर्थ*);
+  - [Institutional Alignment Certification](../../definitions/institutional_certification.md#institutional-alignment-certification) और
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record) (*अध्याय पाँच के अर्थ*);
   - **CI-8.205 §6** (*System और Institutional Charter की सामग्री, समीक्षा और गठन प्रारूप*);
   - **CF-14.425** (*अखंडता सुरक्षा, कब्ज़ा-विरोधी संचालन और स्वयं का निर्णय करने से बचाव*)।
 
@@ -81,7 +81,7 @@
   - [Institution](../../core_05.040_band_continuity.md#institution);
   - [Institutional Charter](../../core_05.040_band_continuity.md#institutional-charter);
   - [System Charter](../../core_05.040_band_continuity.md#system-charter);
-  - [Business Creation](../../core_05.055_band_participation.md#business-creation)।
+  - [Business Creation](../../definitions/collective_choice_and_association.md#business-creation)।
 
 </details>
 
@@ -124,7 +124,7 @@ System के पक्ष में:
 
 #### 1.1 किसका प्रमाणन होता है
 
-वर्ग L या उससे ऊपर का Institution इस अध्याय के दायरे में है; वर्ग [§2.1 Institution class](#21-institution-class) के तहत तय होगा। इसमें ऐसा Institution भी शामिल है जो कोई System नहीं चलाता: उसके उल्लेख के लिए कोई System Certification Record नहीं और उसका वर्ग उसके अपने प्रभाव से तय होता है। Institution का **portfolio** उन Systems का समूह है जिन्हें वह चलाता, steward करता या भौतिक रूप से नियंत्रित करता है ([Portfolio](../../core_05.040_band_continuity.md#portfolio))।
+वर्ग L या उससे ऊपर का Institution इस अध्याय के दायरे में है; वर्ग [§2.1 Institution class](#21-institution-class) के तहत तय होगा। इसमें ऐसा Institution भी शामिल है जो कोई System नहीं चलाता: उसके उल्लेख के लिए कोई System Certification Record नहीं और उसका वर्ग उसके अपने प्रभाव से तय होता है। Institution का **portfolio** उन Systems का समूह है जिन्हें वह चलाता, steward करता या भौतिक रूप से नियंत्रित करता है ([Portfolio](../../definitions/efficiency_capacity_dependency.md#portfolio))।
 
 - **वर्ग A, B, C और L:** प्रक्रिया लागू होती है और [§2.2 Scaling by class](#22-scaling-by-class) के अनुसार वर्ग से मापी जाती है।
 - **वर्ग P:** प्रक्रिया प्रोत्साहित है और स्वेच्छा से अपनाई जा सकती है। वर्ग L या उससे ऊपर पुनर्वर्गीकृत होने पर, या Institution द्वारा स्वेच्छा से संवैधानिक अनुपालन का दावा करने पर, प्रक्रिया अनिवार्य होती है। नया भौतिक अधिकार लेने का निर्णय करने वाला वर्ग P Institution [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority) में notice देते ही कम-से-कम वर्ग L में पुनर्वर्गीकृत होता है, क्योंकि परिभाषा से वह अधिकार भौतिक है ([§9.2.1 What counts as new material authority](#921-what-counts-as-new-material-authority)) और किसी भी domain में भौतिक Institution कम-से-कम वर्ग L होता है ([§2.1 Institution class](#21-institution-class), विषय 2)। यह पुनर्वर्गीकरण notice देने से लागू होता है, जब तक clearance से पहले notice वापस न लिया जाए या अधिकार clear न हो, बशर्ते उसके तहत कुछ इस्तेमाल न हुआ हो। फिर Institution वर्ग P में लौटता है और सीमित प्रथम प्रमाणन समाप्त होता है। नया notice इसे फिर शुरू करता है; बिना clearance अधिकार का उपयोग [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority) (*बिना notice या clear होने से पहले*) के तहत finding बना रहता है। यह [Chapter Nine Part A §1 Purpose and Role](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role) के समान है।
@@ -148,7 +148,7 @@ System के पक्ष में:
 - **नए भौतिक अधिकार के लिए प्रतीक्षा:** नया भौतिक अधिकार लेने का निर्णय करने वाला Institution, उसे इस्तेमाल करने से पहले [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority) की शर्तों पर उस अधिकार के पुनःप्रमाणन की clearance की प्रतीक्षा करता है। **Article XI-E** (*Institutional Formation and Business Creation*) यह प्रतीक्षा तय करता है। यह तीन संकीर्ण द्वारों में से नहीं, न गठन या संचालन का द्वार है। यह केवल नए अधिकार पर लागू होता है; Institution की बाकी सारी गतिविधियाँ जारी रहती हैं। [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority) का चित्र कदमों का सार देता है।
 - **पिछला दरवाज़ा नहीं:** मंच, अपनाने वाला या वर्तमान पदाधिकारी इस अध्याय का उपयोग संस्थापकों को बाहर करने या वर्तमान पदाधिकारियों की रक्षा करने वाली अनुमति-सीमा के रूप में नहीं कर सकते। यह [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) को विफल करेगा।
   - प्रक्रिया की लागत पर [Avoidable Burden](../../core_05.040_band_continuity.md#avoidable-burden) लागू होता है।
-  - उसकी गहराई पर [Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance) लागू होता है।
+  - उसकी गहराई पर [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance) लागू होता है।
   - नए भौतिक अधिकार की प्रतीक्षा उसी वर्ग के हर Institution पर समान शर्तों पर और केवल उन अधिकारों पर लागू होती है जो दूसरों के लिए पहले से भौतिक हैं।
 
 Systems के लिए go-live द्वार अलग है और वही उनके साथ रहता है। [Chapter Nine Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) के तहत नया System या उसका भौतिक विस्तार केवल अपने प्रमाणन के माध्यम से go-live होता है, Institution का status कुछ भी हो।
@@ -159,7 +159,7 @@ Systems के लिए go-live द्वार अलग है और वह�
 
 पहला Institutional Certification Record Institution के वर्ग के लिए अंगीकार दस्तावेज़ द्वारा तय window के भीतर देना होता है।
 
-- **नया Institution:** window उस दिन से शुरू होती है जिस दिन [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality) के अनुसार उसका दूसरों पर पहला भौतिक प्रभाव पड़ता है, और उसका पहला प्रमाणन अस्थायी होता है।
+- **नया Institution:** window उस दिन से शुरू होती है जिस दिन [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के अनुसार उसका दूसरों पर पहला भौतिक प्रभाव पड़ता है, और उसका पहला प्रमाणन अस्थायी होता है।
 - **Notice पर पुनर्वर्गीकृत वर्ग P Institution:** window [§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority) के तहत notice देने वाले दिन से चलती है, नए Institution की तरह; यह कभी पहले ही समाप्त हो चुकी Adoption Transition window से नहीं चलती।
 - **पहले से संचालनरत:** window [Article XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) की Adoption Transition window है, जो [Chapter Seven §1.5 When a System Charter or Institutional Charter is due](core_07_charters.md#15-when-a-system-charter-or-institutional-charter-is-due) के default से मेल खाती है।
 - **Window चूकना:** नीचे छूट न मिलने पर, बिना प्रथम pass के window समाप्त होने देने वाले Institution की त्रुटि दर्ज करके सुधारनी होगी; और चूकी हुई window वह pass खोल देती है। पहले से संचालनरत वर्ग L या उससे ऊँचे Institution पर नीचे दिया milestone failure भी लागू होता है। कोई द्वार न होने के कारण Institution को संचालन से रोका या वर्जित नहीं किया जाता ([§1.2 No permission and no gate on forming or running](#12-no-permission-and-no-gate-on-forming-or-running))।
@@ -204,14 +204,14 @@ Systems के लिए go-live द्वार अलग है और वह�
      - वह अन्य संज्ञ प्राणियों की जीवन-रक्षा आवश्यकताओं, शिक्षा, सुरक्षा, आजीविका, अधिकार या standing तक पहुँच के बारे में क्या तय करता है; और
      - वह क्या रखता है, जैसे धन, अभिलेख, सदस्यताएँ, standing अभिलेख की अभिरक्षा, या मंच, certifier या अभिलेख कार्यालय का कार्य।
    - **क्या वह भौतिक है:**
-     - क्या उसकी अपनी गतिविधि [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality) के किसी domain में भौतिक है, जिसमें ऐसे [Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act) करना भी शामिल है जिनका दूसरों को पालन करना हो या जिन्हें तय मानकर उन पर निर्भर किया जा सकता हो;
+     - क्या उसकी अपनी गतिविधि [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के किसी domain में भौतिक है, जिसमें ऐसे [Materially Binding Acts](../../core_05.035_band_accountability.md#materially-binding-act) करना भी शामिल है जिनका दूसरों को पालन करना हो या जिन्हें तय मानकर उन पर निर्भर किया जा सकता हो;
      - किसी भी एक domain में भौतिक Institution **CS-9.305 (*System classification machinery*) और CS-9.310** (*System impact classifications*) के तहत कम-से-कम वर्ग L है; और
      - सहायता, वस्तुएँ, श्रम या सेवाएँ देना जिन्हें दूसरे चाहें तो ले सकते या छोड़ सकते हैं, और जो किसी की ज़रूरी पहुँच नियंत्रित न करें, किसी को बाध्य नहीं करता। यह आचरण है, Materially Binding Act नहीं, और दूसरे कारकों के माध्यम से ही गिना जाएगा।
    - **कितने लोग उस पर निर्भर हैं:**
      - कितने संज्ञ प्राणी उस पर निर्भर हैं और उसे कितना बदला जा सकता है;
      - Material Control Line के अर्थ में उसका अधिकार कितना केंद्रित है; और
      - उसके निर्णय कितने पलटे जा सकते हैं।
-3. **साझा नियंत्रण:** [Domain-Specific Materiality](core_05_band_oversight.md#domain-specific-materiality) के aggregation नियम के तहत (किसी [Material Control Line](../../core_05.035_band_accountability.md#material-control-line) के भीतर साझा व्यावहारिक नियंत्रण; केवल वित्तपोषण पर्याप्त नहीं) एक ही संचालन होने वाले Operating Parties को जहाँ व्यवहार में एक Institution की तरह काम करें, वहाँ साथ वर्गीकृत किया जाता है। किसी Operating Party, उसके portfolio या अधिकार को बाँटना ताकि कोई भाग वर्ग L तक न पहुँचे, [Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns) के तहत दायरा और सीमा चकमा देना है।
+3. **साझा नियंत्रण:** [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के aggregation नियम के तहत (किसी [Material Control Line](../../core_05.035_band_accountability.md#material-control-line) के भीतर साझा व्यावहारिक नियंत्रण; केवल वित्तपोषण पर्याप्त नहीं) एक ही संचालन होने वाले Operating Parties को जहाँ व्यवहार में एक Institution की तरह काम करें, वहाँ साथ वर्गीकृत किया जाता है। किसी Operating Party, उसके portfolio या अधिकार को बाँटना ताकि कोई भाग वर्ग L तक न पहुँचे, [Chapter Three §2.1 Common Evasion Patterns](core_03_definition_integrity.md#21-common-evasion-patterns) के तहत दायरा और सीमा चकमा देना है।
 4. **पुनर्वर्गीकरण:** [§9.2 Reopening triggers](#92-reopening-triggers) के trigger पर वर्ग का पुनर्मूल्यांकन होता है। कारणों सहित वर्गीकरण Institutional Certification Record में दर्ज होता है।
 
 <a id="22-scaling-by-class"></a>
@@ -221,7 +221,7 @@ Systems के लिए go-live द्वार अलग है और वह�
 संस्था की श्रेणी साक्ष्य की गहराई, समीक्षा की स्वतंत्रता, डिफ़ॉल्ट प्रमाणन-अंतराल और संस्थागत प्रमाणन अभिलेख में प्रकटीकरण का स्तर तय करती है, जैसा [अध्याय नौ भाग A §2.2 सिस्टम श्रेणी प्रत्येक मूल्यांकन को कैसे प्रभावित करती है](core_09.000_system_alignment_certification_evaluation.md#22-how-system-class-scales-every-evaluation) में है। प्रमाणन-अंतराल [अध्याय पंद्रह §6 समयबद्ध समाधान, महत्त्व स्तर और विलंब-विरोधी अनुशासन](../../core_15.000_forum.md#review-cadence) (*समीक्षा-अंतराल*) में हैं; अंगीकरण दस्तावेज़ छोटे अंतराल निर्धारित कर सकता है और लगातार त्रुटिरहित अस्थायी पुनःप्रमाणनों की संख्या तय करता है।
 
 - **वर्ग A, B और C:** [§3 Whole-Institution Certification Evaluation](#3-whole-institution-certification-evaluation) के सभी आठ विषय, वर्ग के अनुपात में प्रमाण और स्वतंत्रता सहित।
-- **वर्ग L:** वही आठ विषय, सरलीकृत रूप में; [Classification-Scaled Governance](core_05_band_oversight.md#classification-scaled-governance) अनुमति दे तो सरल अभिलेख और लंबा सामान्य प्रमाणन-अंतराल। वर्ग L pass का मुख्य भाग है: Institutional Charter बनाम व्यवहार, Role Map, गठन-जाँच कथन और उद्धृत System प्रमाणनों की अद्यतन स्थिति। कोई विषय छोड़ा नहीं जा सकता; जिस विषय पर कुछ निष्कर्ष न हो उसे एक पंक्ति में दर्ज किया जाता है।
+- **वर्ग L:** वही आठ विषय, सरलीकृत रूप में; [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#classification-scaled-governance) अनुमति दे तो सरल अभिलेख और लंबा सामान्य प्रमाणन-अंतराल। वर्ग L pass का मुख्य भाग है: Institutional Charter बनाम व्यवहार, Role Map, गठन-जाँच कथन और उद्धृत System प्रमाणनों की अद्यतन स्थिति। कोई विषय छोड़ा नहीं जा सकता; जिस विषय पर कुछ निष्कर्ष न हो उसे एक पंक्ति में दर्ज किया जाता है।
 - **वर्ग P:** स्वैच्छिक, जैसा [§1.1 Who is certified](#11-who-is-certified) कहता है।
 
 **संयुक्त पेशेवर अभ्यास में host।** जहाँ कोई Institution host हो ([**CI-15.205 §7**](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-seat-advisory) (*Practice licence, practice clearance, and joint professional practice*)), उसका प्रमाणन सदस्यों के कार्यों को host द्वारा वहन की गई seats के विरुद्ध नमूना-जाँचता है और सदस्यों के adoption notices की तुलना host के कार्य से करता है। एक सदस्य के कार्य का finding उसी सदस्य के बारे में होता है और host तक तभी पहुँचता है जब host द्वारा वहन की गई कोई seat विफल हुई हो।
@@ -286,7 +286,7 @@ Systems के लिए go-live द्वार अलग है और वह�
      - धारक को वास्तव में निर्देश कौन देता है;
      - धारक को किस काम के लिए भुगतान और पदोन्नति मिलती है;
      - धारक ने उस कार्य में सत्यापित रूप से क्या किया है; और
-     - क्या [संरक्षित रिपोर्ट](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) करने वाले या गैरकानूनी अथवा असंवैधानिक निर्देश मानने से इनकार करने वाले ([Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) किसी भी व्यक्ति — धारक सहित — को दंडित किया गया।
+     - क्या [संरक्षित रिपोर्ट](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) करने वाले या गैरकानूनी अथवा असंवैधानिक निर्देश मानने से इनकार करने वाले ([Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)) किसी भी व्यक्ति — धारक सहित — को दंडित किया गया।
    - ऐसा कर्मचारी जो कोई covered office नहीं रखता, उसकी एक-एक करके जाँच नहीं होती। [Chapter Seven §5.6 Staff safeguards check](core_07_charters.md#56-staff-safeguards-check) उन्हें कवर करता है और मंच उसे भी इसी तरह देखे गए संचालन से परखते हैं। इसमें जाँचा जाता है कि:
      - Institution के नियुक्ति, वेतन, पदोन्नति और हटाने के नियम उसके घोषित उद्देश्य के विरुद्ध काम करने को पुरस्कृत न करें;
      - संरक्षित रिपोर्टिंग मार्ग मौजूद हो और उसका इस्तेमाल करने या गैरकानूनी अथवा असंवैधानिक निर्देश से इनकार करने पर किसी कर्मचारी को दंडित न किया गया हो; और
@@ -694,7 +694,7 @@ Institution-विशिष्ट दो बातें:
 
      निलंबन, receiver के अधीन करना, संरचनात्मक पृथक्करण या विघटन का निर्णय केवल वही मंच करता है। यह अध्याय इनमें से कुछ भी नहीं बनाता।
    - **नामित sentient पर अधिकार वाले मंच को:** जहाँ प्रमाणन finding किसी अप्रामाणिक धारक पर आधारित हो, या उल्लंघन के साधन के रूप में Institution का उपयोग करने वाले sentient पर, lead forum तथ्य उस sentient पर अधिकार वाले मंच को भी भेजता है।
-   - **लॉक या अंतरिम रोक के लिए:** उल्लंघन का सत्यापित निष्कर्ष होने पर मामला [अध्याय तेरह §6.5 विशेष लॉक](../../core_13.000_standing_integration.md#65-special-locks) के संस्थागत प्राधिकरण स्थिति-लॉक को जाता है। यदि केवल [अंतरिम रोक](../../core_05.035_band_accountability.md#interim-hold) के आधार पूरे होते हैं, तो मामला [अध्याय पंद्रह §5 किसी नामित संवेदी जीव के मार्ग पर अंतरिम रोक](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) के तहत अंतरिम रोक को जाता है। रोक उस संवेदी जीव के अधिकार पर आधारित होती है, संस्था पर कभी नहीं।
+   - **लॉक या अंतरिम रोक के लिए:** उल्लंघन का सत्यापित निष्कर्ष होने पर मामला [अध्याय तेरह §6.5 विशेष लॉक](../../core_13.000_standing_integration.md#65-special-locks) के संस्थागत प्राधिकरण स्थिति-लॉक को जाता है। यदि केवल [अंतरिम रोक](../../definitions/accountability_and_redress.md#interim-hold) के आधार पूरे होते हैं, तो मामला [अध्याय पंद्रह §5 किसी नामित संवेदी जीव के मार्ग पर अंतरिम रोक](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) के तहत अंतरिम रोक को जाता है। रोक उस संवेदी जीव के अधिकार पर आधारित होती है, संस्था पर कभी नहीं।
 6. **प्रस्थिति:** केवल [§11 Relationship to Standing](#11-relationship-to-standing) के माध्यम से। यह प्रथम प्रमाणन के अस्वीकार पर भी लागू होता है: उसके पीछे के findings [§11.2 Every certification outcome](#112-every-certification-outcome) के तहत किसी अन्य परिणाम जैसी ही शर्तों पर input दे सकते हैं।
 
 Not Certified Institution अस्तित्व में रह सकता है, अपना Institutional Charter प्रकाशित कर सकता है, संचालन कर सकता है और Chapter Nine Part B §7.4 (*स्थायी रोक नहीं*) की शर्तों पर फिर आवेदन कर सकता है। नया भौतिक अधिकार तब तक प्रयोग नहीं कर सकता जब तक पुनःप्रमाणन उसे clear न करे ([§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority))।
@@ -720,7 +720,7 @@ Not Certified status **Article XI-E** (*Institutional Formation and Business Cre
   - [CS-6.310 Part B §9.3 Type O](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)।
 - अनुवर्ती: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing)।
 - साथ पढ़ें:
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record);
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record);
   - [Charter Role Map](../../core_05.040_band_continuity.md#charter-role-map)।
 
 </details>
@@ -784,9 +784,9 @@ Not Certified status **Article XI-E** (*Institutional Formation and Business Cre
   - [अध्याय एक §19.6 स्वामित्व या संरचना बदलने पर उत्तरदायित्व बनाए रखना](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6)।
 - अनुवर्ती: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [अध्याय पंद्रह](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000)।
 - साथ पढ़ें:
-  - [पुनःप्रमाणीकरण](../../core_05.040_band_continuity.md#recertification);
-  - [अनंतिम प्रमाणन](../../core_05.040_band_continuity.md#provisional-certification);
-  - [पूर्ण प्रमाणन](../../core_05.040_band_continuity.md#full-certification);
+  - [पुनःप्रमाणीकरण](../../definitions/system_certification.md#recertification);
+  - [अनंतिम प्रमाणन](../../definitions/system_certification.md#provisional-certification);
+  - [पूर्ण प्रमाणन](../../definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*स्व-जाँच नहीं*)।
 
 </details>
@@ -835,7 +835,7 @@ Institutional Certification Record का पुनःप्रमाणीक�
 - **पोर्टफ़ोलियो में बदलाव:**
   - Institution में कोई System जोड़ा, सेवानिवृत्त, विलय, विभाजित, या Institution को हस्तांतरित अथवा उससे हस्तांतरित हुआ हो; या
   - किसी System को नियंत्रित करने वाले में बदलाव;
-- **नया वस्तुगत प्राधिकार:** संस्था दूसरों पर ऐसा प्राधिकार ग्रहण करती है जो [क्षेत्र-विशिष्ट वस्तुगतता](core_05_band_oversight.md#domain-specific-materiality) के तहत महत्त्वपूर्ण है और उसके संस्थागत चार्टर तथा वर्तमान संस्थागत प्रमाणन अभिलेख में शामिल नहीं ([§9.2.1 नया वस्तुगत प्राधिकार क्या है](#921-what-counts-as-new-material-authority) में परिभाषित; आवश्यक पुनःप्रमाणन [§9.2.2 नए वस्तुगत प्राधिकार के लिए पुनःप्रमाणन](#922-recertification-for-new-material-authority) में);
+- **नया वस्तुगत प्राधिकार:** संस्था दूसरों पर ऐसा प्राधिकार ग्रहण करती है जो [क्षेत्र-विशिष्ट वस्तुगतता](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के तहत महत्त्वपूर्ण है और उसके संस्थागत चार्टर तथा वर्तमान संस्थागत प्रमाणन अभिलेख में शामिल नहीं ([§9.2.1 नया वस्तुगत प्राधिकार क्या है](#921-what-counts-as-new-material-authority) में परिभाषित; आवश्यक पुनःप्रमाणन [§9.2.2 नए वस्तुगत प्राधिकार के लिए पुनःप्रमाणन](#922-recertification-for-new-material-authority) में);
 - **स्वामित्व, नियंत्रण या संरचना में बदलाव,** जिसमें ऐसा कोई बदलाव भी शामिल है जो प्राधिकरण को मूल्यांकित नियंत्रण-रेखा से बाहर ले जाता है ([अध्याय एक §19.6 स्वामित्व या संरचना बदलने पर उत्तरदायित्व बनाए रखना](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes));
 - **पारिश्रमिक और प्रोत्साहन में बदलाव:** Institution के वेतन, पदोन्नति, लक्ष्य या पुरस्कार संरचना में महत्वपूर्ण बदलाव;
 - **Role Map या अभिरक्षा की त्रुटि:**
@@ -845,7 +845,7 @@ Institutional Certification Record का पुनःप्रमाणीक�
 - **पदधारक संबंधी घटनाएँ:**
   - किसी आच्छादित पद में पदधारक का बदलाव;
   - किसी पद को नियंत्रित करने वाले में बदलाव;
-  - किसी पदधारक पर सत्यापित प्रस्थिति-ताला या [अंतरिम रोक](../../core_05.035_band_accountability.md#interim-hold); या
+  - किसी पदधारक पर सत्यापित प्रस्थिति-ताला या [अंतरिम रोक](../../definitions/accountability_and_redress.md#interim-hold); या
   - यह निष्कर्ष कि गठन-जाँच का कथन झूठा या अपूर्ण था;
 - **तत्परता संबंधी घटनाएँ,** [अध्याय नौ भाग B §7.3 सुधारात्मक तत्परता: सुधार करने की इच्छा और क्षमता](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct) के अंतर्गत:
   - प्रमाण का कोई चरण छूटना या प्रमाणन शर्त की समय-सीमा चूकना; या
@@ -859,7 +859,7 @@ Institutional Certification Record का पुनःप्रमाणीक�
 
 प्राधिकरण **नया महत्वपूर्ण प्राधिकरण** तब होता है जब ये दोनों बातें सही हों:
 
-- **महत्वपूर्ण:** यह दूसरों के लिए किसी बात का निर्णय लेने, निर्देश देने, आवंटित करने, प्रतिबंधित करने या नियंत्रण करने का प्राधिकरण है, और [क्षेत्र-विशिष्ट महत्वपूर्णता](core_05_band_oversight.md#domain-specific-materiality) के अनुसार उनके लिए महत्वपूर्ण है।
+- **महत्वपूर्ण:** यह दूसरों के लिए किसी बात का निर्णय लेने, निर्देश देने, आवंटित करने, प्रतिबंधित करने या नियंत्रण करने का प्राधिकरण है, और [क्षेत्र-विशिष्ट महत्वपूर्णता](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के अनुसार उनके लिए महत्वपूर्ण है।
 - **आच्छादित नहीं:** न तो Institution का Institutional Charter और न ही उसका वर्तमान Institutional Certification Record इसे आच्छादित करता है।
 
 इसमें शामिल हैं:
@@ -867,8 +867,8 @@ Institutional Certification Record का पुनःप्रमाणीक�
 - दूसरों पर कोई नया कार्य या नए प्रकार का निर्णय;
 - संज्ञ प्राणियों का ऐसा नया समूह जिस पर Institution शासन करती है या जिसे प्रभावित करती है;
 - कोई नया क्षेत्र, संसाधन या साझा प्रणाली जिसे Institution नियंत्रित करती है;
-- ऐसी पहुँच जो केवल तब महत्वपूर्ण होती है जब समान नियंत्रण के अधीन Operating Parties या उसी साझा प्रणाली पर अन्य लोगों के साथ जोड़कर गिनी जाए ([महत्वपूर्णता अखंडता बाधा](core_05_band_oversight.md#materiality-integrity-constraint); [प्रणालीगत महत्वपूर्णता](../../core_05.040_band_continuity.md#systemic-materiality)); और
-- ऊपर दी गई किसी भी बात का ऐसा पायलट या परीक्षण जो स्वयं महत्वपूर्ण हो, जिसका आकलन [क्षेत्र-विशिष्ट महत्वपूर्णता](core_05_band_oversight.md#domain-specific-materiality) के अंतर्गत उसके वास्तविक दायरे, आबादी और अवधि के आधार पर हो। ऐसा पायलट प्राधिकरण का प्रयोग करता है, इसलिए पूर्ण प्राधिकरण की तरह पुनःप्रमाणीकरण तक प्रतीक्षा करता है; [अध्याय नौ भाग A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) System पायलट को संचालन-आरंभ मानता है। पुनःप्रमाणीकरण पायलट के वास्तविक दायरे, आबादी और अवधि के अनुसार निर्धारित होता है। इन शर्तों पर जो पायलट महत्वपूर्ण नहीं है, वह नया महत्वपूर्ण प्राधिकरण नहीं है।
+- ऐसी पहुँच जो केवल तब महत्वपूर्ण होती है जब समान नियंत्रण के अधीन Operating Parties या उसी साझा प्रणाली पर अन्य लोगों के साथ जोड़कर गिनी जाए ([महत्वपूर्णता अखंडता बाधा](definitions/materiality_and_scrutiny.md#materiality-integrity-constraint); [प्रणालीगत महत्वपूर्णता](../../core_05.040_band_continuity.md#systemic-materiality)); और
+- ऊपर दी गई किसी भी बात का ऐसा पायलट या परीक्षण जो स्वयं महत्वपूर्ण हो, जिसका आकलन [क्षेत्र-विशिष्ट महत्वपूर्णता](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के अंतर्गत उसके वास्तविक दायरे, आबादी और अवधि के आधार पर हो। ऐसा पायलट प्राधिकरण का प्रयोग करता है, इसलिए पूर्ण प्राधिकरण की तरह पुनःप्रमाणीकरण तक प्रतीक्षा करता है; [अध्याय नौ भाग A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) System पायलट को संचालन-आरंभ मानता है। पुनःप्रमाणीकरण पायलट के वास्तविक दायरे, आबादी और अवधि के अनुसार निर्धारित होता है। इन शर्तों पर जो पायलट महत्वपूर्ण नहीं है, वह नया महत्वपूर्ण प्राधिकरण नहीं है।
 
 इसमें शामिल नहीं हैं:
 
@@ -890,7 +890,7 @@ Institutional Certification Record का पुनःप्रमाणीक�
   - **अनुमति देता है, मना नहीं करता:** स्वचालित जाँच नए प्राधिकरण को सीधे अनुमति दे सकती है या उन प्रमाणन शर्तों के साथ अनुमति दे सकती है जिनका आधार वर्तमान अभिलेख में पहले से है। वह अपने-आप कोई अवरोध ([§9.2.3 नए महत्वपूर्ण प्राधिकरण की अनुमति में अवरोध](#923-blockers-to-clearing-new-material-authority) में सूचीबद्ध) दर्ज नहीं कर सकती और न अनुमति देने से इनकार कर सकती है। जाँच संभावित अवरोध का संकेत दे सकती है, लेकिन उसे केवल प्रमुख मंच का कोई संज्ञ समीक्षक, संकेतित बात देखने के बाद, दर्ज कर सकता है।
   - **Classes A, B और C:** आधिकारिक उत्तर माने जाने से पहले प्रमुख मंच का संज्ञ समीक्षक हर अनुमति की पुष्टि करता है। यह इन वर्गों की Institution पर, और उस Institution पर भी लागू है जिसे नया प्राधिकरण इनमें से किसी वर्ग में ले आएगा। प्राप्ति-जाँच की समय-सीमा पुष्टि पर भी लागू रहती है। समीक्षक प्रमुख मंच में बैठता है, जिसके पास सत्यापन-या-अनुमोदन का आसन पहले से है और जो Institution से स्वतंत्र होना चाहिए ([§6.1 संस्थागत प्रमाणन के चार आसन](#61-four-seats-in-an-institutional-certification))।
   - **Classes L और P:** पुष्टि के बिना स्वचालित अनुमति आधिकारिक उत्तर मानी जाती है। सूचना देते ही Class P Institution को कम-से-कम Class L में पुनर्वर्गीकृत किया जाता है ([§1.1 किसका प्रमाणन होता है](#11-who-is-certified)), इसलिए उस पर Class L का नियम लागू होता है।
-  - **अपवादात्मक परिस्थितियाँ:** किसी भी वर्ग में, जाँच संभावित अवरोध का संकेत दे, जाँच यह तय न कर सके कि प्राधिकरण आच्छादित है या महत्वपूर्ण, अथवा Institution या प्रभावित संज्ञ प्राणी समीक्षा माँगे—तो मामला संज्ञ समीक्षक संभालता है। समीक्षा-अनुरोध का उत्तर [संबंधित प्राप्ति-लक्ष्य](../../core_05.040_band_continuity.md#tier-window) के भीतर दिया जाता है, जिसकी गणना अनुरोध से होती है। इससे स्तर-अवधि नहीं बढ़ती।
+  - **अपवादात्मक परिस्थितियाँ:** किसी भी वर्ग में, जाँच संभावित अवरोध का संकेत दे, जाँच यह तय न कर सके कि प्राधिकरण आच्छादित है या महत्वपूर्ण, अथवा Institution या प्रभावित संज्ञ प्राणी समीक्षा माँगे—तो मामला संज्ञ समीक्षक संभालता है। समीक्षा-अनुरोध का उत्तर [संबंधित प्राप्ति-लक्ष्य](../../definitions/timing_and_urgency.md#tier-window) के भीतर दिया जाता है, जिसकी गणना अनुरोध से होती है। इससे स्तर-अवधि नहीं बढ़ती।
   - **वही संस्थागत प्रमाणन अभिलेख और वही समयसीमाएँ:** संस्थागत प्रमाणन अभिलेख चलाए गए परीक्षण दिखाता है, इसलिए स्वचालित मंजूरी को किसी अन्य निर्णय की तरह चुनौती दी जा सकती है। स्वचालन स्वीकार-लक्ष्य या स्तर-अवधि नहीं बढ़ाता; जाँच-प्रणाली बंद हो या जवाब न दे तो अगले बुलेट के अनुसार यह चूका हुआ जवाब है। मंच जाँच के लिए वैसे ही जवाबदेह है जैसे अपने द्वारा इस्तेमाल किए जाने वाले किसी सिस्टम के लिए ([§6.3 मंच, प्रमाणक और अभिलेख कार्यालय संस्थाओं के रूप में](#63-forums-certifiers-and-record-offices-as-institutions))।
 - **प्रतीक्षा:** पुनःप्रमाणीकरण से अनुमति मिलने तक Institution नए प्राधिकरण का प्रयोग नहीं करती।
   - **हर वर्ग प्रतीक्षा करता है:** कोई वर्ग छूट नहीं पाता, और न आपातस्थिति न ही तात्कालिकता इस प्रतीक्षा को हटाती है।
@@ -938,7 +938,7 @@ flowchart TD
 
 प्रमुख मंच केवल इनमें से किसी एक अवरोध के कारण नए महत्वपूर्ण प्राधिकरण को अनुमति देने से इनकार कर सकता है। अवरोध 2 अधिकतर सामान्य तथ्य का मामला है, जिसे Charter Role Map और प्राधिकरण-शृंखला से पढ़ा जाता है; स्वचालित जाँच इसे कर सकती है ([§9.2.2 नए महत्वपूर्ण प्राधिकरण के लिए पुनःप्रमाणीकरण](#922-recertification-for-new-material-authority))। अवरोध 1, 3, 4 और 5 के लिए निर्णय आवश्यक है, इसलिए जाँच इनका संकेत दे सकती है, लेकिन इन्हें केवल संज्ञ समीक्षक दर्ज कर सकता है। हर अवरोध को नए प्राधिकरण या उसे धारण करने की Institution की तत्परता से जुड़े साक्ष्य के आधार पर दिखाना होगा, और मंच अभिलेख में बताएगा कि उसे दूर करने के लिए क्या आवश्यक है:
 
-1. **असंगत प्राधिकरण:** नया प्राधिकरण किसी [संवैधानिक बाधा](core_05_band_integrative.md#constitutional-constraint) या अधिकार-तल संरक्षण का उल्लंघन करेगा, या [§3 संपूर्ण संस्था प्रमाणन मूल्यांकन](#3-whole-institution-certification-evaluation) से [§5 अधिकार-तल और क्षेत्र मूल्यांकन](#5-rights-floor-and-domain-evaluations) तक के मूल्यांकन उसमें प्रमाणन-दोष पाते हैं, और कोई प्रमाणन शर्त समस्या को सीमित नहीं कर सकती।
+1. **असंगत प्राधिकरण:** नया प्राधिकरण किसी [संवैधानिक बाधा](definitions/corpus_and_authority.md#constitutional-constraint) या अधिकार-तल संरक्षण का उल्लंघन करेगा, या [§3 संपूर्ण संस्था प्रमाणन मूल्यांकन](#3-whole-institution-certification-evaluation) से [§5 अधिकार-तल और क्षेत्र मूल्यांकन](#5-rights-floor-and-domain-evaluations) तक के मूल्यांकन उसमें प्रमाणन-दोष पाते हैं, और कोई प्रमाणन शर्त समस्या को सीमित नहीं कर सकती।
 2. **इसके लिए जवाबदेही नहीं:** नए प्राधिकरण के लिए कोई जवाबदेह पद नामित नहीं किया जा सकता, या कोई स्वतंत्र मार्ग उस तक नहीं पहुँच सकता, जैसा [§3 संपूर्ण संस्था प्रमाणन मूल्यांकन](#3-whole-institution-certification-evaluation) (मद 3 और 5) माँगता है।
 3. **अनसुलझी असंगति और उसे सुधारने की तत्परता नहीं:** Institution की कोई वर्तमान असंगति नए प्राधिकरण से संबंधित है और अनसुलझी है, तथा [§7.3 Institution की सुधारात्मक तत्परता](#73-remediation-readiness-for-an-institution) की जाँच पाती है कि Institution स्तर-अवधियों के भीतर उसे सुधारने के लिए इच्छुक नहीं है या सक्षम नहीं है।
 4. **छिपाव:** सूचना या Institution का विवरण झूठा, गढ़ा हुआ या महत्वपूर्ण रूप से छिपाया गया है।
@@ -951,7 +951,7 @@ flowchart TD
 - मंच के लिए पुनःप्रमाणीकरण की लागत या कार्यभार; या
 - प्रकाशित मार्ग से किया गया सद्भावनापूर्ण विवाद ([अध्याय नौ भाग B §7.3.1 सुधारने की इच्छा](core_09.005_system_alignment_certification_record_process.md#731-willingness))।
 
-**रोक और ताले फिर भी लागू रहते हैं।** **Article XI-E** (*संस्थागत गठन और व्यवसाय निर्माण*) के तीन सीमित द्वार अपनी शर्तों पर लागू होते हैं। किसी नामित संज्ञ प्राणी पर [अंतरिम रोक](../../core_05.035_band_accountability.md#interim-hold) या प्रस्थिति-ताला, उसे उसके नामित मार्ग के भीतर नया प्राधिकरण ग्रहण करने या उसका प्रयोग करने से रोकता है। रोक संज्ञ प्राणी पर है, Institution पर नहीं; यह Institution के लिए अवरोध नहीं है, इसलिए किसी अन्य पदधारक के लिए प्राधिकरण को अनुमति दी जा सकती है।
+**रोक और ताले फिर भी लागू रहते हैं।** **Article XI-E** (*संस्थागत गठन और व्यवसाय निर्माण*) के तीन सीमित द्वार अपनी शर्तों पर लागू होते हैं। किसी नामित संज्ञ प्राणी पर [अंतरिम रोक](../../definitions/accountability_and_redress.md#interim-hold) या प्रस्थिति-ताला, उसे उसके नामित मार्ग के भीतर नया प्राधिकरण ग्रहण करने या उसका प्रयोग करने से रोकता है। रोक संज्ञ प्राणी पर है, Institution पर नहीं; यह Institution के लिए अवरोध नहीं है, इसलिए किसी अन्य पदधारक के लिए प्राधिकरण को अनुमति दी जा सकती है।
 
 मंजूरी न देने का निर्णय करने से पहले मंच संस्था को बाधा और साक्ष्य बताता है और स्तर-अवधि के भीतर उत्तर देने का अवसर देता है। निर्णय के कारण संस्थागत प्रमाणन अभिलेख में बताए जाते हैं ([अध्याय नौ भाग C §8.1 अभिलेख की न्यूनतम विषयवस्तु](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents))।
 
@@ -1087,11 +1087,11 @@ Institution से जुड़ी विशेष बात यह है क�
   - [अध्याय नौ भाग C §10 प्रमाणन को चुनौती देना](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) (9.010 §10), जिसमें [§10.1 मार्ग कब खुलता है](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) और [§10.2 चुनौती-योग्यता के मार्ग](core_09.010_system_alignment_certification_record_recertification.md#102-contestability-paths) शामिल हैं;
   - [अध्याय नौ भाग B §6.3 चुनौती-योग्यता शृंखला](core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*चुनौती के मार्गों का क्रम*);
   - [Article XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान और विलंब-विरोधी तल*);
-  - [क्षेत्र-विशिष्ट महत्वपूर्णता](core_05_band_oversight.md#domain-specific-materiality)।
+  - [क्षेत्र-विशिष्ट महत्वपूर्णता](definitions/materiality_and_scrutiny.md#domain-specific-materiality)।
 - अनुवर्ती: [§11](#11-relationship-to-standing)।
 - साथ पढ़ें:
-  - [Institutional Certification Record](../../core_05.040_band_continuity.md#institutional-certification-record);
-  - [चुनौती-योग्यता](../../core_05.035_band_accountability.md#contestability)।
+  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability)।
 
 </details>
 
@@ -1115,7 +1115,7 @@ Institution से जुड़ी विशेष बात यह है क�
 
 [अध्याय नौ भाग C §10.1 मार्ग कब खुलता है](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens) लागू होता है; system के स्थान पर Institution पढ़ें। मार्ग कब खुलता है और कितनी देर खुला रहता है:
 
-- **पहले से हितधारक वाली संस्था:** उसका मार्ग पहले से खुला है या संस्थागत प्रमाणन अभिलेख खुलने पर खुलता है। यह नियम [अनुच्छेद XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*चरणबद्ध अंगीकरण और अधिकार-आधार की निरंतरता*) की अंगीकरण-संक्रमण अवधि वाली संस्था और [बाद के प्रमाणन-चक्र](../../core_05.040_band_continuity.md#certification-pass) वाली संस्था पर लागू होता है।
+- **पहले से हितधारक वाली संस्था:** उसका मार्ग पहले से खुला है या संस्थागत प्रमाणन अभिलेख खुलने पर खुलता है। यह नियम [अनुच्छेद XXVIII-A](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*चरणबद्ध अंगीकरण और अधिकार-आधार की निरंतरता*) की अंगीकरण-संक्रमण अवधि वाली संस्था और [बाद के प्रमाणन-चक्र](../../definitions/system_certification.md#certification-pass) वाली संस्था पर लागू होता है।
 - **अभी हितधारक न रखने वाली संस्था:** पहला प्रमाणन परिणाम जो भी हो, प्रकाशित होने पर प्रकाशित-अभिलेख चुनौती-पथ खुलता है। इससे शुरू से चुनौती दाखिल करना और निर्भरता रोकना संभव होता है। तब तक संस्थागत प्रमाणन अभिलेख उस मार्ग को बताता है ([§6.2 मंच की भूमिकाएँ और क्रम](#62-forum-roles-and-sequence)), और समीक्षा के दौरान [§10.2 चुनौती-पथ](#102-contestability-paths) के अन्य मार्ग उपलब्ध रहते हैं।
 
 ये दोनों बिंदु अध्याय नौ भाग C §10.1 मार्ग कब खुलता है के उन बिंदुओं की जगह लेते हैं जो System के संचालन-आरंभ पर निर्भर हैं। बाकी नियम अध्याय नौ भाग C §10.1 में दिए अनुसार है। प्रभावित पक्ष वे संज्ञ प्राणी हैं जिन्हें Institution महत्वपूर्ण रूप से प्रभावित करती है या जो उस पर महत्वपूर्ण रूप से निर्भर हैं; यह मूल्यांकन से तय होता है, Institution की अपनी पहचान से नहीं। जब तक Institution के प्रभावित पक्ष हैं, मार्ग खुला रहता है; और प्रमाणन के बाद प्रभावित पक्ष पाने वाली Institution [§9 पुनःप्रमाणीकरण और पुनःखोलना](#9-recertification-and-reopening) के अंतर्गत समीक्षा फिर खोलती है। प्रभावित पक्ष होते हुए भी अभिलेख को चुनौती देने का कोई खुला मार्ग न हो, तो Institution के संरेखित होने का दावा आधारहीन है।
@@ -1138,7 +1138,7 @@ Institution से जुड़ी विशेष बात यह है क�
 Institution से जुड़ी दो विशेष बातें:
 
 - किसी System के अपने प्रमाणन को चुनौती उस System के अभिलेख तक जाती है। इसे Institution के प्रमाणन चक्र में नहीं सुना जाता।
-- Institution के वर्ग को चुनौती [क्षेत्र-विशिष्ट महत्वपूर्णता](core_05_band_oversight.md#domain-specific-materiality) के चुनौती-मार्ग से जाती है। संबंधित मुद्दों की चुनौतियाँ एक साथ, एक ही मामले के रूप में सुनी जाती हैं।
+- Institution के वर्ग को चुनौती [क्षेत्र-विशिष्ट महत्वपूर्णता](definitions/materiality_and_scrutiny.md#domain-specific-materiality) के चुनौती-मार्ग से जाती है। संबंधित मुद्दों की चुनौतियाँ एक साथ, एक ही मामले के रूप में सुनी जाती हैं।
 
 <a id="11-relationship-to-standing"></a>
 ### 11. प्रस्थिति से संबंध
@@ -1168,7 +1168,7 @@ Institution से जुड़ी दो विशेष बातें:
 
 #### 11.1 प्रस्थिति तक क्या पहुँच सकता है
 
-केवल [संस्थागत प्रमाणन अभिलेख](../../core_05.040_band_continuity.md#institutional-certification-record) ही स्थिति के लिए तथ्य भेज सकता है; वे किस ओर जाएँगे, यह [दो संवैधानिक उद्देश्यों](core_00_preamble.md#two-constitutional-aims) से तय होता है। अध्याय ग्यारह के सत्यापित-इनपुट द्वार को पार करने तक कोई बात नहीं गिनी जाती ([अध्याय ग्यारह §2.5 सत्यापित-इनपुट द्वार](core_11_standing_assessment.md#25-verified-input-gate)), जैसा नीचे [§11.3 सत्यापित-इनपुट द्वार](#113-verified-input-gate) में बताया है:
+केवल [संस्थागत प्रमाणन अभिलेख](../../definitions/institutional_certification.md#institutional-certification-record) ही स्थिति के लिए तथ्य भेज सकता है; वे किस ओर जाएँगे, यह [दो संवैधानिक उद्देश्यों](core_00_preamble.md#two-constitutional-aims) से तय होता है। अध्याय ग्यारह के सत्यापित-इनपुट द्वार को पार करने तक कोई बात नहीं गिनी जाती ([अध्याय ग्यारह §2.5 सत्यापित-इनपुट द्वार](core_11_standing_assessment.md#25-verified-input-gate)), जैसा नीचे [§11.3 सत्यापित-इनपुट द्वार](#113-verified-input-gate) में बताया है:
 
 - ऐसा Institutional Certification Record जो दिखाए कि Institution का अपना आचरण वास्तव में अधिकार-तल के अनुरूप है, **समुन्नति** पक्ष का सत्यापित इनपुट दे सकता है, जो **योगदान प्रस्थिति अभिलेख** के लिए होगा ([§11.4 योगदान प्रस्थिति अभिलेख](#114-contribution-standing-record))।
 - ऐसा Institutional Certification Record जो दर्ज करे कि Institution का गलत वर्गीकरण हुआ, उसने दोष छिपाए या अधिकार-तल को निष्फल करने वाले ढंग से संचालन किया, **जवाबदेही** पक्ष का सत्यापित इनपुट दे सकता है, जो **उल्लंघन प्रस्थिति अभिलेख** के लिए होगा ([§11.5 उल्लंघन प्रस्थिति अभिलेख](#115-violation-standing-record))।

@@ -128,7 +128,8 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
         """HTML-ANCHOR-LINK-01: the editor preview only follows heading anchors."""
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "subcore_03.075_band_continuity_2.md").write_text(
+            (root / "definitions").mkdir()
+            (root / "definitions/safety_resilience_emergency.md").write_text(
                 '<a id="safety-constraint"></a>\n\n'
                 "##### Safety (Constitutional Constraint)\n\n"
                 '<a id="safety-constraint-a"></a>\n'
@@ -137,9 +138,9 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-L — flagged](subcore_03.075_band_continuity_2.md#safety-constraint)\n"
-                "[Subcore 3-L — heading](subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)\n"
-                "[Subcore 3-L — sub-anchor](subcore_03.075_band_continuity_2.md#safety-constraint-a)\n",
+                "[Subcore 3-L — flagged](definitions/safety_resilience_emergency.md#safety-constraint)\n"
+                "[Subcore 3-L — heading](definitions/safety_resilience_emergency.md#safety-constitutional-constraint)\n"
+                "[Subcore 3-L — sub-anchor](definitions/safety_resilience_emergency.md#safety-constraint-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)
@@ -151,14 +152,14 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
         """A non-unique slug is a brittle target, so the stable id stays valid."""
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "subcore_03.075_band_continuity.md").write_text(
+            (root / "core_03.000_definitions_home.md").write_text(
                 '<a id="first"></a>\n## Repeated\n\n<a id="second"></a>\n## Repeated\n',
                 encoding="utf-8",
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-L — a](subcore_03.075_band_continuity.md#first)\n"
-                "[Subcore 3-L — b](subcore_03.075_band_continuity.md#second)\n",
+                "[Subcore 3-L — a](core_03.000_definitions_home.md#first)\n"
+                "[Subcore 3-L — b](core_03.000_definitions_home.md#second)\n",
                 encoding="utf-8",
             )
             self.assertEqual(audit(root, [source], None), [])
@@ -167,21 +168,21 @@ class LocalMarkdownFragmentAuditTests(unittest.TestCase):
         """A target must not be rewritten inside a longer sibling on the same line."""
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            (root / "subcore_03.075_band_continuity.md").write_text(
+            (root / "core_03.000_definitions_home.md").write_text(
                 '<a id="x"></a>\n\n## Long Heading\n\n<a id="x-a"></a>\n- item\n',
                 encoding="utf-8",
             )
             source = root / "START_HERE.md"
             source.write_text(
-                "[Subcore 3-L — t](subcore_03.075_band_continuity.md#x) [Subcore 3-L — a](subcore_03.075_band_continuity.md#x-a)\n",
+                "[Subcore 3-L — t](core_03.000_definitions_home.md#x) [Subcore 3-L — a](core_03.000_definitions_home.md#x-a)\n",
                 encoding="utf-8",
             )
             findings = audit(root, [source], None)
             self.assertEqual(fix_html_anchor_links(root, findings), 1)
             self.assertEqual(
                 source.read_text(encoding="utf-8"),
-                "[Subcore 3-L — t](subcore_03.075_band_continuity.md#long-heading) "
-                "[Subcore 3-L — a](subcore_03.075_band_continuity.md#x-a)\n",
+                "[Subcore 3-L — t](core_03.000_definitions_home.md#long-heading) "
+                "[Subcore 3-L — a](core_03.000_definitions_home.md#x-a)\n",
             )
             self.assertEqual(audit(root, [source], None), [])
 

@@ -12,7 +12,7 @@
 > | Parte | Archivo | Gobierna |
 > |------|------|------|
 > | **Parte A — Evaluación** | [`core_07_a_system_alignment_certification_evaluation.md`](core_07_a_system_alignment_certification_evaluation.md) | §1–§10: finalidad, clase del sistema, evaluación del sistema entero (incluido el alcance de Carta frente a límites funcionales), ganchos de evaluación de dominio, recorridos ilustrativos por clase |
-> | **Parte B — Registro y proceso** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: registro de certificación (incluidos campos de la [Carta](core_05_band_continuity.md#charter) que gobierna), transparencia/impugnabilidad, roles de foro, secuencia de supervisión, puente de trayectoria, reapertura — numeración continua del capítulo desde la Parte A §10 |
+> | **Parte B — Registro y proceso** | [`core_07_b_system_alignment_certification_record_process.md`](core_07_b_system_alignment_certification_record_process.md) | §11–§16: registro de certificación (incluidos campos de la [Carta](core_05__definitions_home.md#charter) que gobierna), transparencia/impugnabilidad, roles de foro, secuencia de supervisión, puente de trayectoria, reapertura — numeración continua del capítulo desde la Parte A §10 |
 >
 > Las anclas heredadas del antiguo Capítulo Siete de un solo archivo se conservan en los archivos de la Parte A y de la Parte B. Los enlaces genéricos al **Capítulo Siete** en otros archivos se enrutan a la parte adecuada por número de sección.
 > La formación institucional de la Carta, los campos mínimos y los deberes de revisión periódica viven en [`corpus_institutions`](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md) **CI-3.6** — el Capítulo Siete consume esos campos; no los redefine.
@@ -30,7 +30,7 @@
 *En términos sencillos: el Capítulo Siete está partido en dos — la Parte A para cómo evaluar, la Parte B para el registro y el proceso. Léanlos como un solo capítulo.*
 
 Lean primero la **Parte A** para los requisitos de evaluación; la **Parte B** para el registro, el proceso de foro y el puente de trayectoria.
-Bajo la pata **supervisión** de la Tétrada, la supervisión exige auditoría; el Capítulo Siete es un proceso de auditoría especialmente grande y de alto enjuego entre otros (revisión de alineación supervisada por foro con resultados de reconocimiento). Los pisos de auditoría siguen en el **Artículo XVI** y en la [Auditabilidad](core_05_band_oversight.md#auditability) del Capítulo Cinco.
+Bajo la pata **supervisión** de la Tétrada, la supervisión exige auditoría; el Capítulo Siete es un proceso de auditoría especialmente grande y de alto enjuego entre otros (revisión de alineación supervisada por foro con resultados de reconocimiento). Los pisos de auditoría siguen en el **Artículo XVI** y en la [Auditabilidad](definitions/transparency_and_audit.md#auditability) del Capítulo Cinco.
 - [Capítulo Siete, Parte A — Evaluación](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-part-a-certification-evaluation)
 - [Capítulo Siete, Parte B — Registro y proceso](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process)
 ---

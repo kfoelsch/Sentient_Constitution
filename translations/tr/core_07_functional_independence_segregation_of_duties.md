@@ -43,7 +43,7 @@ Yedinci Bölüm, **maddi açıdan bağlayıcı eylemler için işlevsel bağıms
 
 <br>
 
-*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](../../core_05_band_integrative.md#constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](../../core_05_band_participation.md#stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
+*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](../../definitions/corpus_and_authority.md#constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](../../core_05_band_participation.md#stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
 
 Bu bölüm, Beşinci Bölüm’de tanımlandığı üzere her [Maddi Açıdan Bağlayıcı Eylem](../../core_05_band_accountability.md#materially-binding-act) için geçerlidir. Bunlara şunlar dahildir:
 
@@ -218,7 +218,7 @@ Bu yanıt, eylemi terk etmek değil görevi yerine getirmektir. Eylem doğru kol
 
 - Üst dayanaklar: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [Şeffaflık](../../core_05_band_oversight.md#transparency); [Denetlenebilirlik](../../core_05_band_oversight.md#auditability).
 - Sonraki bölümler: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*İşlevsel ayrılık hatları*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*Yetkilendirilmiş roller ve hesap verebilirlik zincirleri*); Sekizinci ve Dokuzuncu Bölüm kayıtları.
-- Birlikte okuyun: [Tüzük](../../core_05.040_band_continuity.md) ve [On Üçüncü Bölüm §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- Birlikte okuyun: [Tüzük](../../core_03.000_definitions_home.md#continuity-band) ve [On Üçüncü Bölüm §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -352,7 +352,7 @@ Kayıtlar kimin ne yaptığını gösterir; ancak eylemin geçerli olduğunu tek
 
 - Üst dayanaklar: [§1](#1-purpose-scope-and-owner-boundary) ila [§8](#8-act-records-and-attributable-handoffs).
 - Sonraki bölümler: [Sekizinci Bölüm](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Dokuzuncu Bölüm](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [On İkinci Bölüm](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [On Üçüncü Bölüm](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](../../core_05_band_integrative.md#owner-non-relocation) ve [Önsöz’deki sorumlu kaydı](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](../../definitions/corpus_and_authority.md#owner-non-relocation) ve [Önsöz’deki sorumlu kaydı](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

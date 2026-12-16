@@ -45,7 +45,7 @@
 
 <br>
 
-*எளிய சொற்களில்: அரசியலமைப்பு செயல்முறையையோ—ஏற்கெனவே அங்கீகரிக்கப்பட்ட அமைப்பு, நிறுவனம் அல்லது வரையறுக்கப்பட்ட முடிவெடுக்கும் களத்திற்குள் பங்குதாரர் நிலை முடிவையோ—நம்புவதற்கு, அதிலுள்ள பணிகள் பிரிக்கப்பட்டிருக்க வேண்டும். இந்த அடித்தளம் [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](../../core_05_band_integrative.md#constitutional-contract-layer), [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](../../core_05_band_participation.md#stakeholder-status-and-weight) பொருந்தும். முடிவை நாடும் உணர்வுள்ளவர், பதவி, AI அமைப்பு, பங்குதாரர் குழு அல்லது பிரதிநிதி, அதே நேரத்தில் சுயாதீனமானதாகக் கூறப்படும் சரிபார்ப்பை வழங்கவோ, அந்தச் சரிபார்ப்பின் அதிகாரப்பூர்வப் பதிவைக் கட்டுப்படுத்தவோ, அதற்கெதிரான சவாலைத் தீர்மானிக்கவோ முடியாது.*
+*எளிய சொற்களில்: அரசியலமைப்பு செயல்முறையையோ—ஏற்கெனவே அங்கீகரிக்கப்பட்ட அமைப்பு, நிறுவனம் அல்லது வரையறுக்கப்பட்ட முடிவெடுக்கும் களத்திற்குள் பங்குதாரர் நிலை முடிவையோ—நம்புவதற்கு, அதிலுள்ள பணிகள் பிரிக்கப்பட்டிருக்க வேண்டும். இந்த அடித்தளம் [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](../../definitions/corpus_and_authority.md#constitutional-contract-layer), [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](../../core_05_band_participation.md#stakeholder-status-and-weight) பொருந்தும். முடிவை நாடும் உணர்வுள்ளவர், பதவி, AI அமைப்பு, பங்குதாரர் குழு அல்லது பிரதிநிதி, அதே நேரத்தில் சுயாதீனமானதாகக் கூறப்படும் சரிபார்ப்பை வழங்கவோ, அந்தச் சரிபார்ப்பின் அதிகாரப்பூர்வப் பதிவைக் கட்டுப்படுத்தவோ, அதற்கெதிரான சவாலைத் தீர்மானிக்கவோ முடியாது.*
 
 அத்தியாயம் ஐந்து வரையறுக்கும் [பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும்](../../core_05_band_accountability.md#materially-binding-act) இந்த அத்தியாயம் பொருந்தும். இதில் பின்வருவன அடங்கும்:
 
@@ -222,7 +222,7 @@ flowchart TB
 
 - மேல்நிலை: [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [வெளிப்படைத்தன்மை](../../core_05_band_oversight.md#transparency); [தணிக்கைத்திறன்](../../core_05_band_oversight.md#auditability).
 - கீழ்நிலை: [§8](#8-act-records-and-attributable-handoffs); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*செயல்பாட்டு பிரிப்பு வழிகள்*); [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*அங்கீகரிக்கப்பட்ட பங்குகளும் பொறுப்புக்கூறல் சங்கிலிகளும்*); அத்தியாயம் எட்டு மற்றும் அத்தியாயம் ஒன்பது பதிவுகள்.
-- இதனுடன் வாசிக்கவும்: [சாசனம்](../../core_05.040_band_continuity.md) மற்றும் [அத்தியாயம் பதின்மூன்று §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
+- இதனுடன் வாசிக்கவும்: [சாசனம்](../../core_03.000_definitions_home.md#continuity-band) மற்றும் [அத்தியாயம் பதின்மூன்று §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution).
 
 </details>
 
@@ -355,7 +355,7 @@ flowchart TB
 
 - மேல்நிலை: [§1](#1-purpose-scope-and-owner-boundary) முதல் [§8](#8-act-records-and-attributable-handoffs) வரை.
 - கீழ்நிலை: [அத்தியாயம் எட்டு](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [அத்தியாயம் ஒன்பது](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [அத்தியாயம் பன்னிரண்டு](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [அத்தியாயம் பதின்மூன்று](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- இதனுடன் வாசிக்கவும்: [அதிகார அடுக்கு மற்றும் உள் படிநிலை](../../core_05_band_integrative.md#owner-non-relocation) மற்றும் [முன்னுரையின் உரிமையாளர் பதிவேடு](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- இதனுடன் வாசிக்கவும்: [அதிகார அடுக்கு மற்றும் உள் படிநிலை](../../definitions/corpus_and_authority.md#owner-non-relocation) மற்றும் [முன்னுரையின் உரிமையாளர் பதிவேடு](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

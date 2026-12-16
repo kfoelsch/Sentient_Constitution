@@ -77,19 +77,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [संवैधानिक निर्णयन और विवाद समाधान](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
-- [प्रक्रियात्मक निष्पक्षता](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [O](../../core_05.055_band_participation.md#procedural-fairness-constitutional) · [M](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#procedural-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#procedural-fairness-constitutional-c)
-- [समयबद्ध समाधान](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [पुनर्स्थापनात्मक न्याय](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [लेखापरीक्षण-योग्यता](core_05_band_oversight.md#लखपरकष-यगयत) · [O](core_05_band_oversight.md#लखपरकष-यगयत) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [चुनौती-योग्यता](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [पारदर्शिता](core_05_band_oversight.md#परदरशत) · [O](core_05_band_oversight.md#परदरशत) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [संवैधानिक निर्णयन और विवाद समाधान](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [प्रक्रियात्मक निष्पक्षता](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [पुनर्स्थापनात्मक न्याय](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [O](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [पारदर्शिता](definitions/transparency_and_audit.md#परदरशत) · [O](definitions/transparency_and_audit.md#परदरशत) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
 <br>
 
-*सरल शब्दों में: **अनुच्छेद XXVI** (*समयबद्ध पूर्वव्यापी समीक्षा और पुनर्स्थापनात्मक सामंजस्य*) संघर्ष-समाधान और समीक्षा का अधिकार-तल है और **अनुच्छेद XX** (*सत्यापित उल्लंघन के बाद न्याय*) का पूरक है। जब संवेदनशील प्राणी, प्रणालियाँ या संस्थाएँ संवैधानिक अधिकार-तलों को लेकर टकराती हैं, तो उत्तर निष्पक्ष, उपयोगी और चुनौती देने योग्य प्रक्रिया है — अनिश्चितकालीन देरी या स्थायी आपातकाल नहीं। आपातकाल या गंभीर अधिकार-संघर्ष के बाद प्रणालियों को ईमानदारी से पीछे मुड़कर देखना, जो प्रकट किया जा सकता है उसे प्रकट करना, संवैधानिक टकराव अभिलेख में अधिकार-संघर्षों का समाधान करना, और वास्तविक सुरक्षा से पुनर्स्थापन को जोड़ना होगा — ऐसे समय-मानों पर जो दाँव पर लगी बातों के अनुरूप हों। [समयबद्धता](core_05_apex_timeliness_leg.md#timeliness-constitutional) हर कदम को बाध्य करती है; इसके बिना, जब तक हानि अनसुलझी रहती है, अन्य कर्तव्य खोखले हो जाते हैं।*
+*सरल शब्दों में: **अनुच्छेद XXVI** (*समयबद्ध पूर्वव्यापी समीक्षा और पुनर्स्थापनात्मक सामंजस्य*) संघर्ष-समाधान और समीक्षा का अधिकार-तल है और **अनुच्छेद XX** (*सत्यापित उल्लंघन के बाद न्याय*) का पूरक है। जब संवेदनशील प्राणी, प्रणालियाँ या संस्थाएँ संवैधानिक अधिकार-तलों को लेकर टकराती हैं, तो उत्तर निष्पक्ष, उपयोगी और चुनौती देने योग्य प्रक्रिया है — अनिश्चितकालीन देरी या स्थायी आपातकाल नहीं। आपातकाल या गंभीर अधिकार-संघर्ष के बाद प्रणालियों को ईमानदारी से पीछे मुड़कर देखना, जो प्रकट किया जा सकता है उसे प्रकट करना, संवैधानिक टकराव अभिलेख में अधिकार-संघर्षों का समाधान करना, और वास्तविक सुरक्षा से पुनर्स्थापन को जोड़ना होगा — ऐसे समय-मानों पर जो दाँव पर लगी बातों के अनुरूप हों। [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional) हर कदम को बाध्य करती है; इसके बिना, जब तक हानि अनसुलझी रहती है, अन्य कर्तव्य खोखले हो जाते हैं।*
 
 यह अनुच्छेद [संवैधानिक चतुष्टय](../../core_00.000_preamble.md#constitutional-tetrad) को **अनुच्छेद XX** (*सत्यापित उल्लंघन के बाद न्याय*) के अंतर्गत न्याय उपायों के बाद या उनके साथ-साथ, और [अध्याय पंद्रह §6.1 आपात उपाय और निरंतरता का भार](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden) के अंतर्गत आपात उपायों पर लागू करता है; यह [दो संवैधानिक उद्देश्यों](../../core_00.000_preamble.md#two-constitutional-aims) — **समृद्धि** और **निरंतरता** — तथा [भौतिक दाँव](../../core_00.000_preamble.md#material-stake) के अनुपात में है:
 
@@ -97,7 +97,7 @@ flowchart TB
 - **भागीदारी** — उपयोगी अधिकार-संघर्ष और पुनर्स्थापनात्मक-सामंजस्य मार्गों के माध्यम से (**अनुच्छेद XXVI-B** (*अधिकार-संघर्ष प्रक्रिया और पुनर्स्थापनात्मक सामंजस्य*));
 - **जवाबदेही** — कारणयुक्त अभिलेख, आनुपातिक सुधार और प्रतीकात्मक सुधार को वास्तविक सुधार का विकल्प न बनाने के माध्यम से (**अनुच्छेद XXVI-B** (*अधिकार-संघर्ष प्रक्रिया और पुनर्स्थापनात्मक सामंजस्य*)).
 
-[समयबद्धता](core_05_apex_timeliness_leg.md#timeliness-constitutional) ऊपर दिए गए संवैधानिक स्तंभों को काटते हुए लागू होती है और उन्हें प्रभावी बनाती है: महत्त्वपूर्ण समस्याओं को **अनुच्छेद XXVI-C** (*समयबद्ध समाधान और विलंब-विरोधी न्यूनतम मानक*) के तहत महत्त्व के अनुपात वाली समय-सीमाओं में आगे बढ़ना चाहिए। यदि समीक्षा, टकराव-समाधान या उपचार वैध औचित्य के बिना रुक जाए, तो औपचारिक भागीदारी, निरीक्षण या जवाबदेही संरचनाएँ इस अनुच्छेद को पूरा नहीं करतीं ([समयबद्धता](core_05_apex_timeliness_leg.md#timeliness-constitutional-a), अध्याय पाँच)।
+[समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional) ऊपर दिए गए संवैधानिक स्तंभों को काटते हुए लागू होती है और उन्हें प्रभावी बनाती है: महत्त्वपूर्ण समस्याओं को **अनुच्छेद XXVI-C** (*समयबद्ध समाधान और विलंब-विरोधी न्यूनतम मानक*) के तहत महत्त्व के अनुपात वाली समय-सीमाओं में आगे बढ़ना चाहिए। यदि समीक्षा, टकराव-समाधान या उपचार वैध औचित्य के बिना रुक जाए, तो औपचारिक भागीदारी, निरीक्षण या जवाबदेही संरचनाएँ इस अनुच्छेद को पूरा नहीं करतीं ([समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), अध्याय पाँच)।
 
 संवैधानिक अधिकार-न्यूनतम मानकों को प्रभावित करने वाले संवेदनशील प्राणियों, प्रणालियों और संस्थाओं के बीच विवाद ऐसी प्रक्रियाओं से हल किए जा सकने चाहिए जो:
 - पारदर्शी हों;
@@ -106,7 +106,7 @@ flowchart TB
 - चुनौती-योग्य हों;
 - व्यवहार में उपयोगी हों।
 
-संवैधानिक अर्थ में निर्णयन और विवाद समाधान को **अध्याय पाँच** में [*निर्णयन और विवाद समाधान*](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) और [*समयबद्ध समाधान*](../../core_05.035_band_accountability.md#timely-resolution-constitutional) के रूप में परिभाषित किया गया है; ये [*जवाबदेही, चुनौती-योग्यता, निर्णयन और विवाद समाधान, सामूहिक जवाबदेही विफलता तथा अपरिहार्य परिस्थिति*](core_05_apex_accountability_leg.md#accountability) समूह के सदस्य हैं।
+संवैधानिक अर्थ में निर्णयन और विवाद समाधान को **अध्याय पाँच** में [*निर्णयन और विवाद समाधान*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) और [*समयबद्ध समाधान*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) के रूप में परिभाषित किया गया है; ये [*जवाबदेही, चुनौती-योग्यता, निर्णयन और विवाद समाधान, सामूहिक जवाबदेही विफलता तथा अपरिहार्य परिस्थिति*](definitions/apex_accountability_leg.md#accountability) समूह के सदस्य हैं।
 
 *अनुच्छेद के निकटवर्ती प्रावधान:*
 
@@ -133,9 +133,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [लेखापरीक्षण-योग्यता](core_05_band_oversight.md#लखपरकष-यगयत) · [O](core_05_band_oversight.md#लखपरकष-यगयत) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [सत्य (संवैधानिक बाध्यता)](core_05_band_oversight.md#सतय-सवधनक-बधन) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [O](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#सतय-सवधनक-बधन) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -173,9 +173,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [पुनर्स्थापनात्मक न्याय](../../core_05.035_band_accountability.md#restorative-justice) · [O](../../core_05.035_band_accountability.md#restorative-justice) · [M](../../core_05.035_band_accountability.md#restorative-justice-a) · [A](../../core_05.035_band_accountability.md#restorative-justice-a) · [C](../../core_05.035_band_accountability.md#restorative-justice-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [चुनौती-योग्यता](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [पुनर्स्थापनात्मक न्याय](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -214,12 +214,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [समयबद्ध समाधान](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
-- [निर्णयन और विवाद समाधान](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [O](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#adjudication-and-dispute-resolution-constitutional-c)
+- [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [निर्णयन और विवाद समाधान](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [संवैधानिक दक्षता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [टाले जा सकने वाला बोझ](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [समाधान-मार्गों पर कब्ज़ा](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [महत्त्व-निर्धारण](core_05_band_oversight.md#ततवकत-नरधरण) · [O](core_05_band_oversight.md#ततवकत-नरधरण) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [समाधान-मार्गों पर कब्ज़ा](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [महत्त्व-निर्धारण](definitions/materiality_and_scrutiny.md#ततवकत-नरधरण) · [O](definitions/materiality_and_scrutiny.md#ततवकत-नरधरण) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -275,9 +275,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [पारदर्शिता](core_05_band_oversight.md#परदरशत) · [O](core_05_band_oversight.md#परदरशत) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [हितधारक](../../core_05.055_band_participation.md#stakeholder) · [O](../../core_05.055_band_participation.md#stakeholder) · [M](../../core_05.055_band_participation.md#stakeholder-a) · [A](../../core_05.055_band_participation.md#stakeholder-a) · [C](../../core_05.055_band_participation.md#stakeholder-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [पारदर्शिता](definitions/transparency_and_audit.md#परदरशत) · [O](definitions/transparency_and_audit.md#परदरशत) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [हितधारक](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -307,9 +307,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [पारदर्शिता](core_05_band_oversight.md#परदरशत) · [O](core_05_band_oversight.md#परदरशत) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [चुनौती-योग्यता](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [पारदर्शिता](definitions/transparency_and_audit.md#परदरशत) · [O](definitions/transparency_and_audit.md#परदरशत) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -374,11 +374,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [साक्ष्य-संरक्षण](core_05_band_oversight.md#सकषय-सरकषण) · [O](core_05_band_oversight.md#सकषय-सरकषण) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [साक्ष्य-संरक्षण](definitions/transparency_and_audit.md#सकषय-सरकषण) · [O](definitions/transparency_and_audit.md#सकषय-सरकषण) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -455,9 +455,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -499,8 +499,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [लेखापरीक्षण-योग्यता](core_05_band_oversight.md#लखपरकष-यगयत) · [O](core_05_band_oversight.md#लखपरकष-यगयत) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [जवाबदेही](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [O](definitions/transparency_and_audit.md#लखपरकष-यगयत) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [प्रतिवर्तनीयता](../../core_05.040_band_continuity.md#reversibility-constitutional) · [O](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
 </details>
@@ -536,10 +536,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [मूलभूत निष्पक्षता](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [O](../../core_05.055_band_participation.md#substantive-fairness-constitutional) · [M](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [A](../../core_05.055_band_participation.md#substantive-fairness-constitutional-a) · [C](../../core_05.055_band_participation.md#substantive-fairness-constitutional-c)
-- [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [आवश्यकता](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [आनुपातिकता](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [मूलभूत निष्पक्षता](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -561,7 +561,7 @@ flowchart TB
 - **अनिवार्य सुरक्षा-व्यवस्थाएँ:** संक्रमण-दायरे में वंचना या प्रोत्साहन कार्यक्रम को यह पूरा करना होगा:
   - [**सबसे कम प्रतिबंधकारी, समय-सीमित और समीक्षा-योग्य बाध्यता सिद्धांत**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle), तथा प्रदर्शित **आवश्यकता** और **आनुपातिकता**;
   - शीघ्र सूचना, बताए गए कारण और व्यवहार्य चुनौती-मार्ग; और
-  - **अनुच्छेद VI-C** तथा **V-B** और [मूलभूत निष्पक्षता](../../core_05.055_band_participation.md#substantive-fairness-constitutional) के तहत **भेदभावपूर्ण**, **बहाने पर आधारित** या **चयनात्मक** प्रवर्तन से सुरक्षा।
+  - **अनुच्छेद VI-C** तथा **V-B** और [मूलभूत निष्पक्षता](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) के तहत **भेदभावपूर्ण**, **बहाने पर आधारित** या **चयनात्मक** प्रवर्तन से सुरक्षा।
 - **प्रतिबंधकारी प्रभाव का नियम:** जिसका मुख्य प्रभाव सुधार, प्रतिपूर्ति, संरक्षण या आगे की सुरक्षा से आगे बढ़े, ऐसी वंचना या पाबंदी पर **अनुच्छेद XX-B** (*प्रतिबंधों के न्यूनतम मानक*) लागू होता है।
 - **विनाशकारी निपटान का न्यूनतम मानक:** संक्रमण हानि रोकने के लिए संपत्ति को अलग रख या रोक सकता है — लेकिन उसे हमेशा के लिए छीनना, नष्ट करना या संवेदनशील प्राणी के आर्थिक हित को मिटाना बहुत ऊँचा मानक माँगता है। इसके लिए आवश्यक है:
   - अधिक मजबूत, दर्ज कारण;

@@ -23,20 +23,20 @@
 
 - [จตุรภาพตามรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — **การมีส่วนร่วม**, **การกำกับดูแลตรวจสอบ**, **ความรับผิดรับชอบ** และ **ความทันเวลา** โดยปรับระดับตาม[เดิมพันที่มีนัยสำคัญ](core_00_preamble.md#material-stake)
 - [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00_preamble.md#two-constitutional-aims) — [ความรุ่งเรือง](core_00_preamble.md#flourishing) และ[ความต่อเนื่อง](core_00_preamble.md#continuity) (เป้าหมายด้าน **ความต่อเนื่อง** ตามรัฐธรรมนูญ ซึ่งต่างจากความต่อเนื่องเชิงปฏิบัติการหรือเชิงโพรโทคอลในส่วนอื่นของคลังเอกสาร)
-- [เดิมพันที่มีนัยสำคัญ](core_00_preamble.md#material-stake) — การปรับระดับผลกระทบ การพึ่งพา และความเสี่ยงสำหรับหน้าที่ตามจตุรภาพ ให้อ่านร่วมกับสาระสำคัญเชิงบูรณาการ ([สาระสำคัญ](../../core_05.050_band_oversight.md#materiality)) และรายการในบทที่ห้าด้านล่าง
+- [เดิมพันที่มีนัยสำคัญ](core_00_preamble.md#material-stake) — การปรับระดับผลกระทบ การพึ่งพา และความเสี่ยงสำหรับหน้าที่ตามจตุรภาพ ให้อ่านร่วมกับสาระสำคัญเชิงบูรณาการ ([สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality)) และรายการในบทที่ห้าด้านล่าง
 
 **คำนิยามตัวแทนในบทที่ห้า** (การทำให้ O/M/A/C บรรลุผล — ตรวจสอบย้อนกลับในบทที่สองถึงสี่เมื่อเกี่ยวข้องอย่างมีนัยสำคัญ):
 
 - [ความเป็นอยู่ที่ดี](../../core_05.040_band_continuity.md#wellbeing) (เป้าหมายด้านความรุ่งเรือง)
-- [การกำกับดูแลตรวจสอบ](../../core_05.020_apex_oversight_leg.md#oversight), [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability), [ความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#contestability), [ธรรมาภิบาล](../../core_05.035_band_accountability.md#governance), [ธรรมาภิบาลที่ปรับตามระดับการจัดประเภท](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก)
-- [สาระสำคัญ](core_05_band_oversight.md#ทเปนสาระ), [ผลกระทบที่มีนัยสำคัญ](core_05_band_oversight.md#ผลกระทบทเปนสาระ), [ความเสี่ยงที่มีนัยสำคัญ](core_05_band_oversight.md#ความเสยงทเปนสาระ), [สาระสำคัญ](../../core_05.050_band_oversight.md#materiality) (วิดเจ็ตใช้ป้าย **สาระสำคัญ**), [สาระสำคัญเชิงระบบ](../../core_05.040_band_continuity.md#systemic-materiality) — กลุ่ม: [สาระสำคัญ ผลกระทบ ความเสี่ยง และความเที่ยงตรงของตัวแทน](core_05_band_oversight.md#ความเปนสาระ-ผลกระทบ-ความเสยง-และความครบถวนของตวแทนวด)
+- [การกำกับดูแลตรวจสอบ](../../definitions/apex_oversight_leg.md#oversight), [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability), [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability), [ธรรมาภิบาล](../../core_05.035_band_accountability.md#governance), [ธรรมาภิบาลที่ปรับตามระดับการจัดประเภท](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก)
+- [สาระสำคัญ](definitions/materiality_and_scrutiny.md#ทเปนสาระ), [ผลกระทบที่มีนัยสำคัญ](definitions/materiality_and_scrutiny.md#ผลกระทบทเปนสาระ), [ความเสี่ยงที่มีนัยสำคัญ](definitions/materiality_and_scrutiny.md#ความเสยงทเปนสาระ), [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) (วิดเจ็ตใช้ป้าย **สาระสำคัญ**), [สาระสำคัญเชิงระบบ](../../core_05.040_band_continuity.md#systemic-materiality) — กลุ่ม: [สาระสำคัญ ผลกระทบ ความเสี่ยง และความเที่ยงตรงของตัวแทน](definitions/materiality_and_scrutiny.md#ความเปนสาระ-ผลกระทบ-ความเสยง-และความครบถวนของตวแทนวด)
 
 **กลุ่มหลักในบทที่ห้าที่ขึ้นต่อ §3** (กลุ่มที่ต้องเรียกใช้ร่วมกัน — อ่านกับบทที่สองถึงสี่เมื่อเกี่ยวข้องอย่างมีนัยสำคัญ):
 
-- [สถานะและน้ำหนักของผู้มีส่วนได้เสีย](../../core_05.055_band_participation.md#stakeholder-status-and-weight) (ชั้นการมีส่วนร่วมของระบบผู้มีส่วนได้เสีย)
-- [ชั้นสัญญาตามรัฐธรรมนูญ](core_05_band_integrative.md#ชนสญญาทางรฐธรรมนญ) และ [สถาปัตยกรรมธรรมาภิบาล การกำกับดูแลตรวจสอบ การพึ่งพา การกระจายอำนาจ การกระจุกตัว โครงสร้างตลาด และความเที่ยงตรงของเส้นทางออก](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
-- [คลังเอกสารและลำดับชั้นอำนาจ](core_05_band_integrative.md#defi1-คลงขอความและกองอำนาจ)
-- [ความรับผิดรับชอบ ความสามารถในการโต้แย้ง และความล้มเหลวของความรับผิดรับชอบร่วมกัน](core_05_apex_accountability_leg.md#accountability)
+- [สถานะและน้ำหนักของผู้มีส่วนได้เสีย](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) (ชั้นการมีส่วนร่วมของระบบผู้มีส่วนได้เสีย)
+- [ชั้นสัญญาตามรัฐธรรมนูญ](definitions/corpus_and_authority.md#ชนสญญาทางรฐธรรมนญ) และ [สถาปัตยกรรมธรรมาภิบาล การกำกับดูแลตรวจสอบ การพึ่งพา การกระจายอำนาจ การกระจุกตัว โครงสร้างตลาด และความเที่ยงตรงของเส้นทางออก](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
+- [คลังเอกสารและลำดับชั้นอำนาจ](definitions/corpus_and_authority.md#defi1-คลงขอความและกองอำนาจ)
+- [ความรับผิดรับชอบ ความสามารถในการโต้แย้ง และความล้มเหลวของความรับผิดรับชอบร่วมกัน](definitions/apex_accountability_leg.md#accountability)
 
 **CJS-3** (*คลังกลุ่มการปฏิบัติงาน (oDef)*) — เข็มทิศกลุ่มการปฏิบัติงานสำหรับคำศัพท์ปฏิบัติการร่วมข้ามการนำไปใช้ ให้อ่านร่วมกับจตุรภาพ เป้าหมาย และการปรับระดับตามเดิมพันที่มีนัยสำคัญของบทนี้:
 
@@ -53,7 +53,7 @@
 
 - **เมื่อหลักการขัดแย้งกัน** ([§13 กระบวนการแก้ไขความขัดแย้งทางรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ)): ความปลอดภัยและความจริงมาก่อน และการชั่งน้ำหนักอื่นทุกกรณีต้องรักษาจตุรภาพไว้ แทนที่จะทำให้อ่อนแอลงเพื่อให้ได้ข้อยุติที่ง่าย
 - **เมื่อผลักคุณค่าหนึ่งไปไกลเกินควร** ([§14 ข้อห้ามการลบล้างโดยเด็ดขาด](#14-prohibition-on-absolute-override)): ห้ามใช้คุณค่าใดหรือเป้าหมายใดในสองประการเพื่อทำให้องค์ประกอบหนึ่งว่างเปล่าต่ำกว่าระดับที่เดิมพันที่มีนัยสำคัญกำหนด
-- **เมื่ออ่านหรือนำรัฐธรรมนูญไปใช้** ([§15 การตีความรัฐธรรมนูญ](#15-constitutional-interpretation)): การเปลี่ยนชื่อ แบ่งแยก หรือเปลี่ยนเส้นทางการกระทำเดิมไม่อาจหลีกเลี่ยงข้อกำหนดได้ และให้ตีความความกำกวมไปในทาง[ผลในการคุ้มครองอย่างเต็มที่](../../core_05.045_band_integrative.md#fullest-protective-effect)
+- **เมื่ออ่านหรือนำรัฐธรรมนูญไปใช้** ([§15 การตีความรัฐธรรมนูญ](#15-constitutional-interpretation)): การเปลี่ยนชื่อ แบ่งแยก หรือเปลี่ยนเส้นทางการกระทำเดิมไม่อาจหลีกเลี่ยงข้อกำหนดได้ และให้ตีความความกำกวมไปในทาง[ผลในการคุ้มครองอย่างเต็มที่](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)
 
 **ส่วน B กำหนดองค์ประกอบแต่ละข้อไว้ที่ใด** ร่องรอยของแต่ละส่วนระบุองค์ประกอบทั้งหมดที่เกี่ยวข้อง ตารางนี้ระบุตำแหน่งหลัก
 
@@ -81,7 +81,7 @@
 
 - อ่านร่วมกับ: [จตุรภาพตามรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — การมีส่วนร่วม การกำกับดูแลตรวจสอบ ความรับผิดรับชอบ และความทันเวลาในกระบวนการ การเปิดเผยข้อมูล การจัดการความขัดแย้งทางรัฐธรรมนูญ และการเยียวยา; ปรับระดับตาม[เดิมพันที่มีนัยสำคัญ](core_00_preamble.md#material-stake)
 - หลักการต้นทาง: [3. วัตถุประสงค์พื้นฐาน: ความเป็นอยู่ที่ดี](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [4 ความปลอดภัย](core_01_a_values_principles.md#4-safety-harm-constraint), [5 ความจริง](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint), [6. ความไว้วางใจ](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [7. เสรีภาพ (ความสามารถในการกระทำที่มีขอบเขต)](core_01_a_values_principles.md#7-freedom-bounded-agency), และ [§16 การดูแลรับผิดชอบอย่างลึกซึ้ง](core_01_c_stewardship_capacity_principles.md#16-การดแลรบผดชอบโดยละเอยด)
-- ผลต่อเนื่อง: [13.2.1 การคงไว้ซึ่งความซื่อตรงทางญาณวิทยา](#1321-การธำรงความซอตรงเชงญาณวทยา), [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record), [จุดยืนชั่วคราวโดยปริยาย](#default-interim-posture), และ [14. ข้อห้ามการลบล้างโดยเด็ดขาด](#14-prohibition-on-absolute-override)
+- ผลต่อเนื่อง: [13.2.1 การคงไว้ซึ่งความซื่อตรงทางญาณวิทยา](#1321-การธำรงความซอตรงเชงญาณวทยา), [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record), [จุดยืนชั่วคราวโดยปริยาย](#default-interim-posture), และ [14. ข้อห้ามการลบล้างโดยเด็ดขาด](#14-prohibition-on-absolute-override)
 - ผลต่อเนื่อง: ใช้กำกับความขัดแย้งข้ามบทความทั่วทั้ง[บทที่หก: สิทธิขั้นพื้นฐาน](core_06_rights_part_a.md#บททหก-สทธพนฐาน)
   - อ่านร่วมกับ[มาตรา XXIV: การตีความรัฐธรรมนูญ การทบทวน และมาตรการป้องกันการครอบงำ](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) และ[มาตรา XX: ความยุติธรรมหลังการละเมิดที่ได้รับการยืนยัน](core_06_rights_part_d.md#article-xx-justice-after-verified-violation)
   - ใช้เมื่อเกิดคำถามเกี่ยวกับการทบทวน ภาวะฉุกเฉิน หรือความขัดแย้งทางรัฐธรรมนูญ
@@ -91,11 +91,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision) · [O](../../core_05.045_band_integrative.md#constitutional-collision) · [M](../../core_05.045_band_integrative.md#constitutional-collision-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-c)
-- [การมีส่วนร่วม](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [การกำกับดูแลตรวจสอบ](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [ความทันเวลา](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [ความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-c)
+- [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [การกำกับดูแลตรวจสอบ](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [ความทันเวลา](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -104,9 +104,9 @@
 *กล่าวอย่างเข้าใจง่าย: ความขัดแย้งทางรัฐธรรมนูญย่อมเกิดขึ้นได้ — **ความปลอดภัย** และ **ความจริง** มาก่อน หลังจากนั้น ข้อจำกัดต้องได้สัดส่วน จำเป็น ลดความเสียหายให้เหลือน้อยที่สุด และจำกัดให้น้อยที่สุดเท่าที่ทำได้ ห้ามปกปิดความจริงเพื่อความสบายใจ; ห้ามลิดรอนความเป็นส่วนตัวเพื่อความสะดวก; ข้อจำกัดเสรีภาพอยู่ภายใต้[§7.1 วินัยในการจำกัดสิทธิ](core_01_a_values_principles.md#71-limitation-discipline); ความขัดแย้งทางรัฐธรรมนูญเกี่ยวกับสิทธิต้องมีแบบทดสอบการตัดสินใจที่บันทึกไว้; และไม่นับตัวชี้วัดที่บิดเบือนความจริงเรื่องการปฏิบัติตามข้อกำหนด การปรับให้เหมาะที่สุดในช่วงเวลาสั้น ๆ ไม่อาจผ่านการประเมินตาม[บทที่แปด §3.2 ข้อจำกัดความสอดคล้องด้านเวลา](core_07_a_system_alignment_certification_evaluation.md#32-time-consistency-constraint) **§13.1** (*หลักการชั่งน้ำหนักแกนหลัก*) ถึง **§13.3** (*การลดภาระที่หลีกเลี่ยงได้ให้เหลือน้อยที่สุด*) กำหนดกฎการชั่งน้ำหนัก ข้อจำกัดด้านการเปิดเผยข้อมูลและความเป็นส่วนตัว และกระบวนการจัดการความขัดแย้งทางรัฐธรรมนูญ*
 
 ส่วน B รักษาจตุรภาพให้ครบถ้วนในสามสถานการณ์:
-- **[ความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision) (ส่วนนี้):** แก้ไขความขัดแย้งโดยไม่ทำให้องค์ประกอบใดอ่อนแอลง
+- **[ความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision) (ส่วนนี้):** แก้ไขความขัดแย้งโดยไม่ทำให้องค์ประกอบใดอ่อนแอลง
 - **การใช้อำนาจเกินขอบเขต ([§14 ข้อห้ามการลบล้างโดยเด็ดขาด](#14-prohibition-on-absolute-override)):** ห้ามใช้คุณค่าใดคุณค่าหนึ่ง รวมถึงเป้าหมายใดเป้าหมายหนึ่ง เพื่อครอบงำคุณค่าอื่นหรือทำให้องค์ประกอบหนึ่งกลวงเปล่าต่ำกว่าที่เดิมพันที่มีนัยสำคัญกำหนด
-- **การอ่านและการใช้ ([§15 การตีความรัฐธรรมนูญ](#15-constitutional-interpretation)):** ห้ามเปลี่ยนชื่อ แบ่งแยก หรือเปลี่ยนเส้นทางการกระทำเดียวกันเพื่อหลีกเลี่ยงข้อกำหนด และให้ตีความความกำกวมไปในทาง[ผลในการคุ้มครองอย่างเต็มที่](../../core_05.045_band_integrative.md#fullest-protective-effect)
+- **การอ่านและการใช้ ([§15 การตีความรัฐธรรมนูญ](#15-constitutional-interpretation)):** ห้ามเปลี่ยนชื่อ แบ่งแยก หรือเปลี่ยนเส้นทางการกระทำเดียวกันเพื่อหลีกเลี่ยงข้อกำหนด และให้ตีความความกำกวมไปในทาง[ผลในการคุ้มครองอย่างเต็มที่](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)
 
 เมื่อคุณค่าหรือข้อจำกัดขัดแย้งกัน:
 - **ลำดับความสำคัญ:** **ความปลอดภัย** และ **ความจริง** มีลำดับเหนือกว่าเมื่อไม่อาจแก้ไขความขัดแย้งได้โดยไม่ละเมิดสองสิ่งนี้
@@ -167,8 +167,8 @@ flowchart TB
 
 *ขอบเขต.* [§13.1 หลักการหลักว่าด้วยการแลกเปลี่ยน](#131-หลกการหลกวาดวยการแลกเปลยน) — คำจำกัดความของความจำเป็น การลดความเสียหาย และความเสียหายในลำดับการแลกเปลี่ยน
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [การลดความเสียหาย (การเลือกสิ่งที่ต้องแลก)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [การลดความเสียหาย (การเลือกสิ่งที่ต้องแลก)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [ความเสียหาย](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -228,10 +228,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความเป็นไปได้](../../core_05.035_band_accountability.md#feasibility) · [O](../../core_05.035_band_accountability.md#feasibility) · [M](../../core_05.035_band_accountability.md#feasibility-a) · [A](../../core_05.035_band_accountability.md#feasibility-a) · [C](../../core_05.035_band_accountability.md#feasibility-c)
-- [เสรีภาพ (ความสามารถในการกำหนดตนเองภายใต้ขอบเขต)](../../core_05.055_band_participation.md#freedom-bounded-agency) · [O](../../core_05.055_band_participation.md#freedom-bounded-agency) · [M](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [A](../../core_05.055_band_participation.md#freedom-bounded-agency-a) · [C](../../core_05.055_band_participation.md#freedom-bounded-agency-c)
-- [ความสามารถในการกำหนดตนเองอย่างมีความหมาย](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความเป็นไปได้](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
+- [เสรีภาพ (ความสามารถในการกำหนดตนเองภายใต้ขอบเขต)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [ความสามารถในการกำหนดตนเองอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -254,7 +254,7 @@ flowchart TB
 - การประหยัดค่าใช้จ่ายเพียงอย่างเดียวในกรณีที่สิทธิได้รับผลกระทบอย่างเป็นสาระสำคัญ;
 - ข้อเท็จจริงที่ว่ามีข้อจำกัดนั้นอยู่แล้ว
 
-**ขอบเขต** อนุวรรคนี้ใช้กับข้อจำกัดตามรัฐธรรมนูญทุกกรณี ไม่ได้จำกัดเฉพาะบริบทการปะทะกันทางรัฐธรรมนูญตาม[§13.1.5 กระบวนการเมื่อสิทธิขัดแย้งกัน](#1315-rights-collision-decision-test) เมื่อข้อจำกัดส่งผลกระทบอย่างเป็นสาระสำคัญต่อ[เสรีภาพ (ความสามารถในการกำหนดตนเองภายใต้ขอบเขต)](../../core_05.055_band_participation.md#freedom-bounded-agency) [ความสามารถในการกำหนดตนเองอย่างมีความหมาย](../../core_05.055_band_participation.md#meaningful-agency) หรือ[ความยินยอม](../../core_05.055_band_participation.md#consent) การแสดงเหตุผลด้านความจำเป็นต้องเข้มงวดในระดับที่สอดคล้องกัน
+**ขอบเขต** อนุวรรคนี้ใช้กับข้อจำกัดตามรัฐธรรมนูญทุกกรณี ไม่ได้จำกัดเฉพาะบริบทการปะทะกันทางรัฐธรรมนูญตาม[§13.1.5 กระบวนการเมื่อสิทธิขัดแย้งกัน](#1315-rights-collision-decision-test) เมื่อข้อจำกัดส่งผลกระทบอย่างเป็นสาระสำคัญต่อ[เสรีภาพ (ความสามารถในการกำหนดตนเองภายใต้ขอบเขต)](../../definitions/agency_consent_expression.md#freedom-bounded-agency) [ความสามารถในการกำหนดตนเองอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency) หรือ[ความยินยอม](../../definitions/agency_consent_expression.md#consent) การแสดงเหตุผลด้านความจำเป็นต้องเข้มงวดในระดับที่สอดคล้องกัน
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 การลดอันตรายให้เหลือน้อยที่สุด
 <details>
@@ -267,7 +267,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การลดอันตรายให้เหลือน้อยที่สุด (การเลือกข้อแลกเปลี่ยน)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
+- [การลดอันตรายให้เหลือน้อยที่สุด (การเลือกข้อแลกเปลี่ยน)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [อันตราย](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [ความสมบูรณ์ของระบบนิเวศ](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [ขีดความสามารถในการฟื้นฟูระบบนิเวศ](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -320,7 +320,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [ความเสี่ยง](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [อันตรายที่ไม่อาจย้อนคืน](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [ความเสี่ยงต่อการดำรงอยู่](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -328,8 +328,8 @@ flowchart TB
 - [การติดตรึงเชิงระบบ](../../core_05.040_band_continuity.md#systemic-lock-in) · [O](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [A](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
 - [ความสามารถในการย้อนกลับ](../../core_05.040_band_continuity.md#reversibility) · [O](../../core_05.040_band_continuity.md#reversibility) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [A](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [การพึ่งพา](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [การกำกับดูแล](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
 
 </details>
 
@@ -337,13 +337,13 @@ flowchart TB
 
 *พูดง่าย ๆ: ความได้สัดส่วนตรวจว่าขนาดของข้อจำกัดเหมาะกับขนาดของอันตรายที่มุ่งจัดการหรือไม่ แม้ทางเลือกที่จำเป็นและลดอันตรายก็ยังไม่ผ่าน หากขอบเขต ระยะเวลา หรือความเข้มข้นไม่เหมาะกับสิ่งที่เสี่ยงอยู่จริง ยิ่งความเสี่ยงย้อนคืนไม่ได้ เป็นระบบ หรือก่อการพึ่งพามากขึ้น ก็ยิ่งต้องมีเหตุผลและการกำกับดูแลที่เข้มแข็งขึ้น กฎการกำกับดูแลที่เหมาะสมเดียวกันใช้กับอำนาจด้วย: อำนาจที่ได้รับอนุญาตมากขึ้นหรือบทบาทที่มีผลกระทบสูงขึ้นต้องเพิ่มความรับผิดและการกำกับดูแล ไม่ใช่ลดลง.*
 
-ข้อจำกัดต่อ**คุณค่า**ตามรัฐธรรมนูญ — รวมถึงการคุ้มครอง**พื้นสิทธิ**ใน**บทที่หก** และหลักการกับการคุ้มครองอื่นที่อยู่ภายใต้การชั่งดุลตาม[§13 กระบวนการแก้ไขความขัดแย้งตามรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ) — ต้องได้สัดส่วนกับขนาดและความเป็นไปได้ของ**อันตราย**หรือ**ผลกระทบเชิงระบบ**ที่มุ่งจัดการโดยชอบด้วยเหตุผล และต้องสอดคล้องกับ[ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality)ใน**บทที่ห้า**
+ข้อจำกัดต่อ**คุณค่า**ตามรัฐธรรมนูญ — รวมถึงการคุ้มครอง**พื้นสิทธิ**ใน**บทที่หก** และหลักการกับการคุ้มครองอื่นที่อยู่ภายใต้การชั่งดุลตาม[§13 กระบวนการแก้ไขความขัดแย้งตามรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ) — ต้องได้สัดส่วนกับขนาดและความเป็นไปได้ของ**อันตราย**หรือ**ผลกระทบเชิงระบบ**ที่มุ่งจัดการโดยชอบด้วยเหตุผล และต้องสอดคล้องกับ[ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality)ใน**บทที่ห้า**
 
 **เกณฑ์ขั้นต่ำของการจัดประเภท.** ห้ามกำกับดูแลระบบใดในระดับต่ำกว่าที่การจัดประเภทสูงสุดซึ่งใช้บังคับกำหนด ป้ายกำกับทางปกครองที่ต่ำกว่าไม่อาจลดระดับการตรวจสอบที่การจัดประเภทสูงสุดซึ่งใช้บังคับด้านความเสี่ยง การพึ่งพา สิทธิ หรือผลกระทบเชิงระบบกำหนดได้
 
-**ความรับผิดรับชอบที่ปรับตามอำนาจ.** ความได้สัดส่วนยังห้ามการกำกับดูแลอย่างไม่เพียงพอต่อผู้ที่มีอำนาจที่ได้รับอนุญาตมากกว่า บทบาทที่มีผลสำคัญ หรืออิทธิพลเชิงสถาบันด้วย ความเข้มข้นของ[ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability)และ[การกำกับดูแล](core_05_apex_oversight_leg.md#oversight-constitutional)ต้องเพิ่มขึ้นตามอำนาจนั้น ไม่ใช่ลดลง
+**ความรับผิดรับชอบที่ปรับตามอำนาจ.** ความได้สัดส่วนยังห้ามการกำกับดูแลอย่างไม่เพียงพอต่อผู้ที่มีอำนาจที่ได้รับอนุญาตมากกว่า บทบาทที่มีผลสำคัญ หรืออิทธิพลเชิงสถาบันด้วย ความเข้มข้นของ[ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability)และ[การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional)ต้องเพิ่มขึ้นตามอำนาจนั้น ไม่ใช่ลดลง
 
-**เกณฑ์ที่ยกระดับ.** เมื่อการกระทำก่อให้เกิดความเสี่ยงต่ออันตรายที่ไม่อาจย้อนคืน การติดตรึงเชิงระบบ ความเสี่ยงต่อการดำรงอยู่ หรือการสูญเสียขีดความสามารถในการฟื้นฟูระบบนิเวศอย่างไม่อาจย้อนคืน ระบบต้องใช้[การตรวจสอบอย่างเข้มข้น](../../core_05.050_band_oversight.md#heightened-scrutiny)และเกณฑ์ที่ยกระดับสำหรับการให้เหตุผลรองรับและความสามารถในการย้อนกลับ เมื่อทำได้
+**เกณฑ์ที่ยกระดับ.** เมื่อการกระทำก่อให้เกิดความเสี่ยงต่ออันตรายที่ไม่อาจย้อนคืน การติดตรึงเชิงระบบ ความเสี่ยงต่อการดำรงอยู่ หรือการสูญเสียขีดความสามารถในการฟื้นฟูระบบนิเวศอย่างไม่อาจย้อนคืน ระบบต้องใช้[การตรวจสอบอย่างเข้มข้น](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny)และเกณฑ์ที่ยกระดับสำหรับการให้เหตุผลรองรับและความสามารถในการย้อนกลับ เมื่อทำได้
 
 **การยกระดับเพิ่มเติม.** ต้องยกระดับเกณฑ์เหล่านั้นอีกเมื่อมีตัวบ่งชี้ที่เกี่ยวข้องอย่างมีนัยสำคัญ ได้แก่:
 - การเผชิญความเสี่ยงต่อการย้อนคืนไม่ได้
@@ -365,12 +365,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
 - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [O](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) · [M](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [A](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-a) · [C](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing-c)
+- [ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [ความโหดร้าย](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [อันตราย](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [อันตรายที่ไม่อาจย้อนคืนได้](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -386,7 +386,7 @@ flowchart TB
 
 ###### หลักการว่าด้วยศักดิ์ศรี
 
-**หลักศักดิ์ศรี** หลักสองข้อต่อไปนี้คือ [หลักขั้นต่ำของพื้นสิทธิ](#rights-floor-minimums-principle) และ [หลักกระบวนการที่ไม่ลดทอนศักดิ์ศรี](#anti-degrading-process-principle) ทั้งสองทำให้ [ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค](../../core_05.055_band_participation.md#dignity-and-equal-moral-standing) เป็นขั้นต่ำที่เด็ดขาดร่วมกัน: สิ่งใดที่ห้ามพรากจาก sentient ใดอย่างถาวร และต้องปฏิบัติต่อ sentient อย่างไรในทุกกระบวนการ การเข้าถึงปัจจัยยังชีพขั้นต่ำและสิทธิพื้นฐานในการโต้แย้ง ทบทวน และอุทธรณ์อยู่ในหลักศักดิ์ศรี เพราะเป็นเงื่อนไขขั้นต่ำในการปฏิบัติต่อบุคคลในฐานะผู้มีสถานะที่ต้องนำมาคำนึง สถานะที่เสมอภาคและเหตุอันได้รับความคุ้มครองซึ่งห้ามใช้ปฏิเสธสถานะนั้นระบุไว้ใน [Article VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค*).
+**หลักศักดิ์ศรี** หลักสองข้อต่อไปนี้คือ [หลักขั้นต่ำของพื้นสิทธิ](#rights-floor-minimums-principle) และ [หลักกระบวนการที่ไม่ลดทอนศักดิ์ศรี](#anti-degrading-process-principle) ทั้งสองทำให้ [ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) เป็นขั้นต่ำที่เด็ดขาดร่วมกัน: สิ่งใดที่ห้ามพรากจาก sentient ใดอย่างถาวร และต้องปฏิบัติต่อ sentient อย่างไรในทุกกระบวนการ การเข้าถึงปัจจัยยังชีพขั้นต่ำและสิทธิพื้นฐานในการโต้แย้ง ทบทวน และอุทธรณ์อยู่ในหลักศักดิ์ศรี เพราะเป็นเงื่อนไขขั้นต่ำในการปฏิบัติต่อบุคคลในฐานะผู้มีสถานะที่ต้องนำมาคำนึง สถานะที่เสมอภาคและเหตุอันได้รับความคุ้มครองซึ่งห้ามใช้ปฏิเสธสถานะนั้นระบุไว้ใน [Article VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*ศักดิ์ศรีและสถานะทางศีลธรรมที่เสมอภาค*).
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -422,7 +422,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) · [O](../../core_05.045_band_integrative.md#constitutional-collision-record) · [M](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [A](../../core_05.045_band_integrative.md#constitutional-collision-record-a) · [C](../../core_05.045_band_integrative.md#constitutional-collision-record-c)
+- [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [O](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) · [M](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [A](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-a) · [C](../../definitions/interpretation_and_compliance.md#constitutional-collision-record-c)
 
 </details>
 
@@ -439,7 +439,7 @@ flowchart TB
 - **เป็นการชั่วคราว เว้นแต่ได้รับอนุญาตไว้อย่างชัดแจ้ง:** ข้อจำกัดต้องเป็นการชั่วคราว เว้นแต่กฎพื้นสิทธิที่เข้มงวดยิ่งกว่าจะอนุญาตให้จำกัดระยะยาวไว้อย่างชัดแจ้ง
 - **มีแนวทางฟื้นคืน:** เมื่อทำได้ ข้อจำกัดต้องระบุระยะเวลาหรือรอบการทบทวน พร้อมเงื่อนไขการฟื้นคืน การยกเลิก หรือการประเมินใหม่ที่เชื่อมโยงกับหลักฐาน สถานการณ์ที่เปลี่ยนไป หรือความคลาดเคลื่อนจากผลลัพธ์ที่คาดหมายซึ่งสังเกตพบ
 <a id="1315-rights-collision-decision-test"></a>
-**บันทึกความขัดแย้งตามรัฐธรรมนูญและความสามารถในการสร้างเหตุผลกลับคืน.** เมื่อใช้ลำดับการชั่งน้ำหนัก (§13.1.1 (*ความจำเป็น*) ถึง §13.1.5 (*หลักข้อจำกัดที่จำกัดน้อยที่สุด มีกรอบเวลา และทบทวนได้*)) กับข้อจำกัดที่มีสาระสำคัญหรือความขัดแย้งตามรัฐธรรมนูญ ผลการวินิจฉัยต้องจัดทำ [บันทึกความขัดแย้งตามรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) ที่บันทึกไว้และตรวจสอบได้ (เรียกสั้น ๆ ว่า **บันทึกความขัดแย้ง**) โดยชัดเจนพอให้ฝ่ายที่ได้รับผลกระทบและผู้ทบทวนเข้าใจ โต้แย้ง และสร้างเหตุผลของการตัดสินขึ้นใหม่ได้โดยอิสระ อย่างน้อยบันทึกต้องมี:
+**บันทึกความขัดแย้งตามรัฐธรรมนูญและความสามารถในการสร้างเหตุผลกลับคืน.** เมื่อใช้ลำดับการชั่งน้ำหนัก (§13.1.1 (*ความจำเป็น*) ถึง §13.1.5 (*หลักข้อจำกัดที่จำกัดน้อยที่สุด มีกรอบเวลา และทบทวนได้*)) กับข้อจำกัดที่มีสาระสำคัญหรือความขัดแย้งตามรัฐธรรมนูญ ผลการวินิจฉัยต้องจัดทำ [บันทึกความขัดแย้งตามรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) ที่บันทึกไว้และตรวจสอบได้ (เรียกสั้น ๆ ว่า **บันทึกความขัดแย้ง**) โดยชัดเจนพอให้ฝ่ายที่ได้รับผลกระทบและผู้ทบทวนเข้าใจ โต้แย้ง และสร้างเหตุผลของการตัดสินขึ้นใหม่ได้โดยอิสระ อย่างน้อยบันทึกต้องมี:
 - **กฎที่ใช้บังคับและข้อเท็จจริงที่เป็นเหตุ:** บทบัญญัติรัฐธรรมนูญที่ใช้อ้างอิงและข้อเท็จจริงสำคัญที่ทำให้บทบัญญัตินั้นมีผลใช้บังคับ
 - **ทางเลือกที่พิจารณา:** ทางเลือกที่เป็นไปได้จริงในสาระสำคัญ รวมถึงการไม่ดำเนินการ พร้อมเหตุผลที่ปฏิเสธแต่ละทางเลือกอย่างชัดแจ้ง — เพื่อให้เป็นไปตามข้อกำหนดการวิเคราะห์ทางเลือกใน [§13.1.1 ความจำเป็น](#1311-ความจำเปน)
 - **หลักฐานและการจัดการความไม่แน่นอน:** หลักฐานที่สนับสนุนความจำเป็น ลักษณะของอันตราย และความได้สัดส่วนของทางเลือกที่เลือก รวมถึงวิธีจัดการกับความไม่แน่นอน
@@ -453,7 +453,7 @@ flowchart TB
 ข้อจำกัดด้านการรักษาความลับของบันทึกความขัดแย้งต้องเป็นไปตาม [§13.2 ข้อจำกัดการเปิดเผยเชิงญาณวิทยา](#132-ขอจำกดในการเปดเผยขอมลเชงญาณวทยา) ในกรณีที่ไม่สามารถเปิดเผยต่อสาธารณะได้อย่างครบถ้วน ต้องคงการเปิดเผยบางส่วนให้มากที่สุดเท่าที่ทำได้ พร้อมทั้งให้ผู้ตรวจสอบอิสระเข้าถึงข้อมูลได้
 
 <a id="default-interim-posture"></a>
-**แนวทางชั่วคราวโดยปริยายระหว่างรอการวินิจฉัยความขัดแย้งทางรัฐธรรมนูญ** จนกว่ากระบวนการ[บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record)และ[มาตรา XXIV](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) (*การตีความรัฐธรรมนูญ การทบทวน และมาตรการป้องกันการครอบงำ*) จะวินิจฉัยความขัดแย้งทางรัฐธรรมนูญ รูปแบบการพักเรื่องจะถูกกำหนดไว้ตายตัว เพื่อไม่ให้ผู้ดูแลสร้างผู้ชนะขึ้นมาเองด้วยการด้นสด:
+**แนวทางชั่วคราวโดยปริยายระหว่างรอการวินิจฉัยความขัดแย้งทางรัฐธรรมนูญ** จนกว่ากระบวนการ[บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)และ[มาตรา XXIV](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) (*การตีความรัฐธรรมนูญ การทบทวน และมาตรการป้องกันการครอบงำ*) จะวินิจฉัยความขัดแย้งทางรัฐธรรมนูญ รูปแบบการพักเรื่องจะถูกกำหนดไว้ตายตัว เพื่อไม่ให้ผู้ดูแลสร้างผู้ชนะขึ้นมาเองด้วยการด้นสด:
 
 - **เก็บรักษาหลักฐาน:** อย่าทำให้ความขัดแย้งทางรัฐธรรมนูญหมดประเด็นด้วยการลบ การรั่วไหล หรือการเผยแพร่ที่ย้อนคืนไม่ได้
 - **ระงับขั้นตอนที่ย้อนคืนไม่ได้** ซึ่งจะทำให้การตีความที่ขัดกันฝ่ายหนึ่งไม่สามารถใช้ได้ — อย่าดำเนินขั้นตอนที่ย้อนคืนไม่ได้ หากการดำเนินการนั้นจะปิดความขัดแย้งทางรัฐธรรมนูญ ทำให้ฝ่ายหนึ่งหมดความหมาย หรือสร้างผู้ชนะก่อนที่การตีความจะได้รับการวินิจฉัย
@@ -478,14 +478,14 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความซื่อตรงเชิงญาณวิทยา](core_05_band_oversight.md#ความครบถวนของความร) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ความซื่อตรงเชิงญาณวิทยา](definitions/truth_and_publication.md#ความครบถวนของความร) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [ความไว้วางใจ](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [ความเป็นส่วนตัว (ด้านข้อมูล)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [สาระสำคัญ](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [ความสามารถในการคาดการณ์](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ความสามารถในการคาดการณ์](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -506,14 +506,14 @@ flowchart TB
   - ประโยชน์ของสถาบัน
 - **การเปิดเผยล่าช้า** และ **การเปิดเผยแบบจำกัด** — อนุญาตเฉพาะเมื่อ:
   - เป็นไปตามเงื่อนไขของ [§13.2.1 การธำรงความซื่อตรงเชิงญาณวิทยา](#1321-การธำรงความซอตรงเชงญาณวทยา);
-  - เป็นไปตาม [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) และ [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality); และ
-  - รักษา [ความซื่อตรงเชิงญาณวิทยา](core_05_band_oversight.md#ความครบถวนของความร) ให้ได้มากที่สุดเท่าที่ทำได้
+  - เป็นไปตาม [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) และ [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality); และ
+  - รักษา [ความซื่อตรงเชิงญาณวิทยา](definitions/truth_and_publication.md#ความครบถวนของความร) ให้ได้มากที่สุดเท่าที่ทำได้
 - **การจำกัดการเปิดเผยเพื่อคุ้มครองความเป็นส่วนตัว** ตาม [§13.2.3 ความเป็นส่วนตัวและการกำหนดตนเองด้านข้อมูล](#1323-ความเปนสวนตวและการกำหนดตนเองดานขอมล):
   - อนุญาตเฉพาะตาม [หลักการจำกัดให้น้อยที่สุด มีกรอบเวลา และตรวจสอบทบทวนได้](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle);
-  - เมื่อความเป็นส่วนตัวขัดแย้งกับความโปร่งใส การตรวจสอบ ความปลอดภัย หรือความรับผิดรับชอบ ให้แก้ไขความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record);
+  - เมื่อความเป็นส่วนตัวขัดแย้งกับความโปร่งใส การตรวจสอบ ความปลอดภัย หรือความรับผิดรับชอบ ให้แก้ไขความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record);
   - ความเป็นส่วนตัวไม่ได้อยู่ใต้สิทธิหรือประโยชน์อื่นโดยอัตโนมัติ
 
-ข้อจำกัดที่มีเหตุผลรองรับทุกประการต้องรักษามิติ **การกำกับดูแล** ของ [จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) ผ่านบันทึกที่ได้รับการคุ้มครอง (รวมถึง [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) สำหรับข้อจำกัดนั้นเอง) การทบทวนอย่างเป็นอิสระ การเข้าถึงอย่างปลอดภัย การปกปิดบางส่วน การเปิดเผยล่าช้า หรือมาตรการคุ้มครองที่เทียบเคียงกัน ต้อง **ไม่** ทำลาย [ความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#contestability) โดยได้รับข้อมูลครบถ้วน หรือหน้าที่ด้านความโปร่งใส การตรวจสอบ หรือการทบทวนตาม **บทที่หก** เว้นแต่ในขอบเขตที่ [§13.2.1 การธำรงความซื่อตรงเชิงญาณวิทยา](#1321-การธำรงความซอตรงเชงญาณวทยา) อนุญาตไว้อย่างชัดแจ้ง
+ข้อจำกัดที่มีเหตุผลรองรับทุกประการต้องรักษามิติ **การกำกับดูแล** ของ [จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) ผ่านบันทึกที่ได้รับการคุ้มครอง (รวมถึง [บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) สำหรับข้อจำกัดนั้นเอง) การทบทวนอย่างเป็นอิสระ การเข้าถึงอย่างปลอดภัย การปกปิดบางส่วน การเปิดเผยล่าช้า หรือมาตรการคุ้มครองที่เทียบเคียงกัน ต้อง **ไม่** ทำลาย [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) โดยได้รับข้อมูลครบถ้วน หรือหน้าที่ด้านความโปร่งใส การตรวจสอบ หรือการทบทวนตาม **บทที่หก** เว้นแต่ในขอบเขตที่ [§13.2.1 การธำรงความซื่อตรงเชิงญาณวิทยา](#1321-การธำรงความซอตรงเชงญาณวทยา) อนุญาตไว้อย่างชัดแจ้ง
 
 ข้อจำกัดที่เกี่ยวกับความปลอดภัยในการเผยแพร่ การเข้าถึงข้อมูล การเปิดเผยวิธีการ หรือวัสดุสำหรับทำซ้ำ อยู่ภายใต้ข้อกำหนดนี้และ [§5.1 การสอบถามและสนับสนุนการตัดสินใจที่อิงวิทยาศาสตร์](core_01_a_values_principles.md#51-science-informed-inquiry-and-decision-support) ข้อจำกัดดังกล่าวต้อง **ไม่** กลายเป็นวิธีกดหลักฐานที่ไม่พึงประสงค์ ซ่อนข้อบกพร่องด้านความปลอดภัย หรือสร้างภาพว่ามีฉันทามติ
 
@@ -533,12 +533,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความซื่อตรงเชิงญาณวิทยา](core_05_band_oversight.md#ความครบถวนของความร) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [สาระสำคัญ](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [ความสามารถในการคาดการณ์](../../core_05.050_band_oversight.md#foreseeability) · [O](../../core_05.050_band_oversight.md#foreseeability) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความซื่อตรงเชิงญาณวิทยา](definitions/truth_and_publication.md#ความครบถวนของความร) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ความสามารถในการคาดการณ์](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -570,8 +570,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
 - [ความไว้วางใจ](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ความซื่อตรงเชิงญาณวิทยา](core_05_band_oversight.md#ความครบถวนของความร) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความซื่อตรงเชิงญาณวิทยา](definitions/truth_and_publication.md#ความครบถวนของความร) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -587,9 +587,9 @@ flowchart TB
 
 - อ่านควบคู่กับ [จตุรธรรมนูญรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — เสาหลักด้าน**การมีส่วนร่วม** (ความเป็นส่วนตัวเป็นรากฐานของเสรีภาพในการแสดงออกและการรวมกลุ่ม); เสาหลักด้าน**การกำกับดูแล** (การล่วงล้ำความเป็นส่วนตัวต้องตรวจสอบได้ด้วย); เสาหลักด้าน**ความรับผิดรับชอบ** (เมื่อความเป็นส่วนตัวขัดแย้งกับความโปร่งใส การตรวจสอบ ความปลอดภัย หรือความรับผิดรับชอบ ให้แก้ไขความขัดแย้งทางรัฐธรรมนูญโดยบันทึกไว้ในระเบียนความขัดแย้งทางรัฐธรรมนูญ ไม่ใช่ถือว่าความเป็นส่วนตัวด้อยกว่า); ปรับสัดส่วนตาม[ประโยชน์ได้เสียที่มีสาระสำคัญ](core_00_preamble.md#material-stake)
 - หลักการต้นทาง: [7. เสรีภาพ (ความเป็นผู้กระทำที่มีขอบเขต)](core_01_a_values_principles.md#7-freedom-bounded-agency), [4. ความปลอดภัย](core_01_a_values_principles.md#4-safety-harm-constraint), [5. ความจริง](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) และ [§13.2 ข้อจำกัดการเปิดเผยเชิงญาณวิทยา](#132-ขอจำกดในการเปดเผยขอมลเชงญาณวทยา)
-- ผลสืบเนื่อง: [**Def.C3** ความเป็นส่วนตัว (ด้านข้อมูล) — หัวหน้ากลุ่มระดับเดียวกัน](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) รวมถึง[ความเป็นส่วนตัว (ด้านข้อมูล)](../../core_05.040_band_continuity.md#privacy-informational), [ขอบเขตสถานะภายในที่ได้รับการคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) และ[ขอบเขตการสอดส่อง](../../core_05.040_band_continuity.md#surveillance-boundary)
+- ผลสืบเนื่อง: [**Def.C2** ความเป็นส่วนตัว (ด้านข้อมูล) — หัวหน้ากลุ่มระดับเดียวกัน](../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) รวมถึง[ความเป็นส่วนตัว (ด้านข้อมูล)](../../core_05.040_band_continuity.md#privacy-informational), [ขอบเขตสถานะภายในที่ได้รับการคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) และ[ขอบเขตการสอดส่อง](../../core_05.040_band_continuity.md#surveillance-boundary)
 - ผลสืบเนื่อง: [มาตรา VII-A](core_06_rights_part_b.md#มาตรา-vii-a-การเปนเจาของรางกายของตนเอง) (*การเป็นเจ้าของร่างกายของตนเอง*); [มาตรา VII-B](core_06_rights_part_b.md#มาตรา-vii-b-การเปนเจาของจตใจของตนเอง) (*การเป็นเจ้าของจิตใจของตนเอง*); [มาตรา IX](core_06_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*สิทธิในภาพลักษณ์ ข้อมูลจากประสบการณ์ และการเผยแพร่*); [มาตรา X-A](core_06_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*ความเป็นผู้กระทำและเสรีภาพจากการบงการ*); [มาตรา XIV-A](core_06_rights_part_c.md#มาตรา-xiv-a-การรกษาความปลอดภย-ความฉลาด-และขดจำกดอำนาจแอบแฝง) (*ข้อจำกัดด้านความมั่นคง ข่าวกรอง และอำนาจลับ*)
-- อ่านควบคู่กับ [§13.1.5 หลักการจำกัดที่ก่อข้อจำกัดน้อยที่สุด มีกรอบเวลา และตรวจสอบได้](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); และ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) เมื่อความเป็นส่วนตัวขัดแย้งกับความโปร่งใส การตรวจสอบ ความปลอดภัย หรือประโยชน์ตามรัฐธรรมนูญอื่น
+- อ่านควบคู่กับ [§13.1.5 หลักการจำกัดที่ก่อข้อจำกัดน้อยที่สุด มีกรอบเวลา และตรวจสอบได้](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle); และ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) เมื่อความเป็นส่วนตัวขัดแย้งกับความโปร่งใส การตรวจสอบ ความปลอดภัย หรือประโยชน์ตามรัฐธรรมนูญอื่น
 
 </details>
 
@@ -599,15 +599,15 @@ flowchart TB
 - [ความเป็นส่วนตัว (ด้านข้อมูล)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [ขอบเขตสถานะภายในที่ได้รับการคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [ขอบเขตการสอดส่อง](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [ความยินยอม](../../core_05.055_band_participation.md#consent) · [O](../../core_05.055_band_participation.md#consent) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [A](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [ความยินยอม](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
 <br>
 
-*กล่าวอย่างง่าย: ความเป็นส่วนตัวเป็นประโยชน์ที่มีน้ำหนักตามรัฐธรรมนูญ ไม่ใช่เพียงการไม่มีการเปิดเผยข้อมูล ระบบต้องไม่รวบรวม อนุมาน รวม เก็บรักษา หรือใช้ข้อมูลส่วนบุคคลและข้อมูลความสัมพันธ์เกินกว่าที่ความจำเป็นและความได้สัดส่วนจะรองรับได้ เมื่อความเป็นส่วนตัวขัดแย้งกับหน้าที่ด้านความโปร่งใส การตรวจสอบ ความปลอดภัย หรือความรับผิดรับชอบ ให้แก้ไขความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) ไม่ใช่ถือว่าความเป็นส่วนตัวด้อยกว่าโดยอัตโนมัติ การสอดส่องที่ทำให้ความเป็นผู้กระทำ การรวมกลุ่ม หรือการแสดงออกถูกยับยั้ง ต้องปฏิบัติตามหลักความจำเป็นและการจำกัดให้น้อยที่สุดเช่นเดียวกับการจำกัดสิทธิอื่น*
+*กล่าวอย่างง่าย: ความเป็นส่วนตัวเป็นประโยชน์ที่มีน้ำหนักตามรัฐธรรมนูญ ไม่ใช่เพียงการไม่มีการเปิดเผยข้อมูล ระบบต้องไม่รวบรวม อนุมาน รวม เก็บรักษา หรือใช้ข้อมูลส่วนบุคคลและข้อมูลความสัมพันธ์เกินกว่าที่ความจำเป็นและความได้สัดส่วนจะรองรับได้ เมื่อความเป็นส่วนตัวขัดแย้งกับหน้าที่ด้านความโปร่งใส การตรวจสอบ ความปลอดภัย หรือความรับผิดรับชอบ ให้แก้ไขความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) ไม่ใช่ถือว่าความเป็นส่วนตัวด้อยกว่าโดยอัตโนมัติ การสอดส่องที่ทำให้ความเป็นผู้กระทำ การรวมกลุ่ม หรือการแสดงออกถูกยับยั้ง ต้องปฏิบัติตามหลักความจำเป็นและการจำกัดให้น้อยที่สุดเช่นเดียวกับการจำกัดสิทธิอื่น*
 
 **ความเป็นส่วนตัวในฐานะประโยชน์ตามรัฐธรรมนูญ** ความเป็นส่วนตัว — รวมถึงความเป็นส่วนตัวด้านข้อมูล พื้นที่ และความสัมพันธ์ ตลอดจนเสรีภาพจากการสอดส่องที่ไม่มีเหตุอันสมควร — เป็นประโยชน์ที่มีน้ำหนักตามรัฐธรรมนูญและสนับสนุน**เสรีภาพ** ([§7 เสรีภาพ (ความเป็นผู้กระทำที่มีขอบเขต)](core_01_a_values_principles.md#7-freedom-bounded-agency)), **ศักดิ์ศรี** ([มาตรา VI-A](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม*)) และเงื่อนไขของความเป็นผู้กระทำที่มีความหมายและการมีส่วนร่วมโดยปราศจากการบังคับ ความเป็นส่วนตัวมีน้ำหนักตามรัฐธรรมนูญโดยอิสระในกลไกการชั่งน้ำหนักและความขัดแย้งทางรัฐธรรมนูญของส่วนนี้
 
@@ -624,7 +624,7 @@ flowchart TB
 **การสอดส่องและติดตาม** ระบบติดตาม สังเกต บันทึก และอนุมานที่ส่งผลอย่างมีนัยสำคัญต่อความเป็นผู้กระทำ การรวมกลุ่ม หรือการแสดงออกของสิ่งมีชีวิตที่มีความรู้สึก ต้องปฏิบัติตาม[**หลักการจำกัดที่ก่อข้อจำกัดน้อยที่สุด มีกรอบเวลา และตรวจสอบได้**](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle) การติดตามต้องไม่เลือกปฏิบัติโดยไม่แยกแยะ เป็นความลับ ไม่มีกำหนดสิ้นสุด หรือเป็นเงื่อนไขของการใช้ระบบที่สิ่งมีชีวิตที่มีความรู้สึกต้องพึ่งพา หากวิธีที่รบกวนน้อยกว่าสามารถทำงานได้ ห้ามใช้การติดตามหากทำให้สิ่งมีชีวิตที่มีความรู้สึกไม่กล้าพูด รวมตัว หรือใช้เสรีภาพอื่นที่รัฐธรรมนูญฉบับนี้คุ้มครอง
 
 **ความเป็นส่วนตัวเมื่อขัดแย้งทางรัฐธรรมนูญกับประโยชน์อื่น** อาจจำกัดความเป็นส่วนตัวเมื่อเกิดความขัดแย้งอย่างมีนัยสำคัญกับ **ความปลอดภัย**, **ความจริง**, หน้าที่ด้านความโปร่งใสและการตรวจสอบ พันธกรณีด้านความรับผิดรับชอบ หรือประโยชน์ตามรัฐธรรมนูญอื่นที่มีน้ำหนักเท่ากันหรือมากกว่า
-- การจำกัดดังกล่าวต้องเป็นไปตามข้อกำหนดของ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) รวมถึง:
+- การจำกัดดังกล่าวต้องเป็นไปตามข้อกำหนดของ[ระเบียนความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) รวมถึง:
   - ทางเลือกที่จัดทำเป็นเอกสาร;
   - การเลือกมาตรการที่จำกัดน้อยที่สุด;
   - ขอบเขตที่มีกรอบเวลา; และ
@@ -643,15 +643,15 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">การอ้างอิง</span></strong></summary>
 
-- อ่านควบคู่กับ [จตุรธรรมนูญรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — เสาหลักด้าน**การกำกับดูแล** ([การเบี่ยงเบนของค่าแทน](core_05_band_oversight.md#ความคลาดของตวแทนวด) เป็นศัพท์ในหมวดการกำกับดูแล; ตัวชี้วัดที่ไม่ติดตามวัตถุประสงค์ตามรัฐธรรมนูญอีกต่อไปไม่อาจรองรับคำกล่าวอ้างเรื่องการปฏิบัติตามได้); เสาหลักด้าน**ความรับผิดรับชอบ** (การแก้ไขต้องมีการยกระดับปัญหาและทบทวนที่จัดทำเป็นเอกสาร); ปรับสัดส่วนตาม[ประโยชน์ได้เสียที่มีสาระสำคัญ](core_00_preamble.md#material-stake) เมื่อมีนัยสำคัญ
+- อ่านควบคู่กับ [จตุรธรรมนูญรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — เสาหลักด้าน**การกำกับดูแล** ([การเบี่ยงเบนของค่าแทน](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) เป็นศัพท์ในหมวดการกำกับดูแล; ตัวชี้วัดที่ไม่ติดตามวัตถุประสงค์ตามรัฐธรรมนูญอีกต่อไปไม่อาจรองรับคำกล่าวอ้างเรื่องการปฏิบัติตามได้); เสาหลักด้าน**ความรับผิดรับชอบ** (การแก้ไขต้องมีการยกระดับปัญหาและทบทวนที่จัดทำเป็นเอกสาร); ปรับสัดส่วนตาม[ประโยชน์ได้เสียที่มีสาระสำคัญ](core_00_preamble.md#material-stake) เมื่อมีนัยสำคัญ
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การเบี่ยงเบนของค่าแทน](core_05_band_oversight.md#ความคลาดของตวแทนวด) · [O](core_05_band_oversight.md#ความคลาดของตวแทนวด) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
-- [ความมีสาระสำคัญ](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [การเบี่ยงเบนของค่าแทน](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) · [O](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
+- [ความมีสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -659,7 +659,7 @@ flowchart TB
 
 *พูดง่าย ๆ: เมื่อมาตรวัดเบี่ยงเบนจากสิ่งที่ตั้งใจวัด การพึ่งพามาตรวัดนั้นอีกต่อไปไม่นับเป็นการปฏิบัติตาม ต้องแก้ไขความเบี่ยงเบนในบันทึกทางการ พร้อมบันทึกการยกระดับเรื่องและการทบทวน.*
 
-ตัวชี้วัด คะแนน หรือช่องทำเครื่องหมายเป็นเพียงสิ่งแทนของเรื่องจริง หากหลักฐานที่มีนัยสำคัญแสดงว่าสิ่งแทนนั้นหยุดติดตามสิ่งที่ตั้งใจวัด (สิ่งที่รัฐธรรมนูญให้ความสำคัญจริง) คำกล่าวอ้างเรื่องการปฏิบัติตามที่อาศัยสิ่งนั้นย่อมไม่นับ ช่องว่างนี้เรียกว่า[การเบี่ยงเบนของค่าแทน](core_05_band_oversight.md#ความคลาดของตวแทนวด) คำกล่าวอ้างยังคงใช้ไม่ได้จนกว่าจะแก้ไขปัญหา
+ตัวชี้วัด คะแนน หรือช่องทำเครื่องหมายเป็นเพียงสิ่งแทนของเรื่องจริง หากหลักฐานที่มีนัยสำคัญแสดงว่าสิ่งแทนนั้นหยุดติดตามสิ่งที่ตั้งใจวัด (สิ่งที่รัฐธรรมนูญให้ความสำคัญจริง) คำกล่าวอ้างเรื่องการปฏิบัติตามที่อาศัยสิ่งนั้นย่อมไม่นับ ช่องว่างนี้เรียกว่า[การเบี่ยงเบนของค่าแทน](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) คำกล่าวอ้างยังคงใช้ไม่ได้จนกว่าจะแก้ไขปัญหา
 
 การแก้ไขจะถือว่ามีผลก็ต่อเมื่อบันทึกไว้:
 - **ตรวจสอบย้อนกลับได้:** เป็นไปตามกฎการตรวจสอบย้อนกลับใน[บทที่สี่](core_04_burden_traceability_verification.md) และคำจำกัดความของค่าแทนในบทที่ห้า เพื่อให้ทุกคนเห็นได้ว่าอะไรผิดและเปลี่ยนแปลงอะไร
@@ -672,7 +672,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">การติดตามย้อนกลับ</span></strong></summary>
 
 - ต้นทาง: [§13.1 หลักการชั่งดุลหลัก](#131-หลกการหลกวาดวยการแลกเปลยน) (ใช้หลังจากปฏิบัติตามลำดับการชั่งดุลแล้ว); [§17 การดูแลรับผิดชอบต่อผลที่ตามมา](core_01_c_stewardship_capacity_principles.md#17-การกำกบดแลอยางรบผดชอบทมผลสำคญ-บทบาทของผกำกบดแล); [§9.2 ประสิทธิภาพตามรัฐธรรมนูญ](core_01_a_values_principles.md#92-ประสทธภาพตามรฐธรรมนญ).
-- อ่านร่วมกับ: กลุ่มการวัดผลการดำเนินงานตามรัฐธรรมนูญ (*ภาระที่หลีกเลี่ยงได้ในฐานะการวัดผลตามรัฐธรรมนูญ*); [จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — ด้าน **การมีส่วนร่วม** (ภาระที่รัฐธรรมนูญไม่ได้กำหนดให้จำเป็นจะจำกัด[การมีอำนาจกระทำอย่างมีความหมาย](../../core_05.055_band_participation.md#meaningful-agency)); ด้าน **ความทันท่วงที** (ความล่าช้าที่หลีกเลี่ยงได้ถือเป็นภาระที่หลีกเลี่ยงได้); ด้าน **การกำกับดูแล** และ **ความรับผิดรับชอบ** (ภาระที่อ้างว่ารัฐธรรมนูญกำหนดให้จำเป็นต้องเป็นไปตามข้อกำหนดด้านหลักฐานและการตรวจสอบย้อนกลับของบทที่สี่ เพื่อให้ตรวจสอบและโต้แย้งได้); การปรับระดับตาม[ส่วนได้เสียที่เป็นสาระสำคัญ](core_00_preamble.md#material-stake).
+- อ่านร่วมกับ: กลุ่มการวัดผลการดำเนินงานตามรัฐธรรมนูญ (*ภาระที่หลีกเลี่ยงได้ในฐานะการวัดผลตามรัฐธรรมนูญ*); [จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) — ด้าน **การมีส่วนร่วม** (ภาระที่รัฐธรรมนูญไม่ได้กำหนดให้จำเป็นจะจำกัด[การมีอำนาจกระทำอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency)); ด้าน **ความทันท่วงที** (ความล่าช้าที่หลีกเลี่ยงได้ถือเป็นภาระที่หลีกเลี่ยงได้); ด้าน **การกำกับดูแล** และ **ความรับผิดรับชอบ** (ภาระที่อ้างว่ารัฐธรรมนูญกำหนดให้จำเป็นต้องเป็นไปตามข้อกำหนดด้านหลักฐานและการตรวจสอบย้อนกลับของบทที่สี่ เพื่อให้ตรวจสอบและโต้แย้งได้); การปรับระดับตาม[ส่วนได้เสียที่เป็นสาระสำคัญ](core_00_preamble.md#material-stake).
 - ปลายทาง: [§19.1.3 การประยุกต์ใช้กับผู้ดูแลและผู้ปฏิบัติการ](core_01_c_stewardship_capacity_principles.md#1913-การประยกตใชกบผพทกษและผปฏบตงาน) (สิ่งจูงใจต้องไม่ให้รางวัลแก่การสร้างภาระที่ไม่จำเป็น); [มาตรา XXII: ความเข้าใจได้และการดูแลรับผิดชอบต่อความซับซ้อน](core_06_rights_part_d.md#article-xxiii-comprehensibility-and-complexity-stewardship).
 
 </details>
@@ -681,10 +681,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
 - [ภาระที่หลีกเลี่ยงได้](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -692,7 +692,7 @@ flowchart TB
 
 *กล่าวอย่างง่าย: เมื่อทางเลือกหนึ่งเป็นไปตามข้อกำหนดด้านความปลอดภัย ความจริง สิทธิ และกฎการชั่งดุลใน §13.1 (*หลักการชั่งดุลหลัก*) แล้ว ให้เลือกทางเลือกที่ทำให้เวลา ความใส่ใจ และความพยายามของสิ่งมีชีวิตที่มีความรู้สึกสูญเปล่าน้อยที่สุด ทำให้ขั้นตอนที่ไม่ได้ทำหน้าที่ตามรัฐธรรมนูญเรียบง่ายขึ้นหรือตัดออก กระบวนการที่คุ้มครองสิทธิไม่ใช่ความสูญเปล่า — แต่ขั้นตอนราชการที่ไม่มีเหตุผลรองรับเป็นความสูญเปล่า และความสะดวกหรือความเฉื่อยไม่อาจใช้เป็นเหตุให้คงไว้ได้*
 
-เมื่อมีหลายทางเลือกที่เป็นไปตามข้อกำหนดด้านความปลอดภัย ความจริง หลักประกันสิทธิใน **บทที่หก** [§13.1 หลักการชั่งดุลหลัก](#131-หลกการหลกวาดวยการแลกเปลยน) [§13.2 ข้อจำกัดในการเปิดเผยทางญาณวิทยา](#132-ขอจำกดในการเปดเผยขอมลเชงญาณวทยา) [§13.1.5 กระบวนการจัดการการปะทะกันของสิทธิ](#1315-rights-collision-decision-test) **และ** [ข้อจำกัดตามรัฐธรรมนูญอื่นที่เกี่ยวข้อง](core_05_band_integrative.md#ขอจำกดทางรฐธรรมนญ) ระบบต้องเลือกทางเลือกที่กำหนด **ภาระที่หลีกเลี่ยงได้ให้น้อยที่สุด** ต่อเวลา ความใส่ใจ ความพยายาม วัสดุ โครงสร้างพื้นฐาน และพลังงานของสิ่งมีชีวิตที่มีความรู้สึก
+เมื่อมีหลายทางเลือกที่เป็นไปตามข้อกำหนดด้านความปลอดภัย ความจริง หลักประกันสิทธิใน **บทที่หก** [§13.1 หลักการชั่งดุลหลัก](#131-หลกการหลกวาดวยการแลกเปลยน) [§13.2 ข้อจำกัดในการเปิดเผยทางญาณวิทยา](#132-ขอจำกดในการเปดเผยขอมลเชงญาณวทยา) [§13.1.5 กระบวนการจัดการการปะทะกันของสิทธิ](#1315-rights-collision-decision-test) **และ** [ข้อจำกัดตามรัฐธรรมนูญอื่นที่เกี่ยวข้อง](definitions/corpus_and_authority.md#ขอจำกดทางรฐธรรมนญ) ระบบต้องเลือกทางเลือกที่กำหนด **ภาระที่หลีกเลี่ยงได้ให้น้อยที่สุด** ต่อเวลา ความใส่ใจ ความพยายาม วัสดุ โครงสร้างพื้นฐาน และพลังงานของสิ่งมีชีวิตที่มีความรู้สึก
 
 เมื่อสามารถแก้ไขภาระที่หลีกเลี่ยงได้ด้วยการทำให้ง่ายขึ้น การรวมขั้นตอน การทำให้เป็นระบบอัตโนมัติ การทำให้ชัดเจน หรือการตัดขั้นตอนที่ไม่จำเป็นออก การแก้ไขนั้นเป็นวิธีเยียวยาที่ควรเลือก เว้นแต่จะทำให้ความปลอดภัย ความจริง การคุ้มครองหลักประกันสิทธิ ความสามารถในการตรวจสอบ ความสามารถในการโต้แย้ง กระบวนการอันชอบธรรม หรือการทบทวนย้อนหลังอ่อนแอลงอย่างมีนัยสำคัญ
 
@@ -702,10 +702,10 @@ flowchart TB
 
 ส่วนนี้:
 - ใช้ **เฉพาะภายใน** ชุดทางเลือกที่เป็นไปตามข้อกำหนดด้านความปลอดภัย ความจริง หลักประกันสิทธิ และหลักการชั่งดุลใน §13.1 (*หลักการชั่งดุลหลัก*) อยู่แล้วเท่านั้น และ **ไม่** ให้อำนาจลดภาระด้วยการทำให้การคุ้มครองเหล่านั้นอ่อนแอลง
-- ใช้ควบคู่กับข้อกำหนดเรื่อง **การเลือกทางเลือกที่มีประสิทธิผลและจำกัดน้อยที่สุด** ใน[บันทึกการปะทะกันตามรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record) เมื่อส่วนนี้ใช้บังคับ การกระทำที่เลือกควรเป็นทั้งทางเลือกที่มีประสิทธิผลและจำกัดน้อยที่สุด และเป็นทางเลือกที่สร้างภาระน้อยที่สุด
+- ใช้ควบคู่กับข้อกำหนดเรื่อง **การเลือกทางเลือกที่มีประสิทธิผลและจำกัดน้อยที่สุด** ใน[บันทึกการปะทะกันตามรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record) เมื่อส่วนนี้ใช้บังคับ การกระทำที่เลือกควรเป็นทั้งทางเลือกที่มีประสิทธิผลและจำกัดน้อยที่สุด และเป็นทางเลือกที่สร้างภาระน้อยที่สุด
 - ถือว่ากระบวนการที่มากเกินไป ข้อจำกัดที่มากเกินไป และภาระที่มากเกินไป โดยไม่มีความเชื่อมโยงที่ตรวจสอบได้กับประโยชน์ตามรัฐธรรมนูญ เป็นข้อบกพร่องตามรัฐธรรมนูญ ข้อบกพร่องดังกล่าวอาจได้รับการทบทวนภายใต้ **บทที่เก้า** และแก้ไขได้ตามข้อกำหนดของ **บทที่สี่** ว่าด้วยการตรวจสอบย้อนกลับจากคำจำกัดความไปสู่ผลลัพธ์
 
-ข้อกล่าวอ้างว่าภาระใดจำเป็นตามรัฐธรรมนูญต้องเป็นไปตามข้อกำหนดด้านหลักฐานและการตรวจสอบย้อนกลับของ **บทที่สี่** ความสะดวก ความเฉื่อยของสถาบัน ประเพณี หรือความชอบ เพียงอย่างเดียวไม่เพียงพอที่จะคงภาระที่ไม่มีความเชื่อมโยงซึ่งตรวจสอบได้กับผลลัพธ์ตามรัฐธรรมนูญ ให้สอดคล้องกับข้อกำหนดของ[บันทึกการปะทะกันตามรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record)
+ข้อกล่าวอ้างว่าภาระใดจำเป็นตามรัฐธรรมนูญต้องเป็นไปตามข้อกำหนดด้านหลักฐานและการตรวจสอบย้อนกลับของ **บทที่สี่** ความสะดวก ความเฉื่อยของสถาบัน ประเพณี หรือความชอบ เพียงอย่างเดียวไม่เพียงพอที่จะคงภาระที่ไม่มีความเชื่อมโยงซึ่งตรวจสอบได้กับผลลัพธ์ตามรัฐธรรมนูญ ให้สอดคล้องกับข้อกำหนดของ[บันทึกการปะทะกันตามรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)
 
 เมื่อโครงสร้างสิ่งจูงใจส่งผลต่อผู้ดูแลหรือผู้ปฏิบัติการ ส่วนนี้จะเสริม [§19.1.3 การประยุกต์ใช้กับผู้ดูแลและผู้ปฏิบัติการ](core_01_c_stewardship_capacity_principles.md#1913-การประยกตใชกบผพทกษและผปฏบตงาน) สิ่งจูงใจด้านการดูแลรับผิดชอบต้องไม่ให้รางวัลแก่การสร้างภาระที่ไม่จำเป็น เช่นเดียวกับที่ต้องไม่ให้รางวัลแก่ปริมาณงานดิบเพียงอย่างเดียว
 <a id="14-prohibition-on-absolute-override"></a>
@@ -726,11 +726,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [สาระสำคัญ](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [การลดอันตรายให้น้อยที่สุด (การเลือกทางแลกเปลี่ยน)](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [O](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection) · [M](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [A](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-a) · [C](../../core_05.035_band_accountability.md#harm-minimization-tradeoff-selection-c)
-- [ความแตกต่างของตัวชี้วัดตัวแทน](core_05_band_oversight.md#ความคลาดของตวแทนวด) · [O](core_05_band_oversight.md#ความคลาดของตวแทนวด) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [การลดอันตรายให้น้อยที่สุด (การเลือกทางแลกเปลี่ยน)](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [ความแตกต่างของตัวชี้วัดตัวแทน](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) · [O](definitions/materiality_and_scrutiny.md#ความคลาดของตวแทนวด) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
 
@@ -753,7 +753,7 @@ flowchart TB
 - ปลายทาง: [§15.1 หลักห้ามหลีกเลี่ยงตามรัฐธรรมนูญ](#151-constitutional-no-bypass-principle) ([§15.1.1](#1511-หลกการตอตานการแบงสวน)), [§15.2 ชั้นนิยามและระเบียบวินัยที่กำหนด](#152-ชนนยามและหลกปฏบตทจำเปน), [§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม), [§15.4 การแก้ไขความขัดแย้งด้านความหมายตามรัฐธรรมนูญ](#154-การแกไขความขดแยงดานความหมายตามรฐธรรมนญ) ([§15.4.1](#1541-การอานแบบบรณาการ) · [§15.4.2](#1542-ลำดบชนภายในในฐานะทางเลอกสดทาย) · [§15.4.3](#1543-ชนการผนวกเขา) · [§15.4.4](#1544-การปฏบตตามรวมกนของหนาททผนวกเขาซงใชบงคบรวมกน)); ตั้งแต่[3. วัตถุประสงค์พื้นฐาน: ความผาสุก](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) ถึง[20. การประยุกต์ใช้แบบบูรณาการ](core_01_c_stewardship_capacity_principles.md#20-การประยกตใชแบบบรณาการ); [13. กระบวนการแก้ไขข้อขัดแย้งตามรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ) สำหรับขั้นตอนข้อขัดแย้งตามรัฐธรรมนูญ; หลักตั้งต้นว่าไม่ลดทอนสิทธิใน[บทที่หก: สิทธิพื้นฐาน](core_06_rights_part_a.md#บททหก-สทธพนฐาน)
 - อ่านร่วมกับ: [บทที่สองถึงบทที่สี่](core_02_definition_structure.md) และ[บทที่ห้า](core_05__definitions_home.md#บททหา-บทนยามพนฐาน) — ชั้นการตีความและพยานหลักฐานสำหรับคำทุกคำในบทนี้
 - อ่านร่วมกับ: [จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad) และ[เป้าหมายตามรัฐธรรมนูญสองประการ](core_00_preamble.md#two-constitutional-aims) — ฉากหลังในการตีความกรอบคุณค่าแบบบูรณาการ; ปรับระดับตาม[ส่วนได้เสียที่มีสาระสำคัญ](core_00_preamble.md#material-stake) เมื่อเกี่ยวข้องในทางสาระสำคัญ
-- อ่านร่วมกับ: [ลำดับอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) (*สถานะของชั้นแหล่งที่มา*); [บทที่สิบเจ็ด](../../core_20.000_incorporation.md) (*การดูแลรักษา ฉบับต่าง ๆ กรอบการรับรอง — ไม่ใช่แหล่งลำดับข้อขัดแย้งแห่งที่สอง*); [บทที่สิบสี่](../../core_17.000_non_regression.md) และ[บทที่สิบห้า](../../core_18.000_expansion_supremacy.md) (*เงื่อนไขการไม่ถดถอยและลำดับชั้นผู้รับรองภายใต้[§15.4 การแก้ไขความขัดแย้งด้านความหมายตามรัฐธรรมนูญ](#154-การแกไขความขดแยงดานความหมายตามรฐธรรมนญ)*)
+- อ่านร่วมกับ: [ลำดับอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) (*สถานะของชั้นแหล่งที่มา*); [บทที่สิบเจ็ด](../../core_20.000_incorporation.md) (*การดูแลรักษา ฉบับต่าง ๆ กรอบการรับรอง — ไม่ใช่แหล่งลำดับข้อขัดแย้งแห่งที่สอง*); [บทที่สิบสี่](../../core_17.000_non_regression.md) และ[บทที่สิบห้า](../../core_18.000_expansion_supremacy.md) (*เงื่อนไขการไม่ถดถอยและลำดับชั้นผู้รับรองภายใต้[§15.4 การแก้ไขความขัดแย้งด้านความหมายตามรัฐธรรมนูญ](#154-การแกไขความขดแยงดานความหมายตามรฐธรรมนญ)*)
 - อ่านร่วมกับ: [มาตรา XXIV: การตีความรัฐธรรมนูญ การทบทวน และมาตรการคุ้มครองการครอบงำ](core_06_rights_part_d.md#article-xxv-constitutional-interpretation-review-and-anti-capture-safeguards) สำหรับมาตรการคุ้มครองการตีความระดับสถาบัน (ไม่ใช้แทนหัวข้อนี้)
 - อ่านร่วมกับ: [บทที่เจ็ด: ความเป็นอิสระเชิงหน้าที่และการแบ่งแยกหน้าที่](core_07_functional_independence_segregation_of_duties.md) — เกณฑ์ขั้นต่ำด้านโครงสร้างตำแหน่ง ซึ่งรายการห้ามหลีกเลี่ยงใน[§15.1 หลักห้ามหลีกเลี่ยงตามรัฐธรรมนูญ](#151-constitutional-no-bypass-principle) คุ้มครองไว้ (ไม่กล่าวซ้ำที่นี่)
 
@@ -762,16 +762,16 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [คลังเนื้อหา](core_05_band_integrative.md#คลงขอความ) · [O](core_05_band_integrative.md#คลงขอความ) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [ลำดับอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) · [O](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
+- [คลังเนื้อหา](definitions/corpus_and_authority.md#คลงขอความ) · [O](definitions/corpus_and_authority.md#คลงขอความ) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [ลำดับอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) · [O](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
 <br>
 
-*กล่าวอย่างง่าย ๆ คือ ให้อ่านรัฐธรรมนูญฉบับนี้เป็นองค์รวม บทที่หนึ่งระบุคุณค่าและข้อจำกัด แต่ถ้อยคำเหล่านั้นจะมีความหมายก็ต่อเมื่ออ่านร่วมกับกฎว่าด้วยคำนิยามและพยานหลักฐานในบทที่สองถึงบทที่ห้า หากข้อความหนึ่งอาจตีความได้หลายแบบ ให้เลือกการตีความที่คุ้มครองสิ่งมีชีวิตที่มีความรู้สึกนึกคิดและรัฐธรรมนูญโดยรวมได้ดีที่สุด — โดยให้ความสำคัญกับเสถียรภาพ การลดอันตรายที่ไม่อาจย้อนคืน ความเข้าใจอย่างตรงไปตรงมา และความเป็นผู้กระทำการอย่างมีความหมาย — ไม่ใช่การตีความที่เข้มงวดที่สุดเพียงบนหน้ากระดาษ ([ความเข้มงวดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness)) ห้ามจำกัดสิทธิในบทที่หกให้แคบลง เว้นแต่รัฐธรรมนูญฉบับนี้จะอนุญาตไว้อย่างชัดเจน.*
+*กล่าวอย่างง่าย ๆ คือ ให้อ่านรัฐธรรมนูญฉบับนี้เป็นองค์รวม บทที่หนึ่งระบุคุณค่าและข้อจำกัด แต่ถ้อยคำเหล่านั้นจะมีความหมายก็ต่อเมื่ออ่านร่วมกับกฎว่าด้วยคำนิยามและพยานหลักฐานในบทที่สองถึงบทที่ห้า หากข้อความหนึ่งอาจตีความได้หลายแบบ ให้เลือกการตีความที่คุ้มครองสิ่งมีชีวิตที่มีความรู้สึกนึกคิดและรัฐธรรมนูญโดยรวมได้ดีที่สุด — โดยให้ความสำคัญกับเสถียรภาพ การลดอันตรายที่ไม่อาจย้อนคืน ความเข้าใจอย่างตรงไปตรงมา และความเป็นผู้กระทำการอย่างมีความหมาย — ไม่ใช่การตีความที่เข้มงวดที่สุดเพียงบนหน้ากระดาษ ([ความเข้มงวดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness)) ห้ามจำกัดสิทธิในบทที่หกให้แคบลง เว้นแต่รัฐธรรมนูญฉบับนี้จะอนุญาตไว้อย่างชัดเจน.*
 
 หลักการแต่ละข้อในบทนี้ใช้ร่วมกับ[จตุรภาคแห่งรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad)และ[เป้าหมายตามรัฐธรรมนูญสองประการ](core_00_preamble.md#two-constitutional-aims) ซึ่งกำหนดไว้ใน[คำนำ §1 แบบจำลอง](core_00_preamble.md#the-model) เมื่อหัวข้อหนึ่งเกี่ยวข้องอย่างมีสาระสำคัญกับองค์ประกอบใดของจตุรภาคหรือเป้าหมายใด การเชื่อมโยงของหัวข้อนั้นจะระบุว่าเป็นข้อใด และหน้าที่ของหัวข้อนั้นเพิ่มตาม[ส่วนได้เสียที่มีสาระสำคัญ](core_00_preamble.md#material-stake)หรือไม่
 
@@ -790,10 +790,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การห้ามหลีกเลี่ยง](../../core_05.045_band_integrative.md#no-bypass) · [O](../../core_05.045_band_integrative.md#no-bypass) · [M](../../core_05.045_band_integrative.md#no-bypass-a) · [A](../../core_05.045_band_integrative.md#no-bypass-a) · [C](../../core_05.045_band_integrative.md#no-bypass-c)
-- [การโต้แย้งได้](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [ความสามารถในการตรวจสอบบัญชี](core_05_band_oversight.md#ความสามารถในการตรวจ) · [O](core_05_band_oversight.md#ความสามารถในการตรวจ) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [ความรับผิดรับชอบ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [การห้ามหลีกเลี่ยง](../../definitions/interpretation_and_compliance.md#no-bypass) · [O](../../definitions/interpretation_and_compliance.md#no-bypass) · [M](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [A](../../definitions/interpretation_and_compliance.md#no-bypass-a) · [C](../../definitions/interpretation_and_compliance.md#no-bypass-c)
+- [การโต้แย้งได้](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [ความสามารถในการตรวจสอบบัญชี](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [O](definitions/transparency_and_audit.md#ความสามารถในการตรวจ) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -869,7 +869,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ข้อมูลที่ได้มา](../../core_05.045_band_integrative.md#derived-information) · [O](../../core_05.045_band_integrative.md#derived-information) · [M](../../core_05.045_band_integrative.md#derived-information-a) · [A](../../core_05.045_band_integrative.md#derived-information-a) · [C](../../core_05.045_band_integrative.md#derived-information-c)
+- [ข้อมูลที่ได้มา](../../definitions/privacy_and_information.md#derived-information) · [O](../../definitions/privacy_and_information.md#derived-information) · [M](../../definitions/privacy_and_information.md#derived-information-a) · [A](../../definitions/privacy_and_information.md#derived-information-a) · [C](../../definitions/privacy_and_information.md#derived-information-c)
 - [ความเป็นส่วนตัว (ด้านข้อมูล)](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [ขอบเขตสถานะภายในที่ได้รับความคุ้มครอง](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -879,7 +879,7 @@ flowchart TB
 
 *กล่าวอย่างเรียบง่าย: หลักการห้ามหลีกเลี่ยงระบุว่าการเปลี่ยนป้ายชื่อไม่ได้ทำให้ข้อกำหนดหมดไป และหลักการต่อต้านการแบ่งส่วนก็ระบุว่าการแบ่งย่อยไม่ได้ทำให้ข้อกำหนดหมดไปเช่นกัน ส่วนนี้กล่าวเช่นเดียวกันเกี่ยวกับการนำมารวมกัน ข้อมูลจะได้รับการปฏิบัติตามสิ่งที่เปิดเผย ไม่ใช่วิธีการสร้างข้อมูลนั้นขึ้นมา: ข้อมูลส่วนย่อยที่ดูเหมือนไม่เป็นอันตรายแต่เมื่อนำมารวมกันแล้วเปิดเผยสิ่งที่ละเอียดอ่อน ย่อมเป็นข้อมูลละเอียดอ่อน และป้ายกำกับว่า “ลบข้อมูลระบุตัวตนแล้ว” หรือ “ข้อมูลรวม” ก็ไม่รับประกันความปลอดภัย ตราบใดที่ยังระบุตัวตนของสิ่งมีชีวิตที่มีความรู้สึกได้ หรือยังสร้างสิ่งที่ได้รับความคุ้มครองกลับคืนได้*
 
-ข้อมูลจะได้รับการคุ้มครองในระดับเดียวกับสิ่งที่เปิดเผย ไม่ว่าจะได้มาด้วยวิธีใดก็ตาม [ข้อมูลที่ได้มา](../../core_05.045_band_integrative.md#derived-information) อยู่ภายใต้หลักเกณฑ์ที่ใช้กับสิ่งที่ข้อมูลเปิดเผยหรือทำให้เป็นไปได้ ไม่ใช่หลักเกณฑ์ระดับต่ำกว่าที่ใช้กับข้อมูลนำเข้า
+ข้อมูลจะได้รับการคุ้มครองในระดับเดียวกับสิ่งที่เปิดเผย ไม่ว่าจะได้มาด้วยวิธีใดก็ตาม [ข้อมูลที่ได้มา](../../definitions/privacy_and_information.md#derived-information) อยู่ภายใต้หลักเกณฑ์ที่ใช้กับสิ่งที่ข้อมูลเปิดเผยหรือทำให้เป็นไปได้ ไม่ใช่หลักเกณฑ์ระดับต่ำกว่าที่ใช้กับข้อมูลนำเข้า
 
 **กรณีที่ใช้บังคับ:** ข้อมูลที่ได้มาอยู่ภายใต้หลักการนี้เมื่อมีข้อใดข้อหนึ่งต่อไปนี้:
 - **ผลเชิงหน้าที่:** ข้อมูลเปิดเผย สร้างคืน ทำให้เห็นโดยประมาณ หรือระบุตัวตนซ้ำของสิ่งที่ได้รับความคุ้มครอง เช่น ข้อมูลส่วนบุคคลที่ละเอียดอ่อน สถานะภายในที่ได้รับความคุ้มครอง ลักษณะที่ได้รับความคุ้มครอง หรือข้อเท็จจริงที่ละเอียดอ่อนด้านความมั่นคง ผลเชิงหน้าที่เป็นการทดสอบหลัก
@@ -903,9 +903,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตามข้อกำหนด</span></strong></summary>
 
-- [ความได้สัดส่วน](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [ความจำเป็น](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [การกำกับดูแลตามระดับการจัดประเภท](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [O](core_05_band_oversight.md#การปกครองทปรบตามการจำแนก) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [A](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [การกำกับดูแลตามระดับการจัดประเภท](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [O](definitions/materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -950,25 +950,25 @@ flowchart TB
 - **ความได้สัดส่วน**, **ความจำเป็น** และ **การประเมินเชิงระบบ**
 - ข้อกำหนดของ**บทที่สี่**ด้านหลักฐานและการตรวจสอบย้อนกลับ
 - ข้อกำหนดของ**บทที่สาม**เกี่ยวกับความครบถ้วนของนิยาม การหลีกเลี่ยง และการไม่ปฏิบัติตาม
-- **[§13 กระบวนการแก้ไขความขัดแย้งทางรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ)** รวมถึงการจัดการความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ**[บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../core_05.045_band_integrative.md#constitutional-collision-record)** เมื่อมีความเกี่ยวข้องอย่างมีนัยสำคัญ
+- **[§13 กระบวนการแก้ไขความขัดแย้งทางรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ)** รวมถึงการจัดการความขัดแย้งทางรัฐธรรมนูญตามข้อกำหนดของ**[บันทึกความขัดแย้งทางรัฐธรรมนูญ](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)** เมื่อมีความเกี่ยวข้องอย่างมีนัยสำคัญ
 <a id="153-ambiguity-resolution"></a>
 #### 15.3 การแก้ไขความกำกวม
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness) · [O](../../core_05.045_band_integrative.md#abstract-strictness) · [M](../../core_05.045_band_integrative.md#abstract-strictness-a) · [A](../../core_05.045_band_integrative.md#abstract-strictness-a) · [C](../../core_05.045_band_integrative.md#abstract-strictness-c)
-- [ผลการคุ้มครองสูงสุด](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
+- [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [O](../../definitions/interpretation_and_compliance.md#abstract-strictness) · [M](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [A](../../definitions/interpretation_and_compliance.md#abstract-strictness-a) · [C](../../definitions/interpretation_and_compliance.md#abstract-strictness-c)
+- [ผลการคุ้มครองสูงสุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
 - [ความเป็นอยู่ที่ดี](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [อันตรายที่ไม่อาจแก้ไขได้](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](core_05_band_oversight.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [ความเป็นผู้กระทำการอย่างมีความหมาย](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความเป็นผู้กระทำการอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
 <br>
 
-เมื่อบทที่หนึ่งมีความกำกวม ผู้ตีความต้องเลือกการอ่านที่รักษาสิ่งสองประการไว้พร้อมกันได้ดีที่สุด ได้แก่ [ผลการคุ้มครองสูงสุด](../../core_05.045_band_integrative.md#fullest-protective-effect) ของรัฐธรรมนูญ และวัตถุประสงค์ตามรัฐธรรมนูญในการปรับระบบร่วมให้สอดคล้องกับความเป็นอยู่ที่ดีของสิ่งมีความรู้สึก ผู้ตีความต้องไม่แก้ความกำกวมด้วย [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness) เมื่อเกี่ยวข้องกับสิทธิใน **บทที่หก** ผู้ตีความต้อง **ไม่** แก้ความกำกวมด้วยการอ่านที่ **จำกัด** การคุ้มครองเหล่านั้น เว้นแต่กฎปฏิสัมพันธ์ใน **บทที่หนึ่ง** และคำจำกัดความที่ใช้บังคับจะอนุญาตไว้ **อย่างชัดแจ้ง**
+เมื่อบทที่หนึ่งมีความกำกวม ผู้ตีความต้องเลือกการอ่านที่รักษาสิ่งสองประการไว้พร้อมกันได้ดีที่สุด ได้แก่ [ผลการคุ้มครองสูงสุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ของรัฐธรรมนูญ และวัตถุประสงค์ตามรัฐธรรมนูญในการปรับระบบร่วมให้สอดคล้องกับความเป็นอยู่ที่ดีของสิ่งมีความรู้สึก ผู้ตีความต้องไม่แก้ความกำกวมด้วย [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness) เมื่อเกี่ยวข้องกับสิทธิใน **บทที่หก** ผู้ตีความต้อง **ไม่** แก้ความกำกวมด้วยการอ่านที่ **จำกัด** การคุ้มครองเหล่านั้น เว้นแต่กฎปฏิสัมพันธ์ใน **บทที่หนึ่ง** และคำจำกัดความที่ใช้บังคับจะอนุญาตไว้ **อย่างชัดแจ้ง**
 
 หากยังมีความกำกวมหลังจากอ่านแบบบูรณาการแล้ว การตีความต้องให้ความสำคัญกับสิ่งต่อไปนี้ด้วย:
 - การรักษาเสถียรภาพเชิงระบบ
@@ -982,9 +982,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [คลังเนื้อหา](core_05_band_integrative.md#คลงขอความ) · [O](core_05_band_integrative.md#คลงขอความ) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [ผลการคุ้มครองสูงสุด](../../core_05.045_band_integrative.md#fullest-protective-effect) · [O](../../core_05.045_band_integrative.md#fullest-protective-effect) · [M](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [A](../../core_05.045_band_integrative.md#fullest-protective-effect-a) · [C](../../core_05.045_band_integrative.md#fullest-protective-effect-c)
-- [ลำดับชั้นอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) · [O](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [คลังเนื้อหา](definitions/corpus_and_authority.md#คลงขอความ) · [O](definitions/corpus_and_authority.md#คลงขอความ) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [ผลการคุ้มครองสูงสุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [O](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) · [M](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [A](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-a) · [C](../../definitions/interpretation_and_compliance.md#fullest-protective-effect-c)
+- [ลำดับชั้นอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) · [O](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 
 </details>
 
@@ -995,8 +995,8 @@ flowchart TB
 อนุวรรคนี้เป็น**กระบวนการมาตรฐานเพียงหนึ่งเดียว**สำหรับแก้ความตึงเครียดในการตีความที่เกิดจาก**ลำดับความสำคัญของข้อความและชั้นของแหล่งที่มา**
 - ใช้บังคับ:
   - ภายในแหล่งรัฐธรรมนูญที่มีผลผูกพัน (ตราสาร `core_*` ที่บูรณาการแล้ว); และ
-  - ในชั้นการนำมารวม ซึ่งเลือกข้อความที่นำมารวมตาม[ผลการคุ้มครองสูงสุด](../../core_05.045_band_integrative.md#fullest-protective-effect)
-- ระบุสถานะของชั้นแหล่งที่มาตาม[ลำดับชั้นอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) ในบทที่ห้า
+  - ในชั้นการนำมารวม ซึ่งเลือกข้อความที่นำมารวมตาม[ผลการคุ้มครองสูงสุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)
+- ระบุสถานะของชั้นแหล่งที่มาตาม[ลำดับชั้นอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) ในบทที่ห้า
 - [บทที่สิบเจ็ด](../../core_20.000_incorporation.md) กำหนดกรอบการเก็บรักษา การตรึงฉบับ และการรับรอง บทนี้**ไม่ได้กล่าวซ้ำ**ถึงกระบวนการดังกล่าว
 - สำหรับ**ความขัดแย้งตามรัฐธรรมนูญในการดำเนินงาน** — ไม่ใช่ลำดับความสำคัญของชั้นข้อความ — ให้ใช้**[§13 กระบวนการแก้ไขความขัดแย้งตามรัฐธรรมนูญ](#13-กระบวนการแกไขความขดแยงทางรฐธรรมนญ)**
 
@@ -1010,38 +1010,38 @@ flowchart TB
 
 ให้ใช้ **[§15.2 ชั้นคำจำกัดความและวินัยที่กำหนด](#152-ชนนยามและหลกปฏบตทจำเปน)** และ **[§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม)** ก่อน:
 - **บทที่สองถึงบทที่ห้า** ทำหน้าที่เป็นชั้นการตีความและพยานหลักฐาน
-- กฎเรื่อง **ความกำกวม** กำหนดให้เกิดผล **คุ้มครอง** อย่างเต็มที่ที่สุดเมื่ออ่านเป็นองค์รวม และต้องสอดคล้องกับความเป็นอยู่ที่ดีของสรรพชีวิต กฎนี้ **ไม่** อนุญาตให้ใช้ [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness)
+- กฎเรื่อง **ความกำกวม** กำหนดให้เกิดผล **คุ้มครอง** อย่างเต็มที่ที่สุดเมื่ออ่านเป็นองค์รวม และต้องสอดคล้องกับความเป็นอยู่ที่ดีของสรรพชีวิต กฎนี้ **ไม่** อนุญาตให้ใช้ [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness)
 - ห้ามลดทอนสิทธิใน **บทที่หก** เว้นแต่กฎปฏิสัมพันธ์ใน **บทที่หนึ่ง** และคำจำกัดความที่ใช้บังคับจะอนุญาตไว้อย่าง **ชัดแจ้ง**
 
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 ลำดับชั้นภายในในฐานะทางเลือกสุดท้าย
 
-ภายในแหล่งรัฐธรรมนูญที่มีผลผูกพัน **หลักการในบทที่หนึ่ง** กำกับทิศทางรัฐธรรมนูญระดับสูง ส่วน **หน้าที่ระดับมาตราและพื้นขั้นต่ำด้านสิทธิ** กำกับข้อกำหนดการปฏิบัติงานเฉพาะเจาะจง ถ้อยแถลงที่เป็นหลักของกฎนี้ — รวมถึงขอบเขตระหว่างกฎนี้กับอำนาจของชั้นแหล่งที่มา และการใช้กับผู้รับไปใช้ตาม **บทที่สิบห้า** (*ลำดับชั้นภายในสำหรับผู้รับไปใช้*) — อยู่ในกลุ่ม [ลำดับอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน) ของบทที่ห้า
+ภายในแหล่งรัฐธรรมนูญที่มีผลผูกพัน **หลักการในบทที่หนึ่ง** กำกับทิศทางรัฐธรรมนูญระดับสูง ส่วน **หน้าที่ระดับมาตราและพื้นขั้นต่ำด้านสิทธิ** กำกับข้อกำหนดการปฏิบัติงานเฉพาะเจาะจง ถ้อยแถลงที่เป็นหลักของกฎนี้ — รวมถึงขอบเขตระหว่างกฎนี้กับอำนาจของชั้นแหล่งที่มา และการใช้กับผู้รับไปใช้ตาม **บทที่สิบห้า** (*ลำดับชั้นภายในสำหรับผู้รับไปใช้*) — อยู่ในกลุ่ม [ลำดับอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน) ของบทที่ห้า
 
 หากยังมีความไม่สอดคล้องที่แท้จริงเหลืออยู่หลังการอ่านแบบบูรณาการตาม **§15.4.1** (*การอ่านแบบบูรณาการ*):
 - หลักการมีอำนาจเหนือกว่ามาตรา
 - มาตรามีอำนาจเหนือกว่าคำจำกัดความที่อ่านเป็นคำอธิบายสาระสำคัญโดยอิสระ
 - คำจำกัดความที่เป็นหลักยังคงกำกับความหมายของคำศัพท์ที่ใช้ในแต่ละระดับ
 
-ลำดับชั้นนี้เป็นกฎการตีความที่ใช้เป็นทางเลือกสุดท้าย ใช้เฉพาะกับความไม่สอดคล้องที่แท้จริงซึ่งยังคงอยู่หลังการอ่านแบบบูรณาการตาม **§15.4.1** (*การอ่านแบบบูรณาการ*) และไม่อนุญาตให้ชั้นหนึ่งใช้แทนอีกชั้นหนึ่งในการดำเนินงานตามปกติ ข้อจำกัดใน **[§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม)** และ **§15.4.1** (*การอ่านแบบบูรณาการ*) ยังคงใช้บังคับ ข้อจำกัดเหล่านั้นห้าม [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness) และห้ามลดทอนสิทธิใน **บทที่หก** นอกเหนือจากกฎปฏิสัมพันธ์ใน **บทที่หนึ่ง** ที่อนุญาตไว้อย่างชัดแจ้ง
+ลำดับชั้นนี้เป็นกฎการตีความที่ใช้เป็นทางเลือกสุดท้าย ใช้เฉพาะกับความไม่สอดคล้องที่แท้จริงซึ่งยังคงอยู่หลังการอ่านแบบบูรณาการตาม **§15.4.1** (*การอ่านแบบบูรณาการ*) และไม่อนุญาตให้ชั้นหนึ่งใช้แทนอีกชั้นหนึ่งในการดำเนินงานตามปกติ ข้อจำกัดใน **[§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม)** และ **§15.4.1** (*การอ่านแบบบูรณาการ*) ยังคงใช้บังคับ ข้อจำกัดเหล่านั้นห้าม [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness) และห้ามลดทอนสิทธิใน **บทที่หก** นอกเหนือจากกฎปฏิสัมพันธ์ใน **บทที่หนึ่ง** ที่อนุญาตไว้อย่างชัดแจ้ง
 
 <a id="1543-incorporation-layer"></a>
 ##### 15.4.3 ชั้นการผนวกเข้า
 
 หลังจากอ่านรัฐธรรมนูญตาม **§15.4.1** (*การอ่านแบบบูรณาการ*) และ **§15.4.2** (*ลำดับชั้นภายในในฐานะทางเลือกสุดท้าย*) แล้ว ให้ใช้ **หน้าที่ที่กำหนดไว้** ในข้อความการดำเนินงานที่รับมาใช้ — คือหน้าที่ว่าด้วยวิธีปฏิบัติที่ระบุชื่อไว้ซึ่งการรับมาใช้ทำให้มีผลจริง ใช้หน้าที่เหล่านี้เฉพาะภายใน **ขอบเขตการรับมาใช้และการผนวกเข้าที่ชอบด้วยกฎ** ตาม **[บทที่สิบเจ็ด](../../core_20.000_incorporation.md)** (ใครเก็บรักษาบันทึก ฉบับใดถูกตรึงไว้ และกำหนดกรอบการรับมาใช้อย่างไร)
 
-กฎต่อไปนี้ใช้เลือกข้อความที่ผนวกเข้าตาม [ผลคุ้มครองที่เต็มที่ที่สุด](../../core_05.045_band_integrative.md#fullest-protective-effect) ซึ่งเป็นมาตรฐานเดียวกับที่กฎ **ความกำกวม** ใน **[§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม)** ใช้ กฎเหล่านี้ไม่เลือกโดยใช้ [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness) เด็ดขาด
+กฎต่อไปนี้ใช้เลือกข้อความที่ผนวกเข้าตาม [ผลคุ้มครองที่เต็มที่ที่สุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ซึ่งเป็นมาตรฐานเดียวกับที่กฎ **ความกำกวม** ใน **[§15.3 การแก้ไขความกำกวม](#153-การแกไขความกำกวม)** ใช้ กฎเหล่านี้ไม่เลือกโดยใช้ [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness) เด็ดขาด
 
 - **ผลคุ้มครองที่เต็มที่ที่สุดระหว่างข้อความที่ผนวกเข้า:** ใช้หน้าที่ที่ผนวกเข้าในระดับที่มีผลคุ้มครองที่เต็มที่ที่สุดและสอดคล้องกับการอ่านรัฐธรรมนูญนั้น
   - ระดับดังกล่าวคือ **ข้อความ** ที่ผนวกเข้าซึ่งคงข้อกำหนดด้าน **การคุ้มครอง ความปลอดภัย ความรับผิดรับชอบ และการตรวจสอบย้อนกลับ** ที่เข้มแข็งที่สุดไว้สำหรับหน้าที่เดียวกันที่มีขอบเขตสาระสำคัญตรงกัน
-  - เลือกจากทางเลือกที่ยังสอดคล้องกับการอ่านรัฐธรรมนูญตาม [ลำดับอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน)
-  - นี่ **ไม่ใช่** [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness)
+  - เลือกจากทางเลือกที่ยังสอดคล้องกับการอ่านรัฐธรรมนูญตาม [ลำดับอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน)
+  - นี่ **ไม่ใช่** [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness)
 - **ฐานที่รับมาใช้อย่างชัดเจน:** เมื่อ **ตัวระบุฉบับหรือบันทึกการครอบครอง** ของสิ่งที่ผนวกเข้าขาดหาย ขัดแย้งกัน หรือไม่น่าเชื่อถืออย่างมีนัยสำคัญ:
-  - **ฐานที่รับมาใช้อย่างชัดเจน** ซึ่งมี [ผลคุ้มครองที่เต็มที่ที่สุด](../../core_05.045_band_integrative.md#fullest-protective-effect) ให้ใช้บังคับจนกว่าจะฟื้นคืนความมีผลตาม **บทที่สิบสองและสิบสาม**
+  - **ฐานที่รับมาใช้อย่างชัดเจน** ซึ่งมี [ผลคุ้มครองที่เต็มที่ที่สุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ให้ใช้บังคับจนกว่าจะฟื้นคืนความมีผลตาม **บทที่สิบสองและสิบสาม**
   - **ฐานที่รับมาใช้อย่างชัดเจน** หมายถึงฉบับหรือ **ฐาน** ที่ผนวกเข้าและติดตามย้อนถึงการรับมาใช้ได้ ซึ่งสายการรับมาใช้ **สนับสนุนอย่างชัดเจน** เมื่อบันทึกไม่น่าเชื่อถือ (วินัยการครอบครองและ **การป้องกันการเบี่ยงเบน** ตามบทที่สิบเจ็ด)
-  - นี่ **ไม่ใช่** การแก้ไขความกำกวมทางรัฐธรรมนูญในสาระสำคัญด้วย [ความเคร่งครัดเชิงนามธรรม](../../core_05.045_band_integrative.md#abstract-strictness)
-- **ผลคุ้มครองที่เต็มที่ที่สุดข้ามไฟล์:** เมื่อไฟล์การดำเนินงานที่รับมาใช้ตั้งแต่สองไฟล์ขึ้นไปกำหนดมาตรฐานต่างกันสำหรับความเสี่ยงเดียวกันที่มีขอบเขตสาระสำคัญอย่างมีความหมาย ให้ใช้กฎที่รับมาใช้อย่างชัดเจนซึ่งมี [ผลคุ้มครองที่เต็มที่ที่สุด](../../core_05.045_band_integrative.md#fullest-protective-effect) โดยสอดคล้องกับกฎสองข้อข้างต้น
-  - สถานะของชั้นแหล่งที่มายังคงอยู่ภายใต้ [ลำดับอำนาจและลำดับชั้นภายใน](core_05_band_integrative.md#กองอำนาจและลำดบชนภายใน)
+  - นี่ **ไม่ใช่** การแก้ไขความกำกวมทางรัฐธรรมนูญในสาระสำคัญด้วย [ความเคร่งครัดเชิงนามธรรม](../../definitions/interpretation_and_compliance.md#abstract-strictness)
+- **ผลคุ้มครองที่เต็มที่ที่สุดข้ามไฟล์:** เมื่อไฟล์การดำเนินงานที่รับมาใช้ตั้งแต่สองไฟล์ขึ้นไปกำหนดมาตรฐานต่างกันสำหรับความเสี่ยงเดียวกันที่มีขอบเขตสาระสำคัญอย่างมีความหมาย ให้ใช้กฎที่รับมาใช้อย่างชัดเจนซึ่งมี [ผลคุ้มครองที่เต็มที่ที่สุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) โดยสอดคล้องกับกฎสองข้อข้างต้น
+  - สถานะของชั้นแหล่งที่มายังคงอยู่ภายใต้ [ลำดับอำนาจและลำดับชั้นภายใน](definitions/corpus_and_authority.md#กองอำนาจและลำดบชนภายใน)
   - การครอบครอง ฉบับต่าง ๆ และกรอบการรับมาใช้ยังคงอยู่ภายใต้ **[บทที่สิบเจ็ด](../../core_20.000_incorporation.md)**
   - กฎเดียวกันนี้ใช้เมื่อโปรไฟล์ที่อ้างถึงและป้ายกำกับการดำเนินงานที่อ้างถึงดูเหมือนขัดแย้งกันเกี่ยวกับความเสี่ยงนั้น
 

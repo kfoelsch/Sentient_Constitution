@@ -43,7 +43,7 @@
 
 <br>
 
-*سادہ الفاظ میں: کسی آئینی کارروائی—یا پہلے سے مجاز نظام، ادارے یا محدود فیصلہ جاتی دائرے کے اندر کسی متعلقہ فریق کی سطح کے فیصلے—پر اعتماد کرنے سے پہلے اس کے اندر کام الگ ہونے چاہئیں۔ یہ معیار [آئینی معاہدے کی تہہ](../../core_05_band_integrative.md#constitutional-contract-layer) اور [نظام میں متعلقہ فریق کی شرکت](../../core_05_band_participation.md#stakeholder-status-and-weight) دونوں پر لاگو ہوتا ہے۔ کوئی باشعور ہستی، عہدہ، AI نظام، متعلقہ فریقوں کی مجلس یا نمائندہ جو نتیجہ چاہتا ہو، بیک وقت مبینہ آزاد جانچ فراہم، اس جانچ کا سرکاری ریکارڈ کنٹرول، یا اس کے خلاف چیلنج کا فیصلہ نہیں کر سکتا۔*
+*سادہ الفاظ میں: کسی آئینی کارروائی—یا پہلے سے مجاز نظام، ادارے یا محدود فیصلہ جاتی دائرے کے اندر کسی متعلقہ فریق کی سطح کے فیصلے—پر اعتماد کرنے سے پہلے اس کے اندر کام الگ ہونے چاہئیں۔ یہ معیار [آئینی معاہدے کی تہہ](../../definitions/corpus_and_authority.md#constitutional-contract-layer) اور [نظام میں متعلقہ فریق کی شرکت](../../core_05_band_participation.md#stakeholder-status-and-weight) دونوں پر لاگو ہوتا ہے۔ کوئی باشعور ہستی، عہدہ، AI نظام، متعلقہ فریقوں کی مجلس یا نمائندہ جو نتیجہ چاہتا ہو، بیک وقت مبینہ آزاد جانچ فراہم، اس جانچ کا سرکاری ریکارڈ کنٹرول، یا اس کے خلاف چیلنج کا فیصلہ نہیں کر سکتا۔*
 
 یہ باب باب پنجم میں متعین ہر [مادی طور پر پابند عمل](../../core_05_band_accountability.md#materially-binding-act) پر لاگو ہوتا ہے، جس میں شامل ہیں:
 
@@ -218,7 +218,7 @@ flowchart TB
 
 - ماقبل: [§2](#2-four-seat-constitutional-requirement)؛ [§3](#3-independence-conflict-and-control-lines)؛ [شفافیت](../../core_05_band_oversight.md#transparency)؛ [قابل آڈٹ ہونا](../../core_05_band_oversight.md#auditability)۔
 - مابعد: [§8](#8-act-records-and-attributable-handoffs)؛ [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*فعلی علیحدگی کی راہیں*)؛ [CI-4.5](../../corpus_institutions/ci_14.205_appointment_competency_rotation_removal.md#ci-14205-5-authorized-roles-and-accountability-chains) (*مجاز کردار اور جوابدہی کی زنجیریں*)؛ ابواب ہشت اور نہم کے ریکارڈز۔
-- ساتھ پڑھیں: [منشور](../../core_05.040_band_continuity.md) اور [باب سیزدہم §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution)۔
+- ساتھ پڑھیں: [منشور](../../core_03.000_definitions_home.md#continuity-band) اور [باب سیزدہم §5](../../core_14_governance.md#5-authorized-roles-competency-development-and-contribution)۔
 
 </details>
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - ماقبل: [§1](#1-purpose-scope-and-owner-boundary) سے [§8](#8-act-records-and-attributable-handoffs) تک۔
 - مابعد: [باب آٹھ](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)؛ [باب نہم](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [باب دوازدہم](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)؛ [باب سیزدہم](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)۔
-- ساتھ پڑھیں: [اختیار کا سلسلہ اور داخلی درجہ بندی](../../core_05_band_integrative.md#owner-non-relocation) اور [تمہید کا مالک رجسٹر](../../core_00_preamble.md#4-principles-definitions-and-rights)۔
+- ساتھ پڑھیں: [اختیار کا سلسلہ اور داخلی درجہ بندی](../../definitions/corpus_and_authority.md#owner-non-relocation) اور [تمہید کا مالک رجسٹر](../../core_00_preamble.md#4-principles-definitions-and-rights)۔
 
 </details>
 

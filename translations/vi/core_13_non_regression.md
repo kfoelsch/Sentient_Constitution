@@ -65,7 +65,7 @@ Mở rộng bảo vệ được phép, trình tự tối thượng, phê chuẩn
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Thượng nguồn: [Chương Mười Ba](#chapter-thirteen-non-regression-and-substantive-amendment-validity) danh sách sàn mở (Chương Một đến Bốn, Mười, Mười Một); định nghĩa tích hợp — [An toàn (Ràng buộc)](../../core_05_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](core_05_band_oversight.md#truth-constitutional-constraint), [Tính toàn vẹn nhận thức](core_05_band_oversight.md#epistemic-integrity) (O/M/A/C chuẩn dưới [Sự thật và tính toàn vẹn nhận thức](core_05_band_oversight.md#truth-and-epistemic-integrity-cluster)), [Phẩm giá và địa vị đạo đức bình đẳng](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [Quyền năng có ý nghĩa](../../core_05_band_participation.md#meaningful-agency), và các sàn liên quan được đặt tên trong văn bản vận hành ([định nghĩa Chương Năm](core_05__definitions_home.md#chapter-five-foundational-definitions)).
+- Thượng nguồn: [Chương Mười Ba](#chapter-thirteen-non-regression-and-substantive-amendment-validity) danh sách sàn mở (Chương Một đến Bốn, Mười, Mười Một); định nghĩa tích hợp — [An toàn (Ràng buộc)](../../core_05_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](definitions/truth_and_publication.md#truth-constitutional-constraint), [Tính toàn vẹn nhận thức](definitions/truth_and_publication.md#epistemic-integrity) (O/M/A/C chuẩn dưới [Sự thật và tính toàn vẹn nhận thức](definitions/truth_and_publication.md#truth-and-epistemic-integrity-cluster)), [Phẩm giá và địa vị đạo đức bình đẳng](../../core_05_band_participation.md#dignity-and-equal-moral-standing), [Quyền năng có ý nghĩa](../../core_05_band_participation.md#meaningful-agency), và các sàn liên quan được đặt tên trong văn bản vận hành ([định nghĩa Chương Năm](core_05__definitions_home.md#chapter-five-foundational-definitions)).
 - Hạ nguồn: [§2](#2-test-1-substantive-non-regression-validity) mục lục Thử 1; [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) chống lẩn tránh và cò chuyển.
 - Đọc cùng: [Chương Sáu](core_06_rights_part_a.md#chapter-six-foundational-rights) cho chi tiết Sàn Quyền; [Chương Hai đến Bốn](core_02_definition_structure.md) cho xác minh, cổng quỹ đạo, và khả năng quan sát như vector thu hẹp gián tiếp tiềm năng.
 
@@ -158,7 +158,7 @@ Hành vi sai **cưỡng** hoặc **vô hiệu hóa vận hành** định tuyến
 
 - Thượng nguồn: [§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) kỷ luật chỉ-chuyển; [Chương Tám](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) và [Chương Mười](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) chủ sở hữu chuẩn.
 - Hạ nguồn: [Chương Mười Lăm §12](../../core_17_amendment_ratification.md#12-layer-scope) kỷ luật tầng thủ tục gương; văn bản triển khai cho cơ học thực thi rà soát.
-- Đọc cùng: [Chồng thẩm quyền và thứ bậc nội bộ](core_05_band_integrative.md#owner-non-relocation) và [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](core_00_preamble.md#4-principles-definitions-and-rights); [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) về đường dẫn đổi và tiếp nhận; [Chương Mười Lăm](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) cho các thử hiệu lực không trùng phân loại ô.
+- Đọc cùng: [Chồng thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation) và [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](core_00_preamble.md#4-principles-definitions-and-rights); [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) về đường dẫn đổi và tiếp nhận; [Chương Mười Lăm](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) cho các thử hiệu lực không trùng phân loại ô.
 
 </details>
 
@@ -169,14 +169,14 @@ Hành vi sai **cưỡng** hoặc **vô hiệu hóa vận hành** định tuyến
 Chương này có thể áp kiểm soát bảo vệ hiệu lực ngay. Những kiểm soát đó gồm:
 - rà soát tăng cường;
 - đình tạm nơi cần có trọng;
-- [Bảo toàn bằng chứng](core_05_band_oversight.md#evidence-preservation); và
+- [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#evidence-preservation); và
 - công bố khắc phục.
 
-Dưới [Chồng thẩm quyền và thứ bậc nội bộ](core_05_band_integrative.md#owner-non-relocation), chương này không được hấp thụ, nêu lại, hay dời nghĩa vụ do một tầng chủ sở hữu hiến pháp khác nắm — kể cả phân loại tội cuối, phân loại chế tài, đo quỹ đạo, luồng phân xử, hoặc hiệu lực thủ tục sửa đổi do lần lượt Chương Tám, Mười, Mười Một, và Mười Lăm nắm. Ngôn ngữ kiểu ô hoặc kiểu phân loại trong chương này hoặc trong **Chương Mười Lăm** chỉ vận hành như **heuristic cò hoặc chuyển** để định tuyến tới chủ sở hữu chuẩn và **không chuẩn** cho phân loại tội cuối.
+Dưới [Chồng thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation), chương này không được hấp thụ, nêu lại, hay dời nghĩa vụ do một tầng chủ sở hữu hiến pháp khác nắm — kể cả phân loại tội cuối, phân loại chế tài, đo quỹ đạo, luồng phân xử, hoặc hiệu lực thủ tục sửa đổi do lần lượt Chương Tám, Mười, Mười Một, và Mười Lăm nắm. Ngôn ngữ kiểu ô hoặc kiểu phân loại trong chương này hoặc trong **Chương Mười Lăm** chỉ vận hành như **heuristic cò hoặc chuyển** để định tuyến tới chủ sở hữu chuẩn và **không chuẩn** cho phân loại tội cuối.
 
 Lệch xuyên tầng đưa luồng phân xử, cơ học chế tài, hoặc chất phân loại từ một tầng chủ sở hữu khác vào **Chương Mười Ba** hoặc **Chương Mười Lăm** — dù như văn bản trực tiếp, như văn xuôi hướng dẫn người đọc được nâng thành hiệu lực vận hành, hay như suy ra từ ngôn ngữ cò rà soát — là **không tuân thủ** dưới mục này.
 
-Các bổ sung tương lai chạm ngôn ngữ kiểu tội, kiểu chế tài, hoặc kiểu phân loại phải gồm một con trỏ không-dời rõ tới nhà chủ sở hữu chuẩn trong [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](core_00_preamble.md#4-principles-definitions-and-rights), đọc cùng [Chồng thẩm quyền và thứ bậc nội bộ](core_05_band_integrative.md#owner-non-relocation).
+Các bổ sung tương lai chạm ngôn ngữ kiểu tội, kiểu chế tài, hoặc kiểu phân loại phải gồm một con trỏ không-dời rõ tới nhà chủ sở hữu chuẩn trong [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](core_00_preamble.md#4-principles-definitions-and-rights), đọc cùng [Chồng thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Hướng dẫn cho người đọc (không vận hành): chỉ mục định tuyến tầng Chương Mười Ba</span></strong></summary>

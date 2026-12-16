@@ -155,9 +155,9 @@ Nếu hệ thống đáp ứng ngưỡng quan trọng trong **Điều XIII** (*Q
 - [Lòng tin](../../core_05.040_band_continuity.md#trust) · [ồ](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [MỘT](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [Độ tin cậy](../../core_05.040_band_continuity.md#trustworthiness) · [ồ](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [MỘT](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [đức tin tốt](../../core_05.035_band_accountability.md#good-faith) · [ồ](../../core_05.035_band_accountability.md#good-faith) · [M](../../core_05.035_band_accountability.md#good-faith-a) · [MỘT](../../core_05.035_band_accountability.md#good-faith-a) · [C](../../core_05.035_band_accountability.md#good-faith-c)
-- [Báo cáo được bảo vệ (Tố giác)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [ồ](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [MỘT](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [đức tin tốt](../../definitions/truth_and_publication.md#good-faith) · [ồ](../../definitions/truth_and_publication.md#good-faith) · [M](../../definitions/truth_and_publication.md#good-faith-a) · [MỘT](../../definitions/truth_and_publication.md#good-faith-a) · [C](../../definitions/truth_and_publication.md#good-faith-c)
+- [Báo cáo được bảo vệ (Tố giác)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [ồ](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [MỘT](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -201,9 +201,9 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Khắc phục và khắc phục](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ồ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Hệ thống khắc phục](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [ồ](../../core_05.035_band_accountability.md#remedy-system-constitutional) · [M](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#remedy-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#remedy-system-constitutional-c)
-- [Giải quyết kịp thời](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [ồ](../../core_05.035_band_accountability.md#timely-resolution-constitutional) · [M](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#timely-resolution-constitutional-a) · [C](../../core_05.035_band_accountability.md#timely-resolution-constitutional-c)
+- [Khắc phục và khắc phục](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ồ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [MỘT](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Hệ thống khắc phục](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [ồ](../../definitions/accountability_and_redress.md#remedy-system-constitutional) · [M](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [MỘT](../../definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [C](../../definitions/accountability_and_redress.md#remedy-system-constitutional-c)
+- [Giải quyết kịp thời](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ồ](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [MỘT](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -219,7 +219,7 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
   - cách khắc phục tương xứng.
 
   Việc khắc phục và khắc phục các tác động trọng yếu được điều chỉnh bởi **Chương năm** Các định nghĩa độc lập (*Khắc phục và khắc phục*).
-- **Độ bền của hệ thống khắc phục:** Việc khắc phục đòi hỏi phải thực sự [Hệ thống khắc phục](../../core_05.035_band_accountability.md#remedy-system-constitutional) — năng lực thể chế bền vững, không phải con đường khắc phục trên giấy tờ — với chi phí khắc phục do những người chịu trách nhiệm chịu, cũng như [Chương Một §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*Sửa chữa và khắc phục*) yêu cầu.
+- **Độ bền của hệ thống khắc phục:** Việc khắc phục đòi hỏi phải thực sự [Hệ thống khắc phục](../../definitions/accountability_and_redress.md#remedy-system-constitutional) — năng lực thể chế bền vững, không phải con đường khắc phục trên giấy tờ — với chi phí khắc phục do những người chịu trách nhiệm chịu, cũng như [Chương Một §6.1](core_01_a_values_principles.md#61-correction-and-remedy) (*Sửa chữa và khắc phục*) yêu cầu.
 - **Khắc phục kịp thời:** Quyền truy cập thực tế bao gồm:
   - lượng tiêu thụ có giới hạn thời gian;
   - sự thừa nhận; Và
@@ -240,7 +240,7 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 
 - [Lòng tin](../../core_05.040_band_continuity.md#trust) · [ồ](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [MỘT](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [Độ tin cậy](../../core_05.040_band_continuity.md#trustworthiness) · [ồ](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [MỘT](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -269,9 +269,9 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Liên kết khuyến khích](core_05_band_integrative.md#thẳng-hàng-khuyến-khích) · [ồ](core_05_band_integrative.md#thẳng-hàng-khuyến-khích) · [M](core_05_band_integrative.md#incentive-alignment-a) · [MỘT](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [Liên kết khuyến khích](definitions/markets_incentives_innovation.md#thẳng-hàng-khuyến-khích) · [ồ](definitions/markets_incentives_innovation.md#thẳng-hàng-khuyến-khích) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [MỘT](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [Độ tin cậy](../../core_05.040_band_continuity.md#trustworthiness) · [ồ](../../core_05.040_band_continuity.md#trustworthiness) · [M](../../core_05.040_band_continuity.md#trustworthiness-a) · [MỘT](../../core_05.040_band_continuity.md#trustworthiness-a) · [C](../../core_05.040_band_continuity.md#trustworthiness-c)
-- [Cơ quan có ý nghĩa](../../core_05.055_band_participation.md#meaningful-agency) · [ồ](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [MỘT](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
+- [Cơ quan có ý nghĩa](../../definitions/agency_consent_expression.md#meaningful-agency) · [ồ](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [MỘT](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -318,10 +318,10 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [sự cần thiết](../../core_05.035_band_accountability.md#necessity) · [ồ](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [MỘT](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) · [ồ](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [MỘT](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -372,8 +372,8 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 - [Tự chữa bệnh](../../core_05.040_band_continuity.md#self-healing-constitutional) · [ồ](../../core_05.040_band_continuity.md#self-healing-constitutional) · [M](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#self-healing-constitutional-a) · [C](../../core_05.040_band_continuity.md#self-healing-constitutional-c)
 - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ồ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [Thất bại xếp tầng](../../core_05.040_band_continuity.md#cascading-failure) · [ồ](../../core_05.040_band_continuity.md#cascading-failure) · [M](../../core_05.040_band_continuity.md#cascading-failure-a) · [MỘT](../../core_05.040_band_continuity.md#cascading-failure-a) · [C](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [Gánh nặng có thể tránh được](../../core_05.040_band_continuity.md#avoidable-burden) · [ồ](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [MỘT](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 
 </details>
@@ -387,19 +387,19 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 - **Điều này đòi hỏi gì:** Mọi hệ thống được đề cập trong Điều này phải có khả năng phục hồi sau lỗi. Một hệ thống càng có nhiều tác động thì những người khác càng phụ thuộc vào nó nhiều hơn và hệ thống đó càng rủi ro thì khả năng phục hồi của nó càng mạnh mẽ hơn. Điều này theo sau [**10 Thiết kế có khả năng phục hồi và tự phục hồi**](core_01_a_values_principles.md#10-resilience-and-self-healing-design) TRONG **Chương một** Và [**Tự chữa lành**](../../core_05.040_band_continuity.md#self-healing-constitutional) TRONG **Chương năm**.
   - Các quy tắc kỹ thuật chi tiết về cách khôi phục phải được xây dựng trong văn bản triển khai: [**CS-5**](../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*Thiết kế, thử nghiệm, xác minh và triển khai*), [**CS-8**](../../corpus_systems/cs_06.325_adaptive_sustainability_ecosystem_resilience.md) (*Tính bền vững thích ứng và khả năng phục hồi của hệ sinh thái*), và [**CS-12**](../../corpus_systems/cs_06.330_decentralized_continuity_partition_resilience.md) (*Tính liên tục phi tập trung và khả năng phục hồi phân vùng*).
   - Văn bản triển khai đó có thể bổ sung thêm chi tiết nhưng không thể làm suy yếu Điều khoản này.
-- **Thông báo vấn đề kịp thời:** Một hệ thống phải phát hiện ra các lỗi, sự chậm lại, hỏng hóc một phần và vi phạm các giới hạn hiến pháp đủ nhanh và đủ rõ ràng để đáp ứng tiêu chuẩn lưu giữ hồ sơ trong **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*) ([Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán)). Điều này áp dụng cho chính quá trình khôi phục, không chỉ cho hoạt động bình thường.
+- **Thông báo vấn đề kịp thời:** Một hệ thống phải phát hiện ra các lỗi, sự chậm lại, hỏng hóc một phần và vi phạm các giới hạn hiến pháp đủ nhanh và đủ rõ ràng để đáp ứng tiêu chuẩn lưu giữ hồ sơ trong **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*) ([Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán)). Điều này áp dụng cho chính quá trình khôi phục, không chỉ cho hoạt động bình thường.
 - **Giữ thiệt hại trong giới hạn:** Việc khôi phục phải hạn chế mức độ lan rộng của lỗi. Trong khi khôi phục, hệ thống không được:
   - chuyển lỗi sang các bộ phận khác hoặc hệ thống khác (xem [Thất bại xếp tầng](../../core_05.040_band_continuity.md#cascading-failure));
   - thay đổi dữ liệu được lưu trữ, thông tin xác thực, nghĩa vụ hoặc cài đặt thuộc về người nhận, người vận hành hoặc hệ thống khác **ngoài** khu vực được thông báo là bị hỏng và đang được sửa chữa;
-    - Ngoại lệ duy nhất là thay đổi được ghi lại và có thể truy nguyên được đối với người thực hiện thay đổi đó **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*) ([Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán)) và rằng, trong trường hợp những người khác bị ảnh hưởng về mặt vật chất, họ sẽ phải nhận được thông báo, sự cho phép hoặc chuyển giao tương ứng mà họ có thể thách thức, phù hợp với **Chương Sáu**;
+    - Ngoại lệ duy nhất là thay đổi được ghi lại và có thể truy nguyên được đối với người thực hiện thay đổi đó **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*) ([Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán)) và rằng, trong trường hợp những người khác bị ảnh hưởng về mặt vật chất, họ sẽ phải nhận được thông báo, sự cho phép hoặc chuyển giao tương ứng mà họ có thể thách thức, phù hợp với **Chương Sáu**;
   - mở rộng quyền hạn của chính nó - các quyền, quyền truy cập hoặc phạm vi hành động mà nó có thể thực hiện - vượt xa những gì nó nắm giữ trước khi thất bại.
 - **Khi không chắc chắn, hãy thất bại một cách an toàn:** Nếu không rõ liệu việc sửa chữa tự động có hoạt động hay không thì hệ thống phải dừng lại một cách an toàn, cách ly sự cố (cách ly) hoặc tự tay kiểm soát một cách có trật tự, thay vì cố gắng sửa chữa chỉ là phỏng đoán. Khi các tùy chọn bằng nhau, tùy chọn nào dễ hoàn tác nhất sẽ thắng, theo [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) ưu tiên trong **Điều XXIII-B** (*Ưu tiên về khả năng kiểm toán, thách thức và khả năng đảo ngược*).
 - **Không che đậy:** Việc khôi phục tự động không được che giấu, xóa hoặc trì hoãn các bằng chứng cần thiết để tìm ra lý do xảy ra lỗi theo **Điều XXIII** (*Phân tích nguyên nhân gốc rễ và ứng phó thích ứng*).
-  - Mọi hành động khôi phục, mọi nỗ lực khôi phục và mọi nỗ lực khôi phục bị giữ lại hoặc bị chặn đều phải được ghi lại trong **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*), và mỗi loại đều có thể bị thách thức (xem [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability)).
+  - Mọi hành động khôi phục, mọi nỗ lực khôi phục và mọi nỗ lực khôi phục bị giữ lại hoặc bị chặn đều phải được ghi lại trong **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*), và mỗi loại đều có thể bị thách thức (xem [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability)).
 - **Quyền được bảo vệ ở chế độ giảm:** Khi một hệ thống đang chạy ở chế độ giảm thiểu hoặc sao lưu, nó vẫn phải bảo vệ **Chương Sáu** Tầng quyền. Nếu không thể, họ phải giải quyết vấn đề một cách công khai thay vì lặng lẽ cắt giảm các biện pháp bảo vệ đó.
   - Việc âm thầm làm suy yếu các biện pháp bảo vệ của Tầng Quyền dưới danh nghĩa "tự phục hồi" là vi phạm Hiến pháp này. Những trường hợp như vậy thuộc **Điều XIII-C** (*Cấm tin tưởng sai lầm và tin cậy sai lầm*) (cấm tin tưởng sai lầm) và **Điều XXVII** (*Quản trị chuyển đổi, tính liên tục và tái lập cơ sở*) (quản trị chuyển đổi).
 - **Giới hạn đối với các hệ thống tự hoạt động:** Khi một hệ thống có quyền tự chủ cao tự sửa chữa, **Điều XIII-E** (*Áp dụng Hệ thống tự chủ cao và Tính toàn vẹn của quy trình qua trung gian công cụ*).
-  - Sức mạnh phục hồi có thể không bao giờ được sử dụng để lách quyền thách thức của bất kỳ ai (xem [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability)), những thách thức dưới **Điều XIII-A** (*Đường cơ sở về độ tin cậy và độ tin cậy*) hoặc kiểm tra độc lập theo **Điều XVI** (*Kiểm toán, tính minh bạch và xác minh độc lập*).
+  - Sức mạnh phục hồi có thể không bao giờ được sử dụng để lách quyền thách thức của bất kỳ ai (xem [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability)), những thách thức dưới **Điều XIII-A** (*Đường cơ sở về độ tin cậy và độ tin cậy*) hoặc kiểm tra độc lập theo **Điều XVI** (*Kiểm toán, tính minh bạch và xác minh độc lập*).
 - **Cách giải quyết không phải là cách khắc phục:** Nếu quá trình khôi phục tự động khiến hệ thống chạy lại nhưng lỗi đã biết vẫn còn tồn tại thì trạng thái của hệ thống là tạm thời chứ không phải cuối cùng. Nó phải mang:
   - một nhiệm vụ mở để tìm ra nguyên nhân gốc rễ **Điều XXIII** (*Phân tích nguyên nhân gốc rễ và ứng phó thích ứng*);
   - một mốc thời gian được tiết lộ về thời điểm lỗi dự kiến ​​sẽ được khắc phục, theo **Điều XVI-A** (*Khả năng kiểm toán và bằng chứng quan sát được*).
@@ -418,8 +418,8 @@ Hai sự đảm bảo này là hai mặt của sự tin cậy liên tục: sự 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [sự cần thiết](../../core_05.035_band_accountability.md#necessity) · [ồ](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [MỘT](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) · [ồ](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [MỘT](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [Sử dụng vũ lực](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [ồ](../../core_05.035_band_accountability.md#use-of-force-constitutional) · [M](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#use-of-force-constitutional-a) · [C](../../core_05.035_band_accountability.md#use-of-force-constitutional-c)
 
 </details>
@@ -469,8 +469,8 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [sự cần thiết](../../core_05.035_band_accountability.md#necessity) · [ồ](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [MỘT](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) · [ồ](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [MỘT](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [Biên giới nội bộ-nhà nước được bảo vệ](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [ồ](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
@@ -515,7 +515,7 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
   - điều tra hành vi vi phạm pháp luật nghiêm trọng.
 - **Ủy quyền độc lập:** Các biện pháp bí mật mang tính xâm phạm, bao gồm các bước điều tra có giới hạn bí mật, cần có sự cho phép trước thông qua một quy trình độc lập hợp pháp.
   - Ngoại lệ: khi cần phải hành động ngay lập tức để ngăn ngừa tổn hại vật chất và sắp xảy ra và việc cấp phép chậm trễ sẽ làm mất đi mục đích đó.
-  - Việc sử dụng trong trường hợp khẩn cấp phải kích hoạt việc xem xét hậu kỳ nhanh chóng, bảo quản hồ sơ theo [Bảo quản bằng chứng](core_05_band_oversight.md#bảo-toàn-bằng-chứng)và tự động mất hiệu lực khi không có sự cấp phép lại kịp thời.
+  - Việc sử dụng trong trường hợp khẩn cấp phải kích hoạt việc xem xét hậu kỳ nhanh chóng, bảo quản hồ sơ theo [Bảo quản bằng chứng](definitions/transparency_and_audit.md#bảo-toàn-bằng-chứng)và tự động mất hiệu lực khi không có sự cấp phép lại kịp thời.
 - **Không có khả năng chống bypass:** Không tổ chức nào được phép lấy, yêu cầu, mua, nhận, rửa tiền hoặc sử dụng thông tin thông qua bất kỳ cách nào sau đây nhằm trốn tránh các giới hạn hiến pháp lẽ ra sẽ áp dụng nếu tổ chức đó thu thập hoặc lấy thông tin trực tiếp:
   - đối tác nước ngoài;
   - trung gian;
@@ -568,11 +568,11 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
 - [Vũ khí gây hại hàng loạt](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [ồ](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional) · [M](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-a) · [C](../../core_05.035_band_accountability.md#weapons-of-mass-harm-constitutional-c)
 - [Sự phân biệt chiến binh/không chiến đấu](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [ồ](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional) · [M](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-a) · [C](../../core_05.035_band_accountability.md#combatant-non-combatant-distinction-constitutional-c)
 - [Tình cảm không loại trừ](../../core_05.055_band_participation.md#sentience-non-exclusion) · [ồ](../../core_05.055_band_participation.md#sentience-non-exclusion) · [M](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [MỘT](../../core_05.055_band_participation.md#sentience-non-exclusion-a) · [C](../../core_05.055_band_participation.md#sentience-non-exclusion)
-- [sự cần thiết](../../core_05.035_band_accountability.md#necessity) · [ồ](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [MỘT](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [Đặc điểm được bảo vệ](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [ồ](../../core_05.055_band_participation.md#protected-characteristics-constitutional) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [MỘT](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
+- [sự cần thiết](../../definitions/harm_and_proportionality.md#necessity) · [ồ](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [MỘT](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Đặc điểm được bảo vệ](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [ồ](../../definitions/community_and_fairness.md#protected-characteristics-constitutional) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [MỘT](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
 - [Rủi ro hiện sinh](../../core_05.040_band_continuity.md#existential-risk) · [ồ](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [MỘT](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
-- [Khắc phục và khắc phục](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [ồ](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional) · [M](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-a) · [C](../../core_05.035_band_accountability.md#redress-and-remediation-constitutional-c)
+- [Khắc phục và khắc phục](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [ồ](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [MỘT](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -632,9 +632,9 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
 
 - [Hệ thống sát thương tự trị](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [ồ](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-lethal-system-constitutional-c)
 - [Công cụ cưỡng chế tự trị](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [ồ](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional) · [M](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [MỘT](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-a) · [C](../../core_05.035_band_accountability.md#autonomous-coercion-tool-constitutional-c)
-- [Cưỡng bức và thao túng](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [ồ](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [MỘT](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [Điều kiện đối nghịch, quy mô và bị lợi dụng](core_05_band_oversight.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác) · [ồ](core_05_band_oversight.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác) · [M](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [MỘT](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-a) · [C](core_05_band_oversight.md#adversarial-scaled-and-exploited-conditions-c)
-- [Kiểm tra nâng cao](../../core_05.050_band_oversight.md#heightened-scrutiny) · [ồ](../../core_05.050_band_oversight.md#heightened-scrutiny) · [M](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [MỘT](../../core_05.050_band_oversight.md#heightened-scrutiny-a) · [C](../../core_05.050_band_oversight.md#heightened-scrutiny-c)
+- [Cưỡng bức và thao túng](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [ồ](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [MỘT](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Điều kiện đối nghịch, quy mô và bị lợi dụng](definitions/materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác) · [ồ](definitions/materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác) · [M](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [MỘT](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-a) · [C](definitions/materiality_and_scrutiny.md#adversarial-scaled-and-exploited-conditions-c)
+- [Kiểm tra nâng cao](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [ồ](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny) · [M](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [MỘT](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
 
 </details>
 
@@ -644,7 +644,7 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
 
 Điều này đặt ra mức độ giám sát cao đối với các hệ thống cưỡng chế và gây chết người tự động:
 
-- **Sàn được nâng cao kiểm tra:** Hai lớp hệ thống có thể được xem xét theo [Kiểm tra nâng cao](../../core_05.050_band_oversight.md#heightened-scrutiny):
+- **Sàn được nâng cao kiểm tra:** Hai lớp hệ thống có thể được xem xét theo [Kiểm tra nâng cao](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny):
   - **hệ thống gây chết người tự động** — các hệ thống lựa chọn, tham gia hoặc chỉ đạo lực lượng nhắm mục tiêu một cách vật chất mà không có sự phán xét đồng thời, có ý nghĩa thực chất của con người;
   - **công cụ cưỡng chế tự trị** — các hệ thống áp dụng các tác động cưỡng chế lên người có tri giác thông qua hành vi thích ứng tự chủ, ngay cả khi các tác động đó không gây chết người.
 
@@ -666,7 +666,7 @@ Những tầng đó áp dụng cho **quyền lực thể chế đặc biệt** t
 - **Kỷ luật chiến đấu / không chiến đấu:** Các hệ thống gây chết người tự động phải tuân thủ các quy định **Điều XIV-B** (*Sử dụng vũ lực, xung đột vũ trang và giới hạn sức mạnh quân sự*) *Sự phân biệt chiến binh / không chiến đấu*.
   - Các hệ thống có độ chính xác phân loại, độ bền trong điều kiện đối nghịch hoặc điều kiện mở rộng hoặc hành vi ở chế độ lỗi không đáp ứng một cách độc lập các **Điều XIV-B** (*Sử dụng vũ lực, xung đột vũ trang và giới hạn sức mạnh quân sự*) không tuân thủ bất kể việc định khung mục đích của người điều hành.
   - **Điều kiện đối nghịch, quy mô và bị lợi dụng** đánh giá được áp dụng.
-- **Tương tác rủi ro hiện sinh:** Các hệ thống gây sát thương tự động ở quy mô, mức năng lực hoặc điều kiện triển khai có liên quan nghiêm trọng **Điều I-D** (*Rủi ro hiện hữu và khả năng phục hồi sinh thái*) việc giám sát rủi ro hiện sinh phải tuân theo điều khoản đó [sự giám sát cao nhất](../../core_05.050_band_oversight.md#highest-scrutiny).
+- **Tương tác rủi ro hiện sinh:** Các hệ thống gây sát thương tự động ở quy mô, mức năng lực hoặc điều kiện triển khai có liên quan nghiêm trọng **Điều I-D** (*Rủi ro hiện hữu và khả năng phục hồi sinh thái*) việc giám sát rủi ro hiện sinh phải tuân theo điều khoản đó [sự giám sát cao nhất](../../definitions/materiality_and_scrutiny.md#highest-scrutiny).
   - Các khung coi các hệ thống như vậy là mở rộng năng lực thông thường hơn là **Điều I-D** Các đối tượng (*Rủi ro hiện hữu và Năng lực phục hồi sinh thái*) không tuân thủ.
 - **Tương tác lớp hệ thống:** Phân loại hoạt động, độ tin cậy và **CS-3 — Phân loại và xử lý hệ thống** lộ trình quản trị theo quy mô lớp đến lớp hệ thống — **Điều XIII-A** (*Đường cơ sở về độ tin cậy và độ tin cậy*) và đường cơ sở **[corpus_systems.md](../../corpus_systems.md), CS-3 — Phân loại và xử lý hệ thống**.
   - Mâu thuẫn được giải quyết theo **Chương Một §13.1.5** (*Nguyên tắc ràng buộc ít hạn chế nhất, có giới hạn thời gian và có thể xem xét lại*) mà không thu hẹp Tầng quyền.
@@ -686,9 +686,9 @@ Người bị nghi vẫn giữ đầy đủ quyền: cấm tra tấn, đe dọa,
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức) · [ồ](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [MỘT](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức) · [ồ](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [MỘT](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [Quyền tự quyết](../../core_05.055_band_participation.md#self-determination-constitutional) · [ồ](../../core_05.055_band_participation.md#self-determination-constitutional) · [M](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [MỘT](../../core_05.055_band_participation.md#self-determination-constitutional-a) · [C](../../core_05.055_band_participation.md#self-determination-constitutional-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -696,7 +696,7 @@ Người bị nghi vẫn giữ đầy đủ quyền: cấm tra tấn, đe dọa,
 
 *Nói một cách dễ hiểu: **Điều XV** (*Tính toàn vẹn của không gian thông tin*) là Tầng Quyền về tính toàn vẹn của thông tin — môi trường chia sẻ nơi chúng ta học hỏi, phối hợp và quyết định phải luôn trung thực, đa dạng và cởi mở với thách thức. Không ai có thể sở hữu được nguồn gốc của sự thật. Việc xếp hạng, tóm tắt và người gác cổng phải thể hiện được công việc của mình, đồng thời bạn phải có khả năng so sánh các quan điểm khác và phản bác khi thông tin đánh lừa bạn.*
 
-Điều này nêu rõ **tầng hiến pháp** vì [Thông tin-Sphere](../../core_05.055_band_participation.md#info-sphere) tính toàn vẹn dưới [Hai mục tiêu hiến pháp](core_00_preamble.md#two-constitutional-aims):
+Điều này nêu rõ **tầng hiến pháp** vì [Thông tin-Sphere](../../definitions/privacy_and_information.md#info-sphere) tính toàn vẹn dưới [Hai mục tiêu hiến pháp](core_00_preamble.md#two-constitutional-aims):
 
 - **Khởi sắc:** người dùng có thể truy cập thông tin chính xác, phù hợp; so sánh các cách giải thích khác nhau; và thực hiện quyền tự quyết mà không nắm bắt được nhận thức, sự đồng thuận được tạo ra hoặc sự phụ thuộc sai lầm vào những gì hệ thống cho là đúng.
 - **Tính liên tục:** lĩnh vực thông tin vẫn ở dạng số nhiều, có thể kiểm tra và linh hoạt theo thời gian và quy mô - cơ sở hạ tầng tri thức không được tập trung âm thầm vào các điểm hòa giải duy nhất, ngăn chặn việc sửa chữa hoặc làm suy giảm hồ sơ chung mà sự tồn tại, phối hợp và quản lý tầm nhìn dài hạn phụ thuộc vào.
@@ -710,13 +710,13 @@ Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_p
 
 Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho quyền tự quyết, phối hợp và phân bổ nguồn lực hiệu quả trên thực tế.
 
-[Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức) hoạt động như một quyền và một hạn chế trên toàn hệ thống. Khi xung đột nảy sinh, chức năng ràng buộc của nó sẽ chi phối.
+[Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức) hoạt động như một quyền và một hạn chế trên toàn hệ thống. Khi xung đột nảy sinh, chức năng ràng buộc của nó sẽ chi phối.
 
 *Bài viết hàng xóm:*
 
 - **Cùng đọc:** **Điều XIII** (*Quyền được sử dụng các hệ thống đáng tin cậy và đáng tin cậy*) trong đó kết quả đầu ra của hệ thống định hình sự tin cậy; **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*) đối với hồ sơ và xác minh độc lập; **Điều XV-D** (*Tính toàn vẹn của xuất bản, đánh giá và nhân rộng khoa học*) trong đó tính toàn vẹn trong phạm vi xuất bản có liên quan nghiêm trọng.
 - **Hạn chế về sự thật:** Chương một [§5 Sự thật](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint) Và [Những hạn chế tiết lộ nhận thức](core_01_b_interaction_interpretation.md#132-các-giới-hạn-đối-với-việc-tiết-lộ-tri-thức) liên kết mọi tiểu mục ở đây.
-- **Phân loại:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — Phân loại và xử lý hệ thống** cân nhắc các nghĩa vụ chi tiết trong phạm vi thông tin đối với **Lớp A**, **Lớp B**, Và **Lớp C** hệ thống; [Tác động vật chất](core_05_band_oversight.md#có-trọng-impact) kích hoạt phân loại trong đó lớp không được giải quyết.
+- **Phân loại:** **[corpus_systems.md](../../corpus_systems.md), CS-3 — Phân loại và xử lý hệ thống** cân nhắc các nghĩa vụ chi tiết trong phạm vi thông tin đối với **Lớp A**, **Lớp B**, Và **Lớp C** hệ thống; [Tác động vật chất](definitions/materiality_and_scrutiny.md#có-trọng-impact) kích hoạt phân loại trong đó lớp không được giải quyết.
 
 <a id="article-xv-a-info-sphere-plurality-and-anti-monopoly"></a>
 #### Điều XV-A: Tính đa dạng của lĩnh vực thông tin và chống độc quyền
@@ -730,9 +730,9 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức) · [ồ](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [MỘT](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức) · [ồ](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [MỘT](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -752,7 +752,7 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
     - khả năng cạnh tranh;
     - khả năng bỏ qua hoặc điều chỉnh các tiêu chí xếp hạng theo tỷ lệ — tùy thuộc vào độ an toàn, bảo mật và tính toàn vẹn của hệ thống.
 - **Tín hiệu thanh toán ngẫu nhiên:** Giá cả, tỷ lệ cược, quy mô nhóm hoặc kết quả đầu ra có thể so sánh của các hệ thống thanh toán ngẫu nhiên hoặc giải quyết sự kiện không được tự mình coi là bằng chứng đủ để quyết định tính xác thực, xác suất hoặc việc tuân thủ các quyết định về quyền, an toàn hoặc quản trị.
-  - Trường hợp các tín hiệu đó thông báo các quyết định công cộng hoặc các quyết định bằng [Tác động vật chất](core_05_band_oversight.md#có-trọng-impact), họ vẫn phải tuân theo **Chương Một §19.5** (*Khiếu nại ngẫu nhiên, Trò chơi may rủi và Thị trường hợp đồng sự kiện*), **Chương năm** (*Sự thật (Ràng buộc hiến pháp)*; *Tính toàn vẹn của nhận thức*) và các nghĩa vụ về khả năng cạnh tranh ở những nơi khác trong Điều khoản này.
+  - Trường hợp các tín hiệu đó thông báo các quyết định công cộng hoặc các quyết định bằng [Tác động vật chất](definitions/materiality_and_scrutiny.md#có-trọng-impact), họ vẫn phải tuân theo **Chương Một §19.5** (*Khiếu nại ngẫu nhiên, Trò chơi may rủi và Thị trường hợp đồng sự kiện*), **Chương năm** (*Sự thật (Ràng buộc hiến pháp)*; *Tính toàn vẹn của nhận thức*) và các nghĩa vụ về khả năng cạnh tranh ở những nơi khác trong Điều khoản này.
 <a id="article-xv-b-transparency-auditability-and-contestability"></a>
 #### Điều XV-B: Tính minh bạch, khả năng kiểm toán và khả năng cạnh tranh
 <details>
@@ -765,9 +765,9 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Minh bạch](core_05_band_oversight.md#minh-bạch) · [ồ](core_05_band_oversight.md#minh-bạch) · [M](core_05_band_oversight.md#transparency-a) · [MỘT](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Minh bạch](definitions/transparency_and_audit.md#minh-bạch) · [ồ](definitions/transparency_and_audit.md#minh-bạch) · [M](definitions/transparency_and_audit.md#transparency-a) · [MỘT](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -779,7 +779,7 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 
 - **Truy vấn xác thực và đa dạng diễn giải:** Tất cả mọi người đều có quyền so sánh các cách giải thích khác nhau về thông tin được chia sẻ.
   - Cơ sở hạ tầng kiến ​​thức quan trọng phải duy trì tính đa dạng trong diễn giải để nhiều mô hình, khuôn khổ và phương pháp phân tích vẫn có thể truy cập được một cách có ý nghĩa.
-- **Tính minh bạch và xuất xứ:** Trước khi phân phối hoặc phụ thuộc vào tổ chức với [Tác động vật chất](core_05_band_oversight.md#có-trọng-impact), những điều sau đây phải được ghi lại:
+- **Tính minh bạch và xuất xứ:** Trước khi phân phối hoặc phụ thuộc vào tổ chức với [Tác động vật chất](definitions/materiality_and_scrutiny.md#có-trọng-impact), những điều sau đây phải được ghi lại:
   - nguồn nguyên liệu;
   - phương pháp;
   - phạm vi;
@@ -804,8 +804,8 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
 - [Dấu chân sinh thái](../../core_05.040_band_continuity.md#ecological-footprint) · [ồ](../../core_05.040_band_continuity.md#ecological-footprint) · [M](../../core_05.040_band_continuity.md#ecological-footprint-a) · [MỘT](../../core_05.040_band_continuity.md#ecological-footprint-a) · [C](../../core_05.040_band_continuity.md#ecological-footprint-c)
-- [Minh bạch](core_05_band_oversight.md#minh-bạch) · [ồ](core_05_band_oversight.md#minh-bạch) · [M](core_05_band_oversight.md#transparency-a) · [MỘT](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [Minh bạch](definitions/transparency_and_audit.md#minh-bạch) · [ồ](definitions/transparency_and_audit.md#minh-bạch) · [M](definitions/transparency_and_audit.md#transparency-a) · [MỘT](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -839,9 +839,9 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức) · [ồ](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [MỘT](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức) · [ồ](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [MỘT](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -869,7 +869,7 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
   - độ tin cậy có thể giải thích hoặc dự đoán dài hạn.
 
   Nó không được theo dõi thương hiệu tạp chí, proxy yếu tố tác động hoặc trạng thái biên tập kín.
-  - Khiếu nại với [Tác động vật chất](core_05_band_oversight.md#có-trọng-impact) liên quan đến chính sách, liên quan đến an toàn hoặc liên quan đến sự phụ thuộc phải đối mặt với giả định mạnh mẽ về việc nhân rộng độc lập, đánh giá đối nghịch hoặc cả hai trước khi chúng nhận được sự tôn trọng lâu dài của thể chế.
+  - Khiếu nại với [Tác động vật chất](definitions/materiality_and_scrutiny.md#có-trọng-impact) liên quan đến chính sách, liên quan đến an toàn hoặc liên quan đến sự phụ thuộc phải đối mặt với giả định mạnh mẽ về việc nhân rộng độc lập, đánh giá đối nghịch hoặc cả hai trước khi chúng nhận được sự tôn trọng lâu dài của thể chế.
   - Tác phẩm sao chép, vô hiệu và hướng tới sửa chữa phải vẫn có thể xuất bản và trích dẫn được theo các điều khoản không phụ thuộc vào tín hiệu uy tín.
 - **Hiệu chỉnh và khả năng cạnh tranh:** Việc sửa chữa, sửa đổi và thay thế một cách thiện chí phải dễ dàng hơn là che giấu.
   - Hệ thống đánh giá và biên tập phải duy trì tính cạnh tranh, kiểm toán được, có kỷ luật xung đột và đưa ra lý do trong các quyết định chấp nhận, sửa chữa và rút lại quan trọng.
@@ -894,9 +894,9 @@ Thông tin chính xác, phù hợp và có thể tranh cãi là nền tảng cho
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Minh bạch](core_05_band_oversight.md#minh-bạch) · [ồ](core_05_band_oversight.md#minh-bạch) · [M](core_05_band_oversight.md#transparency-a) · [MỘT](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [Tính trọng yếu](core_05_band_oversight.md#có-trọngity-determination) · [ồ](core_05_band_oversight.md#có-trọngity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [MỘT](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Minh bạch](definitions/transparency_and_audit.md#minh-bạch) · [ồ](definitions/transparency_and_audit.md#minh-bạch) · [M](definitions/transparency_and_audit.md#transparency-a) · [MỘT](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Tính trọng yếu](definitions/materiality_and_scrutiny.md#có-trọngity-determination) · [ồ](definitions/materiality_and_scrutiny.md#có-trọngity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [MỘT](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [phụ thuộc](../../core_05.040_band_continuity.md#dependency) · [ồ](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [MỘT](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 
@@ -918,7 +918,7 @@ Một chồng, ba lớp. Giám sát đòi hỏi khả năng tái tạo. Chứng 
 | Lớp | Việc làm | Chủ sở hữu | Không phải lớp này |
 |---|---|---|---|
 | **1. Tầng** | Những gì chúng ta nợ: kiểm toán có thể tái tạo, xác minh độc lập, thách thức có thể tiếp cận | Điều này, bao gồm XVI-A / XVI-B / XVI-C | Không phải là một quá trình. Không phải là một định nghĩa. Không phải là danh sách kiểm tra văn bản triển khai được thông qua. |
-| **2. Tài sản** | Khả năng tái tạo *là*: người ngoài có thể tái tạo và kiểm tra những gì hệ thống đã làm qua thời gian, trạng thái và bối cảnh vật chất | [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) (Chương Năm) | Không phải Tầng Quyền. Không phải cách thức/thời điểm thực hiện kiểm toán. |
+| **2. Tài sản** | Khả năng tái tạo *là*: người ngoài có thể tái tạo và kiểm tra những gì hệ thống đã làm qua thời gian, trạng thái và bối cảnh vật chất | [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) (Chương Năm) | Không phải Tầng Quyền. Không phải cách thức/thời điểm thực hiện kiểm toán. |
 | **3. Quy trình** | Cách thức và thời điểm kiểm toán trên các hệ thống, tổ chức và diễn đàn | [CJS-3.3](../../corpus_joint_structure/cjs_05.115_audit_process.md) (*Quy trình kiểm toán tại nhà*). Phụ lục của nhà điều hành: [CJS-3.4](../../corpus_joint_structure/cjs_05.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (cấp truy cập), [CJS-3.5](../../corpus_joint_structure/cjs_05.110_oversight_operations.md) (kiểm tra yêu cầu) | Không phải chứng nhận liên kết hệ thống. Không thay thế cho lớp 1–2. |
 
 **Chương chín không phải là lớp thứ tư.** [Chứng nhận liên kết hệ thống](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) là một quy trình lớn, được giám sát bởi diễn đàn **công dụng** ngăn xếp này. Nó phải đáp ứng các lớp 1–2. Các chế độ anh chị em (kiểm tra hồ sơ phân loại, kiểm tra hồ sơ loại dữ liệu, xác minh khiếu nại, giám sát liên tục) cũng sử dụng ngăn xếp. Không ai trong số họ là một ngôi nhà mới.
@@ -968,7 +968,7 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
   - **Điều XIII-A** (*Đường cơ sở về độ tin cậy và độ tin cậy*) đối với các quyền thách thức mà hoạt động kiểm toán hỗ trợ nhưng không thay thế;
   - [Chương Chín](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification) Và [Chứng nhận căn chỉnh hệ thống](../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) trong đó bằng chứng liên kết phải được xác minh độc lập.
 - **Máy móc xác minh:** **Chương hai đến chương bốn** cung cấp tính toàn vẹn của định nghĩa, phân bổ gánh nặng, khả năng quan sát và khả năng tiếp cận xác minh mà Điều khoản này triển khai ở lớp Tầng Quyền.
-- **Phân loại:** quy mô nghĩa vụ với [Quản trị theo quy mô phân loại](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) Và **[corpus_systems.md](../../corpus_systems.md), CS-3 — Phân loại và xử lý hệ thống**; khi giai cấp không chắc chắn, hãy quản lý ở giai cấp hợp lý nhất cho đến khi được giải quyết.
+- **Phân loại:** quy mô nghĩa vụ với [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) Và **[corpus_systems.md](../../corpus_systems.md), CS-3 — Phân loại và xử lý hệ thống**; khi giai cấp không chắc chắn, hãy quản lý ở giai cấp hợp lý nhất cho đến khi được giải quyết.
 
 <a id="article-xvi-a-auditability-and-observable-evidence"></a>
 #### Điều XVI-A: Khả năng kiểm toán và bằng chứng quan sát được
@@ -982,9 +982,9 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Trách nhiệm](core_05_apex_accountability_leg.md#accountability) · [ồ](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [MỘT](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [Minh bạch](core_05_band_oversight.md#minh-bạch) · [ồ](core_05_band_oversight.md#minh-bạch) · [M](core_05_band_oversight.md#transparency-a) · [MỘT](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Trách nhiệm](definitions/apex_accountability_leg.md#accountability) · [ồ](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [MỘT](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Minh bạch](definitions/transparency_and_audit.md#minh-bạch) · [ồ](definitions/transparency_and_audit.md#minh-bạch) · [M](definitions/transparency_and_audit.md#transparency-a) · [MỘT](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -1008,8 +1008,8 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Giám sát](core_05_apex_oversight_leg.md#oversight-constitutional) · [ồ](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [MỘT](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Giám sát](definitions/apex_oversight_leg.md#oversight-constitutional) · [ồ](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [MỘT](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [Chụp hệ thống](../../core_05.040_band_continuity.md#system-capture) · [ồ](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [MỘT](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 
 </details>
@@ -1039,9 +1039,9 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Khả năng kiểm toán](core_05_band_oversight.md#khả-năng-kiểm-toán) · [ồ](core_05_band_oversight.md#khả-năng-kiểm-toán) · [M](core_05_band_oversight.md#auditability-a) · [MỘT](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Khả năng kiểm toán](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [ồ](definitions/transparency_and_audit.md#khả-năng-kiểm-toán) · [M](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1078,12 +1078,12 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Tính trọng yếu](core_05_band_oversight.md#có-trọngity-determination) · [ồ](core_05_band_oversight.md#có-trọngity-determination) · [M](core_05_band_oversight.md#materiality-determination-a) · [MỘT](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [Tính trọng yếu](definitions/materiality_and_scrutiny.md#có-trọngity-determination) · [ồ](definitions/materiality_and_scrutiny.md#có-trọngity-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [MỘT](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [phụ thuộc](../../core_05.040_band_continuity.md#dependency) · [ồ](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [MỘT](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ồ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [An toàn (Ràng buộc Hiến pháp)](../../core_05.040_band_continuity.md#safety-constraint) · [ồ](../../core_05.040_band_continuity.md#safety-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [MỘT](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức) · [ồ](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [MỘT](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
-- [Khả năng cạnh tranh](../../core_05.035_band_accountability.md#contestability) · [ồ](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [MỘT](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức) · [ồ](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [MỘT](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Khả năng cạnh tranh](../../definitions/accountability_and_redress.md#contestability) · [ồ](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [MỘT](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -1093,7 +1093,7 @@ Chúng hoạt động ổn định với **Chương hai đến chương bốn**,
 
 Điều này nêu rõ **tầng hiến pháp** về vòng đời hệ thống, môi trường và khả năng đảo ngược theo [Hai mục tiêu hiến pháp](core_00_preamble.md#two-constitutional-aims):
 
-- **Khởi sắc:** người dùng được bảo vệ trong suốt quá trình thiết kế, thử nghiệm, triển khai và thay đổi — một cách an toàn, [Tính toàn vẹn về mặt nhận thức](core_05_band_oversight.md#tính-toàn-vẹn-nhận-thức), và các quyền thách thức được bảo tồn khi tác động và sự phụ thuộc tăng lên, đồng thời với việc khôi phục, ngăn chặn hoặc khôi phục đền bù nếu có nguy cơ gây hại.
+- **Khởi sắc:** người dùng được bảo vệ trong suốt quá trình thiết kế, thử nghiệm, triển khai và thay đổi — một cách an toàn, [Tính toàn vẹn về mặt nhận thức](definitions/truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và các quyền thách thức được bảo tồn khi tác động và sự phụ thuộc tăng lên, đồng thời với việc khôi phục, ngăn chặn hoặc khôi phục đền bù nếu có nguy cơ gây hại.
 - **Tính liên tục:** Kỷ luật vòng đời được duy trì theo thời gian và quy mô — các môi trường luôn tách biệt, sự leo thang vẫn được ghi lại và kiểm tra được, đồng thời khả năng đảo ngược không được biến mất một cách lặng lẽ khi các hệ thống trở nên khó thay thế hơn hoặc được nhúng sâu hơn vào cơ sở hạ tầng dùng chung.
 
 Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_preamble.md#constitutional-tetrad), được chia tỷ lệ thành [cổ phần vật chất](core_00_preamble.md#material-stake):
@@ -1124,9 +1124,9 @@ Người nhận có quyền quản lý để duy trì sự an toàn, tính toàn
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Quản trị theo quy mô phân loại](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [MỘT](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [MỘT](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Trách nhiệm](core_05_apex_accountability_leg.md#accountability) · [ồ](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [MỘT](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [Trách nhiệm](definitions/apex_accountability_leg.md#accountability) · [ồ](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [MỘT](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1164,7 +1164,7 @@ Người nhận có quyền quản lý để duy trì sự an toàn, tính toàn
 
 - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ồ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1198,9 +1198,9 @@ Người nhận có quyền quản lý để duy trì sự an toàn, tính toàn
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Sự thật (Ràng buộc Hiến pháp)](core_05_band_oversight.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [MỘT](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [Quản trị theo quy mô phân loại](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [MỘT](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
-- [Trách nhiệm](core_05_apex_accountability_leg.md#accountability) · [ồ](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [MỘT](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) · [ồ](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [MỘT](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [MỘT](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Trách nhiệm](definitions/apex_accountability_leg.md#accountability) · [ồ](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [MỘT](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -1262,9 +1262,9 @@ Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_p
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Quản trị theo quy mô phân loại](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [MỘT](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [MỘT](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
-- [Tác động vật chất](core_05_band_oversight.md#có-trọng-impact) · [ồ](core_05_band_oversight.md#có-trọng-impact) · [M](core_05_band_oversight.md#material-impact-a) · [MỘT](core_05_band_oversight.md#material-impact-a) · [C](core_05_band_oversight.md#material-impact-c)
+- [Tác động vật chất](definitions/materiality_and_scrutiny.md#có-trọng-impact) · [ồ](definitions/materiality_and_scrutiny.md#có-trọng-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [MỘT](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
 
 </details>
 
@@ -1295,7 +1295,7 @@ Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_p
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Bằng lòng](../../core_05.055_band_participation.md#consent-constitutional) · [ồ](../../core_05.055_band_participation.md#consent-constitutional) · [M](../../core_05.055_band_participation.md#consent-constitutional-a) · [MỘT](../../core_05.055_band_participation.md#consent-constitutional-a) · [C](../../core_05.055_band_participation.md#consent-constitutional-c)
+- [Bằng lòng](../../definitions/agency_consent_expression.md#consent-constitutional) · [ồ](../../definitions/agency_consent_expression.md#consent-constitutional) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [MỘT](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
 - [Rủi ro](../../core_05.040_band_continuity.md#risk) · [ồ](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [MỘT](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ồ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1329,7 +1329,7 @@ Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_p
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Quản trị theo quy mô phân loại](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](core_05_band_oversight.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](core_05_band_oversight.md#classification-scaled-governance-a) · [MỘT](core_05_band_oversight.md#classification-scaled-governance-a) · [C](core_05_band_oversight.md#classification-scaled-governance-c)
+- [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [ồ](definitions/materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [MỘT](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 - [phụ thuộc](../../core_05.040_band_continuity.md#dependency) · [ồ](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [MỘT](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [Khả năng đảo ngược](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ồ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [M](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [MỘT](../../core_05.040_band_continuity.md#reversibility-constitutional-a) · [C](../../core_05.040_band_continuity.md#reversibility-constitutional-c)
 
@@ -1358,9 +1358,9 @@ Sự theo đuổi chính đáng xuyên suốt [Bộ tứ hiến pháp](core_00_p
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Phần thưởng đổi mới và chống bao vây](core_05_band_integrative.md#thưởng-đổi-mới-và-chống-bao-chiếm) · [ồ](core_05_band_integrative.md#thưởng-đổi-mới-và-chống-bao-chiếm) · [M](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [MỘT](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-a) · [C](core_05_band_integrative.md#innovation-reward-and-anti-enclosure-c)
+- [Phần thưởng đổi mới và chống bao vây](definitions/markets_incentives_innovation.md#thưởng-đổi-mới-và-chống-bao-chiếm) · [ồ](definitions/markets_incentives_innovation.md#thưởng-đổi-mới-và-chống-bao-chiếm) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [MỘT](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
 - [Khóa hệ thống](../../core_05.040_band_continuity.md#systemic-lock-in) · [ồ](../../core_05.040_band_continuity.md#systemic-lock-in) · [M](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [MỘT](../../core_05.040_band_continuity.md#systemic-lock-in-a) · [C](../../core_05.040_band_continuity.md#systemic-lock-in-c)
-- [Tỷ lệ](../../core_05.035_band_accountability.md#proportionality) · [ồ](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [MỘT](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [Tỷ lệ](../../definitions/harm_and_proportionality.md#proportionality) · [ồ](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1445,7 +1445,7 @@ Thời hạn loại trừ mặc định của tác phẩm đã công bố không
 
 Phần thưởng đòi hỏi công bố đủ để hiểu, kiểm toán và tái tạo độc lập; sáng chế giữ bí mật không có quyền loại trừ. Hai giai đoạn tính từ ngày công bố: độc quyền tối đa 15 năm, sau đó cấp phép mở đến tối đa 30 năm; mọi người được dùng mà không xin phép nhưng trả phí LEQU, chủ thể không được từ chối hoặc trì hoãn. Hết hạn, mọi người được tự do dùng.
 
-Phí phải tỷ lệ với lợi ích hiến định đã xác minh, đo bằng [Đơn vị tương đương tuổi thọ (LEQU)](../../core_05.055_band_participation.md#lifespan-equivalent-unit-lequ) trên Trục Đóng góp theo Chương Mười §7. Lợi ích được quy đổi thành thời gian sống của hữu thể có tri giác và định giá theo [Thù lao Công bằng](../../core_05.040_band_continuity.md#fair-compensation). Với lợi ích năng suất, thời gian đó là giờ làm việc mà sáng chế tiết kiệm được hoặc thời gian sản xuất tăng thêm cho người sử dụng; với lợi ích khác, đó là thời gian tương đương tuổi thọ theo LEQU. Lợi ích năng suất hoặc phúc lợi được xác minh càng lớn thì phần thưởng càng lớn.
+Phí phải tỷ lệ với lợi ích hiến định đã xác minh, đo bằng [Đơn vị tương đương tuổi thọ (LEQU)](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) trên Trục Đóng góp theo Chương Mười §7. Lợi ích được quy đổi thành thời gian sống của hữu thể có tri giác và định giá theo [Thù lao Công bằng](../../core_05.040_band_continuity.md#fair-compensation). Với lợi ích năng suất, thời gian đó là giờ làm việc mà sáng chế tiết kiệm được hoặc thời gian sản xuất tăng thêm cho người sử dụng; với lợi ích khác, đó là thời gian tương đương tuổi thọ theo LEQU. Lợi ích năng suất hoặc phúc lợi được xác minh càng lớn thì phần thưởng càng lớn.
 
 Phí chỉ được lấy một phần lợi ích để người sử dụng thực sự giữ lại phần còn lại và không được vượt quá một nửa lợi ích đã xác minh. Tỷ lệ phải giảm khi số hữu thể có tri giác thực sự được hưởng lợi tăng lên; tính theo người hưởng lợi, không theo số bên được cấp phép. Tỷ lệ không được giảm nhanh đến mức tổng phần thưởng giảm khi phạm vi sử dụng mở rộng. Nếu thu phí thì tỷ lệ không thấp hơn 1%, trừ khi Hiến pháp hoặc văn kiện thông qua chọn giải thưởng, tiếp cận chung, mua lại công hoặc mở truy cập.
 

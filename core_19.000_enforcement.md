@@ -69,8 +69,8 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): an outcome counts only when it has actually happened;
-    - [Timeliness](subcore_03.065_apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): an outcome counts only when it has actually happened;
+    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients receive the remedies they are owed;
     - [Continuity](core_00.000_preamble.md#continuity): harm stops paying, which protects shared systems;

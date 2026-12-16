@@ -9,7 +9,7 @@
 > Este archivo forma **parte de la Constitución Senciente** y es vinculante **solo junto con** los demás archivos numerados `core_*`, leídos como un solo texto. Contiene el **Capítulo Siete**: el piso para los documentos publicados que delimitan el alcance de un sistema y de una institución: la Carta de Sistema y la Carta Institucional. Sigue al Piso de Derechos del Capítulo Seis y precede al [Capítulo Ocho](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), que separa los puestos dentro de todo acto materialmente vinculante.
 >
 > - **Titular constitucional:** cuándo un sistema debe publicar una Carta de Sistema y cuándo una institución debe publicar una Carta Institucional (obligatorio a partir de la Clase L; voluntario en la Clase P); qué debe declarar cada una como mínimo; cómo se modifica y revisa; y la comprobación de formación sobre la legitimación y autenticidad de quienes ocupan los cargos comprendidos.
-> - **Sede de las definiciones:** [Carta de Sistema](../../core_05.040_band_continuity.md#system-charter), [Carta Institucional](../../core_05.040_band_continuity.md#institutional-charter), [Mapa de funciones de la Carta](../../core_05.040_band_continuity.md#charter-role-map), [Parte constituida](../../core_05.040_band_continuity.md#chartered-party) y [Parte operadora](../../core_05.050_band_oversight.md#operating-party) se definen en el Capítulo Cinco. Este capítulo las aplica y no las vuelve a definir.
+> - **Sede de las definiciones:** [Carta de Sistema](../../core_05.040_band_continuity.md#system-charter), [Carta Institucional](../../core_05.040_band_continuity.md#institutional-charter), [Mapa de funciones de la Carta](../../core_05.040_band_continuity.md#charter-role-map), [Parte constituida](../../core_05.040_band_continuity.md#chartered-party) y [Parte operadora](../../definitions/materiality_and_scrutiny.md#operating-party) se definen en el Capítulo Cinco. Este capítulo las aplica y no las vuelve a definir.
 > - **Entidad implementadora:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenido, revisión y plantilla de constitución de Cartas del Sistema e Institucionales*) contiene la plantilla completa de campos, la lista de revisión, el procedimiento de constitución y la plantilla de declaración de comprobación de constitución. Puede ser más estricta y añadir campos. No puede restringir este capítulo. Su texto obliga como texto de implementación incorporado solo dentro del ámbito de adopción válido ([Capítulo Veinte §4 Marco de adopción y ámbito de autoridad](../../core_20.000_incorporation.md#4-adoption-framing-and-scope-of-authority)); los requisitos de este capítulo obligan como texto constitucional.
 > - **Destinatarios posteriores:** [Capítulo Ocho §5 Publicación de ubicaciones, vacantes y sustituciones](core_07_functional_independence_segregation_of_duties.md#5-published-placement-vacancy-and-substitution) exige el Mapa de Funciones de la Carta. El Capítulo Nueve consulta la Carta del Sistema para determinar el ámbito y los límites, y el Capítulo Diez evalúa la declaración de comprobación de constitución de una Institución. [Capítulo Once §5 Custodia del registro y autoridad para abrirlo](core_11_standing_assessment.md#5-record-custody-and-opening-authority) lo aplica a los registros de condición. [Capítulo Quince §4.3 Foros Institucionales](core_11_forum.md#43-institutional-forums) conoce las controversias sobre la Carta Institucional.
 >
@@ -40,11 +40,11 @@
   - [Capítulo Trece](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction) (13.000);
   - [Capítulo Catorce](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) (14.000); además del texto de implementación señalado arriba.
 - Leer junto con:
-  - [Jerarquía interna y jerarquía de autoridad](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Jerarquía interna y jerarquía de autoridad](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Límites del sistema](../../core_05.040_band_continuity.md#system-boundaries);
   - [Integridad de los límites del sistema](../../core_05.040_band_continuity.md#system-boundary-integrity);
-  - [Creación de sistemas](../../core_05.055_band_participation.md#system-creation);
-  - [Creación de empresas](../../core_05.055_band_participation.md#business-creation).
+  - [Creación de sistemas](../../definitions/collective_choice_and_association.md#system-creation);
+  - [Creación de empresas](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -69,10 +69,10 @@ Otros capítulos son titulares de las definiciones, las reglas sobre los puestos
 - Origen:
   - [§2](#2-el-derecho-a-constituirse-y-cuatro-límites-acotados);
   - [enjuego material](../../core_00.000_preamble.md#material-stake);
-  - [Proporcionalidad](../../core_05.035_band_accountability.md#proportionality); afirmación de titularidad en la apertura del capítulo;
+  - [Proporcionalidad](../../definitions/harm_and_proportionality.md#proportionality); afirmación de titularidad en la apertura del capítulo;
   - [Capítulo Uno §18, Gobernanza bajo disciplina de administración responsable](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.015 §18);
-  - [Supervisión](../../core_05.020_apex_oversight_leg.md#oversight-constitutional);
-  - [Rendición de cuentas](../../core_05.005_apex_accountability_leg.md#accountability).
+  - [Supervisión](../../definitions/apex_oversight_leg.md#oversight-constitutional);
+  - [Rendición de cuentas](../../definitions/apex_accountability_leg.md#accountability).
 - Aplicación posterior: [§3](#3-lo-que-deben-declarar-las-cartas-de-sistema-e-institucionales); [Capítulo Nueve, Parte A §2, Evaluación de la clase del sistema](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9.005 §2), sobre clase y profundidad de la certificación; [Capítulo Nueve, Parte D §12.1, Clase de la Institución](core_10.000_institutional_alignment_certification.md#21-institution-class) (9.020 §12.1); **CS-9.305 (*Mecanismo de clasificación de sistemas*) y CS-9.310** (*Clasificaciones del impacto de los sistemas*) para el catálogo de clases.
 - Leer junto con:
   - **CI-8.205 §6** (*Contenido de las Cartas de Sistema e Institucional, revisión y plantilla de formación*);
@@ -89,7 +89,7 @@ Otros capítulos son titulares de las definiciones, las reglas sobre los puestos
 
 - [Carta de Sistema](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [Carta Institucional](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [Gobernanza escalada según la clasificación](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [Gobernanza escalada según la clasificación](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
@@ -126,11 +126,11 @@ La clase de la Parte constituida determina si publicar es obligatorio o una opci
 <a id="13-what-class-p-is"></a>
 #### 1.3 Qué es la Clase P
 
-Una Parte operadora es de Clase P solo mientras su actividad permanezca por debajo del umbral en cada uno de los nueve dominios de [Materialidad específica por dominio](../../core_05.050_band_oversight.md#domain-specific-materiality); en la práctica, sus actos y efectos permanecen dentro de su [unidad privada](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit):
+Una Parte operadora es de Clase P solo mientras su actividad permanezca por debajo del umbral en cada uno de los nueve dominios de [Materialidad específica por dominio](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality); en la práctica, sus actos y efectos permanecen dentro de su [unidad privada](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit):
 
 - **Cruzar un umbral:** cruzarlo en cualquier dominio la convierte, como mínimo, en Clase L conforme a **CS-9.305 (*Mecanismo de clasificación de sistemas*) y CS-9.310** (*Clasificaciones del impacto de los sistemas*), independientemente de su tamaño o de cómo se denomine.
 - **Permanecer por debajo de todos los umbrales:** sigue siendo Clase P aunque tenga cualquier número de integrantes.
-- **Quienes están dentro:** la Clase P también depende de quienes forman parte de ella. Toda persona dentro de la Parte operadora que advierta que esta cruzó un umbral tiene el deber de informarlo, y el informe está protegido ([Materialidad específica por dominio](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **Quienes están dentro:** la Clase P también depende de quienes forman parte de ella. Toda persona dentro de la Parte operadora que advierta que esta cruzó un umbral tiene el deber de informarlo, y el informe está protegido ([Materialidad específica por dominio](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 El piso de cuatro puestos del Capítulo Ocho no se aplica a los actos de una Parte operadora de Clase P que permanezcan dentro de su unidad privada; por ello, una sola persona senciente con una computadora no necesita una segunda persona titular de un puesto. El piso se aplica desde el día en que la Parte operadora realiza un [Acto materialmente vinculante](../../core_05.035_band_accountability.md#materially-binding-act) que otros deben seguir o pueden tomar como establecido. Ese acto cruza el umbral en el dominio de autoridad sobre otras personas y la convierte, como mínimo, en Clase L.
 
@@ -185,7 +185,7 @@ Las cifras proceden de **CF-15.445 §3.1** (*Objetivos de etapa y límites máxi
 
 Los plazos funcionan así:
 
-- **Plazo de respuesta:** La Parte Constituida responde dentro del plazo de respuesta, que corresponde al objetivo de admisión del nivel pertinente en **CF-15.445 §3.1** (*Objetivos de etapa y límites máximos*), contado desde la solicitud. Publica la Carta del Sistema o la Carta Institucional, indica la fecha en que lo hará, señala la que ya publicó o responde que está por debajo de todos los umbrales de [Materialidad específica por dominio](../../core_05.050_band_oversight.md#domain-specific-materiality) y presenta la justificación escrita que exige la inscripción.
+- **Plazo de respuesta:** La Parte Constituida responde dentro del plazo de respuesta, que corresponde al objetivo de admisión del nivel pertinente en **CF-15.445 §3.1** (*Objetivos de etapa y límites máximos*), contado desde la solicitud. Publica la Carta del Sistema o la Carta Institucional, indica la fecha en que lo hará, señala la que ya publicó o responde que está por debajo de todos los umbrales de [Materialidad específica por dominio](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) y presenta la justificación escrita que exige la inscripción.
 - **Plazo de resolución:** La Carta del Sistema o la Carta Institucional debe presentarse dentro del plazo de resolución, que corresponde al límite máximo del nivel pertinente en **CF-15.445 §3.1** (*Objetivos de etapa y límites máximos*), contado desde la solicitud, junto con la declaración de comprobación de constitución correspondiente ([§5 Comprobación de constitución: condición y autenticidad de quienes ocupan cargos](#5-formation-check-office-holder-standing-and-authenticity)). Una Parte Constituida que aún no tenga un cargo independiente presenta la declaración como manifestación junto con sus pruebas, según lo dispuesto en esa sección.
 - **Parte operadora que afirma estar por debajo del umbral:** la solicitud también se convierte en una impugnación de clasificación por la vía indicada en la entrada *Vía de impugnación*:
   - **El plazo sigue corriendo:** el plazo de resolución continúa mientras la impugnación está pendiente.
@@ -274,7 +274,7 @@ flowchart TB
 - Origen: [§1](#1-cuándo-se-exigen-las-cartas-de-sistema-e-institucionales); [Artículo XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Constitución de instituciones y creación de empresas*).
 - Aplicación posterior: [§1, Cuándo se exigen las Cartas de Sistema e Institucionales](#1-cuándo-se-exigen-las-cartas-de-sistema-e-institucionales); [§5, Comprobación de formación: legitimación y autenticidad de quienes ocupan cargos](#5-comprobación-de-formación-legitimación-y-autenticidad-de-quienes-ocupan-cargos).
 - Leer junto con:
-  - [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold);
+  - [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold);
   - [Capítulo Once §4.2, Prevención: bloqueos generales de legitimación](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) (11.000 §4.2);
   - [Capítulo Once §5.5, Bloqueos especiales](../../core_13.000_standing_integration.md#65-special-locks) (11.000 §5.5);
   - [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
@@ -296,7 +296,7 @@ El **Artículo XI-E** (*Constitución de instituciones y creación de empresas*)
 <a id="21-the-right-to-form"></a>
 #### 2.1 El derecho a constituirse
 
-Cualquier persona puede constituir un sistema, una institución o una empresa nuevos. Ese derecho figura en el [Artículo XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Constitución de instituciones y creación de empresas*). Este capítulo añade el deber que sigue. Cuando lo que hace una Parte operadora afecta materialmente a otras personas en cualquiera de los nueve dominios de [Materialidad específica por dominio](../../core_05.050_band_oversight.md#domain-specific-materiality), debe declarar públicamente y por adelantado qué autoridad afirma tener ([§1, Cuándo se exigen las Cartas de Sistema e Institucionales](#1-cuándo-se-exigen-las-cartas-de-sistema-e-institucionales)). Adoptar una Carta de Sistema o Carta Institucional no debe interpretarse como una reducción de ese derecho ni de ninguna protección del Piso de Derechos.
+Cualquier persona puede constituir un sistema, una institución o una empresa nuevos. Ese derecho figura en el [Artículo XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Constitución de instituciones y creación de empresas*). Este capítulo añade el deber que sigue. Cuando lo que hace una Parte operadora afecta materialmente a otras personas en cualquiera de los nueve dominios de [Materialidad específica por dominio](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), debe declarar públicamente y por adelantado qué autoridad afirma tener ([§1, Cuándo se exigen las Cartas de Sistema e Institucionales](#1-cuándo-se-exigen-las-cartas-de-sistema-e-institucionales)). Adoptar una Carta de Sistema o Carta Institucional no debe interpretarse como una reducción de ese derecho ni de ninguna protección del Piso de Derechos.
 
 **A quiénes no comprende el derecho a constituirse.** Salvo por las tres barreras de [§2.2, Primer límite: bloqueo vigente sobre una persona senciente](#22-primer-límite-bloqueo-vigente-sobre-una-persona-senciente), [§2.3, Segundo límite: suspensión breve basada en hechos específicos verificados](#23-segundo-límite-suspensión-breve-basada-en-hechos-específicos-verificados) y [§2.4, Tercer límite: bloqueo de la Parte operadora misma](#24-tercer-límite-bloqueo-de-la-parte-operadora-misma), el **Artículo XI-E** (*Constitución de instituciones y creación de empresas*) no protege:
 
@@ -317,7 +317,7 @@ Un [bloqueo de legitimación](../../core_13.000_standing_integration.md#52-preve
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 Segundo límite: suspensión breve basada en hechos específicos verificados
 
-Este límite se aplica cuando un foro competente ha ordenado una [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold) basada en hechos específicos verificados que hacen más probable que no que la persona titular esté desalineada con el propósito declarado de la Parte constituida. Solo ese foro puede ordenarla ([Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). La Parte constituida no puede decidir por sí misma excluir a alguien de un cargo, pues eso la convertiría en juez de su propio integrante. El fundamento completo es el establecido en el [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); esta versión abreviada no lo reemplaza.
+Este límite se aplica cuando un foro competente ha ordenado una [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold) basada en hechos específicos verificados que hacen más probable que no que la persona titular esté desalineada con el propósito declarado de la Parte constituida. Solo ese foro puede ordenarla ([Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)). La Parte constituida no puede decidir por sí misma excluir a alguien de un cargo, pues eso la convertiría en juez de su propio integrante. El fundamento completo es el establecido en el [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway); esta versión abreviada no lo reemplaza.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 Tercer límite: bloqueo de la Parte operadora misma
@@ -447,7 +447,7 @@ Esta subsección establece qué puede incluir una Carta de Sistema o Carta Insti
 Algunos aspectos de una Carta de Sistema o Carta Institucional varían según la clase y otros no:
 
 - **Lo que escala:** la profundidad de la Carta de Sistema o Carta Institucional, la frecuencia de revisión y la independencia de quien revisa escalan según la clase y el [enjuego material](../../core_00.000_preamble.md#material-stake).
-- **Clase L:** una Carta de Sistema o Carta Institucional para un sistema o institución de Clase L puede ser breve y conservar registros más sencillos cuando lo permita la [Gobernanza escalada según la clasificación](../../core_05.050_band_oversight.md#classification-scaled-governance). Aun así, debe abarcar todos los elementos exigidos.
+- **Clase L:** una Carta de Sistema o Carta Institucional para un sistema o institución de Clase L puede ser breve y conservar registros más sencillos cuando lo permita la [Gobernanza escalada según la clasificación](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance). Aun así, debe abarcar todos los elementos exigidos.
 - **Frecuencia de revisión:** la Carta de Sistema o Carta Institucional no decide con qué frecuencia se revisa. Eso lo determina la clase.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -672,7 +672,7 @@ El mismo plazo se aplica a los puestos de certificación. Si el mapa no nombra q
 - Leer junto con:
   - [Línea de Control Material](../../core_05.035_band_accountability.md#material-control-line);
   - [Registro de legitimación](../../core_05.035_band_accountability.md#standing-record);
-  - [Denuncia protegida](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing);
+  - [Denuncia protegida](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing);
   - [Capítulo Uno §17.5, Deber de resistir](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist) (1.015 §17.5);
   - **CI-14.205 §2** (*Criterios de función, estándares de nombramiento y vías de destitución*);
   - **CI-8.210** (*Integridad frente a conflictos, anticaptura y anticorrupción*).
@@ -703,7 +703,7 @@ La comprobación de formación indica qué oficinas comprende, quién queda fuer
 Antes de que una persona senciente asuma un cargo comprendido, la Parte constituida comprueba y registra que:
 
 - no esté vigente ningún [bloqueo de legitimación](../../core_13.000_standing_integration.md#52-prevention--general-standing-locks) ni [bloqueo especial](../../core_13.000_standing_integration.md#65-special-locks), incluido el [Bloqueo de Legitimación de Autoridad Institucional](../../core_13.000_standing_integration.md#65-special-locks), que bloquee la vía identificada correspondiente al cargo (la barrera por bloqueo pendiente del **Artículo XI-E**, *Constitución de instituciones y creación de empresas*);
-- no esté vigente sobre esa persona senciente una [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold) aplicable a ese cargo (**Artículo XI-E**, *Constitución de instituciones y creación de empresas*);
+- no esté vigente sobre esa persona senciente una [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold) aplicable a ese cargo (**Artículo XI-E**, *Constitución de instituciones y creación de empresas*);
 - se cumpla el [umbral de competencia](../../core_13.000_standing_integration.md#72-competency-bars-and-clearances) publicado para esa vía identificada, con la acreditación de competencia cuando la vía la exija; y
 - se haya declarado cada conflicto conforme a **CI-8.210** (*Integridad frente a conflictos, anticaptura y anticorrupción*) y lo haya resuelto un puesto independiente de la persona titular, y se cumpla todo período de enfriamiento previsto en **CI-14.205 §2** (*Criterios de función, estándares de nombramiento y vías de destitución*).
 
@@ -721,7 +721,7 @@ Un cargo comprendido es **auténtico** cuando su persona titular lo ocupa por de
 - **Conducta:** lo que la persona titular ha hecho de forma verificable en la misma función, incluidos registros verificados de ocultamiento, represalias contra quienes informan o elusión de una comprobación del mismo tipo, y lo que haya dicho de forma verificable conforme a [§5.5, Qué ha dicho una persona titular](#55-qué-ha-dicho-una-persona-titular).
   - No tener antecedentes no equivale a tener malos antecedentes, y una persona fundadora primeriza no puede fallar la comprobación de autenticidad por carecer de historial.
   - Si no hay antecedentes que revisar, la comprobación de formación examina lo que la persona se compromete a hacer y hace ahora. Acepta por escrito los límites que la Parte constituida fijó para lo que no hará, acepta que una parte independiente la compruebe y, si discrepa de una determinación sobre ella, utiliza la vía para impugnarla.
-- **Voz protegida:** la persona titular dispone de una vía efectiva para rechazar una instrucción ilegal o anticonstitucional ([Capítulo Uno §17.5, Deber de resistir](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) y para presentar una denuncia protegida ante una sospecha razonable de incumplimiento constitucional, daño material, falla de seguridad o veracidad, corrupción, captura, abuso, represalia u obstrucción de una revisión obligatoria ([Denuncia protegida](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). La Parte constituida no puede sancionarla por utilizar de buena fe cualquiera de estas vías.
+- **Voz protegida:** la persona titular dispone de una vía efectiva para rechazar una instrucción ilegal o anticonstitucional ([Capítulo Uno §17.5, Deber de resistir](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) y para presentar una denuncia protegida ante una sospecha razonable de incumplimiento constitucional, daño material, falla de seguridad o veracidad, corrupción, captura, abuso, represalia u obstrucción de una revisión obligatoria ([Denuncia protegida](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). La Parte constituida no puede sancionarla por utilizar de buena fe cualquiera de estas vías.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 Pruebas que puede utilizar la comprobación de formación
@@ -747,7 +747,7 @@ Un tipo de declaración constituye conducta y cuenta en contra de la persona tit
 - **Peso:**
   - Es prueba de intención de causar daño y de desalineación con el trato justo de las personas afectadas por la Parte constituida o por el cargo.
   - Tiene más peso cuando el cargo de la persona titular o la Parte constituida le da poder sobre esas personas.
-  - Una declaración por sí sola nunca satisface el fundamento para una [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold): la suspensión también requiere pruebas verificadas e independientes de conducta, control o recompensa.
+  - Una declaración por sí sola nunca satisface el fundamento para una [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold): la suspensión también requiere pruebas verificadas e independientes de conducta, control o recompensa.
   - Cuando la expresión forma parte del fundamento, debe acreditarse con pruebas claras y verificadas; una duda abierta cuenta en contra de la suspensión, y debe dejarse constancia de que se aplicó el mayor nivel de escrutinio que el [**Artículo XI-B** (*Expresión*)](../../core_06.005_rights_part_b.md#article-xi-b-expression) exige para las restricciones basadas en lo dicho.
 - **Qué no cuenta:** no cuentan las opiniones de que un grupo, idea o institución está equivocado; las críticas severas; la disidencia lícita; la sátira; las citas; los informes ni los estudios académicos, porque ninguna de esas cosas afirma ni propone causar daño o trato discriminatorio a otras personas. Ofenderse o discrepar no constituye daño por sí solo ([**Artículo XI-G**, *Límite del daño colectivo e interfaz de aplicación](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **Cómo se determina:** la declaración debe verificarse y leerse en contexto. Debe provenir de información que ya sea pública, de lo dicho dentro de la Parte constituida o sobre ella o el cargo, o de una denuncia protegida. Ninguna Parte constituida puede vigilar las expresiones o asociaciones privadas de una persona fundadora o titular para encontrar una declaración de ese tipo.
@@ -847,7 +847,7 @@ La comprobación de formación se mantiene en proporción con lo que protege:
   - **CI-11.210** (*Falla institucional y disolución*);
   - **CI-11.215** (*Rendición de cuentas institucional y sanciones*);
   - **CJS-5.125 §15** (*Rendición de cuentas: revisión estructural, urgencia de corrección y condiciones de divulgación*).
-- Leer junto con: [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold); [Suspensión](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Criterios de función, estándares de nombramiento y vías de destitución*).
+- Leer junto con: [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold); [Suspensión](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Criterios de función, estándares de nombramiento y vías de destitución*).
 
 </details>
 
@@ -883,7 +883,7 @@ Cuando una persona senciente no supera la comprobación de legitimación:
 La comprobación de formación puede revelar hechos que justifiquen una Suspensión provisional. Se procede así:
 
 - **Remisión:** si los hechos son específicos y están verificados, y hacen más probable que no que una persona titular esté desalineada con el propósito declarado de la Parte constituida, esta los remite al foro competente.
-- **Quién puede imponerla:** solo ese foro puede imponer una [Suspensión provisional](../../core_05.035_band_accountability.md#interim-hold) conforme al [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway). Puede hacerlo en cualquier momento respecto de una persona titular de un cargo comprendido, no solo al momento de su formación.
+- **Quién puede imponerla:** solo ese foro puede imponer una [Suspensión provisional](../../definitions/accountability_and_redress.md#interim-hold) conforme al [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway). Puede hacerlo en cualquier momento respecto de una persona titular de un cargo comprendido, no solo al momento de su formación.
 - **No le corresponde decidirlo a la Parte constituida:** no puede decidir por sí misma excluir a alguien de un cargo, pues estaría juzgando a su propio integrante.
 - **Qué necesita el foro:** solo puede imponer una suspensión si los hechos son específicos y están verificados; si es más probable que el riesgo sea real que no; si los hechos muestran un riesgo de daño grave a otras personas o de frustrar la supervisión de un órgano, foro o certificación que no puede esperar; y si una salvaguarda más limitada no bastaría. La prueba completa figura en el [Capítulo Trece §5, Suspensión provisional de la vía de una persona senciente identificada](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1017,7 +1017,7 @@ La Parte constituida revisa su Carta de Sistema o Carta Institucional según un 
 
 - **Frecuencia:** con la periodicidad que fije su clase conforme al [Capítulo Trece §6, Resolución oportuna, niveles de materialidad y disciplina contra las demoras](../../core_15.000_forum.md#review-cadence) (*Periodicidad de revisión*).
 - **Motivos para adelantarla:**
-  - ocurre un incidente material, es decir, un hecho o una serie de hechos relacionados cuyo daño real o probable es lo bastante importante como para cambiar los deberes aplicables ([Materialidad](../../core_05.050_band_oversight.md#materiality));
+  - ocurre un incidente material, es decir, un hecho o una serie de hechos relacionados cuyo daño real o probable es lo bastante importante como para cambiar los deberes aplicables ([Materialidad](../../definitions/materiality_and_scrutiny.md#materiality));
   - aumentan las dependencias;
   - cambia la clase;
   - se presenta una impugnación creíble; o
@@ -1035,7 +1035,7 @@ La Parte constituida revisa su Carta de Sistema o Carta Institucional según un 
   - cada cargo comprendido siga ocupado por la persona senciente que nombra la declaración;
   - las personas sencientes que pueden dar instrucciones, financiar, reemplazar o recompensar a cada titular sigan siendo las que describe la declaración;
   - la remuneración y demás recompensas de cada persona titular sigan correspondiendo a lo que describe la declaración; y
-  - cada persona titular conserve una vía efectiva para rechazar una instrucción ilegal o anticonstitucional ([Capítulo Uno §17.5, Deber de resistir](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) y para presentar una denuncia protegida ante una sospecha razonable de incumplimiento constitucional, daño material, falla de seguridad o veracidad, corrupción, captura, abuso, represalia u obstrucción de una revisión obligatoria ([Denuncia protegida](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+  - cada persona titular conserve una vía efectiva para rechazar una instrucción ilegal o anticonstitucional ([Capítulo Uno §17.5, Deber de resistir](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) y para presentar una denuncia protegida ante una sospecha razonable de incumplimiento constitucional, daño material, falla de seguridad o veracidad, corrupción, captura, abuso, represalia u obstrucción de una revisión obligatoria ([Denuncia protegida](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 Añadir, retirar o fusionar Sistemas

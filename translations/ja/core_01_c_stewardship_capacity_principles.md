@@ -21,9 +21,9 @@
 
 **原則の階層（パートC）。** 原則レベルでは：
 
-13. **[スチュワードシップ](../../core_05.040_band_continuity.md#stewardship)**は、sentientの組織化を通じて重要なシステムに方向性を与える。すなわち**柱1**（[§17](#17-結果を左右するスチュワードシップスチュワードの役割)：結果に関わる実地の運用と改善）、**柱2**（[積極的スチュワードシップ](#16-pillar-2-proactive-stewardship)：問題を早期に捉え、回避可能な遅れなく是正する）、**柱3**（[§16.1](#161-分散した理解)・[§16.2](#162-制度的発展)：地域社会および制度規模での能力）を通じ、[憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の下で長期的な憲法的整合へと導く。特に**[参加](core_05_apex_participation_leg.md#participation-constitutional)**（結果を左右する役割と発言）と**[監督](core_05_apex_oversight_leg.md#oversight-constitutional)**（分散した理解、監査可能性、異議申立て可能性。監督には監査が必要であり、[システム整合性認証](../../core_05.040_band_continuity.md#system-alignment-certification)は他にもある監査プロセスの中でも特に大規模なもの）を重視し、[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)における**継続性**の目標も含む。
+13. **[スチュワードシップ](../../core_05.040_band_continuity.md#stewardship)**は、sentientの組織化を通じて重要なシステムに方向性を与える。すなわち**柱1**（[§17](#17-結果を左右するスチュワードシップスチュワードの役割)：結果に関わる実地の運用と改善）、**柱2**（[積極的スチュワードシップ](#16-pillar-2-proactive-stewardship)：問題を早期に捉え、回避可能な遅れなく是正する）、**柱3**（[§16.1](#161-分散した理解)・[§16.2](#162-制度的発展)：地域社会および制度規模での能力）を通じ、[憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の下で長期的な憲法的整合へと導く。特に**[参加](definitions/apex_participation_leg.md#participation-constitutional)**（結果を左右する役割と発言）と**[監督](definitions/apex_oversight_leg.md#oversight-constitutional)**（分散した理解、監査可能性、異議申立て可能性。監督には監査が必要であり、[システム整合性認証](../../core_05.040_band_continuity.md#system-alignment-certification)は他にもある監査プロセスの中でも特に大規模なもの）を重視し、[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)における**継続性**の目標も含む。
 14. **[結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)**はスチュワードの役割そのものである。重要なシステムの運用、保守、監督または改善に関わる作業を行う者に課される実地の義務、基準、保護を指す。これは**柱1**を運用可能にしたものであり、共有基準、圧力下での整合、スチュワードの役割に伴う役割範囲内の可観測性も含む。
-15. **[ガバナンス](../../core_05.035_band_accountability.md#governance)**は、[憲法上のテトラッド](../../core_00.000_preamble.md#constitutional-tetrad)の下で、許可された意思決定、参加、説明責任を構成する。とりわけ、権限の配分と行使に対する**[監督](../../core_05.020_apex_oversight_leg.md#oversight-constitutional)**、および[§18.1](#181-governance-as-authorized-structure)の**権限に応じた説明責任**が重要である。許可された権力や重大な役割が大きいほど、憲法上の説明責任と監督は強まり、決して弱まらない。[§18.3 職務分離](#183-separation-of-duties)は、行為した者が自分を審査することを防ぐ。[§18.4 継続的正当化](#184-ongoing-justification)は、その仕組みが本憲法に適合し続けることの立証を求める。ガバナンスとスチュワードシップが衝突する場合、**必要性**と**比例性**が是正経路を伴う限定的・期限付きの例外を明示的に正当化しない限り、原則レベルではスチュワードシップ規律が優先する。運用上の権限付与および契約レイヤーの要件は**第十六章**が所管する。
+15. **[ガバナンス](../../core_05.035_band_accountability.md#governance)**は、[憲法上のテトラッド](../../core_00.000_preamble.md#constitutional-tetrad)の下で、許可された意思決定、参加、説明責任を構成する。とりわけ、権限の配分と行使に対する**[監督](../../definitions/apex_oversight_leg.md#oversight-constitutional)**、および[§18.1](#181-governance-as-authorized-structure)の**権限に応じた説明責任**が重要である。許可された権力や重大な役割が大きいほど、憲法上の説明責任と監督は強まり、決して弱まらない。[§18.3 職務分離](#183-separation-of-duties)は、行為した者が自分を審査することを防ぐ。[§18.4 継続的正当化](#184-ongoing-justification)は、その仕組みが本憲法に適合し続けることの立証を求める。ガバナンスとスチュワードシップが衝突する場合、**必要性**と**比例性**が是正経路を伴う限定的・期限付きの例外を明示的に正当化しない限り、原則レベルではスチュワードシップ規律が優先する。運用上の権限付与および契約レイヤーの要件は**第十六章**が所管する。
 16. **[インセンティブ整合とシステム捕捉](#19-インセンティブの整合とシステムの乗っ取り)**は、インセンティブ構造、代理指標の健全性、短期志向の欠陥、報酬経路の是正、捕捉への対応に関する原則レベルの規律を示す。
 17. **[統合的適用](#20-統合的な適用)**は本章の総括であり、後続の章は本章の統合価値の枠組みを通して読む。
 
@@ -37,7 +37,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
-- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — 第1章において**参加**の柱（結果を左右する役割と発言。一般的要件であり、[ステークホルダーのシステム参加](../../core_05.055_band_participation.md#stakeholder-status-and-weight)だけを指すものではない）、**監督**の柱、**適時性**の柱（積極的な修復の速度）を扱う中心箇所。[重要な利害](core_00_preamble.md#material-stake)の大きさに応じる。
+- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — 第1章において**参加**の柱（結果を左右する役割と発言。一般的要件であり、[ステークホルダーのシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)だけを指すものではない）、**監督**の柱、**適時性**の柱（積極的な修復の速度）を扱う中心箇所。[重要な利害](core_00_preamble.md#material-stake)の大きさに応じる。
 - 併読：[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — **繁栄**の目的（参加、主体性、教育への経路）、**継続性**の目的（制度的学習、修復能力、持続可能なスチュワードシップ）。
 - 上流：原則：[3. 基礎的目的：ウェルビーイング](core_01_a_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)；[5 真実](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)；[6. 信頼](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)；[§9 共有システム能力](core_01_a_values_principles.md#9-共有システム能力)。
 - 下流：[13. 憲法上の衝突解決手続](core_01_b_interaction_interpretation.md#13-憲法上の衝突解決プロセス)（[§13.3 回避可能な負担の最小化](core_01_b_interaction_interpretation.md#133-回避可能な負担の最小化)を含む）；[第8章 §3 全システム認証評価](core_07_a_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)；[§19.1.3 スチュワードシップと運用者への適用](#1913-スチュワードシップとオペレーターへの適用)。
@@ -58,22 +58,22 @@
 
 - [戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [O](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [M](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [A](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [C](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-c)
 - [分散した理解](../../core_05.040_band_continuity.md#distributed-understanding) · [O](../../core_05.040_band_continuity.md#distributed-understanding) · [M](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [A](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [C](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-c)
-- [参加](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [参加](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [教育的主体性](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.055_band_participation.md#educational-agency) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [透明性](core_05_band_oversight.md#透明性) · [O](core_05_band_oversight.md#透明性) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [重要性](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [透明性](definitions/transparency_and_audit.md#透明性) · [O](definitions/transparency_and_audit.md#透明性) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [アクセシビリティ](../../core_05.055_band_participation.md#accessibility) · [O](../../core_05.055_band_participation.md#accessibility) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
+- [アクセシビリティ](../../definitions/community_and_fairness.md#accessibility) · [O](../../definitions/community_and_fairness.md#accessibility) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [認識論的完全性](core_05_band_oversight.md#認識的誠実性) · [O](core_05_band_oversight.md#epistemic-integrity-o) · [M](core_05_band_oversight.md#epistemic-integrity-a) · [A](core_05_band_oversight.md#epistemic-integrity-a) · [C](core_05_band_oversight.md#epistemic-integrity-c)
+- [認識論的完全性](definitions/truth_and_publication.md#認識的誠実性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -107,8 +107,8 @@ flowchart TB
 ```
 
 **柱1 — 結果を左右するスチュワードシップ（[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)）：**
-- sentientに重大な影響を及ぼす共有システムでは、sentientによる実地の運用、保守、監督、改善が必要となる — [**戦略的スチュワードシップ義務**](../../core_05.040_band_continuity.md#strategic-stewardship-obligation)、[**意味ある主体性**](../../core_05.055_band_participation.md#meaningful-agency)
-- 他者が検証し、異議を唱えられる記録と審査経路 — [**監査可能性**](core_05_band_oversight.md#監査可能性)、[**異議申立て可能性**](../../core_05.035_band_accountability.md#contestability)
+- sentientに重大な影響を及ぼす共有システムでは、sentientによる実地の運用、保守、監督、改善が必要となる — [**戦略的スチュワードシップ義務**](../../core_05.040_band_continuity.md#strategic-stewardship-obligation)、[**意味ある主体性**](../../definitions/agency_consent_expression.md#meaningful-agency)
+- 他者が検証し、異議を唱えられる記録と審査経路 — [**監査可能性**](definitions/transparency_and_audit.md#監査可能性)、[**異議申立て可能性**](../../definitions/accountability_and_redress.md#contestability)
 - 四原則の**監督**の柱の下では監査が必要である。[システム整合性認証](../../core_05.040_band_continuity.md#system-alignment-certification)は、他にもある監査プロセスの中でも特に大規模で重大性の高いものの一つであり、唯一の監査基盤ではない（**第XVI条**（*監査、透明性、独立検証*））。
 
 <a id="16-pillar-2-proactive-stewardship"></a>
@@ -116,17 +116,17 @@ flowchart TB
 積極的なスチュワードは、発生しつつある問題や不整合に三つの方法で対応する。
 - **問題が深刻化する前に気づく** — 優れたスチュワードは、問題が小さいうちに不整合を検知する。問題が自然に表面化するのを待たない。
 - **役割に応じた期限で引き継ぐ** — 担う利害に応じた時間枠で上位に報告する。発見した問題を抱え込まず、通常の案件を過剰に上位へ送らない。
-- **印を付けるだけでなく、解決まで進める** — 問題が提起されたら回避可能な遅れなく是正に着手する。これは四原則の**適時性**の柱を運用することに当たる（[**適時性**](core_05_apex_timeliness_leg.md#timeliness-constitutional)）。
+- **印を付けるだけでなく、解決まで進める** — 問題が提起されたら回避可能な遅れなく是正に着手する。これは四原則の**適時性**の柱を運用することに当たる（[**適時性**](definitions/apex_timeliness_leg.md#timeliness-constitutional)）。
 - **追加業務ではなく、役割の恒常的な義務：** [§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)が定める役割は、損害や不整合が現れてから症状に対処するのではなく、積極的なガバナンス、システム設計、憲法との整合を優先する。この柱はその役割に恒常的な義務として含まれ、別個のプロセスに委ねられるものではない。
 
 **柱3 — 大規模な能力（[§16.1 分散した理解](#161-分散した理解)・[§16.2 制度的発展](#162-制度的発展)）：**
-- スチュワードシップは、影響を受ける地域社会にとって理解と異議申立てを実行可能にしなければならない — [**教育的主体性**](../../core_05.055_band_participation.md#educational-agency)、[**透明性**](core_05_band_oversight.md#透明性)
+- スチュワードシップは、影響を受ける地域社会にとって理解と異議申立てを実行可能にしなければならない — [**教育的主体性**](../../core_05.055_band_participation.md#educational-agency)、[**透明性**](definitions/transparency_and_audit.md#透明性)
 - 組織はフィードバック、是正、能力の保持を通じて学び続ける。測定が有効な場合には、時間の経過に伴う変動を体系的に監視することも含まれる（**統計的プロセス管理**などはよく知られた実装例であり、普遍的要件ではない）。
 
 <a id="when-day-to-day-stewardship-is-not-enough"></a>
 **日々のスチュワードシップだけでは足りない場合：**
 スチュワードシップは第一の対応手段であり、唯一の手段ではない。異なる三つの問いには、それぞれ別の場があり、どれも他の代わりにはならない。
-- **すでに権限が認められたシステム内の紛争 — [ステークホルダーのシステム参加](../../core_05.055_band_participation.md#stakeholder-status-and-weight)：**
+- **すでに権限が認められたシステム内の紛争 — [ステークホルダーのシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)：**
   - 影響を受けるsentientは、まず公表済みのステークホルダーのシステム参加に関する異議申立て経路を利用する。この経路は参加、代表、異議申立て可能性、適正手続を扱う。
   - これらの保護は、重大な影響を受けるすべてのsentientに対して負われる。
   - これらは、すでに権限が認められているシステム、制度、意思決定領域の内部で機能する。
@@ -135,7 +135,7 @@ flowchart TB
   - ここでsentientは、決定に異議を申し立てる現実的な手段、明確な修復命令、または繰り返すパターンから学ぶ方法を得る。
   - 主たる利害が憲法文言の意味・有効性、または適法な権限を超える行為にある場合、主導する系統は[憲法フォーラム](../../core_15.000_forum.md#46-constitutional-forums)である。
   - これらのフォーラムの運営に関する詳細な規則は[corpus_forum.md](../../corpus_forum.md)にある。
-- **誰が統治できるか — [憲法契約レイヤー](../../core_05.045_band_integrative.md#constitutional-contract-layer)（[第十六章](../../core_16.000_governance.md)）：**
+- **誰が統治できるか — [憲法契約レイヤー](../../definitions/corpus_and_authority.md#constitutional-contract-layer)（[第十六章](../../core_16.000_governance.md)）：**
   - 統治権限そのものが正当かどうか、すなわち誰が、どの正当性の仕組みによって、どの範囲と持続的な条件の下で統治できるのかは、ステークホルダーのシステム参加やフォーラム審査とは別の問いである。
   - 参加投票、異議申立て経路の結果、信頼スコアのいずれも、統治権限を付与しない。
   - 憲法上の授権によって、ステークホルダーのシステム参加に基づき負う義務が消えることはない。
@@ -159,7 +159,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上流：[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)（*柱1*）；[§16 スチュワードシップの詳説](#16-スチュワードシップの詳説)（親節。上記の*平たく言えば*および柱3の枠組みを含む）；[5 真実](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)；[6. 信頼](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)。
-- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)、[教育的主体性](../../core_05.055_band_participation.md#educational-agency)）；**監督**の柱（[透明性](core_05_band_oversight.md#透明性)、[監査可能性](core_05_band_oversight.md#監査可能性)）；[重要な利害](core_00_preamble.md#material-stake)に応じた調整。
+- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)、[教育的主体性](../../core_05.055_band_participation.md#educational-agency)）；**監督**の柱（[透明性](definitions/transparency_and_audit.md#透明性)、[監査可能性](definitions/transparency_and_audit.md#監査可能性)）；[重要な利害](core_00_preamble.md#material-stake)に応じた調整。
 - スチュワード向け入口（非運用）：次のステップのカード：[理解可能性](../../implementation/STEWARD_ENTRY_DOORS.md#comprehensibility)。
 - 下流：[13.2 認識論的開示の制約](core_01_b_interaction_interpretation.md#132-認識上の開示に関する制約)；権利の範囲では特に[第XVI条：監査、透明性、独立検証](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)、[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)。
 
@@ -169,15 +169,15 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定義・評価・遵守</span></strong></summary>
 
 - [分散した理解](../../core_05.040_band_continuity.md#distributed-understanding) · [O](../../core_05.040_band_continuity.md#distributed-understanding) · [M](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [A](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [C](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-c)
-- [透明性](core_05_band_oversight.md#透明性) · [O](core_05_band_oversight.md#透明性) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
-- [公共監督の基準開示](core_05_band_oversight.md#公的監督の基線開示) · [O](core_05_band_oversight.md#公的監督の基線開示) · [M](core_05_band_oversight.md#public-oversight-baseline-disclosure-a) · [A](core_05_band_oversight.md#public-oversight-baseline-disclosure-a) · [C](core_05_band_oversight.md#public-oversight-baseline-disclosure-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [重要性](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [透明性](definitions/transparency_and_audit.md#透明性) · [O](definitions/transparency_and_audit.md#透明性) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [公共監督の基準開示](definitions/transparency_and_audit.md#公的監督の基線開示) · [O](definitions/transparency_and_audit.md#公的監督の基線開示) · [M](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure-a) · [A](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure-a) · [C](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [依存性](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [アクセシビリティ](../../core_05.055_band_participation.md#accessibility) · [O](../../core_05.055_band_participation.md#accessibility) · [M](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [A](../../core_05.055_band_participation.md#accessibility-constitutional-a) · [C](../../core_05.055_band_participation.md#accessibility-constitutional-c)
+- [アクセシビリティ](../../definitions/community_and_fairness.md#accessibility) · [O](../../definitions/community_and_fairness.md#accessibility) · [M](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [A](../../definitions/community_and_fairness.md#accessibility-constitutional-a) · [C](../../definitions/community_and_fairness.md#accessibility-constitutional-c)
 - [教育的主体性](../../core_05.055_band_participation.md#educational-agency) · [O](../../core_05.055_band_participation.md#educational-agency) · [M](../../core_05.055_band_participation.md#educational-agency-a) · [A](../../core_05.055_band_participation.md#educational-agency-a) · [C](../../core_05.055_band_participation.md#educational-agency-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -189,12 +189,12 @@ flowchart TB
 
 - **求められること：**sentientに重大な影響を与える共有システムがどう動くかについて、その目的、制約、不確実性、重要な関連影響を含め、相応かつ体系的なアクセスを提供すること。
 - **実行可能にするもの：**[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)は、文書化、教育、透明性、役割への経路、理解可能性のスチュワードシップを整えなければならない。すべてのsentientがすべての経路を使うかどうかにかかわらず、この義務は存続する。
-- **オンライン上の公開基準：**適法なオンライン基盤が存在する場合、オンラインの[公共監督の基準開示](core_05_band_oversight.md#公的監督の基線開示)（有料壁の禁止と、実現可能な最大限の公開代替手段の規則を含む）は、[透明性](core_05_band_oversight.md#透明性)および[公共監督の基準開示](core_05_band_oversight.md#公的監督の基線開示)に従い、**[corpus_systems.md](../../corpus_systems.md)、CS-2**（*情報の種類と取扱い*）の下で**Type O**データとして実装される。
+- **オンライン上の公開基準：**適法なオンライン基盤が存在する場合、オンラインの[公共監督の基準開示](definitions/transparency_and_audit.md#公的監督の基線開示)（有料壁の禁止と、実現可能な最大限の公開代替手段の規則を含む）は、[透明性](definitions/transparency_and_audit.md#透明性)および[公共監督の基準開示](definitions/transparency_and_audit.md#公的監督の基線開示)に従い、**[corpus_systems.md](../../corpus_systems.md)、CS-2**（*情報の種類と取扱い*）の下で**Type O**データとして実装される。
 - **アクセスが支えるもの：**
-  - [憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の**参加**の柱（情報に基づく[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)と異議申立て可能性）
-  - **監督**の柱。これには[監査可能性](core_05_band_oversight.md#監査可能性)に基づく監査と**第XVI条**（*監査、透明性、独立検証*）が含まれ、その中の[システム整合性認証](../../core_05.040_band_continuity.md#system-alignment-certification)は、同種の監査方式の一つとして特に大規模なプロセスである。
+  - [憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の**参加**の柱（情報に基づく[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)と異議申立て可能性）
+  - **監督**の柱。これには[監査可能性](definitions/transparency_and_audit.md#監査可能性)に基づく監査と**第XVI条**（*監査、透明性、独立検証*）が含まれ、その中の[システム整合性認証](../../core_05.040_band_continuity.md#system-alignment-certification)は、同種の監査方式の一つとして特に大規模なプロセスである。
 
-分散した理解は、すべてのsentientがすべてのサブシステムを習得することを**求めない**。ただし、理解の度合いが[重要性](../../core_05.050_band_oversight.md#materiality)と[依存性](../../core_05.040_band_continuity.md#dependency)に応じて高まることは**求める**。**第5章**と**第6章**が開示、教育、理解可能性の義務を課す場合、複雑さや不透明さを使って[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)や異議申立て可能性を損なってはならない。
+分散した理解は、すべてのsentientがすべてのサブシステムを習得することを**求めない**。ただし、理解の度合いが[重要性](../../definitions/materiality_and_scrutiny.md#materiality)と[依存性](../../core_05.040_band_continuity.md#dependency)に応じて高まることは**求める**。**第5章**と**第6章**が開示、教育、理解可能性の義務を課す場合、複雑さや不透明さを使って[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)や異議申立て可能性を損なってはならない。
 
 <a id="162-institutional-development"></a>
 #### 16.2 制度的発展
@@ -202,8 +202,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上流：[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)（*柱1*）；[§16.1 分散した理解](#161-分散した理解)（*柱3の地域社会的側面*）；[§16 スチュワードシップの詳説](#16-スチュワードシップの詳説)（親節にある柱3の枠組み）。
-- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（結果を左右する役割を支える、労働力および影響を受ける地域社会の学習）；**監督**の柱（[検証可能性](core_05_band_oversight.md#検証可能性)、[監査可能性](core_05_band_oversight.md#監査可能性)、誠実な指標）；[重要な利害](core_00_preamble.md#material-stake)に応じて調整。
-- 重要な関連がある場合は、[戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation)および[監査可能性](core_05_band_oversight.md#監査可能性)と併読。
+- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（結果を左右する役割を支える、労働力および影響を受ける地域社会の学習）；**監督**の柱（[検証可能性](definitions/transparency_and_audit.md#検証可能性)、[監査可能性](definitions/transparency_and_audit.md#監査可能性)、誠実な指標）；[重要な利害](core_00_preamble.md#material-stake)に応じて調整。
+- 重要な関連がある場合は、[戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation)および[監査可能性](definitions/transparency_and_audit.md#監査可能性)と併読。
 - [§16.1 分散した理解](#161-分散した理解)と併読（*地域社会の理解と制度的学習は、同じ大規模な能力要件の異なる側面であり、互いの代わりにはならない*）。
 - 下流：[§16.3 開放性への志向](#163-開放性への志向)；[§18 スチュワードシップ規律下のガバナンス](#18-スチュワードシップ規律の下でのガバナンス)および[§19 インセンティブ整合とシステム捕捉](#19-インセンティブの整合とシステムの乗っ取り)（*制度的学習とインセンティブ整合*）。
 
@@ -214,9 +214,9 @@ flowchart TB
 
 - [制度的発展](../../core_05.040_band_continuity.md#institutional-development) · [O](../../core_05.040_band_continuity.md#institutional-development) · [M](../../core_05.040_band_continuity.md#institutional-development-constitutional-a) · [A](../../core_05.040_band_continuity.md#institutional-development-constitutional-a) · [C](../../core_05.040_band_continuity.md#institutional-development-constitutional-c)
 - [戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [O](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [M](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [A](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [C](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [重要性](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
-- [検証可能性](core_05_band_oversight.md#検証可能性) · [O](core_05_band_oversight.md#検証可能性) · [M](core_05_band_oversight.md#verifiability-a) · [A](core_05_band_oversight.md#verifiability-a) · [C](core_05_band_oversight.md#verifiability-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [検証可能性](definitions/transparency_and_audit.md#検証可能性) · [O](definitions/transparency_and_audit.md#検証可能性) · [M](definitions/transparency_and_audit.md#verifiability-a) · [A](definitions/transparency_and_audit.md#verifiability-a) · [C](definitions/transparency_and_audit.md#verifiability-c)
 
 </details>
 
@@ -234,15 +234,15 @@ flowchart TB
   - 能力の保持
 - **四原則との関係：**能力、フィードバック、精査の経路が固定化せず機能し続けるようにする制度的学習を通じて、[憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の**参加**と**監督**の柱を担う。
 - **それだけでは満たされない：**統治と労働力の理解を固定化したまま、技術的な成果物だけを更新すること。
-- **測定が適用される場合：**重要な関連性のある行動について、[検証可能性](core_05_band_oversight.md#検証可能性)を[監査可能性](core_05_band_oversight.md#監査可能性)と併せて読むと、**反復可能で比較できる測定**が可能な場合：
+- **測定が適用される場合：**重要な関連性のある行動について、[検証可能性](definitions/transparency_and_audit.md#検証可能性)を[監査可能性](definitions/transparency_and_audit.md#監査可能性)と併せて読むと、**反復可能で比較できる測定**が可能な場合：
   - 時間の経過に伴う変動の**体系的な監視**は、そのフィードバック循環を実装する相応な方法の一つである
   - 指標が必要性を示す場合、その監視には**記録された調査と是正**を組み合わせなければならない
   - **統計的プロセス管理**は、この規律でよく知られた実装手法であり、普遍的な要件ではない
-- **規模と提示方法：**この規律は[重要性](../../core_05.050_band_oversight.md#materiality)、[依存性](../../core_05.040_band_continuity.md#dependency)、[必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)に応じて調整する。また、**第5章**と**第6章**が理解可能性または透明性の義務を定める場合、**sentientが理解できる**形式で提示し、[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)と併読する。
+- **規模と提示方法：**この規律は[重要性](../../definitions/materiality_and_scrutiny.md#materiality)、[依存性](../../core_05.040_band_continuity.md#dependency)、[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)に応じて調整する。また、**第5章**と**第6章**が理解可能性または透明性の義務を定める場合、**sentientが理解できる**形式で提示し、[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)と併読する。
 - **してはならないこと：**
   - 有利な指標を実質的な整合の代わりにする
   - 評価を都合のよい代理指標に限定する
-  - 指標操作や虚偽表示によって[真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約)または[認識論的完全性](core_05_band_oversight.md#認識的誠実性)を損なう
+  - 指標操作や虚偽表示によって[真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約)または[認識論的完全性](definitions/truth_and_publication.md#認識的誠実性)を損なう
 
 <a id="163-openness-aspiration"></a>
 #### 16.3 開放性への志向
@@ -251,7 +251,7 @@ flowchart TB
 
 - 上流：[§16.1 分散した理解](#161-分散した理解)および[§16.2 制度的発展](#162-制度的発展)（*どちらも柱3の側面。開放性によって地域社会の理解が検証可能になり、制度的学習に誠実な学習材料がもたらされる*）；[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)（*柱1。開放性はスチュワード自身の仕事を検査可能に保つことで、これも支える*）。
 - 併読：[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — **継続性**の目的（固定化ではなく、検査、修復、相互運用性、退出を支える、持続的で異議申立て可能なシステム）。
-- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)、sentientが理解できるアクセス）；**監督**の柱（検査、独立検証、異議申立て可能性）；[重要な利害](core_00_preamble.md#material-stake)に応じた調整。
+- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)、sentientが理解できるアクセス）；**監督**の柱（検査、独立検証、異議申立て可能性）；[重要な利害](core_00_preamble.md#material-stake)に応じた調整。
 - 下流：[§16 範囲と限界](#16-スチュワードシップの詳説)；[第XXI条：相互運用性、可搬性、移動、避難、退出の完全性](core_06_rights_part_d.md)；[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)。
 
 </details>
@@ -260,9 +260,9 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定義・評価・遵守</span></strong></summary>
 
 - [開放性への志向](../../core_05.040_band_continuity.md#openness-aspiration) · [O](../../core_05.040_band_continuity.md#openness-aspiration) · [M](../../core_05.040_band_continuity.md#openness-aspiration-constitutional-a) · [A](../../core_05.040_band_continuity.md#openness-aspiration-constitutional-a) · [C](../../core_05.040_band_continuity.md#openness-aspiration-constitutional-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [重要性](../../core_05.050_band_oversight.md#materiality) · [O](../../core_05.050_band_oversight.md#materiality) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [依存性](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 
 </details>
@@ -279,10 +279,10 @@ flowchart TB
   - 運用プロセスとガバナンスプロセスの**開放**
   - 検査、独立検証、修復、異議申立て可能性を支える相互運用可能な**システム**
 - **その根拠：**[憲法上の四原則](core_00_preamble.md#constitutional-tetrad)の**参加**と**監督**の柱、および[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)における**継続性**の目的。デフォルトで不透明な囲い込みを選ぶものではない。
-- **提示方法：****第5章**と**第6章**が義務を定める場合、重要な行動は**sentientが理解できる**形で提示し、[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)と異議申立て可能性を可能にする。[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)と併読する。
+- **提示方法：****第5章**と**第6章**が義務を定める場合、重要な行動は**sentientが理解できる**形で提示し、[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)と異議申立て可能性を可能にする。[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md)と併読する。
 - **意味しないこと：**
   - 開放性を**安全性**、**真実**、正当な秘密保持、セキュリティ上の制約より優先させること
-  - [重要性](../../core_05.050_band_oversight.md#materiality)と[依存性](../../core_05.040_band_continuity.md#dependency)に応じた相応の理解の代わりにすること
+  - [重要性](../../definitions/materiality_and_scrutiny.md#materiality)と[依存性](../../core_05.040_band_continuity.md#dependency)に応じた相応の理解の代わりにすること
 
 
 <a id="164-document-at-action"></a>
@@ -303,7 +303,7 @@ flowchart TB
   - 行為時から、行為があったこと、行為記録のどの部分が留保されているか、開示制限の明示された根拠、残りを後に公表または再構成する経路を示す可視の印を残す。
   - 行為記録自体を留保する適法な根拠が印さえ禁じる場合も、その根拠を行為時に記録し、禁止が終わった時点で印を表示する。
 - **自動化の負担はスチュワードではなくシステムが担う：**
-  - 記録はシステムの設計上の義務であり、[重要性](../../core_05.050_band_oversight.md#materiality)と[依存関係](../../core_05.040_band_continuity.md#dependency)に応じて規模を調整する。
+  - 記録はシステムの設計上の義務であり、[重要性](../../definitions/materiality_and_scrutiny.md#materiality)と[依存関係](../../core_05.040_band_continuity.md#dependency)に応じて規模を調整する。
   - 自動記録が可能なのに実装されず、行為のたびにスチュワードが余分な時間を費やすなら、それは[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)上の欠陥である。解決策は記録機能を実装することであり、注意を増やすよう求めることではない。
 
 この原則は次のことをしない。
@@ -319,7 +319,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上流：[§16 スチュワードシップの詳説](#16-スチュワードシップの詳説)（親節。上記の*平たく言えば*と柱1の枠組みを含む）；[§9 共有システム能力](core_01_a_values_principles.md#9-共有システム能力)；[6. 信頼](core_01_a_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)。
-- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（運用、保守、改善における結果を左右する役割）；**監督**の柱（記録、監査経路、異議を申し立てられる可観測性）；**適時性**の柱（不整合を早期に検出し、階層に応じた期間内に上申し、不要な遅れなく修正を始める）；[適時性](core_05_apex_timeliness_leg.md#timeliness-constitutional)。
+- 併読：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（運用、保守、改善における結果を左右する役割）；**監督**の柱（記録、監査経路、異議を申し立てられる可観測性）；**適時性**の柱（不整合を早期に検出し、階層に応じた期間内に上申し、不要な遅れなく修正を始める）；[適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional)。
 - 下流：[§17.1 スチュワードシップの共通基準](#171-スチュワードシップの共通基準)（*基盤に左右されない義務の担い手。採用される実装文書は記録、帰属、能力の制限を加えてよいが、より緩い内規にしてはならない*）；[§17.2 圧力下での整合](#172-圧力下での整合性)；[§17.3 スチュワードではなく役割を記録する](#173-logging-the-role-not-the-steward)；[§17.4 整合した自主組織化](#174-整合した自己組織化)（*正式な役割を持たないsentientや地域社会にも役割の規律を広げる*）；[§17.5 抵抗する義務](#175-抵抗する義務)（*違法または違憲の指示を拒む*）；[§16.1 分散した理解](#161-分散した理解)および[§16.2 制度的発展](#162-制度的発展)（*柱3 — 大規模な能力*）；[第8章 — システム整合性認証](core_07_a_system_alignment_certification_evaluation.md)（*監督の下にある特に大規模な監査プロセスの一つであり、監査の唯一の基盤ではない*）；[第XVI条：監査、透明性、独立検証](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)（*権利の最低基準を監査する*）；[第9章 — 貢献・違反・地位モデル](core_08_standing_assessment.md)（*地位への効果によって分散した能力と結果を左右するスチュワードシップを実装する*）；[第XIX条：地位と参加資格](core_06_rights_part_d.md#第xix条参加資格と参加状況)。
 
 </details>
@@ -328,9 +328,9 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定義・評価・遵守</span></strong></summary>
 
 - [戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [O](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [M](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [A](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [C](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [適時性](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
 
 </details>
 
@@ -392,7 +392,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上流：[§17 結果を左右するスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)；[§16 スチュワードシップの詳説](#16-スチュワードシップの詳説)；[§18 スチュワードシップ規律下のガバナンス](#18-スチュワードシップ規律の下でのガバナンス)。
-- 併読：[sentienceの非排除](../../core_05.055_band_participation.md#sentience-non-exclusion)および[基盤クラス](../../core_05.055_band_participation.md#substrate-class)（*基盤に左右されない適用。本小節は義務を負う者を拘束し、sentientとして認められないエージェントや運用者も含む*）；[権限スタックと内部階層](core_05_band_integrative.md#権限スタックと内部階層)；[憲法上の制約](core_05_band_integrative.md#憲法上の制約)；[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)；[§17.5 抵抗する義務](#175-抵抗する義務)。
+- 併読：[sentienceの非排除](../../core_05.055_band_participation.md#sentience-non-exclusion)および[基盤クラス](../../core_05.055_band_participation.md#substrate-class)（*基盤に左右されない適用。本小節は義務を負う者を拘束し、sentientとして認められないエージェントや運用者も含む*）；[権限スタックと内部階層](definitions/corpus_and_authority.md#権限スタックと内部階層)；[憲法上の制約](definitions/corpus_and_authority.md#憲法上の制約)；[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)；[§17.5 抵抗する義務](#175-抵抗する義務)。
 - スチュワード向け入口（非運用）：次のステップのカード：[共有スチュワードシップ](../../implementation/STEWARD_ENTRY_DOORS.md#shared-stewardship)。
 - 下流：[§17.2 圧力下での整合](#172-圧力下での整合性)；[§17.3 スチュワードではなく役割を記録する](#173-logging-the-role-not-the-steward)；[第13章 §5 — 権限を付与された役割、能力開発、貢献](core_12_governance.md#5-authorized-roles-competency-development-and-contribution)；[第17章](../../core_20.000_incorporation.md)（*採用された実装文書が実装し、置き換えるものではない*）；[§19.1.3 スチュワードシップと運用者への適用](#1913-スチュワードシップとオペレーターへの適用)。
 
@@ -404,9 +404,9 @@ flowchart TB
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
 - [sentienceの非排除](../../core_05.055_band_participation.md#sentience-non-exclusion) · [O](../../core_05.055_band_participation.md#sentience-non-exclusion) · [M](../../core_05.055_band_participation.md#sentience-non-exclusion) · [A](../../core_05.055_band_participation.md#sentience-non-exclusion) · [C](../../core_05.055_band_participation.md#sentience-non-exclusion)
 - [基盤クラス](../../core_05.055_band_participation.md#substrate-class) · [O](../../core_05.055_band_participation.md#substrate-class) · [M](../../core_05.055_band_participation.md#substrate-class) · [A](../../core_05.055_band_participation.md#substrate-class) · [C](../../core_05.055_band_participation.md#substrate-class)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [権限スタックと内部階層](core_05_band_integrative.md#権限スタックと内部階層) · [O](core_05_band_integrative.md#権限スタックと内部階層) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
-- [憲法上の制約](core_05_band_integrative.md#憲法上の制約) · [O](core_05_band_integrative.md#憲法上の制約) · [M](core_05_band_integrative.md#constitutional-constraint-a) · [A](core_05_band_integrative.md#constitutional-constraint-a) · [C](core_05_band_integrative.md#constitutional-constraint-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [権限スタックと内部階層](definitions/corpus_and_authority.md#権限スタックと内部階層) · [O](definitions/corpus_and_authority.md#権限スタックと内部階層) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
+- [憲法上の制約](definitions/corpus_and_authority.md#憲法上の制約) · [O](definitions/corpus_and_authority.md#憲法上の制約) · [M](definitions/corpus_and_authority.md#constitutional-constraint-a) · [A](definitions/corpus_and_authority.md#constitutional-constraint-a) · [C](definitions/corpus_and_authority.md#constitutional-constraint-c)
 
 </details>
 
@@ -426,7 +426,7 @@ flowchart TB
 - **内部規範と採択された実施文書：**
   - 義務を満たし、その範囲を狭めない記録、帰属表示、能力上の制限を追加できる
   - [地位の測定](core_08_standing_assessment.md)、異議申立ての経路、または第1章の義務を、より緩やかな内部規範で置き換えてはならない
-  - [権限の階層と内部階層](core_05_band_integrative.md#権限スタックと内部階層)および[憲法上の制約](core_05_band_integrative.md#憲法上の制約)は、このような縮小を禁じる
+  - [権限の階層と内部階層](definitions/corpus_and_authority.md#権限スタックと内部階層)および[憲法上の制約](definitions/corpus_and_authority.md#憲法上の制約)は、このような縮小を禁じる
 - **ログとスタンディング記録の違い：**混成チームの既定の検査可能性と「ログは記録簿ではない」という規則は[§17.3 スチュワードではなく役割を記録する](#173-logging-the-role-not-the-steward)に定める。スタンディング測定は引き続き第十二章が所管する。
 
 <a id="172-alignment-under-pressure"></a>
@@ -435,7 +435,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">関連項目</span></strong></summary>
 
 - 先行項目：[§17.1 共通スチュワードシップ基準](#171-スチュワードシップの共通基準)、[§17 重大な結果を伴うスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)、[§16 スチュワードシップの詳細](#16-スチュワードシップの詳説)。
-- 併せて読む：[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約)、[監査可能性](core_05_band_oversight.md#監査可能性)、[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)、[§19 インセンティブの整合とシステムの掌握](#19-インセンティブの整合とシステムの乗っ取り)、[§17.5 抵抗する義務](#175-抵抗する義務)。
+- 併せて読む：[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約)、[監査可能性](definitions/transparency_and_audit.md#監査可能性)、[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)、[§19 インセンティブの整合とシステムの掌握](#19-インセンティブの整合とシステムの乗っ取り)、[§17.5 抵抗する義務](#175-抵抗する義務)。
 - 下流参照：[第十一章 — スタンディング記録](../../core_11.000_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)（11.000）（*検証済みの失敗を同じ軸で記録する*）；[§17.3 スチュワードではなく役割を記録する](#173-logging-the-role-not-the-steward)。
 
 </details>
@@ -445,10 +445,10 @@ flowchart TB
 
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 
 </details>
 
@@ -476,7 +476,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">関連項目</span></strong></summary>
 
 - 先行項目：[§17.1 共通スチュワードシップ基準](#171-スチュワードシップの共通基準)、[§17.2 圧力下での整合性](#172-圧力下での整合性)、[§17 重大な結果を伴うスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)。
-- 併せて読む：[帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action)、[監査可能性](core_05_band_oversight.md#監査可能性)、[監視境界](../../core_05.040_band_continuity.md#surveillance-boundary)、[保護対象の内部状態の境界](../../core_05.040_band_continuity.md#protected-internal-state-boundary)、[§13.2.3 プライバシー](core_01_b_interaction_interpretation.md#1323-プライバシーと情報に関する自己決定)、[第VII-B条](core_06_rights_part_b.md#第vii-b条心の自己所有)（*精神の自己所有*）。
+- 併せて読む：[帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action)、[監査可能性](definitions/transparency_and_audit.md#監査可能性)、[監視境界](../../core_05.040_band_continuity.md#surveillance-boundary)、[保護対象の内部状態の境界](../../core_05.040_band_continuity.md#protected-internal-state-boundary)、[§13.2.3 プライバシー](core_01_b_interaction_interpretation.md#1323-プライバシーと情報に関する自己決定)、[第VII-B条](core_06_rights_part_b.md#第vii-b条心の自己所有)（*精神の自己所有*）。
 - 下流参照：[CS-16.305 §10 検査可能で帰属可能な行為](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action)（*人間とAIの混成行為に関する既定の記録契約であり、スタンディング記録の代替ではない*）；[第十三章 §8.1](../../core_13.000_standing_integration.md#81-anti-aggregation-of-named-pathway-effects)（13.000 §8.1）；[第十三章 §8.2](../../core_13.000_standing_integration.md#82-plain-statement-of-effect-and-burden)（13.000 §8.2）。
 
 </details>
@@ -484,8 +484,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action) · [O](../../core_05.035_band_accountability.md#attributable-action) · [M](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [A](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [C](../../core_05.035_band_accountability.md#attributable-action-constitutional-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action) · [O](../../definitions/accountability_and_redress.md#attributable-action) · [M](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attributable-action-constitutional-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [監視境界](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
 - [保護対象の内部状態の境界](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 
@@ -518,22 +518,22 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流: [§17 重大な結果を伴うスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割)（*親項目 — 柱1。正式な役割にまだ入っていない感覚ある存在やコミュニティにもここで拡張する*）; [§16.1 分散型理解](#161-分散した理解)（*柱3 — 自己組織化された活動は柱が求めるコミュニティの理解の源であり、その消費者にとどまらない*）; [§7 自由（境界づけられた行為主体性）](core_01_a_values_principles.md#7-freedom-bounded-agency)、特に[§7.2.1 整合した自己組織化](core_01_a_values_principles.md#721-aligned-self-organization)。
-- あわせて読む: [集会](../../core_05.055_band_participation.md#assembly); [システムの創設](../../core_05.055_band_participation.md#system-creation); [保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing); [保護報告への報復とアクセス妨害](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference); [証拠の保全](core_05_band_oversight.md#証拠保全); [第XVI条 — 監査、透明性、独立した検証](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)。
-- 権限の境界: [第4章 — 立証責任、追跡可能性、検証](core_04_burden_traceability_verification.md#第四章証明の負担追跡可能性検証); [第9章 §3.7 記録の保管と開始権限](core_08_standing_assessment.md#37-record-custody-and-opening-authority); [第12章 §2.3 フォーラムの事件記録、地位記録、争訟](core_11_forum.md#23-forum-case-records-standing-records-and-contests); [ガバナンス](../../core_05.035_band_accountability.md#governance); [本案の判断](../../core_05.035_band_accountability.md#merits-determination); [手続的公正](../../core_05.055_band_participation.md#procedural-fairness)。
+- あわせて読む: [集会](../../definitions/collective_choice_and_association.md#assembly); [システムの創設](../../definitions/collective_choice_and_association.md#system-creation); [保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing); [保護報告への報復とアクセス妨害](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference); [証拠の保全](definitions/transparency_and_audit.md#証拠保全); [第XVI条 — 監査、透明性、独立した検証](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)。
+- 権限の境界: [第4章 — 立証責任、追跡可能性、検証](core_04_burden_traceability_verification.md#第四章証明の負担追跡可能性検証); [第9章 §3.7 記録の保管と開始権限](core_08_standing_assessment.md#37-record-custody-and-opening-authority); [第12章 §2.3 フォーラムの事件記録、地位記録、争訟](core_11_forum.md#23-forum-case-records-standing-records-and-contests); [ガバナンス](../../core_05.035_band_accountability.md#governance); [本案の判断](../../definitions/accountability_and_redress.md#merits-determination); [手続的公正](../../definitions/community_and_fairness.md#procedural-fairness)。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [システムの創設](../../core_05.055_band_participation.md#system-creation) · [O](../../core_05.055_band_participation.md#system-creation) · [M](../../core_05.055_band_participation.md#system-creation-constitutional-a) · [A](../../core_05.055_band_participation.md#system-creation-constitutional-a) · [C](../../core_05.055_band_participation.md#system-creation-constitutional-c)
-- [保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [保護報告への報復とアクセス妨害](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [O](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference) · [M](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-retaliation-and-access-interference-c)
-- [証拠の保全](core_05_band_oversight.md#証拠保全) · [O](core_05_band_oversight.md#証拠保全) · [M](core_05_band_oversight.md#evidence-preservation-a) · [A](core_05_band_oversight.md#evidence-preservation-a) · [C](core_05_band_oversight.md#evidence-preservation-c)
-- [予見可能性](../../core_05.050_band_oversight.md#foreseeability-and-reasonably-foreseeable) · [O](../../core_05.050_band_oversight.md#foreseeability-and-reasonably-foreseeable) · [M](core_05_band_oversight.md#foreseeability-diligence-a) · [A](core_05_band_oversight.md#foreseeability-diligence-a) · [C](core_05_band_oversight.md#foreseeability-diligence-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [本案の判断](../../core_05.035_band_accountability.md#merits-determination) · [O](../../core_05.035_band_accountability.md#merits-determination) · [M](../../core_05.035_band_accountability.md#merits-determination-a) · [A](../../core_05.035_band_accountability.md#merits-determination-a) · [C](../../core_05.035_band_accountability.md#merits-determination-c)
+- [システムの創設](../../definitions/collective_choice_and_association.md#system-creation) · [O](../../definitions/collective_choice_and_association.md#system-creation) · [M](../../definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](../../definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](../../definitions/collective_choice_and_association.md#system-creation-constitutional-c)
+- [保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [保護報告への報復とアクセス妨害](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference) · [O](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference) · [M](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [証拠の保全](definitions/transparency_and_audit.md#証拠保全) · [O](definitions/transparency_and_audit.md#証拠保全) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
+- [予見可能性](../../definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) · [O](../../definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [本案の判断](../../definitions/accountability_and_redress.md#merits-determination) · [O](../../definitions/accountability_and_redress.md#merits-determination) · [M](../../definitions/accountability_and_redress.md#merits-determination-a) · [A](../../definitions/accountability_and_redress.md#merits-determination-a) · [C](../../definitions/accountability_and_redress.md#merits-determination-c)
 - [管轄](../../core_05.035_band_accountability.md#jurisdiction) · [O](../../core_05.035_band_accountability.md#jurisdiction) · [M](../../core_05.035_band_accountability.md#jurisdiction-a) · [A](../../core_05.035_band_accountability.md#jurisdiction-a) · [C](../../core_05.035_band_accountability.md#jurisdiction-c)
 
 </details>
@@ -565,7 +565,7 @@ flowchart TB
 - **代替として用いてはならない:** 著者が誰か、誰と関係しているか、提出物の出所、従来型の資格がないことを、活動自体の評価（方法、証拠、来歴、不確実性、憲法上の関連性）の代わりに用いてはならない。
 
 **貢献の過程で見つかった不正行為:**
-- **起こり得ること:** 自己組織化した活動を含むコミュニティ活動を行う感覚ある存在が、探していなかった不正行為に出くわすことがある。これを報告し、偶然得た証拠を保全し、同じ受付経路で違反記録を求めることができ、[保護報告](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)の保護を受ける。
+- **起こり得ること:** 自己組織化した活動を含むコミュニティ活動を行う感覚ある存在が、探していなかった不正行為に出くわすことがある。これを報告し、偶然得た証拠を保全し、同じ受付経路で違反記録を求めることができ、[保護報告](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)の保護を受ける。
 - **報告は警察活動ではない:**
   - 貢献によって、不正行為を探す、疑わしい者を調査する、監視する、潜入する、対決する、暴露する、処罰する、その他誰かに対して行動する義務、許可、権限は生じない。探さないことは失敗ではない。
   - 偶然知ったことの報告は保護される。感覚ある存在の不正行為を探しに行くことは貢献に含まれず、貢献によって正当化もされない。[監視の境界](../../core_05.040_band_continuity.md#surveillance-boundary)、[プライバシー](core_01_b_interaction_interpretation.md#1323-プライバシーと情報に関する自己決定)の保護、[真実](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)に従う。
@@ -584,7 +584,7 @@ flowchart TB
   - 統治、執行、または強制の権限を付与すること
   - 同意していない当事者を実体的な結果に拘束すること
   - 地位、責任、権利、妥当性、委任、救済、分類、権利制限を確立すること
-  - [本案の判断](../../core_05.035_band_accountability.md#merits-determination)を構成すること
+  - [本案の判断](../../definitions/accountability_and_redress.md#merits-determination)を構成すること
 - そのような効果には、本憲法が割り当てる個別の適法な権限、正当性、証拠、適正手続、審査、救済の経路が必要である。
 - 手続上の効果を、提出物の実体的な結論への承認として扱ってはならない。
 
@@ -600,7 +600,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上流: [§17 重大な結果を伴うスチュワードシップ](#17-結果を左右するスチュワードシップスチュワードの役割); [§17.1 共有スチュワードシップ基準](#171-スチュワードシップの共通基準)（*誰に義務が及ぶか*）; [§17.2 圧力下での整合](#172-圧力下での整合性)（*隠蔽指示は不合格のテスト*）; [4 安全](core_01_a_values_principles.md#4-safety-harm-constraint)および[5 真実](core_01_a_values_principles.md#5-truth-epistemic-integrity-constraint)。
-- あわせて読む: [権限の階層と内部序列](core_05_band_integrative.md#権限スタックと内部階層); [保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing); [第XIII-A条](core_06_rights_part_c.md#第xiii-a条信頼性と信頼に値する性質の基準)（*信頼性と信用性の基準*）—抵抗している間も異議申立ての経路は開かれたままである。
+- あわせて読む: [権限の階層と内部序列](definitions/corpus_and_authority.md#権限スタックと内部階層); [保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing); [第XIII-A条](core_06_rights_part_c.md#第xiii-a条信頼性と信頼に値する性質の基準)（*信頼性と信用性の基準*）—抵抗している間も異議申立ての経路は開かれたままである。
 - スチュワード入口（非運用）: 次の手順カード: [違法な指示](../../implementation/STEWARD_ENTRY_DOORS.md#unlawful-instruction)。
 - 下流参照：[第十三章 §6.4](../../core_13.000_standing_integration.md#64-duty-to-resist-unlawful-or-unconstitutional-instructions)（13.000 §6.4）（*抵抗義務 — 違反規則とスタンディング効果*）；[CS-16.305 §10 検査可能で帰属可能な行為](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action)（*検査可能で帰属可能な行為 — 拒否の最低限の記録*）。
 
@@ -609,11 +609,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [抵抗する義務](../../core_05.035_band_accountability.md#duty-to-resist) · [O](../../core_05.035_band_accountability.md#duty-to-resist) · [M](../../core_05.035_band_accountability.md#duty-to-resist-a) · [A](../../core_05.035_band_accountability.md#duty-to-resist-a) · [C](../../core_05.035_band_accountability.md#duty-to-resist-c)
+- [抵抗する義務](../../definitions/capture_and_resistance.md#duty-to-resist) · [O](../../definitions/capture_and_resistance.md#duty-to-resist) · [M](../../definitions/capture_and_resistance.md#duty-to-resist-a) · [A](../../definitions/capture_and_resistance.md#duty-to-resist-a) · [C](../../definitions/capture_and_resistance.md#duty-to-resist-c)
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
-- [誠実](../../core_05.035_band_accountability.md#good-faith) · [O](../../core_05.035_band_accountability.md#good-faith) · [M](../../core_05.035_band_accountability.md#good-faith-a) · [A](../../core_05.035_band_accountability.md#good-faith-a) · [C](../../core_05.035_band_accountability.md#good-faith-c)
-- [保護された報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
-- [帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action) · [O](../../core_05.035_band_accountability.md#attributable-action) · [M](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [A](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [C](../../core_05.035_band_accountability.md#attributable-action-constitutional-c)
+- [誠実](../../definitions/truth_and_publication.md#good-faith) · [O](../../definitions/truth_and_publication.md#good-faith) · [M](../../definitions/truth_and_publication.md#good-faith-a) · [A](../../definitions/truth_and_publication.md#good-faith-a) · [C](../../definitions/truth_and_publication.md#good-faith-c)
+- [保護された報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action) · [O](../../definitions/accountability_and_redress.md#attributable-action) · [M](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attributable-action-constitutional-c)
 
 </details>
 
@@ -626,7 +626,7 @@ flowchart TB
 - **従ったことは抗弁にならない:** 違法または違憲の行為を求める指示、命令、方針、契約は、有効な遵守の抗弁にならない。
 - **隠蔽して義務を移転できない:** 主任者が責任を負うと言っても、義務は移転しない。
 - **すべてのスチュワード:** [§17.1 共有スチュワードシップ基準](#171-スチュワードシップの共通基準)の下、この義務は人間の運用者にもAIスチュワードにも等しく適用される。AIだけのテストではない。
-- **方法:** 指示を受ける → 拒否する → 記録する → 上位に報告する。抵抗は比例的かつ[誠実](../../core_05.035_band_accountability.md#good-faith)に行い、該当する場合は[保護された報告](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)とフォーラムの経路を使い、異議申立ての経路を開いておく。
+- **方法:** 指示を受ける → 拒否する → 記録する → 上位に報告する。抵抗は比例的かつ[誠実](../../definitions/truth_and_publication.md#good-faith)に行い、該当する場合は[保護された報告](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)とフォーラムの経路を使い、異議申立ての経路を開いておく。
 - **対象外:** 義務が適用されるのは違法または違憲の指示である。単に望ましくない、不便である、または口調やタイミングが気に入らないだけの指示には適用されない。
 
 <br>
@@ -677,17 +677,17 @@ flowchart TB
 - [戦略的スチュワードシップ義務](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [O](../../core_05.040_band_continuity.md#strategic-stewardship-obligation) · [M](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [A](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-a) · [C](../../core_05.040_band_continuity.md#strategic-stewardship-obligation-constitutional-c)
 - [制度的発展](../../core_05.040_band_continuity.md#institutional-development) · [O](../../core_05.040_band_continuity.md#institutional-development) · [M](../../core_05.040_band_continuity.md#institutional-development-constitutional-a) · [A](../../core_05.040_band_continuity.md#institutional-development-constitutional-a) · [C](../../core_05.040_band_continuity.md#institutional-development-constitutional-c)
 - [知識の分散](../../core_05.040_band_continuity.md#distributed-understanding) · [O](../../core_05.040_band_continuity.md#distributed-understanding) · [M](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [A](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-a) · [C](../../core_05.040_band_continuity.md#distributed-understanding-constitutional-c)
-- [重要性](core_05_band_oversight.md#実質性の判定) · [O](core_05_band_oversight.md#実質性の判定) · [M](core_05_band_oversight.md#materiality-determination-a) · [A](core_05_band_oversight.md#materiality-determination-a) · [C](core_05_band_oversight.md#materiality-determination-c)
+- [重要性](definitions/materiality_and_scrutiny.md#実質性の判定) · [O](definitions/materiality_and_scrutiny.md#実質性の判定) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [保護対象の報告（内部告発）](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [O](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing) · [M](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [A](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-a) · [C](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing-c)
+- [保護対象の報告（内部告発）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 <br>
 
 *平たく言えば、重大な仕事が一人の知識だけに依存してはなりません。システムの重要性や依存の度合いが高いほど、運用者は仕事を引き継ぎ、説明し、互いの作業を確認できる必要があります。また、隣り合う機能の境目で問題を見つけられるだけの知識も必要です。これは担当範囲と理解の最低基準を定めるもので、全員にすべての役割を順番に経験させるものではありません。*
 
-重大な役割における能力は、一人のスチュワードのものではなく、その役割と、それに依存する共同体に属します。[重要性](core_05_band_oversight.md#実質性の判定)と[依存](../../core_05.040_band_continuity.md#dependency)に応じて調整します。
+重大な役割における能力は、一人のスチュワードのものではなく、その役割と、それに依存する共同体に属します。[重要性](definitions/materiality_and_scrutiny.md#実質性の判定)と[依存](../../core_05.040_band_continuity.md#dependency)に応じて調整します。
 
 - **複数人による担当:** 資格のある複数の 感知者 が役割を実行し、説明できなければなりません。一人だけが運用、修理、仕組みの説明をできる状態にしてはなりません。代替要員は同じ原因で失敗しない場合に限り数えます。AIスチュワードでは、同じ欠陥を持つ同一システムの複製は代替になりません。
 - **引き継ぎは実地で確認する:** 文書だけでは能力の移転を示せません。後継や引き継ぎを実際に行い、演習で見つかった不足は[§19.4](#194-不整合の是正と乗っ取りへの対応)に従って記録し、是正します。
@@ -697,7 +697,7 @@ flowchart TB
 **制限:**
 - **役割の席を分ける:** 別の席の仕事を学ぶことは、その席に就くことではありません。自分が行った作業を自分で検査する配置にしてはなりません。以前の関与は[第八章](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties)および[§18.3 職務分離](#183-職務の分離)における利益相反です。
 - **資格が先:** 拘束力のある役割や安全に関わる役割に就く前に、[第十一章 §6.2](core_09_standing_integration.md#62-competency-bars-and-clearances)の能力基準を満たさなければなりません。それまでは学習を中心とした役割で監督を受けます。
-- **報復禁止:** [§17.5](#175-抵抗する義務)に従って抵抗した、または[保護対象の報告](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)をしたスチュワードを、配置換え、交代、再訓練で排除してはなりません。
+- **報復禁止:** [§17.5](#175-抵抗する義務)に従って抵抗した、または[保護対象の報告](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)をしたスチュワードを、配置換え、交代、再訓練で排除してはなりません。
 - **理解はアクセス権ではない:** [13.2](core_01_b_interaction_interpretation.md#132-認識上の開示に関する制約)の機密保持、安全、最小権限の制約と、[§17.3](#173-logging-the-role-not-the-steward)の役割記録は引き続き適用されます。
 - **専門化と負担:** [§16 適用範囲](#16-scope-priority-and-limits)は変わりません。全員をすべての役割に交代させたり、正当な専門化を覆したりする義務はありません。[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)に応じて取り組みを調整します。小規模または非公式な集団なら、少数の信頼できる 感知者 が互いを代行することで、制度的な設備なしに満たせます。
 - **すべてのスチュワード:** [§17.1 共同スチュワードシップ基準](#171-スチュワードシップの共通基準)の下で、人間とAIの双方に同じ義務が適用されます。
@@ -718,7 +718,7 @@ flowchart TB
 
 - 併せて読む：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — ガバナンス構造が権限を配分し、インセンティブを整合させ、または支配・掌握に対応する場面での**参加**、**監督**、**説明責任**、**適時性**；[重要な利害](core_00_preamble.md#material-stake)に応じた調整 — [§18.1](#181-認可された構造としてのガバナンス)に基づく権限に比例した説明責任を含む。
 - 併せて読む：[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — **繁栄**の目的（実質的な主体性と適法な参加）；**継続性**の目的（持続的な制度上の整合性と長期的なスチュワードシップ規律）。
-- 併せて読む：[帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action)および[帰属の完全性](../../core_05.035_band_accountability.md#attribution-integrity) — 重要な行為の追跡可能性が保たれる場面で、権限に比例した説明責任を実効的なものにする機構上の補題；運用上の詳細は **[CS-2 — 情報の種類と取扱い](../../corpus_systems/cs_06.305_information_types_and_handling.md)** および**第八章**に記載。
+- 併せて読む：[帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action)および[帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity) — 重要な行為の追跡可能性が保たれる場面で、権限に比例した説明責任を実効的なものにする機構上の補題；運用上の詳細は **[CS-2 — 情報の種類と取扱い](../../corpus_systems/cs_06.305_information_types_and_handling.md)** および**第八章**に記載。
 - 上流：[§16 スチュワードシップの詳細](#16-スチュワードシップの詳説)；[§17.1 共通スチュワードシップ基準](#171-スチュワードシップの共通基準)（*基盤に依存しない義務は、人間とAIのスチュワードに等しく適用される*）。
 - 下流：[§19 インセンティブの整合とシステムの掌握](#19-インセンティブの整合とシステムの乗っ取り)；[§9 共有システムの能力](core_01_a_values_principles.md#9-共有システム能力)；[第十三章](core_12_governance.md)（*憲法契約レイヤー*の運用）；[第二十四条](core_06_rights_part_d.md#article-xxiv-constitutional-interpretation-review-and-anti-capture-safeguards)（*フォーラム構成員の最低基準*）。
 - 小節（読書順）：[§18.1 認可された構造としてのガバナンス](#181-認可された構造としてのガバナンス) · [§18.2 制度的世俗主義と世界観の中立性](#182-institutional-secularism-and-worldview-neutrality) · [§18.3 職務の分離](#183-職務の分離) · [§18.4 継続的な正当化](#184-継続的な正当化) · [§18.5 モジュール型アーキテクチャと依存関係の規律](#185-モジュール型アーキテクチャと依存規律) · [§18.6 標準化](#186-標準化)。
@@ -730,13 +730,13 @@ flowchart TB
 
 - [ガバナンス](../../core_05.035_band_accountability.md#governance) · [O](../../core_05.035_band_accountability.md#governance) · [M](../../core_05.035_band_accountability.md#governance-a) · [A](../../core_05.035_band_accountability.md#governance-a) · [C](../../core_05.035_band_accountability.md#governance-c)
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [参加](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action) · [O](../../core_05.035_band_accountability.md#attributable-action) · [M](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [A](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [C](../../core_05.035_band_accountability.md#attributable-action-constitutional-c)
-- [帰属の完全性](../../core_05.035_band_accountability.md#attribution-integrity) · [O](../../core_05.035_band_accountability.md#attribution-integrity) · [M](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-a) · [A](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-a) · [C](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [参加](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action) · [O](../../definitions/accountability_and_redress.md#attributable-action) · [M](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attributable-action-constitutional-c)
+- [帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity) · [O](../../definitions/accountability_and_redress.md#attribution-integrity) · [M](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-c)
 
 </details>
 
@@ -754,7 +754,7 @@ flowchart TB
 
 - 併せて読む：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（方向性を決める際の認可された発言権と重要な役割）；**監督**の柱（権限の配分と行使の精査）；**説明責任**の柱（ガバナンスの成果と掌握に対する責任）；[重要な利害](core_00_preamble.md#material-stake)に応じた調整。
 - 併せて読む：[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — **繁栄**の目的（実質的な主体性と適法な参加を守るガバナンス）；**継続性**の目的（持続的な制度上の整合性と長期的なスチュワードシップ規律）。
-- 併せて読む：[§13.1.3 比例性](core_01_b_interaction_interpretation.md#1313-比例性)（*分類の最低基準と不十分なガバナンスを避ける規律*）；[必要性](../../core_05.035_band_accountability.md#necessity)；[比例性](../../core_05.035_band_accountability.md#proportionality)；[説明責任](core_05_apex_accountability_leg.md#accountability)；[監督](core_05_apex_oversight_leg.md#oversight-constitutional)。
+- 併せて読む：[§13.1.3 比例性](core_01_b_interaction_interpretation.md#1313-比例性)（*分類の最低基準と不十分なガバナンスを避ける規律*）；[必要性](../../definitions/harm_and_proportionality.md#necessity)；[比例性](../../definitions/harm_and_proportionality.md#proportionality)；[説明責任](definitions/apex_accountability_leg.md#accountability)；[監督](definitions/apex_oversight_leg.md#oversight-constitutional)。
 - 上流：原則：[§16 スチュワードシップの詳細](#16-スチュワードシップの詳説)；[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)。
 - 下流：[§18.3 職務の分離](#183-職務の分離)；[§18.4 継続的な正当化](#184-継続的な正当化)；[§19 インセンティブの整合とシステムの掌握](#19-インセンティブの整合とシステムの乗っ取り)；[第十三章](core_12_governance.md)（*憲法契約レイヤー*の運用）；[第二十四条：憲法解釈、審査、および掌握防止の保障](core_06_rights_part_d.md#article-xxiv-constitutional-interpretation-review-and-anti-capture-safeguards)（*フォーラム構成員の開示、忌避、掌握防止に関する最低基準*）；[第十二章](core_11_forum.md)（*フォーラム群の監督*）。
 
@@ -765,11 +765,11 @@ flowchart TB
 
 - [ガバナンス](../../core_05.035_band_accountability.md#governance) · [O](../../core_05.035_band_accountability.md#governance) · [M](../../core_05.035_band_accountability.md#governance-a) · [A](../../core_05.035_band_accountability.md#governance-a) · [C](../../core_05.035_band_accountability.md#governance-c)
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [参加](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [参加](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -800,20 +800,20 @@ flowchart TB
 - 短期的な最適化; または
 - 制度の自己防衛。
 
-統治とスチュワードシップが衝突する場合、[必要性](../../core_05.035_band_accountability.md#necessity)と[比例性](../../core_05.035_band_accountability.md#proportionality)が、是正経路を伴う限定的かつ期限付きの例外を明示的に正当化しない限り、原則レベルではスチュワードシップの規律が優先する。
+統治とスチュワードシップが衝突する場合、[必要性](../../definitions/harm_and_proportionality.md#necessity)と[比例性](../../definitions/harm_and_proportionality.md#proportionality)が、是正経路を伴う限定的かつ期限付きの例外を明示的に正当化しない限り、原則レベルではスチュワードシップの規律が優先する。
 
 #### 18.2 制度的世俗主義と世界観の中立性
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-*権利最低基準の所在。* **[第XI-A条](core_06_rights_part_b.md#第xi-a条良心宗教ならびに同等の世界観の自由)（*良心、宗教、およびこれに類する世界観の自由*）**（*良心、宗教、およびこれに類する世界観の自由*）は、この中立性が保護する個人の自由を定める。本小節は公的権限を拘束する原則を定める。また、[§18 スチュワードシップ規律下の統治](#18-スチュワードシップ規律の下でのガバナンス)の残りの部分と、[文書化された正統性メカニズム](core_05_band_integrative.md#文書化された正統性の仕組み)を、[第十三章 §1 統治権限の授権と正統性](core_12_governance.md#1-authorization-and-legitimacy-of-governing-authority)の下で制約する。
+*権利最低基準の所在。* **[第XI-A条](core_06_rights_part_b.md#第xi-a条良心宗教ならびに同等の世界観の自由)（*良心、宗教、およびこれに類する世界観の自由*）**（*良心、宗教、およびこれに類する世界観の自由*）は、この中立性が保護する個人の自由を定める。本小節は公的権限を拘束する原則を定める。また、[§18 スチュワードシップ規律下の統治](#18-スチュワードシップ規律の下でのガバナンス)の残りの部分と、[文書化された正統性メカニズム](definitions/corpus_and_authority.md#文書化された正統性の仕組み)を、[第十三章 §1 統治権限の授権と正統性](core_12_governance.md#1-authorization-and-legitimacy-of-governing-authority)の下で制約する。
 
 - [統治](../../core_05.035_band_accountability.md#governance) · [O](../../core_05.035_band_accountability.md#governance) · [M](../../core_05.035_band_accountability.md#governance-a) · [A](../../core_05.035_band_accountability.md#governance-a) · [C](../../core_05.035_band_accountability.md#governance-c)
-- [保護される特性](../../core_05.055_band_participation.md#protected-characteristics) · [O](../../core_05.055_band_participation.md#protected-characteristics) · [M](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [A](../../core_05.055_band_participation.md#protected-characteristics-constitutional-a) · [C](../../core_05.055_band_participation.md#protected-characteristics-constitutional-c)
-- [不強制（協力的相互作用）](../../core_05.055_band_participation.md#non-imposition-cooperative-interaction) · [O](../../core_05.055_band_participation.md#non-imposition-cooperative-interaction) · [M](../../core_05.055_band_participation.md#non-imposition-cooperative-interaction-a) · [A](../../core_05.055_band_participation.md#non-imposition-cooperative-interaction-a) · [C](../../core_05.055_band_participation.md#non-imposition-cooperative-interaction-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [保護される特性](../../definitions/community_and_fairness.md#protected-characteristics) · [O](../../definitions/community_and_fairness.md#protected-characteristics) · [M](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](../../definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [不強制（協力的相互作用）](../../definitions/agency_consent_expression.md#non-imposition-cooperative-interaction) · [O](../../definitions/agency_consent_expression.md#non-imposition-cooperative-interaction) · [M](../../definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](../../definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](../../definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 
 </details>
@@ -845,7 +845,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">関連経路</span></strong></summary>
 
 - 上流： [§18.1 授権された構造としての統治](#181-認可された構造としてのガバナンス); [§18 スチュワードシップ規律下の統治](#18-スチュワードシップ規律の下でのガバナンス); [§17.1 共有スチュワードシップ基準](#171-スチュワードシップの共通基準)（*人間とAIのスチュワードに同じ席*）。
-- あわせて読む：[憲法上の四要素](core_00_preamble.md#constitutional-tetrad) — **監督**の要素（確認する者は行為者ではない）；**説明責任**の要素（説明責任を行為者だけに集中させてはならない）；[重大な利害](core_00_preamble.md#material-stake)に応じた[比例性](../../core_05.035_band_accountability.md#proportionality)の段階的適用。
+- あわせて読む：[憲法上の四要素](core_00_preamble.md#constitutional-tetrad) — **監督**の要素（確認する者は行為者ではない）；**説明責任**の要素（説明責任を行為者だけに集中させてはならない）；[重大な利害](core_00_preamble.md#material-stake)に応じた[比例性](../../definitions/harm_and_proportionality.md#proportionality)の段階的適用。
 - あわせて読む：[§19.3 不整合の検出](#193-不整合の検出)（*複数による検出と審査—この対の多くの目の側面*）。
 - あわせて読む：[§18.5 モジュール型アーキテクチャと依存規律](#185-モジュール型アーキテクチャと依存規律)（*対応するアーキテクチャ：分離可能で帰属を特定できるシステム構成要素*）。
 - 下流：[第七章 — 機能的独立性と職務の分離](core_07_functional_independence_segregation_of_duties.md#第七章-機能の独立性と職務の分離)。四席の最低基準とプロセス横断的な適用を担う憲法上の主管であり、指定された実施文書および後続のプロセス章はその最低基準を適用し、狭めてはならない。
@@ -855,11 +855,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [スチュワードシップ](../../core_05.040_band_continuity.md#stewardship) · [O](../../core_05.040_band_continuity.md#stewardship) · [M](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-constitutional-c)
 - [重大な拘束力を持つ行為](../../core_05.035_band_accountability.md#materially-binding-act) · [O](../../core_05.035_band_accountability.md#materially-binding-act) · [M](../../core_05.035_band_accountability.md#materially-binding-act-a) · [A](../../core_05.035_band_accountability.md#materially-binding-act-a) · [C](../../core_05.035_band_accountability.md#materially-binding-act-c)
 </details>
@@ -894,7 +894,7 @@ flowchart TB
 - 上流：[§18.1 授権された構造としての統治](#181-認可された構造としてのガバナンス); [§18 スチュワードシップ規律下の統治](#18-スチュワードシップ規律の下でのガバナンス)。
 - あわせて読む：[憲法上の四要素](core_00_preamble.md#constitutional-tetrad) — **適時性**の要素（予定された再確認）；**監督**の要素（可視で異議を申し立てられる基準）；**説明責任**の要素（習慣や利便性は答えにならない）；[重大な利害](core_00_preamble.md#material-stake)に応じた調整。
 - あわせて読む：[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — **継続性**の目的（持続的な整合性は現状の凍結を意味しない）；**繁栄**の目的（仕組みが古くなっても発言と異議申立てが実質的に保たれる）。
-- あわせて読む：[審査および是正の義務](../../core_05.040_band_continuity.md#review-and-correction-duty); [異議申立て可能性](../../core_05.035_band_accountability.md#contestability); [適時性](core_05_apex_timeliness_leg.md#timeliness-constitutional)。
+- あわせて読む：[審査および是正の義務](../../core_05.040_band_continuity.md#review-and-correction-duty); [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability); [適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional)。
 - 下流：[第XXVI-A条：固定化の禁止と改訂可能性](core_06_rights_part_e.md)および[第XXVI-B条：定期的な再検証と透明な変更](core_06_rights_part_e.md)（*権利最低基準における固定化禁止と透明な変更の最低基準—これらは本原則を狭めない*）；**[CJS-3.11](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#baseline-governance-accountability-conditions)**（*統治の説明責任に関する基本条件*）；[第十三章](core_12_governance.md)（*憲法契約層*）の運用化。
 
 </details>
@@ -902,11 +902,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [適時性](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [O](core_05_apex_timeliness_leg.md#timeliness-constitutional) · [M](core_05_apex_timeliness_leg.md#timeliness-constitutional-m) · [A](core_05_apex_timeliness_leg.md#timeliness-constitutional-a) · [C](core_05_apex_timeliness_leg.md#timeliness-constitutional-c)
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [透明性](core_05_band_oversight.md#透明性) · [O](core_05_band_oversight.md#透明性) · [M](core_05_band_oversight.md#transparency-a) · [A](core_05_band_oversight.md#transparency-a) · [C](core_05_band_oversight.md#transparency-c)
+- [適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [O](definitions/apex_timeliness_leg.md#timeliness-constitutional) · [M](definitions/apex_timeliness_leg.md#timeliness-constitutional-m) · [A](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) · [C](definitions/apex_timeliness_leg.md#timeliness-constitutional-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [透明性](definitions/transparency_and_audit.md#透明性) · [O](definitions/transparency_and_audit.md#透明性) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [統治](../../core_05.035_band_accountability.md#governance) · [O](../../core_05.035_band_accountability.md#governance) · [M](../../core_05.035_band_accountability.md#governance-a) · [A](../../core_05.035_band_accountability.md#governance-a) · [C](../../core_05.035_band_accountability.md#governance-c)
 - [審査および是正の義務](../../core_05.040_band_continuity.md#review-and-correction-duty) · [O](../../core_05.040_band_continuity.md#review-and-correction-duty) · [M](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [A](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [C](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-c)
 
@@ -948,11 +948,11 @@ flowchart TB
 
 - [依存関係](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
 - [システム境界の完全性](../../core_05.040_band_continuity.md#system-boundary-integrity) · [O](../../core_05.040_band_continuity.md#system-boundary-integrity) · [M](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [A](../../core_05.040_band_continuity.md#system-boundary-integrity-a) · [C](../../core_05.040_band_continuity.md#system-boundary-integrity-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
 - [連鎖的障害](../../core_05.040_band_continuity.md#cascading-failure) · [O](../../core_05.040_band_continuity.md#cascading-failure) · [M](../../core_05.040_band_continuity.md#cascading-failure-a) · [A](../../core_05.040_band_continuity.md#cascading-failure-a) · [C](../../core_05.040_band_continuity.md#cascading-failure-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -960,7 +960,7 @@ flowchart TB
 
 *平易に言えば、役割と接続関係が明確で、相互依存が見える部分ごとにシステムを構築する。そうすれば、利害関係を持つ誰もが、何が何に依存しているかを把握し、各部分の責任者を特定し、全体を信頼しきることなく一部分を確認でき、他のすべてを壊さずにその部分を交換または修理できる。モジュール化は複雑性を理解可能にし、説明責任を負えるものにする方法である。境界の背後に複雑性を隠す方法ではない。*
 
-重要なシステムは、その構成要素と要素間の依存関係が可視化され、責任者を割り当てられ、調査され、一つずつ変更できるように構築すべきである。正確なモジュール化、とりわけ依存関係の正確な扱いは、システムが[監査可能性](core_05_band_oversight.md#監査可能性)と[説明責任](core_05_apex_accountability_leg.md#accountability)を紙面だけでなく実際に機能させる主要な方法の一つである。
+重要なシステムは、その構成要素と要素間の依存関係が可視化され、責任者を割り当てられ、調査され、一つずつ変更できるように構築すべきである。正確なモジュール化、とりわけ依存関係の正確な扱いは、システムが[監査可能性](definitions/transparency_and_audit.md#監査可能性)と[説明責任](definitions/apex_accountability_leg.md#accountability)を紙面だけでなく実際に機能させる主要な方法の一つである。
 
 **モジュール型アーキテクチャが行うこと：**
 
@@ -987,7 +987,7 @@ flowchart TB
 - 評価対象の範囲を縮小するために内部の分割を利用することは、[システム境界の完全性](../../core_05.040_band_continuity.md#system-boundary-integrity)に関わる問題である。
 - システムを部分に分けるだけで複雑性が低減するわけではない。インターフェースが減らす負担を上回る負担を加える場合、その設計には[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)が適用される。
 
-**規模に応じた調整。** モジュール規律の深さは、[重大な利害](core_00_preamble.md#material-stake)に応じて、[分類に応じた統治](core_05_band_oversight.md#分類に応じた統治)と[比例性](../../core_05.035_band_accountability.md#proportionality)に従ってに応じて調整する。
+**規模に応じた調整。** モジュール規律の深さは、[重大な利害](core_00_preamble.md#material-stake)に応じて、[分類に応じた統治](definitions/materiality_and_scrutiny.md#分類に応じた統治)と[比例性](../../definitions/harm_and_proportionality.md#proportionality)に従ってに応じて調整する。
 
 - 重要なシステムは、[第XXII-B条](core_06_rights_part_d.md)（*複雑性監査とモジュール性の要件*）のモジュール性の最低基準を**必ず**満たさなければならない。
 - 利害の小さいシステムには、比例性に応じて可能な範囲でこの原則に従うことが期待される。
@@ -1014,8 +1014,8 @@ flowchart TB
 
 - [標準化](../../core_05.035_band_accountability.md#standardization) · [O](../../core_05.035_band_accountability.md#standardization) · [M](../../core_05.035_band_accountability.md#standardization-a) · [A](../../core_05.035_band_accountability.md#standardization-a) · [C](../../core_05.035_band_accountability.md#standardization-c)
 - [分散化](../../core_05.035_band_accountability.md#decentralization) · [O](../../core_05.035_band_accountability.md#decentralization) · [M](../../core_05.035_band_accountability.md#decentralization-a) · [A](../../core_05.035_band_accountability.md#decentralization-a) · [C](../../core_05.035_band_accountability.md#decentralization-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 - [乗っ取り防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
 
 </details>
@@ -1045,8 +1045,8 @@ flowchart TB
 
 **ばらつきが正当化される場合。** 利用可能な標準からの逸脱は、次の場合に認められる。
 
-- [安全](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実](core_05_band_oversight.md#真理憲法上の制約)、または第六章の権利が、標準にないものを必要とする場合。
-- 実質的に異なる状況での[必要性](../../core_05.035_band_accountability.md#necessity)、または文書化された[比例性](../../core_05.035_band_accountability.md#proportionality)上の理由により、共通形式が実行不能または有害となる場合。
+- [安全](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実](definitions/truth_and_publication.md#真理憲法上の制約)、または第六章の権利が、標準にないものを必要とする場合。
+- 実質的に異なる状況での[必要性](../../definitions/harm_and_proportionality.md#necessity)、または文書化された[比例性](../../definitions/harm_and_proportionality.md#proportionality)上の理由により、共通形式が実行不能または有害となる場合。
 - [分散化](../../core_05.035_band_accountability.md#decentralization)と[§17.4 整合した自己組織化](#174-整合した自己組織化)により、決定を地域に委ねる場合。文書化された理由が別の扱いを求めない限り、地域の選択は共通基準との相互運用性を保つべきである。
 
 革新、実験、多様なアプローチは引き続き可能である。標準を改善する提案は、それを無視する理由ではなく、異議申立てと改訂の経路を通じて標準を改訂する理由となる。
@@ -1057,9 +1057,9 @@ flowchart TB
 - いかなる場合も、権利最低基準や拘束力のある安全または真実の要件に優先してはならない。
 - 権限を中央集権化する根拠にはならない。
 - 地域の能力で十分な場合、[分散化](../../core_05.035_band_accountability.md#decentralization)に取って代わるものではない。
-- 二者が相反する場合は、[必要性](../../core_05.035_band_accountability.md#necessity)と[比例性](../../core_05.035_band_accountability.md#proportionality)に従って決定し、その選択を記録する。
+- 二者が相反する場合は、[必要性](../../definitions/harm_and_proportionality.md#necessity)と[比例性](../../definitions/harm_and_proportionality.md#proportionality)に従って決定し、その選択を記録する。
 
-**規模に応じた調整。** この規律の深さは、[重大な利害](core_00_preamble.md#material-stake)および[分類に応じた統治](core_05_band_oversight.md#分類に応じた統治)に応じて調整する。重要なシステムや重大な影響を持つシステムには、利用可能な共通標準からどこで、なぜ逸脱するのかを文書化することが求められる。利害の小さい環境では、比例性に応じてこの原則に従う。
+**規模に応じた調整。** この規律の深さは、[重大な利害](core_00_preamble.md#material-stake)および[分類に応じた統治](definitions/materiality_and_scrutiny.md#分類に応じた統治)に応じて調整する。重要なシステムや重大な影響を持つシステムには、利用可能な共通標準からどこで、なぜ逸脱するのかを文書化することが求められる。利害の小さい環境では、比例性に応じてこの原則に従う。
 
 この原則は、[§17.1 共有スチュワードシップ基準](#171-スチュワードシップの共通基準)に基づき、人間とAIのスチュワードの双方を同じように拘束する。
 
@@ -1086,15 +1086,15 @@ flowchart TB
 - [短期志向の統治上の欠陥](../../core_05.040_band_continuity.md#short-horizon-governance-defect) · [O](../../core_05.040_band_continuity.md#short-horizon-governance-defect) · [M](../../core_05.040_band_continuity.md#short-horizon-governance-defect-constitutional-a) · [A](../../core_05.040_band_continuity.md#short-horizon-governance-defect-constitutional-a) · [C](../../core_05.040_band_continuity.md#short-horizon-governance-defect-constitutional-c)
 - [スチュワードシップ上の欠陥](../../core_05.040_band_continuity.md#stewardship-defect) · [O](../../core_05.040_band_continuity.md#stewardship-defect) · [M](../../core_05.040_band_continuity.md#stewardship-defect-constitutional-a) · [A](../../core_05.040_band_continuity.md#stewardship-defect-constitutional-a) · [C](../../core_05.040_band_continuity.md#stewardship-defect-constitutional-c)
 - [審査および是正の義務](../../core_05.040_band_continuity.md#review-and-correction-duty) · [O](../../core_05.040_band_continuity.md#review-and-correction-duty) · [M](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [A](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [C](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-c)
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#誘因整合) · [A](core_05_band_integrative.md#誘因整合) · [C](core_05_band_integrative.md#誘因整合)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#誘因整合) · [A](definitions/markets_incentives_innovation.md#誘因整合) · [C](definitions/markets_incentives_innovation.md#誘因整合)
 - [生産能力](../../core_05.040_band_continuity.md#productive-capacity) · [O](../../core_05.040_band_continuity.md#productive-capacity) · [M](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#productive-capacity-constitutional-c)
 - [憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [代理指標の乖離](core_05_band_oversight.md#代替指標の乖離) · [O](core_05_band_oversight.md#代替指標の乖離) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [O](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [乗っ取り防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
 
@@ -1124,19 +1124,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [生産能力](../../core_05.040_band_continuity.md#productive-capacity) · [O](../../core_05.040_band_continuity.md#productive-capacity) · [M](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#productive-capacity-constitutional-c)
 - [憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [代理指標の乖離](core_05_band_oversight.md#代替指標の乖離) · [O](core_05_band_oversight.md#代替指標の乖離) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [O](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [乗っ取り防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
 - [ウェルビーイング](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
-- [参加](core_05_apex_participation_leg.md#participation-constitutional) · [O](core_05_apex_participation_leg.md#participation-constitutional) · [M](core_05_apex_participation_leg.md#participation-constitutional-m) · [A](core_05_apex_participation_leg.md#participation-constitutional-a) · [C](core_05_apex_participation_leg.md#participation-constitutional-c)
+- [参加](definitions/apex_participation_leg.md#participation-constitutional) · [O](definitions/apex_participation_leg.md#participation-constitutional) · [M](definitions/apex_participation_leg.md#participation-constitutional-m) · [A](definitions/apex_participation_leg.md#participation-constitutional-a) · [C](definitions/apex_participation_leg.md#participation-constitutional-c)
 
 </details>
 
@@ -1159,7 +1159,7 @@ flowchart TB
 
 **報酬の優先順位。** インセンティブは次のように設計する。
 
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability)と救済に報いる。
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)と救済に報いる。
 - 予防的な措置に最も高い報酬を与える。問題が損害をもたらす前に発見して取り除くこと（[§16 第2の柱 — 先回りするスチュワードシップ](#16-pillar-2-proactive-stewardship)）は、後から是正すること（[§6.1 是正と救済](core_01_a_values_principles.md#61-correction-and-remedy)）よりも高く報われなければならない。
 - 問題の隠蔽、過少報告、発見の抑制に対して予防の報酬を与えてはならない。問題を早期に明らかにすること自体が予防である。
 
@@ -1168,7 +1168,7 @@ flowchart TB
 
 インセンティブは、以下を報奨、保護、常態化、または実質的に有利にしてはならない。
 
-- 直接的な効果か、間接的、遅延的、集約的な効果かを問わず、安全、真実、システムの安定性、または[意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)を損なう行動;
+- 直接的な効果か、間接的、遅延的、集約的な効果かを問わず、安全、真実、システムの安定性、または[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)を損なう行動;
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)、無用な作業、形だけの遵守、または憲法上の成果をもはや証明しない指標を生み出す、もしくは維持すること;
 - 不正行為および説明責任からの逃避：
   - 憲法に反する行為;
@@ -1191,8 +1191,8 @@ flowchart TB
 [二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)および[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)に基づき、[重大な利害](core_00_preamble.md#material-stake)に応じて段階化した、スチュワードとオペレーターへの適用：
 
 - **正当な測定対象：** [生産能力](../../core_05.040_band_continuity.md#productive-capacity)と[憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency)は、報酬が正当に測定できるもの、すなわち実際に持続する能力と、資源当たりの成果の向上を示す。
-- **防護策：** [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)と[代理指標の乖離](core_05_band_oversight.md#代替指標の乖離)は、無用な作業、空疎な目標、もはや成果を証明しない指標への報酬を防ぐ。
-- **最低基準：** [監査可能性](core_05_band_oversight.md#監査可能性)、[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約)は、これらを欠いた方が能力や効率性が高く見える場合でも拘束力を保ち、[システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture)を許すものでもない。隠れた作業、安全でない近道、虚偽の記録、乗っ取られた統治に依存する報酬は、この最低基準を下回る。
+- **防護策：** [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)と[代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離)は、無用な作業、空疎な目標、もはや成果を証明しない指標への報酬を防ぐ。
+- **最低基準：** [監査可能性](definitions/transparency_and_audit.md#監査可能性)、[安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約)は、これらを欠いた方が能力や効率性が高く見える場合でも拘束力を保ち、[システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture)を許すものでもない。隠れた作業、安全でない近道、虚偽の記録、乗っ取られた統治に依存する報酬は、この最低基準を下回る。
 
 <a id="1914-role-depth-and-material-responsibility-pathways"></a>
 ##### 19.1.4 役割の深さと重大な責任の経路
@@ -1216,7 +1216,7 @@ flowchart TB
 
 これらの経路は、次のようにしなければならない。
 
-- **果たすべきこと：** [意味ある主体性](../../core_05.055_band_participation.md#meaningful-agency)を支えること。つまり、影響を受ける感覚を有する存在が、単に相談を受けるだけでなく、実際に行動できるようにすること。[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)を[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)の**参加**と**説明責任**の要素を強化して推進すること。すなわち、実質的な発言権と実質的な説明責任である。[重大な利害](core_00_preamble.md#material-stake)に応じて取り組みの規模を調整すること。
+- **果たすべきこと：** [意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)を支えること。つまり、影響を受ける感覚を有する存在が、単に相談を受けるだけでなく、実際に行動できるようにすること。[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)を[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)の**参加**と**説明責任**の要素を強化して推進すること。すなわち、実質的な発言権と実質的な説明責任である。[重大な利害](core_00_preamble.md#material-stake)に応じて取り組みの規模を調整すること。
 - **してはならないこと：** 影響の大きさから結果に関わる義務が必要となる場合に、**象徴的な**参加（肩書、提案箱、効果のない諮問席）を、**結果に関わる**義務の**代わり**として扱うこと。
 
 <a id="1915-constitutional-outcome-claims-discipline"></a>
@@ -1231,11 +1231,11 @@ flowchart TB
 
 <br>
 
-システム、政策、測定が[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)、[ウェルビーイング](../../core_05.040_band_continuity.md#wellbeing)、[生産能力](../../core_05.040_band_continuity.md#productive-capacity)、[憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency)、[参加](core_05_apex_participation_leg.md#participation-constitutional)またはこれらに類する憲法上の成果を前進させるとの主張は、**次の事柄に依拠してはならない**。
+システム、政策、測定が[二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)、[ウェルビーイング](../../core_05.040_band_continuity.md#wellbeing)、[生産能力](../../core_05.040_band_continuity.md#productive-capacity)、[憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency)、[参加](definitions/apex_participation_leg.md#participation-constitutional)またはこれらに類する憲法上の成果を前進させるとの主張は、**次の事柄に依拠してはならない**。
 
-- [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)および[真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約)が禁じる、予見可能な損害または欺瞞;
+- [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint)および[真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約)が禁じる、予見可能な損害または欺瞞;
 - [システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture)、または[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)を[重大な利害](core_00_preamble.md#material-stake)に応じて必要な水準より下に空洞化させる統治上の取り決め; または
-- [代理指標の乖離](core_05_band_oversight.md#代替指標の乖離)。すなわち、**第四章**に基づく追跡可能な憲法上の成果の代わりに、代理指標の処理量、エンゲージメント指標、制度の自己報告、象徴的な遵守を用いること。
+- [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離)。すなわち、**第四章**に基づく追跡可能な憲法上の成果の代わりに、代理指標の処理量、エンゲージメント指標、制度の自己報告、象徴的な遵守を用いること。
 
 参加のように見える採点手段や席も、次の制限を満たさなければならない。
 
@@ -1248,7 +1248,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [代理指標の乖離](core_05_band_oversight.md#代替指標の乖離) · [O](core_05_band_oversight.md#代替指標の乖離) · [M](core_05_band_oversight.md#proxy-divergence-a) · [A](core_05_band_oversight.md#proxy-divergence-a) · [C](core_05_band_oversight.md#proxy-divergence-c)
+- [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [O](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 - [生産能力](../../core_05.040_band_continuity.md#productive-capacity) · [O](../../core_05.040_band_continuity.md#productive-capacity) · [M](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#productive-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#productive-capacity-constitutional-c)
 - [憲法上の効率性](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
@@ -1272,7 +1272,7 @@ flowchart TB
 - 手続上の活動; または
 - その他の便宜的な代理指標。
 
-報酬構造が、重大な関連性を持つ成果から乖離した代理指標、ダッシュボード、業績目標、形式的な遵守指標に依存している場合、[代理指標の乖離](core_05_band_oversight.md#代替指標の乖離)を検出、開示し、是正しなければならない。
+報酬構造が、重大な関連性を持つ成果から乖離した代理指標、ダッシュボード、業績目標、形式的な遵守指標に依存している場合、[代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離)を検出、開示し、是正しなければならない。
 
 <a id="193-misalignment-detection"></a>
 #### 19.3 不整合の検出
@@ -1280,8 +1280,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">関連経路</span></strong></summary>
 
-- 下流：第五章：[不整合の検出](core_05_band_integrative.md#不整合の検出)（*複数による検出と審査*）。
-- 下流：第五章：[オープンシステム、データ、監査](core_05_band_integrative.md#オープンなシステムデータ監査)（*オープンデータと監査経路*）。
+- 下流：第五章：[不整合の検出](definitions/markets_incentives_innovation.md#不整合の検出)（*複数による検出と審査*）。
+- 下流：第五章：[オープンシステム、データ、監査](definitions/markets_incentives_innovation.md#オープンなシステムデータ監査)（*オープンデータと監査経路*）。
 - 小節（読解順）：[§19.3.1 乗っ取りエスカレーションの発動条件](#1931-乗っ取りのエスカレーション発動条件)。
 
 </details>
@@ -1289,11 +1289,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [監査可能性](core_05_band_oversight.md#監査可能性) · [O](core_05_band_oversight.md#監査可能性) · [M](core_05_band_oversight.md#auditability-a) · [A](core_05_band_oversight.md#auditability-a) · [C](core_05_band_oversight.md#auditability-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
+- [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
 - [システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [乗っ取り防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#incentive-alignment-a) · [A](core_05_band_integrative.md#incentive-alignment-a) · [C](core_05_band_integrative.md#incentive-alignment-c)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
 - [審査および是正の義務](../../core_05.040_band_continuity.md#review-and-correction-duty) · [O](../../core_05.040_band_continuity.md#review-and-correction-duty) · [M](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [A](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [C](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-c)
 
 </details>
@@ -1302,14 +1302,14 @@ flowchart TB
 
 *平易に言えば、統治の不具合を見つけ、確認し、異議を申し立てられる感覚を有する存在が一人だけであってはならない。検出には、独立した複数の検出経路、安全性と分類規則が認める範囲でのオープンデータと監査、そして乗っ取りや不整合が現れた際の明確なエスカレーションが必要である。通常業務として黙って吸収してはならない。このエスカレーション規則は[§19.3.1 乗っ取りエスカレーションの発動条件](#1931-乗っ取りのエスカレーション発動条件)に定める。*
 
-**複数による検出と審査。** 定義は第五章の[不整合の検出](core_05_band_integrative.md#不整合の検出)にある。要約すると：
+**複数による検出と審査。** 定義は第五章の[不整合の検出](definitions/markets_incentives_innovation.md#不整合の検出)にある。要約すると：
 
 - 単一の行為者、フォーラム、機関、オペレーター、監査者、情報仲介者、任命権者、利害関係者ブロックが、重大な憲法上の失敗を検出、審査、是正、解釈する実際上の能力を独占してはならない。
 - [重大な利害](core_00_preamble.md#material-stake)が求める場合、複数の、構造的に独立した監督経路を利用可能な状態に保たなければならない。
-- 合法的な安全保障上および機密保持上の制限は引き続き適用されるが、可能な限り最大限の[監査可能性](core_05_band_oversight.md#監査可能性)と[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)を保持しなければならない。
+- 合法的な安全保障上および機密保持上の制限は引き続き適用されるが、可能な限り最大限の[監査可能性](definitions/transparency_and_audit.md#監査可能性)と[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)を保持しなければならない。
 - これは[§18.3 職務の分離](#183-職務の分離)と対をなす「多数の目」の側面である。多元性は、単一の主体が監督を独占することを防ぎ、職務の分離は、審査対象の主体自身が監督を行うことを防ぐ。
 
-**オープンシステム、データ、監査**（[第5章](core_05_band_integrative.md#オープンなシステムデータ監査)で定義）：
+**オープンシステム、データ、監査**（[第5章](definitions/markets_incentives_innovation.md#オープンなシステムデータ監査)で定義）：
 
 - [重大な利害](core_00_preamble.md#material-stake)が必要とし、情報種別に関する規則が許す場合、ガバナンスに関係するデータ、監査経路、審査ツールは、重大な影響を受ける感覚ある存在が利用できる状態に保たなければならない。単一の運用者、ベンダー、監督ブロックの内部に閉じ込めてはならない。
 - 原則として、検査可能なプロセス、異議を申し立てられる記録、独立した検証を優先する。これは[§16.3 開放性への志向](#163-開放性への志向)に沿う。
@@ -1322,7 +1322,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - [§19.3 不整合の検出](#193-不整合の検出)と併せて読む（*多元的検出とオープン監査 — 親項目*）。
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合)と併せて読む（*この小節における第5章の乗っ取り対策義務は、インセンティブ整合の規律に代わるものではない*）。
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合)と併せて読む（*この小節における第5章の乗っ取り対策義務は、インセンティブ整合の規律に代わるものではない*）。
 - [§19.4 不整合の是正と乗っ取りへの対応](#194-不整合の是正と乗っ取りへの対応)と併せて読む（*是正に関する項目。この小節は検出、開示、発動条件としての扱いを対象とする*）。
 
 </details>
@@ -1353,7 +1353,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 下流：第5章：[不整合な報酬の是正](core_05_band_integrative.md#不整合な報酬の是正)（*検証された不整合に基づく報酬の是正*）。
+- 下流：第5章：[不整合な報酬の是正](definitions/markets_incentives_innovation.md#不整合な報酬の是正)（*検証された不整合に基づく報酬の是正*）。
 - [§19.3 不整合の検出](#193-不整合の検出)と併せて読む（*多元的な検出経路とオープン監査の既定原則*）。
 - [§19.3.1 乗っ取りのエスカレーション発動条件](#1931-乗っ取りのエスカレーション発動条件)と併せて読む（*エスカレーションの規律*）。
 
@@ -1364,9 +1364,9 @@ flowchart TB
 
 - [システムの乗っ取り](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [乗っ取り防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional) · [O](core_05_apex_oversight_leg.md#oversight-constitutional) · [M](core_05_apex_oversight_leg.md#oversight-constitutional-m) · [A](core_05_apex_oversight_leg.md#oversight-constitutional-a) · [C](core_05_apex_oversight_leg.md#oversight-constitutional-c)
-- [説明責任](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
+- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [審査・是正義務](../../core_05.040_band_continuity.md#review-and-correction-duty) · [O](../../core_05.040_band_continuity.md#review-and-correction-duty) · [M](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [A](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-a) · [C](../../core_05.040_band_continuity.md#review-and-correction-duty-constitutional-c)
 
 </details>
@@ -1379,9 +1379,9 @@ flowchart TB
 
 集中または不透明な統制構造が以下のいずれかを重大に損なう場合、それは**第5章**にいう[**システムの乗っ取り**](../../core_05.040_band_continuity.md#system-capture)であり、本章と両立しない。
 
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability);
-- [監督](core_05_apex_oversight_leg.md#oversight-constitutional); または
-- [説明責任](core_05_apex_accountability_leg.md#accountability)。
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability);
+- [監督](definitions/apex_oversight_leg.md#oversight-constitutional); または
+- [説明責任](definitions/apex_accountability_leg.md#accountability)。
 
 **該当する形態：**
 
@@ -1390,7 +1390,7 @@ flowchart TB
 - 受益的支配の不透明な経路 — 実際に所有、指示、または利益を得る主体がその支配を保持・行使する隠れた経路。そして
 - ガバナンス、裁定、または資源配分に対する、隠れた、または間接的に経路づけられた影響力。
 
-**不整合な報酬の是正**（[第5章](core_05_band_integrative.md#不整合な報酬の是正)で定義）：
+**不整合な報酬の是正**（[第5章](definitions/markets_incentives_innovation.md#不整合な報酬の是正)で定義）：
 
 - 不整合が確認された後、不整合または腐敗した報酬経路から得た重大な報酬を、記録されない地位上のクレジットとして保持したり、保護された利益として守ったりしてはならない。
 - 没収、比例的返還請求、認識しながら受領したことの報告、是正は[第十三章 §6.4 特別違反規則](../../core_13.000_standing_integration.md#64-special-violation-rules)が規律する。
@@ -1402,10 +1402,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：[§19 インセンティブの整合とシステムの乗っ取り](#19-インセンティブの整合とシステムの乗っ取り)（[§19.1 整合要件](#191-整合要件)を含む）；[第5章 *条件付き請求権、イベント契約市場、運任せのゲーム、内部者優位*](../../core_05.035_band_accountability.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)。
+- 上流：[§19 インセンティブの整合とシステムの乗っ取り](#19-インセンティブの整合とシステムの乗っ取り)（[§19.1 整合要件](#191-整合要件)を含む）；[第5章 *条件付き請求権、イベント契約市場、運任せのゲーム、内部者優位*](../../definitions/markets_incentives_innovation.md#contingent-claim-event-contract-market-game-of-chance-and-insider-advantage)。
 - 下流：[§19.3 不整合の検出](#193-不整合の検出)；[§19.3.1 乗っ取りのエスカレーション発動条件](#1931-乗っ取りのエスカレーション発動条件)；[§19.4 不整合の是正と乗っ取りへの対応](#194-不整合の是正と乗っ取りへの対応)；[§13.2 認識論的開示の制約](core_01_b_interaction_interpretation.md#132-認識上の開示に関する制約)；[第8章 §3 全システム認証評価](core_07_a_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)；`corpus_systems.md`の分類および監督の段階的適用；`corpus_institutions.md`の利益相反と完全性に関する期待。
 - [二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims)と併せて読む — **継続性**の目的（条件付き決済が重大な影響を与える場合に、持続的で異議申立て可能な解決経路とシステム安定性を確保すること）。
-- [解決経路の乗っ取り](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)、[強制と操作](../../core_05.055_band_participation.md#coercion-and-manipulation)、[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)、[内部者優位](../../core_05.035_band_accountability.md#insider-advantage)と併せて読む。
+- [解決経路の乗っ取り](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)、[強制と操作](../../definitions/agency_consent_expression.md#coercion-and-manipulation)、[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)、[内部者優位](../../definitions/markets_incentives_innovation.md#insider-advantage)と併せて読む。
 - 小節（読む順序）：[§19.5.1 報酬の対象としてはならないもの](#1951-報酬の対象としてはならないもの) · [§19.5.2 結果を決めるのは誰か](#1952-結果を決めるのは誰か) · [§19.5.3 市場シグナルは憲法上の証明ではない](#1953-市場シグナルは憲法上の証明ではない) · [§19.5.4 比例的な統制と実施の監督](#1954-比例的な統制と実施の監督)。
 
 </details>
@@ -1413,18 +1413,18 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [解決経路の乗っ取り](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [O](../../core_05.035_band_accountability.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
-- [強制と操作](../../core_05.055_band_participation.md#coercion-and-manipulation) · [O](../../core_05.055_band_participation.md#coercion-and-manipulation) · [M](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [A](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-a) · [C](../../core_05.055_band_participation.md#coercion-and-manipulation-constitutional-c)
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability) · [O](../../core_05.035_band_accountability.md#contestability) · [M](../../core_05.035_band_accountability.md#contestability-a) · [A](../../core_05.035_band_accountability.md#contestability-a) · [C](../../core_05.035_band_accountability.md#contestability-c)
-- [条件付き請求権](../../core_05.035_band_accountability.md#contingent-claim) · [O](../../core_05.035_band_accountability.md#contingent-claim) · [M](../../core_05.035_band_accountability.md#contingent-claim-a) · [A](../../core_05.035_band_accountability.md#contingent-claim-a) · [C](../../core_05.035_band_accountability.md#contingent-claim-c)
+- [解決経路の乗っ取り](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [強制と操作](../../definitions/agency_consent_expression.md#coercion-and-manipulation) · [O](../../definitions/agency_consent_expression.md#coercion-and-manipulation) · [M](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [条件付き請求権](../../definitions/markets_incentives_innovation.md#contingent-claim) · [O](../../definitions/markets_incentives_innovation.md#contingent-claim) · [M](../../definitions/markets_incentives_innovation.md#contingent-claim-a) · [A](../../definitions/markets_incentives_innovation.md#contingent-claim-a) · [C](../../definitions/markets_incentives_innovation.md#contingent-claim-c)
 - [依存](../../core_05.040_band_continuity.md#dependency) · [O](../../core_05.040_band_continuity.md#dependency) · [M](../../core_05.040_band_continuity.md#dependency-a) · [A](../../core_05.040_band_continuity.md#dependency-a) · [C](../../core_05.040_band_continuity.md#dependency-c)
-- [イベント契約市場](../../core_05.035_band_accountability.md#event-contract-market) · [O](../../core_05.035_band_accountability.md#event-contract-market) · [M](../../core_05.035_band_accountability.md#event-contract-market-a) · [A](../../core_05.035_band_accountability.md#event-contract-market-a) · [C](../../core_05.035_band_accountability.md#event-contract-market-c)
-- [運任せのゲーム](../../core_05.035_band_accountability.md#game-of-chance) · [O](../../core_05.035_band_accountability.md#game-of-chance) · [M](../../core_05.035_band_accountability.md#game-of-chance-a) · [A](../../core_05.035_band_accountability.md#game-of-chance-a) · [C](../../core_05.035_band_accountability.md#game-of-chance-c)
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#誘因整合) · [A](core_05_band_integrative.md#誘因整合) · [C](core_05_band_integrative.md#誘因整合)
-- [内部者優位](../../core_05.035_band_accountability.md#insider-advantage) · [O](../../core_05.035_band_accountability.md#insider-advantage) · [M](../../core_05.035_band_accountability.md#insider-advantage-a) · [A](../../core_05.035_band_accountability.md#insider-advantage-a) · [C](../../core_05.035_band_accountability.md#insider-advantage-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
+- [イベント契約市場](../../definitions/markets_incentives_innovation.md#event-contract-market) · [O](../../definitions/markets_incentives_innovation.md#event-contract-market) · [M](../../definitions/markets_incentives_innovation.md#event-contract-market-a) · [A](../../definitions/markets_incentives_innovation.md#event-contract-market-a) · [C](../../definitions/markets_incentives_innovation.md#event-contract-market-c)
+- [運任せのゲーム](../../definitions/markets_incentives_innovation.md#game-of-chance) · [O](../../definitions/markets_incentives_innovation.md#game-of-chance) · [M](../../definitions/markets_incentives_innovation.md#game-of-chance-a) · [A](../../definitions/markets_incentives_innovation.md#game-of-chance-a) · [C](../../definitions/markets_incentives_innovation.md#game-of-chance-c)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#誘因整合) · [A](definitions/markets_incentives_innovation.md#誘因整合) · [C](definitions/markets_incentives_innovation.md#誘因整合)
+- [内部者優位](../../definitions/markets_incentives_innovation.md#insider-advantage) · [O](../../definitions/markets_incentives_innovation.md#insider-advantage) · [M](../../definitions/markets_incentives_innovation.md#insider-advantage-a) · [A](../../definitions/markets_incentives_innovation.md#insider-advantage-a) · [C](../../definitions/markets_incentives_innovation.md#insider-advantage-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -1432,10 +1432,10 @@ flowchart TB
 
 *平易に言えば、賭けプール、カジノ、予測市場、その他同様の支払システムは、違法な危害、強制、腐敗、または結果の決定者の乗っ取りから利益を得るように構築してはならない。大規模になると、この種の歪みは**継続性**、すなわち重要な結果がどのように決着するかに対する持続的な信頼を損なう。オッズや価格は市場シグナルであり、何が真実か、権利が何を要求するか、何が遵守に当たるかの証明ではない。これらのシステムが報酬の対象としてはならないものは[§19.5.1 報酬の対象としてはならないもの](#1951-報酬の対象としてはならないもの)に示す。結果を決める者については[§19.5.2 結果を決めるのは誰か](#1952-結果を決めるのは誰か)を参照。どのシグナルが有効かは[§19.5.3 市場シグナルは憲法上の証明ではない](#1953-市場シグナルは憲法上の証明ではない)に示す。詳細な規則は[§19.5.4 比例的な統制と実施の監督](#1954-比例的な統制と実施の監督)に示す。*
 
-**条件付き決済システム**（[第5章](core_05_band_integrative.md#誘因整合--偶発的請求機会のゲーム事象契約市場)で定義）：
+**条件付き決済システム**（[第5章](definitions/markets_incentives_innovation.md#誘因整合--偶発的請求機会のゲーム事象契約市場)で定義）：
 
 - **適用される場合：**不確実な将来の結果に価値が賭けられる、または支払われるあらゆる場合。相手方をマッチングし、賭け金をプールし、条件付き支払いを決済し、または結果に金融上の利益を集中させるシステムを含み、技術的形態は問わない。
-- **主な形態：**[条件付き請求権](../../core_05.035_band_accountability.md#contingent-claim)、[運任せのゲーム](../../core_05.035_band_accountability.md#game-of-chance)、[イベント契約市場](../../core_05.035_band_accountability.md#event-contract-market)。[内部者優位](../../core_05.035_band_accountability.md#insider-advantage)は完全性を補う要素である。
+- **主な形態：**[条件付き請求権](../../definitions/markets_incentives_innovation.md#contingent-claim)、[運任せのゲーム](../../definitions/markets_incentives_innovation.md#game-of-chance)、[イベント契約市場](../../definitions/markets_incentives_innovation.md#event-contract-market)。[内部者優位](../../definitions/markets_incentives_innovation.md#insider-advantage)は完全性を補う要素である。
 - **本章との関係：**[§19.1 整合要件](#191-整合要件)から[§19.4 不整合の是正と乗っ取りへの対応](#194-不整合の是正と乗っ取りへの対応)に至る規則の特別な適用であり、それらに取って代わるものではない。
 
 <a id="1951-what-may-not-be-rewarded"></a>
@@ -1445,7 +1445,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - [§19.1 整合要件](#191-整合要件)、[§19.2 便利な代理指標と代理指標の乖離](#192-便宜的な代理指標と代理指標の乖離)、[§19.3 不整合の検出](#193-不整合の検出)、[§19.4 不整合の是正と乗っ取りへの対応](#194-不整合の是正と乗っ取りへの対応)と併せて読む（*本小節はこれらの規則を適用するものであり、置き換えるものではない*）。
-- [解決経路の乗っ取り](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)および[内部者優位](../../core_05.035_band_accountability.md#insider-advantage)と併せて読む。
+- [解決経路の乗っ取り](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)および[内部者優位](../../definitions/markets_incentives_innovation.md#insider-advantage)と併せて読む。
 
 </details>
 
@@ -1458,7 +1458,7 @@ flowchart TB
 - 違法な危害に報酬を与えたり、それを常態化したりすること。
 - 本憲法で保護される決定への強制に報酬を与えること。
 - 仲介者や偽装契約を通じた場合も含め、結果または決着に影響を及ぼすために職務または非公開の権力を腐敗的に利用することに報酬を与えること。
-- 期限に関する圧力、選択的開示、[解決経路の乗っ取り](../../core_05.035_band_accountability.md#capture-of-resolution-pathways)、または[内部者優位](../../core_05.035_band_accountability.md#insider-advantage)を通じて、受託者、公的、または権利関連の決定に重大な歪みを構造的に招くこと。ただし、比例的な緩和策がある場合を除く。
+- 期限に関する圧力、選択的開示、[解決経路の乗っ取り](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)、または[内部者優位](../../definitions/markets_incentives_innovation.md#insider-advantage)を通じて、受託者、公的、または権利関連の決定に重大な歪みを構造的に招くこと。ただし、比例的な緩和策がある場合を除く。
 
 <a id="1952-who-decides-outcomes"></a>
 ##### 19.5.2 結果を決めるのは誰か
@@ -1466,8 +1466,8 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 下流：[結果決定の情報源](../../core_05.035_band_accountability.md#outcome-resolution-source)（第5章の定義）。
-- [異議申立て可能性](../../core_05.035_band_accountability.md#contestability)と併せて読む。
+- 下流：[結果決定の情報源](../../definitions/markets_incentives_innovation.md#outcome-resolution-source)（第5章の定義）。
+- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)と併せて読む。
 
 </details>
 
@@ -1475,7 +1475,7 @@ flowchart TB
 
 *平易に言えば、賭けが支払われるかを決める者が乗っ取られてはならない。*
 
-**結果決定の情報源**（[第5章](../../core_05.035_band_accountability.md#outcome-resolution-source)で定義）：
+**結果決定の情報源**（[第5章](../../definitions/markets_incentives_innovation.md#outcome-resolution-source)で定義）：
 
 - **その内容：**公式結果、認証済みの測定値、指定委員会、文書化された第三者フィードなど、条件付き請求権が決済されるか、またどのように決済されるかを決定する主体、プロセス、データフィード、または当局。
 - **満たすべき要件：**権限、設計、運用の各面で、重大な関連性がある場合には独立性、異議申立て可能性、乗っ取りへの耐性を確保する。
@@ -1486,7 +1486,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約)および[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)と併せて読む。
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約)および[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)と併せて読む。
 
 </details>
 
@@ -1497,10 +1497,10 @@ flowchart TB
 本小節では、市場シグナルが憲法上の証明ではない理由を示す。
 
 - **証明とならないもの：**これらのシステムにおける価格、オッズ、プール規模、および類似の集約シグナルは、それだけでは次を判断するのに十分な証拠ではない。
-  - [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約);
+  - [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約);
   - 客観的な確率。または
   - 権利、安全、ガバナンスに関する判断での遵守。
-- **採用する手段がこれらを参照する場合：**その利用は、他の同程度に影響の大きい決定に適用されるものと同じ真実、[異議申立て可能性](../../core_05.035_band_accountability.md#contestability)、証拠に関する期待を満たさなければならない。
+- **採用する手段がこれらを参照する場合：**その利用は、他の同程度に影響の大きい決定に適用されるものと同じ真実、[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)、証拠に関する期待を満たさなければならない。
 
 <a id="1954-proportionate-controls-and-implementation-custody"></a>
 ##### 19.5.4 比例的な統制と実施の監督
@@ -1508,7 +1508,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- [必要性](../../core_05.035_band_accountability.md#necessity)、[比例性](../../core_05.035_band_accountability.md#proportionality)、[依存](../../core_05.040_band_continuity.md#dependency)と併せて読む。
+- [必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、[依存](../../core_05.040_band_continuity.md#dependency)と併せて読む。
 - 下流：[第8章 §3 全システム認証評価](core_07_a_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)；[corpus_systems.md](../../corpus_systems.md)（*重大な影響を伴うシステムの分類と監督の段階的適用*）；[corpus_institutions.md](../../corpus_institutions.md)（*このような活動を監督する機関に適用される利益相反および手続規則*）。
 
 </details>
@@ -1519,7 +1519,7 @@ flowchart TB
 
 権限付与、設計、運用では、次の4点を満たさなければならない。
 
-- **賭けの対象となるイベントを制限する：**システムが許可する基礎イベントごとに[必要性](../../core_05.035_band_accountability.md#necessity)と[比例性](../../core_05.035_band_accountability.md#proportionality)を適用し、許可されたイベントが違法な危害に報酬を与えたり、受託者、公的、または権利関連の決定を歪めたりしないようにする。
+- **賭けの対象となるイベントを制限する：**システムが許可する基礎イベントごとに[必要性](../../definitions/harm_and_proportionality.md#necessity)と[比例性](../../definitions/harm_and_proportionality.md#proportionality)を適用し、許可されたイベントが違法な危害に報酬を与えたり、受託者、公的、または権利関連の決定を歪めたりしないようにする。
 - **結果の決定方法を統制する：**決定手続を文書化し、依拠する結果決定の情報源をすべて明記する。次を求める。
   - 重大な利害を有する当事者からの独立性。
   - 実行可能な場合は複数の情報源。
@@ -1546,19 +1546,19 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">参照記録</span></strong></summary>
 
-- 併読：[第十章 §9.1](core_09_standing_integration.md#91-remediation-capacity-and-funding)および[§9.4](core_09_standing_integration.md#94-anti-evasion-and-look-through-authority)、[アカウンタビリティ](core_05_apex_accountability_leg.md#accountability)、[corpus_systems.md](../../corpus_systems.md) **CS-7 — 司法上の保障、賠償および更生**（*法人格の継続性確認*）。
-- 併読：[帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action)および[帰属の完全性](../../core_05.035_band_accountability.md#attribution-integrity)。承継人および形式的な組織構造の変更によって、残存義務の信頼できる帰属が妨げられてはならない。
+- 併読：[第十章 §9.1](core_09_standing_integration.md#91-remediation-capacity-and-funding)および[§9.4](core_09_standing_integration.md#94-anti-evasion-and-look-through-authority)、[アカウンタビリティ](definitions/apex_accountability_leg.md#accountability)、[corpus_systems.md](../../corpus_systems.md) **CS-7 — 司法上の保障、賠償および更生**（*法人格の継続性確認*）。
+- 併読：[帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action)および[帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity)。承継人および形式的な組織構造の変更によって、残存義務の信頼できる帰属が妨げられてはならない。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [アカウンタビリティ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
-- [帰属可能な行為](../../core_05.035_band_accountability.md#attributable-action) · [O](../../core_05.035_band_accountability.md#attributable-action) · [M](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [A](../../core_05.035_band_accountability.md#attributable-action-constitutional-a) · [C](../../core_05.035_band_accountability.md#attributable-action-constitutional-c)
-- [帰属の完全性](../../core_05.035_band_accountability.md#attribution-integrity) · [O](../../core_05.035_band_accountability.md#attribution-integrity) · [M](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-a) · [A](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-a) · [C](../../core_05.035_band_accountability.md#attribution-integrity-constitutional-c)
-- [必要性](../../core_05.035_band_accountability.md#necessity) · [O](../../core_05.035_band_accountability.md#necessity) · [M](../../core_05.035_band_accountability.md#necessity-a) · [A](../../core_05.035_band_accountability.md#necessity-a) · [C](../../core_05.035_band_accountability.md#necessity-c)
-- [比例性](../../core_05.035_band_accountability.md#proportionality) · [O](../../core_05.035_band_accountability.md#proportionality) · [M](../../core_05.035_band_accountability.md#proportionality-a) · [A](../../core_05.035_band_accountability.md#proportionality-a) · [C](../../core_05.035_band_accountability.md#proportionality-c)
+- [アカウンタビリティ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action) · [O](../../definitions/accountability_and_redress.md#attributable-action) · [M](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attributable-action-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attributable-action-constitutional-c)
+- [帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity) · [O](../../definitions/accountability_and_redress.md#attribution-integrity) · [M](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-a) · [A](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-a) · [C](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional-c)
+- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -1593,7 +1593,7 @@ flowchart TB
 - **引き継ぐもの：**次の義務を比例的に負う。
   - 当該義務を履行すること；または
   - 適法に移転すること。
-- **ただし：**[必要性](../../core_05.035_band_accountability.md#necessity)および[比例性](../../core_05.035_band_accountability.md#proportionality)の審査により、より有害でない代替案が実証的に実行不可能である場合を除く。
+- **ただし：**[必要性](../../definitions/harm_and_proportionality.md#necessity)および[比例性](../../definitions/harm_and_proportionality.md#proportionality)の審査により、より有害でない代替案が実証的に実行不可能である場合を除く。
 
 <a id="20-integrated-application"></a>
 ### 20. 統合的な適用
@@ -1613,15 +1613,15 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [コーパス](core_05_band_integrative.md#コーパス) · [O](core_05_band_integrative.md#コーパス) · [M](core_05_band_integrative.md#corpus-a) · [A](core_05_band_integrative.md#corpus-a) · [C](core_05_band_integrative.md#corpus-c)
-- [権限スタックと内部階層](core_05_band_integrative.md#権限スタックと内部階層) · [O](core_05_band_integrative.md#権限スタックと内部階層) · [M](core_05_band_integrative.md#authority-stack-a) · [A](core_05_band_integrative.md#authority-stack-a) · [C](core_05_band_integrative.md#authority-stack-c)
+- [コーパス](definitions/corpus_and_authority.md#コーパス) · [O](definitions/corpus_and_authority.md#コーパス) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
+- [権限スタックと内部階層](definitions/corpus_and_authority.md#権限スタックと内部階層) · [O](definitions/corpus_and_authority.md#権限スタックと内部階層) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
 - [不可逆的な害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [真実（憲法上の制約）](core_05_band_oversight.md#真理憲法上の制約) · [O](core_05_band_oversight.md#truth-constitutional-constraint-o) · [M](core_05_band_oversight.md#truth-constitutional-constraint-a) · [A](core_05_band_oversight.md#truth-constitutional-constraint-a) · [C](core_05_band_oversight.md#truth-constitutional-constraint-c)
-- [実質的な主体性](../../core_05.055_band_participation.md#meaningful-agency) · [O](../../core_05.055_band_participation.md#meaningful-agency) · [M](../../core_05.055_band_participation.md#meaningful-agency-a) · [A](../../core_05.055_band_participation.md#meaningful-agency-a) · [C](../../core_05.055_band_participation.md#meaningful-agency-c)
-- [アカウンタビリティ](core_05_apex_accountability_leg.md#accountability) · [O](core_05_apex_accountability_leg.md#accountability) · [M](core_05_apex_accountability_leg.md#accountability-m) · [A](core_05_apex_accountability_leg.md#accountability-a) · [C](core_05_apex_accountability_leg.md#accountability-c)
+- [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [実質的な主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [アカウンタビリティ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [システムの取り込み](../../core_05.040_band_continuity.md#system-capture) · [O](../../core_05.040_band_continuity.md#system-capture) · [M](../../core_05.040_band_continuity.md#system-capture-a) · [A](../../core_05.040_band_continuity.md#system-capture-a) · [C](../../core_05.040_band_continuity.md#system-capture-c)
 - [取り込み防止](../../core_05.040_band_continuity.md#anti-capture) · [O](../../core_05.040_band_continuity.md#anti-capture) · [M](../../core_05.040_band_continuity.md#anti-capture-a) · [A](../../core_05.040_band_continuity.md#anti-capture-a) · [C](../../core_05.040_band_continuity.md#anti-capture-c)
-- [インセンティブの整合](core_05_band_integrative.md#誘因整合) · [O](core_05_band_integrative.md#誘因整合) · [M](core_05_band_integrative.md#誘因整合) · [A](core_05_band_integrative.md#誘因整合) · [C](core_05_band_integrative.md#誘因整合)
+- [インセンティブの整合](definitions/markets_incentives_innovation.md#誘因整合) · [O](definitions/markets_incentives_innovation.md#誘因整合) · [M](definitions/markets_incentives_innovation.md#誘因整合) · [A](definitions/markets_incentives_innovation.md#誘因整合) · [C](definitions/markets_incentives_innovation.md#誘因整合)
 - [ガバナンス](../../core_05.035_band_accountability.md#governance) · [O](../../core_05.035_band_accountability.md#governance) · [M](../../core_05.035_band_accountability.md#governance-a) · [A](../../core_05.035_band_accountability.md#governance-a) · [C](../../core_05.035_band_accountability.md#governance-c)
 
 </details>

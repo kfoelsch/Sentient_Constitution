@@ -117,8 +117,8 @@ A violation can be serious in its own right and also attack the system of protec
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): those who attack the protections everyone depends on must answer for it;
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): an anti-constitutional misconduct designation is narrow and carries extra safeguards against misuse;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): those who attack the protections everyone depends on must answer for it;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): an anti-constitutional misconduct designation is narrow and carries extra safeguards against misuse;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the protections every sentient relies on are defended;
     - [Continuity](core_00.000_preamble.md#continuity): naming the gravest harm protects the constitutional order over time;
@@ -240,7 +240,7 @@ Steps 3 and 4 list the **section 7** parts in the order they are presented. Once
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) for record, custody, and verification expectations tied to **criteria 1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*); [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 </details>
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Necessity](subcore_03.070_band_accountability.md#necessity) · [O](subcore_03.070_band_accountability.md#necessity) · [M](subcore_03.070_band_accountability.md#necessity-a) · [A](subcore_03.070_band_accountability.md#necessity-a) · [C](subcore_03.070_band_accountability.md#necessity-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
 *In plain terms: evaluators first accept the Chapter Ten impact slot, then build one coherent picture of what happened: one episode, one sustained campaign, or another unified incident. They use six checks—intent, records, rollback, real-world blockage, forcible takeover, and practical nullification of remedies—to decide whether the anti-constitutional designation applies. A genuine drafting mistake that is fixed promptly may defeat designation in some change or record cases, but it does not excuse a real coup path. When only the rollback or real-world-blockage check is met, honest failure is not enough: the Standing Record must also show purpose, knowledge, reckless disregard, or a refusal to correct when correction was possible. Dissent, protest, journalism, and whistleblowing are not anti-constitutional misconduct. They may not split one scheme to game the anti-constitutional-misconduct designation.*
 
@@ -314,7 +314,7 @@ An honest, good-faith drafting mistake is not anti-constitutional misconduct if 
 
 #### 5.5 Dissent and Peaceful Protest Carve-Out
 
-Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](subcore_03.070_band_accountability.md#protected-reporting-whistleblowing).
+Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](definitions/accountability_and_redress.md#defa-s61-protected-reporting-whistleblowing).
 
 - They satisfy no criterion — including **criterion 5** or **6** (*Insurrection or material forcible subversion* or *Operative nullification*) — through their message, intensity, popularity, or aim of changing who holds authority or what the Constitution says.
 - Selecting, withholding to protect a source, or publishing material from constitutional records in the course of journalism or protected reporting is not *material omission* or *custody manipulation* under **criterion 2** (*Knowing falsification or suppression*). That criterion reaches those who keep or alter constitutional custody and verification records, and falsifying a custody or verification record stays separable conduct.
@@ -372,8 +372,8 @@ Once it attaches:
 
 A final ACMD requires:
 
-- review under [highest scrutiny](subcore_03.085_band_oversight.md#highest-scrutiny);
-- [Evidence Preservation](subcore_03.085_band_oversight.md#evidence-preservation);
+- review under [highest scrutiny](definitions/materiality_and_scrutiny.md#highest-scrutiny);
+- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - published remediation controls;
 - proportional sanctions or repair where confirmed; and
 - the matching Chapter Ten standing consequences.
@@ -473,10 +473,10 @@ Chapter Ten remains the owner of general remedy, lock design and enforcement, an
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Redress and Remediation](subcore_03.070_band_accountability.md#redress-and-remediation) · [O](subcore_03.070_band_accountability.md#redress-and-remediation) · [M](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [A](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-a) · [C](subcore_03.070_band_accountability.md#redress-and-remediation-constitutional-c)
-- [Restorative Justice](subcore_03.070_band_accountability.md#restorative-justice) · [O](subcore_03.070_band_accountability.md#restorative-justice) · [M](subcore_03.070_band_accountability.md#restorative-justice-a) · [A](subcore_03.070_band_accountability.md#restorative-justice-a) · [C](subcore_03.070_band_accountability.md#restorative-justice-c)
-- [Accountability](subcore_03.040_apex_accountability_leg.md#accountability) · [O](subcore_03.040_apex_accountability_leg.md#accountability) · [M](subcore_03.040_apex_accountability_leg.md#accountability-m) · [A](subcore_03.040_apex_accountability_leg.md#accountability-a) · [C](subcore_03.040_apex_accountability_leg.md#accountability-c)
-- [Proportionality](subcore_03.070_band_accountability.md#proportionality) · [O](subcore_03.070_band_accountability.md#proportionality) · [M](subcore_03.070_band_accountability.md#proportionality-a) · [A](subcore_03.070_band_accountability.md#proportionality-a) · [C](subcore_03.070_band_accountability.md#proportionality-c)
+- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s117-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Restorative Justice](definitions/accountability_and_redress.md#defa-s120-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s120-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

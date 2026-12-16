@@ -17,15 +17,15 @@ from ch5_paths import CH5_ALL, CH5_APEX  # noqa: E402
 
 # Letter-form O/M/A/C heads (aims and Tetrad legs) live in apex files without #### titles.
 APEX_HEAD_LOCATORS: dict[str, tuple[str, str]] = {
-    "Flourishing": ("subcore_03.050_apex_flourishing_aim.md", "flourishing-constitutional"),
+    "Flourishing": ("definitions/apex_flourishing_aim.md", "flourishing-constitutional"),
     "Continuity (Constitutional Aim)": (
-        "subcore_03.045_apex_continuity_aim.md",
+        "definitions/apex_continuity_aim.md",
         "continuity-aim-constitutional",
     ),
-    "Oversight": ("subcore_03.055_apex_oversight_leg.md", "oversight-constitutional"),
-    "Participation": ("subcore_03.060_apex_participation_leg.md", "participation-constitutional"),
-    "Accountability": ("subcore_03.040_apex_accountability_leg.md", "accountability"),
-    "Timeliness": ("subcore_03.065_apex_timeliness_leg.md", "timeliness-constitutional"),
+    "Oversight": ("definitions/apex_oversight_leg.md", "oversight-constitutional"),
+    "Participation": ("definitions/apex_participation_leg.md", "participation-constitutional"),
+    "Accountability": ("definitions/apex_accountability_leg.md", "accountability"),
+    "Timeliness": ("definitions/apex_timeliness_leg.md", "timeliness-constitutional"),
 }
 
 LETTER_M_RE = re.compile(r"^- M:", re.MULTILINE)
@@ -74,7 +74,7 @@ TERTIARY_E_RE = re.compile(
 PRIMARY_C_RE = re.compile(r"\*\*Primary failure[.:]\*\*", re.MULTILINE)
 SECONDARY_C_RE = re.compile(r"\*\*Secondary failure[.:]\*\*", re.MULTILINE)
 TERTIARY_C_RE = re.compile(r"\*\*Tertiary failure[.:]\*\*", re.MULTILINE)
-HEADING_RE = re.compile(r"^#{4,5}\s+(.+)$")
+HEADING_RE = re.compile(r"^#{3,5}\s+(.+)$")
 
 # MEAS-DEF-01 E-placement pilot terms (enforce in-E placement).
 E_PLACEMENT_PILOT_TERMS = frozenset(
@@ -157,7 +157,7 @@ def extract_definition_body(text: str, term: str) -> str | None:
     lines = text.splitlines()
     for idx, raw in enumerate(lines):
         match = HEADING_RE.match(raw.strip())
-        if not match or match.group(1).strip() != term:
+        if not match or re.sub(r"^Def\.[A-Z][-IS.0-9]+ ", "", match.group(1).strip()) != term:
             continue
         depth = len(raw.strip()) - len(raw.strip().lstrip("#"))
         body: list[str] = []

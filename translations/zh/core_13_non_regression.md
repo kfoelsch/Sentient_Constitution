@@ -158,7 +158,7 @@
 
 - 上游：[§3](#3-anti-evasion-clause-and-constitutional-misconduct-referral) 仅转介纪律；[第八章](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model)与[第十章](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct)典范主责者。
 - 下游：[第十五章 §12](../../core_17_amendment_ratification.md#12-layer-scope) 镜像的程序层纪律；审查执行机制的实施文本。
-- 一并阅读：[权威栈与内部层级](core_05_band_integrative.md#owner-non-relocation)与[序言 — 正向主责登记](core_00_preamble.md#4-principles-definitions-and-rights)；[archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) 关于变更路径与纳入；[第十五章](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) 不复制槽位分类分类法的有效性检验。
+- 一并阅读：[权威栈与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)与[序言 — 正向主责登记](core_00_preamble.md#4-principles-definitions-and-rights)；[archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](../../archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) 关于变更路径与纳入；[第十五章](../../core_17_amendment_ratification.md#chapter-seventeen-amendment-ratification-and-procedural-validity) 不复制槽位分类分类法的有效性检验。
 
 </details>
 
@@ -172,11 +172,11 @@
 - [证据保全](../../core_05_band_oversight.md#evidence-preservation)；以及
 - 补救公布。
 
-在[权威栈与内部层级](core_05_band_integrative.md#owner-non-relocation)下，本章不得吸收、重述或迁走其他宪法主责层所职掌的义务 — 包括最终不法分类、制裁分类、轨迹测量、裁决性工作流，或分别由第八、十、十一与十五章主责的程序性修正有效性。本章或**第十五章**中带槽位味或分类味的语言，仅作为路由到典范主责者的**触发或转介启发式**运行，并且对最终不法分类是**非典范**的。
+在[权威栈与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)下，本章不得吸收、重述或迁走其他宪法主责层所职掌的义务 — 包括最终不法分类、制裁分类、轨迹测量、裁决性工作流，或分别由第八、十、十一与十五章主责的程序性修正有效性。本章或**第十五章**中带槽位味或分类味的语言，仅作为路由到典范主责者的**触发或转介启发式**运行，并且对最终不法分类是**非典范**的。
 
 把裁决性工作流、制裁机制或分类实质从另一主责层进口进**第十三章**或**第十五章**的跨层错位 — 无论作为直接文本、把读者指引散文抬到操作性效力，还是从审查触发语言中推断 — 在本节下均为**不合规定**。
 
-触及不法味、制裁味或分类味语言的未来添加，必须带有[序言 — 正向主责登记](core_00_preamble.md#4-principles-definitions-and-rights)中真实主责家园的明确不迁走指针，一并阅读[权威栈与内部层级](core_05_band_integrative.md#owner-non-relocation)。
+触及不法味、制裁味或分类味语言的未来添加，必须带有[序言 — 正向主责登记](core_00_preamble.md#4-principles-definitions-and-rights)中真实主责家园的明确不迁走指针，一并阅读[权威栈与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)。
 
 <details>
 <summary><strong><span style="color: #2563eb;">读者指引（非操作性）：第十三章层路由索引</span></strong></summary>

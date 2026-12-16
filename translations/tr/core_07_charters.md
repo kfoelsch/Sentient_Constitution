@@ -8,7 +8,7 @@
 > Bu dosya **Bilinçli Anayasanın bir parçası** ve **yalnızca birbirine bağlanan** diğer numaralı ile `core_*` dosyalar tek metin olarak okunur. İçerir **Yedinci Bölüm**: Bir sistemin ve kurumun yayınlanmış kapsam belgelerinin dayanağı: Sistem Şartı ve Kurumsal Şart. Altıncı Bölüm Haklar Zeminini takip eder ve önce gelir [Sekizinci Bölüm](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), maddi açıdan bağlayıcı herhangi bir eylemin içindeki koltukları ayıran.
 >
 > - **Anayasa sahibi:** bir sistemin bir Sistem Beyannamesi yayınlaması gerektiğinde ve bir kurumun bir Kurumsal Beyan yayınlaması gerektiğinde (Sınıf L veya daha yüksek bir seviyede gerekli, P Sınıfında gönüllü), her birinin asgari tutarı, her birinin nasıl değiştiğini ve gözden geçirildiğini ve kapsam dahilindeki ofis sahiplerinin statüsü ve orijinalliğine ilişkin formasyon kontrolünü belirtmesi gerekir.
-> - **Tanım ana sayfası:** [Sistem Şartı](../../core_05.040_band_continuity.md#system-charter), [Kurumsal Tüzük](../../core_05.040_band_continuity.md#institutional-charter), [Charter Rol Haritası](../../core_05.040_band_continuity.md#charter-role-map), [Yeminli Parti](../../core_05.040_band_continuity.md#chartered-party), Ve [Operasyon Grubu](../../core_05.050_band_oversight.md#operating-party) Beşinci Bölümde tanımlanmıştır. Bu bölüm bunları uygular ve yeniden tanımlamaz.
+> - **Tanım ana sayfası:** [Sistem Şartı](../../core_05.040_band_continuity.md#system-charter), [Kurumsal Tüzük](../../core_05.040_band_continuity.md#institutional-charter), [Charter Rol Haritası](../../core_05.040_band_continuity.md#charter-role-map), [Yeminli Parti](../../core_05.040_band_continuity.md#chartered-party), Ve [Operasyon Grubu](../../definitions/materiality_and_scrutiny.md#operating-party) Beşinci Bölümde tanımlanmıştır. Bu bölüm bunları uygular ve yeniden tanımlamaz.
 > - **Uygulama sahibi:** [CI-8.205 §6](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Sistem ve Kurumsal Tüzük içerikleri, inceleme ve oluşturma şablonu*) tam saha şablonunu, gözden geçirme kontrol listesini, formasyon prosedürünü ve formasyon kontrol beyanı şablonunu içerir. Daha katı olabilir ve alanlar ekleyebilir. Bu bölümü daraltmayabilir. Metni, yalnızca geçerli benimseme kapsamı dahilinde birleşik uygulama metni olarak bağlayıcıdır ([Onsekizinci Bölüm §4 Evlat edinme çerçevesi ve yetki kapsamı](../../core_18.000_incorporation.md#4-adoption-framing-and-scope-of-authority)); bu bölümdeki zemin ana metin olarak ciltleniyor.
 > - **Alt tüketiciler:** [Sekizinci Bölüm §5 Yayınlanmış Yerleştirme, Boş Pozisyon ve Oyuncu Değiştirme](../../core_08.000_functional_independence_separation_of_duties.md#5-published-placement-vacancy-and-substitution) Charter Rol Haritası gerektirir. Dokuzuncu Bölüm, kapsam ve sınır bulguları için Sistem Şartını okuyor ve Dokuzuncu Bölüm, Kısım D, bir Kurum için formasyon kontrol bildirimini test ediyor. [Onuncu Bölüm §3.7 Kayıt saklama ve açma yetkisi](../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority) bunu kalıcı kayıtlara uygular. [On Üçüncü Bölüm §4.3 Kurumsal forumlar](../../core_13.000_forum.md#43-institutional-forums) Kurumsal Tüzük ile ilgili anlaşmazlıkları dinler.
 >
@@ -39,11 +39,11 @@
   - [On Üçüncü Bölüm](../../core_13.000_forum.md#chapter-thirteen-forums-and-jurisdiction) (13.000);
   - [On Dördüncü Bölüm](../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) (14.000); yukarıda adı geçen belirlenmiş uygulama metni.
 - Şununla okuyun:
-  - [Yetki Yığını ve İç Hiyerarşi](../../core_05.045_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Yetki Yığını ve İç Hiyerarşi](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy);
   - [Sistem Sınırları](../../core_05.040_band_continuity.md#system-boundaries);
   - [Sistem Sınır Bütünlüğü](../../core_05.040_band_continuity.md#system-boundary-integrity);
-  - [Sistem Oluşturma](../../core_05.055_band_participation.md#system-creation);
-  - [İş Yaratımı](../../core_05.055_band_participation.md#business-creation).
+  - [Sistem Oluşturma](../../definitions/collective_choice_and_association.md#system-creation);
+  - [İş Yaratımı](../../definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -69,10 +69,10 @@ Diğer bölümlerde bu bölümün işaret ettiği tanımlar, koltuk kuralları, 
 - Yukarı akış:
   - [§2](#2-şekillenme-hakkı-ve-dört-dar-sınır);
   - [malzeme payı](../../core_00.000_preamble.md#material-stake);
-  - [Orantılılık](../../core_05.035_band_accountability.md#proportionality); bölüm açılış sahibinin iddiası;
+  - [Orantılılık](../../definitions/harm_and_proportionality.md#proportionality); bölüm açılış sahibinin iddiası;
   - [Birinci Bölüm §18 Yöneticilik Disiplini Altında Yönetişim](../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline) (1.015 §18);
-  - [Gözetim](../../core_05.020_apex_oversight_leg.md#oversight-constitutional);
-  - [Sorumluluk](../../core_05.005_apex_accountability_leg.md#accountability).
+  - [Gözetim](../../definitions/apex_oversight_leg.md#oversight-constitutional);
+  - [Sorumluluk](../../definitions/apex_accountability_leg.md#accountability).
 - Aşağı akış: [§3](#3-hangi-sistem-ve-kurumsal-şartlarda-belirtilmesi-gerekiyor); [Dokuzuncu Bölüm Kısım A §2 Sistem Sınıfı Değerlendirmesi](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) (9.005 §2) (*sınıf ve sertifika derinliği*); [Dokuzuncu Bölüm Kısım D §12.1 Kurum sınıfı](../../core_09.015_institutional_alignment_certification.md#121-institution-class) (9.020 §12.1) (*bir kurumun sınıfı*); **CS-9.305 (*Sistem sınıflandırma makineleri*) ve CS-9.310** (*Sistem sınıflandırma makineleri*) sınıf kataloğu için.
 - Şununla okuyun:
   - **CI-8.205 §6** (*Sistem ve Kurumsal Tüzük içerikleri, inceleme ve oluşturma şablonu*);
@@ -89,13 +89,13 @@ Diğer bölümlerde bu bölümün işaret ettiği tanımlar, koltuk kuralları, 
 
 - [Sistem Şartı](../../core_05.040_band_continuity.md#system-charter) · [O](../../core_05.040_band_continuity.md#system-charter) · [M](../../core_05.040_band_continuity.md#system-charter-a) · [A](../../core_05.040_band_continuity.md#system-charter-a) · [C](../../core_05.040_band_continuity.md#system-charter-c)
 - [Kurumsal Tüzük](../../core_05.040_band_continuity.md#institutional-charter) · [O](../../core_05.040_band_continuity.md#institutional-charter) · [M](../../core_05.040_band_continuity.md#institutional-charter-a) · [A](../../core_05.040_band_continuity.md#institutional-charter-a) · [C](../../core_05.040_band_continuity.md#institutional-charter-c)
-- [Sınıflandırma Ölçekli Yönetişim](../../core_05.050_band_oversight.md#classification-scaled-governance) · [O](../../core_05.050_band_oversight.md#classification-scaled-governance) · [M](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [A](../../core_05.050_band_oversight.md#classification-scaled-governance-a) · [C](../../core_05.050_band_oversight.md#classification-scaled-governance-c)
+- [Sınıflandırma Ölçekli Yönetişim](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [O](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) · [M](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*Basit bir ifadeyle: Bir sistemin ya da kurumun kendi sınırları içinde kalıp kalmadığını yargılamadan önce, sınırların herkesin okuyabileceği bir yere yazılması gerekir. Dokuz alanın herhangi birinde başkaları için önemli olan bir sistem [Alana Özel Önemlilik](../../core_05.050_band_oversight.md#domain-specific-materiality) yayınlanmış bir Sistem Şartına ihtiyacı var. Bir kurum, çalıştırdığı sistemlere uygun olanı yayınlar. P Sınıfı isteğe bağlıdır: Mültecilere yorgan veren bir kapitone çemberi modeldir.*
+*Basit bir ifadeyle: Bir sistemin ya da kurumun kendi sınırları içinde kalıp kalmadığını yargılamadan önce, sınırların herkesin okuyabileceği bir yere yazılması gerekir. Dokuz alanın herhangi birinde başkaları için önemli olan bir sistem [Alana Özel Önemlilik](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) yayınlanmış bir Sistem Şartına ihtiyacı var. Bir kurum, çalıştırdığı sistemlere uygun olanı yayınlar. P Sınıfı isteğe bağlıdır: Mültecilere yorgan veren bir kapitone çemberi modeldir.*
 
 Sistem Tüzüğü veya Kurumsal Tüzük, bir Sözleşmeli Tarafın yayınlanmış kapsamıdır: ne yapma yetkisine sahip olduğunu iddia eder, ne yapmaz ve eyleme geçtiğinde her koltuğu kimin elinde tutar. Sekizinci Bölümdeki koltukların kapsamı budur ve Dokuzuncu Bölümdeki sertifika, gerçek operasyona karşılık gelir. Bir Operasyon Grubunun bir tane yayınlaması gerekip gerekmediği sınıfına bağlıdır: **L Sınıfı veya üzeri için gerekli, P Sınıfı için isteğe bağlı.** Eğer bir tane yayınlaması gerekiyorsa, aynı zamanda doğruluğunu da korumalıdır.
 
@@ -138,11 +138,11 @@ Chartered Party sınıfı, yayınlamanın gerekli mi yoksa bir seçim mi olduğu
 <a id="13-what-class-p-is"></a>
 #### 1.3 P Sınıfı Nedir?
 
-Bir Operasyon Grubu, yalnızca faaliyeti dokuz alanın her birinde çizginin altında kaldığı sürece P Sınıfıdır. [Alana Özel Önemlilik](../../core_05.050_band_oversight.md#domain-specific-materiality)Bu da pratikte eylemlerinin ve etkilerinin kendi sınırları içinde kalması anlamına gelir. [özel birim](../../core_05.050_band_oversight.md#domain-specific-materiality-private-unit):
+Bir Operasyon Grubu, yalnızca faaliyeti dokuz alanın her birinde çizginin altında kaldığı sürece P Sınıfıdır. [Alana Özel Önemlilik](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)Bu da pratikte eylemlerinin ve etkilerinin kendi sınırları içinde kalması anlamına gelir. [özel birim](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit):
 
 - **Çizgiyi geçmek:** Herhangi bir alanda çizgiyi aşmak, onu en azından L Sınıfı yapar. **CS-9.305 (*Sistem sınıflandırma makineleri*) ve CS-9.310** (*Sistem sınıflandırma makineleri*), büyüklüğü veya kendisine ne ad verdiği ne olursa olsun.
 - **Her satırın altında kalmak:** Ne kadar üyesi olursa olsun P Sınıfı olarak kalır.
-- **İçeridekiler:** P Sınıfı aynı zamanda içindekilere de bağlıdır. İçeride Operasyon Ekibinin çizgiyi geçtiğini fark eden herkesin bunu bildirme görevi vardır ve rapor korunur ([Alana Özel Önemlilik](../../core_05.050_band_oversight.md#domain-specific-materiality)).
+- **İçeridekiler:** P Sınıfı aynı zamanda içindekilere de bağlıdır. İçeride Operasyon Ekibinin çizgiyi geçtiğini fark eden herkesin bunu bildirme görevi vardır ve rapor korunur ([Alana Özel Önemlilik](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)).
 
 Sekizinci Bölümdeki dört koltuklu zemin, P Sınıfı Operasyon Grubunun kendi özel biriminde kalan eylemleri için geçerli değildir, dolayısıyla bilgisayarı olan tek bir duyarlı kişinin ikinci bir koltuğa ihtiyacı yoktur. Bu kat, Operasyon Grubunun bir belgeyi aldığı günden itibaren geçerlidir. [Maddi Bağlayıcı Kanun](../../core_05.035_band_accountability.md#materially-binding-act) Başkalarının takip etmesi gereken veya yerleşik olarak güvenebileceği, diğerleri üzerinde otorite alanında sınırı aşan ve onu en azından Sınıf L yapan.
 
@@ -197,7 +197,7 @@ Rakamlar geliyor **CF-13.445 §3.1** (*Aşama hedefleri ve dış sınırlar*), f
 
 Pencereler şu şekilde çalışır:
 
-- **Yanıt penceresi:** Chartered Party, eşleşen kademenin alım hedefi olan yanıt penceresi içinde yanıt verir. **CF-13.445 §3.1** (*Aşama hedefleri ve dış sınırlar*), istekten sayılır. Sistem Şartını veya Kurumsal Şartını yayınlar veya yayınlayacağı tarihi verir veya daha önce yayınlamış olduğunu işaret eder veya her satırının altında olduğunu yanıtlar. [Alana Özel Önemlilik](../../core_05.050_band_oversight.md#domain-specific-materiality) ve girişin gerektirdiği yazılıyı verir.
+- **Yanıt penceresi:** Chartered Party, eşleşen kademenin alım hedefi olan yanıt penceresi içinde yanıt verir. **CF-13.445 §3.1** (*Aşama hedefleri ve dış sınırlar*), istekten sayılır. Sistem Şartını veya Kurumsal Şartını yayınlar veya yayınlayacağı tarihi verir veya daha önce yayınlamış olduğunu işaret eder veya her satırının altında olduğunu yanıtlar. [Alana Özel Önemlilik](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality) ve girişin gerektirdiği yazılıyı verir.
 - **Çözünürlük penceresi:** Sistem Sözleşmesi veya Kurumsal Sözleşme, eşleşen katmanın dış sınırı olan çözüm penceresi içinde teslim edilecektir. **CF-13.445 §3.1** (*Aşama hedefleri ve dış sınırlar*), istekten sayılır ve onunla birlikte gelen formasyon kontrol ifadesi ([§5 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#5-formasyon-kontrolü-ofis-sahibinin-duruşu-ve-özgünlüğü)). Bağımsız sandalyesi olmayan bir Sözleşmeli Taraf, bu bölümün öngördüğü gibi, beyanı kanıtlarıyla birlikte bir deklarasyon olarak sunar.
 - **Çizginin altında olduğunu söyleyen bir Operasyon Partisi:** Bu durumda istek aynı zamanda o girişin rotasındaki bir sınıflandırma sorgulamasıdır. *Mücadele rotası*:
   - **Pencereyi çalıştırma:** Sorun beklemedeyken çözüm penceresi çalışmaya devam eder.
@@ -286,7 +286,7 @@ flowchart TB
 - Yukarı akış: [§1](#1-sistem-ve-kurumsal-sözleşmeler-gerekli-olduğunda); [Madde XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Kurumsal Oluşum ve İş Yaratımı*).
 - Aşağı akış: [§1 Sistem ve Kurumsal Sözleşmeler Gerekli Olduğunda](#1-sistem-ve-kurumsal-sözleşmeler-gerekli-olduğunda); [§5 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#5-formasyon-kontrolü-ofis-sahibinin-duruşu-ve-özgünlüğü).
 - Şununla okuyun:
-  - [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold);
+  - [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold);
   - [On Birinci Bölüm §4.2 Önleme - genel ayakta kilitler](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks) (11.000 §4.2);
   - [On Birinci Bölüm §5.5 Özel kilitler](../../core_11.000_standing_integration.md#55-special-locks) (11.000 §5.5);
   - [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway) (13.000 §5).
@@ -308,7 +308,7 @@ flowchart TB
 <a id="21-the-right-to-form"></a>
 #### 2.1 Oluşturma hakkı
 
-Herkes yeni bir sistem, kurum veya iş kurabilir. Bu hak, [Madde XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Kurumsal Oluşum ve İş Yaratımı*). Bu bölüm bir sonraki görevi ekler. Bir Operasyon Grubunun yaptığı, dokuz alanın herhangi birinde başkaları için önemli olduğunda [Alana Özel Önemlilik](../../core_05.050_band_oversight.md#domain-specific-materiality), yapma yetkisine sahip olduğunu iddia ettiği şeyi önceden kamuoyuna açıklamalıdır ([§1 Sistem ve Kurumsal Sözleşmeler Gerekli Olduğunda](#1-sistem-ve-kurumsal-sözleşmeler-gerekli-olduğunda)). Bir Sistem Şartının veya Kurumsal Şartın benimsenmesi, bu hakkı veya herhangi bir Hak Tabanı korumasını daraltacak şekilde okunmamalıdır.
+Herkes yeni bir sistem, kurum veya iş kurabilir. Bu hak, [Madde XI-E](../../core_06.005_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*Kurumsal Oluşum ve İş Yaratımı*). Bu bölüm bir sonraki görevi ekler. Bir Operasyon Grubunun yaptığı, dokuz alanın herhangi birinde başkaları için önemli olduğunda [Alana Özel Önemlilik](../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), yapma yetkisine sahip olduğunu iddia ettiği şeyi önceden kamuoyuna açıklamalıdır ([§1 Sistem ve Kurumsal Sözleşmeler Gerekli Olduğunda](#1-sistem-ve-kurumsal-sözleşmeler-gerekli-olduğunda)). Bir Sistem Şartının veya Kurumsal Şartın benimsenmesi, bu hakkı veya herhangi bir Hak Tabanı korumasını daraltacak şekilde okunmamalıdır.
 
 **Formasyon hakkı kimleri kapsamaz.** Üç kapıdan başka [§2.2 İlk sınır: duyarlı bir kişi üzerinde olağanüstü bir kilitlenme](#22-ilk-limit-duyarlı-bir-kişi-üzerinde-olağanüstü-bir-kilitlenme), [§2.3 İkinci sınır: belirli doğrulanmış gerçekler üzerinde kısa bir süre bekleme](#23-ikinci-sınır-belirli-doğrulanmış-gerçeklere-kısa-bir-süre-ara-vermek), Ve [§2.4 Üçüncü sınır: Operasyon Tarafının kendisine yönelik bir kilit](#24-üçüncü-sınır-operasyon-tarafının-kendisine-yönelik-bir-kilitlenme), **Madde XI-E** (*Kurumsal Oluşum ve İş Yaratımı*) korumaz:
 
@@ -329,7 +329,7 @@ A [ayakta kilit](../../core_11.000_standing_integration.md#42-prevention--genera
 <a id="23-second-limit-a-short-hold-on-specific-verified-facts"></a>
 #### 2.3 İkinci sınır: belirli doğrulanmış gerçeklere kısa bir süre ara vermek
 
-Bu sınır, yargı yetkisine sahip bir mahkemenin bir emir vermesi durumunda geçerlidir. [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold) sahibinin Chartered Party'nin belirtilen amacına aykırı davranma olasılığını artıran belirli doğrulanmış gerçekler hakkında. Yalnızca bu forum sipariş verebilir ([On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Chartered Party, bir kişiyi ofisten men etmeye kendi başına karar veremez çünkü bu, onu kendi üyesinin yargıcı haline getirir. Tam zemin içinde olanıdır [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway); bu kısa form onun yerini almaz.
+Bu sınır, yargı yetkisine sahip bir mahkemenin bir emir vermesi durumunda geçerlidir. [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold) sahibinin Chartered Party'nin belirtilen amacına aykırı davranma olasılığını artıran belirli doğrulanmış gerçekler hakkında. Yalnızca bu forum sipariş verebilir ([On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)). Chartered Party, bir kişiyi ofisten men etmeye kendi başına karar veremez çünkü bu, onu kendi üyesinin yargıcı haline getirir. Tam zemin içinde olanıdır [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway); bu kısa form onun yerini almaz.
 
 <a id="24-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 2.4 Üçüncü sınır: Operasyon Tarafının kendisine yönelik bir kilitlenme
@@ -448,7 +448,7 @@ Bu alt bölüm, bir kanunun bir uygulama lisansına veya uygulama iznine ihtiya�
 Sistem Şartının veya Kurumsal Şartın bazı bölümleri sınıfla birlikte, bazıları ise aşağıdakileri içermez:
 
 - **Hangi ölçekler:** Sistem Şartının veya Kurumsal Şartın derinliği, inceleme temposu ve inceleme ölçeğinin sınıf ve sınıfa göre bağımsızlığı [malzeme payı](../../core_00.000_preamble.md#material-stake).
-- **Sınıf L:** L Sınıfı bir sistem veya kurum için Sistem Şartı veya Kurumsal Şart kısa olabilir ve daha basit kayıtlar tutabilir; [Sınıflandırma Ölçekli Yönetişim](../../core_05.050_band_oversight.md#classification-scaled-governance) izin verir. Hala gerekli her öğeyi kapsaması gerekiyor.
+- **Sınıf L:** L Sınıfı bir sistem veya kurum için Sistem Şartı veya Kurumsal Şart kısa olabilir ve daha basit kayıtlar tutabilir; [Sınıflandırma Ölçekli Yönetişim](../../definitions/materiality_and_scrutiny.md#classification-scaled-governance) izin verir. Hala gerekli her öğeyi kapsaması gerekiyor.
 - **Kadansı gözden geçirin:** Sistem Şartı veya Kurumsal Şart, ne sıklıkta gözden geçirileceğine karar vermez. Bunu sınıf belirliyor.
 
 <a id="4-the-charter-role-map-and-standing-record-custody"></a>
@@ -674,7 +674,7 @@ Aynı saat sertifikasyon koltukları için de geçerlidir. Harita, sistem uyum s
 - Şununla okuyun:
   - [Malzeme Kontrol Hattı](../../core_05.035_band_accountability.md#material-control-line);
   - [Daimi Kayıt](../../core_05.035_band_accountability.md#standing-record);
-  - [Korumalı Raporlama (İhbar)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing);
+  - [Korumalı Raporlama (İhbar)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing);
   - [Birinci Bölüm §17.5 Direnme Görevi](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist) (1.015 §17.5);
   - **CI-14.205 §2** (*Rol kriterleri, atama standartları ve görevden alınma yolları*);
   - **CI-8.210** (*Çatışma bütünlüğü, yakalama ve yolsuzlukla mücadele*).
@@ -705,7 +705,7 @@ Formasyon kontrolü hangi ofisleri kapsadığını, kimlerin bunun dışında ka
 Bilinçli bir kişi kapalı bir ofise geçmeden önce, Chartered Party şunları kontrol eder ve kaydeder:
 
 - HAYIR [ayakta kilit](../../core_11.000_standing_integration.md#42-prevention--general-standing-locks) veya [özel kilit](../../core_11.000_standing_integration.md#55-special-locks)dahil olmak üzere [Kurumsal Otorite Daimi Kilit](../../core_11.000_standing_integration.md#55-special-locks), ofisin bulunduğu adı geçen yolu bloke eden yürürlüktedir (olağanüstü kilitli kapı) **Madde XI-E** (*Kurumsal Oluşum ve İş Yaratımı*));
-- HAYIR [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold) (**Madde XI-E** (*Kurumsal Oluşum ve İş Yaratımı*)) o makam için hissedar üzerinde yürürlüktedir;
+- HAYIR [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold) (**Madde XI-E** (*Kurumsal Oluşum ve İş Yaratımı*)) o makam için hissedar üzerinde yürürlüktedir;
 - yayınlanan [yeterlilik çubuğu](../../core_11.000_standing_integration.md#62-competency-bars-and-clearances) adı geçen yol için, adı geçen yolun ihtiyaç duyduğu yerde yeterlilik izni ile karşılanır; Ve
 - her bir çatışma aşağıda açıklanmıştır. **CI-8.210** (*Çatışma bütünlüğü, yakalama ve yolsuzlukla mücadele*) ve sahibinden bağımsız bir koltuk tarafından onaylanmıştır ve herhangi bir bekleme süresi **CI-14.205 §2** (*Rol kriterleri, atama standartları ve görevden alınma yolları*) gözlenir.
 
@@ -723,7 +723,7 @@ Kapalı bir ofis var **otantik** sahibi bunu kendi başına elinde tuttuğunda v
 - **Yönetmek:** Doğrulanmış bir gizleme kaydı, muhabirlere karşı misilleme veya aynı türden çeki boşa çıkarma dahil olmak üzere, hamilin aynı işlevde doğrulanabilir bir şekilde yaptığı şeyler ve hamilin aşağıda doğrulanabilir bir şekilde söylediği şeyler de dahil olmak üzere, [§5.5 Hak sahibinin söyledikleri](#55-sahibinin-söyledikleri).
   - Sicili olmayan bir sahibinin sicili kötü değildir ve ilk kez kurucu olan bir kişi, geçmişinin olmaması nedeniyle orijinallik kontrolünden geçemez.
   - Sicili olmayan bir sahibinin bakılacak bir geçmişi yoktur, bu nedenle formasyon kontrolü onun şu anda ne taahhüt ettiğine ve ne yaptığına bakar. Chartered Party'nin ne yapmayacağı konusunda belirlediği sınırlamaları yazılı olarak kabul ederler. Bağımsız bir tarafın denetimini kabul ederler. Kendileriyle ilgili bir bulguya karşı çıktıklarında ise ona karşı çıkma yolunu kullanırlar.
-- **Korumalı ses:** sahibinin yasa dışı veya anayasaya aykırı bir talimatı reddetmek için bir çalışma yolu vardır ([Birinci Bölüm §17.5 Direnme Görevi](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) ve anayasal uyumsuzluk, maddi zarar, güvenlik veya hakikat başarısızlığı, yolsuzluk, yakalama, suiistimal, misilleme veya gerekli incelemenin engellenmesine ilişkin makul şüpheleri korumalı bir şekilde bildirmek ([Korumalı Raporlama (İhbar)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)). Chartered Party, sahibini her iki rotayı da iyi niyetle kullandığı için cezalandıramaz.
+- **Korumalı ses:** sahibinin yasa dışı veya anayasaya aykırı bir talimatı reddetmek için bir çalışma yolu vardır ([Birinci Bölüm §17.5 Direnme Görevi](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) ve anayasal uyumsuzluk, maddi zarar, güvenlik veya hakikat başarısızlığı, yolsuzluk, yakalama, suiistimal, misilleme veya gerekli incelemenin engellenmesine ilişkin makul şüpheleri korumalı bir şekilde bildirmek ([Korumalı Raporlama (İhbar)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)). Chartered Party, sahibini her iki rotayı da iyi niyetle kullandığı için cezalandıramaz.
 
 <a id="54-what-the-formation-check-may-use-as-evidence"></a>
 #### 5.4 Formasyon kontrolünün kanıt olarak kullanabileceği şeyler
@@ -749,7 +749,7 @@ Beyanın bir türü davranıştır ve sahibine karşı sayılır: başkalarını
 - **Ağırlık:**
   - Bu, Sözleşmeli Tarafın veya ofisin etkilediği kişilere zarar verme niyetinin ve adil muamelede uyumsuzluğun kanıtıdır.
   - Sahibinin ofisinin veya Chartered Party'nin diğerleri üzerinde güç vermesi durumunda daha ağır olur.
-  - Tek başına bir beyan hiçbir zaman bir gerekçeyi karşılamaz. [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold): Elde tutmanın ayrıca davranış, kontrol veya ödülle ilgili bağımsız olarak doğrulanmış gerçeklere ihtiyacı vardır.
+  - Tek başına bir beyan hiçbir zaman bir gerekçeyi karşılamaz. [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold): Elde tutmanın ayrıca davranış, kontrol veya ödülle ilgili bağımsız olarak doğrulanmış gerçeklere ihtiyacı vardır.
   - Konuşmanın zeminin bir parçası olduğu durumlarda, bu açık, doğrulanmış kanıtlarla gösterilir, açık şüphe, ambargoya karşı sayılır ve en yüksek incelemeyle sağlanır. [**Madde XI-B** (*İfade*)](../../core_06.005_rights_part_b.md#article-xi-b-expression) söylenenlere göre limitler uygulanır ve uygulanıyor olarak kaydedilir.
 - **Neler sayılmaz:** Bir grubun, fikrin veya kurumun yanlış olduğu görüşü, sert eleştiri, yasal muhalefet, hiciv, alıntı, habercilik ve bilimsel çalışmalar sayılmaz, çünkü bunların hiçbiri başkalarına zarar verme veya ayrımcı muamelede bulunmayı belirtmez veya çağırmaz. Suç veya anlaşmazlık tek başına zarar değildir ([**Madde XI-G** (*Toplu Zarar Sınırı ve Yaptırım Arayüzü*)](../../core_06.005_rights_part_b.md#article-xi-g-collective-harm-boundary-and-enforcement-interface)).
 - **Nasıl bulunur:** İfadenin doğrulanması ve bağlam içinde okunması gerekir. Halihazırda kamuya açık olanlardan, Chartered Party'de veya ofisinde veya ofisi hakkında söylenenlerden veya korumalı bir rapordan geliyor. Hiçbir Yeminli Taraf, bir kurucunun veya sahibinin özel konuşmasını veya derneklerini arayarak bunları gözetleyemez.
@@ -849,7 +849,7 @@ Formasyon kontrolü koruduğu oranda tutulur:
   - **CI-11.210** (*Kurumsal başarısızlık ve çözülme*);
   - **CI-11.215** (*Kurumsal sorumluluk ve yaptırımlar*);
   - **CJS-5.125 §15** (*Sorumluluk: yapısal inceleme, düzeltme aciliyeti ve açıklama şartları*).
-- Şununla okuyun: [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold); [Kalmak](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Rol kriterleri, atama standartları ve görevden alınma yolları*).
+- Şununla okuyun: [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold); [Kalmak](../../core_05.035_band_accountability.md#stay); **CI-14.205 §2** (*Rol kriterleri, atama standartları ve görevden alınma yolları*).
 
 </details>
 
@@ -885,7 +885,7 @@ Bir duyarlı kişi ayakta kontrolde başarısız olduğunda:
 Formasyon kontrolü, Geçici Beklemeyi destekleyen gerçekleri ortaya çıkarabilir. Bunlar şu şekilde ele alınır:
 
 - **Yönlendirme:** Bu gerçeklerin spesifik ve doğrulanmış olması ve sahibinin Chartered Party'nin belirtilen amacına uymama ihtimalini daha yüksek hale getirmesi durumunda, Chartered Party onları yargı yetkisine sahip foruma havale eder.
-- **Kimler duraklatma uygulayabilir:** Yalnızca bu forum bir mesaj yayınlayabilir [Geçici Bekletme](../../core_05.035_band_accountability.md#interim-hold) altında [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)ve kapalı bir görev sahibi için bunu yalnızca kuruluş sırasında değil, herhangi bir zamanda yapabilir.
+- **Kimler duraklatma uygulayabilir:** Yalnızca bu forum bir mesaj yayınlayabilir [Geçici Bekletme](../../definitions/accountability_and_redress.md#interim-hold) altında [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway)ve kapalı bir görev sahibi için bunu yalnızca kuruluş sırasında değil, herhangi bir zamanda yapabilir.
 - **Chartered Party'nin çağrısı değil:** Chartered Party, birini ofisten uzak tutmaya kendi başına karar veremez çünkü kendi üyesini yargılayacaktır.
 - **Forumun neye ihtiyacı var:** Forum, yalnızca gerçeklerin belirli ve doğrulanmış olması, riskin büyük olasılıkla gerçek olması, gerçeklerin başkalarına ciddi zarar verme veya bekleyemeyen bir organın, bir forumun veya bir sertifikasyonun gözetimini boşa çıkarma riskini göstermesi ve daha dar bir korumanın yeterli olmaması durumunda askıya alma kararı verebilir. Testin tamamı burada [On Üçüncü Bölüm §5 Adlandırılmış bir duyarlı kişinin yolunun geçici olarak durdurulması](../../core_13.000_forum.md#interim-hold-on-a-named-sentients-pathway).
 
@@ -1019,7 +1019,7 @@ Sözleşmeli Taraf, Sistem Şartını veya Kurumsal Şartını bir programa gör
 
 - **Ne sıklıkta:** Sınıfının belirlediği ritimde [On Üçüncü Bölüm §6 Zamanında çözüm, önemlilik aşamaları ve gecikme karşıtı disiplin](../../core_13.000_forum.md#review-cadence) (*Tempoyu inceleyin*).
 - **Daha erken:**
-  - maddi bir olayın meydana gelmesi, yani zararı (gerçek veya olası) hangi görevlerin uygulanacağını değiştirecek kadar büyük olan bir olay veya bağlantılı olaylar dizisi anlamına gelir ([Önemlilik](../../core_05.050_band_oversight.md#materiality));
+  - maddi bir olayın meydana gelmesi, yani zararı (gerçek veya olası) hangi görevlerin uygulanacağını değiştirecek kadar büyük olan bir olay veya bağlantılı olaylar dizisi anlamına gelir ([Önemlilik](../../definitions/materiality_and_scrutiny.md#materiality));
   - bağımlılıklar artıyor;
   - sınıf değişir;
   - inandırıcı bir meydan okuma var; veya
@@ -1037,7 +1037,7 @@ Sözleşmeli Taraf, Sistem Şartını veya Kurumsal Şartını bir programa gör
   - her kapalı ofis hala duyarlı olanların ifade adlarını elinde tutuyor;
   - her bir sahibi eğitebilen, finanse edebilen, değiştirebilen veya ödüllendirebilen duyarlı kişiler hala ifadede açıklanan kişilerdir;
   - her bir sahibinin maaşı ve diğer ödülleri hala açıklamada açıklananlarla eşleşiyor; Ve
-  - her bir hak sahibi, yasa dışı veya anayasaya aykırı bir talimatı reddetmek için hala bir çalışma yöntemine sahiptir ([Birinci Bölüm §17.5 Direnme Görevi](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) ve anayasal uyumsuzluk, maddi zarar, güvenlik veya hakikat başarısızlığı, yolsuzluk, yakalama, suiistimal, misilleme veya gerekli incelemenin engellenmesine ilişkin makul şüpheleri korumalı bir şekilde bildirmek ([Korumalı Raporlama (İhbar)](../../core_05.035_band_accountability.md#protected-reporting-whistleblowing)).
+  - her bir hak sahibi, yasa dışı veya anayasaya aykırı bir talimatı reddetmek için hala bir çalışma yöntemine sahiptir ([Birinci Bölüm §17.5 Direnme Görevi](../../core_01.010_stewardship_capacity_principles.md#175-duty-to-resist)) ve anayasal uyumsuzluk, maddi zarar, güvenlik veya hakikat başarısızlığı, yolsuzluk, yakalama, suiistimal, misilleme veya gerekli incelemenin engellenmesine ilişkin makul şüpheleri korumalı bir şekilde bildirmek ([Korumalı Raporlama (İhbar)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)).
 
 <a id="74-adding-retiring-or-merging-systems"></a>
 #### 7.4 Sistem ekleme, kullanımdan kaldırma veya birleştirme

@@ -72,13 +72,13 @@ This page does **not**:
 | Input | What to count | What not to count |
 |---|---|---|
 | **Size *N*** | Sentients (human and AI) who can be assigned constitutional-lane, forum, remedy, or steward work for this scope | Marketing headcount, contractors with no lane duty, the parent company, “the internet” |
-| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#7-system-impact-classifications) of systems the body can **bind**, recorded on a [System Classification Record](../../subcore_03.075_band_continuity_2.md#system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#35-reclassification-requirement) dependency type |
+| **Class *X*** | Highest applicable [Subcore 8-A impact class](../../subcore_08.010_system_classification.md#7-system-impact-classifications) of systems the body can **bind**, recorded on a [System Classification Record](../../definitions/system_certification.md#defc-s83-system-classification-record) | A hoped-for class; a private-use label on a system others already depend on; mixing impact class with [Dep-A–P](../../subcore_08.010_system_classification.md#35-reclassification-requirement) dependency type |
 
 **Class posture (one line each).** Binding titles live in CS-8.305 and Subcore 8-A. This table is a reader strip only.
 
 | Class | Title | One-line differential |
 |---|---|---|
-| **P** | Personal, private-use, isolated, experimental | Effects stay inside a private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity below every line of [Domain-Specific Materiality](../../subcore_03.085_band_oversight.md#domain-specific-materiality) |
+| **P** | Personal, private-use, isolated, experimental | Effects stay inside a private unit with no meaningful outside reliance, or the Operating Party is ordinary community activity below every line of [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
 | **L** | Local, limited-impact, non-critical | Effects beyond a private unit but local, replaceable, and containable |
 | **C** | Coordinated, high-dependency, non-critical | Shapes coordination at scale; not an operational prerequisite for Class A/B function |
 | **B** | Critical, high-dependency, systemically significant | Dependents cannot keep core function without it; survival not immediately lost |
@@ -86,7 +86,7 @@ This page does **not**:
 
 Highest applicable class governs ([Subcore 8-A §1.2](../../subcore_08.010_system_classification.md#12-real-world-application)). A forty-person lab running a widely used model is not Class P because the crew is small.
 
-**Check before you pick P.** Answer the nine questions in [Domain-Specific Materiality](../../subcore_03.085_band_oversight.md#domain-specific-materiality) for everything the Operating Party does as an Operating Party: survival and essential access; safety; authority over others; livelihood and economic terms; custody; information and truth; dependence and exit; ecology; systemic and irreversible effects. One yes puts the Operating Party at Class L or higher, whatever *N* is, and it must publish a System Charter or Institutional Charter. Nine nos, each with a short written reason, leave it at Class P however many members it has: a quilting circle that gives quilts to refugees is the pattern. This page does not decide the question; the Chapter Three entry does.
+**Check before you pick P.** Answer the nine questions in [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for everything the Operating Party does as an Operating Party: survival and essential access; safety; authority over others; livelihood and economic terms; custody; information and truth; dependence and exit; ecology; systemic and irreversible effects. One yes puts the Operating Party at Class L or higher, whatever *N* is, and it must publish a System Charter or Institutional Charter. Nine nos, each with a short written reason, leave it at Class P however many members it has: a quilting circle that gives quilts to refugees is the pattern. This page does not decide the question; the Chapter Three entry does.
 
 **Forum family minimum is Class C.** Every Chapter Sixteen family, forum, chamber, division, or designated panel takes at least the Class C coordination-dependency minimum ([CF-16.405 §8](../../corpus_forum/cf_16.405_forum_formation_chamber_structure.md#cf-16405-8-chamber-authority-composition-and-service-mechanics) / [CI-8.210 §3](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-3-delegated-subunits-institutional-design-class-and-attachment-discipline)). Do not pick a lower class to dodge forum burden.
 
@@ -126,7 +126,7 @@ Two **institution tracks** live in [`INSTITUTION_FOUNDATION_KIT.md`](INSTITUTION
 
 | Track | Kit | What you are founding or naming | When it can go live |
 |---|---|---|---|
-| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../subcore_03.075_band_continuity_3.md#institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Two adoption document is **not** required |
+| **Institution A** | Institution kit | Ordinary cooperative, research body, commons, or commercial form with a published [Chapter Three Institutional Charter](../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) | A body can bind the named scope and passes the institution-kit cliffs. A Chapter Twenty-Two adoption document is **not** required |
 | **Institution B** | Same kit, [§1.1](INSTITUTION_FOUNDATION_KIT.md#11-track-b-function-pointers-same-kit) | Oversight, contest-route admin, Standing-Record admin, amendment admin, certification steward | After a recorded §10.1–§10.2 adoption document |
 | **Forum A** | Forum kit | A published backup, external reviewer, or existing adjudicative body the cooperating crew does **not** solely staff | Named on an adoption document, or used as operations-guide backup. **Not** a Chapter Sixteen forum family |
 | **Forum B** | Same kit | The six Chapter Sixteen families as a published CF-16.405 structure | After a recorded adoption document. Drafting the map before an adoption document is scaffolding only |

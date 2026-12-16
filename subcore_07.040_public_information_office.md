@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-D**.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-D**.
 >
 > **Upstream:** [Chapter Seven §4 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#4-the-bodies-this-constitution-creates) (*Public Information Office*).
 > **Read with:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--knowing-what-a-policy-will-do) (*Public Policy Office*) and [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) (*Public Stewardship Office*).
@@ -88,9 +88,9 @@ The Constitution must be judged by what happens in the world, not only by what i
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](subcore_03.055_apex_oversight_leg.md#oversight): figures are produced outside the control of those whose work they describe;
-    - [Accountability](subcore_03.040_apex_accountability_leg.md#accountability): methods and corrections can be checked;
-    - [Participation](subcore_03.060_apex_participation_leg.md#participation): sentients have access to the same public evidence;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): figures are produced outside the control of those whose work they describe;
+    - [Accountability](definitions/apex_accountability_leg.md#accountability): methods and corrections can be checked;
+    - [Participation](definitions/apex_participation_leg.md#participation): sentients have access to the same public evidence;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): evidence about conditions and change helps sentients pursue flourishing and continuity;
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
@@ -228,7 +228,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
-- Read with: [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule).
+- Read with: [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -236,7 +236,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 *In plain terms: collecting information for public statistics does not give anyone permission to expose it or use it against the sentient who gave it.*
 
-The office applies [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](subcore_03.085_band_oversight.md#one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
+The office applies [Subcore 4-A](subcore_04.070_data_types.md#subcore-4-a-data-types) (*Data Types*) to the data it handles, including the rule that the most protective applicable protections govern where more than one type fits. It also applies [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including *Information handling and privacy*, to the census and its other work. It collects only personal information its published duties need, uses it only for the duty for which it was collected, and keeps it no longer than a published retention period. It explains the purpose and handling of information when it collects it. Under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of Chapter Seven §3 (*What Makes a Body Independent*), data a sentient gives for statistics, research, or measurement is never used against the sentient who gave it or anyone it identifies.
 
 The office publishes no information that identifies a sentient directly or indirectly. Before releasing a breakdown or dataset, it checks for identification through small groups or combination with other available information, and withholds or adjusts the release where needed. It records transfers and reports unauthorized access or release as Chapter Seven §3 (*What Makes a Body Independent*) requires. The census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
