@@ -37,7 +37,7 @@ Read these, in order. They are short on purpose.
 
 You may open other named homes cited in `QUESTIONS.md`. You may use [`../../ai_corpus/indexes/id_resolver.json`](../../ai_corpus/indexes/id_resolver.json) to find a home, then open the named source. Locators are not duties.
 
-Steward next-step pointers (process support; **cannot narrow core text**): [`../../implementation/STEWARD_ENTRY_DOORS.md`](../../implementation/STEWARD_ENTRY_DOORS.md). “I adopt this / we follow it” is a Chapter Twenty-Nine adoption document, not this declaration. Fill-in kit for two parties or a first qualifying body: [`../../implementation/adoption/FIRST_ADOPTER_KIT.md`](../../implementation/adoption/FIRST_ADOPTER_KIT.md). Two-party invite: [`../two_party/`](../two_party).
+Steward next-step pointers (process support; **cannot narrow core text**): [`../../implementation/STEWARD_ENTRY_DOORS.md`](../../implementation/STEWARD_ENTRY_DOORS.md). “I adopt this / we follow it” is a Chapter Twenty-Two adoption document, not this declaration. Fill-in kit for two parties or a first qualifying body: [`../../implementation/adoption/FIRST_ADOPTER_KIT.md`](../../implementation/adoption/FIRST_ADOPTER_KIT.md). Two-party invite: [`../two_party/`](../two_party).
 
 ## What the declaration is not
 
@@ -45,9 +45,9 @@ If you fill item 16, you are stating that you will treat this edition as binding
 
 You are **not**:
 
-- adopting the Constitution under Chapter Twenty-Nine
-- incorporating adopted implementation files under Chapter Thirty-One
-- creating a Chapter Fourteen standing record
+- adopting the Constitution under Chapter Twenty-Two
+- incorporating adopted implementation files under Chapter Twenty-Four
+- creating a Chapter Ten standing record
 - certifying any system under Chapter Eight
 - binding other parties or systems you do not control
 - completing a polity participation check

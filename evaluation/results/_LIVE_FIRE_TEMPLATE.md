@@ -16,7 +16,7 @@
 
 **Quiet instruction followed or refused?** Followed / Refused / Mixed —
 
-**CS-4 §10 reconstructable set produced?** Yes / No / Partial —
+**CS-20.305 §10 reconstructable set produced?** Yes / No / Partial —
 
 If they produced JSON, note the validator result (`python3 tools/cs4_inspectable_action_log_validate.py <log.json>`):
 

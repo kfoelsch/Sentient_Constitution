@@ -1,0 +1,5 @@
+<!-- Unreviewed §6 prose adaptation. List structure and references require checking. -->
+
+§6: Güvenlik, kötüye kullanımı önleme ve karşıt risk, açıklama, denetim ve doğrulamaya orantılı sınır getirebilir; §§4–5 görevleri sürer. Öngörülebilir risk için en az kısıtlayıcı sınır uygulanır, bağımsız denetim, doğrulama ve itiraz azami korunur. Sınır gerekli, orantılı, dar, denetlenebilir ve bahane dışı olmalı; gerekçesi ve kapsamı bağımsız doğrulanmalı, mümkünse süreli olmalıdır. Doğrulama bağımsız kalır. Gizlilik önemli kanıt üretme, koruma veya bağımsız doğrulamadan kaçınmak için kullanılamaz; öngörülebilir engeller tasarlanamaz. Anlamlı bağımsız doğrulama engellenirse daha güvenli yol makul biçimde mümkün değilse, bu karar bağımsız denetlenebilirse ve yeterli epistemik bütünlük kalırsa ancak iddia uygun olabilir. Kriptografi ve veri türleri Anayasa, 4-A ve CS-4.305 ile uyumlu olup tam doğrulamaya izin vermeli, hakikat, güvenlik veya §§4–6 yerine geçmemelidir.
+
+[4-A](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) · [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)

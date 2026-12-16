@@ -35,6 +35,9 @@ from corpus_paths import binding_corpus_scope
 RULE_LIST_INTRO = "MD-LIST-INTRO-01"
 RULE_HTML_BLOCK_BLANK = "MD-HTML-BLOCK-BLANK-01"
 RULE_GLOSS_CLOSE = "MD-GLOSS-CLOSE-01"
+RULE_INDENT_CODE = "MD-INDENT-CODE-01"
+INDENT_LIST_RE = re.compile(r"^(\s*)(?:[-*+] |\d+\. )")
+INDENT_MD_LIKE_RE = re.compile(r"^\s{4,}(?:[-*+] |\d+\. |\*\*[A-Za-z])")
 # Opening of an italic "In plain terms" gloss: one ``*`` (not ``**`` bold).
 GLOSS_OPEN_RE = re.compile(r"^\*(?!\*)\s*In plain terms\b", re.IGNORECASE)
 # Lines that end a paragraph even without a blank line (block-level starts).
@@ -568,6 +571,46 @@ def check_ch2_42_evansion_nesting(section_lines: list[str]) -> list[str]:
     return errors
 
 
+def check_unintended_indented_code_block(lines: list[str], label: str) -> list[str]:
+    """Flag 4+ leading spaces on Markdown list/bold lines after a column-0 block (MD-INDENT-CODE-01).
+
+    In CommonMark, a column-0 block (such as a table or paragraph) terminates any
+    enclosing list. A subsequent blank line followed by 4+ leading spaces is then
+    parsed as an indented code block rather than a nested list item, rendering
+    raw Markdown syntax in a monospace box.
+    """
+    errors: list[str] = []
+    in_fence = False
+    in_list = False
+    after_blank = False
+    for idx, line in enumerate(lines, start=1):
+        stripped = line.strip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            in_list = False
+            after_blank = False
+            continue
+        if in_fence:
+            continue
+        if not stripped:
+            after_blank = True
+            continue
+        indent = len(line) - len(line.lstrip(" "))
+        if indent == 0:
+            in_list = bool(INDENT_LIST_RE.match(line))
+            after_blank = False
+            continue
+        if not in_list and after_blank and indent >= 4 and INDENT_MD_LIKE_RE.match(line):
+            errors.append(
+                f"{label}:{idx}: {RULE_INDENT_CODE}: 4+ leading spaces after a column-0 block "
+                f"starts an unintended indented code block in CommonMark: {stripped[:90]!r}"
+            )
+        if INDENT_LIST_RE.match(line) and indent < 4:
+            in_list = True
+        after_blank = False
+    return errors
+
+
 def main() -> int:
     args = parse_args()
     root = pathlib.Path(args.root).resolve()
@@ -608,11 +651,9 @@ def main() -> int:
     for rel in binding_corpus_scope(root):
         path = root / rel
         if path.is_file():
-            findings.extend(
-                check_list_intro_colon(
-                    path.read_text(encoding="utf-8").splitlines(), rel
-                )
-            )
+            file_lines = path.read_text(encoding="utf-8").splitlines()
+            findings.extend(check_list_intro_colon(file_lines, rel))
+            findings.extend(check_unintended_indented_code_block(file_lines, rel))
 
     for path in translation_markdown_files(root):
         rel = path.relative_to(root).as_posix()

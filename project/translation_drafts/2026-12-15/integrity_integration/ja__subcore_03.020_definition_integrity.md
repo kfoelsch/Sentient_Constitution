@@ -8,6 +8,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <a id="subcore-3-b-definition-integrity-evasion-and-non-compliance"></a>
 # サブコア3-B：定義の完全性、回避、不遵守
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">コーパス内の位置（非運用）</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">読者向け案内（非運用）</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -17,12 +40,12 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *平易に言えば、この章は言葉遊びを防ぐ。システムの行為や結果が適用される定義に違反する場合、または適用時に定義が弱められる場合、書類上問題がなく見えても不遵守となる。この章は何が失敗に当たるかを定めるが、誰が立証するかは定めない。*
 
-**目的：** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) は各定義の構成方法を定める。Subcore 3-B は定義の回避を防ぎ、表示や文書ではなくシステムの実際の行為から違反を判断する。
+**目的：** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)は各定義の構成方法を定める。 Subcore 3-B は定義の回避を防ぐ。表示や文書ではなくシステムが実際に何をするかを見て、定義に実際に違反したかを判断する。定義を満たす代わりにねじ曲げて合格することを防ぐ。
 
 **役割：** Subcore 3-B は定義の構築方法と遵守の立証方法の間に位置する。
 
 - Subcore 3-A は各定義の構築方法を定める。この Subcore はそれを前提とし、変更しない。
-- 検証対象の定義は次に要約され、 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore 3-D から 3-O に全文が置かれている。各目的と脚に一つの apex ファイル、各バンドに一つの band ファイルがあり、次に一覧がある。 [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- 検証対象の定義は次に要約され、 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) から 3-O に全文が置かれている。各目的と脚に一つの apex ファイル、各バンドに一つの band ファイルがあり、次に一覧がある。 [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) は誰がどのように遵守を立証するかを定める。
 - 検証済みの不遵守所見の一部は、当事者の検証済みの助力と害を記録する standing にも反映される。その管理は次による。 [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). 検証済み入力の審査を通過した事実のみが入る。5.1 節から 5.3 節は、認証済みシステム、初回認証時のシステム、感覚主体および機関について説明する。
 
@@ -40,8 +63,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- 前文:
+  - [憲法の四本柱](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [説明責任](../../../../subcore_03.040_apex_accountability_leg.md#accountability): システムは弱められた版ではなく定義の全意味について責任を負う;
+    - [監督](../../../../subcore_03.055_apex_oversight_leg.md#oversight): 審査者は数えられないほど小さく分割された害を確認できる;
+  - [憲法の二つの目的](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [繁栄](../../../../core_00.000_preamble.md#flourishing): 定義は書面上だけでなく実際に有感主体を保護する;
+    - [継続性](../../../../core_00.000_preamble.md#continuity): 閉じた抜け穴を時間がたっても閉じたままにする;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 分割による回避の禁止原則](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -53,7 +82,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - 上流：原則：[Subcore 3-A §3 — 定義の構成要素と同時充足](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction)（S3-A §3）；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）。
 - 下流：
-  - [Subcore 3-B §4 — 観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior)；
+  - [観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior)；
   - [Subcore 3-C §4 — 定義の追跡可能性要件](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement)（S3-C）；
   - [Subcore 3-C §7 — 遵守証拠の基準](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)（S3-C）；
   - [Subcore 10-B — スタンディング記録](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）。
@@ -88,6 +117,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 [不確実性の完全性と悪用禁止の制約](#45-uncertainty-integrity-and-non-exploitation-constraint)
 
+[認定プロファイル](#55-finding-profiles)
+
+[反憲法的非行の審査](#56-review-for-anti-constitutional-misconduct)
+
 </details>
 
 <br>
@@ -105,7 +138,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流：原則：[Subcore 3-B §3 — 定義完全性と回避防止の制約](#3-definition-integrity-and-anti-evasion-constraints)；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）；[Subcore 3-A §4.2 構造的または適用上の弱化による不遵守](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition)（S3-A §4.2）。
+- 上流：原則：[定義の完全性と回避防止の制約](#3-definition-integrity-and-anti-evasion-constraints)；[Subcore 3-A §4 定義完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)（S3-A §4）；[Subcore 3-A §4.2 構造的または適用上の弱化による不遵守](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition)（S3-A §4.2）。
 - 下流：類型カタログ：
   - [§4.1](#41-common-evasion-patterns)から
   - [§4.5](#45-uncertainty-integrity-and-non-exploitation-constraint)まで；
@@ -124,7 +157,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <br>
 
-*実際の行動や結果が適用される定義に違反する場合、十分な機能条件の下で評価して不遵守となる。回避とは適用時に定義を弱めることである。この Subcore は意図、認識、主張された目的にかかわらず回避を不遵守として扱う。Subcore 3-A §4.2 は定義の構築と読解に対応する規則を定める。*構造的または適用上の弱化による不遵守*）に基づく不遵守である。*
+*実際の行動や結果が適用される定義に違反する場合、十分な機能条件の下で評価して不遵守となる。回避とは適用時に定義を弱めることである。この Subcore は意図、認識、主張された目的にかかわらず回避を不遵守として扱う。Subcore 3-A §4.2 は定義の構築と読解に対応する規則を定める。*
 
 本節は、宣言された行動や範囲と実際の影響が食い違う場合、また重要な時間、規模、システム間相互作用、運転条件にまたがる回避を含め、観察可能な行動と結果に基づいてシステムが不遵守となる場合を定める。
 
@@ -156,11 +189,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 縮減の各形態を含め、次の回避は禁止される。
 
 - **測定値と書類の偽装** — 定義が要求する結果ではなく、測定、報告、記録の内容をもって遵守を主張する：
-  - 定義の対象と食い違う測定値、指標、説明にすり替えながら合格を主張する；
-  - 必要な現実世界の結果を、代理、部分的、中間的な結果に置き換える（*結果の縮減*）；
-  - 定義が要求する現実世界の結果を悪化させる方法で点数や測定値を最適化する；
-  - システムの実際の行動または遵守状況を実質的に誤って示す記録、成果物、証拠を提示する；
-  - 名称、構造、手続き上は要件を満たしても、定義が要求する現実世界の効果を生じさせない。現実の結果にかかわらず手続きの実施だけで十分と扱うこと（*手続き上の縮減*）、または機能上の効果なしに文書、構造、表現だけで十分と扱うこと（*形式上の縮減*）を含む（[§4.1.1 形式的なラベル付けと表現の操作](#411-formal-label-and-representation-gaming)も参照）。
+  - 結果に代わる測定 :
+    - 定義の対象と食い違う測定値、指標、説明にすり替えながら合格を主張する；
+    - 必要な現実世界の結果を、代理、部分的、中間的な結果に置き換える（*結果の縮減*）；
+    - 定義が要求する現実世界の結果を悪化させる方法で点数や測定値を最適化する；
+  - 効果のない記録と形式 :
+    - システムの実際の行動または遵守状況を実質的に誤って示す記録、成果物、証拠を提示する；
+    - 名称、構造、手続き上は要件を満たしても、定義が要求する現実世界の効果を生じさせない。現実の結果にかかわらず手続きの実施だけで十分と扱うこと（*手続き上の縮減*）、または機能上の効果なしに文書、構造、表現だけで十分と扱うこと（*形式上の縮減*）を含む（[§4.1.1 形式的なラベル付けと表現の操作](#411-formal-label-and-representation-gaming)も参照）。
 - **範囲と境界の操作** — 数える対象や時点を調整し、困難な部分を検査から外す：
   - 重要なシステム要素、影響、条件を除外するよう評価または適用の対象を狭める（*範囲の縮減*）；
   - 選択的な適用によって、実務上必要な評価条件を弱める（*評価の縮減*）；
@@ -186,6 +221,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 構成要素横断の範囲完全性制約
+
+*定義の四つの部分は、同じシステムで、同じ条件の下、同じ時に満たさなければならない。各部分を別々の範囲で満たしても足りない。*
+
+[§14.1.1 分割による回避の禁止原則](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) この制約はこの原則を定義の各部分に適用する。
 
 [Subcore 3-A §4.1 中核完全性条件](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)は、すべての定義構成要素（存在論的（O）、測定（M）、評価（A）、遵守（C））を、同じシステム、同じ条件下で同時に満たすことを求める。また、同じ時間枠内で満たさなければならない。
 
@@ -248,6 +287,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. 不適合認定、違反認定およびステンディング
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
+
+- Upstream: [観察可能なシステム行動による不遵守](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*不遵守の認定はシステムが定義を満たさないことを示す。事実が検証され、損失、危険、義務不履行を示し、検証済み入力の関門を通った場合に限り、検証済み違反認定としてステンディングに入る。特定の行為者への認定には過失等の検証も必要である。誠実な誤りは事象として記録し根本原因を分析する。違反記録、違反軸、統合は出来事、深刻さ、その後の措置を扱う。認定プロファイルは経路指定と監査の任意ラベルである。*
+
+本 Subcore または援用された第3章の定義による不遵守認定は、システムまたは適用された定義が失敗したことを示す。それ自体は違反認定ではなく、単独ではステンディングに入らない。
+
+**From non-compliance to a violation finding**
+
+- 質問1では3-A～3-Cに従って事実を検証し、[10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)の種類の損失、危険、義務不履行を示す。[10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate)の関門を通れば検証済み違反認定となる。特定行為者には[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)により検証済みの結び付きと責任ある過失等（知識、意図、無謀、怠慢）が必要である。誠実な誤りでは個人の記録を開かず、害を事象として記録し根本原因を分析する。機関やシステムの条件が誤りを生じやすくした場合、その機関やシステムに記録を開く（[§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)）。指定された権限者が[10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary)と[§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)に従い違反記録を開くか更新する。
+- 質問2では[10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)が違反軸で認定を測り、検証済み影響に基づきスロットを割り当てる。
+- 質問3では[10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)が測定済み認定を統合し、救済、是正、ロックは[第12章](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)に従う。
+
+違反記録を誰が負い、開き、保管するかは、評価対象、認証済みかどうか、適用されるシステムまたは機関憲章による。§§5.1～5.3は各事例、§5.4は共同実装コーパスの運用規則、§5.5は認定プロファイル、§5.6は反憲法的非行の審査を扱う。
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 認証済みシステムへのステンディング上の影響
@@ -259,6 +330,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 違反認定は10-Dで測定し、その統合と効果は10-Fで適用する。
 - 再開、撤回などの認証上の結果は8-Dに従い、システムのステンディング記録に代わらない。
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 初回認証時の影響
@@ -269,6 +343,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 結果はステンディング入力を止めない。システム認証記録が検証済み違反認定を示す場合、8-F §6.2により、§5.1と同じ条件で検証済み入力ゲートのみを通じて供給する。
 - まだ整合していないという認証上の認定だけでは違反ではない。
 - 運用者などへの違反記録には10-B §6.3の検証済み帰責性も必要であり、誠実な誤りでは運用者の違反記録を開かない。
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -292,6 +369,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - どの憲章も記録に及ばない場合、サブコア10-B §7.8。
 
 これらの場合はサブコア10-Bと10-Fに従って適用する。認定プロファイルは経路指定と監査を助ける。それ自体はステンディングの結果、スロット、ロック、ゲート、救済を決めない。
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

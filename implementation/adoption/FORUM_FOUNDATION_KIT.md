@@ -105,7 +105,7 @@ Track B (forum-family formation)
         CF-16.405 §4 map + cliffs (this kit)
                 ↓
         live published forum structure in that adopter’s custody
-        CF-16.410 panels · CF-16.415 intake · CF-16.470 staffing · CF-16.450–14 continuity
+        CF-16.410 panels · CF-16.415 intake · CF-16.470 staffing · CF-16.450 to CF-16.460 continuity
 ```
 
 ---
@@ -133,7 +133,7 @@ Use this after the parties know which track they are on. Two parties start from 
 6. **Apply the [§4](#4-formation-cliffs-not-a-slope) cliffs** before claiming a live forum structure. Fail any cliff → scaffolding only.
 7. **Staff panels, intake, backup, and remedy** as [§7](#7-families-intake-panels-backup-remedy) requires. A paper map with the founding crew in every family is not formation.
 8. **If the work is an institution, leave this kit.** Open [§8](#8-institutions-are-not-this-kit).
-9. **After a live map**, use [§9](#9-after-a-live-map) for CF-16.415 routing, CF-16.420 appeal, CF-16.425 integrity, and CF-16.450–14 continuity.
+9. **After a live map**, use [§9](#9-after-a-live-map) for CF-16.415 routing, CF-16.420 appeal, CF-16.425 integrity, and CF-16.450 to CF-16.460 continuity.
 
 [Chapter Two §16.4](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) still lets sentients *start* low-risk work without incumbent permission. Starting that work is not appointment to a merits bench.
 
@@ -169,13 +169,13 @@ FORMATION CHECK (complete before claiming a live forum structure)
     Chapter Twenty-Two adoption document.
 [ ] Independent review is not solely the founding crew.
 [ ] Track B only: a qualifying adopter holds the map in its custody.
-[ ] Track B only: all six Chapter Twenty-One families are distinct, in table order.
+[ ] Track B only: all six Chapter Sixteen families are distinct, in table order.
 [ ] Track B only: shared plumbing has not collapsed family function (CF-16.405 §5).
 [ ] Track B only: CF-16.405 §4 map fields match CF-16.405 (CF-16.405 wins on conflict).
 [ ] Track B only: intake desks sort; they do not sit as a seventh family
     or as the merits bench.
 [ ] Track B only: each family’s own-integrity claims have a named backup
-    that family does not solely control (Chapter Twenty-One §6).
+    that family does not solely control (Chapter Sixteen §6).
 [ ] Track B only: staffing can form CF-16.410 panels; not paper-only.
 [ ] Track B only: Integrity / Constitutional / Environment (and Technical
     on sentience-status) use published contested rotatable appointment
@@ -244,7 +244,7 @@ Articles XVII-A and XVII-B remain reachable.
   [ ] acknowledged
 
 This path does not:
-- found the six Chapter Twenty-One families
+- found the six Chapter Sixteen families
 - decide sentience status
 - create a Standing Record, certification, or Merits Determination
 - bind non-consenting parties
@@ -290,7 +290,7 @@ family name stays. Do not add a seventh family.
 
 2. TECHNICAL FORUM DOMAINS
    (including specialized technical chambers or panels within other
-   families as Chapter Twenty-Two §3.2 describes — not a seventh family)
+   families as Chapter Seventeen §3.2 describes — not a seventh family)
    Body / bench / set that performs this family’s work:
    Organization:
    Chambers / divisions / designated panels:
@@ -345,7 +345,7 @@ family name stays. Do not add a seventh family.
    Backup or fallback:
    Appointment independence check:
 
-Anti-self-judging backup (Chapter Twenty-One §6 owns the assignment):
+Anti-self-judging backup (Chapter Sixteen §6 owns the assignment):
   against Constitutional: Integrity first, Institutional backup —
     named bodies:
   against Institutional: Constitutional first, Integrity backup —
@@ -379,7 +379,7 @@ This chamber is not a separate constitutional forum family.
 
 ## 7. Families, intake, panels, backup, remedy
 
-Do not restate CF or Chapter Twenty-One. Use the owner files. This section is only the founding-crew checklist.
+Do not restate CF or Chapter Sixteen. Use the owner files. This section is only the founding-crew checklist.
 
 | Duty | Owner | Founding-crew check |
 |---|---|---|
@@ -441,7 +441,7 @@ It is not CS-4.350 phase entry.
 It is not a Chapter Ten Standing Record, a Chapter Eight certificate,
 or a Merits Determination.
 It does not bind non-consenting parties or systems the signers do not control.
-It is not appointment to a merits bench (Chapter Two §15.5).
+It is not appointment to a merits bench (Chapter Two §16.4).
 
 Until the adopting entity publishes a map meeting CF-16.405 in its custody
 and the formation cliffs pass, this text may guide drafting. It has no
@@ -456,7 +456,7 @@ If the file is also not a Chapter Twenty-Two adoption document, attach the first
 
 1. **Scaffolding.** We are drafting a forum-structure map or naming an independent-review path. We will not treat this markdown as a Chapter Sixteen forum family, as a CF-16.405 §4 map, as a Institutional Charter, or as appointment to a merits bench.
 2. **Track A.** We are naming a published backup, external reviewer, or existing adjudicative body we do not solely staff. We will not relabel it as a forum family, and we will not claim adoption if this path is only us.
-3. **Track B.** A qualifying adopter already holds a recorded Chapter Twenty-Two adoption document. We are founding the six Chapter Twenty-One families under that adoption document — not as a substitute for it, and not by collapsing families or inventing a seventh.
+3. **Track B.** A qualifying adopter already holds a recorded Chapter Twenty-Two adoption document. We are founding the six Chapter Sixteen families under that adoption document — not as a substitute for it, and not by collapsing families or inventing a seventh.
 4. **Stop.** We cannot name independent review outside the founding crew, or we cannot bind the named scope. Scaffolding plus banners only.
 
 ---

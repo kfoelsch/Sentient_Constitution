@@ -8,6 +8,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <a id="subcore-3-b-definition-integrity-evasion-and-non-compliance"></a>
 # 하위헌법 3-B: 정의 무결성, 회피 및 미준수
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">코퍼스 배치 안내(비규범)</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">독자 안내(비규범)</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -17,12 +40,12 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *쉽게 말해, 이 장은 말장난을 막는다. 시스템의 행위나 결과가 적용되는 정의를 위반하거나 적용 시 정의가 약화되면 서류가 멀쩡해 보여도 비준수다. 이 장은 무엇이 실패인지 정하지만 누가 입증할지는 정하지 않는다.*
 
-**목적:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 정의의 구성 방식을 정한다. Subcore 3-B는 명칭이나 문서가 아닌 시스템의 실제 행위를 살펴 정의 회피를 막는다.
+**목적:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)는 정의의 구성 방식을 정한다. Subcore 3-B는 정의를 회피할 수 없게 한다. 명칭이나 문서가 아니라 시스템이 실제로 하는 일을 살펴 정의를 실제로 위반했는지 판단한다. 정의를 충족하는 대신 왜곡하여 통과하는 일을 막는다.
 
 **역할:** Subcore 3-B는 정의를 구성하는 방법과 준수를 입증하는 방법 사이에 위치한다.
 
 - Subcore 3-A는 모든 정의의 구성 방법을 정한다. 이 Subcore는 이를 전제로 하며 변경하지 않는다.
-- 검증 대상 정의는 다음에 요약되어 있고 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore 3-D부터 3-O에 전문이 있다. 각 목적과 다리마다 하나의 apex 파일, 각 밴드마다 하나의 band 파일이 있으며 다음에 열거되어 있다. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- 검증 대상 정의는 다음에 요약되어 있고 [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)부터 3-O에 전문이 있다. 각 목적과 다리마다 하나의 apex 파일, 각 밴드마다 하나의 band 파일이 있으며 다음에 열거되어 있다. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)는 누가 어떻게 준수를 입증해야 하는지 정한다.
 - 검증된 비준수 판정 일부는 당사자의 검증된 도움과 피해를 기록하는 standing에도 반영된다. 이는 다음에 따라 관리된다. [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). 검증 입력 관문을 통과한 사실만 들어간다. 5.1절부터 5.3절은 이미 인증된 시스템, 최초 인증 시의 시스템, 감각 주체와 기관에 대해 설명한다.
 
@@ -40,8 +63,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- 전문:
+  - [헌법의 네 기둥](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [책임성](../../../../subcore_03.040_apex_accountability_leg.md#accountability): 시스템은 약화된 판본이 아니라 정의의 전체 의미에 책임을 진다;
+    - [감독](../../../../subcore_03.055_apex_oversight_leg.md#oversight): 검토자는 셀 수 없을 만큼 작게 분할된 피해를 볼 수 있다;
+  - [두 헌법 목적](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [번영](../../../../core_00.000_preamble.md#flourishing): 정의는 문서상뿐 아니라 실제로 감각 주체를 보호한다;
+    - [연속성](../../../../core_00.000_preamble.md#continuity): 막은 허점이 시간에 걸쳐 계속 막혀 있게 한다;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 분할 회피 방지 원칙](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -54,7 +83,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - 상류: 원칙: [Subcore 3-A, §3 — 정의 구성요소와 공동 충족](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - 하류:
-  - [Subcore 3-B, section 4 — 관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior);
+  - [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, section 4 — 정의 추적성 요건](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, section 7 — 준수 증거 표준](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -89,6 +118,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 [불확실성 무결성 및 비착취 제약](#45-uncertainty-integrity-and-non-exploitation-constraint)
 
+[판정 프로필](#55-finding-profiles)
+
+[반헌법적 비행 검토](#56-review-for-anti-constitutional-misconduct)
+
 </details>
 
 <br>
@@ -96,7 +129,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 이 절은 정의를 실제로 해석하고 적용하는 방식을 규율한다.
 
 - 정의는 완전한 기능 상태의 시스템 조건 아래에서 관찰 가능한 시스템 행위와 결과를 토대로 해석하고 적용해야 한다.
-- 정의의 의미·측정·평가·준수 범위를 약화하는 해석, 구성 및 시스템 행위는 금지된다. 이는 존재론적(O), 측정(M), 평가(A), 준수(C) 구성요소에 해당한다. 이 장의 [**section 4**](#4-non-compliance-from-observable-system-behavior)는 관찰 가능한 행위와 회피에서 비롯되는 비준수를 구체화한다.
+- 정의의 의미·측정·평가·준수 범위를 약화하는 해석, 구성 및 시스템 행위는 금지된다. 이는 존재론적(O), 측정(M), 평가(A), 준수(C) 구성요소에 해당한다. 이 장의 [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior)는 관찰 가능한 행위와 회피에서 비롯되는 비준수를 구체화한다.
 - 명칭, 구조, 분해, 표현 또는 선언된 의도보다 기능적 동등성이 우선한다. 시스템이 산출하는 결과가 분류와 평가를 좌우한다.
 
 이 절은 평가 기준, 증거의 충분성 또는 입증책임을 정하지 않는다. 이는 오직 **Subcore 3-A, section 3**과 **Subcore 3-C, sections 3 and 7**이 정한다.
@@ -107,7 +140,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: 원칙: [Subcore 3-B, section 3 — 정의 무결성 및 회피 방지 제약](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 구조적 또는 적용상 약화에 의한 비준수](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- 상류: 원칙: [정의 무결성 및 회피 방지 제약](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 정의 무결성 요건](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 구조적 또는 적용상 약화에 의한 비준수](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - 하류: 다음 절의 유형 목록:
   - [4.1](#41-common-evasion-patterns)부터
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint)까지;
@@ -158,11 +191,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 축소의 각 유형을 포함한 다음 회피 행위는 금지된다.
 
 - **가짜 측정과 서류** — 정의가 요구하는 결과가 아니라 측정·보고·기록한 내용으로 준수를 주장하는 행위:
-  - 정의의 대상과 다른 측정치, 지표 또는 설명으로 바꾸면서도 통과 결과를 주장하는 행위;
-  - 필수적인 실제 결과 대신 대리·부분·중간 결과를 사용하는 행위 (*결과 축소*);
-  - 정의가 요구하는 실제 결과를 악화시키는 방식으로 점수나 측정치에 최적화하는 행위;
-  - 시스템의 실제 행위나 준수 여부를 실질적으로 왜곡하는 기록, 산출물 또는 증거를 제시하는 행위;
-  - 실제 효과를 내지 않고 명칭·구조·절차상으로만 요건을 충족하는 행위. 여기에는 실제 결과와 관계없이 절차를 실행한 것으로 충분하다고 보는 행위(*절차 축소*)와 기능적 효과 없이 문서·구조·표현만으로 충분하다고 보는 행위(*형식 축소*)가 포함된다 ([§4.1.1 형식적 명칭 및 표현 조작](#411-formal-label-and-representation-gaming)도 참조).
+  - 결과를 대신하는 측정 :
+    - 정의의 대상과 다른 측정치, 지표 또는 설명으로 바꾸면서도 통과 결과를 주장하는 행위;
+    - 필수적인 실제 결과 대신 대리·부분·중간 결과를 사용하는 행위 (*결과 축소*);
+    - 정의가 요구하는 실제 결과를 악화시키는 방식으로 점수나 측정치에 최적화하는 행위;
+  - 효과 없는 기록과 형식 :
+    - 시스템의 실제 행위나 준수 여부를 실질적으로 왜곡하는 기록, 산출물 또는 증거를 제시하는 행위;
+    - 실제 효과를 내지 않고 명칭·구조·절차상으로만 요건을 충족하는 행위. 여기에는 실제 결과와 관계없이 절차를 실행한 것으로 충분하다고 보는 행위(*절차 축소*)와 기능적 효과 없이 문서·구조·표현만으로 충분하다고 보는 행위(*형식 축소*)가 포함된다 ([§4.1.1 형식적 명칭 및 표현 조작](#411-formal-label-and-representation-gaming)도 참조).
 - **범위와 경계 조작** — 어려운 부분을 검사하지 않도록 무엇을 언제 셀지 조정하는 행위:
   - 중요한 시스템 요소·효과·조건을 제외하도록 평가나 적용을 좁히는 행위 (*범위 축소*);
   - 선택적으로 적용하여 실제 필수 평가 조건을 약화하는 행위 (*평가 축소*);
@@ -188,6 +223,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 구성요소 간 범위 무결성 제약
+
+*정의의 네 부분은 같은 시스템에서 같은 조건 아래 같은 시점에 충족해야 한다. 각 부분을 서로 다른 범위에서 통과하는 것으로는 충분하지 않다.*
+
+[§14.1.1 분할 회피 방지 원칙](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) 이 제약은 이 원칙을 정의의 각 부분에 적용한다.
 
 [Subcore 3-A §4.1 핵심 무결성 조건](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions)은 모든 정의 구성요소(존재론적(O), 측정(M), 평가(A), 준수(C))가 동일한 시스템과 동일한 조건에서 함께 충족되어야 한다고 정한다. 또한 이들은 동일한 시간 틀 안에서 충족되어야 한다.
 
@@ -250,6 +289,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. 미준수 판정, 위반 판정 및 지위
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
+
+- Upstream: [관찰 가능한 시스템 행위에서 비롯되는 비준수](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*비준수 판정은 시스템이 정의를 충족하지 못함을 뜻한다. 사실이 검증되고 손실, 위험 또는 의무 불이행을 보이며 검증 입력 관문을 통과한 경우에만 검증된 위반 판정으로 지위에 들어간다. 특정 행위자에 대한 판정에는 귀책의 검증도 필요하다. 정직한 오류는 사건으로 기록해 근본 원인을 분석한다. 위반 기록, 위반 축, 통합은 각각 사건, 심각도, 후속 조치를 다룬다. 판정 프로필은 경로 지정과 감사를 위한 선택적 표지다.*
+
+이 Subcore 또는 적용된 제3장 정의에 따른 비준수 판정은 시스템이나 적용된 정의가 실패함을 뜻한다. 그 자체로 위반 판정이 아니며 지위에 들어가지 않는다.
+
+**From non-compliance to a violation finding**
+
+- 질문 1에서 3-A~3-C에 따라 사실을 검증하고 [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types)의 유형에 해당하는 손실, 위험 또는 의무 불이행을 확인한다. [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) 관문을 통과하면 검증된 위반 판정이다. 특정 행위자는 [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)에 따른 검증된 연계와 귀책인 지식, 의도, 무모함 또는 과실이 필요하다. 정직한 오류는 개인 기록을 열지 않으며 피해를 사건으로 기록해 근본 원인을 분석한다. 기관이나 시스템이 설정한 조건 때문에 오류가 일어나기 쉬웠다면 그 기관이나 시스템에 기록을 연다([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). 지정된 개설 권한자가 [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary)과 [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)에 따라 위반 기록을 열거나 갱신한다.
+- 질문 2에서 [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)는 위반 축으로 판정을 측정하고 검증된 영향에 따라 슬롯을 배정한다.
+- 질문 3에서 [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)는 측정된 판정을 통합하며 구제, 시정, 잠금은 [제12장](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)에 따른다.
+
+위반 기록을 누가 부담하고 열며 보관하는지는 평가 대상, 시스템의 인증 여부, 적용되는 시스템 또는 기관 헌장에 달려 있다. §§5.1~5.3은 해당 사례, §5.4는 공동 구현 코퍼스의 운영 규칙, §5.5는 판정 프로필, §5.6은 반헌법적 위법행위 심사를 다룬다.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 이미 인증된 시스템의 지위 영향
@@ -261,6 +332,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 위반 판정은 10-D에 따라 측정하고 통합과 효과는 10-F에 따라 적용한다.
 - 재개, 철회 등 인증 결과는 8-D에 따르며 시스템의 지위 기록을 대체하지 않는다.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 최초 인증 시 지위 영향
@@ -271,6 +345,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 결과는 지위 입력을 막지 않는다. 시스템 인증 기록에 검증된 위반 판정이 있으면 8-F §6.2에 따라 §5.1과 같은 조건으로 검증 입력 관문을 통해서만 제공한다.
 - 아직 정합하지 않다는 인증 판정만으로는 위반이 아니다.
 - 운영자 등 행위자에 대한 위반 기록에는 10-B §6.3의 검증된 귀책도 필요하다. 정직한 오류로 운영자 위반 기록을 열지 않는다.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -294,6 +371,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - 어떤 헌장도 지위 기록에 미치지 않으면 하위헌법 10-B §7.8.
 
 이 경우는 하위헌법 10-B와 10-F에 따라 적용한다. 판정 프로필은 경로 지정과 감사를 돕는다. 그 자체로 지위 결과, 슬롯, 잠금, 관문 또는 구제를 정하지 않는다.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

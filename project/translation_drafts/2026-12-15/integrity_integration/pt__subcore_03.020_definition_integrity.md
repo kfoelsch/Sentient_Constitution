@@ -9,6 +9,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 # Subcore 3-B: Integridade das Definições, Evasão e Desconformidade
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Localização no corpus (não operativo)</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Orientação ao leitor (não operativa)</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -18,12 +41,12 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *Em termos simples, este capítulo impede jogos de palavras. Se a conduta ou o resultado de um sistema violaria uma definição aplicável, ou se ela é enfraquecida ao ser aplicada, há não conformidade mesmo que os documentos pareçam corretos. O capítulo define a falha, não quem deve prová-la.*
 
-**Propósito:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) estabelece como cada definição é construída. O Subcore 3-B impede evasões ao avaliar o que o sistema realmente faz, e não seu rótulo ou documentação.
+**Propósito:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)estabelece como cada definição é construída. O Subcore 3-B impede que uma definição seja burlada. Determina se um sistema realmente deixou de cumprir uma definição observando o que ele faz, em vez de como é rotulado ou documentado, para que ninguém possa passar distorcendo a definição em vez de cumpri-la.
 
 **Papel:** O Subcore 3-B situa-se entre a construção das definições e a demonstração da conformidade.
 
 - O Subcore 3-A estabelece como cada definição é construída. Este Subcore parte dessa estrutura sem alterá-la.
-- As definições usadas no teste são resumidas em [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) e apresentadas integralmente nos Subcores 3-D a 3-O, com um arquivo apex por finalidade e perna e um arquivo band por faixa, listados em [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- As definições usadas no teste são resumidas em [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) e apresentadas integralmente nos Subcores [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) a 3-O, com um arquivo apex por finalidade e perna e um arquivo band por faixa, listados em [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) estabelece quem deve provar a conformidade e como.
 - Algumas constatações verificadas de não conformidade também alimentam o standing, registro da ajuda e do dano verificados de uma parte, mantido em [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Somente fatos aprovados na verificação de entrada são incluídos. As seções 5.1 a 5.3 explicam a aplicação a sistemas já certificados, sistemas na primeira certificação, sentientes e instituições.
 
@@ -41,8 +64,14 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- Preâmbulo:
+  - [Tétrade Constitucional](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [Responsabilização](../../../../subcore_03.040_apex_accountability_leg.md#accountability): o sistema responde pelo significado integral da definição, não por uma versão enfraquecida;
+    - [Supervisão](../../../../subcore_03.055_apex_oversight_leg.md#oversight): os revisores podem ver danos divididos em partes pequenas demais para contar;
+  - [Dois Objetivos Constitucionais](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [Florescimento](../../../../core_00.000_preamble.md#flourishing): as definições protegem seres sencientes na prática, além do papel;
+    - [Continuidade](../../../../core_00.000_preamble.md#continuity): as brechas fechadas permanecem fechadas ao longo do tempo;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 Princípio Antissegmentação](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 ---
@@ -54,7 +83,7 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 - Origem: Princípios: [Subcore 3-A, §3 — Componentes da definição e satisfação conjunta](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Destino:
-  - [Subcore 3-B, seção 4 — Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior);
+  - [Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, seção 4 — Exigência de rastreabilidade da definição](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, seção 7 — Padrão de evidência de conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Registros de standing](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -71,7 +100,7 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 
 [Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints)
 
-[Perfis de achado de não conformidade](#5-non-compliance-findings-violation-findings-and-standing)
+[Constatações de desconformidade, de violação e posição](#5-non-compliance-findings-violation-findings-and-standing)
 
 [Restrições operacionais](#54-operational-constraints)
 
@@ -88,6 +117,10 @@ Os sistemas raramente dizem que ignoram uma regra. Mais frequentemente, mantêm 
 [Restrição de integridade temporal e continuidade](#44-temporal-integrity-and-continuity-constraint)
 
 [Restrição de integridade da incerteza e não exploração](#45-uncertainty-integrity-and-non-exploitation-constraint)
+
+[Perfis de Constatações](#55-finding-profiles)
+
+[Revisão de Má Conduta Anticonstitucional](#56-review-for-anti-constitutional-misconduct)
 
 </details>
 
@@ -106,11 +139,11 @@ Esta seção não define padrões de avaliação, suficiência de evidências ou
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Origem: Princípios: [Subcore 3-B, seção 3 — Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Não conformidade por enfraquecimento estrutural ou aplicado](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Origem: Princípios: [Integridade das definições e restrições antievasão](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Exigência de integridade da definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Não conformidade por enfraquecimento estrutural ou aplicado](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Destino: catálogos de tipos nas seções
   - [4.1](#41-common-evasion-patterns) até
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
-  - [5. Perfis de achado de não conformidade](#5-non-compliance-findings-violation-findings-and-standing);
+  - [Constatações de desconformidade, de violação e posição](#5-non-compliance-findings-violation-findings-and-standing);
   - [Subcore 3-C, seção 7 — Padrão de evidência de conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 3-C, seção 5 — Observabilidade da exigência de rastreabilidade](../../../../subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement) (S3-C);
   - [Subcore 8-D §4](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*ponteiro para reabertura da certificação de alinhamento do sistema e antievasão*);
@@ -160,11 +193,13 @@ Há redução quando a aplicação de uma definição produz resultados que não
 São proibidas as seguintes formas de evasão, inclusive cada forma de redução:
 
 - **Medidas e documentação falsas** — alegar conformidade pelo que é medido, informado ou registrado, em vez do resultado exigido pela definição:
-  - substituir medidas, indicadores ou descrições que divergem do objeto da definição e ainda alegar aprovação;
-  - substituir resultados reais exigidos por resultados substitutos, parciais ou intermediários (*redução de resultado*);
-  - otimizar uma pontuação ou medida de modo que o resultado real exigido pela definição piore;
-  - apresentar registros, artefatos ou evidências que representem materialmente de forma incorreta o que o sistema faz ou se está conforme;
-  - satisfazer requisitos apenas no nome, na estrutura ou no processo, sem produzir o efeito real exigido pela definição, inclusive tratar a execução de um processo como suficiente independentemente dos resultados reais (*redução procedimental*) ou tratar documentação, estrutura ou representação como suficiente sem efeito funcional (*redução formal*) (ver também [§4.1.1 Manipulação de rótulos formais e representação](#411-formal-label-and-representation-gaming));
+  - Medidas que substituem o resultado :
+    - substituir medidas, indicadores ou descrições que divergem do objeto da definição e ainda alegar aprovação;
+    - substituir resultados reais exigidos por resultados substitutos, parciais ou intermediários (*redução de resultado*);
+    - otimizar uma pontuação ou medida de modo que o resultado real exigido pela definição piore;
+  - Registros e forma sem efeito :
+    - apresentar registros, artefatos ou evidências que representem materialmente de forma incorreta o que o sistema faz ou se está conforme;
+    - satisfazer requisitos apenas no nome, na estrutura ou no processo, sem produzir o efeito real exigido pela definição, inclusive tratar a execução de um processo como suficiente independentemente dos resultados reais (*redução procedimental*) ou tratar documentação, estrutura ou representação como suficiente sem efeito funcional (*redução formal*) (ver também [§4.1.1 Manipulação de rótulos formais e representação](#411-formal-label-and-representation-gaming));
 - **Artifícios de escopo e fronteira** — organizar o que será contado, e quando, para que as partes difíceis nunca sejam testadas:
   - restringir avaliação ou aplicação para excluir elementos, efeitos ou condições do sistema que importam (*redução de escopo*);
   - enfraquecer na prática as condições de avaliação exigidas por aplicação seletiva (*redução de avaliação*);
@@ -190,6 +225,10 @@ Quando a mudança de estrutura formal for material, aplique [Capítulo Dois §19
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 Restrição de integridade de escopo entre componentes
+
+*As quatro partes da definição devem ser satisfeitas no mesmo sistema, nas mesmas condições e ao mesmo tempo. Passar em cada parte em recortes diferentes não basta.*
+
+[§14.1.1 Princípio Antissegmentação](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) Esta restrição aplica esse princípio às partes da definição.
 
 [Subcore 3-A §4.1 Condições centrais de integridade](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) exige que todos os componentes da definição (Ontológico (O), de Medição (M), de Avaliação (A) e de Conformidade (C)) sejam satisfeitos em conjunto no mesmo sistema e sob as mesmas condições. Também devem ser satisfeitos dentro do mesmo período temporal.
 
@@ -252,6 +291,38 @@ Quando a incerteza impede a demonstração definitiva de conformidade de compone
 
 ### 5. Constatações de desconformidade, de violação e posição
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+
+- Upstream: [Não conformidade a partir do comportamento observável do sistema](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*Um achado de não conformidade diz que o sistema não satisfaz uma definição. Só chega ao registro de posição como achado de violação verificado quando os fatos mostram perda, perigo ou falha de dever e passam pelo controle de entradas verificadas. Um achado contra agente específico também exige culpa verificada. O erro honesto é registrado como evento e encaminhado à análise de causa raiz. Registro de violação, Eixo de Violação e integração respondem ao ocorrido, à gravidade e ao que se segue. O perfil é opcional para encaminhamento e auditoria.*
+
+Um achado de não conformidade sob este Subcore ou uma definição invocada do Capítulo Três diz que o sistema ou a definição aplicada falha. Por si só não é um achado de violação nem entra no registro de posição.
+
+**From non-compliance to a violation finding**
+
+- Na Pergunta 1 os fatos são verificados sob 3-A a 3-C e mostram perda, perigo ou falha de dever de tipo indicado em [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). Após o controle de [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate), constituem achado de violação verificado. Um agente específico exige vínculo e culpa verificados, por conhecimento, intenção, imprudência ou negligência, sob [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). Erro honesto não abre registro individual. O dano é registrado como evento e segue para análise de causa raiz. Se condições de uma instituição ou sistema tornaram o erro provável, o registro é aberto para essa instituição ou sistema ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). A autoridade designada abre ou atualiza o registro de violação segundo [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) e [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- A Pergunta 2 é medida por [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) no Eixo de Violação, que atribui o slot pelo impacto verificado.
+- Na Pergunta 3, [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integra o achado medido, e reparação, correção e bloqueios seguem o [Capítulo Doze](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+Quem suporta, abre e guarda o registro depende do sujeito avaliado, da certificação do sistema e da Carta do Sistema ou Institucional aplicável. §§5.1–5.3 tratam dos casos, §5.4 das regras operacionais do corpus conjunto, §5.5 dos perfis e §5.6 da revisão de má conduta anticonstitucional.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 Efeitos na posição de sistemas já certificados
@@ -263,6 +334,9 @@ Esta seção aplica-se ao sistema em operação sob certificação, certificaç�
 - O 10-D mede a constatação de violação e o 10-F aplica sua integração e seus efeitos.
 - Reabertura, retirada e outras consequências de certificação permanecem no 8-D e não substituem os registros de posição do sistema.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 Efeitos na posição na primeira certificação
@@ -273,6 +347,9 @@ Esta seção aplica-se à primeira certificação sob 8-B antes de o sistema ser
 - O resultado não interrompe a entrada de posição. Se os Registros de Certificação de Sistema mostram constatação de violação verificada, fornecem-na sob 8-F §6.2, nos mesmos termos de §5.1 e apenas pelo filtro de entradas verificadas.
 - Uma constatação de que o sistema ainda não está alinhado não é, por si só, violação.
 - Um registro contra o operador ou outro agente também exige culpa verificada sob 10-B §6.3. Um erro honesto do operador não abre registro de violação contra ele.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -296,6 +373,9 @@ Os Registros de Posição de Violação de uma instituição permanecem rastreá
 - se nenhuma Carta alcança o Registro de Posição, o Subcore 10-B §7.8.
 
 Apliquem-se esses casos segundo os Subcores 10-B e 10-F. O perfil do achado auxilia o encaminhamento e a auditoria. Ele próprio não determina resultados de posição, slots, bloqueios, portas ou remédios.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

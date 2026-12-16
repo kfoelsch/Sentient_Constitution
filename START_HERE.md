@@ -18,7 +18,7 @@ Four duties (**participation**, **oversight**, **accountability**, and **timelin
 
 Edition, status, and license are kept in one place: the [release details](README.md#edition) at the top of the README; what pre-release means is under [*Is this in effect?*](README.md#is-this-in-effect). Two points matter most for anyone planning to use the text:
 
-- The core (the Preamble and Chapters One–Thirty-One), with the subcore attached to it, is the binding constitutional source and are in **much better shape** than anything else.
+- The core (the Preamble and Chapters One–Twenty-Four), with the subcore attached to it, is the binding constitutional source and are in **much better shape** than anything else.
 - The implementation files (`corpus_systems`, `corpus_institutions`, `corpus_forum`, `corpus_joint_structure`) and the process-support pages (steward doors, adoption kits) are **not yet mature**. They spell out *how* to carry out what the core already requires; they may not change what its terms mean, shrink its duties, or add a second set of rights. If one of them disagrees with the core, the core wins: the order for resolving conflicting texts is in [Chapter Two §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution), and adopted implementation text applies only after the constitutional reading ([§14.4.3](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)). Do not treat them as a finished operator manual.
 - The shared standard for human and AI stewards has so far been tested only on AI models. No human operator has yet sat the same costly scenarios, so treat that claim as designed, not demonstrated. See [Horizon two in the Vision](project/VISION.md#42-horizon-two--handoff-and-human-symmetry).
 
@@ -99,7 +99,7 @@ If any "cannot bind" row in the first-adopter kit's [scope honesty](implementati
 <a id="reading-paths"></a>
 ### Reading Paths
 
-The timed reading paths (15 minutes, 45 minutes, 2 hours) are in the [README](README.md#reading-paths). For adopters, add this page and [FIT_SITUATIONS.md](implementation/adoption/FIT_SITUATIONS.md) to whichever path you choose.
+The timed reading paths (5 minutes, 15 minutes, 45 minutes, 2 hours) are in the [README](README.md#reading-paths). For adopters, add this page and [FIT_SITUATIONS.md](implementation/adoption/FIT_SITUATIONS.md) to whichever path you choose.
 
 <a id="adopter-resources"></a>
 ## 7. Adopter Resources

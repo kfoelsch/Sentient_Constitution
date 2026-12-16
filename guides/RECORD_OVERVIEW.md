@@ -86,7 +86,7 @@ They are not combined into a reputation score, dignity rank, permanent status, g
 
 ### 5. Integration Records and Gated-Pathway-Specific Effects
 
-When an applicable Chapter Fourteen record is opened, updated, corrected, or superseded, Chapter Sixteen requires a distinct [integration record](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity). It cross-references current source records, measurements, applicable correction/remedy/safeguard information, gated pathways, review routes, and reassessment triggers.
+When an applicable verified Standing Record is opened, updated, corrected, or superseded, Subcore 10-F requires a distinct [integration record](../subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity). It cross-references current source records, measurements, applicable correction/remedy/safeguard information, gated pathways, review routes, and reassessment triggers.
 
 Its two central limits keep the architecture intelligible:
 

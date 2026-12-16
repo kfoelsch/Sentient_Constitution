@@ -1,0 +1,5 @@
+<!-- Partial unreviewed §4.2.2 continuation. Source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. -->
+
+| Erro honesto sem conhecimento, intenção, imprudência ou negligência | Não abre registro de violação do agente. O dano é registrado e a reparação continua devida. A causa raiz é analisada pelo Artigo XXI. Se condições institucionais ou sistêmicas tornaram o erro provável, abre-se registro da instituição ou sistema como habilitação estrutural. [§4.4.1](../../../../core_12.000_violation_consequences.md#441-negligence-and-neglect) |
+
+| Aceitar ou manter conscientemente recompensa significativa contrária à Constituição sem relato protegido tempestivo | Registrado pelo Capítulo Doze §4.4.2, sujeito ao Artigo XXXIII-A. Somente a perda constitucional verificada afeta a posição. [§4.4.2](../../../../core_12.000_violation_consequences.md#442-misaligned-rewards) · [XXXIII-A](../../../../core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) |

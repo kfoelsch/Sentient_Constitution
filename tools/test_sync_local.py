@@ -304,5 +304,72 @@ class SyncTests(unittest.TestCase):
             self.assertEqual(run(r.local, "rev-parse", "work"), run(r.other, "rev-parse", "origin/main"), lines)
 
 
+    # --- stale git lock files (a session shell on the computer cannot delete them) ---
+
+    @staticmethod
+    def _age(path: Path, minutes: float) -> None:
+        import os, time
+        t = time.time() - minutes * 60
+        os.utime(path, (t, t))
+
+    def test_stale_lock_is_cleared_and_work_fast_forwards(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            self._push_work(r, "m1.txt")
+            sl.sync(r.local)
+            self._push_work(r, "m2.txt")
+            lock = r.local / ".git" / "ORIG_HEAD.lock"
+            lock.write_text("", encoding="utf-8")
+            self._age(lock, 60)
+            lines = sl.sync(r.local)
+            self.assertFalse(lock.exists())
+            self.assertTrue(any("deleted stale lock .git/ORIG_HEAD.lock" in line for line in lines), lines)
+            self.assertEqual(run(r.local, "rev-parse", "HEAD"), run(r.local, "rev-parse", "origin/work"))
+
+    def test_young_lock_stops_the_sync_and_is_left_alone(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            self._push_work(r, "m1.txt")
+            sl.sync(r.local)
+            before = run(r.local, "rev-parse", "HEAD")
+            self._push_work(r, "m2.txt")
+            lock = r.local / ".git" / "index.lock"
+            lock.write_text("", encoding="utf-8")
+            lines = sl.sync(r.local)
+            self.assertTrue(lock.exists())
+            self.assertIn("may still be running", lines[-1])
+            self.assertEqual(run(r.local, "rev-parse", "HEAD"), before)
+            lines = sl.sync(r.local, lock_age_minutes=0)
+            self.assertFalse(lock.exists())
+            self.assertEqual(run(r.local, "rev-parse", "HEAD"), run(r.local, "rev-parse", "origin/work"))
+
+    def test_stale_lock_is_moved_aside_when_deleting_is_not_allowed(self) -> None:
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            ref_dir = r.local / ".git" / "refs" / "heads"
+            lock = ref_dir / "main.lock"
+            lock.write_text("", encoding="utf-8")
+            self._age(lock, 30)
+            with mock.patch.object(Path, "unlink", side_effect=PermissionError("Operation not permitted")):
+                lines, blocking = sl.clear_stale_locks(r.local)
+            self.assertEqual(blocking, [])
+            self.assertFalse(lock.exists())
+            moved = list((r.local / ".git" / sl.STALE_LOCK_DIR).iterdir())
+            self.assertEqual(len(moved), 1)
+            self.assertTrue(moved[0].name.startswith("refs__heads__main.lock-"))
+            self.assertTrue(any("moved stale lock .git/refs/heads/main.lock" in line for line in lines), lines)
+
+    def test_dry_run_reports_a_stale_lock_without_touching_it(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            r = Repos(tmp)
+            lock = r.local / ".git" / "HEAD.lock"
+            lock.write_text("", encoding="utf-8")
+            self._age(lock, 60)
+            lines, _ = sl.clear_stale_locks(r.local, dry_run=True)
+            self.assertTrue(lock.exists())
+            self.assertTrue(any("would clear stale lock .git/HEAD.lock" in line for line in lines), lines)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -430,7 +430,7 @@ def main() -> int:
             return 1
         print(
             "PASS: CS-20.305 §10 inspectable-action log schema, fixtures, and "
-            "Chapter Fourteen §7 tier outer bounds."
+            "Chapter Seventeen §5 tier outer bounds."
         )
         return 0
     if args.log is None:

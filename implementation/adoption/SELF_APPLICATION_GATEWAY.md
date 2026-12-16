@@ -79,7 +79,7 @@ A Yes on the screen is not enforceability. A declaration does not certify the sy
 
 ---
 
-## 3. How this relates to Chapters Twenty-Two and Twenty-Three
+## 3. How this relates to Chapters Twenty-Two and Twenty-Four
 
 [Chapter Twenty-Four §5](../../core_24.000_incorporation.md#5-adoption-framing-and-scope-of-authority) states that this is a **model constitution**. It becomes **enforceable** for a particular adopter — a jurisdiction, federation, polity, organization, system, or other body — **only after valid adoption** under Chapter Twenty-Two and Chapter Twenty-Four. Until then it may guide, inform, or serve as a reference, but it has no independent power to enforce against non-adopters.
 

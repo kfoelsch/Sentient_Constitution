@@ -1,0 +1,7 @@
+<!-- Unreviewed fresh draft. Source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. English headings and link labels pending review. -->
+
+### 10. Measurement Illustrations
+
+예 8은 강변 협동 복원의 검증된 기여를 질문 1 사실에서 질문 2 산출까지 측정한다. 예 9는 시험 결과를 은폐한 유역 관리자의 과실에 따른 검증된 위반을 측정하며 관련 기여는 상쇄하지 않는다. CJS-14.105 예는 규칙을 더하지 않는다.
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)

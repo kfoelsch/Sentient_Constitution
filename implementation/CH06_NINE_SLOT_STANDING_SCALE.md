@@ -70,7 +70,7 @@ Chapter Fourteen may attach a corresponding anti-constitutional-misconduct desig
 
 ## 3. Contribution measurement and baseline requirements
 
-Let **`C_measure`** be the Subcore 10-D integrated verified contribution benefit in **LEQU**, without Chapter Sixteen recency or currentness adjustment. Let **`C\_unit` > 0** be a display scalar, with default **`C_unit = 1 LEQU`**. Existing fields or records named **`C*`** remain readable for interoperability, but if they contain recency weighting they are legacy analytics only and must not derive, raise, or lower a Subcore 10-D slot.
+Let **`C_measure`** be the Subcore 10-D integrated verified contribution benefit in **LEQU**, without Chapter Eleven §3.1 recency or currentness adjustment. Let **`C\_unit` > 0** be a display scalar, with default **`C_unit = 1 LEQU`**. Existing fields or records named **`C*`** remain readable for interoperability, but if they contain recency weighting they are legacy analytics only and must not derive, raise, or lower a Subcore 10-D slot.
 
 `C_measure` units must be calibrated to constitutional-outcome benefit under core **Subcore 10-D §§6 and 3.2**. **1 LEQU** means one substrate-agnostic full-life-equivalent constitutional benefit. An implementation may use a current ordinary human lifespan as a biological-human calibration example, but the operative benchmark is the substrate-agnostic **full-life-equivalent constitutional benefit** stated in the core. Claims based on efficiency, burden reduction, productive capacity, or innovation must be discounted or rejected when they depend on Rights-Floor narrowing, Safety or Truth degradation, discriminatory burden shifting, ecological depletion, opacity, capture, or loss of contestability.
 
@@ -98,7 +98,7 @@ This anchors **s = 7** at **1 LEQU** and applies a **5x** multiplier per slot on
 | 8 | 5 | 400 years |
 | 9 | 25 | 2,000 years |
 
-**Contribution requirements.** `C_measure` supplies the numeric candidate impact band, while contribution recognition also requires the applicable baseline-state, traceability, non-externalization, and constitutional-alignment findings in core **Subcore 10-D §8**. No numeric threshold turns constitutionally defeated output into contribution. Chapter Sixteen currentness affects only a named gate or readiness decision, and is not an input to violation consequences.
+**Contribution requirements.** `C_measure` supplies the numeric candidate impact band, while contribution recognition also requires the applicable baseline-state, traceability, non-externalization, and constitutional-alignment findings in core **Subcore 10-D §8**. No numeric threshold turns constitutionally defeated output into contribution. Chapter Eleven §3.1 currentness affects only a named gate or readiness decision, and is not an input to violation consequences.
 
 **Default nest** **of** **Subcore 10-D** **Contribution Axis** **primary** **bands** (four bands) **into** **slot** **ranges**:
 

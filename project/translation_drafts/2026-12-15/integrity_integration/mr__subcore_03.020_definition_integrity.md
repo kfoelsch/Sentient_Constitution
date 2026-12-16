@@ -8,6 +8,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <a id="subcore-3-b-definition-integrity-evasion-and-non-compliance"></a>
 # उपसंविधान 3-B: व्याख्येची अखंडता, टाळाटाळ आणि अननुपालन
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">संग्रहातील स्थान (अकार्यकारी)</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">वाचक मार्गदर्शन (अकार्यकारी)</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -17,12 +40,12 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *सोप्या भाषेत, हा अध्याय शब्दांचे खेळ रोखतो. प्रणालीचे वर्तन किंवा परिणाम लागू व्याख्येचे उल्लंघन करत असतील, किंवा लागू करताना व्याख्या कमकुवत होत असेल, तर कागदपत्रे योग्य दिसली तरी तो अनुपालनभंग आहे. काय अपयश ठरते हे अध्याय सांगतो; कोण सिद्ध करेल हे नाही.*
 
-**उद्देश:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) प्रत्येक व्याख्येची रचना ठरवते. Subcore 3-B लेबल किंवा दस्तऐवजाऐवजी प्रणालीच्या प्रत्यक्ष वर्तनावरून निर्णय घेऊन व्याख्या चुकवणे रोखते.
+**उद्देश:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)प्रत्येक व्याख्येची रचना ठरवते. Subcore 3-B व्याख्या चुकवता येऊ नयेत याची खात्री करते. प्रणाली काय म्हणते किंवा नोंदवते याऐवजी ती प्रत्यक्ष काय करते हे पाहून तिने व्याख्येचे खरोखर उल्लंघन केले का हे ठरवते. व्याख्या पूर्ण करण्याऐवजी तिचा अर्थ वाकवून उत्तीर्ण होण्यास ते प्रतिबंध करते.
 
 **भूमिका:** Subcore 3-B व्याख्या कशा बांधल्या जातात आणि अनुपालन कसे सिद्ध केले जाते यांच्या दरम्यान आहे.
 
 - Subcore 3-A प्रत्येक व्याख्येची रचना ठरवतो. हा Subcore ती गृहीत धरतो आणि बदलत नाही.
-- तपासल्या जाणाऱ्या व्याख्यांचा सारांश येथे आहे [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) आणि Subcore 3-D ते 3-O मध्ये त्या पूर्ण दिल्या आहेत. प्रत्येक ध्येय व अंगासाठी एक apex फाइल आणि प्रत्येक band साठी एक band फाइल असून त्यांची सूची येथे आहे. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- तपासल्या जाणाऱ्या व्याख्यांचा सारांश येथे आहे [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) आणि Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) ते 3-O मध्ये त्या पूर्ण दिल्या आहेत. प्रत्येक ध्येय व अंगासाठी एक apex फाइल आणि प्रत्येक band साठी एक band फाइल असून त्यांची सूची येथे आहे. [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) अनुपालन कोणी आणि कसे सिद्ध करावे हे ठरवतो.
 - काही पडताळलेले अनुपालनभंग निष्कर्ष पक्षाच्या पडताळलेल्या मदतीची व हानीची नोंद ठेवणाऱ्या standing मध्येही जातात. ती पुढील अंतर्गत ठेवली जाते. [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). केवळ पडताळलेल्या माहितीची अट पूर्ण करणारी तथ्येच नोंदवली जातात. कलम 5.1 ते 5.3 आधीच प्रमाणित प्रणाली, प्रथम प्रमाणनातील प्रणाली, संवेदनक्षम व्यक्ती आणि संस्थांसाठी हे स्पष्ट करतात.
 
@@ -40,8 +63,14 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- प्रस्तावना:
+  - [संवैधानिक चतुष्टय](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [उत्तरदायित्व](../../../../subcore_03.040_apex_accountability_leg.md#accountability): प्रणाली पूर्ण व्याख्येच्या अर्थासाठी जबाबदार असते, दुर्बल आवृत्तीसाठी नव्हे;
+    - [देखरेख](../../../../subcore_03.055_apex_oversight_leg.md#oversight): मोजता येऊ नये इतक्या लहान भागांत विभागलेली हानी परीक्षकांना दिसते;
+  - [दोन संवैधानिक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [समृद्धी](../../../../core_00.000_preamble.md#flourishing): व्याख्या कागदावरच नव्हे तर प्रत्यक्षात संवेदनाक्षम जीवांचे संरक्षण करतात;
+    - [सातत्य](../../../../core_00.000_preamble.md#continuity): बंद केलेल्या पळवाटा कालांतरानेही बंद राहतात;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 विभाजनविरोधी तत्त्व](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 
@@ -53,7 +82,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 - पूर्ववाहिनी: तत्त्वे: [Subcore 3-A, §3 — व्याख्येचे घटक आणि संयुक्त पूर्तता](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - पश्चवाहिनी:
-  - [Subcore 3-B, विभाग 4 — प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior);
+  - [प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, विभाग 4 — व्याख्या मागोवा-क्षमता अट](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, विभाग 7 — अनुपालन पुरावा मानक](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — प्रस्थिति अभिलेख](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -88,6 +117,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 [अनिश्चितता सचोटी आणि गैर-शोषणाची अट](#45-uncertainty-integrity-and-non-exploitation-constraint)
 
+[निष्कर्ष प्रोफाइल](#55-finding-profiles)
+
+[घटनाविरोधी गैरवर्तनाचे पुनरावलोकन](#56-review-for-anti-constitutional-misconduct)
+
 </details>
 
 <br>
@@ -106,7 +139,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्ववाहिनी: तत्त्वे: [Subcore 3-B, विभाग 3 — व्याख्या सचोटी आणि टाळाटाळ-निरोध बंधने](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 रचनात्मक किंवा अनुप्रयुक्त दुर्बलीकरणामुळे अनुपालनभंग](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- पूर्ववाहिनी: तत्त्वे: [व्याख्या सचोटी आणि टाळाटाळ-निरोध बंधने](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 व्याख्या सचोटीची अट](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 रचनात्मक किंवा अनुप्रयुक्त दुर्बलीकरणामुळे अनुपालनभंग](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - पश्चवाहिनी: प्रकारांची सूची विभागांमध्ये
   - [4.1](#41-common-evasion-patterns) ते
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
@@ -160,11 +193,13 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 प्रत्येक reduction प्रकारासह पुढील टाळाटाळीची रूपे निषिद्ध आहेत:
 
 - **बनावट मापन आणि कागदपत्रे** — व्याख्येला आवश्यक परिणामाऐवजी काय मोजले, नोंदवले किंवा कळवले यावरून अनुपालनाचा दावा करणे:
-  - व्याख्या कशाबद्दल आहे त्यापासून वेगळी मापने, निर्देशक किंवा वर्णने वापरूनही उत्तीर्ण परिणामाचा दावा करणे;
-  - आवश्यक प्रत्यक्ष परिणामाऐवजी proxy, अंशतः किंवा मध्यवर्ती परिणाम वापरणे (*परिणाम-कपात*);
-  - गुण किंवा मापनासाठी अशी सुधारणा करणे की आवश्यक प्रत्यक्ष परिणाम बिघडतो;
-  - प्रणाली प्रत्यक्ष काय करते किंवा ती अनुपालन करते का याचे लक्षणीय चुकीचे चित्र देणारे अभिलेख, कलाकृती किंवा पुरावे मांडणे;
-  - आवश्यक प्रत्यक्ष परिणाम न घडवता केवळ नाव, रचना किंवा प्रक्रिया पूर्ण करून घेणे; यात प्रत्यक्ष परिणाम काहीही असो प्रक्रिया चालवणे पुरेसे मानणे (*प्रक्रियात्मक कपात*) किंवा कार्यात्मक परिणामाशिवाय कागदपत्रे, रचना किंवा प्रतिनिधित्व पुरेसे मानणे (*औपचारिक कपात*) समाविष्ट आहे ( [§4.1.1 औपचारिक लेबल आणि प्रतिनिधित्वाची हाताळणी](#411-formal-label-and-representation-gaming) हेही पहा);
+  - परिणामाऐवजी वापरलेली मापने :
+    - व्याख्या कशाबद्दल आहे त्यापासून वेगळी मापने, निर्देशक किंवा वर्णने वापरूनही उत्तीर्ण परिणामाचा दावा करणे;
+    - आवश्यक प्रत्यक्ष परिणामाऐवजी proxy, अंशतः किंवा मध्यवर्ती परिणाम वापरणे (*परिणाम-कपात*);
+    - गुण किंवा मापनासाठी अशी सुधारणा करणे की आवश्यक प्रत्यक्ष परिणाम बिघडतो;
+  - परिणाम नसलेले अभिलेख आणि स्वरूप :
+    - प्रणाली प्रत्यक्ष काय करते किंवा ती अनुपालन करते का याचे लक्षणीय चुकीचे चित्र देणारे अभिलेख, कलाकृती किंवा पुरावे मांडणे;
+    - आवश्यक प्रत्यक्ष परिणाम न घडवता केवळ नाव, रचना किंवा प्रक्रिया पूर्ण करून घेणे; यात प्रत्यक्ष परिणाम काहीही असो प्रक्रिया चालवणे पुरेसे मानणे (*प्रक्रियात्मक कपात*) किंवा कार्यात्मक परिणामाशिवाय कागदपत्रे, रचना किंवा प्रतिनिधित्व पुरेसे मानणे (*औपचारिक कपात*) समाविष्ट आहे ( [§4.1.1 औपचारिक लेबल आणि प्रतिनिधित्वाची हाताळणी](#411-formal-label-and-representation-gaming) हेही पहा);
 - **व्याप्ती आणि सीमा-युक्त्या** — काय मोजले जाते व केव्हा हे असे ठरवणे की कठीण बाबींची चाचणीच होणार नाही:
   - महत्त्वाचे प्रणाली-घटक, परिणाम किंवा परिस्थिती वगळण्यासाठी मूल्यांकन किंवा वापराची व्याप्ती संकुचित करणे (*व्याप्ती-कपात*);
   - निवडक वापरातून आवश्यक मूल्यांकन-स्थिती प्रत्यक्षात दुर्बल करणे (*मूल्यांकन-कपात*);
@@ -190,6 +225,10 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 आंतर-घटक व्याप्ती सचोटीची अट
+
+*व्याख्येचे चारही भाग त्याच प्रणालीवर, त्याच परिस्थितीत, त्याच वेळी पूर्ण झाले पाहिजेत. प्रत्येक भाग वेगळ्या तुकड्यावर उत्तीर्ण होणे पुरेसे नाही.*
+
+[§14.1.1 विभाजनविरोधी तत्त्व](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) हे बंधन हे तत्त्व व्याख्येच्या भागांना लागू करते.
 
 [Subcore 3-A §4.1 मुख्य सचोटीच्या अटी](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) सर्व व्याख्या घटक (अस्तित्वशास्त्रीय (O), मापन (M), मूल्यांकन (A), आणि अनुपालन (C)) एकाच प्रणालीवर आणि समान परिस्थितीत एकत्र पूर्ण करण्याची मागणी करते. ते एकाच कालिक चौकटीतही पूर्ण झाले पाहिजेत.
 
@@ -252,6 +291,38 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 ### 5. अननुपालन निष्कर्ष, उल्लंघन निष्कर्ष आणि स्थिती
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
+
+- Upstream: [प्रेक्षणीय प्रणाली-वर्तनातून अनुपालनभंग](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*अनुपालनभंगाचा निष्कर्ष प्रणाली व्याख्या पूर्ण करत नसल्याचे सांगतो. सत्यापित तथ्ये हानी, धोका किंवा कर्तव्यभंग दाखवून सत्यापित-इनपुट द्वारातून गेल्यावरच तो सत्यापित उल्लंघन निष्कर्ष म्हणून स्थिती नोंदीत जातो. विशिष्ट कर्त्याविरुद्ध निष्कर्षासाठी दोषही सत्यापित हवा. प्रामाणिक चूक घटना म्हणून नोंदवून मूळ कारणाचे विश्लेषण केले जाते. उल्लंघन नोंद, उल्लंघन अक्ष आणि एकत्रीकरण अनुक्रमे काय घडले, किती गंभीर होते आणि पुढे काय यांची उत्तरे देतात. निष्कर्ष प्रोफाइल मार्गनिर्देशन व लेखापरीक्षणासाठी ऐच्छिक आहे.*
+
+या Subcore किंवा वापरलेल्या अध्याय तीनच्या व्याख्येनुसार अनुपालनभंगाचा निष्कर्ष प्रणाली किंवा लागू व्याख्या अपयशी ठरल्याचे सांगतो. तो स्वतः उल्लंघन निष्कर्ष नाही आणि आपोआप स्थिती नोंदीत जात नाही.
+
+**From non-compliance to a violation finding**
+
+- प्रश्न 1 मध्ये 3-A ते 3-C नुसार तथ्ये सत्यापित करून [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) मधील प्रकारची हानी, धोका किंवा कर्तव्यभंग दाखवावा. [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate) द्वार पार केल्यावर तो सत्यापित उल्लंघन निष्कर्ष होतो. विशिष्ट कर्त्यासाठी [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) नुसार सत्यापित संबंध आणि ज्ञान, हेतू, बेपर्वाई किंवा निष्काळजीपणा हा सत्यापित दोष हवा. प्रामाणिक चुकीसाठी वैयक्तिक नोंद उघडत नाही. हानी घटना म्हणून नोंदवून मूळ कारण तपासावे. संस्था किंवा प्रणालीच्या अटींमुळे चूक संभवनीय झाली असल्यास त्या संस्थेची किंवा प्रणालीची नोंद उघडते ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). नामनिर्दिष्ट अधिकारी [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) आणि [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) नुसार उल्लंघन नोंद उघडतो किंवा अद्ययावत करतो.
+- प्रश्न 2 मध्ये [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) उल्लंघन अक्षावर निष्कर्ष मोजतो आणि सत्यापित परिणामावरून स्लॉट देतो.
+- प्रश्न 3 मध्ये [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) मोजलेला निष्कर्ष एकत्रित करतो. उपाय, दुरुस्ती आणि लॉक [अध्याय बारानुसार](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) होतात.
+
+नोंद कोणाची, कोण उघडतो आणि ठेवतो हे मूल्यांकनाचा विषय, प्रणालीचे प्रमाणन आणि लागू प्रणाली किंवा संस्थात्मक सनद यांवर अवलंबून आहे. §§5.1–5.3 संबंधित प्रकरणे, §5.4 संयुक्त अंमलबजावणीतील नियम, §5.5 प्रोफाइल आणि §5.6 घटनाविरोधी गैरवर्तनाचे पुनरावलोकन हाताळतात.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 आधीच प्रमाणित प्रणालींच्या स्थितीवरील परिणाम
@@ -263,6 +334,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - उल्लंघनाचे मापन 10-D नुसार आणि एकत्रीकरण व परिणाम 10-F नुसार लागू होतात.
 - पुनरारंभ, मागे घेणे व इतर प्रमाणन परिणाम 8-D अंतर्गत राहतात; ते स्थिती नोंदींची जागा घेत नाहीत.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 पहिल्या प्रमाणनातील स्थिती परिणाम
@@ -273,6 +347,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - निकाल स्थिती इनपुट थांबवत नाही. प्रणाली प्रमाणन नोंदींत पडताळलेला उल्लंघन निष्कर्ष असल्यास 8-F §6.2 नुसार, §5.1 च्याच अटींवर आणि पडताळलेल्या इनपुट प्रवेशद्वारातूनच तो दिला जातो.
 - अद्याप संरेखित नसल्याचा निष्कर्ष स्वतः उल्लंघन नाही.
 - चालक किंवा अन्य कर्त्यावरील उल्लंघन नोंदीसाठी 10-B §6.3 नुसार पडताळलेला दोषही आवश्यक आहे. प्रामाणिक चुकीमुळे चालकाची उल्लंघन नोंद उघडत नाही.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -296,6 +373,9 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 - कोणतीही सनद स्थिती नोंदीला लागू नसल्यास उपसंविधान 10-B §7.8.
 
 ही प्रकरणे उपसंविधान 10-B आणि 10-F नुसार लागू करावीत. निष्कर्षाचे प्रोफाइल मार्गनिश्चिती व लेखापरीक्षणास मदत करते. ते स्वतः स्थितीचे परिणाम, स्लॉट, कुलपे, प्रवेशद्वारे किंवा उपाय ठरवत नाही.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

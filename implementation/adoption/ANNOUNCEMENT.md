@@ -100,12 +100,12 @@ On that base, three processes carry most of the weight:
 - Standing Records. What a person, organization, or system has done —
   verified help and verified harm — is kept on the record as separate
   entries, so neither erases the other. Consequences follow from the
-  record, not from reputation or a popularity score. (Chapters Fourteen
-  to Nineteen)
+  record, not from reputation or a popularity score. (Chapters Ten
+  to Thirteen)
 - Contestability. Anyone affected by a system or a decision can
   challenge it, have it reviewed by people who did not make it, and
-  get it corrected within set time limits. (Chapters Twenty-One
-  and Twenty-Two)
+  get it corrected within set time limits. (Chapters Sixteen
+  and Seventeen)
 
 What "pre-release" means
 

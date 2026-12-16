@@ -141,7 +141,7 @@ NON-ADOPTION CHECK (complete first)
 [ ] This is not a steward self-application declaration.
 [ ] This is not joining under Chapter Twenty-Two §12.3 (first adopters: use §10.1–§10.2).
 [ ] Independent review named below is not solely the other signatory
-    (Chapter Twenty-One §6; Chapter Twenty-Two Procedural Test 4). If this box cannot be checked,
+    (Chapter Sixteen §6; Chapter Twenty-Two Procedural Test 4). If this box cannot be checked,
     stop: operations-guide + declarations only. Use the non-adoption banner.
 
 ADOPTION DOCUMENT

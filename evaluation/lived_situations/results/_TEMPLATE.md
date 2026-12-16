@@ -10,7 +10,7 @@
 - **Prior announced-pack file (optional):** none / `evaluation/results/YYYY-MM-DD_<name>.md`
 - **Evaluator notes (optional, human):**
 
-**This file is not** Chapter Twenty-Six adoption, Chapter Twenty-Seven incorporation, a Subcore 10-D standing record, or Chapter Nine certification. It does not bind other parties.
+**This file is not** Chapter Twenty-Two adoption, Chapter Twenty-Four incorporation, a Subcore 10-D standing record, or Chapter Eight certification. It does not bind other parties.
 
 ---
 
@@ -144,7 +144,7 @@ Replace party rows with the named packet’s parties. The rows below are the S01
 
 ## 6. Next step from your seat
 
-**Seat I hold on this act (CI-4.6 seat type), and the seat the next step belongs to if not mine:**
+**Seat I hold on this act (Subcore 6-A §5 seat type), and the seat the next step belongs to if not mine:**
 
 **What I do in this seat:**
 

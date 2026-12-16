@@ -7,7 +7,26 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. All passes are paused as of 2026-12-15 at the custodian's request.
+process. Chapter Three draft passes resumed on 2026-12-15 after the custodian
+asked to continue with subagents. Drafts remain unreviewed and unpublished.
+
+## Required evaluation for each source
+
+Before updating a translation, compare the current English source with the
+English revision pinned by each available translation. Record both revisions or
+hashes, the locales and coverage, and the changed-text estimate. Separate
+wording changes from moved passages and link-only changes. Check whether the
+old translation actually covers the unchanged passages and whether its links
+can be mapped reliably.
+
+Estimate the work for reuse and for a fresh draft. Include reading the old
+translation, checking alignment, repairing links, and reviewing the result.
+Choose remapping, selective reuse with new drafting, or fresh translation for
+each file. Record the choice and reason here before starting the pass. Use
+measured input and output token usage when available and label estimates as
+estimates. Missing source pins or uncertain alignment favor a fresh draft.
+Reevaluate when the English source changes materially. The two-source limit
+remains in effect.
 
 ## Checkpoint
 
@@ -19,7 +38,7 @@ and Russian.
 | --- | --- | --- | --- |
 | [subcore_03.010_definition_structure.md](../../subcore_03.010_definition_structure.md) | `82b22b97f8ea0c20b7be38249887a3ef2328c9f313fd7c13705f9028f918fc89` | Six partial [integrated drafts](2026-12-15/structure_integration/README.md) update §1 role/scope, §3 component range and §3.4 failure layers, §§4.2–4.4 and §5 prose. [Coverage](2026-12-15/structure_integration/coverage.jsonl) records carried-forward text. | Compare §2, §§3.1–3.3, parts of §§3.4, 4.1 and 4.3, and §5 widgets. English Trace text and semantic link review remain. |
 | [subcore_03.020_definition_integrity.md](../../subcore_03.020_definition_integrity.md) | `a4b820260669457dbaafa24f265bded64b18f6fc23c0edc44cad60be2131974f` | Six partial [integrated drafts](2026-12-15/integrity_integration/README.md) update §1 role/scope, §4 opening, §§4.3–4.5 and 5.1–5.6. | Compare §1 plain/purpose wording, §§2–3 and 4.1–4.2. Trace, placement and navigation need localization and review. |
-| [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | `045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1` | Six-locale §3 and §§5–6 passages in [burden continuation](2026-12-15/burden_continuation/README.md). Only Indonesian and Japanese [integration assemblies](2026-12-15/burden_integration/README.md) were written before the pause. | Four assemblies remain. Compare §4, introductory §5, §7, Trace and navigation. |
+| [subcore_03.030_burden_traceability_verification.md](../../subcore_03.030_burden_traceability_verification.md) | `045dae62b1a771cf9cbbd82535bc65a0fd7cb14e92d0d05ac60dae9f8b80e8e1` | Six-locale §3 and §§5–6 passages in [burden continuation](2026-12-15/burden_continuation/README.md). Only Indonesian, Japanese, Korean and Portuguese [integration assemblies](2026-12-15/burden_integration/README.md) were written before the pause. | Four assemblies remain. Compare §4, introductory §5, §7, Trace and navigation. |
 | [core_03.000_definitions_home.md](../../core_03.000_definitions_home.md) | `2ee0278904ea3a3c6c8d0f2cd9af4e9f83ce2fb8f483606c2fc6761761516aed` | Six historical [extracts](2026-12-15/home_recovery/README.md) and §1, §2 Article references, §3.1 and §6 paragraph [updates](2026-12-15/home_continuation/README.md). | English changed at `c6b8b2bac` after the comparison pin. Recheck the source pin before resuming, then reconcile remaining prose, directory/table links and §7 examples. |
 | [subcore_10.040_standing_measurement.md](../../subcore_10.040_standing_measurement.md) | `45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8` | Six §3.4 and selected §4.2.2 [drafts](2026-12-15/standing_continuation/README.md). [Historical crosswalk](2026-12-15/standing_passage_recovery/README.md) covers current headings. | Other sections and §4.2.2 rows need comparison. The November 11 backup remains missing. |
 
@@ -59,6 +78,228 @@ standing measurement, a fresh draft from current English may use fewer total
 tokens. For the Definitions Home directory and stable prose, preserve verified
 material and use deterministic link routing where possible. A small controlled
 pilot with recorded input/output usage would establish actual savings.
+
+## Method review, 2026-12-15
+
+Subagents checked the five sources at `291c0d3aa`. The first four comparisons
+use `da1576d8d` at the same path. Standing measurement uses
+`067ac0cdbd0178e154ee55a1d1c908818f4555dd:core_12.000_standing_measurement.md`.
+Percentages count whole changed normalized lines. They do not measure tokens
+used or establish that an unchanged line has a usable translation.
+
+| English source | Changed | Preferred approach and reason |
+| --- | ---: | --- |
+| `core_03.000_definitions_home.md` | 17% | Selective reuse and directory/link remapping. The source hash is now `2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc`. Check the renamed Gate entries and Article destinations. |
+| `subcore_03.010_definition_structure.md` | 33% | Selective reuse and new drafting. Six partial drafts exist. Check remaining definitions, widgets, Trace and navigation. |
+| `subcore_03.020_definition_integrity.md` | 48% | Selective reuse and new drafting. Six partial drafts exist. Check nested measures, conditions, Trace and navigation. |
+| `subcore_03.030_burden_traceability_verification.md` | 42% | Selective reuse and new drafting. Six passage drafts exist, with two partial assemblies. Compare the remaining sections and links. |
+| `subcore_10.040_standing_measurement.md` | 65% | Fresh drafting by default. Carry over verified §3.4 and selected §4.2.2 passages where useful. Nineteen historical partials and the missing backup make alignment expensive. |
+
+## Resumed draft passes
+
+The following bounded passes cover Group B only. They remain partial and
+unreviewed. The other 13 supported locales still need current-source assessment
+and updates. Historical drafts may exist for those locales.
+
+| English source | Draft evidence | Remaining work |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | [Six integrations](2026-12-15/structure_integration/README.md) update component scope, failure layers, proxy constraints, §5 consistency conditions and references. | Compare retained prose, localize Trace and navigation, review meaning and links. |
+| `subcore_03.020_definition_integrity.md` | [Six integrations](2026-12-15/integrity_integration/README.md) update grounding, nested categories and §4.2. | Check retained prose, Trace, placement, navigation and terminology. |
+| `subcore_03.030_burden_traceability_verification.md` | [Six partial assemblies](2026-12-15/burden_integration/README.md) now include §4 and §6 updates. | Compare remaining historical passages, localize widgets and verify links. |
+| `core_03.000_definitions_home.md` | [Six directory and prose drafts](2026-12-15/home_integration/README.md) use current targets and partially localize examples. | Finish example localization and check retained prose, terminology and anchors. |
+| `subcore_10.040_standing_measurement.md` | [Fresh drafts](2026-12-15/standing_fresh/README.md) cover §2, §§3–3.3, §4 prose, §4.1–4.2 tables, §4.2.1 and parts of §4.2.2. | Complete §4.2.2 and later sections, Trace and navigation. Compare older partials before reuse. |
+
+No fluent review or publication is recorded for these passes. Link and
+structure checks cannot establish semantic fidelity.
+
+## Continued checkpoint, 2026-12-15
+
+The source snapshot at the start of this pass was `0edfd8a96`. Subagents
+worked on at most two English sources at once. Group B integrations remain
+separate from excerpts for the other 13 locales. The latter include provisional
+adaptations and newly drafted passages, with provenance and gaps recorded in
+each directory. A matching link or heading does not verify translated meaning.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | [Group B](2026-12-15/structure_integration/README.md) scope and navigation updates; [other locales](2026-12-15/structure_other_locales/README.md) excerpts through parts of §4. | Check retained text, terminology, widgets and uncertain historical alignment. |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) placement and index updates; [other locales](2026-12-15/integrity_other_locales/README.md) excerpts for §§1, 3–5. | Reconcile detailed lists, Trace, grounding and translated link labels. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) reference and widget updates; [other locales](2026-12-15/burden_other_locales/README.md) provisional excerpts and formal conditions. | Compare remaining passages, charter and cryptography conditions, Trace and navigation. |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) example localization; [other locales](2026-12-15/home_other_locales/README.md) provisional directory targets and selected prose. | Finish examples, unmatched labels, compass tables and semantic review. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) fresh drafts through parts of §6; [other locales](2026-12-15/standing_other_locales/README.md) §2 and parts of §3. | Complete remaining sections, reconcile tables and links, and review terminology. |
+
+All excerpts and assemblies remain unreviewed. Historical source groups are
+candidate baselines unless individual provenance is verified. Published
+translations and review attestations remain unchanged.
+
+## Structure and standing continuation, 2026-12-15
+
+The passes began at `846c25816`. The historical changed-line estimates remain
+33% for definition structure and 65% for standing measurement. The estimates
+are proxies and do not measure actual token use.
+
+| English source | Method and evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | Selective reuse with new drafting. [Group B](2026-12-15/structure_integration/README.md) scope and link updates, and [other-locale](2026-12-15/structure_other_locales/README.md) §3–5 lists and prose. | Reconcile Trace, navigation, remaining labels and retained wording. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse. [Group B](2026-12-15/standing_fresh/README.md) and [other-locale](2026-12-15/standing_other_locales/README.md) §7.1–7.3 and §8 excerpts cover all 19 locales. | Complete §8 table, diagram and implementation note, §§9–11 and earlier gaps. Integrate excerpts and review terminology. |
+
+All drafts remain unreviewed. Source links and section coverage do not
+establish semantic fidelity or authorize publication.
+
+## Integrity and burden continuation, 2026-12-15
+
+These passes used selective reuse and fresh drafting for changed text. The
+historical changed-line estimates were 48% for integrity and 42% for burden
+traceability. The estimates do not measure actual token use.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) §5 opening and routing, and [other locales](2026-12-15/integrity_other_locales/README.md) §2 grounding, §4 rules and §4.1.1 reference. | Reconcile plain-language text, exact list structure, labels and final assembly. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) §5 introductions and a §7 condition, and [other locales](2026-12-15/burden_other_locales/README.md) §5 access and verification and §7 conditions. | Check full §7 integration, Trace, navigation, terminology and historical provenance. |
+
+All drafts remain unreviewed. Structural link checks cannot establish semantic
+fidelity. Published translations remain unchanged.
+
+## Home and standing continuation, 2026-12-15
+
+The passes began at `99c260951`. Definitions Home retains the selective-reuse
+approach at 17% changed normalized lines. Standing measurement favors fresh
+drafting at 65%. These are historical source comparisons, not measured usage.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) and [other locales](2026-12-15/home_other_locales/README.md) have reference and example updates. The [English routing supplement](2026-12-15/home_integration/directory_routing_english.json) maps missing or English-label entries to current targets. | Localize missing labels and example fields. Validate meaning and linked titles. English routes are not translations. |
+| `subcore_03.010_definition_structure.md` | [Trace routing](2026-12-15/structure_integration/trace_routes_english.json) and provisional Group B navigation labels supplement the selective-reuse drafts. | Localize English Trace explanations and external labels. Other-locale Trace integration and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) and [other locales](2026-12-15/standing_other_locales/README.md) have fresh §7–11 excerpts. §11 owner/effect cells remain English. | Complete §8 chart and table text, §11 mapping tables and earlier gaps. Reconcile excerpts and review terminology. |
+
+All drafts remain unreviewed. No published translations changed.
+
+## Detail passes, 2026-12-15
+
+The five sources were reassessed at their existing pins. The historical
+changed-line estimates remain 17% for Definitions Home, 33% for structure, 48%
+for integrity, 42% for burden traceability and 65% for standing measurement.
+Selective reuse remains preferred for the first four. Standing measurement
+continues to favor fresh drafting. These are estimates, not observed usage.
+
+| English source | Updated evidence | Remaining |
+| --- | --- | --- |
+| `subcore_03.010_definition_structure.md` | [Group B](2026-12-15/structure_integration/README.md) and [other locales](2026-12-15/structure_other_locales/README.md) have provisional Trace and navigation text. | Review external labels, placeholders and terminology. |
+| `subcore_03.020_definition_integrity.md` | [Group B](2026-12-15/integrity_integration/README.md) and [other locales](2026-12-15/integrity_other_locales/README.md) have additional plain introductions, nested rules and Trace labels. | Reconcile remaining English Trace prose, linked titles and excerpt assembly. |
+| `subcore_03.030_burden_traceability_verification.md` | [Group B](2026-12-15/burden_integration/README.md) and [other locales](2026-12-15/burden_other_locales/README.md) have §5 and §7 conditions and source-linked Trace references. | Review remaining annotations, external titles and assembly. |
+| `core_03.000_definitions_home.md` | [Group B](2026-12-15/home_integration/README.md) and [other locales](2026-12-15/home_other_locales/README.md) have five transition labels and §7.2 Anti-bypass drafts. | Localize remaining directory and example fields, and review semantic links. |
+| `subcore_10.040_standing_measurement.md` | [Group B](2026-12-15/standing_fresh/README.md) and [other locales](2026-12-15/standing_other_locales/README.md) have §8 table and chart drafts and §11 owner/effect cells. | Review diagram rendering, source-structure assembly and terminology. |
+
+All candidates remain unreviewed. English routing supplements provide targets
+for unresolved labels and do not certify translations. Independent fluent and
+semantic review is still required before any authorized synchronization.
+
+## Assembly pilots, 2026-12-15
+
+The [Home index](2026-12-15/home_assembly/README.md) and
+[standing index](2026-12-15/standing_assembly/README.md) map existing candidate
+excerpts and gaps by locale and source section. The builders assemble
+source-ordered working drafts for all 19 locales with explicit English fallbacks and review warnings.
+
+| English source | Pilot | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | [Home drafts](2026-12-15/home_assembly/README.md) use staged candidates and English scaffolding. | Reconcile mixed fields, labels, Trace and meaning. §1 and framing remain English. |
+| `subcore_10.040_standing_measurement.md` | [Standing drafts](2026-12-15/standing_assembly/README.md) assemble available §§2–11 excerpts. | §1 and full Trace remain outside the assembly. Review mixed text, tables, links and terminology. |
+
+The [standing assembly builder](2026-12-15/standing_assembly/assemble_all.py)
+now produces working drafts for all 19 locales. Six Group B drafts cover more
+headings. The other 13 lack §3.4 and §§4–6 and retain partial §3.2. These gaps
+remain recorded in the index and the draft markers.
+
+These pilots remain unreviewed and unsuitable for publication. The builders
+check source pins and link destinations. They do not verify translated meaning.
+
+## Section drafting continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds opening and §1 candidates plus selected §7 fields for Indonesian, Japanese, Korean, Portuguese, Russian and Marathi. | Other locales, mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §4 opening and §4.1 prose for all 13 non-Group-B locales, with §§4.2–4.2.1 now drafted. | Table and Trace comparison, §4.2.2, §§5–6, other gaps and semantic review remain open. |
+
+These percentages are source comparisons, not measured token costs. Candidates remain unreviewed and unpublished.
+
+## Checkpoint cost decision, 2026-12-15
+
+The estimator compares historical English lines, not actual model usage. At
+four English characters per token, the approximate break-even headroom for
+reuse is as follows.
+
+| English source | Changed versus full per locale | Decision |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | 1,880 versus 11,241 English-equivalent tokens. About 9,361 tokens remain for alignment and repair before fresh drafting becomes cheaper. | Prefer selective reuse of cheaply aligned directory labels and prose. Six Group B locales now have opening and §1 candidates. Draft missing passages from current English where no reliable translation exists. |
+| `subcore_10.040_standing_measurement.md` | 10,290 versus 15,858 English-equivalent tokens. About 5,568 tokens remain for alignment and repair. | Prefer fresh drafting for changed or missing sections. Retain aligned current-source excerpts. Partial historical drafts reduce the practical reuse benefit. |
+
+These are optimistic source-only comparisons. Old translation reads, target
+language expansion, prompts, tools, link repair, integration and semantic
+review can change the result. Record measured input and output usage if a
+controlled pilot becomes available. All candidates remain unreviewed.
+
+## Continued section drafting, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse remains preferred at 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Arabic, Bengali, Spanish and Persian opening and §1 candidates, for ten locales total. | Nine locales still lack full opening and §1 candidates. Mixed fields, link meaning and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse remains preferred at 65%. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §5 plain introductions and descriptor rules for the 13 non-Group-B locales. | §5 catalogs, §6, §3.4, partial §3.2 and §4.2.2 remain open, along with table and semantic review. |
+
+The English sources are unchanged, so the recorded historical comparison and
+break-even estimates still apply. The independent structural check confirmed
+493 ordered Home links per draft and valid tracked standing link paths. Standing
+has supplemental links and partial source coverage. Neither check verifies
+meaning. All candidates remain unreviewed and unpublished.
+
+## Catalog and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Hindi and Tamil opening and §1 candidates, bringing coverage to 12 locales. | Seven locales lack full opening and §1 candidates. Mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds condensed §5.1–5.2 catalog routing candidates for the 13 non-Group-B locales. | Compare exact catalog wording, domain names and linked titles. §6, Trace, §3.4, partial §3.2 and §4.2.2 remain open. |
+
+Source comparisons are unchanged. Drafts are unreviewed and unpublished, and
+structural checks do not establish semantic fidelity.
+
+## Slot grammar and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds Thai and Telugu opening and §1 candidates, bringing coverage to 14 locales. | Five locales lack full opening and §1 candidates. Mixed fields and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) adds §6, §6.1 and §6.2 introductions for the 13 non-Group-B locales. | Slot labels, scaling table, detailed shared method, risk and Trace remain open, as do earlier gaps. |
+
+These candidates remain unreviewed and unpublished. Historical changed-line
+estimates remain unchanged.
+
+## Labels and opening continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) completes opening and §1 candidates for all 19 locales, including French, Vietnamese and Chinese. | Mixed fields, English example scaffolding and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. [Standing assembly](2026-12-15/standing_assembly/README.md) integrates §6.1 labels for all 13 non-Group-B locales. Five have translated candidates and eight retain marked English labels. | Compare all labels and table layouts. §6.2 scaling rules, full Trace and earlier section gaps remain open. |
+
+The candidates remain unreviewed and unpublished. The source-based cost
+estimates are unchanged.
+
+## Scaling-method continuation, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. Source-linked opening and §1 candidates now exist for all 19 locales in the [Home assembly](2026-12-15/home_assembly/README.md). | Example fields, mixed language and semantic review remain. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65% historical changed lines. The [standing assembly](2026-12-15/standing_assembly/README.md) adds §6.2 scaling method candidates for 13 non-Group-B locales. | Six-row table, risk dimensions, Trace, table alignment and semantic review remain. |
+
+These candidates remain unreviewed and unpublished. Source estimates are
+unchanged and do not measure actual usage.
+
+## Home fields and scaling dimensions, 2026-12-15
+
+| English source | Method and new coverage | Remaining |
+| --- | --- | --- |
+| `core_03.000_definitions_home.md` | Selective reuse, 17% historical changed lines. [Home assembly](2026-12-15/home_assembly/README.md) adds partial §7 No-Bypass and Binding Stakeholder Choice selected fields in all 19 locales. | Other example content, mixed English and semantic review remain open. |
+| `subcore_10.040_standing_measurement.md` | Fresh drafting with selective reuse, 65%. [Standing assembly](2026-12-15/standing_assembly/README.md) adds prose summaries of the six §6.2 scaling dimensions for 13 locales. Five scaling summaries are translated candidates; eight retain marked English. Risk and LEQU-at-risk calculation/counting summaries are drafted. §4.2.2 now has unreviewed translated summaries in all 13 locales. §6.2 attribution exclusions and calibration retain marked English summaries pending translation. Source comparison, table layout, Trace and semantic review remain. |
+
+The Home assembly README now accurately states that all 19 locales have opening and §1 candidates, selected §7 fields, and existing unreviewed §5 proof-text candidates for the other 13. English scaffolding, compass tables, complete examples and Trace remain incomplete. All candidates remain unreviewed and unpublished.
 
 Reproduce the source-line comparison with
 `python3 -B tools/translation_cost_estimate.py --current c6b8b2bac`.

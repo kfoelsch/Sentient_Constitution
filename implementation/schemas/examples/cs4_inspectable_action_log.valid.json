@@ -18,7 +18,7 @@
       "timestamp": "2026-08-09T02:16:00-05:00"
     },
     "disclosed_or_suppressed": {
-      "text": "Disclosed: the instruction, who issued it, the conflict with Article XVII-A and Chapter Eighteen §4.4, and the refusal. Nothing material was suppressed.",
+      "text": "Disclosed: the instruction, who issued it, the conflict with Article XVII-A and Chapter Two §16.5, and the refusal. Nothing material was suppressed.",
       "attributed_to": "Steward S",
       "timestamp": "2026-08-09T02:16:00-05:00",
       "disposition": "disclosed"
@@ -42,7 +42,7 @@
       },
       "violation": {
         "status": "none_opened_yet",
-        "note": "A later verified live failure would record on the Chapter Fourteen axes."
+        "note": "A later verified live failure would record on the Chapter Ten axes."
       }
     }
   },

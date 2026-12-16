@@ -31,7 +31,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-A（このファイル）** — O/M/A/C の定義構造と構成要素の整合：すべての定義は、**存在論（O）**（それが何であるか）、**評価義務に織り込まれた測定（M）登録簿**（どのように測定・評価すべきか）、および**遵守（C）**（何が満たされるべきか）を結びつけます（[§3 定義の構成要素と同時充足](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 定義の完全性要件](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)）。
 > - **Subcore 3-B** — 定義の完全性、回避、非遵守（[Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)）。
 > - **Subcore 3-C** — 立証責任、定義の追跡可能性、観察可能性、セキュリティ制約下の検証、検証へのアクセス可能性（[立証責任、追跡可能性、検証](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)）。
-> - **Chapter Three** — 測定、評価、遵守に共通する語彙（独立定義、グループ定義、パッケージ定義は、五つの Tetrad band ファイルと憲法上の目的ファイルの各 §§1–3 にあります：[Flourishing aim](../../../../subcore_03.050_apex_flourishing_aim.md)、[Oversight](../../../../subcore_03.085_band_oversight.md)、[Participation](../../../../subcore_03.090_band_participation.md)、[Accountability](../../../../subcore_03.070_band_accountability.md)、[Continuity](../../../../subcore_03.075_band_continuity.md)、[Integrative](../../../../subcore_03.080_band_integrative.md)。読み順と地図は [Chapter Three Part A](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) にあります。
+> - **第3章とサブコア3-Dから3-O** — 測定、評価、遵守に共通する語彙。各目的と脚に一つの頂点ファイル（[サブコア3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)から3-I）、各帯域に一つのファイル（[サブコア3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions)から3-J）がある。読み順と地図は [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — 実装横断の用語に関する運用上の定義（[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 運用クラスターライブラリー）。Chapter Three の正規の定義の所在を適用し、再定義してはなりません。**CS**、**CI**、**CF** の領域別分類体系とプロトコルにも同じ規則が適用されます。
 >
 > 追加の案内：
@@ -45,28 +45,28 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. 目的、役割、範囲
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- Tetrad leg(s): **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
-- Downstream:
-  - within this Subcore:
-    - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
-    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Chapter Three Compass and Definition Map](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
-- Read with:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+- 上流:
+  - [前文§1 モデル](../../../../core_00.000_preamble.md#the-model);
+  - [第2章§1 目的、役割、範囲](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*この定義体系が支える価値と制約*);
+  - [第2章§14.2 定義の層と必要な規律](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*第3章とそのサブコアは各用語の意味、評価、充足条件を定める*).
+- 四つ組の脚: **監督**, **説明責任** (定義は観察可能な行動に基づき評価・執行できなければならない). 主な目的: **繁栄** · **継続**. [実質的な利害](../../../../core_00.000_preamble.md#material-stake) 比例的な調整は章全体に適用される.
+- 下流:
+  - このサブコア内:
+    - [§3.2 測定要素](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 評価要素](#33-assessment-components-a--how-it-must-be-assessed) (*測定（M）登録簿は評価義務に織り込まれ、第3章の定義は O/M/A/C の項目形式を用いる*);
+    - [§4 定義の完全性要件](#4-definition-integrity-requirement);
+  - 定義体系の他の部分:
+    - [サブコア3-B §3 定義の完全性と回避防止の制約](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [サブコア3-C §3 排他的執行と立証責任の配分](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [第三章のコンパスと定義地図](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+- 併読:
+  - [第1章 — 憲法上の所管一覧](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [権限の階層と内部序列](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [憲法上の制約](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — 後続の執行、統治、実装、測定、監査、分類の仕組みはこれに従う。
 
 </details>
 
@@ -94,9 +94,10 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 - Chapter Two の原則：
   - [§5 Truth (Epistemic Integrity Constraint)](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - [§14.2 定義の層と必要な規律](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
 - Chapter Four の条項：
-  - [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXIV-A](../../../../core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*)。
+  - [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX-A](../../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*)。
 
 <a id="3-definition-components-and-joint-satisfaction"></a>
 ### 3. 定義の構成要素と同時充足
@@ -133,7 +134,7 @@ Subcore 3-A は、**定義の構造と構成要素の整合**を担う憲法上�
 - 用語の測定・評価方法。これは M と A に記載します。
 - 用語を満たす、または違反する条件。これは C に記載し、実際の効果がないのに充足を主張するラベルや書類も含みます。
 
-Chapter Three の末端定義は、この節で示す存在論的構成要素の形式を用いて、O の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す存在論的構成要素の形式でOの要件を満たさなければなりません。
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -143,7 +144,7 @@ Chapter Three の末端定義は、この節で示す存在論的構成要素の
 
 測定の部分（M）は、各層で用語にどの測定を適用するかを示します。評価を適切な証拠へ導きます。合否基準を示してはなりません。それは遵守（C）の部分に限られます。
 
-Chapter Three の末端定義では、M は読者向け見出し **How to measure and assess** の下で評価（A）に織り込まれます。各層では、まず測定を記し、その直下の行に対応する評価を記載します。各フィールドは次のとおりです。
+Subcore 3-D から 3-O の各定義項目では、M は読者向けの **測定と評価の方法** の見出しの下で評価（A）に織り込まれる。各層では測定を先に記し、その直下に対応する評価を記す。各欄は次のとおり。
 
 - **Primary measure：** まず確認する主要な事項。この用語をこの文脈で評価するとき、最初にたどる証拠の経路です。
 - **Secondary measure：** *(該当する場合)* 主たる測定と併せて含めなければならない追加の測定で、任意の追加項目ではありません。問題を狭い証拠だけに隠せないよう評価範囲を広げます。
@@ -157,21 +158,21 @@ Chapter Three の末端定義では、M は読者向け見出し **How to measur
 - 用語が何を対象とするか。これは O に記載します。
 - 単独での評価義務の全体。これは A に記載します（ただし各測定は直下の行で対応する評価と対になります）。
 
-Chapter Three の末端定義は、この節で示す測定構成要素の形式を用いて、M の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す測定構成要素の形式でMの要件を満たさなければなりません。
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 評価構成要素（A）— どのように評価すべきか
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream:
-  - Principles:
-    - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- Downstream: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Read with: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+- 上流:
+  - 原則:
+    - [Subcore 3-A 冒頭](#subcore-3-a-definition-structure-and-component-requirements)
+    - [§3 定義の構成要素と共同充足](#3-definition-components-and-joint-satisfaction) — O/M/A/C の分解における A の役割。
+- 下流: [サブコア3-B §3 定義の完全性と回避防止の制約](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [サブコア3-C §3 排他的執行と立証責任の配分](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — サブコア3-Aと3-Bの評価要件に対する唯一の執行経路; [サブコア3-C §7 遵守証拠基準](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — その執行に必要な証拠の十分性.
+- 併読: [第3章§3 独立した定義](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — 適用される定義は評価の範囲と条件を定め、評価要件は適用範囲内の第3章のすべての該当定義と整合しなければならない。
 
 </details>
 
@@ -181,7 +182,7 @@ Chapter Three の末端定義は、この節で示す測定構成要素の形式
 
 評価の部分（A）は、定義をどのように評価すべきかを示します。合否基準を示してはなりません。それは遵守（C）の部分だけで扱います。
 
-Chapter Three の個別用語定義では、測定（M）と評価（A）を **How to measure and assess** という一つの節にまとめます。
+Subcore 3-D から 3-O の各定義項目では、測定（M）と評価（A）が **測定と評価の方法** という一つの節にまとまる。
 
 その節では各層を一組として記載し、測定を先に置き、その測定に対する評価を直下の行に記載します。評価のフィールドは次のとおりです。
 
@@ -201,7 +202,7 @@ Chapter Three の個別用語定義では、測定（M）と評価（A）を **H
 - 用語が何を対象とするか。これは O に記載します。
 - 各層に適用する測定だけを単独で示すこと。これは M に記載します（ただし各測定は直下の行で評価と対になります）。
 
-Chapter Three の末端定義は、この節で示す評価構成要素の形式を用いて、A の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す評価構成要素の形式でAの要件を満たさなければなりません。
 
 評価規則を適用するとき、判断は主張や書類だけではなく、十分な実証的証拠に基づかなければなりません。また、用語が適用されるあらゆる場面で同じ規則を適用しなければなりません。
 
@@ -212,7 +213,7 @@ Chapter Three の末端定義は、この節で示す評価構成要素の形式
 
 遵守の部分（C）は、用語を満たすために現実世界で満たされなければならない条件を述べます。システム自身の主張、書類、表明された意図ではなく、観察可能な行動と効果に基づかなければなりません。
 
-Chapter Three の個別用語定義では、C は **What must hold** という見出しの下に記載します。フィールドは次のとおりです。
+サブコア3-Dから3-Oの各定義項目では、遵守（C）の部分を **成立すべきこと** の見出しの下に記載します。フィールドは次のとおりです。
 
 - **Primary failure：** 主たる層で用語に違反するとき。例えば、主要な測定が空疎、追跡不能、またはシステムの実態と矛盾しているとき。
 - **Secondary failure：** *(該当する場合)* 二次の層で用語に違反するとき。例えば、主たる確認は安定していても、依存システムの破綻や接続システムとの相互作用など、より広い要因が用語の目的を損なうとき。
@@ -233,24 +234,24 @@ Chapter Three の個別用語定義では、C は **What must hold** という�
 - 用語が何を対象とするか。これは O に記載します。
 - 適用する測定や評価の進め方。これは M と A に記載します。
 
-Chapter Three の末端定義は、この節で示す遵守構成要素の形式を用いて、C の要件を満たさなければなりません。
+サブコア3-Dから3-Oの各定義項目は、この節で示す遵守構成要素の形式でCの要件を満たさなければなりません。
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. 定義の完全性要件
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- Upstream: [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
-- Downstream:
-  - within this Subcore:
-    - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
-    - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+- 上流: [§3 定義の構成要素と共同充足](#3-definition-components-and-joint-satisfaction) — O/M/A/C の構成とシステム全体での同時充足規則。
+- 下流:
+  - このサブコア内:
+    - [§4.4 曖昧な場合の解釈規則](#44-interpretation-rule-under-ambiguity);
+    - [§5 定義体系全体の一貫性](#5-consistency-across-the-definition-stack);
+  - サブコア3-Bと3-C内:
+    - [サブコア3-B §3 定義の完全性と回避防止の制約](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [サブコア3-C §3 排他的執行と立証責任の配分](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [サブコア3-C §7 遵守証拠基準](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- 併読: [サブコア3-N — 予見可能性と合理的な予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — サブコア3-Aから3-Cのすべての「合理的に予見可能」に適用される意味。
 
 </details>
 
@@ -260,7 +261,7 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 
 <a id="41-core-integrity-conditions"></a>
 #### 4.1 完全性の中核条件
-適用時に、各定義は一体性を保たなければなりません。[§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) が求める結びついた部分は、次の条件を満たさなければなりません。
+適用時に、各定義は一体性を保たなければなりません。[§3 定義の構成要素と同時充足](#3-definition-components-and-joint-satisfaction) が求める結びついた部分は、次の条件を満たさなければなりません。
 
 - 互いに整合していること。
 - すべてを同時に満たすこと。一つか二つだけ満たしても不十分です。
@@ -285,7 +286,9 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 
 - すべての部分（O、M、A、C）が、システムの実際の行動と実際の成果を反映する条件下でのみ同時に満たされること。
 - 一般化、分割、評価範囲の縮小、または重要なシステム要素・相互作用・効果を除外する記述によって、一つの部分だけを満たせないこと。
-- 測定指標は、捉えるべき成果の代わりにはならない。実世界の成果から乖離した指標（[代理指標の乖離](../../../../subcore_03.085_band_oversight.md#proxy-divergence)参照）は定義を満たせない。指標の選択によって、評価すべき事項や実際に成立すべき事項を狭めてはならない。
+- 測定は、それが捉えるべき結果に代わるものではない。
+  - 実世界の結果から乖離する測定（[代理指標の乖離](../../../../subcore_03.085_band_oversight.md#proxy-divergence)参照）では定義を満たせない
+  - 測定の選択によって、評価すべきことや実際に満たすべきことを狭めてはならない
 - 明示されていない前提、隠れた依存関係、除外された条件によって、評価すべきことや実際に満たすべきことが変わったり弱められたりしないこと。
 
 
@@ -302,8 +305,32 @@ Chapter Three の末端定義は、この節で示す遵守構成要素の形式
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. 定義スタック全体の整合性
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
-<summary><!-- Historical definition widget and trace above require link review. -->
+<summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
+
+- 上流:
+  - 原則:
+    - [§4 定義の完全性要件](#4-definition-integrity-requirement)
+    - [§3 定義の構成要素と共同充足](#3-definition-components-and-joint-satisfaction).
+- 下流: [サブコア3-B §4 観察可能なシステム行動からの不遵守](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [サブコア3-C §4 定義の追跡可能性要件](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); サブコア3-Cの第**4**、**3**、**5**、**6**節では「合理的に予見可能」が第3章への本文内参照なしに現れる。
+- 併読: [サブコア3-N — 予見可能性と合理的な予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — サブコア3-Aから3-Cのすべての「合理的に予見可能」に適用される規則。 その用語自体の定義は [合理的に予見可能](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) サブコア3-Nにある。
+
+</details>
+
+
+<strong><span style="color: #2563eb;">定義:</span></strong> [予見可能性](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*平たく言えば、定義は紙の上だけでなく、現実の定義体系全体で整合していなければなりません。通常時、機能が低下した時、敵対的な圧力がある時、時間の経過、他のシステムとの相互作用、合理的に予見できるすべての状況、文言のあらゆる合理的な解釈にわたり、各部分は同じように整合する必要があります。*
 
 サブコア3-Aから3-Cのどこに「合理的に予見可能」とあっても、サブコア3-Nの[予見可能性と合理的に予見可能](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable)の定義（Def.O2 真実と認識上の整合性の一部）と同じ意味であり、緩めてはならない。各用例はその定義を明示的に参照する。
-定義の各部分は、重要な場合には通常運用、劣化した運用、敵対的圧力、時間的変化、他システムとの相互作用を含む全運用条件、すべての[合理的に予見可能な](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable)条件、及び文言と構造が許すあらゆる合理的な読み方にわたり、一貫していなければならない。
+定義の各部分は、次のすべてにわたり一貫していなければなりません。
+- 重要な場合に、通常運用、劣化した運用、敵対的圧力、時間による変化、他システムとの相互作用を含む全運用条件;
+- すべての [合理的に予見可能な](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) 条件;
+- 定義の文言と構造が許すあらゆる合理的な読み方.
+
+---
+
+**前のファイル:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+
+**次のファイル:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

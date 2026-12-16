@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: যৌথ বাস্তবায়ন সংহিতার বিস্তারিত পরিচালন নিয়ম না মানলেও ব্যবস্থা অমান্যতার সিদ্ধান্ত পেতে পারে। সেই সংহিতা প্রাথমিক প্রোফাইল প্রস্তাব করে এবং প্রয়োগ বলে। §5.5: গুরুত্বপূর্ণ অমান্যতার সিদ্ধান্তে ঐচ্ছিক প্রোফাইল শুধু পথনির্দেশ ও নিরীক্ষার তথ্য। এটি সাংবিধানিক চতুষ্টয়ের অঙ্গ ও দুই লক্ষ্যের দিক চিহ্নিত করতে পারে, তবে সংজ্ঞা পূরণ বদলায় না, দ্বিতীয় রায় তৈরি করে না এবং লঙ্ঘন ঘটনার ধরন, অক্ষের স্থান বা অবস্থানের ফল নির্ধারণ করে না। §5.6: শুধু অধ্যায় চৌদ্দ 7, 8 বা 9 স্থানে মাপা লঙ্ঘনের জন্য সংবিধানবিরোধী অসদাচরণ নির্ধারণ করে। অমান্যতা পর্যালোচনায় যেতে পারে, নিজে উপাধি দেয় বা আটকায় না।
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

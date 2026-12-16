@@ -1,0 +1,7 @@
+<!-- Unreviewed fresh draft. Source subcore_10.040_standing_measurement.md; SHA-256 45c4c1db697f17a9772f6de875d31e09db26627b07d47e7778709a526a9aa1c8. English headings and link labels pending review. -->
+
+### 10. Measurement Illustrations
+
+例8は河岸共同復元の検証済み貢献を質問1の事実から質問2の出力まで測る。例9は試験結果を隠した流域管理者の過失による検証済み違反を測り、関連貢献は相殺しない。CJS-14.105の例は規則を追加しない。
+
+[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-15T07:07:05+00:00",
+  "generated_at": "2026-12-15T17:03:29+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -46,9 +46,9 @@
       ]
     },
     "core_02.000_values_principles.md": {
-      "total_lines": 1762,
+      "total_lines": 1740,
       "sections": [
-        {"header":"CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM","level":1,"line_start":1,"line_end":1762,"anchor":null},
+        {"header":"CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM","level":1,"line_start":1,"line_end":1740,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":63,"line_end":194,"anchor":null},
         {"header":"2. Flourishing Aim: Introduction","level":3,"line_start":195,"line_end":319,"anchor":"#2-flourishing-aim-introduction"},
         {"header":"2.1 Non-Negotiable Principle Constraints: Safety and Truth","level":4,"line_start":286,"line_end":319,"anchor":"#21-non-negotiable-principle-constraints-safety-and-truth"},
@@ -80,13 +80,12 @@
         {"header":"5.2.5 Rights-Floor Boundary","level":5,"line_start":1161,"line_end":1170,"anchor":"#525-rights-floor-boundary"},
         {"header":"6. Trust and Trustworthiness (Coordination Integrity)","level":3,"line_start":1171,"line_end":1311,"anchor":null},
         {"header":"6.1 Correction and Remedy","level":4,"line_start":1254,"line_end":1311,"anchor":null},
-        {"header":"7. Freedom (Bounded Agency)","level":3,"line_start":1312,"line_end":1762,"anchor":"#7-freedom-bounded-agency"},
+        {"header":"7. Freedom (Bounded Agency)","level":3,"line_start":1312,"line_end":1740,"anchor":"#7-freedom-bounded-agency"},
         {"header":"7.1 Limitation Discipline","level":4,"line_start":1410,"line_end":1486,"anchor":"#71-limitation-discipline"},
-        {"header":"7.2 Assembly, Collective Organization, and Institutional Formation","level":4,"line_start":1487,"line_end":1574,"anchor":null},
-        {"header":"7.2.1 Aligned Self-Organization","level":5,"line_start":1553,"line_end":1574,"anchor":"#72-assembly-collective-organization-and-institutional-formation"},
-        {"header":"7.3 Dissent and Peaceful Protest","level":4,"line_start":1575,"line_end":1633,"anchor":null},
-        {"header":"7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights","level":4,"line_start":1634,"line_end":1699,"anchor":"#73-dissent-and-peaceful-protest"},
-        {"header":"7.5 Expression and the Harm Line","level":4,"line_start":1700,"line_end":1762,"anchor":"#74-voluntary-discontinuation-and-exit-rights"}
+        {"header":"7.2 Assembly, Collective Organization, and Institutional Formation","level":4,"line_start":1487,"line_end":1552,"anchor":null},
+        {"header":"7.3 Dissent and Peaceful Protest","level":4,"line_start":1553,"line_end":1611,"anchor":"#72-assembly-collective-organization-and-institutional-formation"},
+        {"header":"7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights","level":4,"line_start":1612,"line_end":1677,"anchor":"#73-dissent-and-peaceful-protest"},
+        {"header":"7.5 Expression and the Harm Line","level":4,"line_start":1678,"line_end":1740,"anchor":"#74-voluntary-discontinuation-and-exit-rights"}
       ]
     },
     "core_02.010_values_principles_continuity_aim.md": {
@@ -1447,9 +1446,9 @@
       ]
     },
     "subcore_03.085_band_oversight.md": {
-      "total_lines": 2523,
+      "total_lines": 2435,
       "sections": [
-        {"header":"SUBCORE 3-N: OVERSIGHT DEFINITIONS","level":1,"line_start":3,"line_end":2523,"anchor":"#subcore-3-n-oversight-definitions"},
+        {"header":"SUBCORE 3-N: OVERSIGHT DEFINITIONS","level":1,"line_start":3,"line_end":2435,"anchor":"#subcore-3-n-oversight-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":27,"line_end":34,"anchor":null},
         {"header":"2. Why These Oversight Terms Are Defined","level":3,"line_start":35,"line_end":56,"anchor":null},
         {"header":"Oversight: Independent Terms","level":3,"line_start":57,"line_end":481,"anchor":"#oversight-independent-terms"},
@@ -1460,39 +1459,39 @@
         {"header":"Classification-Scaled Governance","level":4,"line_start":293,"line_end":353,"anchor":"#classification-scaled-governance"},
         {"header":"Heightened Scrutiny","level":4,"line_start":354,"line_end":436,"anchor":"#heightened-scrutiny"},
         {"header":"Press and Journalistic Activity","level":4,"line_start":437,"line_end":481,"anchor":"#press-and-journalistic-activity-constitutional"},
-        {"header":"Oversight: Semi-Independent Terms","level":3,"line_start":482,"line_end":1385,"anchor":"#press-and-journalistic-activity-constitutional-c"},
+        {"header":"Oversight: Semi-Independent Terms","level":3,"line_start":482,"line_end":1297,"anchor":"#press-and-journalistic-activity-constitutional-c"},
         {"header":"Materiality, Impact, Risk, and Proxy Integrity","level":4,"line_start":486,"line_end":521,"anchor":null},
         {"header":"Material","level":4,"line_start":522,"line_end":574,"anchor":"#material"},
         {"header":"Materiality","level":4,"line_start":575,"line_end":662,"anchor":"#materiality-determination"},
-        {"header":"Domain-Specific Materiality","level":4,"line_start":663,"line_end":923,"anchor":"#domain-specific-materiality"},
-        {"header":"Operating Party","level":4,"line_start":924,"line_end":990,"anchor":"#operating-party"},
-        {"header":"Materiality Integrity Constraint","level":4,"line_start":991,"line_end":1048,"anchor":"#materiality-integrity-constraint"},
-        {"header":"Material Impact","level":4,"line_start":1049,"line_end":1115,"anchor":"#material-impact"},
-        {"header":"Material Risk","level":4,"line_start":1116,"line_end":1176,"anchor":"#material-risk"},
-        {"header":"Materiality under Uncertainty","level":4,"line_start":1177,"line_end":1231,"anchor":"#materiality-under-uncertainty"},
-        {"header":"Proxy Divergence","level":4,"line_start":1232,"line_end":1329,"anchor":"#proxy-divergence"},
-        {"header":"Material Degradation","level":4,"line_start":1330,"line_end":1385,"anchor":"#material-degradation"},
-        {"header":"Oversight: Dependent Clusters","level":3,"line_start":1386,"line_end":2523,"anchor":"#movement-refuge-semi-independent"},
-        {"header":"Def.O1 Transparency, Auditability, and Verification","level":4,"line_start":1391,"line_end":1947,"anchor":"#transparency-auditability-and-verification-cluster"},
-        {"header":"Transparency","level":5,"line_start":1457,"line_end":1536,"anchor":"#transparency"},
-        {"header":"Public Oversight Baseline Disclosure","level":5,"line_start":1537,"line_end":1648,"anchor":"#public-oversight-baseline-disclosure"},
-        {"header":"Risk Disclosure","level":5,"line_start":1649,"line_end":1710,"anchor":"#risk-disclosure"},
-        {"header":"Auditability","level":5,"line_start":1711,"line_end":1802,"anchor":"#auditability"},
-        {"header":"Evidence Preservation","level":5,"line_start":1803,"line_end":1863,"anchor":"#evidence-preservation"},
-        {"header":"Evaluation Completeness Constraint","level":5,"line_start":1864,"line_end":1947,"anchor":"#evaluation-completeness-constraint"},
-        {"header":"One-Way Statistics Rule","level":4,"line_start":1948,"line_end":2085,"anchor":"#one-way-statistics-rule"},
-        {"header":"Verifiability","level":5,"line_start":1997,"line_end":2085,"anchor":"#verifiability"},
-        {"header":"Def.O2 Truth and Epistemic Integrity","level":4,"line_start":2086,"line_end":2523,"anchor":"#truth-and-epistemic-integrity-cluster"},
-        {"header":"Publication and High-Impact Communication","level":5,"line_start":2140,"line_end":2152,"anchor":"#publication-and-high-impact-communication"},
-        {"header":"Publication Truthfulness and Recklessness Floor","level":5,"line_start":2153,"line_end":2187,"anchor":"#publication-truthfulness-and-recklessness-floor"},
-        {"header":"Protected Data and Internal-State Publication Constraint","level":5,"line_start":2188,"line_end":2216,"anchor":"#protected-data-and-internal-state-publication-constraint"},
-        {"header":"High-Impact and Systemic Harm Publication Constraint","level":5,"line_start":2217,"line_end":2250,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
-        {"header":"Security-Sensitive Disclosure Balance","level":5,"line_start":2251,"line_end":2291,"anchor":"#security-sensitive-disclosure-balance"},
-        {"header":"Truth (Constitutional Constraint)","level":5,"line_start":2292,"line_end":2342,"anchor":"#truth-constitutional-constraint"},
-        {"header":"Epistemic Integrity","level":5,"line_start":2343,"line_end":2395,"anchor":"#epistemic-integrity"},
-        {"header":"Foreseeability and Reasonably Foreseeable","level":5,"line_start":2396,"line_end":2442,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
-        {"header":"Foreseeability","level":5,"line_start":2443,"line_end":2497,"anchor":"#foreseeability-diligence"},
-        {"header":"Reasonably Foreseeable","level":5,"line_start":2498,"line_end":2523,"anchor":"#reasonably-foreseeable"}
+        {"header":"Domain-Specific Materiality","level":4,"line_start":663,"line_end":835,"anchor":"#domain-specific-materiality"},
+        {"header":"Operating Party","level":4,"line_start":836,"line_end":902,"anchor":"#operating-party"},
+        {"header":"Materiality Integrity Constraint","level":4,"line_start":903,"line_end":960,"anchor":"#materiality-integrity-constraint"},
+        {"header":"Material Impact","level":4,"line_start":961,"line_end":1027,"anchor":"#material-impact"},
+        {"header":"Material Risk","level":4,"line_start":1028,"line_end":1088,"anchor":"#material-risk"},
+        {"header":"Materiality under Uncertainty","level":4,"line_start":1089,"line_end":1143,"anchor":"#materiality-under-uncertainty"},
+        {"header":"Proxy Divergence","level":4,"line_start":1144,"line_end":1241,"anchor":"#proxy-divergence"},
+        {"header":"Material Degradation","level":4,"line_start":1242,"line_end":1297,"anchor":"#material-degradation"},
+        {"header":"Oversight: Dependent Clusters","level":3,"line_start":1298,"line_end":2435,"anchor":"#movement-refuge-semi-independent"},
+        {"header":"Def.O1 Transparency, Auditability, and Verification","level":4,"line_start":1303,"line_end":1859,"anchor":"#transparency-auditability-and-verification-cluster"},
+        {"header":"Transparency","level":5,"line_start":1369,"line_end":1448,"anchor":"#transparency"},
+        {"header":"Public Oversight Baseline Disclosure","level":5,"line_start":1449,"line_end":1560,"anchor":"#public-oversight-baseline-disclosure"},
+        {"header":"Risk Disclosure","level":5,"line_start":1561,"line_end":1622,"anchor":"#risk-disclosure"},
+        {"header":"Auditability","level":5,"line_start":1623,"line_end":1714,"anchor":"#auditability"},
+        {"header":"Evidence Preservation","level":5,"line_start":1715,"line_end":1775,"anchor":"#evidence-preservation"},
+        {"header":"Evaluation Completeness Constraint","level":5,"line_start":1776,"line_end":1859,"anchor":"#evaluation-completeness-constraint"},
+        {"header":"One-Way Statistics Rule","level":4,"line_start":1860,"line_end":1997,"anchor":"#one-way-statistics-rule"},
+        {"header":"Verifiability","level":5,"line_start":1909,"line_end":1997,"anchor":"#verifiability"},
+        {"header":"Def.O2 Truth and Epistemic Integrity","level":4,"line_start":1998,"line_end":2435,"anchor":"#truth-and-epistemic-integrity-cluster"},
+        {"header":"Publication and High-Impact Communication","level":5,"line_start":2052,"line_end":2064,"anchor":"#publication-and-high-impact-communication"},
+        {"header":"Publication Truthfulness and Recklessness Floor","level":5,"line_start":2065,"line_end":2099,"anchor":"#publication-truthfulness-and-recklessness-floor"},
+        {"header":"Protected Data and Internal-State Publication Constraint","level":5,"line_start":2100,"line_end":2128,"anchor":"#protected-data-and-internal-state-publication-constraint"},
+        {"header":"High-Impact and Systemic Harm Publication Constraint","level":5,"line_start":2129,"line_end":2162,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
+        {"header":"Security-Sensitive Disclosure Balance","level":5,"line_start":2163,"line_end":2203,"anchor":"#security-sensitive-disclosure-balance"},
+        {"header":"Truth (Constitutional Constraint)","level":5,"line_start":2204,"line_end":2254,"anchor":"#truth-constitutional-constraint"},
+        {"header":"Epistemic Integrity","level":5,"line_start":2255,"line_end":2307,"anchor":"#epistemic-integrity"},
+        {"header":"Foreseeability and Reasonably Foreseeable","level":5,"line_start":2308,"line_end":2354,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
+        {"header":"Foreseeability","level":5,"line_start":2355,"line_end":2409,"anchor":"#foreseeability-diligence"},
+        {"header":"Reasonably Foreseeable","level":5,"line_start":2410,"line_end":2435,"anchor":"#reasonably-foreseeable"}
       ]
     },
     "subcore_03.090_band_participation.md": {
@@ -2072,9 +2071,9 @@
       ]
     },
     "subcore_08.010_system_classification.md": {
-      "total_lines": 1146,
+      "total_lines": 1227,
       "sections": [
-        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":1146,"anchor":"#subcore-8-a-system-classification"},
+        {"header":"SUBCORE 8-A: SYSTEM CLASSIFICATION","level":1,"line_start":2,"line_end":1227,"anchor":"#subcore-8-a-system-classification"},
         {"header":"1. Classification Dimensions and Real-World Application","level":3,"line_start":19,"line_end":67,"anchor":null},
         {"header":"2. Why Systems Are Classified","level":3,"line_start":68,"line_end":98,"anchor":"#12-real-world-application"},
         {"header":"3. Criticality, Concentration, Temporal, and Adversarial Factors","level":3,"line_start":99,"line_end":185,"anchor":null},
@@ -2124,7 +2123,11 @@
         {"header":"12.5 Evolution and Reclassification","level":4,"line_start":1025,"line_end":1029,"anchor":null},
         {"header":"12.6 Scaled Duties","level":4,"line_start":1030,"line_end":1061,"anchor":null},
         {"header":"13. Classification as Steward","level":3,"line_start":1062,"line_end":1114,"anchor":null},
-        {"header":"14. Stewardship Criticality Levels","level":3,"line_start":1115,"line_end":1146,"anchor":null}
+        {"header":"14. Stewardship Criticality Levels","level":3,"line_start":1115,"line_end":1142,"anchor":null},
+        {"header":"15. Domain-Crossing Procedures: Small Businesses, Insider Reporting, and Light Classification Challenges","level":3,"line_start":1143,"line_end":1227,"anchor":"#15-domain-crossing-procedures-small-businesses-insider-reporting-and-light-classification-challenges"},
+        {"header":"15.1 Small Businesses: Routine Decisions and Policy-Once Rule","level":4,"line_start":1158,"line_end":1175,"anchor":"#151-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"15.2 Insider Reporting of a Domain Crossing","level":4,"line_start":1176,"line_end":1194,"anchor":"#152-insider-reporting-of-a-domain-crossing"},
+        {"header":"15.3 Light Classification Challenge Procedure","level":4,"line_start":1195,"line_end":1227,"anchor":"#153-light-classification-challenge-procedure"}
       ]
     },
     "subcore_08.020_system_alignment_certification_evaluation.md": {

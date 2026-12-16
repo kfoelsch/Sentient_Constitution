@@ -9,6 +9,29 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 # Subcore 3-B: Integritas Definisi, Pengelakan, dan Ketidakpatuhan
 
+<!-- Current source placement and guidance; English prose pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Penempatan korpus (non-operatif): struktur berkas dan aturan baca</span></strong></summary>
+
+> This file is **part of the Sentient Constitution**: a [subcore](../../../../subcore_03.080_band_integrative.md#subcore) file attached to [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-B**: definition integrity, evasion, and non-compliance. **Subcore 3-A** — definition structure and component alignment — is in [`subcore_03.010_definition_structure.md`](../../../../subcore_03.010_definition_structure.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../../../../README.md).
+>
+> **Upstream:** [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to; [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), whose definition structure this file takes as fixed.
+> **Downstream:** [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Panduan pembaca (non-operatif): letak Subcore 3-B dan cakupannya</span></strong></summary>
+
+> Where this lives (navigation):
+> - **Constitutional owner:** definition integrity, evasion, and non-compliance for assessment work. **Subcore 3-A** owns structure; **Subcore 3-C** owns burden and trace artifacts; **Chapter Three** owns canonical definitions.
+> - **Implementation owner:** Standing Records, forum process, and implementation protocols operationalize these rules without replacing them.
+> - **Anti-relocation rule:** this Subcore does not assign standing slots, forum routing, or final anti-constitutional-misconduct designation.
+
+</details>
+
+<br>
+
 <a id="purpose-role-and-scope"></a>
 <a id="1-purpose-role-and-scope"></a>
 
@@ -18,12 +41,12 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 *Secara sederhana: bab ini menutup permainan kata. Sistem gagal memenuhi definisi yang berlaku bila tindakan atau hasilnya melanggar definisi itu, atau definisi dilemahkan saat diterapkan; ini ketidakpatuhan meskipun dokumen tampak baik. Bab ini menetapkan apa yang dianggap gagal, bukan siapa yang harus membuktikannya.*
 
-**Tujuan:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) menetapkan cara setiap definisi dibangun. Subcore 3-B mencegah pengelakan dengan menilai tindakan nyata sistem, bukan label atau dokumentasinya.
+**Tujuan:** [Subcore 3-A](../../../../subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)menetapkan cara setiap definisi dibangun. Subcore 3-B memastikan definisi tidak dapat dielakkan. Subcore ini menentukan apakah sistem benar-benar gagal memenuhi definisi dengan melihat tindakan nyata sistem, bukan label atau dokumentasinya, sehingga tidak seorang pun dapat lulus dengan membengkokkan definisi alih-alih memenuhinya.
 
 **Peran:** Subcore 3-B berada di antara cara definisi dibangun dan cara kepatuhan dibuktikan.
 
 - Subcore 3-A menetapkan cara setiap definisi dibangun. Subcore ini berangkat dari struktur itu tanpa mengubahnya.
-- Definisi yang diuji diringkas dalam [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) dan dijabarkan lengkap dalam Subcore 3-D hingga 3-O, satu berkas apex untuk setiap tujuan dan kaki dan satu berkas band untuk setiap band, sebagaimana tercantum dalam [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+- Definisi yang diuji diringkas dalam [Chapter Three](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) dan dijabarkan lengkap dalam Subcore [3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) hingga 3-O, satu berkas apex untuk setiap tujuan dan kaki dan satu berkas band untuk setiap band, sebagaimana tercantum dalam [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map). [3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions).
 - [Subcore 3-C](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) menetapkan siapa yang harus membuktikan kepatuhan dan bagaimana caranya.
 - Beberapa temuan ketidakpatuhan terverifikasi juga masuk ke standing, catatan bantuan dan kerugian terverifikasi suatu pihak menurut [Subcore 10-B](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Hanya fakta yang lolos gerbang masukan terverifikasi yang masuk. Bagian 5.1 hingga 5.3 menjelaskan penerapannya pada sistem yang sudah bersertifikat, sistem pada sertifikasi pertama, serta makhluk sadar dan institusi.
 
@@ -41,8 +64,14 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 **Grounded in:**
 
-- Preamble: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — [Accountability](../../../../subcore_03.040_apex_accountability_leg.md#accountability) treats weakening a definition at application as non-compliance; [Oversight](../../../../subcore_03.055_apex_oversight_leg.md#oversight) lets reviewers see harms split too small to count. [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../../../../core_00.000_preamble.md#flourishing) protects sentients in practice, and [Continuity](../../../../core_00.000_preamble.md#continuity) keeps closed loopholes closed.
-- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
+- Pembukaan:
+  - [Tetrad Konstitusional](../../../../core_00.000_preamble.md#constitutional-tetrad):
+    - [Akuntabilitas](../../../../subcore_03.040_apex_accountability_leg.md#accountability): sistem bertanggung jawab atas makna penuh definisi, bukan versi yang dilemahkan;
+    - [Pengawasan](../../../../subcore_03.055_apex_oversight_leg.md#oversight): penelaah dapat melihat kerugian yang dipecah terlalu kecil untuk dihitung;
+  - [Dua Tujuan Konstitusional](../../../../core_00.000_preamble.md#two-constitutional-aims):
+    - [Berkembang Baik](../../../../core_00.000_preamble.md#flourishing): definisi tetap melindungi makhluk sadar dalam praktik, bukan hanya di atas kertas;
+    - [Kesinambungan](../../../../core_00.000_preamble.md#continuity): celah yang telah ditutup tetap tertutup seiring waktu;
+- Chapter Two: [§5 Truth](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint); [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle); [§14.1.1 Prinsip Anti-Segmentasi](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle); [§19.6 Keeping Responsibility When Ownership or Structure Changes](../../../../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes).
 - Chapter Four: [Article XVIII, Audit, Transparency, and Independent Verification](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification).
 
 
@@ -54,7 +83,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 - Hulu: Prinsip: [Subcore 3-A, §3 — Komponen Definisi dan Pemenuhan Bersama](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction) (S3-A §3); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
 - Hilir:
-  - [Subcore 3-B, bagian 4 — Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior);
+  - [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior);
   - [Subcore 3-C, bagian 4 — Persyaratan Ketertelusuran Definisi](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 10-B — Catatan Standing](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
@@ -71,7 +100,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 [Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints)
 
-[Profil Temuan Ketidakpatuhan](#5-non-compliance-findings-violation-findings-and-standing)
+[Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing](#5-non-compliance-findings-violation-findings-and-standing)
 
 [Batasan Operasional](#54-operational-constraints)
 
@@ -89,6 +118,10 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 
 [Batasan Integritas Ketidakpastian dan Larangan Eksploitasi](#45-uncertainty-integrity-and-non-exploitation-constraint)
 
+[Profil Temuan](#55-finding-profiles)
+
+[Tinjauan atas Pelanggaran Antikonstitusional](#56-review-for-anti-constitutional-misconduct)
+
 </details>
 
 <br>
@@ -96,7 +129,7 @@ Sistem sering mempertahankan kata-kata aturan sambil mengubah maknanya dalam pra
 Bagian ini mengatur cara definisi harus ditafsirkan dan diterapkan dalam praktik.
 
 - Definisi harus ditafsirkan dan diterapkan berdasarkan perilaku serta hasil sistem yang dapat diamati, dalam kondisi sistem fungsional secara utuh.
-- Penafsiran, konstruksi, dan perilaku sistem yang merusak cakupan semantik, pengukuran, penilaian, dan kepatuhan definisi secara penuh—yang bersesuaian dengan komponen Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)—dilarang; [**Bagian 4**](#4-non-compliance-from-observable-system-behavior) dalam bab ini menjelaskan ketidakpatuhan dari perilaku teramati dan pengelakan.
+- Penafsiran, konstruksi, dan perilaku sistem yang merusak cakupan semantik, pengukuran, penilaian, dan kepatuhan definisi secara penuh—yang bersesuaian dengan komponen Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)—dilarang; [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior) dalam bab ini menjelaskan ketidakpatuhan dari perilaku teramati dan pengelakan.
 - Kesetaraan fungsional mengungguli penamaan, struktur, penguraian, representasi, atau maksud yang dinyatakan; hasil yang dihasilkan sistem menentukan klasifikasi dan penilaiannya.
 
 Bagian ini tidak menetapkan standar penilaian, kecukupan bukti, atau beban pembuktian. Hal-hal itu hanya diatur oleh **Subcore 3-A, bagian 3** dan **Subcore 3-C, bagian 3 dan 7**.
@@ -107,11 +140,11 @@ Bagian ini tidak menetapkan standar penilaian, kecukupan bukti, atau beban pembu
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: Prinsip: [Subcore 3-B, bagian 3 — Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Ketidakpatuhan karena Pelemahan Struktural atau Penerapan](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
+- Hulu: Prinsip: [Integritas Definisi dan Batasan Anti-Pengelakan](#3-definition-integrity-and-anti-evasion-constraints); [Subcore 3-A, §4 Persyaratan Integritas Definisi](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4); [Subcore 3-A, §4.2 Ketidakpatuhan karena Pelemahan Struktural atau Penerapan](../../../../subcore_03.010_definition_structure.md#42-weakening-defeats-a-definition) (S3-A §4.2).
 - Hilir: katalog jenis pada bagian
   - [4.1](#41-common-evasion-patterns) sampai
   - [4.5](#45-uncertainty-integrity-and-non-exploitation-constraint);
-  - [5. Profil Temuan Ketidakpatuhan](#5-non-compliance-findings-violation-findings-and-standing);
+  - [Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing](#5-non-compliance-findings-violation-findings-and-standing);
   - [Subcore 3-C, bagian 7 — Standar Bukti Kepatuhan](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C);
   - [Subcore 3-C, bagian 5 — Keteramatan Persyaratan Ketertelusuran](../../../../subcore_03.030_burden_traceability_verification.md#5-observability-of-traceability-requirement) (S3-C);
   - [Subcore 8-D §4](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*pembukaan kembali sertifikasi keselarasan sistem dan rujukan anti-pengelakan*);
@@ -161,11 +194,13 @@ Reduksi terjadi ketika penerapan definisi menghasilkan sesuatu yang tidak memenu
 Bentuk pengelakan berikut—termasuk setiap bentuk reduksi—dilarang:
 
 - **Ukuran dan dokumen palsu** — mengklaim patuh berdasarkan apa yang diukur, dilaporkan, atau dicatat, bukan berdasarkan hasil yang diwajibkan definisi:
-  - mengganti ukuran, indikator, atau uraian dengan hal yang menyimpang dari pokok definisi tetapi tetap mengklaim hasil lulus;
-  - mengganti hasil nyata yang diwajibkan dengan hasil proksi, sebagian, atau perantara (*reduksi hasil*);
-  - mengoptimalkan skor atau ukuran dengan cara yang memperburuk hasil nyata yang diwajibkan definisi;
-  - menyajikan catatan, artefak, atau bukti yang secara material keliru menggambarkan tindakan sistem atau kepatuhannya;
-  - memenuhi persyaratan hanya dalam nama, struktur, atau proses tanpa menghasilkan dampak nyata yang diwajibkan definisi, termasuk menganggap pelaksanaan proses sudah cukup apa pun hasil nyatanya (*reduksi prosedural*) atau menganggap dokumentasi, struktur, maupun representasi sudah cukup tanpa dampak fungsional (*reduksi formal*) (lihat juga [§4.1.1 Permainan Label Formal dan Representasi](#411-formal-label-and-representation-gaming));
+  - Ukuran pengganti hasil :
+    - mengganti ukuran, indikator, atau uraian dengan hal yang menyimpang dari pokok definisi tetapi tetap mengklaim hasil lulus;
+    - mengganti hasil nyata yang diwajibkan dengan hasil proksi, sebagian, atau perantara (*reduksi hasil*);
+    - mengoptimalkan skor atau ukuran dengan cara yang memperburuk hasil nyata yang diwajibkan definisi;
+  - Catatan dan bentuk tanpa dampak :
+    - menyajikan catatan, artefak, atau bukti yang secara material keliru menggambarkan tindakan sistem atau kepatuhannya;
+    - memenuhi persyaratan hanya dalam nama, struktur, atau proses tanpa menghasilkan dampak nyata yang diwajibkan definisi, termasuk menganggap pelaksanaan proses sudah cukup apa pun hasil nyatanya (*reduksi prosedural*) atau menganggap dokumentasi, struktur, maupun representasi sudah cukup tanpa dampak fungsional (*reduksi formal*) (lihat juga [§4.1.1 Permainan Label Formal dan Representasi](#411-formal-label-and-representation-gaming));
 - **Trik cakupan dan batas** — mengatur apa yang dihitung dan kapan, agar bagian sulit tidak pernah diuji:
   - mempersempit penilaian atau penerapan agar unsur, dampak, atau kondisi sistem yang penting dikecualikan (*reduksi cakupan*);
   - melemahkan kondisi penilaian yang diwajibkan melalui penerapan selektif (*reduksi penilaian*);
@@ -191,6 +226,10 @@ Jika perubahan struktur formal bersifat material, terapkan [Bab Dua §19.6 Mempe
 
 <a id="42-cross-component-scope-integrity-constraint"></a>
 #### 4.2 Batasan Integritas Cakupan Lintas-Komponen
+
+*Keempat bagian definisi harus dipenuhi pada sistem yang sama, dalam kondisi yang sama, pada waktu yang sama. Lulus setiap bagian pada potongan yang berbeda tidak cukup.*
+
+[§14.1.1 Prinsip Anti-Segmentasi](../../../../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) Batasan ini menerapkan prinsip tersebut pada bagian definisi.
 
 [Subcore 3-A §4.1 Kondisi Inti Integritas](../../../../subcore_03.010_definition_structure.md#41-core-integrity-conditions) mensyaratkan semua komponen definisi (Ontologis (O), Pengukuran (M), Penilaian (A), dan Kepatuhan (C)) dipenuhi bersama pada sistem dan kondisi yang sama. Semuanya juga harus dipenuhi dalam kerangka waktu yang sama.
 
@@ -253,6 +292,38 @@ Jika ketidakpastian menghalangi pembuktian definitif kepatuhan atas komponen def
 
 ### 5. Temuan Ketidakpatuhan, Temuan Pelanggaran, dan Standing
 
+<!-- Trace labels pending localization. -->
+<details>
+<summary><strong><span style="color: #2563eb;">Ketertelusuran</span></strong></summary>
+
+- Upstream: [Ketidakpatuhan dari Perilaku Sistem yang Teramati](#4-non-compliance-from-observable-system-behavior); [Subcore 3-A, §4 Definition Integrity Requirement](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement) (S3-A §4).
+- Downstream:
+  - in this definition stack and in certification:
+    - [Subcore 3-C, section 4 — Definition Traceability Requirement](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C);
+    - [Subcore 8-B — System Alignment Certification](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - in the standing pipeline:
+    - [Subcore 10-A §3.2 Violation Event Types](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types) (S10-A §3.2);
+    - [Subcore 10-B — Standing Records](../../../../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-D — Standing Measurement](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D);
+    - [Subcore 10-F — Standing Effects and Integration](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F).
+- Read with: [Non-Compliance Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) — canonical O/M/A/C home for profile fields; [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad); [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
+
+</details>
+
+<br>
+
+*Temuan ketidakpatuhan menyatakan sistem gagal memenuhi definisi. Temuan itu masuk standing hanya sebagai temuan pelanggaran terverifikasi, setelah fakta menunjukkan kerugian, bahaya, atau kegagalan kewajiban dan lolos gerbang masukan terverifikasi. Temuan terhadap pelaku tertentu juga memerlukan kesalahan. Kesalahan jujur dicatat sebagai peristiwa dan diteruskan ke analisis akar penyebab. Catatan pelanggaran, Sumbu Pelanggaran, dan integrasi menjawab apa yang terjadi, seberapa buruk, dan apa yang menyusul. Profil temuan bersifat opsional untuk perutean dan audit.*
+
+Temuan ketidakpatuhan menurut Subcore ini atau definisi Bab Tiga yang digunakan menyatakan sistem atau definisi yang diterapkan gagal. Temuan itu sendiri bukan temuan pelanggaran dan tidak dengan sendirinya masuk standing.
+
+**From non-compliance to a violation finding**
+
+- Pertanyaan 1 — fakta diverifikasi menurut 3-A sampai 3-C dan menunjukkan kerugian, bahaya atau kegagalan kewajiban jenis [10-A §3.2](../../../../subcore_10.010_standing_record_event_types_fields_custody.md#32-violation-event-types). Setelah lolos [10-B §4.5](../../../../subcore_10.020_standing_assessment.md#45-verified-input-gate), itu temuan pelanggaran terverifikasi. Temuan terhadap pelaku tertentu memerlukan kaitan dan kesalahan terverifikasi berupa pengetahuan, niat, kecerobohan, atau kelalaian menurut [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records). Kesalahan jujur tidak membuka catatan pelaku; kerugian dicatat sebagai peristiwa untuk analisis akar penyebab. Jika kondisi institusi atau sistem membuat kesalahan itu mungkin terjadi, catatan dibuka atas institusi atau sistem itu ([§5.3](../../../../subcore_03.020_definition_integrity.md#53-standing-effects-for-sentients-and-institutions)). Wewenang pembukaan yang ditunjuk membuka atau memperbarui Catatan Standing pelanggaran menurut [10-B §4.7](../../../../subcore_10.020_standing_assessment.md#47-forum-boundary) dan [§7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
+- Pertanyaan 2 — [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) mengukur temuan pada Sumbu Pelanggaran dan menetapkan slot dari dampak terverifikasi.
+- Pertanyaan 3 — [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) mengintegrasikan temuan terukur; pemulihan, koreksi, dan kunci mengikuti [Bab Dua Belas](../../../../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+
+Siapa yang memikul, membuka dan menyimpan catatan bergantung pada subjek penilaian, status sertifikasi, serta Piagam Sistem atau Institusional yang mencakupnya. §§5.1–5.3 menangani kasus tersebut, §5.4 aturan operasional korpus implementasi bersama, §5.5 profil temuan, dan §5.6 peninjauan pelanggaran antikonstitusional.
+
 <a id="51-standing-effects-for-already-certified-systems"></a>
 
 #### 5.1 Dampak Standing bagi Sistem yang Sudah Bersertifikat
@@ -264,6 +335,9 @@ Sistem yang beroperasi di bawah sertifikasi, sertifikasi bersyarat, atau sertifi
 - Subcore 10-D mengukur temuan pelanggaran, dan Subcore 10-F menerapkan integrasi dan dampaknya.
 - Pembukaan kembali, pencabutan, atau konsekuensi sertifikasi lain tetap di bawah Subcore 8-D dan tidak menggantikan Catatan Standing sistem.
 
+<!-- Source links pending label localization. -->
+[10-B §7.5](../../../../subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject) · [Chapter Five §6](../../../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) · [10-D](../../../../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) · [10-F](../../../../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) · [8-D](../../../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)
+
 <a id="52-standing-effects-at-first-certification"></a>
 
 #### 5.2 Dampak Standing pada Sertifikasi Pertama
@@ -274,6 +348,9 @@ Bagian ini berlaku saat sistem masih dalam sertifikasi pertama Subcore 8-B dan b
 - Hasil itu tidak menghentikan masukan standing. Jika Catatan Sertifikasi Sistem menunjukkan temuan pelanggaran terverifikasi, catatan itu memasoknya menurut Subcore 8-F §6.2, dengan ketentuan yang sama seperti §5.1 dan hanya melalui gerbang masukan terverifikasi.
 - Temuan bahwa sistem belum selaras bukan pelanggaran dengan sendirinya.
 - Catatan pelanggaran terhadap operator atau pelaku lain juga memerlukan kesalahan terverifikasi menurut Subcore 10-B §6.3. Kesalahan jujur operator tidak membuka catatan pelanggaran terhadapnya.
+
+<!-- Source links pending label localization. -->
+[8-B](../../../../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [8-F §6.2](../../../../subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) · [10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records)
 
 <a id="53-standing-effects-for-sentients-and-institutions"></a>
 
@@ -297,6 +374,9 @@ Catatan Standing pelanggaran suatu institusi harus tetap dapat ditelusuri secara
 - jika tidak ada piagam yang mencakup Catatan Standing tersebut, Subcore 10-B §7.8.
 
 Terapkan kasus tersebut menurut Subcore 10-B dan 10-F. Profil temuan membantu perutean dan audit. Profil itu sendiri tidak menetapkan hasil standing, slot, kunci, gerbang, atau pemulihan.
+
+<!-- Source links pending label localization. -->
+[10-B §6.3](../../../../subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) · [10-D §4.2.2](../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) · [10-B §7.7](../../../../subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) · [10-B §7.8](../../../../subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)
 
 <a id="54-operational-constraints"></a>
 

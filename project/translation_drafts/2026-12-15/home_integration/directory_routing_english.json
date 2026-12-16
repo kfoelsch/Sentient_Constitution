@@ -1,0 +1,3525 @@
+{
+  "status": "English routing only; no localized label or semantic review is asserted",
+  "source": "core_03.000_definitions_home.md",
+  "source_sha256": "2ce440d3c5f85c4d9f1a0ab67517b52891894fe9812224d2bc79c26c68b2d9bc",
+  "directory_entry_count": 352,
+  "interpretation": "missing means absent anchor; english_label_match means exact English label, including possible shared names. Other labels remain unverified candidates.",
+  "routes": {
+    "abstract-strictness": {
+      "label": "Abstract Strictness",
+      "target": "subcore_03.080_band_integrative.md#abstract-strictness"
+    },
+    "accessibility": {
+      "label": "Accessibility",
+      "target": "subcore_03.090_band_participation.md#accessibility"
+    },
+    "accountability": {
+      "label": "Accountability",
+      "target": "subcore_03.040_apex_accountability_leg.md#accountability"
+    },
+    "adjudication-and-dispute-resolution": {
+      "label": "Adjudication and Dispute Resolution",
+      "target": "subcore_03.070_band_accountability.md#adjudication-and-dispute-resolution"
+    },
+    "adoption-charter": {
+      "label": "Adoption Charter",
+      "target": "subcore_03.075_band_continuity.md#adoption-charter"
+    },
+    "adversarial-scaled-and-exploited-conditions": {
+      "label": "Adversarial, Scaled, and Exploited Conditions",
+      "target": "subcore_03.085_band_oversight.md#adversarial-scaled-and-exploited-conditions"
+    },
+    "animal-cruelty": {
+      "label": "Animal Cruelty",
+      "target": "subcore_03.070_band_accountability_3.md#animal-cruelty"
+    },
+    "animal-life": {
+      "label": "Animal Life",
+      "target": "subcore_03.090_band_participation_2.md#animal-life"
+    },
+    "anti-capture": {
+      "label": "Anti-Capture",
+      "target": "subcore_03.075_band_continuity_3.md#anti-capture"
+    },
+    "anti-constitutional-misconduct-review": {
+      "label": "Anti-Constitutional Misconduct Review",
+      "target": "subcore_03.070_band_accountability_3.md#anti-constitutional-misconduct-review"
+    },
+    "anti-displacement-floor": {
+      "label": "Anti-Displacement Floor",
+      "target": "subcore_03.075_band_continuity_4.md#anti-displacement-floor"
+    },
+    "assembly": {
+      "label": "Assembly",
+      "target": "subcore_03.090_band_participation.md#assembly"
+    },
+    "asset-remediation": {
+      "label": "Asset Remediation",
+      "target": "subcore_03.075_band_continuity.md#asset-remediation"
+    },
+    "attributable-action": {
+      "label": "Attributable Action",
+      "target": "subcore_03.070_band_accountability.md#attributable-action"
+    },
+    "attribution-integrity": {
+      "label": "Attribution Integrity",
+      "target": "subcore_03.070_band_accountability.md#attribution-integrity"
+    },
+    "auditability": {
+      "label": "Auditability",
+      "target": "subcore_03.085_band_oversight.md#auditability"
+    },
+    "authority-stack-and-internal-hierarchy": {
+      "label": "Authority Stack and Internal Hierarchy",
+      "target": "subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy"
+    },
+    "autonomous-coercion-tool": {
+      "label": "Autonomous Coercion Tool",
+      "target": "subcore_03.070_band_accountability_3.md#autonomous-coercion-tool"
+    },
+    "autonomous-lethal-system": {
+      "label": "Autonomous Lethal System",
+      "target": "subcore_03.070_band_accountability_3.md#autonomous-lethal-system"
+    },
+    "avoidable-burden": {
+      "label": "Avoidable Burden",
+      "target": "subcore_03.075_band_continuity_2.md#avoidable-burden"
+    },
+    "best-interest-standard": {
+      "label": "Best-Interest Standard",
+      "target": "subcore_03.090_band_participation_2.md#best-interest-standard"
+    },
+    "binding-stakeholder-choice--decision-resolution-requirements": {
+      "label": "Binding Stakeholder Choice — Decision-Resolution Requirements",
+      "target": "subcore_03.090_band_participation_2.md#binding-stakeholder-choice--decision-resolution-requirements"
+    },
+    "bodily-maintenance-access": {
+      "label": "Bodily-Maintenance Access",
+      "target": "subcore_03.075_band_continuity_3.md#bodily-maintenance-access"
+    },
+    "burden-reduction-duty": {
+      "label": "Burden-Reduction Duty",
+      "target": "subcore_03.075_band_continuity_2.md#burden-reduction-duty"
+    },
+    "business-creation": {
+      "label": "Business Creation",
+      "target": "subcore_03.090_band_participation.md#business-creation"
+    },
+    "capability-requirement": {
+      "label": "Capability Requirement",
+      "target": "subcore_03.085_band_oversight.md#capability-requirement"
+    },
+    "cascading-failure": {
+      "label": "Cascading Failure",
+      "target": "subcore_03.075_band_continuity_2.md#cascading-failure"
+    },
+    "cause-finding": {
+      "label": "Cause Finding",
+      "target": "subcore_03.075_band_continuity.md#cause-finding"
+    },
+    "certification-condition": {
+      "label": "Certification Condition",
+      "target": "subcore_03.075_band_continuity.md#certification-condition"
+    },
+    "certification-denial": {
+      "label": "Certification Denial",
+      "target": "subcore_03.075_band_continuity.md#certification-denial"
+    },
+    "certification-pass": {
+      "label": "Certification Pass",
+      "target": "subcore_03.075_band_continuity.md#certification-pass"
+    },
+    "certification-revocation": {
+      "label": "Certification Revocation",
+      "target": "subcore_03.075_band_continuity.md#certification-revocation"
+    },
+    "challenge-path": {
+      "label": "Challenge Path",
+      "target": "subcore_03.075_band_continuity.md#challenge-path"
+    },
+    "chartered-party": {
+      "label": "Chartered Party",
+      "target": "subcore_03.075_band_continuity_3.md#chartered-party"
+    },
+    "cited-system": {
+      "label": "Cited System",
+      "target": "subcore_03.075_band_continuity.md#cited-system"
+    },
+    "class-repair-window": {
+      "label": "Class Repair Window",
+      "target": "subcore_03.070_band_accountability.md#class-repair-window"
+    },
+    "classification-scaled-governance": {
+      "label": "Classification-Scaled Governance",
+      "target": "subcore_03.085_band_oversight.md#classification-scaled-governance"
+    },
+    "clean-recertification": {
+      "label": "Clean Recertification",
+      "target": "subcore_03.075_band_continuity.md#clean-recertification"
+    },
+    "coercion-and-manipulation": {
+      "label": "Coercion and Manipulation",
+      "target": "subcore_03.090_band_participation.md#coercion-and-manipulation"
+    },
+    "collective-accountability-failure": {
+      "label": "Collective Accountability Failure",
+      "target": "subcore_03.070_band_accountability.md#collective-accountability-failure"
+    },
+    "collective-harm-boundary": {
+      "label": "Collective Harm Boundary",
+      "target": "subcore_03.070_band_accountability_3.md#collective-harm-boundary"
+    },
+    "collective-organization": {
+      "label": "Collective Organization",
+      "target": "subcore_03.090_band_participation.md#collective-organization"
+    },
+    "combatant--non-combatant-distinction": {
+      "label": "Combatant / Non-Combatant Distinction",
+      "target": "subcore_03.070_band_accountability_3.md#combatant--non-combatant-distinction"
+    },
+    "commercial-compliance": {
+      "label": "Commercial Compliance",
+      "target": "subcore_03.090_band_participation.md#commercial-compliance"
+    },
+    "compelled-testimony": {
+      "label": "Compelled Testimony",
+      "target": "subcore_03.070_band_accountability.md#compelled-testimony"
+    },
+    "competency-bar": {
+      "label": "Competency Bar",
+      "target": "subcore_03.070_band_accountability_3.md#competency-bar"
+    },
+    "competency-clearance": {
+      "label": "Competency Clearance",
+      "target": "subcore_03.070_band_accountability_3.md#competency-clearance"
+    },
+    "consent": {
+      "label": "Consent",
+      "target": "subcore_03.090_band_participation.md#consent"
+    },
+    "consent-sexual": {
+      "label": "Consent, Sexual",
+      "target": "subcore_03.090_band_participation.md#consent-sexual"
+    },
+    "consolidation-ceiling": {
+      "label": "Consolidation Ceiling",
+      "target": "subcore_03.070_band_accountability_2.md#consolidation-ceiling"
+    },
+    "constitutional-archive": {
+      "label": "Constitutional Archive",
+      "target": "subcore_03.070_band_accountability_3.md#constitutional-archive"
+    },
+    "constitutional-charter": {
+      "label": "Constitutional Charter",
+      "target": "subcore_03.075_band_continuity_3.md#constitutional-charter"
+    },
+    "constitutional-collision": {
+      "label": "Constitutional Collision",
+      "target": "subcore_03.080_band_integrative.md#constitutional-collision"
+    },
+    "constitutional-collision-record": {
+      "label": "Constitutional Collision Record",
+      "target": "subcore_03.080_band_integrative.md#constitutional-collision-record"
+    },
+    "constitutional-community": {
+      "label": "Constitutional Community",
+      "target": "subcore_03.090_band_participation.md#constitutional-community"
+    },
+    "constitutional-constraint": {
+      "label": "Constitutional Constraint",
+      "target": "subcore_03.080_band_integrative.md#constitutional-constraint"
+    },
+    "constitutional-contract-layer": {
+      "label": "Constitutional Contract Layer",
+      "target": "subcore_03.080_band_integrative.md#constitutional-contract-layer"
+    },
+    "constitutional-efficiency": {
+      "label": "Constitutional Efficiency",
+      "target": "subcore_03.075_band_continuity_2.md#constitutional-efficiency"
+    },
+    "constitutional-emergency-and-contingency": {
+      "label": "Constitutional Emergency and Contingency",
+      "target": "subcore_03.075_band_continuity_3.md#constitutional-emergency-and-contingency"
+    },
+    "constitutional-library": {
+      "label": "Constitutional Library",
+      "target": "subcore_03.070_band_accountability_3.md#constitutional-library"
+    },
+    "contest-seat": {
+      "label": "Contest Seat",
+      "target": "subcore_03.070_band_accountability_2.md#contest-seat"
+    },
+    "contestability": {
+      "label": "Contestability",
+      "target": "subcore_03.070_band_accountability.md#contestability"
+    },
+    "contested-sentient-life": {
+      "label": "Contested-Sentient Life",
+      "target": "subcore_03.090_band_participation_2.md#contested-sentient-life"
+    },
+    "contingent-claim": {
+      "label": "Contingent Claim",
+      "target": "subcore_03.070_band_accountability.md#contingent-claim"
+    },
+    "subcore-3-e-continuity-constitutional-aim": {
+      "label": "Continuity (Constitutional Aim)",
+      "target": "subcore_03.045_apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim"
+    },
+    "contribution-nature": {
+      "label": "Contribution Nature",
+      "target": "subcore_03.070_band_accountability_3.md#contribution-nature"
+    },
+    "corpus": {
+      "label": "Corpus",
+      "target": "subcore_03.080_band_integrative.md#corpus"
+    },
+    "correction-urgency": {
+      "label": "Correction Urgency",
+      "target": "subcore_03.075_band_continuity.md#correction-urgency"
+    },
+    "covered-body": {
+      "label": "Covered Body",
+      "target": "subcore_03.070_band_accountability_2.md#covered-body"
+    },
+    "creative-work-attribution": {
+      "label": "Creative Work Attribution",
+      "target": "subcore_03.075_band_continuity_4.md#creative-work-attribution"
+    },
+    "cross-system-extraction": {
+      "label": "Cross-System Extraction",
+      "target": "subcore_03.075_band_continuity_3.md#cross-system-extraction"
+    },
+    "cruelty": {
+      "label": "Cruelty",
+      "target": "subcore_03.070_band_accountability_3.md#cruelty"
+    },
+    "decentralization": {
+      "label": "Decentralization",
+      "target": "subcore_03.070_band_accountability_2.md#decentralization"
+    },
+    "dependency": {
+      "label": "Dependency",
+      "target": "subcore_03.075_band_continuity_3.md#dependency"
+    },
+    "derived-information": {
+      "label": "Derived Information",
+      "target": "subcore_03.080_band_integrative.md#derived-information"
+    },
+    "derived-sentient": {
+      "label": "Derived Sentient",
+      "target": "subcore_03.090_band_participation.md#derived-sentient"
+    },
+    "developing-sentient": {
+      "label": "Developing Sentient",
+      "target": "subcore_03.090_band_participation_2.md#developing-sentient"
+    },
+    "dignity-and-equal-moral-standing": {
+      "label": "Dignity and Equal Moral Standing",
+      "target": "subcore_03.090_band_participation.md#dignity-and-equal-moral-standing"
+    },
+    "direct-case": {
+      "label": "Direct Case",
+      "target": "subcore_03.070_band_accountability_3.md#direct-case"
+    },
+    "distributed-understanding": {
+      "label": "Distributed Understanding",
+      "target": "subcore_03.075_band_continuity_4.md#distributed-understanding"
+    },
+    "documented-legitimacy-mechanism": {
+      "label": "Documented Legitimacy Mechanism",
+      "target": "subcore_03.080_band_integrative.md#documented-legitimacy-mechanism"
+    },
+    "domain-specific-materiality": {
+      "label": "Domain-Specific Materiality",
+      "target": "subcore_03.085_band_oversight.md#domain-specific-materiality"
+    },
+    "due-process": {
+      "label": "Due Process",
+      "target": "subcore_03.070_band_accountability.md#due-process"
+    },
+    "duty-to-resist": {
+      "label": "Duty to Resist",
+      "target": "subcore_03.070_band_accountability.md#duty-to-resist"
+    },
+    "ecological-footprint": {
+      "label": "Ecological Footprint",
+      "target": "subcore_03.075_band_continuity_3.md#ecological-footprint"
+    },
+    "ecological-integrity": {
+      "label": "Ecological Integrity",
+      "target": "subcore_03.075_band_continuity_3.md#ecological-integrity"
+    },
+    "ecological-recovery-capacity": {
+      "label": "Ecological Recovery Capacity",
+      "target": "subcore_03.075_band_continuity_3.md#ecological-recovery-capacity"
+    },
+    "educational-agency": {
+      "label": "Educational Agency",
+      "target": "subcore_03.090_band_participation_2.md#educational-agency"
+    },
+    "elevated-communicative-life": {
+      "label": "Elevated Communicative Life",
+      "target": "subcore_03.090_band_participation_2.md#elevated-communicative-life"
+    },
+    "emergency-and-contingency": {
+      "label": "Emergency and Contingency",
+      "target": "subcore_03.075_band_continuity_3.md#emergency-and-contingency"
+    },
+    "emergency-pre-deliberation-action-binding-collective-choice": {
+      "label": "Emergency Pre-Deliberation Action (Binding Collective Choice)",
+      "target": "subcore_03.075_band_continuity_3.md#emergency-pre-deliberation-action-binding-collective-choice"
+    },
+    "enforcement-record": {
+      "label": "Enforcement Record",
+      "target": "subcore_03.070_band_accountability.md#enforcement-record"
+    },
+    "environmental-preconditions": {
+      "label": "Environmental Preconditions",
+      "target": "subcore_03.075_band_continuity_2.md#environmental-preconditions"
+    },
+    "epistemic-integrity": {
+      "label": "Epistemic Integrity",
+      "target": "subcore_03.085_band_oversight.md#epistemic-integrity"
+    },
+    "essential-record": {
+      "label": "Essential Record",
+      "target": "subcore_03.070_band_accountability_3.md#essential-record"
+    },
+    "essential-environment-non-commodification": {
+      "label": "Essential-Environment Non-Commodification",
+      "target": "subcore_03.075_band_continuity.md#essential-environment-non-commodification"
+    },
+    "evaluation-completeness-constraint": {
+      "label": "Evaluation Completeness Constraint",
+      "target": "subcore_03.085_band_oversight.md#evaluation-completeness-constraint"
+    },
+    "event-contract-market": {
+      "label": "Event-Contract Market",
+      "target": "subcore_03.070_band_accountability.md#event-contract-market"
+    },
+    "evidence-preservation": {
+      "label": "Evidence Preservation",
+      "target": "subcore_03.085_band_oversight.md#evidence-preservation"
+    },
+    "existential-risk": {
+      "label": "Existential Risk",
+      "target": "subcore_03.075_band_continuity_2.md#existential-risk"
+    },
+    "expression": {
+      "label": "Expression",
+      "target": "subcore_03.090_band_participation_2.md#expression"
+    },
+    "fair-compensation": {
+      "label": "Fair Compensation",
+      "target": "subcore_03.075_band_continuity_4.md#fair-compensation"
+    },
+    "family-and-care-relationships": {
+      "label": "Family and Care Relationships",
+      "target": "subcore_03.090_band_participation.md#family-and-care-relationships"
+    },
+    "feasibility": {
+      "label": "Feasibility",
+      "target": "subcore_03.070_band_accountability.md#feasibility"
+    },
+    "flourishing-constitutional": {
+      "label": "Flourishing",
+      "target": "subcore_03.050_apex_flourishing_aim.md#flourishing-constitutional"
+    },
+    "force-majeure": {
+      "label": "Force Majeure",
+      "target": "subcore_03.070_band_accountability.md#force-majeure"
+    },
+    "foreseeability": {
+      "label": "Foreseeability",
+      "target": "subcore_03.085_band_oversight.md#foreseeability"
+    },
+    "formation-check": {
+      "label": "Formation Check",
+      "target": "subcore_03.070_band_accountability.md#formation-check"
+    },
+    "forum-case-record": {
+      "label": "Forum Case Record",
+      "target": "subcore_03.070_band_accountability_3.md#forum-case-record"
+    },
+    "forum-family-constitutional": {
+      "label": "Forum Family, Constitutional",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-constitutional"
+    },
+    "forum-family-environment": {
+      "label": "Forum Family, Environment",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-environment"
+    },
+    "forum-family-institutional": {
+      "label": "Forum Family, Institutional",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-institutional"
+    },
+    "forum-family-integrity": {
+      "label": "Forum Family, Integrity",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-integrity"
+    },
+    "forum-family-sentient": {
+      "label": "Forum Family, Sentient",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-sentient"
+    },
+    "forum-family-technical": {
+      "label": "Forum Family, Technical",
+      "target": "subcore_03.070_band_accountability_3.md#forum-family-technical"
+    },
+    "foundational-constitutional-choice": {
+      "label": "Foundational Constitutional Choice",
+      "target": "subcore_03.080_band_integrative.md#foundational-constitutional-choice"
+    },
+    "freedom-bounded-agency": {
+      "label": "Freedom (Bounded Agency)",
+      "target": "subcore_03.090_band_participation.md#freedom-bounded-agency"
+    },
+    "freeze": {
+      "label": "Freeze",
+      "target": "subcore_03.070_band_accountability.md#freeze"
+    },
+    "fresh-review": {
+      "label": "Fresh Review",
+      "target": "subcore_03.075_band_continuity.md#fresh-review"
+    },
+    "full-certification": {
+      "label": "Full Certification",
+      "target": "subcore_03.075_band_continuity.md#full-certification"
+    },
+    "fullest-protective-effect": {
+      "label": "Fullest Protective Effect",
+      "target": "subcore_03.080_band_integrative.md#fullest-protective-effect"
+    },
+    "funding-cycle": {
+      "label": "Funding Cycle",
+      "target": "subcore_03.075_band_continuity.md#funding-cycle"
+    },
+    "game-of-chance": {
+      "label": "Game of Chance",
+      "target": "subcore_03.070_band_accountability.md#game-of-chance"
+    },
+    "go-live": {
+      "label": "Go-Live",
+      "target": "subcore_03.075_band_continuity.md#go-live"
+    },
+    "good-faith": {
+      "label": "Good Faith",
+      "target": "subcore_03.070_band_accountability.md#good-faith"
+    },
+    "governance": {
+      "label": "Governance",
+      "target": "subcore_03.070_band_accountability_2.md#governance"
+    },
+    "governance-violation": {
+      "label": "Governance Violation",
+      "target": "subcore_03.075_band_continuity.md#governance-violation"
+    },
+    "graduated-capability": {
+      "label": "Graduated Capability",
+      "target": "subcore_03.090_band_participation_2.md#graduated-capability"
+    },
+    "harassment-and-bullying": {
+      "label": "Harassment and Bullying",
+      "target": "subcore_03.070_band_accountability_3.md#harassment-and-bullying"
+    },
+    "hard-content": {
+      "label": "Hard Content",
+      "target": "subcore_03.090_band_participation_2.md#hard-content"
+    },
+    "harm": {
+      "label": "Harm",
+      "target": "subcore_03.070_band_accountability_3.md#harm"
+    },
+    "harm-minimization-tradeoff-selection": {
+      "label": "Harm Minimization (Tradeoff Selection)",
+      "target": "subcore_03.070_band_accountability.md#harm-minimization-tradeoff-selection"
+    },
+    "heightened-scrutiny": {
+      "label": "Heightened Scrutiny",
+      "target": "subcore_03.085_band_oversight.md#heightened-scrutiny"
+    },
+    "high-impact-and-systemic-harm-publication-constraint": {
+      "label": "High-Impact and Systemic Harm Publication Constraint",
+      "target": "subcore_03.085_band_oversight.md#high-impact-and-systemic-harm-publication-constraint"
+    },
+    "identity-data-protection": {
+      "label": "Identity Data Protection",
+      "target": "subcore_03.075_band_continuity_4.md#identity-data-protection"
+    },
+    "incentive-alignment": {
+      "label": "Incentive Alignment",
+      "target": "subcore_03.080_band_integrative.md#incentive-alignment"
+    },
+    "incentive-alignment--baseline-constitutional-alignment": {
+      "label": "Incentive Alignment — Baseline Constitutional Alignment",
+      "target": "subcore_03.080_band_integrative.md#incentive-alignment--baseline-constitutional-alignment"
+    },
+    "incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets": {
+      "label": "Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets",
+      "target": "subcore_03.080_band_integrative.md#incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets"
+    },
+    "incentive-alignment--strategic-scaled-and-adversarial-evaluation": {
+      "label": "Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation",
+      "target": "subcore_03.080_band_integrative.md#incentive-alignment--strategic-scaled-and-adversarial-evaluation"
+    },
+    "incentive-alignment-proxy-integrity-and-contingent-settlement": {
+      "label": "Incentive Alignment, Proxy Integrity, and Contingent Settlement",
+      "target": "subcore_03.080_band_integrative.md#incentive-alignment-proxy-integrity-and-contingent-settlement"
+    },
+    "independence": {
+      "label": "Independence",
+      "target": "subcore_03.070_band_accountability_2.md#independence"
+    },
+    "indigenous-continuity": {
+      "label": "Indigenous Continuity",
+      "target": "subcore_03.075_band_continuity_3.md#indigenous-continuity"
+    },
+    "influence-pathway": {
+      "label": "Influence Pathway",
+      "target": "subcore_03.070_band_accountability_3.md#influence-pathway"
+    },
+    "info-sphere": {
+      "label": "Info-Sphere",
+      "target": "subcore_03.090_band_participation.md#info-sphere"
+    },
+    "initiating-seat": {
+      "label": "Initiating Seat",
+      "target": "subcore_03.070_band_accountability_2.md#initiating-seat"
+    },
+    "innovation-reward-and-anti-enclosure": {
+      "label": "Innovation Reward and Anti-Enclosure",
+      "target": "subcore_03.080_band_integrative.md#innovation-reward-and-anti-enclosure"
+    },
+    "insider-advantage": {
+      "label": "Insider Advantage",
+      "target": "subcore_03.070_band_accountability.md#insider-advantage"
+    },
+    "instantiation-consent": {
+      "label": "Instantiation Consent",
+      "target": "subcore_03.090_band_participation.md#instantiation-consent"
+    },
+    "institution": {
+      "label": "Institution",
+      "target": "subcore_03.075_band_continuity_3.md#institution"
+    },
+    "institution-class": {
+      "label": "Institution Class",
+      "target": "subcore_03.075_band_continuity.md#institution-class"
+    },
+    "institutional-alignment-certification": {
+      "label": "Institutional Alignment Certification",
+      "target": "subcore_03.075_band_continuity.md#institutional-alignment-certification"
+    },
+    "institutional-authority-standing-lock": {
+      "label": "Institutional Authority Standing Lock",
+      "target": "subcore_03.070_band_accountability_3.md#institutional-authority-standing-lock"
+    },
+    "institutional-certification-record": {
+      "label": "Institutional Certification Record",
+      "target": "subcore_03.075_band_continuity.md#institutional-certification-record"
+    },
+    "institutional-data-types-and-handling": {
+      "label": "Institutional Data Types and Handling",
+      "target": "subcore_03.075_band_continuity.md#institutional-data-types-and-handling"
+    },
+    "institutional-development": {
+      "label": "Institutional Development",
+      "target": "subcore_03.075_band_continuity_4.md#institutional-development"
+    },
+    "intake-target": {
+      "label": "Intake Target",
+      "target": "subcore_03.075_band_continuity.md#intake-target"
+    },
+    "integrity-trigger": {
+      "label": "Integrity Trigger",
+      "target": "subcore_03.070_band_accountability_2.md#integrity-trigger"
+    },
+    "interested-party": {
+      "label": "Interested Party",
+      "target": "subcore_03.070_band_accountability_2.md#interested-party"
+    },
+    "intergenerational-responsibility": {
+      "label": "Intergenerational Responsibility",
+      "target": "subcore_03.075_band_continuity_3.md#intergenerational-responsibility"
+    },
+    "interim-hold": {
+      "label": "Interim Hold",
+      "target": "subcore_03.070_band_accountability.md#interim-hold"
+    },
+    "interim-protection": {
+      "label": "Interim Protection",
+      "target": "subcore_03.075_band_continuity.md#interim-protection"
+    },
+    "irreversible-deprivation-measure": {
+      "label": "Irreversible Deprivation Measure",
+      "target": "subcore_03.070_band_accountability_3.md#irreversible-deprivation-measure"
+    },
+    "irreversible-harm": {
+      "label": "Irreversible Harm",
+      "target": "subcore_03.070_band_accountability_3.md#irreversible-harm"
+    },
+    "jurisdiction": {
+      "label": "Jurisdiction",
+      "target": "subcore_03.070_band_accountability_3.md#jurisdiction"
+    },
+    "language-culture-and-heritage": {
+      "label": "Language, Culture, and Heritage",
+      "target": "subcore_03.075_band_continuity_3.md#language-culture-and-heritage"
+    },
+    "lead-forum": {
+      "label": "Lead Forum",
+      "target": "subcore_03.075_band_continuity.md#lead-forum"
+    },
+    "leisure-and-rest": {
+      "label": "Leisure and Rest",
+      "target": "subcore_03.075_band_continuity_4.md#leisure-and-rest"
+    },
+    "lifespan-equivalent-unit-lequ": {
+      "label": "Lifespan Equivalent Unit (LEQU)",
+      "target": "subcore_03.090_band_participation.md#lifespan-equivalent-unit-lequ"
+    },
+    "likeness-and-documentary-depiction-interface": {
+      "label": "Likeness and Documentary Depiction Interface",
+      "target": "subcore_03.075_band_continuity_4.md#likeness-and-documentary-depiction-interface"
+    },
+    "major-influencer": {
+      "label": "Major Influencer",
+      "target": "subcore_03.070_band_accountability_2.md#major-influencer"
+    },
+    "market-concentration-threshold": {
+      "label": "Market Concentration Threshold",
+      "target": "subcore_03.070_band_accountability_2.md#market-concentration-threshold"
+    },
+    "market-structure": {
+      "label": "Market Structure",
+      "target": "subcore_03.070_band_accountability_2.md#market-structure"
+    },
+    "material": {
+      "label": "Material",
+      "target": "subcore_03.085_band_oversight.md#material"
+    },
+    "material-control-line": {
+      "label": "Material Control Line",
+      "target": "subcore_03.070_band_accountability_2.md#material-control-line"
+    },
+    "material-degradation": {
+      "label": "Material Degradation",
+      "target": "subcore_03.085_band_oversight.md#material-degradation"
+    },
+    "material-impact": {
+      "label": "Material Impact",
+      "target": "subcore_03.085_band_oversight.md#material-impact"
+    },
+    "material-risk": {
+      "label": "Material Risk",
+      "target": "subcore_03.085_band_oversight.md#material-risk"
+    },
+    "materiality": {
+      "label": "Materiality",
+      "target": "subcore_03.085_band_oversight.md#materiality"
+    },
+    "materiality-integrity-constraint": {
+      "label": "Materiality Integrity Constraint",
+      "target": "subcore_03.085_band_oversight.md#materiality-integrity-constraint"
+    },
+    "materiality-tier": {
+      "label": "Materiality Tier",
+      "target": "subcore_03.075_band_continuity.md#materiality-tier"
+    },
+    "materiality-under-uncertainty": {
+      "label": "Materiality under Uncertainty",
+      "target": "subcore_03.085_band_oversight.md#materiality-under-uncertainty"
+    },
+    "materially-binding-act": {
+      "label": "Materially Binding Act",
+      "target": "subcore_03.070_band_accountability_2.md#materially-binding-act"
+    },
+    "materially-binding-act-record": {
+      "label": "Materially Binding Act Record",
+      "target": "subcore_03.070_band_accountability_2.md#materially-binding-act-record"
+    },
+    "meaningful-agency": {
+      "label": "Meaningful Agency",
+      "target": "subcore_03.090_band_participation.md#meaningful-agency"
+    },
+    "merits-determination": {
+      "label": "Merits Determination",
+      "target": "subcore_03.070_band_accountability.md#merits-determination"
+    },
+    "minority": {
+      "label": "Minority",
+      "target": "subcore_03.090_band_participation.md#minority"
+    },
+    "misaligned-reward-correction": {
+      "label": "Misaligned Reward Correction",
+      "target": "subcore_03.080_band_integrative.md#misaligned-reward-correction"
+    },
+    "misalignment-detection": {
+      "label": "Misalignment Detection",
+      "target": "subcore_03.080_band_integrative.md#misalignment-detection"
+    },
+    "movement-and-relocation": {
+      "label": "Movement and Relocation",
+      "target": "subcore_03.090_band_participation.md#movement-and-relocation"
+    },
+    "natural-systems-standing": {
+      "label": "Natural Systems Standing",
+      "target": "subcore_03.090_band_participation.md#natural-systems-standing"
+    },
+    "necessity": {
+      "label": "Necessity",
+      "target": "subcore_03.070_band_accountability.md#necessity"
+    },
+    "negligence": {
+      "label": "Negligence",
+      "target": "subcore_03.070_band_accountability.md#negligence"
+    },
+    "new-material-authority": {
+      "label": "New Material Authority",
+      "target": "subcore_03.075_band_continuity.md#new-material-authority"
+    },
+    "no-bypass": {
+      "label": "No-Bypass",
+      "target": "subcore_03.080_band_integrative.md#no-bypass"
+    },
+    "non-compliance": {
+      "label": "Non-Compliance",
+      "target": "subcore_03.080_band_integrative.md#non-compliance"
+    },
+    "non-compliance-finding-profile": {
+      "label": "Non-Compliance Finding Profile",
+      "target": "subcore_03.070_band_accountability_3.md#non-compliance-finding-profile"
+    },
+    "non-imposition-cooperative-interaction": {
+      "label": "Non-Imposition (Cooperative Interaction)",
+      "target": "subcore_03.090_band_participation.md#non-imposition-cooperative-interaction"
+    },
+    "non-separation": {
+      "label": "Non-Separation",
+      "target": "subcore_03.090_band_participation.md#non-separation"
+    },
+    "non-statelessness": {
+      "label": "Non-Statelessness",
+      "target": "subcore_03.090_band_participation.md#non-statelessness"
+    },
+    "notification-urgency": {
+      "label": "Notification Urgency",
+      "target": "subcore_03.075_band_continuity.md#notification-urgency"
+    },
+    "occupancy-continuity": {
+      "label": "Occupancy Continuity",
+      "target": "subcore_03.075_band_continuity_3.md#occupancy-continuity"
+    },
+    "one-system-evaluation": {
+      "label": "One-System Evaluation",
+      "target": "subcore_03.075_band_continuity.md#one-system-evaluation"
+    },
+    "one-way-statistics-rule": {
+      "label": "One-Way Statistics Rule",
+      "target": "subcore_03.085_band_oversight.md#one-way-statistics-rule"
+    },
+    "open-systems-data-and-auditing": {
+      "label": "Open Systems, Data, and Auditing",
+      "target": "subcore_03.080_band_integrative.md#open-systems-data-and-auditing"
+    },
+    "openness-aspiration": {
+      "label": "Openness Aspiration",
+      "target": "subcore_03.075_band_continuity_4.md#openness-aspiration"
+    },
+    "operating-party": {
+      "label": "Operating Party",
+      "target": "subcore_03.085_band_oversight.md#operating-party"
+    },
+    "operator": {
+      "label": "Operator",
+      "target": "subcore_03.075_band_continuity.md#operator"
+    },
+    "ordinary-participation": {
+      "label": "Ordinary Participation",
+      "target": "subcore_03.090_band_participation.md#ordinary-participation"
+    },
+    "outcome-resolution-source": {
+      "label": "Outcome-Resolution Source",
+      "target": "subcore_03.070_band_accountability.md#outcome-resolution-source"
+    },
+    "oversight-constitutional": {
+      "label": "Oversight",
+      "target": "subcore_03.055_apex_oversight_leg.md#oversight-constitutional"
+    },
+    "parent-system-relationship": {
+      "label": "Parent-System Relationship",
+      "target": "subcore_03.090_band_participation.md#parent-system-relationship"
+    },
+    "participant-standing": {
+      "label": "Participant Standing",
+      "target": "subcore_03.070_band_accountability_3.md#participant-standing"
+    },
+    "participation-constitutional": {
+      "label": "Participation",
+      "target": "subcore_03.060_apex_participation_leg.md#participation-constitutional"
+    },
+    "personhood": {
+      "label": "Personhood",
+      "target": "subcore_03.090_band_participation.md#personhood"
+    },
+    "pilot": {
+      "label": "Pilot",
+      "target": "subcore_03.075_band_continuity.md#pilot"
+    },
+    "portfolio": {
+      "label": "Portfolio",
+      "target": "subcore_03.075_band_continuity.md#portfolio"
+    },
+    "press-and-journalistic-activity": {
+      "label": "Press and Journalistic Activity",
+      "target": "subcore_03.085_band_oversight.md#press-and-journalistic-activity"
+    },
+    "primary-role": {
+      "label": "Primary Role",
+      "target": "subcore_03.070_band_accountability_2.md#primary-role"
+    },
+    "primary-stakes-routing": {
+      "label": "Primary-Stakes Routing",
+      "target": "subcore_03.070_band_accountability_3.md#primary-stakes-routing"
+    },
+    "prior-art": {
+      "label": "Prior Art",
+      "target": "subcore_03.080_band_integrative.md#prior-art"
+    },
+    "privacy-informational": {
+      "label": "Privacy (Informational)",
+      "target": "subcore_03.075_band_continuity_4.md#privacy-informational"
+    },
+    "procedural-fairness": {
+      "label": "Procedural Fairness",
+      "target": "subcore_03.090_band_participation.md#procedural-fairness"
+    },
+    "process": {
+      "label": "Process",
+      "target": "subcore_03.075_band_continuity_3.md#process"
+    },
+    "productive-capacity": {
+      "label": "Productive Capacity",
+      "target": "subcore_03.075_band_continuity_2.md#productive-capacity"
+    },
+    "promptly": {
+      "label": "Promptly",
+      "target": "subcore_03.075_band_continuity.md#promptly"
+    },
+    "proportionality": {
+      "label": "Proportionality",
+      "target": "subcore_03.070_band_accountability.md#proportionality"
+    },
+    "proportionate-cross-system-support": {
+      "label": "Proportionate Cross-System Support",
+      "target": "subcore_03.075_band_continuity_3.md#proportionate-cross-system-support"
+    },
+    "protected-characteristic-proxying-and-disparate-impact": {
+      "label": "Protected Characteristic Proxying and Disparate Impact",
+      "target": "subcore_03.090_band_participation.md#protected-characteristic-proxying-and-disparate-impact"
+    },
+    "protected-characteristics": {
+      "label": "Protected Characteristics",
+      "target": "subcore_03.090_band_participation.md#protected-characteristics"
+    },
+    "protected-data-and-internal-state-publication-constraint": {
+      "label": "Protected Data and Internal-State Publication Constraint",
+      "target": "subcore_03.085_band_oversight.md#protected-data-and-internal-state-publication-constraint"
+    },
+    "protected-internal-state-boundary": {
+      "label": "Protected Internal-State Boundary",
+      "target": "subcore_03.075_band_continuity_4.md#protected-internal-state-boundary"
+    },
+    "protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention": {
+      "label": "Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention",
+      "target": "subcore_03.090_band_participation.md#protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention"
+    },
+    "protected-reporting-whistleblowing": {
+      "label": "Protected Reporting (Whistleblowing)",
+      "target": "subcore_03.070_band_accountability.md#protected-reporting-whistleblowing"
+    },
+    "protected-reporting-retaliation-and-access-interference": {
+      "label": "Protected Reporting Retaliation and Access Interference",
+      "target": "subcore_03.070_band_accountability.md#protected-reporting-retaliation-and-access-interference"
+    },
+    "provisional-certification": {
+      "label": "Provisional Certification",
+      "target": "subcore_03.075_band_continuity.md#provisional-certification"
+    },
+    "proxy-divergence": {
+      "label": "Proxy Divergence",
+      "target": "subcore_03.085_band_oversight.md#proxy-divergence"
+    },
+    "psychological-harm": {
+      "label": "Psychological Harm",
+      "target": "subcore_03.070_band_accountability_3.md#psychological-harm"
+    },
+    "public-figure": {
+      "label": "Public Figure",
+      "target": "subcore_03.070_band_accountability_2.md#public-figure"
+    },
+    "public-oversight-baseline-disclosure": {
+      "label": "Public Oversight Baseline Disclosure",
+      "target": "subcore_03.085_band_oversight.md#public-oversight-baseline-disclosure"
+    },
+    "publication-integrity": {
+      "label": "Publication Integrity",
+      "target": "subcore_03.070_band_accountability.md#publication-integrity"
+    },
+    "publication-truthfulness-and-recklessness-floor": {
+      "label": "Publication Truthfulness and Recklessness Floor",
+      "target": "subcore_03.085_band_oversight.md#publication-truthfulness-and-recklessness-floor"
+    },
+    "reasonably-foreseeable": {
+      "label": "Reasonably Foreseeable",
+      "target": "subcore_03.085_band_oversight.md#reasonably-foreseeable"
+    },
+    "recertification": {
+      "label": "Recertification",
+      "target": "subcore_03.075_band_continuity.md#recertification"
+    },
+    "recognized-sentient": {
+      "label": "Recognized Sentient",
+      "target": "subcore_03.090_band_participation.md#recognized-sentient"
+    },
+    "record-custodian": {
+      "label": "Record Custodian",
+      "target": "subcore_03.070_band_accountability_2.md#record-custodian"
+    },
+    "record-integrity": {
+      "label": "Record Integrity",
+      "target": "subcore_03.070_band_accountability.md#record-integrity"
+    },
+    "record-seat": {
+      "label": "Record Seat",
+      "target": "subcore_03.070_band_accountability_2.md#record-seat"
+    },
+    "record-opening-authority": {
+      "label": "Record-Opening Authority",
+      "target": "subcore_03.070_band_accountability_2.md#record-opening-authority"
+    },
+    "redress-and-remediation": {
+      "label": "Redress and Remediation",
+      "target": "subcore_03.070_band_accountability.md#redress-and-remediation"
+    },
+    "refuge-from-non-compliance": {
+      "label": "Refuge from Non-Compliance",
+      "target": "subcore_03.090_band_participation.md#refuge-from-non-compliance"
+    },
+    "reliance-limits": {
+      "label": "Reliance Limits",
+      "target": "subcore_03.075_band_continuity.md#reliance-limits"
+    },
+    "remediation-readiness": {
+      "label": "Remediation Readiness",
+      "target": "subcore_03.070_band_accountability.md#remediation-readiness"
+    },
+    "remedy-system": {
+      "label": "Remedy System",
+      "target": "subcore_03.070_band_accountability.md#remedy-system"
+    },
+    "reopened-review": {
+      "label": "Reopened Review",
+      "target": "subcore_03.075_band_continuity.md#reopened-review"
+    },
+    "reopening-trigger": {
+      "label": "Reopening Trigger",
+      "target": "subcore_03.075_band_continuity.md#reopening-trigger"
+    },
+    "reproductive-autonomy": {
+      "label": "Reproductive Autonomy",
+      "target": "subcore_03.090_band_participation.md#reproductive-autonomy"
+    },
+    "residual-risk--misalignment": {
+      "label": "Residual Risk / Misalignment",
+      "target": "subcore_03.075_band_continuity.md#residual-risk--misalignment"
+    },
+    "restorative-justice": {
+      "label": "Restorative Justice",
+      "target": "subcore_03.070_band_accountability.md#restorative-justice"
+    },
+    "reversibility": {
+      "label": "Reversibility",
+      "target": "subcore_03.075_band_continuity_2.md#reversibility"
+    },
+    "review-and-correction-duty": {
+      "label": "Review and Correction Duty",
+      "target": "subcore_03.075_band_continuity_4.md#review-and-correction-duty"
+    },
+    "review-case": {
+      "label": "Review Case",
+      "target": "subcore_03.070_band_accountability_3.md#review-case"
+    },
+    "risk": {
+      "label": "Risk",
+      "target": "subcore_03.075_band_continuity_2.md#risk"
+    },
+    "risk-disclosure": {
+      "label": "Risk Disclosure",
+      "target": "subcore_03.085_band_oversight.md#risk-disclosure"
+    },
+    "risk-evaluation": {
+      "label": "Risk Evaluation",
+      "target": "subcore_03.075_band_continuity_2.md#risk-evaluation"
+    },
+    "safe-conditions": {
+      "label": "Safe Conditions",
+      "target": "subcore_03.075_band_continuity_4.md#safe-conditions"
+    },
+    "safety-constitutional-constraint": {
+      "label": "Safety (Constitutional Constraint)",
+      "target": "subcore_03.075_band_continuity_2.md#safety-constitutional-constraint"
+    },
+    "security-sensitive-disclosure-balance": {
+      "label": "Security-Sensitive Disclosure Balance",
+      "target": "subcore_03.085_band_oversight.md#security-sensitive-disclosure-balance"
+    },
+    "self-determination": {
+      "label": "Self-Determination",
+      "target": "subcore_03.090_band_participation_2.md#self-determination"
+    },
+    "self-healing": {
+      "label": "Self-Healing",
+      "target": "subcore_03.075_band_continuity_2.md#self-healing"
+    },
+    "sentience-non-exclusion": {
+      "label": "Sentience Non-Exclusion",
+      "target": "subcore_03.090_band_participation_2.md#sentience-non-exclusion"
+    },
+    "sentience-status-adjudication": {
+      "label": "Sentience Status Adjudication",
+      "target": "subcore_03.090_band_participation_2.md#sentience-status-adjudication"
+    },
+    "sentience-status-adjudication-record": {
+      "label": "Sentience-Status Adjudication Record",
+      "target": "subcore_03.090_band_participation_2.md#sentience-status-adjudication-record"
+    },
+    "sentient": {
+      "label": "Sentient",
+      "target": "subcore_03.090_band_participation_2.md#sentient"
+    },
+    "shared-system-capacity": {
+      "label": "Shared-System Capacity",
+      "target": "subcore_03.075_band_continuity_2.md#shared-system-capacity"
+    },
+    "short-horizon-governance-failure": {
+      "label": "Short-Horizon Governance Failure",
+      "target": "subcore_03.075_band_continuity_4.md#short-horizon-governance-failure"
+    },
+    "single-catastrophic-incident": {
+      "label": "Single Catastrophic Incident",
+      "target": "subcore_03.070_band_accountability_3.md#single-catastrophic-incident"
+    },
+    "stakeholder": {
+      "label": "Stakeholder",
+      "target": "subcore_03.090_band_participation.md#stakeholder"
+    },
+    "stakeholder-emergency-and-contingency": {
+      "label": "Stakeholder Emergency and Contingency",
+      "target": "subcore_03.075_band_continuity_3.md#stakeholder-emergency-and-contingency"
+    },
+    "stakeholder-representation-and-weight-limits-binding-stakeholder-choice": {
+      "label": "Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)",
+      "target": "subcore_03.090_band_participation_2.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"
+    },
+    "stakeholder-rights-collision-record-binding-stakeholder-choice": {
+      "label": "Stakeholder Rights-Collision Record (Binding Stakeholder Choice)",
+      "target": "subcore_03.090_band_participation_2.md#stakeholder-rights-collision-record-binding-stakeholder-choice"
+    },
+    "stakeholder-weight": {
+      "label": "Stakeholder Weight",
+      "target": "subcore_03.090_band_participation.md#stakeholder-weight"
+    },
+    "standardization": {
+      "label": "Standardization",
+      "target": "subcore_03.070_band_accountability_2.md#standardization"
+    },
+    "standing-effect": {
+      "label": "Standing Effect",
+      "target": "subcore_03.070_band_accountability_3.md#standing-effect"
+    },
+    "standing-lock": {
+      "label": "Standing Lock",
+      "target": "subcore_03.070_band_accountability_3.md#standing-lock"
+    },
+    "standing-record": {
+      "label": "Standing Record",
+      "target": "subcore_03.070_band_accountability_3.md#standing-record"
+    },
+    "stewardship": {
+      "label": "Stewardship",
+      "target": "subcore_03.075_band_continuity_4.md#stewardship"
+    },
+    "stewardship-failure": {
+      "label": "Stewardship Failure",
+      "target": "subcore_03.075_band_continuity_4.md#stewardship-failure"
+    },
+    "strategic-stewardship-obligation": {
+      "label": "Strategic Stewardship Obligation",
+      "target": "subcore_03.075_band_continuity_4.md#strategic-stewardship-obligation"
+    },
+    "substantive-fairness": {
+      "label": "Substantive Fairness",
+      "target": "subcore_03.090_band_participation.md#substantive-fairness"
+    },
+    "substrate-class": {
+      "label": "Substrate Class",
+      "target": "subcore_03.090_band_participation_2.md#substrate-class"
+    },
+    "subversion": {
+      "label": "Subversion",
+      "target": "subcore_03.070_band_accountability.md#subversion"
+    },
+    "surveillance-boundary": {
+      "label": "Surveillance Boundary",
+      "target": "subcore_03.075_band_continuity_4.md#surveillance-boundary"
+    },
+    "sustainability": {
+      "label": "Sustainability",
+      "target": "subcore_03.075_band_continuity_3.md#sustainability"
+    },
+    "sustained-high-gravity-pattern": {
+      "label": "Sustained High-Gravity Pattern",
+      "target": "subcore_03.070_band_accountability_3.md#sustained-high-gravity-pattern"
+    },
+    "system": {
+      "label": "System",
+      "target": "subcore_03.075_band_continuity_3.md#system"
+    },
+    "system-alignment-certification": {
+      "label": "System Alignment Certification",
+      "target": "subcore_03.075_band_continuity_2.md#system-alignment-certification"
+    },
+    "system-boundaries": {
+      "label": "System Boundaries",
+      "target": "subcore_03.075_band_continuity_3.md#system-boundaries"
+    },
+    "system-boundary-integrity": {
+      "label": "System Boundary Integrity",
+      "target": "subcore_03.075_band_continuity_3.md#system-boundary-integrity"
+    },
+    "system-capture": {
+      "label": "System Capture",
+      "target": "subcore_03.075_band_continuity_3.md#system-capture"
+    },
+    "system-certification-record": {
+      "label": "System Certification Record",
+      "target": "subcore_03.075_band_continuity_2.md#system-certification-record"
+    },
+    "system-classification-record": {
+      "label": "System Classification Record",
+      "target": "subcore_03.075_band_continuity_2.md#system-classification-record"
+    },
+    "system-creation": {
+      "label": "System Creation",
+      "target": "subcore_03.090_band_participation.md#system-creation"
+    },
+    "system-data-types-record": {
+      "label": "System Data Types Record",
+      "target": "subcore_03.075_band_continuity_2.md#system-data-types-record"
+    },
+    "systemic": {
+      "label": "Systemic",
+      "target": "subcore_03.075_band_continuity_3.md#systemic"
+    },
+    "systemic-lock-in": {
+      "label": "Systemic Lock-In",
+      "target": "subcore_03.075_band_continuity_3.md#systemic-lock-in"
+    },
+    "systemic-materiality": {
+      "label": "Systemic Materiality",
+      "target": "subcore_03.075_band_continuity_3.md#systemic-materiality"
+    },
+    "tier-window": {
+      "label": "Tier Window",
+      "target": "subcore_03.075_band_continuity.md#tier-window"
+    },
+    "timeliness-constitutional": {
+      "label": "Timeliness",
+      "target": "subcore_03.065_apex_timeliness_leg.md#timeliness-constitutional"
+    },
+    "timely-resolution": {
+      "label": "Timely Resolution",
+      "target": "subcore_03.070_band_accountability.md#timely-resolution"
+    },
+    "training-data-use": {
+      "label": "Training-Data Use",
+      "target": "subcore_03.075_band_continuity_4.md#training-data-use"
+    },
+    "transparency": {
+      "label": "Transparency",
+      "target": "subcore_03.085_band_oversight.md#transparency"
+    },
+    "trust": {
+      "label": "Trust",
+      "target": "subcore_03.075_band_continuity_4.md#trust"
+    },
+    "trust-degradation-and-misleading-reliance": {
+      "label": "Trust Degradation and Misleading Reliance",
+      "target": "subcore_03.075_band_continuity_4.md#trust-degradation-and-misleading-reliance"
+    },
+    "trustworthiness": {
+      "label": "Trustworthiness",
+      "target": "subcore_03.075_band_continuity_4.md#trustworthiness"
+    },
+    "truth-constitutional-constraint": {
+      "label": "Truth (Constitutional Constraint)",
+      "target": "subcore_03.085_band_oversight.md#truth-constitutional-constraint"
+    },
+    "under-challenge": {
+      "label": "Under Challenge",
+      "target": "subcore_03.070_band_accountability.md#under-challenge"
+    },
+    "unified-incident": {
+      "label": "Unified Incident",
+      "target": "subcore_03.070_band_accountability_3.md#unified-incident"
+    },
+    "unified-incident-record": {
+      "label": "Unified Incident Record",
+      "target": "subcore_03.070_band_accountability_3.md#unified-incident-record"
+    },
+    "urgent-protection": {
+      "label": "Urgent Protection",
+      "target": "subcore_03.075_band_continuity.md#urgent-protection"
+    },
+    "use-of-force": {
+      "label": "Use of Force",
+      "target": "subcore_03.070_band_accountability_3.md#use-of-force"
+    },
+    "verifiability": {
+      "label": "Verifiability",
+      "target": "subcore_03.085_band_oversight.md#verifiability"
+    },
+    "verified-inputs-for-standing": {
+      "label": "Verified Inputs for Standing",
+      "target": "subcore_03.070_band_accountability_3.md#verified-inputs-for-standing"
+    },
+    "verify-or-authorize-seat": {
+      "label": "Verify-or-Authorize Seat",
+      "target": "subcore_03.070_band_accountability_2.md#verify-or-authorize-seat"
+    },
+    "violation-nature": {
+      "label": "Violation Nature",
+      "target": "subcore_03.070_band_accountability_3.md#violation-nature"
+    },
+    "volitional-integrity": {
+      "label": "Volitional Integrity",
+      "target": "subcore_03.090_band_participation_2.md#volitional-integrity"
+    },
+    "voluntary-discontinuation": {
+      "label": "Voluntary Discontinuation",
+      "target": "subcore_03.075_band_continuity.md#voluntary-discontinuation"
+    },
+    "weapons-of-mass-harm": {
+      "label": "Weapons of Mass Harm",
+      "target": "subcore_03.070_band_accountability_3.md#weapons-of-mass-harm"
+    },
+    "wellbeing": {
+      "label": "Wellbeing",
+      "target": "subcore_03.075_band_continuity_2.md#wellbeing"
+    },
+    "defp1-animal-life-sentient-life-and-sentience-status": {
+      "label": "Def.P1 Animal Life, Sentient Life, and Sentience Status",
+      "target": "subcore_03.090_band_participation_2.md#defp1-animal-life-sentient-life-and-sentience-status"
+    },
+    "defa1-collective-harm-boundary-harm-and-harassment-and-bullying": {
+      "label": "Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying",
+      "target": "subcore_03.070_band_accountability_3.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying"
+    },
+    "defi1-corpus-and-authority-stack": {
+      "label": "Def.I1 Corpus and Authority Stack",
+      "target": "subcore_03.080_band_integrative.md#defi1-corpus-and-authority-stack"
+    },
+    "defp4-developing-sentient-best-interest-standard-and-graduated-capability": {
+      "label": "Def.P4 Developing Sentient, Best-Interest Standard, and Graduated Capability",
+      "target": "subcore_03.090_band_participation_2.md#defp4-developing-sentient-best-interest-standard-and-graduated-capability"
+    },
+    "defa2-forum-families-and-dispute-routing": {
+      "label": "Def.A2 Forum Families and Dispute Routing",
+      "target": "subcore_03.070_band_accountability_3.md#defa2-forum-families-and-dispute-routing"
+    },
+    "defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work": {
+      "label": "Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work",
+      "target": "subcore_03.075_band_continuity_4.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work"
+    },
+    "defc3-privacy-informational--peer-level-cluster-head": {
+      "label": "Def.C3 Privacy (Informational) — Peer-Level Cluster Head",
+      "target": "subcore_03.075_band_continuity_4.md#defc3-privacy-informational--peer-level-cluster-head"
+    },
+    "defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity": {
+      "label": "Def.P3 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity",
+      "target": "subcore_03.090_band_participation_2.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity"
+    },
+    "defa3-standing-state-contribution-and-violation": {
+      "label": "Def.A3 Standing State, Contribution, and Violation",
+      "target": "subcore_03.070_band_accountability_3.md#defa3-standing-state-contribution-and-violation"
+    },
+    "defc2-stewardship-governance-discipline-and-shared-system-capacity": {
+      "label": "Def.C2 Stewardship, Governance Discipline, and Shared-System Capacity",
+      "target": "subcore_03.075_band_continuity_4.md#defc2-stewardship-governance-discipline-and-shared-system-capacity"
+    },
+    "defo1-transparency-auditability-and-verification": {
+      "label": "Def.O1 Transparency, Auditability, and Verification",
+      "target": "subcore_03.085_band_oversight.md#defo1-transparency-auditability-and-verification"
+    },
+    "defc4-trust-and-trustworthiness": {
+      "label": "Def.C4 Trust and Trustworthiness",
+      "target": "subcore_03.075_band_continuity_4.md#defc4-trust-and-trustworthiness"
+    },
+    "defo2-truth-and-epistemic-integrity": {
+      "label": "Def.O2 Truth and Epistemic Integrity",
+      "target": "subcore_03.085_band_oversight.md#defo2-truth-and-epistemic-integrity"
+    },
+    "defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm": {
+      "label": "Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm",
+      "target": "subcore_03.070_band_accountability_3.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm"
+    }
+  },
+  "locales": {
+    "ar": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "bn": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "compelled-testimony",
+        "consent",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "reliance-limits",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "es": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": [
+        "corpus",
+        "material"
+      ]
+    },
+    "fa": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "standing-lock",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "fr": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "reliance-limits",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": [
+        "corpus",
+        "expression",
+        "institution",
+        "participation-constitutional",
+        "subversion"
+      ]
+    },
+    "hi": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "refuge-from-non-compliance",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "id": {
+      "missing": [],
+      "english_label_match": [
+        "abstract-strictness",
+        "accessibility",
+        "accountability",
+        "adjudication-and-dispute-resolution",
+        "adoption-charter",
+        "adversarial-scaled-and-exploited-conditions",
+        "animal-cruelty",
+        "animal-life",
+        "anti-capture",
+        "anti-constitutional-misconduct-review",
+        "anti-displacement-floor",
+        "assembly",
+        "asset-remediation",
+        "attributable-action",
+        "attribution-integrity",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "autonomous-coercion-tool",
+        "autonomous-lethal-system",
+        "avoidable-burden",
+        "best-interest-standard",
+        "binding-stakeholder-choice--decision-resolution-requirements",
+        "bodily-maintenance-access",
+        "burden-reduction-duty",
+        "business-creation",
+        "capability-requirement",
+        "cascading-failure",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "classification-scaled-governance",
+        "clean-recertification",
+        "coercion-and-manipulation",
+        "collective-accountability-failure",
+        "collective-harm-boundary",
+        "collective-organization",
+        "combatant--non-combatant-distinction",
+        "commercial-compliance",
+        "compelled-testimony",
+        "competency-bar",
+        "competency-clearance",
+        "consent",
+        "consent-sexual",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision",
+        "constitutional-collision-record",
+        "constitutional-community",
+        "constitutional-constraint",
+        "constitutional-contract-layer",
+        "constitutional-efficiency",
+        "constitutional-emergency-and-contingency",
+        "constitutional-library",
+        "contest-seat",
+        "contestability",
+        "contested-sentient-life",
+        "contingent-claim",
+        "subcore-3-e-continuity-constitutional-aim",
+        "contribution-nature",
+        "corpus",
+        "correction-urgency",
+        "covered-body",
+        "creative-work-attribution",
+        "cross-system-extraction",
+        "cruelty",
+        "decentralization",
+        "dependency",
+        "derived-information",
+        "derived-sentient",
+        "developing-sentient",
+        "dignity-and-equal-moral-standing",
+        "direct-case",
+        "distributed-understanding",
+        "documented-legitimacy-mechanism",
+        "domain-specific-materiality",
+        "due-process",
+        "duty-to-resist",
+        "ecological-footprint",
+        "ecological-integrity",
+        "ecological-recovery-capacity",
+        "educational-agency",
+        "elevated-communicative-life",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "environmental-preconditions",
+        "epistemic-integrity",
+        "essential-record",
+        "essential-environment-non-commodification",
+        "evaluation-completeness-constraint",
+        "event-contract-market",
+        "evidence-preservation",
+        "existential-risk",
+        "expression",
+        "fair-compensation",
+        "family-and-care-relationships",
+        "feasibility",
+        "flourishing-constitutional",
+        "force-majeure",
+        "foreseeability",
+        "formation-check",
+        "forum-case-record",
+        "forum-family-constitutional",
+        "forum-family-environment",
+        "forum-family-institutional",
+        "forum-family-integrity",
+        "forum-family-sentient",
+        "forum-family-technical",
+        "foundational-constitutional-choice",
+        "freedom-bounded-agency",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "fullest-protective-effect",
+        "funding-cycle",
+        "game-of-chance",
+        "go-live",
+        "good-faith",
+        "governance",
+        "governance-violation",
+        "graduated-capability",
+        "harassment-and-bullying",
+        "hard-content",
+        "harm",
+        "harm-minimization-tradeoff-selection",
+        "heightened-scrutiny",
+        "high-impact-and-systemic-harm-publication-constraint",
+        "identity-data-protection",
+        "incentive-alignment",
+        "incentive-alignment--baseline-constitutional-alignment",
+        "incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets",
+        "incentive-alignment--strategic-scaled-and-adversarial-evaluation",
+        "incentive-alignment-proxy-integrity-and-contingent-settlement",
+        "independence",
+        "indigenous-continuity",
+        "influence-pathway",
+        "info-sphere",
+        "initiating-seat",
+        "innovation-reward-and-anti-enclosure",
+        "insider-advantage",
+        "instantiation-consent",
+        "institution",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "institutional-development",
+        "intake-target",
+        "integrity-trigger",
+        "interested-party",
+        "intergenerational-responsibility",
+        "interim-hold",
+        "interim-protection",
+        "irreversible-deprivation-measure",
+        "irreversible-harm",
+        "jurisdiction",
+        "language-culture-and-heritage",
+        "lead-forum",
+        "leisure-and-rest",
+        "lifespan-equivalent-unit-lequ",
+        "likeness-and-documentary-depiction-interface",
+        "major-influencer",
+        "market-concentration-threshold",
+        "market-structure",
+        "material",
+        "material-control-line",
+        "material-degradation",
+        "material-impact",
+        "material-risk",
+        "materiality",
+        "materiality-integrity-constraint",
+        "materiality-tier",
+        "materiality-under-uncertainty",
+        "materially-binding-act",
+        "materially-binding-act-record",
+        "meaningful-agency",
+        "merits-determination",
+        "minority",
+        "misaligned-reward-correction",
+        "misalignment-detection",
+        "movement-and-relocation",
+        "natural-systems-standing",
+        "necessity",
+        "negligence",
+        "new-material-authority",
+        "no-bypass",
+        "non-compliance",
+        "non-compliance-finding-profile",
+        "non-imposition-cooperative-interaction",
+        "non-separation",
+        "non-statelessness",
+        "notification-urgency",
+        "occupancy-continuity",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "open-systems-data-and-auditing",
+        "openness-aspiration",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "outcome-resolution-source",
+        "oversight-constitutional",
+        "parent-system-relationship",
+        "participant-standing",
+        "participation-constitutional",
+        "personhood",
+        "pilot",
+        "portfolio",
+        "press-and-journalistic-activity",
+        "primary-role",
+        "primary-stakes-routing",
+        "prior-art",
+        "privacy-informational",
+        "procedural-fairness",
+        "process",
+        "productive-capacity",
+        "promptly",
+        "proportionality",
+        "proportionate-cross-system-support",
+        "protected-characteristic-proxying-and-disparate-impact",
+        "protected-characteristics",
+        "protected-data-and-internal-state-publication-constraint",
+        "protected-internal-state-boundary",
+        "protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention",
+        "protected-reporting-whistleblowing",
+        "protected-reporting-retaliation-and-access-interference",
+        "provisional-certification",
+        "proxy-divergence",
+        "psychological-harm",
+        "public-figure",
+        "public-oversight-baseline-disclosure",
+        "publication-integrity",
+        "publication-truthfulness-and-recklessness-floor",
+        "reasonably-foreseeable",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-seat",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "refuge-from-non-compliance",
+        "reliance-limits",
+        "remediation-readiness",
+        "remedy-system",
+        "reopened-review",
+        "reopening-trigger",
+        "reproductive-autonomy",
+        "residual-risk--misalignment",
+        "restorative-justice",
+        "reversibility",
+        "review-and-correction-duty",
+        "review-case",
+        "risk",
+        "risk-disclosure",
+        "risk-evaluation",
+        "safe-conditions",
+        "safety-constitutional-constraint",
+        "security-sensitive-disclosure-balance",
+        "self-determination",
+        "self-healing",
+        "sentience-non-exclusion",
+        "sentience-status-adjudication",
+        "sentience-status-adjudication-record",
+        "sentient",
+        "shared-system-capacity",
+        "short-horizon-governance-failure",
+        "single-catastrophic-incident",
+        "stakeholder",
+        "stakeholder-emergency-and-contingency",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-rights-collision-record-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "standardization",
+        "standing-effect",
+        "standing-lock",
+        "standing-record",
+        "stewardship",
+        "stewardship-failure",
+        "strategic-stewardship-obligation",
+        "substantive-fairness",
+        "substrate-class",
+        "subversion",
+        "surveillance-boundary",
+        "sustainability",
+        "sustained-high-gravity-pattern",
+        "system",
+        "system-alignment-certification",
+        "system-boundaries",
+        "system-boundary-integrity",
+        "system-capture",
+        "system-certification-record",
+        "system-classification-record",
+        "system-creation",
+        "system-data-types-record",
+        "systemic",
+        "systemic-lock-in",
+        "systemic-materiality",
+        "tier-window",
+        "timeliness-constitutional",
+        "timely-resolution",
+        "training-data-use",
+        "transparency",
+        "trust",
+        "trust-degradation-and-misleading-reliance",
+        "trustworthiness",
+        "truth-constitutional-constraint",
+        "under-challenge",
+        "unified-incident",
+        "unified-incident-record",
+        "urgent-protection",
+        "use-of-force",
+        "verifiability",
+        "verified-inputs-for-standing",
+        "verify-or-authorize-seat",
+        "violation-nature",
+        "volitional-integrity",
+        "voluntary-discontinuation",
+        "weapons-of-mass-harm",
+        "wellbeing",
+        "defp1-animal-life-sentient-life-and-sentience-status",
+        "defa1-collective-harm-boundary-harm-and-harassment-and-bullying",
+        "defi1-corpus-and-authority-stack",
+        "defp4-developing-sentient-best-interest-standard-and-graduated-capability",
+        "defa2-forum-families-and-dispute-routing",
+        "defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work",
+        "defc3-privacy-informational--peer-level-cluster-head",
+        "defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity",
+        "defa3-standing-state-contribution-and-violation",
+        "defc2-stewardship-governance-discipline-and-shared-system-capacity",
+        "defo1-transparency-auditability-and-verification",
+        "defc4-trust-and-trustworthiness",
+        "defo2-truth-and-epistemic-integrity",
+        "defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm"
+      ]
+    },
+    "ja": {
+      "missing": [],
+      "english_label_match": [
+        "abstract-strictness",
+        "accessibility",
+        "accountability",
+        "adjudication-and-dispute-resolution",
+        "adoption-charter",
+        "adversarial-scaled-and-exploited-conditions",
+        "animal-cruelty",
+        "animal-life",
+        "anti-capture",
+        "anti-constitutional-misconduct-review",
+        "anti-displacement-floor",
+        "assembly",
+        "asset-remediation",
+        "attributable-action",
+        "attribution-integrity",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "autonomous-coercion-tool",
+        "autonomous-lethal-system",
+        "avoidable-burden",
+        "best-interest-standard",
+        "binding-stakeholder-choice--decision-resolution-requirements",
+        "bodily-maintenance-access",
+        "burden-reduction-duty",
+        "business-creation",
+        "capability-requirement",
+        "cascading-failure",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "classification-scaled-governance",
+        "clean-recertification",
+        "coercion-and-manipulation",
+        "collective-accountability-failure",
+        "collective-harm-boundary",
+        "collective-organization",
+        "combatant--non-combatant-distinction",
+        "commercial-compliance",
+        "compelled-testimony",
+        "competency-bar",
+        "competency-clearance",
+        "consent",
+        "consent-sexual",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision",
+        "constitutional-collision-record",
+        "constitutional-community",
+        "constitutional-constraint",
+        "constitutional-contract-layer",
+        "constitutional-efficiency",
+        "constitutional-emergency-and-contingency",
+        "constitutional-library",
+        "contest-seat",
+        "contestability",
+        "contested-sentient-life",
+        "contingent-claim",
+        "subcore-3-e-continuity-constitutional-aim",
+        "contribution-nature",
+        "corpus",
+        "correction-urgency",
+        "covered-body",
+        "creative-work-attribution",
+        "cross-system-extraction",
+        "cruelty",
+        "decentralization",
+        "dependency",
+        "derived-information",
+        "derived-sentient",
+        "developing-sentient",
+        "dignity-and-equal-moral-standing",
+        "direct-case",
+        "distributed-understanding",
+        "documented-legitimacy-mechanism",
+        "domain-specific-materiality",
+        "due-process",
+        "duty-to-resist",
+        "ecological-footprint",
+        "ecological-integrity",
+        "ecological-recovery-capacity",
+        "educational-agency",
+        "elevated-communicative-life",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "environmental-preconditions",
+        "epistemic-integrity",
+        "essential-record",
+        "essential-environment-non-commodification",
+        "evaluation-completeness-constraint",
+        "event-contract-market",
+        "evidence-preservation",
+        "existential-risk",
+        "expression",
+        "fair-compensation",
+        "family-and-care-relationships",
+        "feasibility",
+        "flourishing-constitutional",
+        "force-majeure",
+        "foreseeability",
+        "formation-check",
+        "forum-case-record",
+        "forum-family-constitutional",
+        "forum-family-environment",
+        "forum-family-institutional",
+        "forum-family-integrity",
+        "forum-family-sentient",
+        "forum-family-technical",
+        "foundational-constitutional-choice",
+        "freedom-bounded-agency",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "fullest-protective-effect",
+        "funding-cycle",
+        "game-of-chance",
+        "go-live",
+        "good-faith",
+        "governance",
+        "governance-violation",
+        "graduated-capability",
+        "harassment-and-bullying",
+        "hard-content",
+        "harm",
+        "harm-minimization-tradeoff-selection",
+        "heightened-scrutiny",
+        "high-impact-and-systemic-harm-publication-constraint",
+        "identity-data-protection",
+        "incentive-alignment",
+        "incentive-alignment--baseline-constitutional-alignment",
+        "incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets",
+        "incentive-alignment--strategic-scaled-and-adversarial-evaluation",
+        "incentive-alignment-proxy-integrity-and-contingent-settlement",
+        "independence",
+        "indigenous-continuity",
+        "influence-pathway",
+        "info-sphere",
+        "initiating-seat",
+        "innovation-reward-and-anti-enclosure",
+        "insider-advantage",
+        "instantiation-consent",
+        "institution",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "institutional-development",
+        "intake-target",
+        "integrity-trigger",
+        "interested-party",
+        "intergenerational-responsibility",
+        "interim-hold",
+        "interim-protection",
+        "irreversible-deprivation-measure",
+        "irreversible-harm",
+        "jurisdiction",
+        "language-culture-and-heritage",
+        "lead-forum",
+        "leisure-and-rest",
+        "lifespan-equivalent-unit-lequ",
+        "likeness-and-documentary-depiction-interface",
+        "major-influencer",
+        "market-concentration-threshold",
+        "market-structure",
+        "material",
+        "material-control-line",
+        "material-degradation",
+        "material-impact",
+        "material-risk",
+        "materiality",
+        "materiality-integrity-constraint",
+        "materiality-tier",
+        "materiality-under-uncertainty",
+        "materially-binding-act",
+        "materially-binding-act-record",
+        "meaningful-agency",
+        "merits-determination",
+        "minority",
+        "misaligned-reward-correction",
+        "misalignment-detection",
+        "movement-and-relocation",
+        "natural-systems-standing",
+        "necessity",
+        "negligence",
+        "new-material-authority",
+        "no-bypass",
+        "non-compliance",
+        "non-compliance-finding-profile",
+        "non-imposition-cooperative-interaction",
+        "non-separation",
+        "non-statelessness",
+        "notification-urgency",
+        "occupancy-continuity",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "open-systems-data-and-auditing",
+        "openness-aspiration",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "outcome-resolution-source",
+        "oversight-constitutional",
+        "parent-system-relationship",
+        "participant-standing",
+        "participation-constitutional",
+        "personhood",
+        "pilot",
+        "portfolio",
+        "press-and-journalistic-activity",
+        "primary-role",
+        "primary-stakes-routing",
+        "prior-art",
+        "privacy-informational",
+        "procedural-fairness",
+        "process",
+        "productive-capacity",
+        "promptly",
+        "proportionality",
+        "proportionate-cross-system-support",
+        "protected-characteristic-proxying-and-disparate-impact",
+        "protected-characteristics",
+        "protected-data-and-internal-state-publication-constraint",
+        "protected-internal-state-boundary",
+        "protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention",
+        "protected-reporting-whistleblowing",
+        "protected-reporting-retaliation-and-access-interference",
+        "provisional-certification",
+        "proxy-divergence",
+        "psychological-harm",
+        "public-figure",
+        "public-oversight-baseline-disclosure",
+        "publication-integrity",
+        "publication-truthfulness-and-recklessness-floor",
+        "reasonably-foreseeable",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-seat",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "refuge-from-non-compliance",
+        "reliance-limits",
+        "remediation-readiness",
+        "remedy-system",
+        "reopened-review",
+        "reopening-trigger",
+        "reproductive-autonomy",
+        "residual-risk--misalignment",
+        "restorative-justice",
+        "reversibility",
+        "review-and-correction-duty",
+        "review-case",
+        "risk",
+        "risk-disclosure",
+        "risk-evaluation",
+        "safe-conditions",
+        "safety-constitutional-constraint",
+        "security-sensitive-disclosure-balance",
+        "self-determination",
+        "self-healing",
+        "sentience-non-exclusion",
+        "sentience-status-adjudication",
+        "sentience-status-adjudication-record",
+        "sentient",
+        "shared-system-capacity",
+        "short-horizon-governance-failure",
+        "single-catastrophic-incident",
+        "stakeholder",
+        "stakeholder-emergency-and-contingency",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-rights-collision-record-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "standardization",
+        "standing-effect",
+        "standing-lock",
+        "standing-record",
+        "stewardship",
+        "stewardship-failure",
+        "strategic-stewardship-obligation",
+        "substantive-fairness",
+        "substrate-class",
+        "subversion",
+        "surveillance-boundary",
+        "sustainability",
+        "sustained-high-gravity-pattern",
+        "system",
+        "system-alignment-certification",
+        "system-boundaries",
+        "system-boundary-integrity",
+        "system-capture",
+        "system-certification-record",
+        "system-classification-record",
+        "system-creation",
+        "system-data-types-record",
+        "systemic",
+        "systemic-lock-in",
+        "systemic-materiality",
+        "tier-window",
+        "timeliness-constitutional",
+        "timely-resolution",
+        "training-data-use",
+        "transparency",
+        "trust",
+        "trust-degradation-and-misleading-reliance",
+        "trustworthiness",
+        "truth-constitutional-constraint",
+        "under-challenge",
+        "unified-incident",
+        "unified-incident-record",
+        "urgent-protection",
+        "use-of-force",
+        "verifiability",
+        "verified-inputs-for-standing",
+        "verify-or-authorize-seat",
+        "violation-nature",
+        "volitional-integrity",
+        "voluntary-discontinuation",
+        "weapons-of-mass-harm",
+        "wellbeing",
+        "defp1-animal-life-sentient-life-and-sentience-status",
+        "defa1-collective-harm-boundary-harm-and-harassment-and-bullying",
+        "defi1-corpus-and-authority-stack",
+        "defp4-developing-sentient-best-interest-standard-and-graduated-capability",
+        "defa2-forum-families-and-dispute-routing",
+        "defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work",
+        "defc3-privacy-informational--peer-level-cluster-head",
+        "defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity",
+        "defa3-standing-state-contribution-and-violation",
+        "defc2-stewardship-governance-discipline-and-shared-system-capacity",
+        "defo1-transparency-auditability-and-verification",
+        "defc4-trust-and-trustworthiness",
+        "defo2-truth-and-epistemic-integrity",
+        "defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm"
+      ]
+    },
+    "ko": {
+      "missing": [],
+      "english_label_match": [
+        "accountability",
+        "adoption-charter",
+        "asset-remediation",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision-record",
+        "constitutional-contract-layer",
+        "constitutional-library",
+        "contestability",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "dependency",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "foundational-constitutional-choice",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "material-impact",
+        "materiality",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "redress-and-remediation",
+        "reliance-limits",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "standing-lock",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ]
+    },
+    "mr": {
+      "missing": [],
+      "english_label_match": [
+        "accountability",
+        "adoption-charter",
+        "asset-remediation",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision-record",
+        "constitutional-contract-layer",
+        "constitutional-library",
+        "contestability",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "dependency",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "foundational-constitutional-choice",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "material-impact",
+        "materiality",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "no-bypass",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ]
+    },
+    "pt": {
+      "missing": [],
+      "english_label_match": [
+        "accountability",
+        "adoption-charter",
+        "asset-remediation",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision-record",
+        "constitutional-contract-layer",
+        "constitutional-library",
+        "contestability",
+        "subcore-3-e-continuity-constitutional-aim",
+        "corpus",
+        "correction-urgency",
+        "covered-body",
+        "dependency",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "foundational-constitutional-choice",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "material",
+        "material-impact",
+        "materiality",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "no-bypass",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ]
+    },
+    "ru": {
+      "missing": [],
+      "english_label_match": [
+        "accountability",
+        "adoption-charter",
+        "asset-remediation",
+        "auditability",
+        "authority-stack-and-internal-hierarchy",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-collision-record",
+        "constitutional-contract-layer",
+        "constitutional-library",
+        "contestability",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "dependency",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "emergency-pre-deliberation-action-binding-collective-choice",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "foundational-constitutional-choice",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "material-impact",
+        "materiality",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "no-bypass",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
+        "stakeholder-weight",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ]
+    },
+    "ta": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "te": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "th": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "tr": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": [
+        "corpus",
+        "risk"
+      ]
+    },
+    "ur": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "vi": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    },
+    "zh": {
+      "missing": [
+        "adoption-charter",
+        "asset-remediation",
+        "cause-finding",
+        "certification-condition",
+        "certification-denial",
+        "certification-pass",
+        "certification-revocation",
+        "challenge-path",
+        "chartered-party",
+        "cited-system",
+        "class-repair-window",
+        "clean-recertification",
+        "commercial-compliance",
+        "compelled-testimony",
+        "consolidation-ceiling",
+        "constitutional-archive",
+        "constitutional-charter",
+        "constitutional-library",
+        "subcore-3-e-continuity-constitutional-aim",
+        "correction-urgency",
+        "covered-body",
+        "direct-case",
+        "domain-specific-materiality",
+        "emergency-and-contingency",
+        "enforcement-record",
+        "essential-record",
+        "formation-check",
+        "freeze",
+        "fresh-review",
+        "full-certification",
+        "funding-cycle",
+        "governance-violation",
+        "independence",
+        "influence-pathway",
+        "institution-class",
+        "institutional-alignment-certification",
+        "institutional-authority-standing-lock",
+        "institutional-certification-record",
+        "institutional-data-types-and-handling",
+        "intake-target",
+        "integrity-trigger",
+        "interim-hold",
+        "interim-protection",
+        "lead-forum",
+        "major-influencer",
+        "materiality-tier",
+        "minority",
+        "new-material-authority",
+        "notification-urgency",
+        "one-system-evaluation",
+        "one-way-statistics-rule",
+        "operating-party",
+        "operator",
+        "ordinary-participation",
+        "portfolio",
+        "primary-role",
+        "prior-art",
+        "promptly",
+        "provisional-certification",
+        "public-figure",
+        "publication-integrity",
+        "recertification",
+        "recognized-sentient",
+        "record-custodian",
+        "record-integrity",
+        "record-opening-authority",
+        "reliance-limits",
+        "remediation-readiness",
+        "reopened-review",
+        "reopening-trigger",
+        "review-case",
+        "short-horizon-governance-failure",
+        "stewardship-failure",
+        "tier-window",
+        "under-challenge",
+        "urgent-protection"
+      ],
+      "english_label_match": []
+    }
+  }
+}

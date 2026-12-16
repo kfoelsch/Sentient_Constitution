@@ -31,7 +31,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-A (este arquivo)** — estrutura das definições O/M/A/C e alinhamento de componentes: toda definição conecta o componente **Ontológico (O)** (o que é), o registro de **Medição (M)** entrelaçado ao dever de **Avaliação (A)** (como deve ser medida e avaliada) e a **Conformidade (C)** (o que deve ser verdadeiro) ([§3 Componentes da Definição e Satisfação Conjunta](../../../../subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 Requisito de Integridade da Definição](../../../../subcore_03.010_definition_structure.md#4-definition-integrity-requirement)).
 > - **Subcore 3-B** — integridade das definições, evasão e não conformidade ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — ônus da prova, rastreabilidade das definições, observabilidade, verificação sob limites de segurança e acessibilidade da verificação ([Ônus da Prova, Rastreabilidade e Verificação](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
-> - **Chapter Three** — vocabulário comum para medição, avaliação e conformidade (definições independentes, agrupadas e em pacote nas seções 1–3 dos cinco arquivos de faixa da Tétrade e dos arquivos de objetivos constitucionais: [Flourishing aim](../../../../subcore_03.050_apex_flourishing_aim.md), [Oversight](../../../../subcore_03.085_band_oversight.md), [Participation](../../../../subcore_03.090_band_participation.md), [Accountability](../../../../subcore_03.070_band_accountability.md), [Continuity](../../../../subcore_03.075_band_continuity.md), [Integrative](../../../../subcore_03.080_band_integrative.md)); ordem de leitura e mapa em [Chapter Three Part A](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
+> - **Capítulo Três e Subnúcleos 3-D a 3-O** — vocabulário comum para medição, avaliação e conformidade: um arquivo de ápice para cada objetivo e perna ([Subnúcleo 3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) a 3-I) e um arquivo de faixa para cada faixa ([Subnúcleo 3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions) a 3-J); a ordem de leitura e o mapa estão no [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
 > - **CJS** — definições operacionais para termos que atravessam implementações ([CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef), biblioteca de agrupamentos operacionais); aplicam os locais canônicos de Chapter Three — não os redefinem. Taxonomias e protocolos de domínio em **CS**, **CI** e **CF** seguem a mesma regra.
 >
 > Navegação adicional:
@@ -45,28 +45,28 @@ O Subcore 3-A é o local constitucional que detém a **estrutura das definiçõe
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Finalidade, Papel e Escopo
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Upstream:
-  - [Preamble §1 The Model](../../../../core_00.000_preamble.md#the-model);
-  - [Chapter Two §1 Purpose, Role, and Scope](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
-- Tetrad leg(s): **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](../../../../core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
-- Downstream:
-  - within this Subcore:
-    - [§3.2 Measurement Components](#32-measurement-components-m--how-it-must-be-measured) and
-    - [§3.3 Assessment Components](#33-assessment-components-a--how-it-must-be-assessed) (*Measurement (M) register interwoven with the assessment duty; O/M/A/C entry shape used by Chapter Three's definitions*);
-    - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement);
-  - in the rest of the definition stack:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Chapter Three Compass and Definition Map](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
-- Read with:
-  - [Chapter One — constitutional owner register](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
-  - [Authority Stack and Internal Hierarchy](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
-  - [Constitutional Constraint](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
+- Origem:
+  - [Preâmbulo §1 O Modelo](../../../../core_00.000_preamble.md#the-model);
+  - [Capítulo Dois §1 Propósito, Papel e Escopo](../../../../core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*valores e restrições a que esta estrutura de definições serve*);
+  - [Capítulo Dois §14.2 Camada de Definição e Disciplinas Exigidas](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*o Capítulo Três e seu subnúcleo regem o significado, a avaliação e as condições de satisfação de cada termo*).
+- Pernas da tétrade: **supervisão**, **responsabilização** (as definições devem ser avaliáveis e exigíveis com base no comportamento observável). Objetivos principais: **Florescimento** · **Continuidade**. [interesse material](../../../../core_00.000_preamble.md#material-stake) o ajuste proporcional aplica-se a todo o capítulo.
+- Destino:
+  - neste Subnúcleo:
+    - [§3.2 Componentes de Medição](#32-measurement-components-m--how-it-must-be-measured)
+    - [§3.3 Componentes de Avaliação](#33-assessment-components-a--how-it-must-be-assessed) (*o registro de Medição (M) é entrelaçado ao dever de avaliação; as definições do Capítulo Três usam o formato O/M/A/C*);
+    - [§4 Requisito de Integridade da Definição](#4-definition-integrity-requirement);
+  - no restante da estrutura de definições:
+    - [Subnúcleo 3-B §3 Integridade da Definição e Restrições Antievasão](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subnúcleo 3-C §3 Execução Exclusiva e Alocação do Ônus](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Bússola e Mapa de Definições do Capítulo Três](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+- Leia com:
+  - [Capítulo Um — registro de titularidade constitucional](../../../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and
+  - [Pilha de Autoridade e Hierarquia Interna](../../../../subcore_03.080_band_integrative.md#authority-stack-and-internal-hierarchy);
+  - [Restrição Constitucional](../../../../subcore_03.080_band_integrative.md#constitutional-constraint) — os mecanismos posteriores de execução, governança, implementação, medição, auditoria e classificação devem cumprir esta restrição.
 
 </details>
 
@@ -94,9 +94,10 @@ Uma regra só é tão forte quanto as palavras que usa. Se um termo como *segura
 - Princípios de Chapter Two:
   - [§5 Truth (Epistemic Integrity Constraint)](../../../../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Constitutional No-Bypass Principle](../../../../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
+  - [§14.2 Camada de Definição e Disciplinas Exigidas](../../../../core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
 - Artigos de Chapter Four:
-  - [Article XVII](../../../../core_04.020_rights_part_c.md#article-xvii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
-  - [Article XXIV-A](../../../../core_04.030_rights_part_d.md#article-xxiv-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
+  - [Article XVIII](../../../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*);
+  - [Article XX-A](../../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*).
 
 <a id="3-definition-components-and-joint-satisfaction"></a>
 ### 3. Componentes da Definição e Satisfação Conjunta
@@ -133,7 +134,7 @@ Algumas coisas deliberadamente **não** pertencem à parte O:
 - como medir ou avaliar o termo — isso pertence a M e A;
 - o que conta como cumprimento ou violação do termo — isso pertence a C, inclusive rótulos ou documentos que afirmam satisfação sem efeito real.
 
-As definições terminais de Chapter Three devem atender aos requisitos O usando a forma do componente Ontológico estabelecida nesta seção.
+Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos de O na forma do componente de Ontologia indicada nesta seção.
 
 <a id="32-measurement-components-m--how-it-must-be-measured"></a>
 
@@ -143,7 +144,7 @@ As definições terminais de Chapter Three devem atender aos requisitos O usando
 
 A parte de Medição (M) indica qual medida se aplica ao termo em cada camada. Direciona a avaliação para a evidência adequada. Não deve indicar o que conta como aprovação ou reprovação — isso pertence somente à parte de Conformidade (C).
 
-Nas definições terminais de Chapter Three, M é integrado à parte de Avaliação (A), sob o cabeçalho voltado ao leitor **How to measure and assess**. Cada camada nomeia primeiro sua medida e, logo abaixo, a avaliação correspondente. Os campos funcionam assim:
+Em cada entrada de definição nos Subnúcleos 3-D a 3-O, M é integrado à Avaliação (A) sob o título **Como medir e avaliar**. Cada camada nomeia primeiro a medida e, na linha imediatamente abaixo, a avaliação correspondente. Os campos funcionam assim:
 
 - **Primary measure:** a principal coisa a observar primeiro — a primeira trilha de evidências que avaliadores devem seguir para o termo neste contexto.
 - **Secondary measure:** *(quando aplicável)* medidas adicionais que devem ser incluídas junto com a principal — não são extras opcionais. Ampliam a avaliação para que um problema não se esconda atrás de um recorte estreito de evidências.
@@ -157,21 +158,21 @@ Algumas coisas deliberadamente **não** pertencem à parte M:
 - a que o termo se refere — isso pertence a O;
 - o dever completo de avaliação por si só — isso pertence a A (embora cada medida esteja pareada com sua avaliação na linha logo abaixo).
 
-As definições terminais de Chapter Three devem atender aos requisitos M usando a forma do componente de Medição estabelecida nesta seção.
+Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos de M na forma do componente de Medição indicada nesta seção.
 
 <a id="33-assessment-components-a--how-it-must-be-assessed"></a>
 
 #### 3.3 Componentes de Avaliação (A) — Como Deve Ser Avaliado
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Upstream:
-  - Principles:
-    - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
-    - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
-- Downstream: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Read with: [Chapter Three §3 Independent Definitions](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+- Origem:
+  - Princípios:
+    - [Abertura do Subnúcleo 3-A](#subcore-3-a-definition-structure-and-component-requirements)
+    - [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction) — papel do componente A na decomposição O/M/A/C.
+- Destino: [Subnúcleo 3-B §3 Integridade da Definição e Restrições Antievasão](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subnúcleo 3-C §3 Execução Exclusiva e Alocação do Ônus](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — via exclusiva de execução dos requisitos de avaliação definidos nos Subnúcleos 3-A e 3-B; [Subnúcleo 3-C §7 Padrão de Evidência de Conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — suficiência da evidência para essa execução.
+- Leia com: [Capítulo Três §3 Definições Independentes](../../../../core_03.000_definitions_home.md#3-independent-definitions) (3.000) — as definições aplicáveis regem o escopo e as condições de avaliação; os requisitos de avaliação devem ser consistentes com cada definição aplicável do Capítulo Três dentro de seu escopo de admissão.
 
 </details>
 
@@ -181,7 +182,7 @@ As definições terminais de Chapter Three devem atender aos requisitos M usando
 
 A parte de Avaliação (A) diz como uma definição deve ser avaliada. Não deve dizer o que conta como aprovação ou reprovação — isso pertence apenas à parte de Conformidade (C).
 
-Nas definições individuais de termos de Chapter Three, Medição (M) e Avaliação (A) aparecem juntas em uma seção intitulada **How to measure and assess**.
+Em cada entrada de definição nos Subnúcleos 3-D a 3-O, medição (M) e avaliação (A) aparecem juntas em uma seção intitulada **Como medir e avaliar**.
 
 Nessa seção, cada camada é um par: primeiro vem a medida e, na linha diretamente abaixo, a avaliação correspondente. Os campos de avaliação são:
 
@@ -201,7 +202,7 @@ Algumas coisas deliberadamente **não** pertencem à parte A:
 - a que o termo se refere — isso pertence a O;
 - qual medida se aplica em cada camada, isoladamente — isso pertence a M (embora cada medida seja pareada com a avaliação na linha logo abaixo).
 
-As definições terminais de Chapter Three devem atender aos requisitos A usando a forma do componente de Avaliação estabelecida nesta seção.
+Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos de A na forma do componente de Avaliação indicada nesta seção.
 
 Quando essas regras de avaliação forem postas à prova, o julgamento deve se basear em evidências reais suficientes — não apenas em afirmações ou documentos — e as mesmas regras devem valer onde quer que o termo se aplique.
 
@@ -212,7 +213,7 @@ Quando essas regras de avaliação forem postas à prova, o julgamento deve se b
 
 A parte de Conformidade (C) declara as condições do mundo real que devem ser verdadeiras para que um termo seja cumprido. Deve se basear em comportamentos e efeitos observáveis — não nas afirmações, documentos ou intenções declaradas pelo próprio sistema.
 
-Nas definições individuais de termos de Chapter Three, a parte de Conformidade (C) aparece sob o título **What must hold**. Os campos funcionam assim:
+Em cada entrada de definição dos Subcores 3-D a 3-O, a parte de Conformidade (C) aparece sob o título **O que deve se manter**. Os campos funcionam assim:
 
 - **Primary failure:** quando o termo é violado na camada primária — por exemplo, quando a medida principal é vazia, não rastreável ou contradita pelo funcionamento real do sistema.
 - **Secondary failure:** *(quando aplicável)* quando o termo é violado na camada secundária — por exemplo, quando a verificação primária parece estável, mas algo mais amplo ainda frustra o termo, como falha de um sistema do qual depende ou de um sistema conectado com o qual interage.
@@ -233,24 +234,24 @@ Algumas coisas deliberadamente **não** pertencem à parte C:
 - a que o termo se refere — isso pertence a O;
 - quais medidas se aplicam ou como a avaliação deve ocorrer — isso pertence a M e A.
 
-As definições terminais de Chapter Three devem atender aos requisitos C usando a forma do componente de Conformidade estabelecida nesta seção.
+Cada entrada de definição nos Subnúcleos 3-D a 3-O deve incluir os requisitos de C na forma do componente de Conformidade indicada nesta seção.
 
 <a id="4-definition-integrity-requirement"></a>
 ### 4. Requisito de Integridade da Definição
-<!-- English source navigation; localization pending. -->
+<!-- Provisional navigation; independent semantic and fluent review pending. -->
 <details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Upstream: [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — O/M/A/C component structure and whole-system joint-satisfaction rule.
-- Downstream:
-  - within this Subcore:
-    - [§4.4 Interpretation Rule under Ambiguity](#44-interpretation-rule-under-ambiguity);
-    - [§5 Consistency across the Definition Stack](#5-consistency-across-the-definition-stack);
-  - in Subcores 3-B and 3-C:
-    - [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
-    - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
-    - [Subcore 3-C, section 7 — Compliance Evidence Standard](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Read with: [Subcore 3-N — Foreseeability and Reasonably Foreseeable](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — operative meaning for every “reasonably foreseeable” in Subcores 3-A to 3-C.
+- Origem: [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction) — estrutura dos componentes O/M/A/C e regra de satisfação conjunta do sistema inteiro.
+- Destino:
+  - neste Subnúcleo:
+    - [§4.4 Regra de Interpretação na Ambiguidade](#44-interpretation-rule-under-ambiguity);
+    - [§5 Consistência na Estrutura de Definições](#5-consistency-across-the-definition-stack);
+  - nos Subnúcleos 3-B e 3-C:
+    - [Subnúcleo 3-B §3 Integridade da Definição e Restrições Antievasão](../../../../subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
+    - [Subnúcleo 3-C §3 Execução Exclusiva e Alocação do Ônus](../../../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
+    - [Subnúcleo 3-C §7 Padrão de Evidência de Conformidade](../../../../subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
+- Leia com: [Subnúcleo 3-N — Previsibilidade e Razoavelmente Previsível](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — sentido aplicável a cada “razoavelmente previsível” nos Subnúcleos 3-A a 3-C.
 
 </details>
 
@@ -260,7 +261,7 @@ As definições terminais de Chapter Three devem atender aos requisitos C usando
 
 <a id="41-core-integrity-conditions"></a>
 #### 4.1 Condições centrais de integridade
-Cada definição deve permanecer coesa ao ser aplicada. As partes conectadas exigidas por [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) devem:
+Cada definição deve permanecer coesa ao ser aplicada. As partes conectadas exigidas por [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction) devem:
 
 - continuar concordando entre si;
 - ser todas satisfeitas juntas; satisfazer apenas uma ou duas não basta;
@@ -285,7 +286,9 @@ As definições devem ser redigidas de modo que:
 
 - todas as partes (O, M, A, C) só possam ser satisfeitas juntas em condições que reflitam como o sistema realmente se comporta e o que realmente produz;
 - nenhuma parte possa ser satisfeita por generalização, fragmentação, estreitamento do escopo de avaliação ou descrição que exclua elementos, interações ou efeitos relevantes do sistema;
-- Uma medida não substitui o resultado que pretende captar. Uma medida que se afasta do resultado real que representa (ver [Divergência de Proxy](../../../../subcore_03.085_band_oversight.md#proxy-divergence)) não pode satisfazer a definição. A escolha de medidas não deve reduzir o que precisa ser avaliado ou cumprido na prática.
+- Nenhuma medida substitui o resultado que pretende captar:
+  - uma medida que diverge do resultado real que representa não pode satisfazer a definição (ver [Divergência de Proxy](../../../../subcore_03.085_band_oversight.md#proxy-divergence))
+  - a escolha de medidas não pode reduzir o que deve ser avaliado ou cumprido na prática
 - pressupostos não declarados, dependências ocultas ou condições omitidas não alterem nem enfraqueçam o que deve ser avaliado ou o que deve acontecer na prática.
 
 
@@ -302,8 +305,32 @@ Uma leitura razoável que enfraqueça salvaguardas, estreite a verificação ou 
 
 <a id="5-consistency-across-the-definition-stack"></a>
 ### 5. Consistência em Toda a Pilha de Definições
+<!-- Trace and definition labels are provisional; terminology review remains pending. -->
 <details>
-<summary><!-- Historical definition widget and trace above require link review. -->
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+
+- Origem:
+  - Princípios:
+    - [§4 Requisito de Integridade da Definição](#4-definition-integrity-requirement)
+    - [§3 Componentes da Definição e Satisfação Conjunta](#3-definition-components-and-joint-satisfaction).
+- Destino: [Subnúcleo 3-B §4 Não Conformidade por Comportamento Observável do Sistema](../../../../subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subnúcleo 3-C §4 Requisito de Rastreabilidade da Definição](../../../../subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); As seções **4**, **3**, **5** e **6** do Subnúcleo 3-C usam “razoavelmente previsível” sem referência direta ao Capítulo Três.
+- Leia com: [Subnúcleo 3-N — Previsibilidade e Razoavelmente Previsível](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) (S3-N) — a regra para cada “razoavelmente previsível” nos Subnúcleos 3-A a 3-C. O próprio termo é definido em [Razoavelmente Previsível](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) no Subnúcleo 3-N.
+
+</details>
+
+
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Previsibilidade](../../../../subcore_03.085_band_oversight.md#foreseeability) · [O](../../../../subcore_03.085_band_oversight.md#foreseeability) · [M](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [A](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-a) · [C](../../../../subcore_03.085_band_oversight.md#foreseeability-diligence-c)
+
+*Em termos simples, uma definição precisa manter sua coerência em toda a estrutura de definições no mundo real. Suas partes devem se alinhar da mesma forma na operação normal, degradada e sob pressão adversarial, ao longo do tempo, nas interações com outros sistemas, em toda situação razoavelmente previsível e sob toda leitura razoável de suas palavras.*
 
 Onde quer que “razoavelmente previsível” apareça nos Subcores 3-A a 3-C, significa exatamente o que dizem as definições de [Previsibilidade e Razoavelmente Previsível](../../../../subcore_03.085_band_oversight.md#foreseeability-and-reasonably-foreseeable) no Subcore 3-N (parte de Def.O2 Verdade e Integridade Epistêmica), sem afrouxamento. Cada uso deve apontar claramente para essas definições.
-As partes de uma definição devem permanecer consistentes em todas as condições relevantes de operação, incluindo operação normal, degradada, pressão adversarial, mudanças ao longo do tempo e interações com outros sistemas, em toda condição [razoavelmente previsível](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) e sob toda leitura razoável permitida pela redação e estrutura.
+As partes de uma definição devem permanecer consistentes em todos os seguintes casos.
+- toda a gama de condições relevantes de operação, incluindo operação normal, degradada, pressão adversarial, mudanças ao longo do tempo e interações com outros sistemas;
+- toda condição [razoavelmente previsível](../../../../subcore_03.085_band_oversight.md#reasonably-foreseeable) ;
+- toda leitura razoável permitida pela redação e estrutura da definição.
+
+---
+
+**Arquivo anterior:** [core_03.000_definitions_home.md](../../../../core_03.000_definitions_home.md)
+
+**Próximo arquivo:** [subcore_03.020_definition_integrity.md](../../../../subcore_03.020_definition_integrity.md)

@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: مشترک نفاذی متن کے تفصیلی عملی قواعد کی عدم تعمیل بھی پائی جا سکتی ہے۔ وہی متن ابتدائی پروفائل تجویز کرتا اور ان کا اطلاق بتاتا ہے۔ §5.5: مادی نتیجے کا اختیاری پروفائل صرف رہنمائی اور جانچ کے لیے ہے۔ یہ چہارگانہ کا جز اور دونوں مقاصد کی سمت بتا سکتا ہے مگر تعریف کی تکمیل نہیں بدلتا، دوسرا فیصلہ نہیں بناتا اور خلاف ورزی کی قسم، محور کی جگہ یا حیثیت کا اثر طے نہیں کرتا۔ §5.6: صرف باب چودہ 7، 8 یا 9 کی خلاف ورزی پر خلاف آئین بدعملی طے کرتا ہے۔ عدم تعمیل جائزے کو بھیجی جا سکتی ہے مگر خود یہ نام نہ طے کرتی ہے نہ روکتی ہے۔
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)

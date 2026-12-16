@@ -1,0 +1,5 @@
+<!-- Unreviewed prose draft. Source lists and link labels require reconciliation. -->
+
+§5.4: संयुक्त कार्यान्वयन संग्रह के विस्तृत संचालन नियमों में विफलता भी अनुपालन-विफलता हो सकती है। वही संग्रह मूल प्रोफ़ाइल सुझाता और उनके प्रयोग को बताता है। §5.5: महत्वपूर्ण निष्कर्ष का वैकल्पिक प्रोफ़ाइल केवल मार्ग और लेखापरीक्षा हेतु है। वह चतुष्टय का अंग और दोनों उद्देश्यों का रुख बता सकता है, पर परिभाषा की पूर्ति नहीं बदलता, दूसरा निर्णय नहीं बनाता और उल्लंघन घटना प्रकार, अक्ष स्थान या स्थिति प्रभाव तय नहीं करता। §5.6: केवल अध्याय चौदह स्थान 7, 8 या 9 पर उल्लंघन हेतु असंवैधानिक कदाचार तय करता है। अनुपालन-विफलता समीक्षा में जा सकती है पर स्वयं वह पदनाम तय या रोक नहीं सकती।
+
+[Operational Cluster Library](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) · [Finding Profile](../../../../subcore_03.070_band_accountability_3.md#non-compliance-finding-profile) · [Chapter Fourteen](../../../../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)
