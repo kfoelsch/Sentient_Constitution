@@ -329,7 +329,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
       - **Article XI-E** (*Press and Journalistic Activity*); and
       - the bar in **Article IX-A** (*Self-Ownership of Likeness and Reputation*) on gratuitous intimate or irrelevant personal exposure.
     - **Withdrawn consent:** Withdrawing consent, and what happens to hard content already shared, follow **Subcore 4-A** (*Data Types*):
-      - [Subcore 4-A §6](subcore_04.070_data_types.md#6-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
+      - [Subcore 4-A §4](subcore_04.070_data_types.md#4-access-posture-bands) (*Access-posture bands*), whose shared consent-integrity standard makes consent explicit, informed, specific to scope, and revocable where technically feasible;
       - [Subcore 4-A §12.10](subcore_04.070_data_types.md#1210-type-y-yours) (*Type Y: Yours*), under which a work that identifies a sentient must also meet **Type I** requirements and **Article IX-A** (*Self-Ownership of Likeness and Reputation*);
       - [Subcore 4-A §12.11.1](subcore_04.070_data_types.md#12111-type-w-access-and-handling-duties) (*Type W Access and Handling Duties*), on withdrawing or deleting a published work and stopping consented reuse going forward; and
       - [Subcore 4-A §12.12](subcore_04.070_data_types.md#1212-shared-works) (*Shared Works*), which allows deletion in extenuating circumstances, such as an intimate image shared without ongoing consent, and bars using deletion to destroy evidence of harm, coercion, or abuse.

@@ -823,7 +823,7 @@ Certification must hold data handling to the following privacy discipline:
 <a id="443-protective-storage-and-key-custody"></a>
 ##### 4.4.3 Protective Storage and Key Custody
 
-For data in the restricted-by-default and non-accessible bands, certification must verify that the system meets the protective storage and key-custody minimum in [Subcore 4-A §6 Access-posture bands](subcore_04.070_data_types.md#6-access-posture-bands). The System Certification Record must show:
+For data in the restricted-by-default and non-accessible bands, certification must verify that the system meets the protective storage and key-custody minimum in [Subcore 4-A §4 Access-posture bands](subcore_04.070_data_types.md#4-access-posture-bands). The System Certification Record must show:
 - where restricted data and its keys actually sit, including backups, caches, logs, and swap;
 - that plaintext is confined to the processes that need it; and
 - that audit, export, and lawful-override paths still work.

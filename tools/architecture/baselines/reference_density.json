@@ -1003,10 +1003,6 @@
       "snippet": "When [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) runs for a materially impactful system, **"
     },
     {
-      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::2fac608af2a3",
-      "snippet": "Subcore 4-A (*Data Types*) keeps the strongest applicable protections under [Subcore 4-A §3 Determination of Classification](../subcore_04.070_data_types.md#3-d"
-    },
-    {
       "key": "corpus_systems/cs_04.305_information_types_and_handling.md::5daaaac18fc1",
       "snippet": "Failure to update the System Data Types Record after material change is non-compliance and a **certification defect** under [Subcore 4-A §8.1 Reclassification a"
     },
@@ -1017,6 +1013,10 @@
     {
       "key": "corpus_systems/cs_04.305_information_types_and_handling.md::cecdb3b563dd",
       "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance in [Chapter Sevent"
+    },
+    {
+      "key": "corpus_systems/cs_04.305_information_types_and_handling.md::d5895399c784",
+      "snippet": "Subcore 4-A (*Data Types*) keeps the strongest applicable protections under [Subcore 4-A §3 Determination of Classification](../subcore_04.070_data_types.md#3-d"
     },
     {
       "key": "corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md::069352301cf6",
@@ -1647,16 +1647,12 @@
       "snippet": "Access is through **structured or qualified audit access** under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §"
     },
     {
-      "key": "subcore_04.070_data_types.md::e41645b2833d",
-      "snippet": "**Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([§6 Access-posture bands](#6-access-posture-bands)). Narr"
+      "key": "subcore_04.070_data_types.md::d5ce275cfebe",
+      "snippet": "**Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([§4 Access-posture bands](#4-access-posture-bands)). Narr"
     },
     {
       "key": "subcore_04.070_data_types.md::f641607a24a0",
       "snippet": "This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*"
-    },
-    {
-      "key": "subcore_04.070_data_types.md::f694c38102fa",
-      "snippet": "- **forensic access** — full reconstruction in cases of harm, dispute, or credible risk, consistent with **CJS-3.125 §11** (*Accountability: Distributed and Pro"
     },
     {
       "key": "subcore_04.070_data_types.md::fe4efe2e0d0e",
